@@ -15,6 +15,8 @@ npm run dev
 
 Then open http://localhost:3000. The header has a light, dark and match-system theme switch.
 
+To study with no internet, see [OFFLINE.md](OFFLINE.md): run `npm run offline` once while online, and the course, labs and every downloaded paper, book and lecture open from this machine.
+
 To turn on the AI tutor, copy `.env.example` to `.env.local`, add your Anthropic API key, and restart. Everything else works without it.
 
 ## What is in the app
@@ -28,6 +30,7 @@ To turn on the AI tutor, copy `.env.example` to `.env.local`, add your Anthropic
 | Journal | Your written answers and reflections |
 | Handbook | Every named effect, bias, model and thought experiment in the course, classified |
 | Library | Papers, books and free courses behind the lessons, plus data export |
+| Offline | Everything downloaded to this machine: papers, books, reference pages, lecture transcripts and audio |
 | Glossary | Every term, with a concept map across modules |
 | Evidence | Well-known findings and how they held up when others repeated them |
 | Progress | Completion, quiz accuracy and study time |
@@ -50,6 +53,7 @@ src/app/            Pages and JSON endpoints
 src/components/     UI, lesson blocks, visuals (viz/), illustrations (art/), labs, tutor
 src/lib/            Content loader, database, flashcard scheduling
 scripts/            Content and handbook validators
+offline/            Downloaded papers, books, pages and lectures (not in git)
 data/mindworks.db   Your progress (created on first run, not in git)
 ```
 

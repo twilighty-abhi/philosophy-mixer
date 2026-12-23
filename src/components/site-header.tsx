@@ -19,6 +19,7 @@ const REFERENCE = [
   { href: "/library", label: "Library", match: (p: string) => p.startsWith("/library") },
   { href: "/glossary", label: "Glossary", match: (p: string) => p.startsWith("/glossary") },
   { href: "/evidence", label: "Evidence", match: (p: string) => p.startsWith("/evidence") },
+  { href: "/offline", label: "Offline", match: (p: string) => p.startsWith("/offline") },
 ];
 
 function Icon({ d, size = 18 }: { d: string; size?: number }) {

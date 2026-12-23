@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import Markdown from "react-markdown";
 import remarkGfm from "remark-gfm";
+import { useOnline } from "@/components/offline/use-online";
 
 // Mirrors the server limits in src/lib/tutor.ts.
 const MAX_HISTORY = 30;
@@ -37,6 +38,18 @@ const MODE_INFO: Record<Mode, { label: string; intro: string; starters: string[]
 };
 
 const SUMMARISE = "Please step out of the debate now and summarise it.";
+
+const OFFLINE_TEXT =
+  "The tutor needs the internet: it sends your question to the Anthropic API. You can read the lesson, take the quiz, write in the journal and review flashcards offline; ask the tutor again when you are connected.";
+
+function OfflineNotice({ lost }: { lost?: boolean }) {
+  return (
+    <div className="rounded-lg border border-amber-500/60 bg-amber-500/[0.06] px-3 py-2 text-sm leading-relaxed" role="status">
+      <p className="font-medium">{lost ? "The tutor could not reach the internet." : "You are offline."}</p>
+      <p className="mt-1 text-muted">{OFFLINE_TEXT}</p>
+    </div>
+  );
+}
 
 function isPhilosophy(lessonKey: string) {
   return /^1[01]-/.test(lessonKey);
@@ -101,6 +114,10 @@ export function TutorPanel({ lessonKey, lessonTitle }: { lessonKey: string; less
   const [input, setInput] = useState("");
   const [busy, setBusy] = useState<Mode | null>(null);
   const [error, setError] = useState<string | null>(null);
+  // The last request failed because the Anthropic API could not be reached.
+  const [unreachable, setUnreachable] = useState(false);
+  const online = useOnline();
+  const offline = !online || unreachable;
 
   const buttonRef = useRef<HTMLButtonElement>(null);
   const panelRef = useRef<HTMLDivElement>(null);
@@ -173,9 +190,14 @@ export function TutorPanel({ lessonKey, lessonTitle }: { lessonKey: string; less
   async function send(text: string) {
     const content = text.trim();
     if (!content || busy) return;
+    if (!navigator.onLine) {
+      setUnreachable(true);
+      return;
+    }
     const target = mode;
     const history: Msg[] = [...convos[target], { role: "user", content }];
     setError(null);
+    setUnreachable(false);
     setInput("");
     update(target, () => [...history, { role: "assistant", content: "" }]);
     setBusy(target);
@@ -191,8 +213,9 @@ export function TutorPanel({ lessonKey, lessonTitle }: { lessonKey: string; less
         signal: controller.signal,
       });
       if (!r.ok || !r.body) {
-        const d = (await r.json().catch(() => null)) as { error?: string } | null;
+        const d = (await r.json().catch(() => null)) as { error?: string; code?: string } | null;
         if (r.status === 503) setStatus({ state: "ready", available: false, model: status.state === "ready" ? status.model : "" });
+        if (d?.code === "connection") setUnreachable(true);
         throw new Error(d?.error ?? `The tutor could not answer (error ${r.status}).`);
       }
       const reader = r.body.getReader();
@@ -212,14 +235,19 @@ export function TutorPanel({ lessonKey, lessonTitle }: { lessonKey: string; less
         // Stopped by the learner: keep what arrived, drop an empty reply.
         if (!received.trim()) update(target, (msgs) => msgs.slice(0, -1));
       } else if (received.trim()) {
+        if (!navigator.onLine) setUnreachable(true);
         update(target, (msgs) => [
           ...msgs.slice(0, -1),
-          { role: "assistant", content: `${received}\n\n_The connection was lost before the reply finished._` },
+          {
+            role: "assistant",
+            content: `${received}\n\n_${navigator.onLine ? "The connection was lost before the reply finished." : "The internet connection dropped before the reply finished."}_`,
+          },
         ]);
       } else {
         // Nothing arrived: take the question back out so it can be resent.
         update(target, (msgs) => msgs.slice(0, -2));
         setInput(content);
+        if (!navigator.onLine) setUnreachable(true);
         setError(e instanceof Error && e.message ? e.message : "The tutor could not be reached.");
       }
     } finally {
@@ -252,10 +280,11 @@ export function TutorPanel({ lessonKey, lessonTitle }: { lessonKey: string; less
         aria-controls="tutor-panel"
         className="fixed bottom-5 right-5 z-40 rounded-full border border-line bg-card px-4 py-2.5 text-sm font-medium shadow-lg hover:border-accent print:hidden"
       >
-        <span className="text-accent" aria-hidden>
+        <span className={online ? "text-accent" : "text-amber-500"} aria-hidden>
           ●{" "}
         </span>
         Ask the tutor
+        {!online && <span className="ml-1 text-xs font-normal text-muted">(needs internet)</span>}
       </button>
 
       {open && (
@@ -285,7 +314,8 @@ export function TutorPanel({ lessonKey, lessonTitle }: { lessonKey: string; less
           </div>
 
           {status.state !== "ready" || !status.available ? (
-            <div className="flex-1 overflow-y-auto px-4 py-4">
+            <div className="flex-1 space-y-4 overflow-y-auto px-4 py-4">
+              {!online && <OfflineNotice />}
               {status.state === "checking" || status.state === "unknown" ? (
                 <p className="text-sm text-muted" role="status">
                   Checking whether the tutor is set up…
@@ -333,6 +363,7 @@ export function TutorPanel({ lessonKey, lessonTitle }: { lessonKey: string; less
               </div>
 
               <div ref={scrollRef} className="flex-1 space-y-4 overflow-y-auto px-4 py-4" aria-live="polite" aria-busy={streaming}>
+                {offline && !streaming && <OfflineNotice lost={online && unreachable} />}
                 {messages.length === 0 && (
                   <div className="space-y-3">
                     <p className="text-sm leading-relaxed text-muted">{info.intro}</p>
@@ -342,7 +373,7 @@ export function TutorPanel({ lessonKey, lessonTitle }: { lessonKey: string; less
                           key={s}
                           type="button"
                           onClick={() => send(s)}
-                          disabled={Boolean(busy)}
+                          disabled={Boolean(busy) || !online}
                           className="rounded-full border border-line px-3 py-1 text-left text-xs hover:border-accent disabled:opacity-40"
                         >
                           {s}
@@ -383,7 +414,7 @@ export function TutorPanel({ lessonKey, lessonTitle }: { lessonKey: string; less
                   void send(input);
                 }}
               >
-                {error && (
+                {error && !offline && (
                   <p className="mb-2 text-sm text-red-700 dark:text-red-400" role="alert">
                     {error}
                   </p>
@@ -429,7 +460,8 @@ export function TutorPanel({ lessonKey, lessonTitle }: { lessonKey: string; less
                     ) : (
                       <button
                         type="submit"
-                        disabled={!input.trim() || Boolean(busy)}
+                        disabled={!input.trim() || Boolean(busy) || !online}
+                        title={online ? undefined : "The tutor needs the internet"}
                         className="rounded-md bg-foreground px-3 py-1.5 text-sm font-medium text-background disabled:opacity-40"
                       >
                         Send

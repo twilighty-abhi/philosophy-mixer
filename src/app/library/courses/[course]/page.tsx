@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { MODULES } from "@/lib/content";
 import { courseDocSlugs, getCourseDoc } from "@/lib/library";
 import { LibraryMarkdown } from "@/components/reference/markdown";
+import { OfflineFiles } from "@/components/offline/offline-link";
 
 type Props = { params: Promise<{ course: string }> };
 
@@ -85,6 +86,8 @@ export default async function CoursePage({ params }: Props) {
           ))}
         </dl>
       )}
+
+      <OfflineFiles course={slug} />
 
       <div className="lesson-prose mt-8">
         <LibraryMarkdown markdown={markdown} base="courses" />

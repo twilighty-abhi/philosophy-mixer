@@ -94,6 +94,23 @@ Colour comes only from eight CSS variables set per module from its hue (`artVars
 
 Every lesson has a banner (266), every module, lab and handbook group a cover, and the main pages a header. Illustrations are decorative and hidden from screen readers.
 
+## 21. Offline copies: only what may legally be kept (2026-12-24)
+
+The owner studies for long stretches without internet, so every resource that can legally be kept is downloaded into `offline/` and opened from the app through `/offline-files/`. The rules:
+
+- **Papers** are fetched only when Europe PMC or OpenAlex lists a free full-text location. No paywall is bypassed and no shadow library is used.
+- **Books** are public-domain or openly licensed editions from Project Gutenberg, Standard Ebooks, free-download Internet Archive items or the author's own page. Copyrighted books are listed in `offline/GET-THESE-YOURSELF.md` with the legal ways to obtain them.
+- **Reference pages** are saved as PDFs only from sites whose terms allow a personal copy; the wording relied on is in `offline/web/TERMS.md`.
+- **Lectures:** transcripts, notes and audio from providers that offer their own downloads under an open licence. No video from YouTube, TED or Coursera.
+- **Bot walls are not worked around.** Where a host refuses automated downloads of an open-access file, the file is listed for the owner to save in a browser.
+- OpenStax and Noba are not fetched (decision 6).
+
+The downloaded files are not in git (they are large and can be re-fetched); the scripts in `scripts/offline/` and the manifests describe them. `offline/` is excluded from type-checking and linting because saved course websites contain script files.
+
+## 22. Fonts are stored locally
+
+The fonts moved from `next/font/google` to `next/font/local`, with the font files and their open licences in `src/app/fonts/`, so development and production both work with no connection.
+
 ## Open items
 
 - Two studies carry different evidence labels in different modules, with no database entry to settle them: social relationships and mortality (replicated in Module 11, not tested in Module 13) and intentions and behaviour (replicated in Module 12, not tested in Module 13). See `content/reconciliation-report-*.md` for everything the reconciliation changed and left open.

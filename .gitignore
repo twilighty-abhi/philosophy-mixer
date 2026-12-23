@@ -42,3 +42,11 @@ next-env.d.ts
 
 # local data
 /data/*.db*
+
+# downloaded offline copies (large; the manifests are tracked)
+/offline/papers/
+/offline/books/
+/offline/web/
+/offline/lectures/
+/offline/papers-run.log
+/offline/web/web-log.jsonl

@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Downloaded study material (lecture site copies include their own scripts).
+    "offline/**",
   ]),
 ]);
 

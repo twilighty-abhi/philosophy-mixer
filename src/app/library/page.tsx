@@ -1,6 +1,7 @@
 import { compactLessons, getBooks, getCourses, getSources, moduleRefs } from "@/lib/library";
 import { LibraryExplorer } from "@/components/reference/library-explorer";
 import { DataBackup } from "@/components/reference/data-backup";
+import Link from "next/link";
 import { PageCover } from "@/components/art/covers/pages";
 
 export const metadata = { title: "Library" };
@@ -37,6 +38,13 @@ export default function LibraryPage() {
                 {unconfirmed === 1 ? "is" : "are"} tagged.
               </>
             )}
+          </p>
+          <p className="mt-2 max-w-2xl text-sm text-muted">
+            Sources with a copy saved on this computer carry an <span className="font-medium text-emerald-700 dark:text-emerald-400">Offline copy</span> link. Everything saved for reading without internet is in the{" "}
+            <Link href="/offline" className="text-accent underline underline-offset-2">
+              Offline library
+            </Link>
+            .
           </p>
         </div>
         <PageCover page="library" />

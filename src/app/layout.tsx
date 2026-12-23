@@ -1,12 +1,27 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono, Source_Serif_4 } from "next/font/google";
+import localFont from "next/font/local";
 import { ProgressError, ProgressProvider } from "@/components/progress";
 import { SiteHeader } from "@/components/site-header";
 import "./globals.css";
 
-const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
-const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
-const reading = Source_Serif_4({ variable: "--font-reading", subsets: ["latin"] });
+// The font files live in ./fonts (SIL Open Font License, see the OFL-*.txt files
+// there), so the app builds and runs, in dev and production, with no internet.
+const geistSans = localFont({
+  src: "./fonts/Geist-Variable.ttf",
+  weight: "100 900",
+  variable: "--font-geist-sans",
+});
+const geistMono = localFont({
+  src: "./fonts/GeistMono-Variable.ttf",
+  weight: "100 900",
+  variable: "--font-geist-mono",
+});
+const reading = localFont({
+  src: "./fonts/SourceSerif4-Variable.ttf",
+  weight: "200 900",
+  variable: "--font-reading",
+  adjustFontFallback: "Times New Roman",
+});
 
 export const metadata: Metadata = {
   title: { default: "Mindworks", template: "%s · Mindworks" },

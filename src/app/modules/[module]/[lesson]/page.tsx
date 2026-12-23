@@ -10,6 +10,7 @@ import { TutorPanel } from "@/components/tutor";
 import { ReadingProgress } from "@/components/site-header";
 import { ArtScope } from "@/components/art/kit";
 import { getLessonArt, LessonArt } from "@/components/art/lessons";
+import { OfflineLink } from "@/components/offline/offline-link";
 
 export function generateStaticParams() {
   return getAllLessons().map((l) => ({ module: l.moduleSlug, lesson: l.id }));
@@ -30,7 +31,7 @@ function sourceHref(s: Source) {
   return null;
 }
 
-function SourceList({ sources }: { sources: Source[] }) {
+function SourceList({ sources, moduleSlug }: { sources: Source[]; moduleSlug: string }) {
   if (sources.length === 0) return null;
   return (
     <ul className="mt-3 space-y-2 text-sm">
@@ -48,6 +49,7 @@ function SourceList({ sources }: { sources: Source[] }) {
               <span>{s.title ?? s.id}</span>
             )}
             {s.venue && <span className="text-muted">. {s.venue}</span>}
+            <OfflineLink doi={s.doi} url={href} ids={[`${moduleSlug}:${s.id}`, s.id]} className="ml-2 align-middle" />
             {s.verified === false && (
               <span className="ml-2 rounded border border-amber-500/60 px-1.5 py-0.5 text-[11px] text-amber-700 dark:text-amber-400">
                 citation not confirmed
@@ -172,6 +174,7 @@ export default async function LessonPage({ params }: PageProps<"/modules/[module
                   ) : (
                     d.title
                   )}
+                  {d.url && <OfflineLink url={d.url} className="ml-2 align-middle" />}
                   <span className="block text-muted">{d.why}</span>
                 </li>
               ))}
@@ -183,7 +186,7 @@ export default async function LessonPage({ params }: PageProps<"/modules/[module
           <details className="mt-12 rounded-xl border border-line bg-card">
             <summary className="cursor-pointer px-5 py-3 font-semibold">Sources ({finished.sources.length})</summary>
             <div className="border-t border-line px-5 pb-4">
-              <SourceList sources={finished.sources} />
+              <SourceList sources={finished.sources} moduleSlug={slug} />
             </div>
           </details>
         )}
@@ -248,7 +251,7 @@ export default async function LessonPage({ params }: PageProps<"/modules/[module
       {lesson.sources.length > 0 && (
         <section className="mt-10">
           <h2 className="text-xl font-semibold tracking-tight">Sources</h2>
-          <SourceList sources={lesson.sources} />
+          <SourceList sources={lesson.sources} moduleSlug={slug} />
         </section>
       )}
 

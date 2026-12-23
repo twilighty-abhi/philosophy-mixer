@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useDeferredValue, useMemo, useState } from "react";
 import type { Book, Compact, Course, LessonLink, LibrarySource } from "@/lib/library";
+import { OfflineBadge, OfflineLink } from "@/components/offline/offline-link";
 import { Chip, ModuleTag, UnconfirmedTag, inputClass, normalise, setHash, useHash, type ModuleOption } from "./shared";
 
 type Tab = "papers" | "books" | "courses";
@@ -241,6 +242,7 @@ export function LibraryExplorer({
                   <ModuleTag key={m} module={moduleBySlug.get(m)} />
                 ))}
                 {b.difficulty && <span className="text-xs text-muted">{b.difficulty}</span>}
+                <OfflineBadge book={b.slug} />
               </div>
               {/^yes/i.test(b.freeCopy) && <p className="mt-2 text-xs text-emerald-700 dark:text-emerald-400">Free legal copy: {b.freeCopy.replace(/^yes\s*/i, "") || "yes"}</p>}
             </li>
@@ -260,6 +262,7 @@ export function LibraryExplorer({
                 {c.modules.map((m) => (
                   <ModuleTag key={m} module={moduleBySlug.get(m)} />
                 ))}
+                <OfflineBadge course={c.slug} />
               </div>
               <Link href={`/library/courses/${c.slug}`} className="mt-1.5 block font-medium hover:underline">
                 {c.title}
@@ -335,6 +338,7 @@ function SourceItem({
             </a>
           </>
         )}
+        <OfflineLink doi={s.doi} url={s.href} ids={[...s.modules.map((m) => `${m}:${s.id}`), s.id]} className="ml-2 align-middle" />
       </p>
       {(s.lessons.length > 0 || s.labs.length > 0) && (
         <p className="mt-1 flex flex-wrap gap-x-3 gap-y-0.5 text-xs">

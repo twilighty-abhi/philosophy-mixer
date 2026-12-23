@@ -6,6 +6,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
+    "offline": "export NEXT_TELEMETRY_DISABLED=1; if [ -f .next/BUILD_ID ] && [ -z \"$(find src content library public package.json next.config.ts -newer .next/BUILD_ID -print -quit 2>/dev/null)\" ]; then echo 'Build is up to date.'; else next build || exit 1; fi; echo 'Starting Mindworks. Open http://localhost:'${PORT:-3000}' (the Offline library is at /offline).'; next start",
     "lint": "eslint",
     "validate:content": "node scripts/validate-content.mjs"
   },

@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { useOnline } from "@/components/offline/use-online";
 
 export type Question = { id: string; q: string; options: string[]; answer: number; explain: string };
 
@@ -122,7 +123,8 @@ export function TextEntry({
   const [text, setText] = useState("");
   const [saved, setSaved] = useState<"idle" | "saving" | "saved" | "error">("idle");
   const [feedback, setFeedback] = useState<string | null>(null);
-  const [grading, setGrading] = useState<"idle" | "busy" | "error" | "nokey">("idle");
+  const [grading, setGrading] = useState<"idle" | "busy" | "error" | "nokey" | "offline">("idle");
+  const online = useOnline();
   const [showGuide, setShowGuide] = useState(false);
 
   useEffect(() => {
@@ -157,6 +159,7 @@ export function TextEntry({
 
   async function grade() {
     if (!(await save())) return;
+    if (!navigator.onLine) return setGrading("offline");
     setGrading("busy");
     try {
       const r = await fetch("/api/tutor/grade", {
@@ -165,12 +168,16 @@ export function TextEntry({
         body: JSON.stringify({ lessonKey }),
       });
       if (r.status === 503) return setGrading("nokey");
-      if (!r.ok) throw new Error();
+      if (!r.ok) {
+        const d = (await r.json().catch(() => null)) as { code?: string } | null;
+        if (d?.code === "connection") return setGrading("offline");
+        throw new Error();
+      }
       const d = await r.json();
       setFeedback(d.feedback);
       setGrading("idle");
     } catch {
-      setGrading("error");
+      setGrading(navigator.onLine ? "error" : "offline");
     }
   }
 
@@ -201,10 +208,11 @@ export function TextEntry({
           <button
             type="button"
             onClick={grade}
-            disabled={!text.trim() || grading === "busy"}
+            disabled={!text.trim() || grading === "busy" || !online}
+            title={online ? undefined : "Tutor feedback needs the internet. Your answer can still be saved."}
             className="rounded-md border border-line px-3 py-1.5 text-sm font-medium disabled:opacity-40"
           >
-            {grading === "busy" ? "Reading your answer…" : "Get tutor feedback"}
+            {grading === "busy" ? "Reading your answer…" : online ? "Get tutor feedback" : "Tutor feedback needs internet"}
           </button>
         )}
         {guidance && (
@@ -221,6 +229,13 @@ export function TextEntry({
         <p className="mt-3 text-sm text-muted">
           The tutor needs an Anthropic API key. Add ANTHROPIC_API_KEY to a file named .env.local in the project folder and
           restart the app.
+        </p>
+      )}
+      {(grading === "offline" || (!online && kind === "written")) && (
+        <p className="mt-3 text-sm text-muted" role="status">
+          {grading === "offline"
+            ? `${online ? "The tutor could not reach the internet" : "You are offline"}, so there is no feedback this time. Your answer is saved in your journal; ask for feedback when you are connected again.`
+            : "You are offline. Tutor feedback needs the internet: save your answer to the journal now and ask for feedback when you are connected again."}
         </p>
       )}
       {grading === "error" && <p className="mt-3 text-sm text-red-700 dark:text-red-400">The tutor could not be reached. Your answer is saved.</p>}

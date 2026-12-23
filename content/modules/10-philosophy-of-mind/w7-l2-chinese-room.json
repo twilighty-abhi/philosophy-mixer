@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What is \"strong AI\", the target of the Chinese room?",
+      "options": [
+        "The claim that AI systems are very powerful at tasks like chess",
+        "The claim that a suitably programmed computer literally has a mind and understands",
+        "The claim that computers are useful tools for studying the mind",
+        "The claim that brains are only partly like computers"
+      ],
+      "answer": 1,
+      "explain": "Strong AI says the right program is enough for a real mind. The view that computers are tools for studying minds is weak AI, which Searle accepted."
+    },
+    {
+      "id": "q2",
+      "q": "What does the systems reply say?",
+      "options": [
+        "The man in the room secretly understands Chinese",
+        "The rulebook is conscious",
+        "The man is only one part; the whole system of man, rulebook and paper might understand",
+        "The room is impossible to build"
+      ],
+      "answer": 2,
+      "explain": "The man is like a computer's processor. Understanding, if any, belongs to the whole system. Searle's answer is to let the man memorise the rulebook, so he is the whole system and still understands nothing."
+    },
+    {
+      "id": "q3",
+      "q": "Which claim does the Chinese room argument actually target?",
+      "options": [
+        "That running a program is by itself sufficient for understanding",
+        "That any machine at all could ever think",
+        "That brains exist",
+        "That AI engineering is useful"
+      ],
+      "answer": 0,
+      "explain": "Searle says the brain is a machine and it thinks. His target is the sufficiency of programs: syntax alone is not enough for semantics."
+    },
+    {
+      "id": "q4",
+      "q": "Searle compares a simulated brain with a simulated rainstorm. What is the point of the comparison?",
+      "options": [
+        "Weather and brains are both too complex to simulate",
+        "A simulation copies the formal structure but not the causal powers, so a simulated storm makes nothing wet and a simulated brain need not understand",
+        "Brains work like weather systems",
+        "Simulations are always inaccurate"
+      ],
+      "answer": 1,
+      "explain": "For Searle, minds come from the brain's specific biological causal powers. Simulating the structure does not reproduce those powers, any more than simulating rain produces water."
+    },
+    {
+      "id": "q5",
+      "q": "What is Dennett's main complaint about the thought experiment?",
+      "options": [
+        "Chinese is too hard a language to use",
+        "The man would eventually learn Chinese",
+        "Searle was wrong about brains",
+        "It invites us to imagine a slow man with a book, when a working system would be astronomically large and fast, so our intuition about it is unreliable"
+      ],
+      "answer": 3,
+      "explain": "Dennett's 1987 critique attacks the intuition itself. The feeling that nothing in the room understands may come from imagining the system wrongly."
+    }
+  ],
+  "written": {
+    "prompt": "Explain the robot reply to the Chinese room and Searle's response to it. Then say whether you find his response convincing, and why.",
+    "guidance": "A good answer says the robot reply puts the program in a robot with sensors and effectors, so the symbols are connected to the world through perception and action, which might supply meaning. Searle responds that the sensor data also arrive as symbols, which the man would manipulate without understanding, so nothing has changed. A good evaluation engages with whether connection to the world can create semantics (an open question), and may note that the argument does not clearly apply to systems that are not just programs, or link the issue to the syntax-semantics premise."
+  },
+  "cards": [
+    { "id": "c1", "front": "Who devised the Chinese room, and when?", "back": "John Searle, in \"Minds, brains, and programs\" (1980)." },
+    { "id": "c2", "front": "What is the difference between syntax and semantics?", "back": "Syntax: the form of symbols and the rules for combining them. Semantics: what the symbols mean." },
+    { "id": "c3", "front": "What is strong AI, in Searle's sense?", "back": "The claim that a suitably programmed computer literally has a mind and understands." },
+    { "id": "c4", "front": "What is the key premise of Searle's later step-by-step argument?", "back": "Syntax by itself is neither the same as semantics nor sufficient for it." },
+    { "id": "c5", "front": "What is the systems reply, and Searle's answer?", "back": "The whole system, not the man, understands. Searle: let the man memorise the rulebook; he is then the whole system and still understands nothing." },
+    { "id": "c6", "front": "What is the robot reply, and Searle's answer?", "back": "Give the program sensors and a body to connect symbols to the world. Searle: the sensor data are just more symbols." },
+    { "id": "c7", "front": "What is Searle's positive view of what produces minds?", "back": "Brains, through specific biological causal powers that a simulation would not copy." },
+    { "id": "c8", "front": "What does Dennett object to in the Chinese room?", "back": "The intuition: a working rulebook would be astronomically large and fast, so imagining a slow man with a book misleads us." },
+    { "id": "c9", "front": "Does the Chinese room claim machines can never think?", "back": "No. Searle said the brain is a machine and thinks. He claims only that a program alone is not sufficient." }
+  ],
+  "reflection": "Think of something you can do fluently without really understanding it: a phrase in a foreign language, a formula you apply, a procedure at work. Where is the line, for you, between following the rules and understanding? Could someone tell the difference from the outside?",
+  "deeper": [
+    { "kind": "Paper", "title": "Searle (1980), Minds, brains, and programs", "url": "https://doi.org/10.1017/S0140525X00005756", "why": "The original argument, published with open peer commentary that shows the range of replies." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, The Chinese Room Argument", "url": "https://plato.stanford.edu/entries/chinese-room/", "why": "A free survey of the argument and every major reply." },
+    { "kind": "Text", "title": "Internet Encyclopedia of Philosophy, The Chinese Room Argument", "url": "https://iep.utm.edu/chinese-room-argument/", "why": "A second free overview, useful for comparison." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 24.09, session 2: Searle against AI, the Chinese room argument", "url": "https://ocw.mit.edu/courses/24-09-minds-and-machines-fall-2011/resources/mit24_09f11_lec02/", "why": "Lecture notes, text only, not video; sessions 3 and 4 continue the topic. No free video lecture on the Chinese room was confirmed." }
+  ]
+}

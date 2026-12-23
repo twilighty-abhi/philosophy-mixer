@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What is Hume's bundle view of the self?",
+      "options": [
+        "The self is an immaterial soul",
+        "The self is a bundle or collection of changing perceptions",
+        "The self is the body",
+        "The self does not exist in any sense"
+      ],
+      "answer": 1,
+      "explain": "Hume found only particular perceptions when he looked inward and concluded that the self is a bundle of them. He did not deny selves altogether."
+    },
+    {
+      "id": "q2",
+      "q": "What problem did Hume himself admit in the Appendix to the Treatise?",
+      "options": [
+        "He could not explain what unites the perceptions into one bundle, consistently with his other principles",
+        "He had found a simple self after all",
+        "He thought perceptions do not exist",
+        "He had confused the self with the body"
+      ],
+      "answer": 0,
+      "explain": "He could not reconcile the claim that perceptions are distinct existences with the claim that the mind never perceives a real connection among them. So what makes them one bundle was left unexplained."
+    },
+    {
+      "id": "q3",
+      "q": "What does Dennett's phrase \"center of narrative gravity\" mean?",
+      "options": [
+        "A specific region of the brain where the self is stored",
+        "A useful abstraction around which a person's self-story is organised, real in the way a centre of gravity is real",
+        "A fallacy that should be abandoned",
+        "The part of a story where the plot turns"
+      ],
+      "answer": 1,
+      "explain": "A centre of gravity is not a piece of matter, but it is real and useful. On this analogy, the self is the organising point of a life story, not a thing found in the brain."
+    },
+    {
+      "id": "q4",
+      "q": "In Strohminger and Nichols (2014), which kind of change was judged to make someone most a different person?",
+      "options": [
+        "Loss of memories",
+        "Changes to perception",
+        "Changes to moral traits",
+        "Changes to lower-level cognition"
+      ],
+      "answer": 2,
+      "explain": "Moral traits were judged most essential. Memory was fairly important, and perception and lower-level cognition least."
+    },
+    {
+      "id": "q5",
+      "q": "What do the moral-self experiments NOT show?",
+      "options": [
+        "What ordinary people judge to be most essential to a person",
+        "That moral character is what personal identity metaphysically is",
+        "That folk judgements put moral character above memory"
+      ],
+      "answer": 1,
+      "explain": "They are studies of judgement. They reveal folk psychology, not the metaphysical answer to what makes a person the same over time."
+    }
+  ],
+  "written": {
+    "prompt": "Compare Hume's bundle view with the narrative view of the self. How does each answer the question \"what is the self?\", and what is one objection to each?",
+    "guidance": "A good answer explains that Hume looks at experience moment by moment and finds only particular perceptions, so he concludes the self is a bundle of them; an objection is the unity problem (what binds the perceptions into one bundle), which Hume admitted in the Appendix, or that failing to find the self by introspection does not show it is absent. It explains that the narrative view looks at a life over time and says the self is, or is constituted by, an autobiographical story (Schechtman), or a centre of narrative gravity (Dennett); an objection is Strawson's, that some people live episodically without such a story, or that narrative views confuse self-image with the self. It may note that the two views answer different questions: what is found in a moment, and what organises a life."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is Hume's bundle view?", "back": "The self is a bundle or collection of different perceptions in constant change (Treatise, 1739, I.iv.6)." },
+    { "id": "c2", "front": "What is Hume's three-step argument against a simple self?", "back": "All ideas come from impressions; there is no impression of a constant self; so there is no idea of a simple self." },
+    { "id": "c3", "front": "What difficulty did Hume admit in the Appendix?", "back": "He could not make his principles consistent: perceptions are distinct, yet the mind perceives no real connection among them, so what unites the bundle?" },
+    { "id": "c4", "front": "What is the narrative view of the self?", "back": "Being a person, or having a self, consists in an autobiographical narrative that organises one's life (Schechtman and others)." },
+    { "id": "c5", "front": "What is Dennett's centre of narrative gravity?", "back": "The self as a useful abstraction around which the life story is organised, real like a centre of gravity, not a thing in the brain." },
+    { "id": "c6", "front": "What is Galen Strawson's objection to narrativity?", "back": "Some people, he says including himself, live episodically and do not experience their lives as stories; narrative form is not needed (Against narrativity, 2004)." },
+    { "id": "c7", "front": "What did Strohminger and Nichols (2014) find?", "back": "Across five experiments, moral traits were judged most essential to identity; memory fairly important; perception and lower-level cognition least." },
+    { "id": "c8", "front": "What did Strohminger and Nichols (2015) find in neurodegenerative disease?", "back": "Damage to moral functioning drove perceived identity change; amnesia had no measurable impact (frontotemporal dementia, Alzheimer's, ALS)." },
+    { "id": "c9", "front": "Do the moral-self studies settle what personal identity is?", "back": "No. They show what ordinary people judge, not what identity metaphysically is." }
+  ],
+  "reflection": "Do you experience your life as a story with a direction, or more as a series of episodes? Think of someone close to you: what change in them would make you feel they were no longer the same person? Does your answer match the moral-self pattern?",
+  "deeper": [
+    { "kind": "Paper", "title": "Strohminger and Nichols (2014), The essential moral self", "url": "https://doi.org/10.1016/j.cognition.2013.12.005", "why": "The main experiments on what people treat as the core of a person." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, David Hume", "url": "https://plato.stanford.edu/entries/hume/", "why": "Includes a section on Hume's view of personal identity and his Appendix doubts. Free." },
+    { "kind": "Video", "title": "Crash Course Philosophy #20, Arguments Against Personal Identity", "url": "https://thecrashcourse.com/courses/arguments-against-personal-identity-crash-course-philosophy-20/", "why": "A short general episode. The page was checked but the video was not watched, so whether it covers Hume's bundle theory is unconfirmed. No lecture on the moral-self studies was found." }
+  ]
+}

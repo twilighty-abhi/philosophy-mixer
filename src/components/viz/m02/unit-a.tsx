@@ -12,6 +12,9 @@ import { ReceptorTypes } from "./a-receptor-types";
 import { RewardPredictionError } from "./a-reward-prediction";
 import { CortexFolding } from "./a-cortex-folding";
 import { BrainDivisionSorter } from "./a-brain-divisions";
+import { LesionDetective } from "./a-lesion-detective";
+import { HomunculusMorph } from "./a-homunculus";
+import { SplitBrainDemo } from "./a-split-brain";
 
 // Visuals registered by unit a of module 2. Names are quoted kebab-case and must be unique across the app.
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -27,4 +30,7 @@ export const unit: Record<string, ComponentType<any>> = {
   "reward-prediction-error": RewardPredictionError,
   "cortex-folding": CortexFolding,
   "brain-division-sorter": BrainDivisionSorter,
+  "lesion-detective": LesionDetective,
+  "homunculus-morph": HomunculusMorph,
+  "split-brain-demo": SplitBrainDemo,
 };

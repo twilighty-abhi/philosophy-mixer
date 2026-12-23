@@ -100,6 +100,8 @@ Hearing is not only in the ear. In 1976 McGurk and MacDonald made videos of a pe
 {"who": "McGurk and MacDonald", "year": "1976", "title": "Hearing lips and seeing voices. Nature", "method": "Adults and children watched videos of a speaker whose lip movements did not match the sound, for example lips saying \"ga\" with the sound \"ba\".", "sample": "Adults and children; the sample size was not confirmed for this course.", "result": "Many people reported hearing a third sound that was in neither track, such as \"da\": a fusion of what they saw and what they heard.", "status": "replicated", "statusNote": "The research brief describes it as robust but highly variable, with large differences between people and languages. No specific replication paper was checked.", "href": "https://doi.org/10.1038/264746a0"}
 ```
 
+Why would the brain do this? In ordinary life, the lips you see and the sound you hear come from the same mouth at the same time, so combining them gives a better guess about the word, especially in noise. The McGurk video exploits that habit by feeding the two senses evidence that does not fit together, and the brain settles on the syllable that fits both best.
+
 Close your eyes and the sound goes back to "ba". Open them and it changes again. Your brain combines seeing and hearing into a single best guess about what was said, the same kind of inference you met in the last lesson.
 
 ```myth

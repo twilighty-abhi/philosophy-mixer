@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What does \"existence precedes essence\" deny?",
+      "options": [
+        "That humans exist at all",
+        "That there is a fixed human nature or design that gives us a purpose before we act",
+        "That objects such as paper-knives have a purpose",
+        "That our choices have consequences"
+      ],
+      "answer": 1,
+      "explain": "Sartre contrasts us with a paper-knife, whose purpose is set before it is made. For humans, he says, there is no prior design: we exist first and become what we are through what we do."
+    },
+    {
+      "id": "q2",
+      "q": "How does bad faith differ from an ordinary lie?",
+      "options": [
+        "Bad faith is always about money",
+        "In bad faith the deceiver and the deceived are the same person",
+        "Bad faith is a lie told to a group",
+        "There is no difference"
+      ],
+      "answer": 1,
+      "explain": "A lie has two parties. Bad faith is self-deception about your own freedom, which raises the puzzle of how you can hide something from yourself."
+    },
+    {
+      "id": "q3",
+      "q": "Which statement best captures Beauvoir's criticism of a Sartre-style view of freedom?",
+      "options": [
+        "It is too religious",
+        "It denies that we have minds",
+        "It rejects ethics altogether",
+        "It can ignore how situations, including oppression, really limit people's freedom"
+      ],
+      "answer": 3,
+      "explain": "Beauvoir held that we are both free and embodied in situations. Oppression limits freedom, so treating everyone as equally free is a mistake. She also argued that willing your freedom means willing others' freedom."
+    },
+    {
+      "id": "q4",
+      "q": "What did the 2010 meta-analysis by Scheibehenne and colleagues find about choice overload?",
+      "options": [
+        "A large effect in every study",
+        "That the jam study was fabricated",
+        "An average effect near zero, with large variation from study to study",
+        "That more choice always makes people happier"
+      ],
+      "answer": 2,
+      "explain": "Across 50 experiments the average effect was near zero, with wide variation. A 2015 meta-analysis found overload depends on conditions such as task difficulty and preference uncertainty."
+    },
+    {
+      "id": "q5",
+      "q": "Where does the line \"Hell is other people\" come from?",
+      "options": [
+        "A character, Garcin, in Sartre's play No Exit",
+        "The opening of Being and Nothingness",
+        "Beauvoir's The Second Sex",
+        "Existentialism Is a Humanism"
+      ],
+      "answer": 0,
+      "explain": "It is spoken by Garcin in No Exit, which premiered in May 1944. It dramatises the idea of the look, but it is a line from a play, not a thesis stated in Sartre's philosophy books."
+    }
+  ],
+  "written": {
+    "prompt": "Describe a time you (or someone you know) said \"I had no choice\". Re-describe it as a choice that was made, then say whether Beauvoir would count any part of it as a genuine constraint rather than bad faith.",
+    "guidance": "A good answer gives a specific case; rewrites it as an owned choice that names the options and the trade-off; identifies which form of bad faith, if any, was involved (treating oneself as a thing, or denying one's situation); and then applies Beauvoir's idea of situation to separate real limits, such as money, health or others' power, from excuses. A strong answer notes that only the person can know whether they were deceiving themselves."
+  },
+  "cards": [
+    { "id": "c1", "front": "What does \"existence precedes essence\" mean?", "back": "Humans have no fixed nature or purpose in advance; we exist first and become what we are through what we do." },
+    { "id": "c2", "front": "What example does Sartre use for essence preceding existence?", "back": "A paper-knife: its purpose is in someone's mind before it is made." },
+    { "id": "c3", "front": "What does \"condemned to be free\" mean?", "back": "We cannot avoid choosing (not choosing is a choice), so we are responsible for what we become." },
+    { "id": "c4", "front": "What is bad faith?", "back": "Self-deception about one's own freedom: treating yourself as a fixed thing, or pretending your situation and past do not count." },
+    { "id": "c5", "front": "What is facticity?", "back": "The given facts of your situation that you did not choose." },
+    { "id": "c6", "front": "What is \"the look\" in Sartre?", "back": "Becoming aware of yourself as an object in another person's view, which can bring shame." },
+    { "id": "c7", "front": "What is Beauvoir's main correction to Sartre?", "back": "Freedom is always situated: we are free and embodied, oppression really limits freedom, and willing my freedom means willing others'." },
+    { "id": "c8", "front": "What did the jam study originally report?", "back": "More shoppers stopped at 24 jams than at 6, but of those who stopped, about 3% bought at 24 against about 30% at 6 (figures from secondary reports)." },
+    { "id": "c9", "front": "What is the current status of choice overload?", "back": "Mixed. A 2010 meta-analysis found an average effect near zero; a 2015 one found it depends on conditions." }
+  ],
+  "reflection": "Listen this week for the phrases \"I had no choice\" and \"that's just who I am\", in your own speech or thoughts. When one comes up, ask: is this an honest constraint, or a choice I would rather not own?",
+  "deeper": [
+    { "kind": "Paper", "title": "Scheibehenne, Greifeneder and Todd (2010), Can there ever be too many options?", "url": "https://doi.org/10.1086/651235", "why": "The meta-analysis that turned the jam story into an open question." },
+    { "kind": "Chapter", "title": "Stanford Encyclopedia of Philosophy, Simone de Beauvoir", "url": "https://plato.stanford.edu/entries/beauvoir/", "why": "Read the sections on ethics and ambiguity for her own position." },
+    { "kind": "Video", "title": "Crash Course Philosophy #16, Existentialism", "url": "https://thecrashcourse.com/courses/existentialism-crash-course-philosophy-16/", "why": "A short introduction to Sartre. It does not cover Beauvoir." }
+  ]
+}

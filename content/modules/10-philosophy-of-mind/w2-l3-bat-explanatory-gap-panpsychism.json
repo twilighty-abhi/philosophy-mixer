@@ -1,0 +1,87 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "In Nagel's sense, \"what it is like\" refers to:",
+      "options": [
+        "How intelligent a creature is",
+        "How a creature behaves",
+        "The subjective character of a creature's experience",
+        "The size of its brain"
+      ],
+      "answer": 2,
+      "explain": "A creature has conscious states if there is something it is like to be it. That felt, first-person character is what Nagel says objective science may miss."
+    },
+    {
+      "id": "q2",
+      "q": "What did Nagel conclude about physicalism?",
+      "options": [
+        "That it is false",
+        "That we have no idea how it could be true, though it may be",
+        "That it has been proved",
+        "That bats disprove it"
+      ],
+      "answer": 1,
+      "explain": "Nagel did not deny physicalism. He said it is a position we cannot understand, because we lack a conception of how it might be true."
+    },
+    {
+      "id": "q3",
+      "q": "The explanatory gap, as Levine described it, is:",
+      "options": [
+        "The failure of a physical identity to explain why a neural state feels as it does",
+        "The space between two neurons",
+        "A gap in memory",
+        "The difference between theory and measurement"
+      ],
+      "answer": 0,
+      "explain": "Even if pain is a kind of neural firing, nothing about the firing seems to explain the feel, unlike water, whose properties follow from being H2O."
+    },
+    {
+      "id": "q4",
+      "q": "Which view faces the combination problem?",
+      "options": [
+        "Behaviourism",
+        "Identity theory",
+        "Functionalism",
+        "Panpsychism"
+      ],
+      "answer": 3,
+      "explain": "If basic matter has tiny experiences, panpsychism must explain how many of them combine into one unified mind like yours."
+    },
+    {
+      "id": "q5",
+      "q": "Russellian monism starts from the claim that physics tells us:",
+      "options": [
+        "The intrinsic nature of matter",
+        "Nothing about matter",
+        "Only structure and behaviour, leaving what matter is in itself open",
+        "That minds are non-physical"
+      ],
+      "answer": 2,
+      "explain": "Physics describes what matter does, not what it is intrinsically. Russellian monists suggest that intrinsic nature may be experiential or proto-experiential."
+    }
+  ],
+  "written": {
+    "prompt": "Explain in four or five sentences the difference between an epistemic gap and a metaphysical gap, and say which one Levine's explanatory gap is, as he stated it.",
+    "guidance": "A good answer defines an epistemic gap as a limit in our knowledge or concepts, compatible with everything being physical; defines a metaphysical gap as experience really being an extra ingredient; uses an example such as pain and neural firing contrasted with water and H2O; says Levine's gap, as stated, is in our understanding; and notes that whether it is also in reality is the open question."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is Nagel's key phrase?", "back": "An organism is conscious if there is \"something it is like\" to be that organism." },
+    { "id": "c2", "front": "Why did Nagel use a bat?", "back": "Its sonar is so unlike our senses that imagining its experience fails." },
+    { "id": "c3", "front": "Did Nagel say physicalism is false?", "back": "No. He said we have no idea how it could be true." },
+    { "id": "c4", "front": "Who coined \"explanatory gap\", and when?", "back": "Joseph Levine, 1983." },
+    { "id": "c5", "front": "Epistemic gap versus metaphysical gap?", "back": "Epistemic: a gap in our knowledge or concepts. Metaphysical: experience really is an extra ingredient." },
+    { "id": "c6", "front": "What is panpsychism?", "back": "The view that mind, or a very simple form of experience, is a basic feature of matter." },
+    { "id": "c7", "front": "What is the combination problem?", "back": "How many tiny experiences could combine into one unified mind." },
+    { "id": "c8", "front": "What is Russellian monism?", "back": "Physics gives structure and behaviour; the intrinsic nature of matter may be experiential." },
+    { "id": "c9", "front": "What is mysterianism?", "back": "Colin McGinn's view that we are cognitively closed to the answer, because of how our minds are built." },
+    { "id": "c10", "front": "What did Thaler, Arnott and Goodale (2011) find in two blind echolocators?", "back": "Click-echo sounds activated visual (calcarine) cortex. A sample of two; it does not show what the experience is like." }
+  ],
+  "reflection": "Think of someone whose experience of the world is very different from yours, perhaps because of a sense they lack or have more keenly than you. How much do you think you can know about what their experience is like? What would you be relying on?",
+  "deeper": [
+    { "kind": "Paper", "title": "Nagel (1974), What is it like to be a bat?", "url": "https://doi.org/10.2307/2183914", "why": "Short, and still one of the most cited essays on consciousness." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, Panpsychism", "url": "https://plato.stanford.edu/entries/panpsychism/", "why": "The combination problem and the alternatives." },
+    { "kind": "Video", "title": "Anil Seth, Your brain hallucinates your conscious reality (TED)", "url": "https://www.ted.com/talks/anil_seth_your_brain_hallucinates_your_conscious_reality", "why": "About 17 minutes. A neuroscientist's contrasting view of consciousness, not a lecture on Nagel." },
+    { "kind": "Text", "title": "MIT OpenCourseWare 24.09, session 22: Nagel on bats", "url": "https://ocw.mit.edu/courses/24-09-minds-and-machines-fall-2011/resources/mit24_09f11_lec22/", "why": "Lecture notes (text only) on this lesson's topic." }
+  ]
+}

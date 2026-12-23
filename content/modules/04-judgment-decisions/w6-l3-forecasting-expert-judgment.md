@@ -23,6 +23,14 @@ Two ideas matter.
 
 The **Brier score**, introduced by Brier in 1950 in a weather-forecasting journal, combines both. For each forecast, take the gap between the probability you gave and what happened (1 if it happened, 0 if not), and square it. Average over all your forecasts. Lower is better. A perfect forecaster scores 0. Someone who always says 50% scores 0.25.
 
+A small worked example makes this concrete. Over four days it rains, rains, stays dry, stays dry. Three forecasters give their chance of rain each morning.
+
+- **Steady** says 50% every day. Each day scores 0.25, so the average is 0.25.
+- **Careful** says 80%, 80%, 20%, 20%. Each day scores 0.04, so the average is 0.04.
+- **Bold** says 100%, 100%, 0%, 100%. The first three days score 0, but the last is a confident miss and scores 1. The average is 0.25.
+
+Bold was right on three days out of four and still did no better than Steady, because one confident miss cost as much as everything else gained. Careful, who was never certain but always leaned the right way, did best.
+
 Try the slider below. Notice how fast the penalty grows when you are confident and wrong.
 
 ```viz
@@ -48,7 +56,7 @@ Fact: Tetlock's study is often quoted this way, but it was about long-range poli
 
 ## The forecasting tournament
 
-The next step was a contest. A US government research agency sponsored a forecasting tournament in which five university teams competed. One of them was the **Good Judgment Project**, which began in 2011. Sources differ on how long it ran: a 2014 summary says 2011 through 2013, while a 2015 talk by Tetlock describes it as running to 2015.
+The next step was a contest. A US government research agency sponsored a forecasting tournament in which five university teams competed. One of them was the **Good Judgment Project**, which began in 2011. Sources differ on how long it ran: a 2014 summary says 2011 through 2013, while a 2015 talk by Tetlock describes it as running to 2015. In that talk he describes thousands of amateur forecasters answering about 500 questions, each scored in probabilities. Unlike pundits, the forecasters could not hide behind vague words such as "possibly": every forecast was a number, and every number was checked.
 
 The project tested three levers: **training** (a brief course in probability reasoning), **teaming** (forecasters sharing their reasoning in groups) and **tracking** (putting the best forecasters together in elite teams). All three improved accuracy, in both calibration and resolution. You met this result in the last lesson.
 
@@ -58,7 +66,7 @@ The most striking finding was about the best forecasters.
 {"who": "Mellers and colleagues", "year": "2015", "title": "Identifying and cultivating superforecasters as a method of improving probabilistic predictions. Perspectives on Psychological Science", "method": "Each year the top performers in the tournament were identified and placed together in elite teams. The researchers then followed how accurate they stayed.", "sample": "Top forecasters in the Good Judgment Project, about the top 2%, answering hundreds of questions.", "result": "These 'superforecasters' kept high accuracy for two years running instead of falling back towards average, as you would expect if their early success had been luck. The authors gave four mutually reinforcing explanations: cognitive abilities and styles, task-specific skills, motivation and commitment, and enriched environments.", "status": "replicated", "statusNote": "Replicated across years within the tournament. Replication outside this one project is limited.", "href": "https://doi.org/10.1177/1745691615577794"}
 ```
 
-Why does "not falling back towards average" matter? If the top 2% in one year were just lucky, you would expect them to look much more ordinary the next year. This is called **regression to the mean**. That the superforecasters did not regress suggests real skill.
+Why does "not falling back towards average" matter? If the top 2% in one year were just lucky, you would expect them to look much more ordinary the next year. This is called **regression to the mean**. Think of a hundred people each flipping ten coins: whoever gets the most heads this round will almost certainly do worse next round, because there was no skill to keep. That the superforecasters did not regress suggests real skill.
 
 ```myth
 Myth: Superforecasters have some special genius.
@@ -86,6 +94,10 @@ Myth: Formulas replace judgement.
 Fact: People are still needed to choose which cues go into the formula and to spot cases it does not cover. The finding is that combining cues by rule beats combining them by feel.
 ```
 
+## What good forecasters do
+
+Put the findings together and a picture emerges of the habits that seem to matter. Start from a base rate or reference class: how often have things like this happened before? Then adjust in small steps as new evidence comes in, instead of fitting everything to one big theory. Break a hard question into smaller ones that are easier to estimate. Avoid 0% and 100% unless you are truly certain. And keep score, so that your mistakes give you feedback. None of these needs genius. All of them can be practised.
+
 ## Test yourself
 
 Now play the calibration game. The statements all come from this module. For each one, give the probability that it is true. Be honest: the point is to see whether your confidence matches your accuracy.
@@ -98,7 +110,7 @@ If your dots sit below the diagonal on the right, you were more confident than y
 
 ## Limits
 
-Forecasting skill is specific to its domain. The tournament questions were short-term, up to about a year, and clearly defined so they could be scored. Long-term or vague forecasts, such as "will this technology change society?", are not tested this way, and nobody knows how well superforecasters would do on them.
+Forecasting skill is specific to its domain. The tournament questions were short-term, up to about a year, and clearly defined so they could be scored. Long-term or vague forecasts, such as "will this technology change society?", are not tested this way, and nobody knows how well superforecasters would do on them. That is not a flaw in the research so much as a limit of what can be scored: a question has to be settled one way or the other before anyone can be marked on it.
 
 ```note What researchers still argue about
 **Long-term and unprecedented events.** Does skill on one-year questions carry over to forecasts decades ahead, or to events with no precedent?

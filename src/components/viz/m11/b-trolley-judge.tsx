@@ -56,12 +56,11 @@ export function TrolleyJudge() {
       ...(c.philosophers !== undefined ? [{ label: "Philosophers (2009)", value: c.philosophers, colour: C.good }] : []),
     ],
   }));
-  let yy = PAD.t;
-  const laid = rows.map((g) => {
-    const top = yy;
-    yy += 18 + g.items.length * 24 + 8;
-    return { ...g, top };
-  });
+  const groupH = (n: number) => 18 + n * 24 + 8;
+  const laid = rows.map((g, i) => ({
+    ...g,
+    top: PAD.t + rows.slice(0, i).reduce((sum, r) => sum + groupH(r.items.length), 0),
+  }));
 
   const pattern =
     !both ? "" :

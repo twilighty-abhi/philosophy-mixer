@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "According to Parfit, what matters in survival?",
+      "options": [
+        "Personal identity",
+        "Relation R: psychological connectedness and/or continuity",
+        "Keeping the same immaterial soul",
+        "Keeping the same body"
+      ],
+      "answer": 1,
+      "explain": "Parfit argued that R is what matters, and that because R can hold one-to-many, while identity cannot, identity is not what matters."
+    },
+    {
+      "id": "q2",
+      "q": "What is the core problem the fission case raises for personal identity?",
+      "options": [
+        "Brain transplants are against the law",
+        "Each successor forgets some memories",
+        "Identity is one-to-one, but you are equally continuous with two different future people",
+        "The two successors would have different characters"
+      ],
+      "answer": 2,
+      "explain": "You cannot be both (they are two), only one (arbitrary), or neither (odd, since each half alone would preserve you). That trilemma is what pushes Parfit to say the case is not well described as identity."
+    },
+    {
+      "id": "q3",
+      "q": "What does reductionism about persons say?",
+      "options": [
+        "A person's existence consists in a brain, a body and a series of interrelated physical and mental events, with no further fact",
+        "Persons are separately existing Cartesian Egos",
+        "Persons are illusions and do not exist",
+        "Persons exist only as members of groups"
+      ],
+      "answer": 0,
+      "explain": "Reductionism denies a further fact, such as a soul, over and above the body, brain and events. It does not say persons do not exist."
+    },
+    {
+      "id": "q4",
+      "q": "Which is a reasonable objection to Parfit's view?",
+      "options": [
+        "It is impossible to care about the future at all",
+        "Fission has already been performed and disproved it",
+        "Our concern for the future may be tied to identity, and it is unclear that we can or should revise it",
+        "Memory is perfectly reliable"
+      ],
+      "answer": 2,
+      "explain": "This is the self-concern objection. Even if R is what matters in theory, our emotional concern may track identity, and revising it may be neither possible nor right."
+    },
+    {
+      "id": "q5",
+      "q": "In the branch-line case, the original survives on Earth and a copy appears on Mars. Which view gives the simplest answer about which one is you?",
+      "options": [
+        "The psychological continuity view",
+        "The bodily view",
+        "Neither view can say anything"
+      ],
+      "answer": 1,
+      "explain": "The bodily view says the Earth person, since only they have your body. The psychological view struggles, because both are equally continuous with you."
+    }
+  ],
+  "written": {
+    "prompt": "Explain why the destroy-and-replicate teleporter case makes the psychological continuity criterion look plausible, and why the branch-line version complicates it.",
+    "guidance": "A good answer says that in the teleporter case everything we care about (memories, character, plans) continues in the Mars person, and the psychological view counts that as survival, while the bodily view says you die. It then explains that if the original is not destroyed, both the Earth and Mars persons are equally psychologically continuous with you, but identity is one-to-one, so at most one can be you and nothing in the relation picks out which. It may add Parfit's response: the question has no deep answer, and what matters is Relation R, which can hold to both."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the teleporter case?", "back": "A machine scans you, destroys the original and builds an exact copy on Mars with all your memories and character. Is that travel or death?" },
+    { "id": "c2", "front": "What is the branch-line case?", "back": "The teleporter fails to destroy the original, so you and a copy both exist. Which one is you?" },
+    { "id": "c3", "front": "What is the fission case?", "back": "Each half of your brain is transplanted into a new body, and each resulting person has your memories and character." },
+    { "id": "c4", "front": "What are the three answers to fission, and why does each fail?", "back": "Both (they are two people), one (arbitrary), neither (odd, since each half alone would preserve you)." },
+    { "id": "c5", "front": "What is reductionism about persons (Parfit)?", "back": "A person's existence consists in a brain, a body and a series of interrelated physical and mental events. There is no further fact, such as a soul." },
+    { "id": "c6", "front": "What is Relation R?", "back": "Psychological connectedness and/or continuity. Unlike identity, it can hold one-to-many." },
+    { "id": "c7", "front": "What is Parfit's main book?", "back": "Reasons and Persons (1984). His 1971 paper Personal identity introduced the argument." },
+    { "id": "c8", "front": "What is the further-fact objection?", "back": "The intuition that there must be a deep fact about whether I survive, which Parfit's view leaves out." }
+  ],
+  "reflection": "Would you step into the destroy-and-replicate teleporter? Write down your answer and the reason. Then imagine a person you love stepping out on Mars. Would you treat them as the same person? If your two answers differ, what explains the difference?",
+  "deeper": [
+    { "kind": "Paper", "title": "Parfit (1971), Personal identity", "url": "https://doi.org/10.2307/2184309", "why": "Where the fission argument began." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, Personal Identity", "url": "https://plato.stanford.edu/entries/identity-personal/", "why": "Covers fission, reductionism and the replies. Free." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, John Locke", "url": "https://plato.stanford.edu/entries/locke/", "why": "Background on where the psychological view started. Free." },
+    { "kind": "Lecture", "title": "Open Yale PHIL 176 (Kagan), Lecture 13: Personal Identity, Part IV: What Matters?", "url": "https://oyc.yale.edu/philosophy/phil-176/lecture-13", "why": "Video and transcript. Not watched for this course, so content is judged from the title." }
+  ]
+}

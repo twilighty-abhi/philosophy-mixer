@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Patients are enrolled in a trial because their symptoms are unusually bad that week. With no treatment, their average score improves at retest. What best explains this?",
+      "options": [
+        "The placebo effect",
+        "Regression to the mean",
+        "The nocebo effect",
+        "Blinding"
+      ],
+      "answer": 1,
+      "explain": "Extreme scores are partly bad luck, so they tend to be less extreme next time. This happens with no treatment at all and is part of the placebo response, not the placebo effect."
+    },
+    {
+      "id": "q2",
+      "q": "What did the Cochrane review of placebo versus no treatment conclude?",
+      "options": [
+        "Placebos have large effects on objective disease measures",
+        "Placebos have no important clinical effects in general, but can influence patient-reported outcomes such as pain and nausea in some settings",
+        "Placebos work in about 35 percent of all patients",
+        "Placebos are always completely powerless"
+      ],
+      "answer": 1,
+      "explain": "Hróbjartsson and Gøtzsche found no important effects in general, with possible effects on self-reported outcomes that are hard to separate from biased reporting."
+    },
+    {
+      "id": "q3",
+      "q": "What is an open-label placebo?",
+      "options": [
+        "A drug given without the patient's knowledge",
+        "A placebo given with the patient knowing it is a placebo",
+        "A placebo with the ingredients printed on the label",
+        "A placebo that only works in open wards"
+      ],
+      "answer": 1,
+      "explain": "In open-label studies such as Kaptchuk 2010, people are told honestly that the pills are inert. Results on self-reported outcomes look positive but are preliminary."
+    },
+    {
+      "id": "q4",
+      "q": "Why are placebo responses largest for outcomes like pain?",
+      "options": [
+        "Pain is easy to cure",
+        "Pain is a subjective outcome shaped by perception and expectation, and it is self-reported",
+        "Pain trials are always double-blind",
+        "Pain is caused by infection"
+      ],
+      "answer": 1,
+      "explain": "In the 2004 Cochrane analysis, effects were larger for patient-reported outcomes (-0.30) than observer-reported ones (-0.10). Things not shaped by perception, such as tumour size, show weak responses."
+    },
+    {
+      "id": "q5",
+      "q": "In Levine and colleagues' 1978 study, what did naloxone, an opioid blocker, do?",
+      "options": [
+        "Increased reported pain in people who had responded to placebo",
+        "Cured pain in everyone",
+        "Had no effect on anyone",
+        "Made the placebo work better"
+      ],
+      "answer": 0,
+      "explain": "Blocking opioid receptors reduced placebo pain relief, consistent with the body's own opioids carrying the placebo effect in that setting."
+    }
+  ],
+  "written": {
+    "prompt": "In four or five sentences, explain why Beecher's 1955 figure of about 35 percent placebo responders is not a measure of the placebo effect, and what kind of trial is needed to measure it.",
+    "guidance": "A good answer distinguishes the placebo response (all improvement in a placebo group) from the placebo effect (the part caused by the placebo); lists what else causes improvement (natural recovery, regression to the mean, fluctuation, extra treatments, polite or biased reporting); cites Kienle and Kiene's reanalysis finding no evidence of a placebo effect in Beecher's studies; and explains that a no-treatment group is needed, as in the Cochrane review, while noting bias can still remain."
+  },
+  "cards": [
+    { "id": "c1", "front": "Placebo response versus placebo effect?", "back": "The response is all improvement in the placebo group. The effect is only the part caused by receiving the placebo." },
+    { "id": "c2", "front": "What is regression to the mean?", "back": "Extreme measurements tend to be less extreme when measured again, with no treatment." },
+    { "id": "c3", "front": "Why does a trial need a no-treatment arm to measure the placebo effect?", "back": "To separate it from natural recovery and regression to the mean, which also happen in the placebo group." },
+    { "id": "c4", "front": "What did Kienle and Kiene (1997) find about Beecher's 35 percent?", "back": "No evidence of any placebo effect in his 15 trials: other factors explained the improvement." },
+    { "id": "c5", "front": "Cochrane review (2010) conclusion?", "back": "No important clinical effects in general; possible effects on patient-reported outcomes such as pain and nausea, hard to separate from bias." },
+    { "id": "c6", "front": "What did Kaptchuk 2010 test?", "back": "Honest, open-label placebo pills for irritable bowel syndrome, in 80 patients over three weeks." },
+    { "id": "c7", "front": "Pooled effect of open-label placebo in von Wernsdorff 2021?", "back": "Standardised effect 0.72 (0.39 to 1.05) in 11 trials; moderate risk of bias, high heterogeneity." },
+    { "id": "c8", "front": "Define nocebo.", "back": "Negative expectations producing negative symptoms." },
+    { "id": "c9", "front": "In which kinds of outcome is placebo response largest?", "back": "Subjective, self-reported ones such as pain and nausea." }
+  ],
+  "reflection": "Think of a remedy you, or someone you know, is convinced works. How would you tell apart natural recovery, regression to the mean and a genuine effect in that case? What would a fair test look like?",
+  "deeper": [
+    { "kind": "Paper", "title": "Kaptchuk and colleagues (2010), Placebos without deception", "url": "https://doi.org/10.1371/journal.pone.0015591", "why": "The first well-known open-label placebo trial. Open access." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, research methods chapter on experiments and placebo controls", "url": "https://openstax.org/books/psychology-2e", "why": "A free explanation of control groups and blinding." },
+    { "kind": "Lecture", "title": "Open Yale PSYC 110, lecture 20: The good life: happiness", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-20", "why": "Discusses how clinical interventions influence people. Not placebo-specific; no free lecture on placebo was found." }
+  ]
+}

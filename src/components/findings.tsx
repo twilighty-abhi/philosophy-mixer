@@ -101,7 +101,7 @@ export function FindingsExplorer({ rows }: { rows: FindingRow[] }) {
 
       <ul className="mt-2 divide-y divide-line rounded-xl border border-line bg-card">
         {shown.map((r) => (
-          <li key={r.id} className="px-5 py-4">
+          <li key={r.id} id={`finding-${r.id}`} className="scroll-mt-24 px-5 py-4">
             <div className="flex flex-wrap items-center gap-2">
               <StatusBadge status={r.status} />
               <span className="text-xs text-muted">{r.area}</span>

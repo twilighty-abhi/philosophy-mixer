@@ -402,7 +402,7 @@ function Trace({ sim, t }: { sim: Sim; t: number }) {
         );
       })}
       {first !== undefined && t > first + 0.4 && (
-        <text x={x(first) + 3} y={PAD.t + 12} fontSize={10} fill={C.bad}>
+        <text x={x(first) - 3} y={PAD.t + 12} textAnchor="end" fontSize={10} fill={C.bad} style={halo}>
           absolute refractory
         </text>
       )}
@@ -459,7 +459,7 @@ function Trace({ sim, t }: { sim: Sim; t: number }) {
         </text>
       )}
       {first !== undefined && t > first + 0.5 && (
-        <text x={x(first + RISE)} y={y(PEAK) - 8} textAnchor="middle" fontSize={11} fill="currentColor" style={halo}>
+        <text x={x(first + RISE) + 10} y={y(PEAK) + 4} fontSize={11} fill="currentColor" style={halo}>
           peak, about +30 to +40 mV
         </text>
       )}

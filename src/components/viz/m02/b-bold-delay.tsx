@@ -25,7 +25,7 @@ const PEAK = (() => {
 export function BoldDelay() {
   const [count, setCount] = useState(2);
   const [gap, setGap] = useState(12);
-  const events = Array.from({ length: count }, (_, i) => 2 + i * gap).filter((e) => e < T - 1);
+  const events = useMemo(() => Array.from({ length: count }, (_, i) => 2 + i * gap).filter((e) => e < T - 1), [count, gap]);
 
   const bold = useMemo(() => {
     const pts: [number, number][] = [];

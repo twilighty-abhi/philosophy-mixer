@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What was the most striking finding of Tajfel and colleagues' 1971 minimal group studies?",
+      "options": [
+        "Boys split rewards evenly because the groups were meaningless",
+        "Boys tried to maximise the difference between their group and the other, even at a cost to their own group's absolute gain",
+        "Boys always chose the option with the most points in total",
+        "Boys favoured the other group"
+      ],
+      "answer": 1,
+      "explain": "Ingroup favouritism appeared with trivial groups, and the clearest effect was maximising the difference. Maximum joint profit had no significant effect."
+    },
+    {
+      "id": "q2",
+      "q": "What are the three steps in social identity theory?",
+      "options": [
+        "Arousal, attribution, imitation",
+        "Contact, equality, shared goals",
+        "Competition, hostility, cooperation",
+        "Categorisation, identification, comparison"
+      ],
+      "answer": 3,
+      "explain": "You sort people into groups, take on your group's identity, then compare your group with others and want it to come out ahead."
+    },
+    {
+      "id": "q3",
+      "q": "How does realistic conflict theory differ from the minimal group findings?",
+      "options": [
+        "Realistic conflict says hostility comes from competition over scarce resources; minimal groups show that categorisation alone can produce favouritism",
+        "They say exactly the same thing",
+        "Realistic conflict says groups never conflict",
+        "Minimal groups show that competition is needed for any bias"
+      ],
+      "answer": 0,
+      "explain": "They work at different levels: realistic conflict is about active hostility, the minimal group studies about favouritism. Both can be true."
+    },
+    {
+      "id": "q4",
+      "q": "According to reviews of Gina Perry's archival research, what is the main problem with the Robbers Cave study?",
+      "options": [
+        "It never took place",
+        "It used adults rather than children",
+        "Staff heavily shaped the camp, reportedly engineering events, so it cannot show how much hostility came from competition alone",
+        "It had too many participants to analyse"
+      ],
+      "answer": 2,
+      "explain": "A review reports a former researcher saying staff 'engineered events' and gave the boys misinformation. Perry's book was not read for this course, so these points rest on reviews."
+    },
+    {
+      "id": "q5",
+      "q": "What is a superordinate goal?",
+      "options": [
+        "A goal set by a group's leader",
+        "A shared aim that two groups need to cooperate to reach",
+        "A goal of beating the other group",
+        "The highest-scoring option in a matrix"
+      ],
+      "answer": 1,
+      "explain": "In the Robbers Cave account, shared goals such as fixing the water supply reduced hostility between the groups."
+    }
+  ],
+  "written": {
+    "prompt": "Give an everyday example of the minimal group effect from your own life, such as a team, school house, fan group or online community. Explain in four or five sentences how social identity theory accounts for it, and whether realistic conflict theory adds anything.",
+    "guidance": "A good answer describes a group formed on fairly arbitrary grounds and a case of favouring it; walks through categorisation, identification and comparison; notes the minimal group finding that maximising difference can matter more than absolute gain; distinguishes favouritism from hostility; and says whether real competition for resources was also present, which would bring in realistic conflict theory."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is an ingroup and an outgroup?", "back": "A group you belong to, and a group you do not." },
+    { "id": "c2", "front": "What is the minimal group paradigm?", "back": "A design that creates groups on trivial grounds to test whether categorisation alone produces bias." },
+    { "id": "c3", "front": "What was the strongest effect in Tajfel and colleagues (1971)?", "back": "Maximising the difference between ingroup and outgroup, even at a cost to other advantages." },
+    { "id": "c4", "front": "What is maximum joint profit, and did it affect allocations in 1971?", "back": "The option with the most points in total for both groups. It had no significant effect." },
+    { "id": "c5", "front": "Who proposed social identity theory, and when?", "back": "Tajfel and Turner, 1979." },
+    { "id": "c6", "front": "Social identity theory's three steps?", "back": "Categorisation, identification, comparison." },
+    { "id": "c7", "front": "What is realistic conflict theory?", "back": "The view, associated with Muzafer Sherif, that hostility between groups comes from competition over scarce resources." },
+    { "id": "c8", "front": "What is a superordinate goal?", "back": "A shared aim that groups must cooperate to reach." },
+    { "id": "c9", "front": "Why is Robbers Cave now considered disputed?", "back": "Archival work by Gina Perry (2018) suggests staff heavily shaped the camp and engineered events." }
+  ],
+  "reflection": "List three groups you belong to. For each, when did you last feel a pull to see it as better than a rival group? Was there any real competition for resources, or was the label enough?",
+  "deeper": [
+    { "kind": "Paper", "title": "Tajfel, Billig, Bundy and Flament (1971), Social categorization and intergroup behaviour", "url": "https://doi.org/10.1002/ejsp.2420010202", "why": "The original minimal group studies." },
+    { "kind": "Book", "title": "Perry (2018), The Lost Boys: Inside Muzafer Sherif's Robbers Cave Experiment", "url": "https://openlibrary.org/search?q=perry+lost+boys", "why": "The archival re-evaluation of Robbers Cave." },
+    { "kind": "Lecture", "title": "Open Yale PSYC 110, Lecture 17: Self and Other, Part II", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-17", "why": "Covers us-versus-them thinking, Robbers Cave, minimal groups and ingroup favouritism. Recorded in 2007, before Perry's critique." }
+  ]
+}

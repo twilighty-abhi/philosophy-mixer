@@ -29,7 +29,7 @@ const CASES: Case[] = [
     source: "Gettier (1963), first case",
     story: [
       "Smith and Jones have applied for the same job.",
-      "Smith has strong evidence that Jones will get it, and he has just counted ten coins in Jones's pocket.",
+      "Smith has strong evidence that Jones will get it, and strong evidence that Jones has ten coins in his pocket.",
       "Smith concludes: the man who will get the job has ten coins in his pocket.",
       "In fact Smith gets the job. And, without knowing it, Smith also has ten coins in his own pocket.",
     ],
@@ -73,9 +73,9 @@ const CASES: Case[] = [
     label: "Fake barn country",
     source: "Carl Ginet's example, published by Goldman (1976)",
     story: [
-      "Henry is driving through the countryside. Unknown to him, the area is full of fake barn facades that look exactly like barns from the road.",
-      "He looks at one of the few real barns and thinks: that's a barn.",
-      "His eyesight is good and he is looking at a real barn.",
+      "You are driving through the countryside. Unknown to you, the area is full of fake barn facades that you cannot tell apart from real barns.",
+      "You look at one of the few real barns and think: that's a barn.",
+      "Your eyesight is good and you are looking at a real barn.",
     ],
     belief: "That's a barn.",
     T: true,
@@ -83,12 +83,12 @@ const CASES: Case[] = [
     J: true,
     lucky: true,
     usual: "does not know",
-    note: "Many people say Henry does not know, though not everyone agrees. This case is hard for repairs that look only at Henry's own reasoning, because nothing in his reasoning is false.",
+    note: "Many people say you do not know, though not everyone agrees. This case is hard for repairs that look only at your reasoning, because nothing in it is false.",
     theories: [
       { name: "Justified true belief", says: "knows", why: "True, believed, and justified by good eyesight." },
-      { name: "No false lemmas", says: "knows", why: "Henry does not reason through any false belief. He just looks. So this repair still counts it as knowledge, which is why the case was such a blow to it." },
-      { name: "Simple causal theory", says: "knows", why: "The real barn does cause his belief. That is why the case is used against the simple version of the causal theory." },
-      { name: "Safety", says: "does not know", why: "He could easily have been looking at a fake, and he would have believed the same thing." },
+      { name: "No false lemmas", says: "knows", why: "You do not reason through any false belief. You just look. So this repair still counts it as knowledge, which is why the case was such a blow to it." },
+      { name: "Simple causal theory", says: "knows", why: "The real barn does cause your belief. That is why the case is used against the simple version of the causal theory." },
+      { name: "Safety", says: "does not know", why: "You could easily have been looking at a fake, and you would have believed the same thing." },
     ],
   },
   {

@@ -35,7 +35,7 @@ const T = [
     label: "Delayed onset",
     pct: 8.9,
     colour: C.b,
-    desc: "Moderate symptoms at first that worsen later, rather than straight after the event.",
+    desc: "Symptoms that rise some time after the event, rather than straight away.",
     f: (t: number) => (t <= 0 ? 0.14 : 0.14 + 0.18 * (1 - Math.exp(-t / 0.05)) + 0.4 / (1 + Math.exp(-(t - 0.55) / 0.08))),
   },
 ];

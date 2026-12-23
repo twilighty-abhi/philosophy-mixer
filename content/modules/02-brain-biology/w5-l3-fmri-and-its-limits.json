@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What does the fMRI BOLD signal measure?",
+      "options": [
+        "The firing of neurons, directly",
+        "Changes in blood oxygenation that follow neural activity",
+        "The amount of each neurotransmitter",
+        "Electrical fields at the scalp"
+      ],
+      "answer": 1,
+      "explain": "BOLD is indirect: active neurons use oxygen, extra oxygen-rich blood arrives, and the scanner detects the magnetic difference. It peaks about 4 to 6 seconds after the activity."
+    },
+    {
+      "id": "q2",
+      "q": "Why did the dead salmon show 'brain activity'?",
+      "options": [
+        "Fish neurons stay active after death",
+        "The photographs produced a real response",
+        "Thousands of voxels were tested without correcting for the number of tests, so some passed by chance",
+        "The scanner was faulty"
+      ],
+      "answer": 2,
+      "explain": "With a 5% false-alarm chance per test, thousands of tests guarantee false alarms. With proper correction, the salmon showed nothing."
+    },
+    {
+      "id": "q3",
+      "q": "A study picks the voxels that correlate best with anxiety scores, then reports a correlation of 0.85 between those voxels and the same anxiety scores. What is the problem?",
+      "options": [
+        "Circular analysis: selecting and measuring on the same data inflates the correlation",
+        "The correlation is too low to matter",
+        "Anxiety cannot be measured",
+        "Correlations can never be above 0.5"
+      ],
+      "answer": 0,
+      "explain": "This is double dipping, or non-independence. Vul and colleagues (2009) found that more than half of 55 surveyed authors had used such an analysis."
+    },
+    {
+      "id": "q4",
+      "q": "What did Marek and colleagues (2022) conclude about linking brain measures to behaviour across people?",
+      "options": [
+        "The associations are large and 20 people are enough",
+        "fMRI cannot measure the brain at all",
+        "The associations are small, and reliable results need samples in the thousands",
+        "Only the amygdala is linked to behaviour"
+      ],
+      "answer": 2,
+      "explain": "Across about 50,000 people, associations were smaller than previously thought and unreliable at the typical sample size of about 25. A later reply argued other methods may need fewer people."
+    },
+    {
+      "id": "q5",
+      "q": "\"The amygdala lit up, proving he was afraid.\" What is the main flaw?",
+      "options": [
+        "The amygdala is not in the brain",
+        "Reverse inference: the amygdala is active in many states, so its activity alone does not show fear",
+        "Amygdala activity can only be measured with EEG",
+        "Fear has no brain basis"
+      ],
+      "answer": 1,
+      "explain": "Poldrack (2006) showed reverse inference is only as strong as the region's selectivity for the process. A region involved in many states is weak evidence for any one."
+    }
+  ],
+  "written": {
+    "prompt": "A news story says: \"Brain scan of 15 people shows the amygdala lights up when people see their boss, proving workers fear their managers.\" Using the checklist from this lesson, give at least two reasons this claim is weak, in four or five sentences.",
+    "guidance": "A good answer picks several checklist points: 15 people is a small sample, so power is low and any effect is likely overestimated; it is unclear whether the analysis was planned and corrected for multiple comparisons; 'lights up' is a statistical contrast of a slow blood signal, not a picture of fear; concluding fear from amygdala activity is reverse inference, since the region is active in many states; there is no mention of replication; and the claim 'proving' something about workers in general goes beyond what a correlational scan can show."
+  },
+  "cards": [
+    { "id": "c1", "front": "What does BOLD stand for, and what is it?", "back": "Blood-oxygen-level-dependent: the fMRI signal, an indirect marker of neural activity via blood oxygen." },
+    { "id": "c2", "front": "How long after neural activity does the BOLD response peak?", "back": "About 4 to 6 seconds." },
+    { "id": "c3", "front": "What did Logothetis and colleagues (2001) find BOLD matches best?", "back": "Local field potentials (input and local processing), better than the spiking output of cells." },
+    { "id": "c4", "front": "What is a voxel?", "back": "A three-dimensional pixel of a scan, typically a few millimetres across, containing very many neurons." },
+    { "id": "c5", "front": "What is the multiple comparisons problem?", "back": "Testing many voxels at p < 0.05 each produces many false alarms unless the statistics are corrected." },
+    { "id": "c6", "front": "What did Eklund and colleagues (2016) show?", "back": "Common cluster-based fMRI methods meant to allow 5% false alarms gave false-positive rates up to about 70%." },
+    { "id": "c7", "front": "What is double dipping?", "back": "Using the same data to select regions and then to measure their effect, which inflates results." },
+    { "id": "c8", "front": "What median power did Button and colleagues (2013) estimate?", "back": "About 21% across neuroscience meta-analyses from 2011; about 8% for the brain-imaging subset." },
+    { "id": "c9", "front": "What is reverse inference?", "back": "Inferring a mental state from activity in a region; only as strong as the region's selectivity." },
+    { "id": "c10", "front": "Name three checklist questions for a brain-scan headline.", "back": "Any three of: how many people; compared with what; planned in advance; corrected for many tests; reverse inference; replicated; intervention evidence for causal claims." }
+  ],
+  "reflection": "Recall a brain-scan headline or image you have seen and believed. Run it through the checklist. Which question would you most want answered, and does knowing about these traps change how you feel about it?",
+  "deeper": [
+    { "kind": "Paper", "title": "Eklund, Nichols and Knutsson (2016), Cluster failure: why fMRI inferences for spatial extent have inflated false-positive rates", "url": "https://doi.org/10.1073/pnas.1602413113", "why": "The study that tested fMRI's statistical methods on pure noise. Open access." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, section 3.4: The brain and spinal cord", "url": "https://openstax.org/books/psychology-2e/pages/3-4-the-brain-and-spinal-cord", "why": "A free textbook section with a short description of fMRI. It says nothing about the statistical limits covered here." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.13 The Human Brain (Kanwisher), Lecture 6: Experimental Design", "url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/resources/lecture-6-experimental-design/", "why": "A free university lecture on designing brain-imaging experiments. Lecture 5, Cognitive Neuroscience Methods II, is also relevant." }
+  ]
+}

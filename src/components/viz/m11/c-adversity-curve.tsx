@@ -37,7 +37,7 @@ export function AdversityCurve() {
   const x = (v: number) => PAD.l + v * (W - PAD.l - PAD.r);
   const y = (v: number) => PAD.t + (1 - v) * (H - PAD.t - PAD.b);
   const xs = Array.from({ length: 51 }, (_, i) => i / 50);
-  const level = (v: number) => (v < 0.15 ? "none" : v < 0.6 ? "some" : "a lot of");
+  const level = (v: number) => (v < 0.15 ? "none" : v < 0.6 ? "some" : "a lot");
 
   return (
     <Frame
@@ -55,7 +55,7 @@ export function AdversityCurve() {
         viewBox={`0 0 ${W} ${H}`}
         className="mt-3 w-full"
         role="img"
-        aria-label={`${m.label}. With ${level(adv)} lifetime adversity, later distress on this schematic is ${m.f(adv) < 0.4 ? "low" : m.f(adv) < 0.6 ? "middling" : "high"}.`}
+        aria-label={`${m.label}. Lifetime adversity: ${level(adv)}. Later distress on this schematic is ${m.f(adv) < 0.4 ? "low" : m.f(adv) < 0.6 ? "middling" : "high"}.`}
       >
         <line x1={PAD.l} x2={W - PAD.r} y1={H - PAD.b} y2={H - PAD.b} stroke={C.soft} />
         <line x1={PAD.l} x2={PAD.l} y1={PAD.t} y2={H - PAD.b} stroke={C.soft} />

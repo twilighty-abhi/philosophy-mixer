@@ -35,7 +35,7 @@ const DESC: Record<Stage, string> = {
   W: "Awake. Brain waves are fast and small; muscles have tone; the eyes move.",
   N1: "Light, drifting sleep at the edge of waking. Brain waves slow down.",
   N2: "Sleep spindles (short bursts of faster waves) and K-complexes (single large waves) appear.",
-  N3: "Deep or slow-wave sleep: large, slow brain waves. Hardest stage to wake from.",
+  N3: "Deep or slow-wave sleep: large, slow brain waves. Deep sleep is concentrated in the early cycles.",
   REM: "Brain waves look almost awake, the eyes dart about, and most skeletal muscles lose their tone. Woken now, people often report dreams.",
 };
 

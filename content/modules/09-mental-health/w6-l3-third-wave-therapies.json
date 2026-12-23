@@ -1,0 +1,83 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What does ACT mainly aim to increase?",
+      "options": [
+        "The number of positive thoughts a person has",
+        "Psychological flexibility",
+        "Accuracy of diagnosis",
+        "Willingness to take medication"
+      ],
+      "answer": 1,
+      "explain": "ACT aims at psychological flexibility: changing how much unpleasant thoughts run behaviour, not removing them."
+    },
+    {
+      "id": "q2",
+      "q": "MBCT was designed mainly to:",
+      "options": [
+        "Treat psychosis",
+        "Improve memory",
+        "Prevent depression from coming back after recovery",
+        "Replace all other forms of CBT"
+      ],
+      "answer": 2,
+      "explain": "MBCT targets relapse in people who have been depressed, by helping them see thoughts as passing events so a small dip in mood does not set off rumination."
+    },
+    {
+      "id": "q3",
+      "q": "In Kuyken and colleagues' 2016 analysis, the hazard ratio for relapse with MBCT versus no MBCT was 0.69. What does that mean?",
+      "options": [
+        "69 percent of MBCT patients relapsed",
+        "Relapse happened at about 69 percent of the rate in the comparison group",
+        "MBCT cut relapse by 69 percentage points",
+        "MBCT was 69 percent as good as antidepressants"
+      ],
+      "answer": 1,
+      "explain": "A hazard ratio compares the rate of an event over time. 0.69 means a roughly 31 percent lower rate of relapse, not 69 percent of people relapsing."
+    },
+    {
+      "id": "q4",
+      "q": "In A-Tjak and colleagues' meta-analysis, which comparison gave ACT its largest effect?",
+      "options": [
+        "Against established CBT",
+        "Against psychological placebo",
+        "Against treatment as usual",
+        "Against a waiting list"
+      ],
+      "answer": 3,
+      "explain": "g = 0.82 against waiting list, 0.64 against usual care, 0.51 against psychological placebo, and no significant difference from CBT. Weaker comparisons give bigger numbers."
+    },
+    {
+      "id": "q5",
+      "q": "What did the \"Mind the hype\" authors mainly criticise?",
+      "options": [
+        "Overclaiming and weak research methods in mindfulness studies",
+        "Mindfulness itself, which they found ineffective",
+        "The Buddhist origins of meditation",
+        "Therapists who teach mindfulness"
+      ],
+      "answer": 0,
+      "explain": "Van Dam and 14 co-authors pointed to unclear definitions, weak methods and little attention to adverse effects, and argued claims should be proportional to evidence."
+    }
+  ],
+  "written": {
+    "prompt": "In four or five sentences, contrast how classic CBT and ACT would each approach the thought \"I am going to fail\", and say what the trial evidence suggests about which works better.",
+    "guidance": "A good answer explains that CBT tests the content of the thought (evidence for and against) to reach a more balanced belief; that ACT uses defusion to see it as a thought and focuses on values and committed action, without trying to reduce the thought; and that the A-Tjak meta-analysis found no significant difference between ACT and CBT, with ACT better than waiting list and usual care; it may note allegiance effects and small trials."
+  },
+  "cards": [
+    { "id": "c1", "front": "What are ACT's six processes, as usually described?", "back": "Acceptance, cognitive defusion, present-moment contact, self-as-context, values, committed action." },
+    { "id": "c2", "front": "What is cognitive defusion?", "back": "Stepping back to see thoughts as thoughts, not facts." },
+    { "id": "c3", "front": "What does MBCT target?", "back": "The cycle in which a small dip in mood triggers rumination that restarts depression, in people who have been depressed before." },
+    { "id": "c4", "front": "What does \"dialectical\" mean in DBT?", "back": "Balancing acceptance and change." },
+    { "id": "c5", "front": "Who developed MBSR?", "back": "Jon Kabat-Zinn." },
+    { "id": "c6", "front": "Teasdale 2000: for whom did MBCT reduce relapse?", "back": "People with three or more past episodes of depression (77 percent of 145), not those with two." },
+    { "id": "c7", "front": "ACT versus CBT in A-Tjak 2015?", "back": "No significant difference (p = .14), across 39 trials and 1,821 patients." },
+    { "id": "c8", "front": "Main claim of \"Mind the hype\" (Van Dam 2018)?", "back": "Mindfulness claims have outrun the evidence: unclear definitions, weak methods, little attention to harms." },
+    { "id": "c9", "front": "What is allegiance bias?", "back": "Researchers' loyalty to the therapy they study tilting results in its favour." }
+  ],
+  "reflection": "When an unwelcome thought about yourself turns up, is your habit closer to arguing with it, or to letting it sit there while you carry on? Having read this lesson, what do you think each habit costs and gains you?",
+  "deeper": [
+    { "kind": "Paper", "title": "Van Dam and colleagues (2018), Mind the hype", "url": "https://doi.org/10.1177/1745691617709589", "why": "The critical review of mindfulness research. Open access." }
+  ]
+}

@@ -168,7 +168,7 @@ export function DualismArrows() {
           <strong>{v.label}</strong> <span className="text-muted">({v.who})</span>. {v.says}
         </p>
         <p>
-          <span className="font-medium">Elisabeth's question: </span>
+          <span className="font-medium">Elisabeth&apos;s question: </span>
           {v.elisabeth}
         </p>
         <p>

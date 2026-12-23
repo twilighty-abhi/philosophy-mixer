@@ -4043,7 +4043,6 @@
       "findingId": "bystander-effect"
     },
     "watchFor": "In an unclear situation with many people around, remember that everyone else may be waiting too.",
-    "counter": "Naming a specific person and asking them to help is one way to break the wait, though the library does not test this.",
     "origin": "Darley and Latane, 1968.",
     "related": [
       "diffusion-of-responsibility",

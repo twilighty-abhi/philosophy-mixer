@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "According to the classic analysis, knowledge is:",
+      "options": [
+        "True belief",
+        "Justified true belief",
+        "Certain belief",
+        "Belief held by experts"
+      ],
+      "answer": 1,
+      "explain": "Truth, belief and justification. True belief alone is too weak, because a lucky guess can be true. Certainty is stronger than most epistemologists require."
+    },
+    {
+      "id": "q2",
+      "q": "What do Gettier cases show?",
+      "options": [
+        "That knowledge is impossible",
+        "That beliefs can never be justified",
+        "That a justified true belief can be true by luck, so justified true belief is not sufficient for knowledge",
+        "That all intuitions about knowledge are unreliable"
+      ],
+      "answer": 2,
+      "explain": "Gettier targeted one definition. His cases meet all three conditions yet seem not to be knowledge, so the conditions are not enough on their own."
+    },
+    {
+      "id": "q3",
+      "q": "Fake barn country is a problem for which proposal?",
+      "options": [
+        "The truth condition",
+        "The view that knowledge is true belief produced by a reliable process",
+        "The view that knowing requires believing",
+        "The view that knowledge is impossible"
+      ],
+      "answer": 1,
+      "explain": "Your eyesight is reliable and produces a true belief, yet many say you do not know. It also defeats the no-false-lemmas repair and the simple causal theory, since nothing false is used and the real barn does cause the belief."
+    },
+    {
+      "id": "q4",
+      "q": "Weinberg, Nichols and Stich (2001) reported cultural differences in Gettier judgements. What happened next?",
+      "options": [
+        "Several replication attempts failed to find the difference, and a four-country study found the Gettier intuition in all of them",
+        "The finding was reproduced in dozens of countries",
+        "It has never been tested again",
+        "It was shown to be a logical error rather than an empirical question"
+      ],
+      "answer": 0,
+      "explain": "Nagel and colleagues (2013), Kim and Yuan (2015) and Seyedsayamdost (2015) did not find the difference for the Car Case, and Machery and colleagues found the intuition in Brazil, India, Japan and the USA."
+    },
+    {
+      "id": "q5",
+      "q": "What does Williamson's knowledge-first approach propose?",
+      "options": [
+        "Adding a fourth condition about safety",
+        "Defining knowledge as belief produced by a reliable process",
+        "Treating knowledge as basic, and explaining belief and justification in terms of it",
+        "Giving up the idea that anyone knows anything"
+      ],
+      "answer": 2,
+      "explain": "Rather than build knowledge from belief plus extras, Williamson takes knowledge as the starting point. It is not scepticism: people still know things."
+    }
+  ],
+  "written": {
+    "prompt": "Make up your own Gettier-style case from everyday life. Say which of the three conditions of the justified-true-belief analysis are met and why, explain where luck comes in, and say whether the no-false-lemmas repair or the safety condition handles your case.",
+    "guidance": "A good answer gives a case where the belief is true, believed and justified on good but fallible grounds, but where something unseen goes wrong and luck makes it come out true; checks each of the three conditions explicitly; points to the lucky element; and then tests one repair, for example noting whether the reasoning passes through a false belief (no false lemmas) or whether the person could easily have been wrong (safety). Cases where the belief is unjustified or false are not Gettier cases."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the justified-true-belief (JTB) analysis of knowledge?", "back": "You know P if P is true, you believe P, and you are justified in believing P." },
+    { "id": "c2", "front": "Who published the 1963 counterexamples to JTB, and how long was the paper?", "back": "Edmund Gettier; about three pages." },
+    { "id": "c3", "front": "What is a Gettier case?", "back": "A justified true belief that is true only by luck, so intuitively not knowledge." },
+    { "id": "c4", "front": "What is the no-false-lemmas condition?", "back": "A proposed fourth condition: your reasoning must not pass through any false belief." },
+    { "id": "c5", "front": "What happens in the fake barn case, and whose example is it?", "back": "A reliable perceiver happens to look at the one real barn among fakes. Carl Ginet's example, published by Goldman (1976)." },
+    { "id": "c6", "front": "What is the safety condition?", "back": "Your belief is safe if you could not easily have been wrong." },
+    { "id": "c7", "front": "What did Zagzebski (1994) argue?", "back": "Any analysis of the form JTB plus X, where the conditions do not guarantee truth, can be hit by a Gettier case." },
+    { "id": "c8", "front": "What is the knowledge-first approach?", "back": "Williamson's view (2000): treat knowledge as basic, not as belief plus extra conditions." },
+    { "id": "c9", "front": "Did the reported cultural differences in Gettier intuitions replicate?", "back": "Largely no. Several attempts failed, and a four-country study found the intuition everywhere." },
+    { "id": "c10", "front": "Whose case is the stopped clock?", "back": "Russell's, from 1948, older than Gettier's paper." }
+  ],
+  "reflection": "Think of a time you were right for the wrong reasons: a prediction, a decision or a guess about someone that turned out true. Would you have been right if things had been slightly different? What does that tell you about whether you should trust the same method next time?",
+  "deeper": [
+    { "kind": "Paper", "title": "Gettier (1963), Is justified true belief knowledge?", "url": "https://doi.org/10.1093/analys/23.6.121", "why": "About three pages. One of the few classic papers a beginner can read in one sitting." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, The analysis of knowledge", "url": "https://plato.stanford.edu/entries/knowledge-analysis/", "why": "A free, thorough survey of the repairs and their problems." },
+    { "kind": "Video", "title": "Crash Course Philosophy #7, The Meaning of Knowledge", "url": "https://thecrashcourse.com/courses/the-meaning-of-knowledge-crash-course-philosophy-7/", "why": "A short introduction to justified true belief and Gettier. Title and page load confirmed; content not checked." }
+  ]
+}

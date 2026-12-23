@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "In Gardner and Steinberg's 2005 experiment, how did having two peers present affect risk-taking?",
+      "options": [
+        "It raised risk-taking only in adults",
+        "It raised risk-taking in every group, most strongly in adolescents and youths",
+        "It had no effect once age was taken into account",
+        "It made teenagers more cautious because they felt watched"
+      ],
+      "answer": 1,
+      "explain": "All groups took more risks with peers present, but the peer effect was stronger in the 13 to 16 and 18 to 22 groups than in adults."
+    },
+    {
+      "id": "q2",
+      "q": "According to the dual-systems model, why does risk-taking rise in adolescence?",
+      "options": [
+        "Cognitive control gets worse at puberty",
+        "Teenagers cannot understand probabilities",
+        "The reward system is remodelled around puberty while cognitive control matures gradually",
+        "Hormone levels drop sharply"
+      ],
+      "answer": 2,
+      "explain": "Control does not get worse; it improves slowly. The model puts risk in the gap between a reward system that surges around puberty and a control system that catches up over years."
+    },
+    {
+      "id": "q3",
+      "q": "Orben and Przybylski (2019) ran many reasonable analyses on data from 355,358 adolescents. What did they find about digital technology use and wellbeing?",
+      "options": [
+        "A negative link accounting for at most 0.4% of the variation in wellbeing",
+        "A large negative link, explaining about a third of the variation",
+        "A clear positive link",
+        "No usable data"
+      ],
+      "answer": 0,
+      "explain": "The association was negative but tiny. Running many analyses at once showed that no reasonable choice made it large."
+    },
+    {
+      "id": "q4",
+      "q": "Which is the most accurate summary of the evidence on adolescent storm and stress?",
+      "options": [
+        "It is universal: every teenager rebels",
+        "It never happens outside Western countries",
+        "It is a tendency: more likely in adolescence, but not universal and varying across cultures",
+        "It was disproved in 1904"
+      ],
+      "answer": 2,
+      "explain": "Arnett's 1999 review supported a modified storm-and-stress view that allows for individual and cultural differences."
+    },
+    {
+      "id": "q5",
+      "q": "Why do Pfeifer and Allen (2012) dispute the dual-systems model?",
+      "options": [
+        "They found that teenagers take fewer risks than adults",
+        "They argue recent brain evidence is inconsistent with it and that interacting networks give a better account",
+        "They showed that peers have no effect on behaviour",
+        "They argue that the reward system matures before birth"
+      ],
+      "answer": 1,
+      "explain": "Their objection is to the two-system picture of the brain, not to the fact that teenagers take more risks. They call for network-based approaches."
+    }
+  ],
+  "written": {
+    "prompt": "A newspaper headline says: \"Science proves the teenage brain isn't finished until 25, so teens can't be trusted to make decisions.\" In four or five sentences, explain what is wrong with this headline, using evidence from the lesson.",
+    "guidance": "A good answer says that no checked source names 25 as an end point, and that 10 to 24 is a proposed definition of adolescence, not a measured finishing line; that development continuing is change, not a deficit; that the experimental evidence shows more risk-taking in particular situations such as with peers watching, not a general inability to reason; and that the dual-systems model often used to back such claims is disputed."
+  },
+  "cards": [
+    { "id": "c1", "front": "What age range did a Lancet review propose for adolescence, and why?", "back": "Roughly 10 to 24, because puberty starts earlier and growth and adult roles (education, marriage, parenthood) continue or arrive later." },
+    { "id": "c2", "front": "What are brain charts?", "back": "Lifespan reference curves for brain measures, like growth charts for height. Bethlehem and colleagues (2022) built them from 123,984 scans of 101,457 people." },
+    { "id": "c3", "front": "What is the dual-systems model of adolescent risk-taking?", "back": "A reward system remodelled around puberty raises reward-seeking, while a cognitive-control system matures slowly; risk peaks in the gap." },
+    { "id": "c4", "front": "Why is the dual-systems model disputed?", "back": "Pfeifer and Allen (2012) argue recent evidence is inconsistent with it and that interacting brain networks should be studied instead." },
+    { "id": "c5", "front": "What did Gardner and Steinberg (2005) find?", "back": "With two peers present, people took more risks; the effect was strongest in adolescents and youths. 306 people, three age groups." },
+    { "id": "c6", "front": "Hot versus cold cognition?", "back": "Reasoning under emotion or social pressure (hot) versus in calm conditions (cold)." },
+    { "id": "c7", "front": "Who described adolescence as storm and stress, and when?", "back": "G. Stanley Hall, in 1904. Arnett (1999) found a modified version holds: a tendency, not a rule." },
+    { "id": "c8", "front": "How big was the link between technology use and teen wellbeing in Orben and Przybylski (2019)?", "back": "Negative but tiny: at most 0.4% of the variation in wellbeing." },
+    { "id": "c9", "front": "What are windows of developmental sensitivity to social media?", "back": "Ages when the link with life satisfaction seemed stronger: about 11 to 13 for girls, 14 to 15 for boys, and around 19 for both (small, observational effects)." }
+  ],
+  "reflection": "Think of a risky thing you did as a teenager. Were you alone or with friends? Which parts of this lesson help explain it, and which parts do not?",
+  "deeper": [
+    { "kind": "Paper", "title": "Gardner and Steinberg (2005), Peer influence on risk taking", "url": "https://doi.org/10.1037/0012-1649.41.4.625", "why": "The original peer experiment, short and clearly designed." },
+    { "kind": "Book", "title": "Steinberg (2014), Age of Opportunity", "why": "A readable book-length account by the author of the dual-systems model. Library access; keep the critiques from this lesson in mind." },
+    { "kind": "Video", "title": "Crash Course Psychology #20, Adolescence", "url": "https://thecrashcourse.com/courses/adolescence-crash-course-psychology-20/", "why": "A short general introduction. It may not cover the critiques of the dual-systems model." }
+  ]
+}

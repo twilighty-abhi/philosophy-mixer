@@ -1,0 +1,79 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "During which prenatal stage does the basic body plan, including the neural tube, form?",
+      "options": ["The germinal stage", "The embryonic stage", "The fetal stage", "The neonatal stage"],
+      "answer": 1,
+      "explain": "The embryonic stage, about weeks 3 to 8. The germinal stage is fertilisation to implantation, the fetal stage is growth and refinement, and the neonatal period comes after birth."
+    },
+    {
+      "id": "q2",
+      "q": "In a habituation study, a baby's looking falls over repeated showings of one picture, then rises sharply for a new picture. What does the rise show?",
+      "options": [
+        "The baby was getting tired and woke up",
+        "The baby prefers new things to old ones in general",
+        "The baby can tell the new picture apart from the old one",
+        "The baby is imitating the researcher's interest"
+      ],
+      "answer": 2,
+      "explain": "Recovery of looking for the new picture, after boredom with the old one, is the evidence of discrimination. Tiredness would not bounce back selectively for the new picture."
+    },
+    {
+      "id": "q3",
+      "q": "Which newborn finding failed in a longitudinal study of 106 babies tested at 1, 3, 6 and 9 weeks?",
+      "options": [
+        "Preference for the mother's voice",
+        "Imitation of facial gestures such as tongue protrusion",
+        "Preference for infant-directed speech",
+        "Habituation to repeated pictures"
+      ],
+      "answer": 1,
+      "explain": "Oostenbroek and colleagues (2016) found the babies imitated none of the gestures. They were as likely to make a gesture after a control model as after the matching one."
+    },
+    {
+      "id": "q4",
+      "q": "Why is the fetal origins hypothesis still debated?",
+      "options": [
+        "Links between womb conditions and adult disease could partly reflect genes, social class and later environment",
+        "No study has ever found a link between birth weight and adult disease",
+        "The Dutch famine affected only people already born",
+        "Teratogens have been shown to have no effect after the first week"
+      ],
+      "answer": 0,
+      "explain": "The associations appear in many groups, but confounding makes the causal 'programming' reading hard to prove. Natural experiments like the Dutch Hunger Winter help but cannot be rerun."
+    },
+    {
+      "id": "q5",
+      "q": "ManyBabies 1, run across 67 labs, found the preference for infant-directed speech was:",
+      "options": [
+        "Absent: the effect failed to replicate",
+        "Exactly as large as earlier studies had reported",
+        "Real but about half the size earlier studies suggested",
+        "Larger than earlier studies had reported"
+      ],
+      "answer": 2,
+      "explain": "The pooled effect was d = 0.35, reliably above zero but smaller than the earlier literature average of 0.67."
+    }
+  ],
+  "written": {
+    "prompt": "A news story says: \"A new study shows babies understand X, because they looked longer at it.\" In four or five sentences, explain what a longer look can and cannot tell us, and what you would want to know about the study before believing the headline.",
+    "guidance": "A good answer explains that looking time shows a baby noticed a difference or found something interesting, but a longer look can mean surprise, interest, novelty or just alertness, not necessarily understanding. It mentions the logic of habituation (boredom, then recovery). It asks how many babies were tested, whether other labs have repeated it, and whether a simpler explanation fits. It may cite the neonatal imitation story or ManyBabies 1 as examples where small studies overstated or misread an effect."
+  },
+  "cards": [
+    { "id": "c1", "front": "What are the three prenatal stages?", "back": "Germinal (about weeks 1-2), embryonic (about weeks 3-8, body plan forms), fetal (week 9 to birth, growth and refinement)." },
+    { "id": "c2", "front": "What is a teratogen?", "back": "An environmental agent, such as heavy alcohol exposure, that can cause birth defects. Its effect depends on timing." },
+    { "id": "c3", "front": "What is habituation, and why is it useful for studying babies?", "back": "Attention drops to something repeated. If attention recovers for a new item, the baby can tell it apart from the old one." },
+    { "id": "c4", "front": "What did DeCasper and Fifer (1980) find?", "back": "Newborns learned to change their sucking to hear their mother's voice rather than another woman's, suggesting learning before birth." },
+    { "id": "c5", "front": "What is perceptual narrowing?", "back": "Losing sensitivity to distinctions the environment does not use, such as speech sounds absent from the home language, by about 10-12 months." },
+    { "id": "c6", "front": "Neonatal imitation: what did the largest test find?", "back": "Oostenbroek and colleagues (2016), 106 babies over 9 weeks: no imitation of any gesture." },
+    { "id": "c7", "front": "What is the fetal origins hypothesis?", "back": "Barker's idea that conditions in the womb, such as undernutrition, set up later adult disease risk." },
+    { "id": "c8", "front": "How big was the infant-directed speech preference in ManyBabies 1?", "back": "d = 0.35 across 67 labs, about half the 0.67 average of earlier studies." }
+  ],
+  "reflection": "Think of a claim you have heard about babies or pregnancy (music, early learning apps, \"the first three years\"). Based on this lesson, how strong do you now think the evidence behind it is, and what would you want to check?",
+  "deeper": [
+    { "kind": "Paper", "title": "DeCasper and Fifer (1980), Of human bonding: newborns prefer their mothers' voices", "url": "https://doi.org/10.1126/science.7375928", "why": "The classic newborn voice study." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, introductory chapter on prenatal development", "url": "https://openstax.org/details/books/psychology-2e", "why": "A free, clear introductory overview of prenatal development." },
+    { "kind": "Lecture", "title": "Open Yale PSYC 110 (Paul Bloom), Lecture 5: What Is It Like to Be a Baby", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-5", "why": "Covers infant thought rather than the prenatal stage. No free lecture on prenatal development itself was found." }
+  ]
+}

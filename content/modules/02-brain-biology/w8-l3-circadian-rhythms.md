@@ -41,7 +41,7 @@ Cues from the world that reset the clock are called **zeitgebers**, German for "
 
 Light reaches the clock through special output cells in the retina that contain a pigment called **melanopsin**. You met them briefly in the vision lesson: they do not help you see images, but report overall brightness to the SCN. Meals, exercise and social routines also act as weaker zeitgebers.
 
-The SCN, in turn, controls **melatonin**, a hormone released by the pineal gland at night. Bright light at night suppresses melatonin. Because its rise each evening is so regular, the timing of melatonin is used as a marker of where someone's clock is set.
+The SCN, in turn, controls **melatonin**, a hormone released by the pineal gland at night. Bright light at night suppresses melatonin. The timing of melatonin's evening rise is used as a marker of where someone's clock is set.
 
 ```myth
 Myth: Melatonin is a sleeping pill.
@@ -51,7 +51,7 @@ Fact: Melatonin is a signal that tells the body it is night. Taken as a suppleme
 How strongly does modern artificial light push the clock? A small study tested it with a camping trip.
 
 ```study
-{"who": "Wright and colleagues", "year": "2013", "title": "Entrainment of the human circadian clock to the natural light-dark cycle. Current Biology", "method": "People's internal clocks were measured during their normal routine, then again after a week of camping in the mountains with only natural light: sunlight and campfire, no electric light or devices.", "sample": "8 participants.", "result": "After camping, every measured marker of internal time, including the evening rise in melatonin, was about 2 hours earlier. People who had been later types shifted the most. Their biological night came to line up closely with the natural night.", "status": "not-tested", "statusNote": "A small study of 8 people. It has not been tested at scale, according to the research brief.", "href": "https://doi.org/10.1016/j.cub.2013.06.039"}
+{"who": "Wright and colleagues", "year": "2013", "title": "Entrainment of the human circadian clock to the natural light-dark cycle. Current Biology", "method": "People's internal clocks were measured during their normal routine, then again after a week of camping with no artificial light, only the natural cycle of day and night.", "sample": "8 participants.", "result": "After camping, every measured marker of internal time, including the evening rise in melatonin, was about 2 hours earlier. People who had been later types shifted the most. Their biological night came to line up closely with the natural night.", "status": "not-tested", "statusNote": "A small study of 8 people. It has not been tested at scale, according to the research brief.", "href": "https://doi.org/10.1016/j.cub.2013.06.039"}
 ```
 
 Try the interaction of sleep pressure and the body clock below. Start with the defaults, then make yourself an owl with bright screens every evening, and look at how alert you would be an hour before bedtime. Then send yourself camping.
@@ -77,7 +77,7 @@ Fact: Chronotype is partly biological, shaped by genes and age. An owl forced up
 
 ## Social jetlag
 
-Most people's work and school schedules do not match their body clocks. They sleep to an alarm on workdays and to their natural rhythm on free days. Roenneberg and colleagues called the gap between the two **social jetlag**: every week, you fly a few time zones and back without leaving home.
+Many people's work and school schedules do not match their body clocks. They sleep to an alarm on workdays and to their natural rhythm on free days. Roenneberg and colleagues called the gap between the two **social jetlag**: every week, you fly a few time zones and back without leaving home.
 
 In a large survey study, they found that social jetlag was linked with higher body mass index, beyond what sleep length alone would explain. But it was a cross-sectional study, taking a snapshot at one time, so it shows an association. Whether social jetlag causes weight gain is uncertain.
 
@@ -90,10 +90,10 @@ In 1998 Wolfson and Carskadon surveyed 3,120 students at four high schools in Rh
 A stronger test came when a whole school district changed its timetable.
 
 ```study
-{"who": "Dunster and colleagues", "year": "2018", "title": "Sleepmore in Seattle: later school start times are associated with more sleep and better performance in high school students. Science Advances", "method": "Seattle moved its high school start time from 7:50 to 8:45 a.m. Researchers compared second-year students at two schools in spring 2016, before the change, with a different group of second-year students in spring 2017, after it. Sleep was measured with wrist activity monitors.", "sample": "Students at two Seattle public high schools, with different students in each year.", "result": "Median sleep rose by 34 minutes per night. Median grades rose by 4.5%, and attendance improved.", "status": "not-tested", "statusNote": "One district, before and after, with different students each year rather than a randomised trial. Whether it matches other start-time studies was not checked for this course.", "href": "https://doi.org/10.1126/sciadv.aau6200"}
+{"who": "Dunster and colleagues", "year": "2018", "title": "Sleepmore in Seattle. Science Advances", "method": "Seattle moved its high school start time from 7:50 to 8:45 a.m. Researchers compared second-year students at two schools in spring 2016, before the change, with a different group of second-year students in spring 2017, after it. Sleep was measured with wrist activity monitors.", "sample": "Students at two Seattle public high schools, with different students in each year.", "result": "Median sleep rose by 34 minutes per night. Median grades rose by 4.5%, and attendance improved.", "status": "not-tested", "statusNote": "One district, before and after, with different students each year rather than a randomised trial. Whether it matches other start-time studies was not checked for this course.", "href": "https://doi.org/10.1126/sciadv.aau6200"}
 ```
 
-Notice that moving the start by 55 minutes gave 34 more minutes of sleep, not 55. Teenagers did go to bed a little later, but most of the extra time became sleep.
+Notice the size of the change: moving the start by 55 minutes gave 34 more minutes of median sleep. Not every minute of the later start turned into sleep, but more than half of it did.
 
 ## Screens at night
 
@@ -122,7 +122,7 @@ Fact: The research brief describes the evidence for them as weak. When you get l
 
 Your SCN runs a clock of about 24.2 hours, reset each day mainly by light reaching special retinal cells. It drives the evening rise in melatonin and, together with sleep pressure, decides when you feel alert or sleepy. Genes and age set your chronotype. When work or school timetables fight that clock, you get social jetlag, and in teenagers, measurable lost sleep.
 
-The most practical point is about light. Bright light in the evening pushes the clock later; natural light and daytime brightness pull it earlier.
+The most practical point is about light. Bright light in the evening pushes the clock later; living by natural light, as in the camping study, pulled it earlier.
 
 ```note What researchers still argue about
 **How much do screens matter in real life?** Laboratory effects are clear but come from small studies with long evening reading. The size of everyday effects is debated.

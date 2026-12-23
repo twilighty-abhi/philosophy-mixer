@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What does Camus mean by the absurd?",
+      "options": [
+        "Anything silly or ridiculous",
+        "The clash between our hunger for meaning and a world that does not supply it",
+        "A world with no physical laws",
+        "Revolt against injustice"
+      ],
+      "answer": 1,
+      "explain": "The absurd is not in us alone or in the world alone; it is the clash between the two. That is why removing either side, as suicide or a comforting leap does, makes it disappear."
+    },
+    {
+      "id": "q2",
+      "q": "What is the leap often called \"philosophical suicide\"?",
+      "options": [
+        "Ending one's own life for philosophical reasons",
+        "Giving up the study of philosophy",
+        "Escaping the absurd by adopting a comforting meaning, such as a faith or system, without honest grounds",
+        "Living in revolt"
+      ],
+      "answer": 2,
+      "explain": "It removes the world's side of the clash by deciding the world does supply meaning after all. Camus criticises Kierkegaard and others for this kind of leap."
+    },
+    {
+      "id": "q3",
+      "q": "Why does Camus ask us to imagine Sisyphus happy?",
+      "options": [
+        "Because the gods will eventually reward him",
+        "Because he does not realise his task is pointless",
+        "Because the boulder will one day stay at the top",
+        "Because he owns his struggle with full awareness, without false hope"
+      ],
+      "answer": 3,
+      "explain": "There is no hidden reward and no illusion. Sisyphus sees his situation clearly and takes up his task anyway. That lucid ownership is Camus's picture of revolt."
+    },
+    {
+      "id": "q4",
+      "q": "Which are Yalom's four ultimate concerns?",
+      "options": [
+        "Death, freedom, isolation and meaninglessness",
+        "Love, hate, fear and joy",
+        "Work, family, health and wealth",
+        "Reason, faith, hope and charity"
+      ],
+      "answer": 0,
+      "explain": "Yalom, in Existential Psychotherapy (1980), named death, freedom (with responsibility), isolation and meaninglessness as facts of life everyone has to face."
+    },
+    {
+      "id": "q5",
+      "q": "What is the fairest summary of the evidence for existential therapies, according to Vos and colleagues (2015)?",
+      "options": [
+        "Conclusive: they work for everyone",
+        "Promising but thin: good effects for structured meaning-centred programmes, based on few, low-quality trials",
+        "There are no trials at all",
+        "Trials show they are harmful"
+      ],
+      "answer": 1,
+      "explain": "Meaning-centred therapies showed large effects on meaning in life and moderate effects on psychopathology, but in only 6 trials, and the authors rated the studies as few and low quality. Some other forms showed no significant effects."
+    }
+  ],
+  "written": {
+    "prompt": "Why does Camus think Sisyphus can be happy? Explain his reasoning using the idea of the absurd and the three responses, then say whether you find the argument convincing and why.",
+    "guidance": "A good answer defines the absurd as the clash between the human demand for meaning and a silent world; explains that suicide and the comforting leap both remove one side of the clash, while revolt keeps both in view; and links Sisyphus's happiness to owning the struggle without false hope, not to a hidden reward. It then gives a reasoned view, for example engaging one of the objections: that 'go on living' does not follow logically, or that permanent defiance is itself a pose."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the absurd, for Camus?", "back": "The clash between the human hunger for meaning, order and clarity and a world that is silent." },
+    { "id": "c2", "front": "What are the three responses to the absurd that Camus considers?", "back": "Physical suicide, a leap to comforting meaning (often called philosophical suicide), and revolt. He defends revolt." },
+    { "id": "c3", "front": "What is revolt in Camus?", "back": "Living on with full awareness of the absurd, refusing both false hope and despair." },
+    { "id": "c4", "front": "How does The Myth of Sisyphus end?", "back": "\"One must imagine Sisyphus happy.\"" },
+    { "id": "c5", "front": "What did Camus argue in The Rebel (1951)?", "back": "That revolt against injustice implies solidarity with others." },
+    { "id": "c6", "front": "What is Frankl's \"will to meaning\"?", "back": "His claim that the main human drive is to find meaning, through work, love and one's stance towards unavoidable suffering." },
+    { "id": "c7", "front": "What are Yalom's four ultimate concerns?", "back": "Death, freedom (and responsibility), isolation and meaninglessness." },
+    { "id": "c8", "front": "What did Vos and colleagues (2015) find for meaning-centred therapies?", "back": "Large effects on meaning in life (d = 0.65) and moderate effects on psychopathology (d = 0.47), from 6 trials judged few and low quality." }
+  ],
+  "reflection": "Think of a task in your life that repeats and never seems finished, at work or at home. Which of the three frames from the Sisyphus visual do you usually bring to it? What would it take to carry it in the third way?",
+  "deeper": [
+    { "kind": "Paper", "title": "Vos, Craig and Cooper (2015), Existential therapies: a meta-analysis of their effects on psychological outcomes", "url": "https://doi.org/10.1037/a0037167", "why": "The main pooled evidence on whether existential therapies work, with the authors' own caveats." },
+    { "kind": "Chapter", "title": "Stanford Encyclopedia of Philosophy, Albert Camus", "url": "https://plato.stanford.edu/entries/camus/", "why": "A careful account of the absurd, revolt and Camus's break with existentialism. The Internet Encyclopedia of Philosophy entry (https://iep.utm.edu/camus/) is a good alternative." },
+    { "kind": "Video", "title": "Crash Course Philosophy #46, What Is A Good Life?", "url": "https://thecrashcourse.com/courses/what-is-a-good-life-crash-course-philosophy-46/", "why": "Covers the myth of Sisyphus briefly, alongside Nozick and Aristotle. No free lecture devoted to Camus was found." }
+  ]
+}

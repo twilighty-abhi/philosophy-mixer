@@ -4,6 +4,8 @@ import { getAllLessons, getFindings, MODULES, type Finding } from "@/lib/content
 import type { EvidenceStatus, HandbookCategory, HandbookRow, Kind } from "@/components/handbook/meta";
 
 const DIR = path.join(process.cwd(), "content", "handbook");
+// In development the files are re-read on every call so edits show up at once.
+const PROD = process.env.NODE_ENV === "production";
 
 export { KINDS, KIND_LABEL, STATUS_LABEL } from "@/components/handbook/meta";
 export type { Kind, EvidenceStatus, HandbookCategory, HandbookRow } from "@/components/handbook/meta";
@@ -35,7 +37,7 @@ type Index = {
 let cache: Index | null = null;
 
 function load(): Index {
-  if (cache && process.env.NODE_ENV === "production") return cache;
+  if (cache && PROD) return cache;
   const read = <T,>(file: string, fallback: T): T => {
     const p = path.join(DIR, file);
     return fs.existsSync(p) ? (JSON.parse(fs.readFileSync(p, "utf8")) as T) : fallback;
@@ -84,8 +86,15 @@ export function getHandbookRows(): HandbookRow[] {
 
 export type LessonRef = { key: string; href: string; title: string; moduleTitle: string; moduleNumber: number };
 
+// Building every entry page would otherwise re-read all lesson files and the
+// replication file once per page, so both are kept for the life of the process
+// in production.
+let lessonCache: Map<string, ReturnType<typeof getAllLessons>[number]> | null = null;
+let findingCache: Map<string, Finding> | null = null;
+
 export function resolveLessons(keys: string[]): LessonRef[] {
-  const all = new Map(getAllLessons().map((l) => [l.key, l]));
+  if (!lessonCache || !PROD) lessonCache = new Map(getAllLessons().map((l) => [l.key, l]));
+  const all = lessonCache;
   const out: LessonRef[] = [];
   for (const key of keys) {
     const l = all.get(key);
@@ -104,7 +113,8 @@ export function resolveLessons(keys: string[]): LessonRef[] {
 
 export function getFinding(id: string | undefined): Finding | null {
   if (!id) return null;
-  return getFindings().find((f) => f.id === id) ?? null;
+  if (!findingCache || !PROD) findingCache = new Map(getFindings().map((f) => [f.id, f]));
+  return findingCache.get(id) ?? null;
 }
 
 /** Entries in the same category, alphabetical, either side of this one. */

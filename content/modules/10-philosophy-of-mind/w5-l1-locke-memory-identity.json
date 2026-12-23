@@ -1,0 +1,87 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "On the usual reading, what was Locke's criterion of personal identity?",
+      "options": [
+        "Having the same body",
+        "Having the same immaterial soul",
+        "Sameness of consciousness, reaching back as far as memory goes",
+        "Having the same name and social role"
+      ],
+      "answer": 2,
+      "explain": "Locke tied the person to consciousness, and on the usual reading to memory. He explicitly separated the person from the man (the body) and from the soul. Scholars debate whether he held a pure memory criterion."
+    },
+    {
+      "id": "q2",
+      "q": "Reid's brave officer case is meant to show that Locke's memory test:",
+      "options": [
+        "Gives results that break the transitivity of identity",
+        "Works perfectly for most people",
+        "Proves that the body is what matters",
+        "Shows that old people are different people"
+      ],
+      "answer": 0,
+      "explain": "The officer is the boy, the general is the officer, but by direct memory the general is not the boy. Identity must be transitive, so the test fails."
+    },
+    {
+      "id": "q3",
+      "q": "How does the psychological continuity view improve on Locke's memory theory?",
+      "options": [
+        "It adds the soul as a back-up criterion",
+        "It drops memory entirely and uses DNA",
+        "It requires overlapping chains of connections, not a direct memory of each earlier stage",
+        "It says identity holds only for a few years at a time"
+      ],
+      "answer": 2,
+      "explain": "The general is linked to the boy through the officer. Overlapping links of memory, intention, belief and character are enough, so transitivity is restored."
+    },
+    {
+      "id": "q4",
+      "q": "Twins who look exactly alike are an example of:",
+      "options": [
+        "Numerical identity",
+        "Qualitative identity without numerical identity",
+        "Psychological continuity",
+        "Animalism"
+      ],
+      "answer": 1,
+      "explain": "They are alike in their features (qualitatively identical) but are two individuals, so not numerically identical. Personal identity is about numerical identity."
+    },
+    {
+      "id": "q5",
+      "q": "What is Butler's circularity objection to memory theories?",
+      "options": [
+        "Memories often go round in circles",
+        "Genuine memory of an act already presupposes that it was your act, so memory cannot define identity",
+        "Memory is stored in a circular part of the brain",
+        "People cannot remember their own childhood"
+      ],
+      "answer": 1,
+      "explain": "To count as my memory, it must be of my own past, which assumes the very identity the theory is trying to define."
+    }
+  ],
+  "written": {
+    "prompt": "Explain the Ship of Theseus puzzle and what it suggests about the persistence of persons.",
+    "guidance": "A good answer describes the gradual replacement of every plank, and the twist in which the old planks are rebuilt into a second ship. It notes that matter, form and continuous history normally go together, but here come apart: ship A has continuous history and form but new matter; ship B has original matter and form but an interrupted history. It says identity over time may depend on which of these we count as important. It then links this to persons: our matter changes too, and the competing criteria (body, animal, brain, psychological continuity, soul) are different answers to which feature carries a person through time."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is personal identity, in philosophy?", "back": "The question of what makes a person at one time numerically the same person as a person at another time." },
+    { "id": "c2", "front": "Numerical versus qualitative identity?", "back": "Numerical: one and the same individual. Qualitative: alike in features. Identical twins are qualitatively but not numerically identical." },
+    { "id": "c3", "front": "What is Locke's memory theory, on the usual reading?", "back": "Personal identity consists in sameness of consciousness, reaching back as far as one can remember (Essay, 1690, II.27)." },
+    { "id": "c4", "front": "What three things did Locke separate?", "back": "The man (the human animal), the soul, and the person." },
+    { "id": "c5", "front": "What is Reid's brave officer objection?", "back": "Officer remembers boy, general remembers officer, general forgets boy. Locke's test then says the general is and is not the boy, breaking transitivity." },
+    { "id": "c6", "front": "What is psychological continuity?", "back": "Overlapping chains of psychological connections (memory, intention, belief, character), so no direct memory of each earlier stage is needed." },
+    { "id": "c7", "front": "What is animalism?", "back": "The view (defended by Eric Olson) that you are a human animal and persist as long as the organism does." },
+    { "id": "c8", "front": "What does the Ship of Theseus show?", "back": "That identity over time can depend on which we count as important: matter, form or continuous history." },
+    { "id": "c9", "front": "What is Butler's circularity objection?", "back": "Genuine memory presupposes personal identity, so memory cannot be what identity consists in." }
+  ],
+  "reflection": "Pick a memory from at least ten years ago that you still have, and one stage of your life you barely remember. What links you to that forgotten stage now? Is it your body, your memories, a chain of changes, or something else?",
+  "deeper": [
+    { "kind": "Paper", "title": "Parfit (1971), Personal identity", "url": "https://doi.org/10.2307/2184309", "why": "An engaging starting point, and the bridge to the next lesson." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, Personal Identity", "url": "https://plato.stanford.edu/entries/identity-personal/", "why": "Clear and comprehensive. Free." },
+    { "kind": "Text", "title": "Locke (1690), An Essay Concerning Human Understanding, volume 1 (Book II, chapter 27)", "url": "https://www.gutenberg.org/ebooks/10615", "why": "The original, free on Project Gutenberg." },
+    { "kind": "Lecture", "title": "Open Yale PHIL 176 (Kagan), Lecture 11: Personal Identity, Part II: The Body Theory and the Personality Theory", "url": "https://oyc.yale.edu/philosophy/phil-176/lecture-11", "why": "Video and transcript. Not watched for this course, so content is judged from the title." },
+    { "kind": "Lecture", "title": "Open Yale PHIL 176 (Kagan), Lecture 12: Objections to the Personality Theory", "url": "https://oyc.yale.edu/philosophy/phil-176/lecture-12", "why": "The follow-up lecture. Not watched; judged from the title." }
+  ]
+}

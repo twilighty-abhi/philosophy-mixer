@@ -1,0 +1,87 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What is the core of Epicurus's argument about death?",
+      "options": [
+        "Death is bad, but we should be brave about it",
+        "Good and bad lie in sensation; death is the absence of sensation; so death is nothing to us",
+        "Death is good because it ends suffering",
+        "Death is bad because it deprives us of future goods"
+      ],
+      "answer": 1,
+      "explain": "Epicurus argued that since death ends all experience, it cannot be bad for the one who dies. The deprivation idea in the last option is Nagel's reply to him."
+    },
+    {
+      "id": "q2",
+      "q": "What is the asymmetry puzzle for Nagel's deprivation account?",
+      "options": [
+        "If death is bad because it removes future goods, why is not being born earlier not equally bad?",
+        "Why do some people fear death more than others?",
+        "Why is dying young worse than dying old?",
+        "Why do judges set harsher bonds after thinking about death?"
+      ],
+      "answer": 0,
+      "explain": "Being born earlier would also have given you more life, yet few people regret it. The deprivation account has to explain the difference. Kamm, Parfit and others have offered answers; none has settled it."
+    },
+    {
+      "id": "q3",
+      "q": "What did Many Labs 4 (2022) find?",
+      "options": [
+        "The mortality-salience effect doubled in size",
+        "The effect appeared only when the original authors were involved",
+        "The effect was not replicated under any condition across 21 labs and 2,220 participants",
+        "The effect reversed, so reminders of death made people more tolerant"
+      ],
+      "answer": 2,
+      "explain": "The preregistered replication of a classic 1994 study found no effect with or without the original authors. The authors said the original was a false positive or depends on conditions not yet understood."
+    },
+    {
+      "id": "q4",
+      "q": "Bernard Williams's \"Makropulos case\" argues that:",
+      "options": [
+        "Death is nothing to us",
+        "Immortality would be the greatest good",
+        "Nonexistence before birth is worse than after death",
+        "An immortal life would become boring or alienating, as a person's reasons to go on ran out"
+      ],
+      "answer": 3,
+      "explain": "Williams held that character and projects give us reasons to keep living, and that over an endless life they would run out. Others reply that variety and growth could continue."
+    },
+    {
+      "id": "q5",
+      "q": "A 2010 meta-analysis of 277 experiments found a moderate mortality-salience effect, but a large replication found none. Which is the most reasonable conclusion?",
+      "options": [
+        "The meta-analysis must have been faked",
+        "The published literature may look stronger than the true effect, for example because of flexible methods or publication bias",
+        "Large replications are always wrong",
+        "Thinking about death has been proven to change behaviour"
+      ],
+      "answer": 1,
+      "explain": "Critics point to flexible methods and publication bias as ways a literature can overstate an effect. The meta-analysis itself does not report bias, so this is a concern, not a proven finding, and the theory's status is uncertain."
+    }
+  ],
+  "written": {
+    "prompt": "What is, in your view, the best objection to Lucretius's symmetry argument? Explain the argument, give the objection, and say whether you think the argument survives it.",
+    "guidance": "A good answer states the argument: nonexistence after death is like nonexistence before birth, which we do not fear, so we should not fear death. It then gives at least one objection: that we would still prefer a longer life to a shorter one, or that the two nonexistences differ in direction, since death takes future goods away while prenatal nonexistence takes nothing from a life not yet begun. It connects this to Nagel's deprivation account and notes the asymmetry puzzle that the reply itself faces. A clear personal judgement with a reason earns full credit."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is Epicurus's argument about death?", "back": "Good and bad lie in sensation; death is the absence of sensation; so death is nothing to the one who dies." },
+    { "id": "c2", "front": "What is Lucretius's symmetry argument?", "back": "Nonexistence after death is like nonexistence before birth, which we do not fear, so we should not fear death." },
+    { "id": "c3", "front": "What is Nagel's deprivation account?", "back": "Death is bad because it deprives us of the goods life would otherwise have brought, even though we never experience being dead." },
+    { "id": "c4", "front": "What is the asymmetry puzzle?", "back": "If death is bad because it removes future goods, why is not being born earlier not an equal deprivation?" },
+    { "id": "c5", "front": "What is the Makropulos case?", "back": "Bernard Williams's argument that an immortal life would become boring or alienating." },
+    { "id": "c6", "front": "What is terror management theory?", "back": "The theory that awareness of death creates a potential for terror, which people manage by clinging to cultural worldviews and self-esteem." },
+    { "id": "c7", "front": "What is mortality salience?", "back": "Experimentally reminding people of their own death, then measuring whether they defend their worldview more." },
+    { "id": "c8", "front": "What is the replication status of terror management theory?", "back": "Mixed. A 2010 meta-analysis of 277 experiments found r = .35, but Many Labs 4 (21 labs, 2,220 participants) failed to replicate a classic effect." },
+    { "id": "c9", "front": "Which book inspired terror management theory?", "back": "Ernest Becker's The Denial of Death (1973)." }
+  ],
+  "reflection": "Of Epicurus, Nagel and Williams, whose view of death do you find most convincing, and whose do you find most comforting? If those are different people, what does the gap tell you?",
+  "deeper": [
+    { "kind": "Paper", "title": "Nagel (1970), Death", "url": "https://doi.org/10.2307/2214297", "why": "The classic statement of the deprivation account. Short and readable." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, Death", "url": "https://plato.stanford.edu/entries/death/", "why": "A thorough survey of Epicurus, Lucretius, Nagel, Williams and the debates since." },
+    { "kind": "Lecture", "title": "Open Yale PHIL 176 (Shelly Kagan), Lecture 17: The Badness of Death, Part II: The Deprivation Account", "url": "https://oyc.yale.edu/philosophy/phil-176/lecture-17", "why": "A clear lecture on the deprivation account and Epicurus's argument." },
+    { "kind": "Lecture", "title": "Open Yale PHIL 176 (Shelly Kagan), Lecture 22: Fear of Death", "url": "https://oyc.yale.edu/philosophy/phil-176/lecture-22", "why": "Asks whether fear is a fitting response to death at all." },
+    { "kind": "Video", "title": "Crash Course Philosophy #17, Perspectives on Death", "url": "https://thecrashcourse.com/courses/perspectives-on-death-crash-course-philosophy-17/", "why": "A short overview covering Socrates, Epicurus, Zhuangzi and Nagel." }
+  ]
+}

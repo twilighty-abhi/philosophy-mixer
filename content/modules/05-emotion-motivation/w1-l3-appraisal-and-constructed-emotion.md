@@ -82,6 +82,8 @@ According to the theory, your brain is always running a predictive model of your
 
 Back to the email. Your stomach tightens. One brain, drawing on past experience of "Can we talk?" messages, categorises the feeling as dread. Another, with different experience, categorises a similar feeling as anticipation.
 
+The key word is **prediction**. Your brain does not wait for the signals to arrive and then puzzle over them. It is constantly guessing what is about to happen in your body and in the world, based on what happened in similar situations before, and the guess shapes what you feel. That is why two people with different histories can feel different emotions in the same moment.
+
 Notice how this echoes the first lesson of the week. Schachter and Singer said you label general arousal using the situation. Barrett's theory says something similar, but the "label" is an automatic prediction, not a conscious inference.
 
 ```study
@@ -103,6 +105,8 @@ Fact: The opposite. Signals from the body are central to the theory. What the br
 If emotion concepts are tools, people with more precise tools might build more precise emotions. **Emotional granularity** is how finely you distinguish your feelings. Someone with high granularity can tell "anxious" from "irritated" from "disappointed". Someone with low granularity just feels "bad".
 
 A 2015 review by Kashdan, Barrett and McKnight links finer differentiation to better handling of negative emotion and fewer harmful responses to it. Treat that link with care. The review itself could not be checked for this course, and the reading available is that most of the evidence is correlational: people who make finer distinctions also cope better, but that does not show the distinctions cause the coping.
+
+Granularity connects to the map you made earlier. Words such as "anxious" and "irritated" may sit close together on a valence and arousal map, because both are unpleasant and activated. A person with high granularity experiences them as clearly different, and responds to each in its own way. A person with low granularity experiences both as the same vague "bad", and has fewer clues about what to do next.
 
 ## A fair comparison
 

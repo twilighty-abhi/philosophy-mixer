@@ -18,6 +18,8 @@ A **nudge**, as you saw in the last lesson, changes the environment so that the 
 
 The trade-off is clear. Boosts need people's motivation and effort; nudges do not. But a nudge only works while it is in place, whereas a skill, if it sticks, keeps working.
 
+The two also make different assumptions about people. A nudge takes people's quirks as given and designs around them. A boost assumes those quirks can be reduced by the right kind of teaching, such as a simple rule of thumb that is easy to remember and use. Which assumption is right probably depends on the skill, the person and how much they care about the decision.
+
 ```study
 {"who": "Hertwig and Grüne-Yanoff", "year": "2017", "title": "Nudging and boosting: steering or empowering good decisions. Perspectives on Psychological Science", "method": "A conceptual paper that sets out how boosts differ from nudges. No new data.", "sample": "Not applicable: no participants.", "result": "Boosts foster people's competence to make their own choices. They differ from nudges in what they target, how they work, what they assume about the mind, whether their effects are reversible, and their ethical implications.", "status": "not-tested", "statusNote": "A framework for thinking about interventions, not an experiment, so there is nothing to replicate directly.", "href": "https://doi.org/10.1177/1745691617702496"}
 ```

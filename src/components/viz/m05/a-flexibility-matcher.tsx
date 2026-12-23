@@ -15,7 +15,7 @@ const SCENES: { scene: string; goal: string; options: { s: string; fit: Fit; why
     scene: "You are in a 30-minute job interview and feel your nerves rising.",
     goal: "Goal: look composed for a short, high-stakes stretch.",
     options: [
-      { s: "Hide your expression and keep your voice steady", fit: "good", why: "Bonanno and Burton give exactly this kind of short, high-stakes social setting as one where suppression can help. Suppressing expression had a moderate effect in the meta-analysis (d+ = 0.32)." },
+      { s: "Hide your expression and keep your voice steady", fit: "good", why: "Bonanno and Burton give a short, high-stakes social setting as one where suppression can help. Suppressing expression had a moderate effect in the meta-analysis (d+ = 0.32)." },
       { s: "Try hard not to feel nervous at all", fit: "poor", why: "Trying to suppress the experience itself did not reduce emotional outcomes in the meta-analysis (d+ = -0.04)." },
       { s: "Remind yourself the interview is also a chance to judge them", fit: "good", why: "A reappraisal that changes what the situation means. Reappraising the stimulus had d+ = 0.36 in the meta-analysis." },
     ],
@@ -35,7 +35,7 @@ const SCENES: { scene: string; goal: string; options: { s: string; fit: Fit; why
     options: [
       { s: "Ask yourself what else the comment could have meant", fit: "good", why: "Reappraisal, and perspective taking in particular (d+ = 0.45 in the meta-analysis), target the meaning of the event, which is where this feeling comes from." },
       { s: "Keep a neutral face next time you see them", fit: "depends", why: "Hiding your expression may reduce what they see, but it targets the display, not the meaning. Your goal here was to change the feeling." },
-      { s: "Name the feeling precisely: hurt, embarrassed, irritated", fit: "depends", why: "Affect labelling can reduce emotional reactivity, though effects in studies are modest. It may be a good first step before reappraising." },
+      { s: "Name the feeling precisely: hurt, embarrassed, irritated", fit: "depends", why: "Affect labelling can reduce emotional reactivity, though effects in studies are modest." },
     ],
   },
   {
@@ -44,7 +44,7 @@ const SCENES: { scene: string; goal: string; options: { s: string; fit: Fit; why
     options: [
       { s: "Keep reframing: reappraisal is the best strategy", fit: "poor", why: "This is what Bonanno and Burton call the fallacy of uniform efficacy: assuming one strategy works best everywhere." },
       { s: "Switch to another tool, such as distraction or changing the situation", fit: "good", why: "Responsiveness to feedback is one of the three parts of flexibility: noticing a strategy is not working and adjusting." },
-      { s: "Decide you are bad at regulating emotions", fit: "poor", why: "Flexibility is about the toolkit and how you use it, not a fixed trait. A strategy failing in one context is information, not a verdict." },
+      { s: "Decide you are bad at regulating emotions", fit: "poor", why: "A strategy failing in one context is information to act on, which is the feedback part of flexibility. It does not show you cannot regulate your emotions." },
     ],
   },
 ];

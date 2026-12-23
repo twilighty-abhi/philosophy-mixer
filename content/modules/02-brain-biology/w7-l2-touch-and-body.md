@@ -24,6 +24,8 @@ Precise touch, the kind that lets you feel the edge of a coin or read Braille, i
 
 These signals reach **somatosensory cortex**, a strip of cortex that holds a map of the body. Penfield's work in the mid-20th century drew it as the **homunculus**, "little man". Body parts packed with receptors, such as the fingertips and lips, get far more cortex than their size would suggest.
 
+You can see the consequence for yourself. Ask someone to touch your skin with either one or two pencil points, held close together, while you look away, and say whether you felt one point or two. Try it on a fingertip, then on your forearm. Because the fingertip has far more receptors and far more cortex, you should be able to tell two points apart on it at a much smaller gap than on the forearm.
+
 ```myth
 Myth: Brain maps of the body are fixed for life.
 Fact: Maps like the homunculus change after injury or training. You saw this in the lessons on plasticity, and it comes back below with phantom limbs.
@@ -47,6 +49,8 @@ Fact: Touch includes pressure, vibration, stretch, temperature, pain, a sense of
 Close your eyes and touch your nose. You can do it easily, because of **proprioception**: the sense of the position and movement of your body. It uses receptors in your muscles, tendons and joints. The **vestibular system** in the inner ear adds a sense of balance and head movement.
 
 Put all of this together with vision and the brain builds a working model of your body. Two feelings come out of that model. **Body ownership** is the feeling that this hand is mine. **Agency** is the feeling that I am the one moving it.
+
+The two can come apart. If someone lifts your arm while you are relaxed, you feel that it is your arm (ownership) but not that you moved it (agency). When you reach for a cup yourself, you have both.
 
 Usually the senses agree, and the model is seamless. When they disagree, the model has to choose, and that is where illusions come from.
 

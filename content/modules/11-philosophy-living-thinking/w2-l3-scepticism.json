@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What does Descartes' cogito establish, as it appears in the Meditations?",
+      "options": [
+        "That nothing exists except the mind",
+        "That \"I am, I exist\" is necessarily true whenever I put it forward or conceive it",
+        "That the senses can always be trusted",
+        "That God exists, and therefore I think"
+      ],
+      "answer": 1,
+      "explain": "The certainty that survives his doubt is his own existence while thinking. The familiar phrase \"I think, therefore I am\" does not appear in the Meditations themselves."
+    },
+    {
+      "id": "q2",
+      "q": "Which premise of the brain-in-a-vat argument does Moore reject?",
+      "options": [
+        "Premise 1, by denying closure",
+        "Neither: he accepts the conclusion",
+        "Premise 2, the claim that I do not know I am not a brain in a vat, because he is more certain he has hands",
+        "Both premises, by saying \"know\" changes meaning"
+      ],
+      "answer": 2,
+      "explain": "Moore holds that he knows he has hands, so the sceptic's premise that he cannot know he is not envatted must go. Denying closure is Nozick's route, and shifting meaning is the contextualist route."
+    },
+    {
+      "id": "q3",
+      "q": "What does contextualism say about the word \"know\"?",
+      "options": [
+        "Its standards shift with the conversational context, so ordinary and sceptical verdicts can both be true in their own settings",
+        "It has no meaning at all",
+        "It always means \"certain\"",
+        "It only applies to scientific claims"
+      ],
+      "answer": 0,
+      "explain": "In everyday contexts the standard is modest and we know we have hands; raise the brain-in-a-vat possibility and the standard rises. Critics such as Sosa reply that this is about the word, not about knowledge."
+    },
+    {
+      "id": "q4",
+      "q": "What is Putnam's reply to the brain-in-a-vat hypothesis?",
+      "options": [
+        "Brains cannot survive in vats",
+        "Perception is infallible",
+        "Closure is false",
+        "A lifelong brain in a vat could not truly think \"I am a brain in a vat\", because its words would not refer to real brains and vats"
+      ],
+      "answer": 3,
+      "explain": "The argument is about meaning. Its critics note that it relies on content externalism, does not cover a recently envatted brain, and does not by itself defeat scepticism about knowledge."
+    },
+    {
+      "id": "q5",
+      "q": "In the 2009 PhilPapers survey, what share of the 931 respondents chose scepticism about the external world?",
+      "options": [
+        "About half",
+        "4.8%",
+        "81.6%",
+        "None"
+      ],
+      "answer": 1,
+      "explain": "Only 4.8% chose scepticism; 81.6% chose non-sceptical realism. Yet there is no agreement on which premise of the sceptical argument is false."
+    }
+  ],
+  "written": {
+    "prompt": "State the brain-in-a-vat argument in three steps. Then say which step you would reject, give the strongest case for doing so, and explain what that choice costs you.",
+    "guidance": "A good answer lays out the two premises and the conclusion accurately and notes that the argument is valid, so something must give; picks one route (accept scepticism, reject premise 2 with Moore or Putnam, reject premise 1 by denying closure with Nozick, or go contextualist with DeRose); states that route's best case fairly; and names its known cost, such as begging the question for Moore, dependence on content externalism for Putnam, losing closure for Nozick, or being only about the word \"know\" for contextualism."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is philosophical scepticism?", "back": "The view, or challenge, that we lack knowledge or justified belief in some area." },
+    { "id": "c2", "front": "What is the cogito, and does the phrase \"I think, therefore I am\" appear in the Meditations?", "back": "Descartes' certainty that \"I am, I exist\" is true whenever he thinks it. The famous phrase itself is not in the Meditations." },
+    { "id": "c3", "front": "What is the closure principle?", "back": "If you know P, and know that P implies Q, you are in a position to know Q." },
+    { "id": "c4", "front": "Global versus local scepticism?", "back": "Global doubts knowledge of the external world as a whole; local targets one area, such as other minds, the past or the future." },
+    { "id": "c5", "front": "What is contextualism about knowledge?", "back": "The standard for \"know\" shifts with the conversational context." },
+    { "id": "c6", "front": "Moore's reply to scepticism, in one line?", "back": "Here is one hand, here is another: so external things exist, and the sceptic's premise must be false." },
+    { "id": "c7", "front": "Which route does Nozick take against the sceptic?", "back": "He denies closure, using a sensitivity condition on knowledge." },
+    { "id": "c8", "front": "What is fallibilism?", "back": "The view that you can know something without being absolutely certain of it." },
+    { "id": "c9", "front": "What is the Cartesian circle?", "back": "The worry that Descartes uses clear perception to prove God, then God to guarantee clear perception." }
+  ],
+  "reflection": "Pick one thing you are completely sure of, such as where you live or who your closest friend is. Could you prove it to a determined sceptic? If not, does that change how sure you should be, or does it change what you think knowledge requires?",
+  "deeper": [
+    { "kind": "Paper", "title": "DeRose (1995), Solving the skeptical problem", "url": "https://doi.org/10.2307/2186011", "why": "The classic statement of the contextualist answer to scepticism." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, Skepticism", "url": "https://plato.stanford.edu/entries/skepticism/", "why": "A free, thorough survey of sceptical arguments and replies." },
+    { "kind": "Video", "title": "Crash Course Philosophy #5, Cartesian Skepticism: Neo, Meet Rene", "url": "https://thecrashcourse.com/courses/cartesian-skepticism-neo-meet-rene-crash-course-philosophy-5/", "why": "A short introduction to Descartes' doubts and the brain in a vat. Title and page load confirmed; content not checked." }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which lobe holds the primary visual cortex?",
+      "options": ["Frontal", "Temporal", "Parietal", "Occipital"],
+      "answer": 3,
+      "explain": "The occipital lobe. The frontal lobe is best known for movement and planning, the temporal for hearing and memory, and the parietal for touch and spatial attention."
+    },
+    {
+      "id": "q2",
+      "q": "Which structure relays most sensory information to the cortex?",
+      "options": ["The thalamus", "The hippocampus", "The hypothalamus", "The pons"],
+      "answer": 0,
+      "explain": "The thalamus routes most sensory information, all except smell, to the cortex. The hypothalamus, with a similar name, regulates body states and hormones."
+    },
+    {
+      "id": "q3",
+      "q": "What is the main problem with the 'triune brain' (reptile, mammal, human layers) idea?",
+      "options": ["It gives too much credit to the cerebellum", "Comparative anatomy does not support it: brains did not evolve as stacked layers", "It ignores neurons and focuses only on glia", "Nothing: it is the current scientific model"],
+      "answer": 1,
+      "explain": "Reptiles and birds have counterparts of our cortical structures, and evolution did not add layers to an old core. The idea survives in popular science, not in comparative neuroscience."
+    },
+    {
+      "id": "q4",
+      "q": "What is the corpus callosum?",
+      "options": ["A ridge of folded cortex", "A gland that controls hormone release", "The main bundle of fibres linking the two hemispheres", "A part of the brainstem that controls breathing"],
+      "answer": 2,
+      "explain": "The corpus callosum is a white-matter bundle connecting the left and right hemispheres. A ridge is a gyrus, the hormone gland is the pituitary, and breathing is a brainstem job."
+    },
+    {
+      "id": "q5",
+      "q": "The brainstem is made up of which structures?",
+      "options": ["Medulla, pons and midbrain", "Medulla, pons and cerebellum", "Thalamus, hypothalamus and midbrain", "Cerebellum and basal ganglia"],
+      "answer": 0,
+      "explain": "Medulla, pons and midbrain. The cerebellum belongs to the hindbrain but is not part of the brainstem, which makes the second option tempting."
+    }
+  ],
+  "written": {
+    "prompt": "A friend tells you that we only use 10 percent of our brains. In four or five sentences, explain why this is wrong, using at least two kinds of evidence.",
+    "guidance": "A good answer names at least two lines of evidence: brain imaging shows nearly all regions active over a day; damage almost anywhere in the brain has effects, as the next lesson shows; and the brain uses about a fifth of the body's energy despite being about 2 percent of body weight, which would make little sense for a mostly idle organ. It should conclude that no evidence supports the 10 percent claim, and may note that a region's job is often shared across networks."
+  },
+  "cards": [
+    { "id": "c1", "front": "Which part of the brain controls breathing, heart rate and basic reflexes?", "back": "The brainstem (medulla, pons and midbrain)." },
+    { "id": "c2", "front": "What does the thalamus do?", "back": "Relays most sensory information (all but smell) to the cortex, and forms loops with cortex that shape attention and arousal." },
+    { "id": "c3", "front": "What is a gyrus, and what is a sulcus?", "back": "A gyrus is a ridge in the folded cortex; a sulcus is a groove." },
+    { "id": "c4", "front": "What is white matter?", "back": "Long-range axons wrapped in myelin, connecting brain regions." },
+    { "id": "c5", "front": "Which lobe is best known for planning, decision-making and movement?", "back": "The frontal lobe." },
+    { "id": "c6", "front": "What does the hypothalamus regulate?", "back": "Body temperature, hunger, thirst, sleep timing and hormone release through the pituitary." },
+    { "id": "c7", "front": "What was the triune brain model?", "back": "Paul MacLean's idea of three stacked layers (reptilian, mammalian limbic, human neocortex). Not supported by comparative anatomy." },
+    { "id": "c8", "front": "About how thick is the cerebral cortex?", "back": "About 2 to 4 millimetres." },
+    { "id": "c9", "front": "What is the difference between primary and association cortex?", "back": "Primary cortex handles the first stage of a sense or movement; association cortex combines information and takes up most of the human cortex." },
+    { "id": "c10", "front": "How many cortical areas per hemisphere does the Glasser (2016) atlas mark out?", "back": "180, from Human Connectome Project images. Other atlases differ." }
+  ],
+  "reflection": "Where have you heard \"lizard brain\", \"left brain\" or \"10 percent of the brain\" used to explain behaviour? Pick one, and write a sentence you could say instead that is both simple and accurate.",
+  "deeper": [
+    { "kind": "Paper", "title": "Cesario, Johnson and Eisthen (2020), Your brain is not an onion with a tiny reptile inside", "url": "https://doi.org/10.1177/0963721420917687", "why": "A short, readable review that takes the triune brain apart." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, 3.4 The Brain and Spinal Cord", "url": "https://openstax.org/books/psychology-2e/pages/3-4-the-brain-and-spinal-cord", "why": "Free, beginner-level tour of the lobes and major structures." },
+    { "kind": "Lecture", "title": "MIT 9.13 The Human Brain (Kanwisher), Lecture 2: Neuroanatomy", "url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/resources/lecture-2-neuroanatomy/", "why": "A full lecture on neuroanatomy from the MIT course The Human Brain." }
+  ]
+}

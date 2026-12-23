@@ -1,0 +1,88 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "A pure act utilitarian chooses the action that:",
+      "options": [
+        "Follows the rules society has agreed on",
+        "Produces the most overall wellbeing, counting everyone equally",
+        "Benefits the person acting most",
+        "Expresses the best character"
+      ],
+      "answer": 1,
+      "explain": "Utilitarianism is impartial: everyone's wellbeing counts equally, and the act with the best total is right. Following rules is rule utilitarianism or deontology; character is virtue ethics."
+    },
+    {
+      "id": "q2",
+      "q": "Which formulation of Kant's categorical imperative does a lying promise fail most directly, by making promising itself collapse if everyone did it?",
+      "options": [
+        "The formula of humanity",
+        "The doctrine of double effect",
+        "The formula of universal law",
+        "The principle of utility"
+      ],
+      "answer": 2,
+      "explain": "The universal law test asks whether you could will your rule to be followed by everyone. A rule of lying promises defeats itself when universalised, because no one would believe promises."
+    },
+    {
+      "id": "q3",
+      "q": "What is the \"paradox of deontology\"?",
+      "options": [
+        "Kant's two formulas contradict each other",
+        "If a constraint against, say, murder matters so much, it is puzzling why it should hold even when breaking it would prevent more murders",
+        "Deontologists say consequences never matter",
+        "Rules can never be written down precisely"
+      ],
+      "answer": 1,
+      "explain": "The puzzle is why a constraint should not give way when violating it prevents more violations of the same kind. Deontologists owe an explanation."
+    },
+    {
+      "id": "q4",
+      "q": "In Hauser and colleagues' web study, how did the 2,646 people in the first comparison judge the two classic cases?",
+      "options": [
+        "89% judged the switch permissible and 11% the footbridge shove",
+        "About half judged each permissible",
+        "11% judged the switch permissible and 89% the shove",
+        "Almost everyone judged both permissible"
+      ],
+      "answer": 0,
+      "explain": "89% against 11%, and the pattern held in all 33 subgroups tested. Most people could not adequately justify the difference."
+    },
+    {
+      "id": "q5",
+      "q": "Williams's case of Jim, who can save nineteen captives by shooting one, is mainly meant to show that:",
+      "options": [
+        "Jim obviously should not shoot",
+        "Utilitarianism gives the wrong answer about how many die",
+        "Utilitarianism seems to ignore the agent's integrity and personal commitments, even though Williams thought Jim should shoot",
+        "Kant's universal law formula fails"
+      ],
+      "answer": 2,
+      "explain": "Williams himself thought Jim should shoot. His complaint was about integrity, not a straightforward counterexample about the right answer."
+    }
+  ],
+  "written": {
+    "prompt": "Describe a real or realistic situation in which a utilitarian and a Kantian would reach different verdicts. In four or five sentences, give each side's reasoning at its strongest, and say which consideration you find weightier and why.",
+    "guidance": "A good answer picks a concrete case (such as lying to protect someone, breaking a promise for a better outcome, or sacrificing one to save many); states the utilitarian reasoning in terms of total wellbeing counted impartially; states the Kantian reasoning in terms of universal law or treating people as ends; notes an objection the other side would raise; and gives a reasoned personal judgement without pretending the question is settled."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is consequentialism?", "back": "The view that whether an act is right depends only on its outcomes." },
+    { "id": "c2", "front": "What is utilitarianism?", "back": "Choose the action that produces the greatest overall wellbeing, counting everyone equally (Bentham, Mill)." },
+    { "id": "c3", "front": "Act versus rule utilitarianism?", "back": "Act: judge each act by its results. Rule: follow the rules whose general acceptance gives the best results." },
+    { "id": "c4", "front": "What is Singer's (1972) principle?", "back": "If you can prevent something bad without sacrificing anything of comparable moral importance, you ought to." },
+    { "id": "c5", "front": "What is deontology?", "back": "The view that some acts are required or forbidden whatever the outcome, because of duties, rights or constraints." },
+    { "id": "c6", "front": "State Kant's formula of universal law and formula of humanity.", "back": "Act only on a rule you could will as a universal law. Treat persons never merely as means, always also as ends." },
+    { "id": "c7", "front": "What is the doctrine of double effect?", "back": "Harm as a foreseen side effect can be permissible when the same harm as a means or aim is not. It goes back to Aquinas." },
+    { "id": "c8", "front": "Who gave the original trolley case, and who named \"the trolley problem\"?", "back": "Philippa Foot (1967), with a tram driver. J. J. Thomson named it (1976) and developed the bystander and footbridge versions." },
+    { "id": "c9", "front": "In the 2009 PhilPapers survey, what share of philosophers chose to switch in the trolley case?", "back": "68.2% switch, 7.6% don't switch, 24.2% other." }
+  ],
+  "reflection": "Think of a hard decision you made that affected other people. Did you decide mainly by weighing outcomes, or by a duty or line you would not cross? Looking back, which of this lesson's objections would bite hardest on the way you decided?",
+  "deeper": [
+    { "kind": "Paper", "title": "Thomson (1985), The trolley problem", "url": "https://doi.org/10.2307/796133", "why": "The paper that set out the bystander versions of the trolley case and the puzzle they raise." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, Consequentialism", "url": "https://plato.stanford.edu/entries/consequentialism/", "why": "A free, thorough guide to the varieties of consequentialism and the objections." },
+    { "kind": "Lecture", "title": "Open Yale PHIL 181 (Tamar Gendler), Lecture 12, Utilitarianism and its Critiques", "url": "https://oyc.yale.edu/philosophy/phil-181/lecture-12", "why": "A free university lecture on this lesson's first theory." },
+    { "kind": "Lecture", "title": "Open Yale PHIL 181, Lecture 13, Deontology", "url": "https://oyc.yale.edu/philosophy/phil-181/lecture-13", "why": "The companion lecture on Kant and duty-based ethics." },
+    { "kind": "Lecture", "title": "Open Yale PHIL 181, Lecture 14, The Trolley Problem", "url": "https://oyc.yale.edu/philosophy/phil-181/lecture-14", "why": "A free lecture devoted to the trolley cases." },
+    { "kind": "Video", "title": "Sandel, Justice, episode 1: The Moral Side of Murder", "url": "https://justiceharvard.org/themoralsideofmurder/", "why": "A lighter, lively alternative introduction." }
+  ]
+}

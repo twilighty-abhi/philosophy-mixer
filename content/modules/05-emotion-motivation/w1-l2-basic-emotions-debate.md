@@ -30,7 +30,9 @@ The strongest early evidence came from a group in Papua New Guinea, the Fore, wh
 {"who": "Ekman and Friesen", "year": "1971", "title": "Constants across cultures in the face and emotion. Journal of Personality and Social Psychology, 17(2)", "method": "Participants were shown photos of posed faces and asked to match a face to a short story.", "sample": "According to secondary sources: 189 Fore adults and 130 Fore children chosen for minimal Western contact, plus 23 Fore adults with more contact. The paper itself was not retrieved for this course.", "result": "Matches were well above chance. Secondary sources report roughly 80 to 90% correct, against one in three by chance.", "status": "disputed", "statusNote": "The course's replication file rates the universal-faces claim disputed. Above-chance matching with a fixed choice is widely reported, but results change with free labelling and with people who have had little Western media exposure.", "href": "https://doi.org/10.1037/h0030377"}
 ```
 
-Those numbers look decisive. The trouble lies in the shape of the task.
+Notice why the Fore mattered so much. People who have grown up with Western films and magazines may simply have *learned* the Western link between a face and an emotion word. A group with very little of that exposure is the test that matters: if they match faces the same way, the link is more likely to be built in. That is also why the study included a small comparison group of Fore adults who had had more contact with outsiders.
+
+Those numbers look decisive. The trouble lies in the shape of the task. The photos were posed, and the participants chose from a small set of them, instead of describing the faces in their own words.
 
 ## Objection 1: the answer list does the work
 
@@ -112,6 +114,8 @@ Where does that leave you? Roughly here:
 1. **Some signals are probably widely shared.** Certain vocal sounds, and perhaps some facial movements.
 2. **The strict claim is weak.** Six faces mapping one-to-one onto six universal emotions is not well supported.
 3. **Context carries much of the meaning.** The same face can mean different things, and different faces can mean the same thing.
+
+Go back to the scowl from the start of the lesson. With a short list of six emotion words, "anger" is the obvious pick. With the full range of human situations, the same face might mean concentrating, threatening, or being about to sneeze. The face carries some information, but the situation carries a great deal more.
 
 The practical lesson is caution. When you see a face, treat your reading as a guess to check, not a fact. Ask what else the expression could mean, and look at the situation.
 

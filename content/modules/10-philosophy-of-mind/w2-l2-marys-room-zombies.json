@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "In the knowledge argument, what is Mary's learning something new meant to show?",
+      "options": [
+        "That colour science is incomplete today",
+        "That the physical facts are not all the facts, so physicalism is false",
+        "That Mary was not really a scientist",
+        "That colours are not real"
+      ],
+      "answer": 1,
+      "explain": "Mary already had every physical fact. If she still learns something, there seem to be non-physical facts. The replies dispute whether what she learns is really a fact."
+    },
+    {
+      "id": "q2",
+      "q": "The ability hypothesis says that when Mary sees red she gains:",
+      "options": [
+        "A non-physical fact",
+        "Nothing at all",
+        "A new way of knowing a fact she already had",
+        "Skills, such as imagining and recognising red, but no new fact"
+      ],
+      "answer": 3,
+      "explain": "Lewis and Nemirow say she gains know-how, not knowledge of a new fact. A new way of knowing an old fact is the acquaintance reply."
+    },
+    {
+      "id": "q3",
+      "q": "A philosophical zombie is:",
+      "options": [
+        "A physical duplicate of a person who behaves normally but has no conscious experience",
+        "A person in a coma",
+        "A robot without feelings",
+        "Someone who acts without thinking"
+      ],
+      "answer": 0,
+      "explain": "A philosophical zombie is atom-for-atom identical to you and behaves exactly as you do, but there is nothing it is like to be it."
+    },
+    {
+      "id": "q4",
+      "q": "A physicalist grants that zombies are conceivable but says that does not make them possible, just as \"water is not H2O\" is conceivable yet false. Which view is this?",
+      "options": [
+        "Property dualism",
+        "Epiphenomenalism",
+        "A posteriori (Type-B) physicalism",
+        "The ability hypothesis"
+      ],
+      "answer": 2,
+      "explain": "Type-B physicalists accept the conceivability and the gap, but say the identity of experience with physical states is necessary, like water and H2O."
+    },
+    {
+      "id": "q5",
+      "q": "What happened to Frank Jackson's own view of the knowledge argument?",
+      "options": [
+        "He strengthened it into the zombie argument",
+        "He later rejected it, holding it can be answered by strong representationalism",
+        "He never commented on it again",
+        "He showed it experimentally"
+      ],
+      "answer": 1,
+      "explain": "The SEP cites Jackson's writing from 1995, 2003 and 2007; in the later work he holds that strong representationalism, a physicalist position, answers it. The zombie argument is Chalmers's."
+    }
+  ],
+  "written": {
+    "prompt": "Pick one reply to Mary's room and explain in four or five sentences how it blocks the argument. Say which step of the argument it targets and what question it still has to answer.",
+    "guidance": "A good answer states the argument's steps; picks a reply (ability hypothesis, acquaintance, phenomenal concepts, or Dennett's doubt about the setup); says which step it targets (the first three accept that Mary gains something but deny it is a new fact, Dennett denies she would learn anything); explains the reply with its example (skills; evening and morning star; a new concept; working out colours from complete knowledge); and names what it must still explain."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the knowledge argument, in one line?", "back": "Mary knows all the physical facts about colour but learns something new on seeing red, so the physical facts are not all the facts." },
+    { "id": "c2", "front": "Who proposed the knowledge argument, and when?", "back": "Frank Jackson, 1982 (with a follow-up in 1986)." },
+    { "id": "c3", "front": "What is the ability hypothesis?", "back": "Mary gains know-how (imagining, recognising red), not a new fact. Associated with Lewis and Nemirow." },
+    { "id": "c4", "front": "What did Jackson later do about his own argument?", "back": "He rejected it, holding that strong representationalism, a physicalist position, can answer it." },
+    { "id": "c5", "front": "What is a philosophical zombie?", "back": "A physical duplicate of you that behaves exactly as you do but has no conscious experience." },
+    { "id": "c6", "front": "Who developed the zombie argument at length, and where?", "back": "David Chalmers, The Conscious Mind (1996). Kirk had devised such arguments in 1974." },
+    { "id": "c7", "front": "What are the steps of the zombie argument?", "back": "Zombies are conceivable; what is conceivable is possible; if zombies are possible, consciousness is more than physical; so physicalism is false." },
+    { "id": "c8", "front": "What is the conceivability principle?", "back": "What can be clearly conceived is metaphysically possible." },
+    { "id": "c9", "front": "What did Gregory, Hendrickx and Turner (2022) find?", "back": "82.1% of a general US sample had the intuition that Mary does not know what it is like to see red before release (one study, not replicated)." }
+  ],
+  "reflection": "Think of something you know about only from description, such as a food you have never tasted or a place you have never been. If you then experienced it, what exactly would you gain? A new fact, a new skill, or a new way of knowing something you already knew?",
+  "deeper": [
+    { "kind": "Paper", "title": "Jackson (1982), Epiphenomenal qualia", "url": "https://doi.org/10.2307/2960077", "why": "The original argument, short and clear." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, Qualia: The Knowledge Argument", "url": "https://plato.stanford.edu/entries/qualia-knowledge/", "why": "Covers all the replies, including Jackson's own change of mind." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, Zombies", "url": "https://plato.stanford.edu/entries/zombies/", "why": "The companion read on the zombie argument. No free video lecture on zombies was found." },
+    { "kind": "Text", "title": "MIT OpenCourseWare 24.09, session 21: Jackson's knowledge argument", "url": "https://ocw.mit.edu/courses/24-09-minds-and-machines-fall-2011/resources/mit24_09f11_lec21/", "why": "Lecture notes (text only, not video) on Mary's room." }
+  ]
+}

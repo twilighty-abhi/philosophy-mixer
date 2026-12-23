@@ -29,6 +29,16 @@ Sleep researchers score sleep in four stages. The first three are grouped togeth
 - **N3** is **slow-wave sleep** or deep sleep. The EEG shows large, slow waves.
 - **REM sleep**, short for rapid eye movement sleep, looks very different. The EEG looks almost like waking. The eyes move rapidly. And most skeletal muscles lose their tone, a state called **REM atonia**.
 
+## Three signals tell the stages apart
+
+A sleep laboratory does not rely on brain waves alone. It records three things at once: brain waves, eye movements and muscle tone.
+
+You need all three. Brain waves on their own cannot easily tell REM sleep from being awake, because in both the waves are fast and small. Eye movements do not settle it either, since the eyes move in both. Muscle tone does. An awake person has muscle tone; a person in REM has almost none. So "fast brain waves, darting eyes, slack muscles" means REM, and "fast brain waves, darting eyes, normal tone" means awake.
+
+The NREM stages are told apart mainly by the brain waves: slowing in N1, spindles and K-complexes in N2, large slow waves in N3.
+
+## The chemistry of the switch
+
 Neurons that release chemical messengers also behave differently across these states. In REM sleep, **acetylcholine** is high, while **noradrenaline** and **serotonin** are low. Circuits in the brainstem and hypothalamus act like a switch, flipping the brain between waking and sleep.
 
 ## How REM sleep was found
@@ -49,7 +59,9 @@ The cycles are not identical. Early in the night, cycles contain more deep N3 sl
 
 The pattern also changes across life. Infants have more REM sleep, and deep sleep declines with age.
 
-Explore a whole night below. Play it through, or drag the time slider, and watch the traces change with each stage. Then switch to the older-adult night and compare the deep sleep.
+A graph of sleep stage across a night is called a **hypnogram**. Time runs from left to right. The stages are stacked from awake at the top down to deep N3 at the bottom, with REM drawn just below waking because its brain waves look so similar.
+
+Explore a whole night below. Play it through, or drag the time slider, and watch the traces change with each stage. Look for three things: how quickly the first dive into N3 happens, how the deep-sleep blocks shrink across the night, and how the REM bars get longer. Then switch to the older-adult night and compare the deep sleep.
 
 ```viz
 sleep-hypnogram-night
@@ -89,6 +101,8 @@ The most influential brain-based theory came in 1977.
 ```study
 {"who": "Hobson and McCarley", "year": "1977", "title": "The brain as a dream state generator: an activation-synthesis hypothesis of the dream process. American Journal of Psychiatry", "method": "A theory paper, built on recordings from the brainstems of cats.", "sample": "Not an experiment on people; based on animal recordings.", "result": "Proposed that dreams are the cortex trying to make sense of essentially random activation coming up from the brainstem during REM sleep.", "status": "disputed", "statusNote": "Dreaming without REM, and evidence from damage to forebrain areas, challenge the theory. The research brief takes this status from later reviews that were not checked for this course.", "href": "https://doi.org/10.1176/ajp.134.12.1335"}
 ```
+
+Finding dreams outside REM was a problem for this theory. If dreams were simply the cortex interpreting the brainstem's REM activity, dreaming should be largely confined to REM.
 
 Later accounts added two things. Systems in the forebrain, not just the brainstem, help generate dreams. And dreams tend to reflect what concerns you while awake, an idea called the **continuity hypothesis**.
 

@@ -50,6 +50,8 @@ In order along the timeline:
 
 The first four are called **antecedent-focused**, because they act before the emotion is fully formed. The fifth is **response-focused**: it works on an emotion that is already under way.
 
+Walk the presentation through the timeline. Asking to present another day is situation selection. Asking a friend to sit in the front row is situation modification: you still go, but the room is different. Looking at friendly faces is attentional deployment. Telling yourself it is practice is cognitive change. Slowing your breathing once your heart is racing, or hiding your shaking hands, is response modulation. Five families, five different moments.
+
 Try placing each presentation strategy on the timeline.
 
 ```viz
@@ -87,12 +89,16 @@ The numbers are effect sizes, written **d**. You can read them as how far, on av
 {"title": "How well each family of strategies worked (Webb, Miles and Sheeran 2012)", "rows": [{"label": "Cognitive change", "value": 0.36}, {"label": "Response modulation", "value": 0.16}, {"label": "Attentional deployment", "value": 0.0}, {"label": "Distraction", "value": 0.27, "group": "attention"}, {"label": "Concentration", "value": -0.26, "group": "attention"}], "caption": "Average effect sizes (d+) from 306 experimental comparisons. The indented rows are two strategies inside attentional deployment: they pull in opposite directions, which is why the family as a whole averages zero. This lesson has no figures for the two situation families."}
 ```
 
+Effect sizes are averages across many experiments, people and situations. A d of 0.36 does not mean reappraisal reduces every emotion by a fixed amount for everyone. It means that, averaged across the experiments pooled, the strategy shifted emotional outcomes in the intended direction compared with the comparison conditions, with a lot of variation around that average.
+
 Look at attentional deployment. Its overall average of zero hides two strategies that cancel each other out. That is the most useful lesson in the chart: the family is less important than the specific tactic.
 
 ```myth
 Myth: Distraction is a bad way to cope.
 Fact: In the meta-analysis, distraction had a modest positive effect (d+ = 0.27). It can be a sensible short-term tool, though it is not a long-term fix.
 ```
+
+The chart also shows why the families are a map, not a ranking. Two strategies can sit in the same family and act at the same moment yet push the emotion in opposite directions. When you choose a strategy, choose the specific tactic, not just the family.
 
 ## Do habitual reappraisers do better?
 
@@ -112,6 +118,13 @@ The process model does not tell you which strategy is best. It gives you a set o
 - Where is my attention going, and is that helping?
 - Is there another way to read what is happening?
 - If the feeling is already here, what can I do with it?
+
+Those questions also help when a strategy fails. If reframing a worry is not working, you can move along the timeline: change where your attention goes, change the situation, or work on your body's response. Having more than one family to draw on is what makes the map useful.
+
+```myth
+Myth: People who are good at regulating their emotions simply have fewer of them.
+Fact: Good regulators still feel things. What marks them out is managing their emotions effectively and flexibly.
+```
 
 The point is not to have fewer emotions. People who regulate well still feel things. They have more than one way to respond, and they use the one that fits.
 

@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What was Gergen's main claim in \"Social psychology as history\" (1973)?",
+      "options": [
+        "Social psychology is not a science at all",
+        "Culture makes no difference to behaviour",
+        "Social findings may reflect their historical moment, and learning about them can change the behaviour they describe",
+        "All social findings are universal"
+      ],
+      "answer": 2,
+      "explain": "Gergen accepted that the methods are scientific, but argued theories of social behaviour mainly reflect contemporary history. The point is debated, since many findings seem stable across decades."
+    },
+    {
+      "id": "q2",
+      "q": "In Nisbett and colleagues' distinction, what does holistic thinking involve?",
+      "options": [
+        "Attending to the whole scene and the relationships within it",
+        "Focusing on the main object and its category",
+        "Thinking emotionally rather than logically",
+        "Ignoring the context of events"
+      ],
+      "answer": 0,
+      "explain": "Holistic thinking attends to the whole field and explains events by context. Analytic thinking focuses on objects and categories. How well the East-West differences replicate is still open."
+    },
+    {
+      "id": "q3",
+      "q": "Kenneth Clark's work on children's racial identification was cited in which landmark case?",
+      "options": [
+        "The Nuremberg trials",
+        "Brown v. Board of Education (1954)",
+        "A 1990s drug trial",
+        "The Army testing programme of 1917 to 1919"
+      ],
+      "answer": 1,
+      "explain": "It was one of seven works cited in footnote 11 of the Brown v. Board of Education ruling, according to the NAACP Legal Defense Fund."
+    },
+    {
+      "id": "q4",
+      "q": "What did Many Labs 2 find about WEIRD and less WEIRD samples?",
+      "options": [
+        "Findings almost always failed in less WEIRD samples",
+        "Findings only worked in WEIRD samples",
+        "Variation depended more on the effect being studied than on the sample, with little difference between WEIRD and less WEIRD cultures",
+        "It did not include any samples outside the United States"
+      ],
+      "answer": 2,
+      "explain": "Across 125 samples from 36 countries and territories, how a result came out depended mostly on which finding was tested. That is a reminder that generalisation has to be checked with evidence, in both directions."
+    },
+    {
+      "id": "q5",
+      "q": "Why is diversity in research samples a question of validity, not only of fairness?",
+      "options": [
+        "Because diverse samples are always larger",
+        "Because a finding tested on one kind of person may not hold for others, and nobody knows until it is tested",
+        "Because journals require it",
+        "Because diverse samples always produce bigger effects"
+      ],
+      "answer": 1,
+      "explain": "Validity includes whether a finding applies beyond the people studied. If whole groups were never studied, the finding's reach is unknown."
+    }
+  ],
+  "written": {
+    "prompt": "Pick one finding from this module so far. Ask the three questions: who was studied, who is missing, and when? Explain in four or five sentences what each answer tells you about how far the finding can be trusted to apply.",
+    "guidance": "A good answer names a specific finding (for example Little Albert, Woods and colleagues' reaction times, Tay and Diener, or Many Labs 2) and states its actual sample. It identifies concrete groups that were not included and considers whether the time of the study matters, as Gergen argued. It distinguishes between \"this finding is wrong\" and \"this finding has not been tested for these people\", and suggests what kind of study would extend it."
+  },
+  "cards": [
+    { "id": "c1", "front": "Who was the first woman to earn a PhD in psychology?", "back": "Margaret Floy Washburn, Cornell, 1894." },
+    { "id": "c2", "front": "What happened to Mary Whiton Calkins at Harvard, and what did she later become?", "back": "She completed the PhD requirements in the mid-1890s but was refused the degree because she was a woman. She later became APA president (1905)." },
+    { "id": "c3", "front": "Who was the first African American to earn a PhD in psychology?", "back": "Francis Sumner, Clark University, 14 June 1920." },
+    { "id": "c4", "front": "What did the Clark doll studies examine, and where were they cited?", "back": "How young Black children identified racially. Kenneth Clark's work was cited in footnote 11 of Brown v. Board of Education (1954)." },
+    { "id": "c5", "front": "What is cultural psychology?", "back": "The study of how culture and mind shape each other." },
+    { "id": "c6", "front": "Holistic versus analytic thinking?", "back": "Attending to the whole scene and relationships versus focusing on objects and categories (Nisbett and colleagues 2001)." },
+    { "id": "c7", "front": "What did Gergen (1973) claim?", "back": "Social psychology's findings may reflect their historical period, and knowing about them can change behaviour." },
+    { "id": "c8", "front": "What did Many Labs 2 find overall?", "back": "15 of 28 findings (54%) replicated; median effect size fell from about 0.60 to about 0.15; little difference between WEIRD and less WEIRD samples." },
+    { "id": "c9", "front": "What three questions should you ask of any finding?", "back": "Who was studied? Who is missing? When was it done?" }
+  ],
+  "reflection": "Think about the groups you belong to: your country, language, age, education. If psychology had been built mainly on people like you, which of its conclusions might fit you well and which might fit others badly? And the reverse?",
+  "deeper": [
+    { "kind": "Paper", "title": "Gergen (1973), Social psychology as history", "url": "https://doi.org/10.1037/h0034436", "why": "A short, provocative argument that still raises a useful alarm." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, section 1.2: History of psychology", "url": "https://openstax.org/books/psychology-2e/pages/1-2-history-of-psychology", "why": "Free. Mentions Washburn, Calkins, Sumner and the Clarks' doll studies. No free lecture on culture and thinking or on exclusion in psychology was found." }
+  ]
+}

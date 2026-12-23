@@ -78,6 +78,8 @@ There are two strengths of identity claim.
 
 **Token identity** is weaker. It says each *particular* mental event is some physical event, but different kinds of brain state might realise the same kind of mental state.
 
+An example makes the difference clear. Type identity says that every pain, in anyone, is the same kind of neural event, so that a scientist could in principle look for "the pain state" in any brain. Token identity says only that your pain right now is some event in your brain, and my pain is some event in mine, without promising that the two are the same kind of event.
+
 Type identity is the stronger claim, and it is the one that ran into trouble. Lesson 3 shows why.
 
 ```myth
@@ -87,7 +89,11 @@ Fact: It says thoughts are brain processes, which are organised patterns of acti
 
 ## The argument most physicalists rely on
 
-Behaviourism and identity theory are specific views. Behind them sits a general argument for physicalism, the **causal-closure argument**. Here it is in four steps. As in lesson 1, decide which step you would reject.
+Behaviourism and identity theory are specific views. Behind them sits a general argument for physicalism, the **causal-closure argument**.
+
+Start with something ordinary. You are thirsty, you want water, and your arm reaches for the glass. The wanting seems to be part of the cause. Now trace the arm movement back. Muscles contracted because nerves fired; nerves fired because of activity in your brain; that activity had its own physical causes. At no point does the story seem to need anything that is not physical.
+
+So where does the wanting fit? If it is something non-physical, it seems to have nothing left to do, because the physical story is already complete. The tidiest answer is that the wanting *is* one of those physical events. Here is that reasoning in four steps. As in lesson 1, decide which step you would reject.
 
 ```viz phil-argument-map
 {"title": "The causal-closure argument for physicalism: which step would you reject?", "premises": [{"text": "Mental events cause physical events. My wanting water makes my arm reach for the glass.", "reject": [{"position": "epiphenomenalism", "who": "a form of property dualism", "view": "Mental events are caused by the brain but cause nothing physical. Your wanting is real, but the arm is moved by brain events alone.", "reply": "Then your wanting water plays no part in your drinking. It is also hard to explain why we talk about our experiences if they never affect anything."}]}, {"text": "Every physical event has a sufficient physical cause. This is causal closure.", "reject": [{"position": "interactionist dualism", "who": "Descartes's view; Chalmers later calls it Type-D", "view": "Physics is not a closed system. A non-physical mind adds causes that physics alone does not contain.", "reply": "Some point to quantum events as a gap where a mind could act. Most physicists and philosophers doubt that helps."}]}, {"text": "Physical events are not systematically caused twice over (no overdetermination).", "reject": [{"position": "accepting systematic overdetermination", "who": "one way a dualist could reject step 3", "view": "Your arm movement has two sufficient causes, a physical one and a mental one, every time.", "reply": "Jaegwon Kim's causal exclusion worry: if the physical cause is already enough, the non-physical mental cause does no work."}]}], "conclusion": "So mental events must be physical events.", "accept": [{"position": "physicalism", "who": "for example, the identity theory", "view": "Mental causes are physical causes. Your wanting water moves your arm because the wanting is itself a brain process.", "reply": "Critics say the argument assumes what it sets out to prove. And physicalism still owes an explanation of why brain processes feel like anything (week 2)."}], "caption": "Critics of the argument mostly reject step 2 or step 3, or say it begs the question. No choice here is marked correct."}

@@ -38,6 +38,8 @@ Before you can recognise objects, your brain has to decide which bits of the sce
 - **Common fate:** things that move together are grouped.
 - **Figure and ground:** you split a scene into an object and the background behind it.
 
+You use these rules constantly. Eight dots in a row, spaced in pairs, look like four pairs, not eight dots: proximity. The same row with alternating colours looks like two interleaved sets: similarity. A circle drawn with a small gap still looks like a circle: closure. In each case your brain is guessing which pieces belong to the same object.
+
 Their slogan was that the whole is different from the sum of its parts. The rules describe what happens rather than explaining why, but modern work, summarised in a 2012 review by Wagemans and colleagues, links them to how the visual system estimates the structure of objects.
 
 ```myth

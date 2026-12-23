@@ -86,7 +86,7 @@ neuron-count-grid
 
 The surprising part of the count is not the total. It is where the neurons sit.
 
-The **cerebellum**, a separate structure below the main mass of the brain (week 3 maps it), weighs about 154 g, roughly 10 percent of the brain. Yet it holds about 69 billion neurons: roughly 80 percent of the total. The **cerebral cortex**, the large wrinkled outer sheet most people picture when they think of "the brain", has about 16 billion.
+The **cerebellum**, a structure at the back of the brain (week 3 maps it), weighs about 154 g, roughly 10 percent of the brain. Yet it holds about 69 billion neurons: roughly 80 percent of the total. The **cerebral cortex**, the large wrinkled outer sheet most people picture when they think of "the brain", has about 16 billion.
 
 That does not make the cerebellum four times as important as the cortex. Neuron number is not the same as importance. The cerebellum packs in enormous numbers of tiny cells. It contributes to coordination and, as research increasingly suggests, to thinking as well.
 

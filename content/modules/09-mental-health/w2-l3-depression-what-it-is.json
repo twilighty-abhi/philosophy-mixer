@@ -1,0 +1,89 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What does DSM-5's counting rule for a major depressive episode require?",
+      "options": [
+        "Any one of nine symptoms for a few days",
+        "All nine symptoms for at least a month",
+        "At least five of nine symptoms for at least two weeks, including depressed mood or loss of interest or pleasure",
+        "Two days of sadness after a stressful event"
+      ],
+      "answer": 2,
+      "explain": "Five of nine, for at least two weeks, with at least one core symptom. The symptoms must also cause distress or impairment and not be better explained by a substance or medical condition."
+    },
+    {
+      "id": "q2",
+      "q": "Fried and Nesse (2015) analysed 3,703 patients with depression. What did they find?",
+      "options": [
+        "Three clear subtypes of depression",
+        "1,030 unique symptom profiles, most shared by five people or fewer",
+        "That nearly everyone had the same 52 symptoms",
+        "That the most common profile described over half the patients"
+      ],
+      "answer": 1,
+      "explain": "1,030 profiles, 864 of them shared by five or fewer people. The most common profile described only 1.8% of patients."
+    },
+    {
+      "id": "q3",
+      "q": "A twin study estimates the heritability of depression at 40%. What does that mean?",
+      "options": [
+        "40% of each person's depression is caused by genes",
+        "40% of the variation in depression in that population is associated with genetic differences between people",
+        "Depression is fixed at birth for 40% of people",
+        "40% of people carry a depression gene"
+      ],
+      "answer": 1,
+      "explain": "Heritability is a population statistic about variation. It says nothing about the share of one person's illness that is 'genetic', and it can change with the population and setting."
+    },
+    {
+      "id": "q4",
+      "q": "What did the Howard and colleagues (2019) genome-wide study find?",
+      "options": [
+        "A single gene that causes depression",
+        "No genetic signal at all",
+        "Genetic effects only in men",
+        "102 independent variants, each of tiny effect"
+      ],
+      "answer": 3,
+      "explain": "From 807,553 people, 102 variants were found, each adding a sliver of risk. 87 remained significant in a separate sample of more than 1.3 million people."
+    },
+    {
+      "id": "q5",
+      "q": "In Kendler and colleagues' Swedish twin study, how did heritability estimates differ by sex?",
+      "options": [
+        "42% in women and 29% in men",
+        "29% in women and 42% in men",
+        "The same for both, at 37%",
+        "Near zero for both"
+      ],
+      "answer": 0,
+      "explain": "42% in women and 29% in men, a difference the authors found significant. An earlier pooled estimate of 37% falls between them."
+    }
+  ],
+  "written": {
+    "prompt": "Two people have the same total score on a depression questionnaire. In four or five sentences, explain why they might still have very different experiences, and why that matters for research and support. Use at least one finding from this lesson.",
+    "guidance": "A good answer explains that a total score adds up different symptoms, so two people can reach the same number with different combinations, or with opposite symptoms such as insomnia versus oversleeping. It cites Fried and Nesse's 1,030 profiles among 3,703 patients, or Fried's finding that seven scales cover 52 symptoms with low overlap. It says that research using totals may hide different clinical pictures and that results from one scale may not carry over to another. It notes that people with different patterns may need different kinds of support, without giving treatment advice."
+  },
+  "cards": [
+    { "id": "c1", "front": "What are the two core symptoms of a major depressive episode?", "back": "Depressed mood, and loss of interest or pleasure (anhedonia). At least one is required." },
+    { "id": "c2", "front": "What is anhedonia?", "back": "Loss of interest or pleasure." },
+    { "id": "c3", "front": "What is the DSM-5 counting rule for a major depressive episode?", "back": "At least five of nine symptoms for at least two weeks, including at least one core symptom." },
+    { "id": "c4", "front": "What did Fried and Nesse (2015) show?", "back": "3,703 patients with depression had 1,030 different symptom profiles; the most common described only 1.8%." },
+    { "id": "c5", "front": "What did Fried (2017) find about depression rating scales?", "back": "Seven common scales covered 52 different symptoms; 40% appeared in only one scale and 12% in all seven." },
+    { "id": "c6", "front": "What is heritability?", "back": "The share of variation in a trait within a population that is associated with genetic differences. Not a fact about one person." },
+    { "id": "c7", "front": "Twin-study heritability of major depression?", "back": "42% in women and 29% in men (Kendler 2006); 37% pooled across five twin studies (Sullivan 2000)." },
+    { "id": "c8", "front": "What is a DALY?", "back": "A disability-adjusted life year: a year of healthy life lost through early death or living with illness." },
+    { "id": "c9", "front": "What share of global health burden did mental disorders account for in 2019?", "back": "4.9% of all DALYs (125.3 million), up from 3.1% in 1990." },
+    { "id": "c10", "front": "Lifetime mood disorder prevalence and median onset age in the US survey?", "back": "20.8%, with a median onset age of 30." }
+  ],
+  "reflection": "Think about how you have heard the word 'depressed' used in everyday conversation. After this lesson, how would you explain to a friend the difference between a low patch and the clinical meaning, without trying to diagnose anyone?",
+  "deeper": [
+    { "kind": "Paper", "title": "Fried and Nesse (2015), Depression is not a consistent syndrome", "url": "https://doi.org/10.1016/j.jad.2014.10.010", "why": "Shows why 'depression' is not one uniform thing." },
+    { "kind": "Chapter", "title": "Noba Project, Mood disorders", "url": "https://nobaproject.com/modules/mood-disorders", "why": "Free and readable." },
+    { "kind": "Lecture", "title": "Open Yale PSYC 110, lecture 18 (guest Susan Nolen-Hoeksema)", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-18", "why": "Covers unipolar depression, statistics by age and gender, and theories and treatments. Recorded in 2007, so check it against this lesson." },
+    { "kind": "Lecture", "title": "MIT 9.00SC, Psychopathology II", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/psychopathology-ii/", "why": "Covers depression diagnosis, its neural basis and treatment." },
+    { "kind": "Video", "title": "Sapolsky on depression (Stanford talk)", "url": "https://www.youtube.com/watch?v=NOAgplgTxfc", "why": "Optional and popular in style. Some of its ideas have since been revised." },
+    { "kind": "Text", "title": "NIMH, Depression", "url": "https://www.nimh.nih.gov/health/topics/depression", "why": "A plain-language overview from the US National Institute of Mental Health." }
+  ]
+}

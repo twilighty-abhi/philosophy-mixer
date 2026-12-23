@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What is the main difference between fear and anxiety?",
+      "options": [
+        "Fear is about a threat that is present now; anxiety is about a possible future threat",
+        "Fear is normal; anxiety is always a disorder",
+        "Anxiety is about physical danger only; fear is about social situations",
+        "There is no difference; they are two words for the same thing"
+      ],
+      "answer": 0,
+      "explain": "Fear responds to a present, identifiable threat. Anxiety anticipates a threat that might come. Both are normal alarm systems; disorder is about excess, persistence and impairment."
+    },
+    {
+      "id": "q2",
+      "q": "On the inhibitory learning account, what does extinction do to the original fear memory?",
+      "options": [
+        "Erases it completely",
+        "Leaves it in place and builds a new, competing safe memory",
+        "Strengthens it",
+        "Moves it into long-term storage where it cannot be reached"
+      ],
+      "answer": 1,
+      "explain": "Craske and colleagues argue the old memory remains and a new one competes with it. That is why fear can return after a long gap or in a new place."
+    },
+    {
+      "id": "q3",
+      "q": "In Clark's cognitive model, what drives a panic attack?",
+      "options": [
+        "A single gene for panic",
+        "Lack of sleep",
+        "A harmless bodily sensation being misread as a catastrophe, which raises arousal further",
+        "Avoiding crowded places"
+      ],
+      "answer": 2,
+      "explain": "Catastrophic misinterpretation: a racing heart is read as a heart attack, the fear raises arousal, and the stronger sensation seems to confirm the belief."
+    },
+    {
+      "id": "q4",
+      "q": "In Cook and Mineka's 1990 study, observer monkeys watched edited videos of a model reacting fearfully. What did they learn?",
+      "options": [
+        "Fear of both toy snakes and artificial flowers",
+        "Fear of artificial flowers only",
+        "No fear of anything",
+        "Fear of toy snakes, but not of artificial flowers"
+      ],
+      "answer": 3,
+      "explain": "They learned fear of snakes but not flowers. This fits the idea of preparedness, though the strength of the human evidence for it is uncertain."
+    },
+    {
+      "id": "q5",
+      "q": "A 2018 meta-analysis of 41 placebo-controlled trials found what for CBT for anxiety-related disorders?",
+      "options": [
+        "No benefit over placebo",
+        "A moderate benefit over placebo overall (g = 0.56), larger for some conditions than others",
+        "A cure in almost every patient",
+        "That exposure-based protocols were significantly better than every other kind"
+      ],
+      "answer": 1,
+      "explain": "The overall effect was moderate. It was large for OCD, generalised anxiety and acute stress, smaller for panic, social anxiety and PTSD. Exposure-based protocols had larger effects, but the difference was not statistically significant."
+    }
+  ],
+  "written": {
+    "prompt": "In four or five sentences, explain why avoiding a feared situation tends to keep anxiety going, and how the inhibitory learning account explains why fear can return even after successful exposure.",
+    "guidance": "A good answer says that escape brings quick relief, which rewards avoidance and makes it more likely next time. It says avoidance also stops the person learning that the feared outcome would not happen. It explains that, on the inhibitory learning account, extinction builds a new safe memory that competes with the original fear memory rather than erasing it. It names spontaneous recovery (after a gap) or renewal (in a new place) as situations where the old memory can win again. A strong answer notes that whether tactics built on this account improve clinical results is unsettled."
+  },
+  "cards": [
+    { "id": "c1", "front": "Fear versus anxiety?", "back": "Fear: response to a present threat. Anxiety: anticipation of a possible future threat." },
+    { "id": "c2", "front": "Lifetime prevalence and median onset age of anxiety disorders in the US survey?", "back": "28.8% lifetime; median onset about 11 years." },
+    { "id": "c3", "front": "What did Mineka and Cook (1993) show?", "back": "Monkeys acquired significant fear of snakes after one session of watching a model monkey react fearfully." },
+    { "id": "c4", "front": "What is preparedness?", "back": "A proposed evolved readiness to learn fears of ancestral threats (snakes, spiders, heights, angry faces) easily. Influential but contested." },
+    { "id": "c5", "front": "What is catastrophic misinterpretation?", "back": "Clark's (1986) idea that panic comes from misreading harmless bodily sensations as signs of disaster." },
+    { "id": "c6", "front": "Why does avoidance keep anxiety going?", "back": "Relief rewards escaping, and the feared outcome is never tested." },
+    { "id": "c7", "front": "What is the inhibitory learning account of exposure?", "back": "Extinction builds a new, competing safe memory rather than erasing the original fear memory (Craske and colleagues 2014)." },
+    { "id": "c8", "front": "Spontaneous recovery versus renewal?", "back": "Spontaneous recovery: fear returns after a time gap. Renewal: fear returns in a new context." },
+    { "id": "c9", "front": "Twin-study heritability estimates for panic disorder and generalised anxiety disorder?", "back": "About 0.43 and 0.32 (Hettema and colleagues 2001)." }
+  ],
+  "reflection": "Think of a mild fear or worry of your own, such as public speaking or phone calls. Can you spot a small avoidance habit that brings relief in the moment? Using this lesson's ideas, what might that relief be teaching you?",
+  "deeper": [
+    { "kind": "Paper", "title": "Craske and colleagues (2014), Maximizing exposure therapy: an inhibitory learning approach", "url": "https://doi.org/10.1016/j.brat.2014.04.006", "why": "The main statement of modern exposure theory." },
+    { "kind": "Chapter", "title": "Noba Project, Anxiety and related disorders", "url": "https://nobaproject.com/modules/anxiety-and-related-disorders", "why": "A free, readable chapter." },
+    { "kind": "Lecture", "title": "Open Yale PSYC 110, lecture 19 (Paul Bloom)", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-19", "why": "Its anxiety chapter covers generalised anxiety, phobias and OCD." },
+    { "kind": "Text", "title": "NIMH, Anxiety disorders", "url": "https://www.nimh.nih.gov/health/topics/anxiety-disorders", "why": "A plain-language overview from the US National Institute of Mental Health." }
+  ]
+}

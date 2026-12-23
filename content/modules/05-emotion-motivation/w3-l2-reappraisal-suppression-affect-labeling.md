@@ -27,6 +27,16 @@ Myth: Reappraisal just means thinking positively.
 Fact: It means finding a more accurate or more helpful meaning. Forced positivity, telling yourself everything is wonderful when it is not, can feel false.
 ```
 
+## Same moment, two strategies
+
+Picture a work dinner. Your manager makes a cutting remark about your project in front of everyone, and you feel the heat rise in your face.
+
+With **reappraisal**, you change what the remark means: "she is under pressure about the deadline, and this is about her stress more than my work." You act early, on the meaning, so the anger may never fully form. The target is the feeling itself.
+
+With **suppression**, you keep a polite smile and an even voice. Nobody at the table can tell. But the anger is still there, and you are now holding it in. The target is the display, not the feeling.
+
+Both can be the right move at that table. But they work on different parts of the emotion, so they should not be expected to have the same effects. Done as a habit, the difference shows up in Gross and John's questionnaire studies from last lesson: people who habitually suppressed reported less positive emotion, more negative emotion and worse relationships. Those findings are correlations, so they do not prove that suppression caused the problems.
+
 ## Reappraisal in the brain scanner
 
 ```study
@@ -56,6 +66,8 @@ A brain study with 15 people cannot tell you whether reappraisal helps ordinary 
 
 That last finding is reassuring: feeling better did not come with weaker intentions to take precautions.
 
+The design of this study is as important as its result. Because the methods were fixed and reviewed before any data came in, the researchers could not adjust their analysis after seeing what worked. Because it ran in 87 countries and regions, the result is not the quirk of one university's students. And because it had two kinds of control condition, the benefit cannot simply be put down to being given something to do.
+
 ## What the meta-analysis says
 
 The meta-analysis from last lesson, by Webb, Miles and Sheeran (2012), also broke the strategies down more finely. This is where the simple story starts to crack.
@@ -74,6 +86,8 @@ Fact: Hiding your expression can modestly reduce displayed emotion, and can be u
 ```check
 {"id": "suppress", "q": "In Webb and colleagues' meta-analysis, which form of suppression had a moderate positive effect?", "options": ["Suppressing the experience of the emotion", "Suppressing thoughts about it", "Suppressing its outward expression"], "answer": 2, "explain": "Suppressing expression had d+ = 0.32. Suppressing the experience (−0.04) and the thought (−0.12) did not reduce emotional outcomes."}
 ```
+
+What counts as "working" also depends on the outcome you care about. If the goal is what other people see, hiding your expression does that job. If the goal is how you feel inside, the picture changes: in many studies, suppression leaves the feeling itself unchanged. A single average effect size cannot tell you which of those you were after.
 
 ## Habits and mental health
 
@@ -95,6 +109,8 @@ The third strategy is the simplest. In one experiment, people looked at emotiona
 
 A 2018 review by Torre and Lieberman describes affect labelling as **implicit emotion regulation**: it works without you trying to feel better. You are just describing what is there. Whether it produces benefits in real life as large as other strategies is still being studied.
 
+This links back to emotional granularity from week 1. "I feel bad" is a label, but a vague one. "I feel embarrassed and a bit angry" is more precise. Whether more precise labels produce bigger effects is not settled, but labelling and granularity are clearly related ideas: both are about putting experience into words.
+
 ```myth
 Myth: Naming your feeling makes it vanish.
 Fact: The effects in studies are modest, and there may be unpublished attempts that found nothing. Naming a feeling can help, but it is not a switch.
@@ -107,6 +123,8 @@ Reappraisal and labelling have better support than suppression, and reappraisal 
 - Hiding your expression is not the same as trying not to feel, and the two had very different effects.
 - Most of the brain findings come from single small studies.
 - The mental health links are correlations.
+
+If you want one practical habit from this lesson, it is to notice which part of an emotion you are working on: its meaning, its display, or the thoughts that keep it going. Each strategy here targets a different one.
 
 Treat each strategy as a tool that fits some situations better than others. The next lesson takes that idea further.
 

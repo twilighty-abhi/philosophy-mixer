@@ -1,0 +1,87 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "For Aristotle, eudaimonia is best described as:",
+      "options": [
+        "A passing feeling of pleasure",
+        "Flourishing: living well through virtuous activity over a whole life",
+        "Obedience to divine law",
+        "Wealth and good fortune"
+      ],
+      "answer": 1,
+      "explain": "Eudaimonia describes a whole life lived actively and well, in accordance with virtue. It is not a mood or a stroke of luck."
+    },
+    {
+      "id": "q2",
+      "q": "Which is the best description of Aristotle's doctrine of the mean?",
+      "options": [
+        "Always do the moderate, middle-strength thing",
+        "Take the average of what other people do",
+        "Each virtue is the appropriate response between a deficiency and an excess, relative to the person and situation",
+        "Avoid strong emotions"
+      ],
+      "answer": 2,
+      "explain": "The mean is not a numerical midpoint or a call for mildness. Strong anger at serious injustice can be the mean; it depends on the situation."
+    },
+    {
+      "id": "q3",
+      "q": "Which of these is one of Anscombe's stated theses in \"Modern moral philosophy\" (1958)?",
+      "options": [
+        "Utilitarianism is the correct moral theory",
+        "The moral \"ought\" should be dropped, if psychologically possible, because it survives from a framework of divine law",
+        "Virtue is useless without rules",
+        "Ethics should be replaced by experimental psychology"
+      ],
+      "answer": 1,
+      "explain": "She argued that moral obligation and the moral \"ought\" are remnants of a divine-law framework and should be dropped \"if this is psychologically possible\". The idea that she told ethics to return to virtue is a later gloss."
+    },
+    {
+      "id": "q4",
+      "q": "In Darley and Batson's study, 63% of students in low hurry helped. What share helped in the high-hurry condition?",
+      "options": [
+        "10%",
+        "45%",
+        "53%",
+        "63%, the same"
+      ],
+      "answer": 0,
+      "explain": "10%. 45% was the intermediate condition, and 53% was the share among students giving the Good Samaritan talk, a difference that was not statistically significant."
+    },
+    {
+      "id": "q5",
+      "q": "Which is a reply virtue ethicists give to the situationist challenge?",
+      "options": [
+        "Social psychology experiments are always fake",
+        "A virtue is a multi-track disposition that single experiments may not capture, and full virtue was always meant to be rare",
+        "Character has nothing to do with behaviour",
+        "Situations never affect behaviour"
+      ],
+      "answer": 1,
+      "explain": "Replies include that the studies may not test the many-sided dispositions a virtue involves, that traits can be \"frail and fragmentary\" and still be virtues (Adams), and that Aristotle's ideal is demanding."
+    }
+  ],
+  "written": {
+    "prompt": "Choose a virtue you would like to have more of. In four or five sentences, describe its deficiency and its excess, give an example of a situation where the mean would be hard to find, and say how a situationist might challenge the claim that you already have this virtue.",
+    "guidance": "A good answer names a virtue and a plausible deficiency and excess; shows that the mean depends on the situation rather than being a fixed midpoint; mentions practical wisdom or habituation; uses the Good Samaritan finding or similar to raise the situationist worry; and notes a reply, such as that virtue is demanding and rare or that traits can be fragmentary."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is virtue ethics?", "back": "An approach that makes character, not acts or outcomes, the main object of moral evaluation." },
+    { "id": "c2", "front": "What is eudaimonia?", "back": "Flourishing or living well: activity in accordance with virtue over a whole life (Aristotle)." },
+    { "id": "c3", "front": "What is phronesis?", "back": "Practical wisdom: the skill of seeing what matters in a situation and acting on it." },
+    { "id": "c4", "front": "What is Aristotle's doctrine of the mean?", "back": "Each virtue lies between a deficiency and an excess, relative to the person and situation (courage between cowardice and recklessness)." },
+    { "id": "c5", "front": "How do we become virtuous, according to Aristotle?", "back": "By habituation: practice, starting with imitation, which develops practical wisdom over time." },
+    { "id": "c6", "front": "What was Anscombe's complaint about the moral \"ought\"?", "back": "It is a remnant of a divine-law framework and makes little sense without a lawgiver; drop it \"if this is psychologically possible\"." },
+    { "id": "c7", "front": "What is the situationist challenge?", "back": "Social psychology suggests behaviour is driven more by situations than by stable character traits (Harman 1999, Doris 2002)." },
+    { "id": "c8", "front": "What did Darley and Batson (1973) vary, and what mattered?", "back": "Hurry (three levels) and talk topic. Only hurry was significant: 63% helped with low hurry, 10% with high." },
+    { "id": "c9", "front": "What is contractualism?", "back": "An act is wrong if it breaks principles no one could reasonably reject (Scanlon)." },
+    { "id": "c10", "front": "Normative ethics versus metaethics?", "back": "Normative: what is right or wrong. Metaethics: what moral claims are (facts, attitudes or errors)." }
+  ],
+  "reflection": "Think of a time you acted worse than you would have liked, because you were rushed, tired or under pressure. Does that show you lack the virtue in question, or that you have it only partly? What could you change about your situations, rather than your resolve, to act more like the person you want to be?",
+  "deeper": [
+    { "kind": "Paper", "title": "Harman (1999), Moral philosophy meets social psychology", "url": "https://doi.org/10.1111/1467-9264.00062", "why": "The paper that brought the situationist challenge to virtue ethics." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, Virtue ethics", "url": "https://plato.stanford.edu/entries/ethics-virtue/", "why": "A free, thorough guide to virtue ethics, its revival and the replies to situationism." },
+    { "kind": "Lecture", "title": "Open Yale PHIL 181 (Tamar Gendler), Lecture 9, Virtue and Habit I", "url": "https://oyc.yale.edu/philosophy/phil-181/lecture-9", "why": "A free university lecture on Aristotle's account of virtue and habit." },
+    { "kind": "Video", "title": "Crash Course Philosophy #38, Aristotle and Virtue Theory", "url": "https://thecrashcourse.com/courses/aristotle-virtue-theory-crash-course-philosophy-38/", "why": "A short, free alternative introduction." }
+  ]
+}

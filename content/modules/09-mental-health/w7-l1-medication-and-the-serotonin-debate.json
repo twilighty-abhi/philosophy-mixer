@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "In a placebo-controlled antidepressant trial, what is the drug effect?",
+      "options": [
+        "How much the drug group improved from the start",
+        "The difference between the improvement in the drug group and in the placebo group",
+        "The number of people who dropped out",
+        "How much the placebo group improved"
+      ],
+      "answer": 1,
+      "explain": "Many people improve whatever they take, through natural recovery, regression to the mean and expectation. The drug's own contribution is the gap between the groups."
+    },
+    {
+      "id": "q2",
+      "q": "What did the 2022 serotonin umbrella review conclude?",
+      "options": [
+        "Antidepressants do not work",
+        "Depression has no biological basis",
+        "There is no consistent evidence that depression is caused by lowered serotonin activity or levels",
+        "Serotonin plays no role in any brain function"
+      ],
+      "answer": 2,
+      "explain": "Moncrieff and colleagues reviewed 17 studies on serotonin and depression. They did not test drug efficacy, and responses argue serotonin is still relevant to mood."
+    },
+    {
+      "id": "q3",
+      "q": "Turner and colleagues compared FDA records with journals for 74 antidepressant trials. What did they find?",
+      "options": [
+        "Journals made 94 percent of trials look positive, against 51 percent in the FDA data",
+        "Every trial was published exactly as run",
+        "Negative trials were more likely to be published than positive ones",
+        "The FDA data showed larger effects than the journals"
+      ],
+      "answer": 0,
+      "explain": "31 percent of trials were unpublished and many negative ones were written up as positive, inflating apparent effect sizes by 32 percent."
+    },
+    {
+      "id": "q4",
+      "q": "Why do estimates of how common antidepressant discontinuation symptoms are differ so much?",
+      "options": [
+        "Only one study has ever been done",
+        "Reviews used different studies and designs; one compared with stopping a placebo, which removes symptoms that appear whenever people expect them",
+        "The symptoms are impossible to measure",
+        "All reviews agree on 56 percent"
+      ],
+      "answer": 1,
+      "explain": "Davies and Read found a weighted 56 percent; Henssler and colleagues found 31 percent against 17 percent after stopping placebo. The size is disputed."
+    },
+    {
+      "id": "q5",
+      "q": "The pooled antidepressant effect in Cipriani and colleagues (2018) was about 0.30. Which is the fairest description?",
+      "options": [
+        "A huge effect that helps nearly everyone",
+        "No effect at all",
+        "A modest average advantage over placebo, whose clinical importance is debated",
+        "Proof that the serotonin theory is right"
+      ],
+      "answer": 2,
+      "explain": "All 21 drugs beat placebo on average, but by a modest amount. Supporters compare it with general-medicine drugs; critics say it falls below thresholds for meaningful change."
+    }
+  ],
+  "written": {
+    "prompt": "In four or five sentences, explain how a drug can work even if the theory about how it works turns out to be wrong. Use the serotonin debate as your example.",
+    "guidance": "A good answer separates two questions: whether a drug beats placebo (tested in randomised trials; antidepressants do on average, with an effect around 0.30) and why it works (its mechanism). It explains that the 2022 umbrella review found no consistent evidence that depression is caused by low serotonin but did not test efficacy; notes that the drugs may act through other mechanisms; and mentions that the mechanism remains an open question."
+  },
+  "cards": [
+    { "id": "c1", "front": "What does SSRI stand for?", "back": "Selective serotonin reuptake inhibitor." },
+    { "id": "c2", "front": "What is an umbrella review?", "back": "A review of existing systematic reviews." },
+    { "id": "c3", "front": "Pooled antidepressant effect size in Cipriani 2018?", "back": "About 0.30 (95% credible interval 0.26 to 0.34), from 522 trials and 116,477 participants." },
+    { "id": "c4", "front": "What did Turner and colleagues (2008) show?", "back": "Selective publication: 94 percent of trials looked positive in journals against 51 percent in FDA records, inflating effects by 32 percent." },
+    { "id": "c5", "front": "Kirsch 2008: how did drug-placebo differences relate to severity?", "back": "They rose with severity, mainly because placebo response was lower in very severe depression." },
+    { "id": "c6", "front": "Did Lacasse and Leo (2005) support the chemical imbalance claim?", "back": "No. They criticised drug advertising for presenting it as established." },
+    { "id": "c7", "front": "Why can discontinuation symptoms be mistaken for relapse?", "back": "Symptoms such as anxiety, insomnia and mood change overlap with depression itself." },
+    { "id": "c8", "front": "Discontinuation symptoms in Henssler 2024: antidepressant versus placebo?", "back": "At least one symptom in 31 percent against 17 percent; severe in 2.8 against 0.6 percent." },
+    { "id": "c9", "front": "STAR*D: reported cumulative remission, and the 2023 reanalysis figure?", "back": "67 percent reported; 35 percent in the reanalysis, which is itself debated." }
+  ],
+  "reflection": "Think of a health headline you have seen that claimed something had been \"debunked\" or \"proven\". Which of the four questions in this lesson (does it work, how big is the effect, why does it work, is it safe to stop) was it really about, and which did it blur together?",
+  "deeper": [
+    { "kind": "Paper", "title": "Cipriani and colleagues (2018), Comparative efficacy and acceptability of 21 antidepressant drugs", "url": "https://doi.org/10.1016/S0140-6736(17)32802-7", "why": "The largest network meta-analysis of antidepressants. Open access." },
+    { "kind": "Paper", "title": "Jauhar, Cowen and Browning (2023), Fifty years on: serotonin and depression", "url": "https://doi.org/10.1177/02698811231161813", "why": "A balanced response to the serotonin umbrella review. Open access." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, Treatment of psychological disorders (biomedical therapies)", "url": "https://openstax.org/books/psychology-2e", "why": "A free textbook section on drug treatments." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC, Psychopathology II", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/psychopathology-ii/", "why": "Gabrieli on drug and behavioural treatments. From 2011, before the 2018 meta-analysis and the 2022 serotonin debate. No free lecture on the serotonin debate itself was found." }
+  ]
+}

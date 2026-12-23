@@ -11,6 +11,8 @@ import { DoubleDissociation } from "./b-double-dissociation";
 import { MethodsMap } from "./b-methods-map";
 import { ErpAveraging } from "./b-erp-averaging";
 import { EegBands } from "./b-eeg-bands";
+import { FalsePositiveMap } from "./b-false-positive-map";
+import { BoldDelay } from "./b-bold-delay";
 
 // Visuals registered by unit b of module 2. Names are quoted kebab-case and must be unique across the app.
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -25,4 +27,6 @@ export const unit: Record<string, ComponentType<any>> = {
   "brain-methods-map": MethodsMap,
   "eeg-erp-averaging": ErpAveraging,
   "eeg-band-explorer": EegBands,
+  "fmri-false-positive-map": FalsePositiveMap,
+  "fmri-bold-delay": BoldDelay,
 };

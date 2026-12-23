@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Functionalism defines a mental state by:",
+      "options": [
+        "The material it is made of",
+        "Where in the brain it occurs",
+        "Its causal role: what typically causes it and what it leads to",
+        "How it feels from the inside"
+      ],
+      "answer": 2,
+      "explain": "For the functionalist, pain is whatever state is caused by damage and leads to wanting it to stop, wincing and avoiding. Material and location do not matter."
+    },
+    {
+      "id": "q2",
+      "q": "Multiple realisability implies that:",
+      "options": [
+        "Different physical systems could be in the same mental state",
+        "Only humans can think",
+        "The mind is non-physical",
+        "The brain is unimportant for human minds"
+      ],
+      "answer": 0,
+      "explain": "The same role could be carried out by different hardware. The last option does not follow: brains still realise human minds, they are just not the only possible realisers."
+    },
+    {
+      "id": "q3",
+      "q": "Why is multiple realisability a problem for type identity theory?",
+      "options": [
+        "Because it shows the brain is not involved in pain",
+        "Because if pain is one kind of human brain state, creatures with different brains could not feel pain",
+        "Because it proves dualism",
+        "Because it shows pain has no causal role"
+      ],
+      "answer": 1,
+      "explain": "Type identity ties each kind of mental state to one kind of brain state. If an octopus can be in pain without that brain state, pain cannot be identical to it."
+    },
+    {
+      "id": "q4",
+      "q": "Block's China brain is meant to show that:",
+      "options": [
+        "China has as many people as a brain has neurons",
+        "Brains are slow",
+        "Dualism is true",
+        "Having the right functional organisation may not be enough for experience"
+      ],
+      "answer": 3,
+      "explain": "If the whole nation has your functional organisation but feels nothing, function is not sufficient for mind. The functionalist reply is that our intuitions about huge, slow systems are unreliable."
+    },
+    {
+      "id": "q5",
+      "q": "Which describes an absent-qualia case?",
+      "options": [
+        "A person who has lost their sight",
+        "Two people whose colour experiences are swapped while their behaviour is identical",
+        "A system that behaves exactly like you but has no experience at all",
+        "A person who has lost their memory"
+      ],
+      "answer": 2,
+      "explain": "Absent qualia means same function, no experience. Swapped colour experiences with identical behaviour is an inverted-qualia case."
+    }
+  ],
+  "written": {
+    "prompt": "Explain in four or five sentences how multiple realisability counts against type identity theory, and give one reply a defender of type identity could make.",
+    "guidance": "A good answer explains that type identity says each kind of mental state is one kind of brain state; that creatures with very different physiology, such as octopuses, seem able to be in pain; that if they lack the human brain state, pain cannot be identical to it; and that functionalism explains the shared state by a shared causal role. A reply could be that the \"same\" state differs subtly across species, or Polger and Shapiro's point that real cases of multiple realisation are rarer than claimed."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is functionalism, in one sentence?", "back": "Mental states are defined by what they do (their causal role), not by what they are made of." },
+    { "id": "c2", "front": "What is multiple realisability?", "back": "The idea that the same mental state could be realised by different physical systems." },
+    { "id": "c3", "front": "Who used multiple realisability against type identity theory, and roughly when?", "back": "Hilary Putnam, around 1967." },
+    { "id": "c4", "front": "What is the China brain?", "back": "Block's 1978 thought experiment: a nation linked by radios realises a brain's functional organisation. Does it feel anything?" },
+    { "id": "c5", "front": "What is an absent-qualia case?", "back": "A system functionally identical to a conscious one but with no experience." },
+    { "id": "c6", "front": "What is an inverted-qualia case?", "back": "Two functionally identical people whose colour experiences are swapped." },
+    { "id": "c7", "front": "Why does functionalism suit cognitive science?", "back": "It lets you study mental processes as information-processing roles without specifying the neurons." },
+    { "id": "c8", "front": "Who argued that real cases of multiple realisation are rarer than claimed?", "back": "Polger and Shapiro (2012, 2016)." },
+    { "id": "c9", "front": "What is analytic (causal-role) functionalism?", "back": "The version (Lewis, Armstrong) on which mental terms are defined by roles drawn from common sense." }
+  ],
+  "reflection": "Think of an animal you know well, such as a pet. When it seems to be in pain, what makes you think so: its behaviour, its biology, or both? Which view from this lesson does your answer fit?",
+  "deeper": [
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, Functionalism", "url": "https://plato.stanford.edu/entries/functionalism/", "why": "A full map of the versions of functionalism and the objections to them." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, Multiple Realizability", "url": "https://plato.stanford.edu/entries/multiple-realizability/", "why": "The case for and against multiple realisability." },
+    { "kind": "Text", "title": "MIT OpenCourseWare 24.09, session 13: Functionalism", "url": "https://ocw.mit.edu/courses/24-09-minds-and-machines-fall-2011/resources/mit24_09f11_lec13/", "why": "Lecture notes (text only). No free video lecture on functionalism was confirmed." },
+    { "kind": "Video", "title": "Crash Course Philosophy #22: Where Does Your Mind Reside?", "url": "https://thecrashcourse.com/courses/where-does-your-mind-reside-crash-course-philosophy-22/", "why": "A short introductory video. The page was checked; the video itself was not watched for this course." }
+  ]
+}

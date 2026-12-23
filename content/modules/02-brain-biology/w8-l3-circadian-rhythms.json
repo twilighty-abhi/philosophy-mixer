@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which structure is the body's master clock in mammals?",
+      "options": [
+        "The suprachiasmatic nucleus (SCN)",
+        "The fovea",
+        "The hippocampus",
+        "The cochlea"
+      ],
+      "answer": 0,
+      "explain": "The SCN is a small cluster of neurons in the hypothalamus that coordinates the body's clocks. Most organs have their own clocks, which the SCN keeps in step."
+    },
+    {
+      "id": "q2",
+      "q": "What is the best current estimate of the human body clock's natural period?",
+      "options": [
+        "About 25.5 hours",
+        "About 24.2 hours",
+        "Exactly 24 hours",
+        "About 21 hours"
+      ],
+      "answer": 1,
+      "explain": "Czeisler and colleagues (1999) measured an average of 24.18 hours under controlled light. Older estimates near 25 hours were distorted by room light."
+    },
+    {
+      "id": "q3",
+      "q": "What do the melanopsin-containing cells in the retina mainly do?",
+      "options": [
+        "Detect colour for vision",
+        "Make melatonin",
+        "Detect sound",
+        "Report overall light level to the body clock"
+      ],
+      "answer": 3,
+      "explain": "These retinal cells signal brightness to the SCN so that light can reset the clock. They do not help form images. Melatonin is made by the pineal gland."
+    },
+    {
+      "id": "q4",
+      "q": "What is social jetlag?",
+      "options": [
+        "Tiredness after flying across time zones",
+        "The gap between your body clock's timing and the timing your work or school schedule demands",
+        "A type of insomnia caused by stress",
+        "Extra REM sleep after a short night"
+      ],
+      "answer": 1,
+      "explain": "Roenneberg and colleagues used the term for the weekly mismatch between sleep on workdays and on free days. It is linked with higher body mass index in survey data, though cause is uncertain."
+    },
+    {
+      "id": "q5",
+      "q": "In the Seattle study, moving high school start times from 7:50 to 8:45 a.m. was followed by:",
+      "options": [
+        "No change in sleep",
+        "55 more minutes of sleep and much higher grades",
+        "34 more minutes of median sleep, a 4.5% rise in median grades and better attendance",
+        "Less sleep, because students stayed up later"
+      ],
+      "answer": 2,
+      "explain": "Median sleep rose by 34 minutes, median grades by 4.5%, and attendance improved. It was a before-and-after study in one district, so it is promising but not a randomised test."
+    }
+  ],
+  "written": {
+    "prompt": "Why might later school start times help teenagers? In five or six sentences, use the body clock, chronotype and at least one study from this lesson, and say how strong the evidence is.",
+    "guidance": "A good answer explains that the circadian clock, set mainly by light, determines when people feel sleepy, and that chronotype shifts later in the teenage years, so an early start forces teenagers awake during their biological night. It cites evidence such as Wolfson and Carskadon (sleep falling by 40 to 50 minutes between 13 and 19, and lower grades linked with less sleep) and Dunster and colleagues (a 55-minute later start gave 34 more minutes of median sleep, 4.5% higher median grades and better attendance). It notes the limits: the survey is correlational and the Seattle study is a before-and-after comparison in one district with different students each year, not a randomised trial."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is a circadian rhythm?", "back": "A cycle in the body that repeats roughly every 24 hours (from Latin circa diem, \"about a day\")." },
+    { "id": "c2", "front": "What and where is the SCN?", "back": "The suprachiasmatic nucleus: the master body clock, a small cluster of neurons in the hypothalamus." },
+    { "id": "c3", "front": "What is the human body clock's average natural period?", "back": "About 24.2 hours (24.18 h in Czeisler and colleagues 1999)." },
+    { "id": "c4", "front": "What is a zeitgeber?", "back": "A cue from the world that resets the body clock. Light is the strongest; meals, exercise and social routine also count." },
+    { "id": "c5", "front": "What does melatonin do, and what suppresses it?", "back": "It signals night to the body; it is released by the pineal gland under SCN control. Bright light at night suppresses it." },
+    { "id": "c6", "front": "What happened to people's clocks after a week of camping without artificial light (Wright and colleagues 2013)?", "back": "They shifted about 2 hours earlier, with later types shifting most. Only 8 people were studied." },
+    { "id": "c7", "front": "What is chronotype?", "back": "A person's preferred timing of sleep and activity, from lark (morning) to owl (evening). Partly genetic, and it shifts later in the teens." },
+    { "id": "c8", "front": "What did Chang and colleagues (2015) find for evening eReader use versus print?", "back": "About 55% melatonin suppression, melatonin delayed by about 1.5 hours, and about 10 minutes longer to fall asleep, in 12 adults." }
+  ],
+  "reflection": "Compare when you go to sleep and wake on workdays with your free days. How big is your own social jetlag? What does your evening light look like, and is there one change you could test for a week?",
+  "deeper": [
+    { "kind": "Paper", "title": "Czeisler and colleagues (1999), Stability, precision, and near-24-hour period of the human circadian pacemaker", "url": "https://doi.org/10.1126/science.284.5423.2177", "why": "The study that pinned down the human clock's natural period." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 4: States of Consciousness", "url": "https://openstax.org/books/psychology-2e/pages/4-introduction", "why": "Free coverage of circadian rhythms and sleep for beginners." },
+    { "kind": "Video", "title": "Crash Course Psychology #9: To Sleep, Perchance to Dream", "url": "https://thecrashcourse.com/courses/to-sleep-perchance-to-dream-crash-course-psychology-9/", "why": "A short general overview of sleep. No free lecture specifically on circadian rhythms was found." }
+  ]
+}

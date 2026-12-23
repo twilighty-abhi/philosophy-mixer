@@ -1,0 +1,87 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What is Turing's imitation game?",
+      "options": [
+        "A chess match between a human and a computer",
+        "A text conversation in which an interrogator tries to tell a hidden human from a hidden machine",
+        "An intelligence test given to a computer",
+        "A brain scan comparing humans and machines"
+      ],
+      "answer": 1,
+      "explain": "The interrogator chats by text with both hidden players and must say which is the human. A machine that is often mistaken for the human passes."
+    },
+    {
+      "id": "q2",
+      "q": "Why did Turing replace the question \"can machines think?\" with a test?",
+      "options": [
+        "He believed machines already thought",
+        "He thought the question was too vague to argue about usefully, and proposed a behavioural test instead",
+        "He wanted to prove that machines have souls",
+        "He thought only mathematics could answer it"
+      ],
+      "answer": 1,
+      "explain": "Turing set the question aside as too vague and put a behavioural game in its place, in the same way that we judge other people's minds by their behaviour."
+    },
+    {
+      "id": "q3",
+      "q": "What is the ELIZA effect?",
+      "options": [
+        "A bug that made ELIZA repeat itself",
+        "The finding that ELIZA passed the Turing test",
+        "The tendency to attribute understanding to systems that produce fluent text",
+        "A measure of how fast a chatbot replies"
+      ],
+      "answer": 2,
+      "explain": "ELIZA used only simple pattern matching, yet people found it persuasive. The effect is about us: we readily read understanding into fluent language."
+    },
+    {
+      "id": "q4",
+      "q": "In Jones and Bergen (2025), what made GPT-4.5's 73% result possible, according to the study's design?",
+      "options": [
+        "It was prompted to adopt a humanlike persona",
+        "The conversations lasted several hours",
+        "The judges were AI experts",
+        "It was connected to the internet during the test"
+      ],
+      "answer": 0,
+      "explain": "The best results came from systems prompted to play a humanlike persona, in five-minute conversations. That is one reason critics say the test rewards persona-playing and deception."
+    },
+    {
+      "id": "q5",
+      "q": "Block's Blockhead is a machine that passes the Turing test by looking up stored replies. What is it meant to show?",
+      "options": [
+        "That lookup tables are intelligent",
+        "That the Turing test is too hard",
+        "That passing a behavioural test does not guarantee intelligence, because how the behaviour is produced matters",
+        "That ELIZA was a lookup table"
+      ],
+      "answer": 2,
+      "explain": "Blockhead would pass, yet it only retrieves answers. So behaviour alone cannot settle whether a system is intelligent."
+    }
+  ],
+  "written": {
+    "prompt": "A headline says: \"AI passes the Turing test, so machines can now think.\" Give at least two reasons why passing a short Turing test does not show that a machine understands or thinks.",
+    "guidance": "A good answer says that passing shows imitation of human conversation in a short, specific setting, not understanding, experience or consciousness. It gives at least two of: the test rewards deception and persona-playing (the 2025 systems were prompted to play a persona); it measures the judges as much as the machine (short conversations, untrained judges); behaviour can come apart from intelligence, as Block's Blockhead shows; and the ELIZA effect means humans readily attribute understanding to fluent text. It may add that Turing proposed the test to replace the question, not to answer the consciousness objection."
+  },
+  "cards": [
+    { "id": "c1", "front": "Who proposed the imitation game, and in which paper?", "back": "Alan Turing, \"Computing machinery and intelligence\" (1950)." },
+    { "id": "c2", "front": "What was Turing's forecast?", "back": "In about fifty years, an average interrogator would have no more than a 70% chance of right identification after five minutes of questioning." },
+    { "id": "c3", "front": "What is a three-party Turing test?", "back": "An interrogator talks to a hidden human and a hidden machine at the same time and judges which is the human." },
+    { "id": "c4", "front": "What was ELIZA?", "back": "A 1966 program by Weizenbaum that held text conversations using simple pattern matching." },
+    { "id": "c5", "front": "What is the ELIZA effect?", "back": "The tendency to attribute understanding to systems that produce fluent text." },
+    { "id": "c6", "front": "What did Jones and Bergen (2025) find?", "back": "GPT-4.5 with a humanlike persona was judged human 73% of the time; LLaMa-3.1 56%; ELIZA 23%; GPT-4o 21%." },
+    { "id": "c7", "front": "What is Blockhead?", "back": "Block's imagined lookup-table machine that would pass the Turing test without any intelligence." },
+    { "id": "c8", "front": "What does passing the Turing test actually show?", "back": "Convincing imitation of human conversation in the tested setting. Not understanding, experience or consciousness." },
+    { "id": "c9", "front": "Name two of Turing's nine objections.", "back": "Any two of: the theological objection; \"heads in the sand\"; the consciousness objection; Lady Lovelace's objection (machines cannot originate anything)." }
+  ],
+  "reflection": "Think of a time a piece of software, a voice assistant or a chatbot made you feel, even briefly, that it understood you. What exactly gave you that impression? Knowing about the ELIZA effect, how would you test whether the impression was right?",
+  "deeper": [
+    { "kind": "Paper", "title": "Turing (1950), Computing machinery and intelligence", "url": "https://doi.org/10.1093/mind/LIX.236.433", "why": "Short, witty and still readable. The source of the imitation game and the nine objections." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, The Turing Test", "url": "https://plato.stanford.edu/entries/turing-test/", "why": "A thorough free guide to the test, its interpretations and the objections, including Blockhead." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 24.09, session 5: The Turing test (cont.)", "url": "https://ocw.mit.edu/courses/24-09-minds-and-machines-fall-2011/resources/mit24_09f11_lec05/", "why": "Lecture notes from MIT's Minds and Machines course. Text only, not a video." },
+    { "kind": "Video", "title": "Crash Course Philosophy #23, Artificial Intelligence & Personhood", "url": "https://thecrashcourse.com/courses/artificial-intelligence-personhood-crash-course-philosophy-23/", "why": "A short introduction to the questions about machine minds. Title taken from the course listing; the page was not checked." },
+    { "kind": "Paper", "title": "Jones and Bergen (2025), Large language models pass the Turing test", "url": "https://arxiv.org/abs/2503.23674", "why": "The modern three-party test, free on arXiv. A preprint, not yet independently replicated." }
+  ]
+}

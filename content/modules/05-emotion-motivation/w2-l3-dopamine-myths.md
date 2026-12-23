@@ -18,6 +18,8 @@ The tidy version, "dopamine equals pleasure", grew out of early animal work. In 
 
 Berridge and Kringelbach, who study the brain circuits of pleasure, wrote a 2015 review that turns this around. They describe the mesolimbic dopamine system and the classic "pleasure electrodes" as textbook candidates for generating pleasure that "may not generate pleasure after all".
 
+It is easy to see why the story stuck. Dopamine really is involved when animals pursue rewards. If you only watch behaviour, an animal that works hard for something looks as though it must be enjoying it. The wanting-versus-liking split from the last lesson is what separates those two things, and once you separate them, the pleasure story falls apart.
+
 ## Why "the pleasure chemical" fails
 
 The strongest evidence is the depletion experiment you met in the last lesson.
@@ -54,6 +56,8 @@ Here is a fairer list, drawn from this week's lessons:
 {"who": "Hamid and colleagues", "year": "2016", "title": "Mesolimbic dopamine signals the value of work. Nature Neuroscience, 19(1)", "method": "Rats made decisions for rewards while dopamine release in the nucleus accumbens was measured at several timescales, and dopamine was also changed directly.", "sample": "Rats. The number was not confirmed for this course.", "result": "Over minutes, dopamine tracked reward rate and vigour. Over seconds, it tracked an estimate of future reward and prediction errors. Changing dopamine altered willingness to work.", "status": "not-tested", "statusNote": "Not directly replicated, though it fits other findings.", "href": "https://doi.org/10.1038/nn.4173"}
 ```
 
+Put the first item in everyday terms. If a café's coffee is better than you expected, the surprise teaches you to expect more next time. If it is worse, you expect less. Dopamine's job there is the updating, not the taste. The taste, the liking, comes from elsewhere.
+
 There is a general lesson here too. A neurotransmitter does different jobs in different brain regions, through different receptor types, and on different timescales. Any sentence of the form "X is the Y chemical" is nearly always wrong.
 
 ```myth
@@ -86,12 +90,16 @@ Its origin is traceable. It was popularised by Cameron Sepah, a clinical profess
 {"who": "Dopamine fasting (popularised by Cameron Sepah)", "year": "2019 (date from press reports)", "title": "An online guide, described in Grinspoon, Harvard Health Publishing, 26 February 2020", "method": "No trial or experiment. The course looked for peer-reviewed studies of the practice and found none.", "sample": "None.", "result": "No evidence that these practices lower dopamine or reset a reward system. The originator himself said the name was not meant literally.", "status": "not-tested", "statusNote": "Never tested as a dopamine intervention. The source describing its origin is a health blog article, not a study.", "href": "https://www.harvardhealth.org/blog/dopamine-fasting-misunderstanding-science-spawns-a-maladaptive-fad-2020022618917"}
 ```
 
+Read that carefully. The method's own originator did not claim to be lowering dopamine. The neurochemistry is in the name only. Popular versions, like the story at the start of this lesson, go further and promise to cleanse or reset the brain, which nobody has tested.
+
 So is the advice useless? Not necessarily. Cutting down on cues and taking scheduled breaks from a habit may help, but for behavioural reasons: fewer triggers, changed routines. Week 5 covers how habits form and break. Nothing needs to be "reset".
 
 ```myth
 Myth: A dopamine detox resets your brain.
 Fact: No evidence shows any reset. If a break from your phone helps, the likely reason is that you met fewer cues for the habit.
 ```
+
+There is a useful general pattern here. Popular advice often bundles two things together: a practical step and a scientific-sounding reason for it. The two can be judged separately. The step may be sensible even when the reason is wrong, and a wrong reason can lead you to expect the wrong results, such as feeling "reset" after a single day.
 
 Now try taking apart a viral post yourself.
 
@@ -106,6 +114,8 @@ When you meet a claim about dopamine, run three quick checks:
 1. **Is "dopamine" standing in for "pleasure"?** If so, it is probably wrong. Swap in "wanting" or "expectation" and see if the claim still makes sense.
 2. **Could anyone actually have measured this?** A "hit" from a phone or a "drained" supply has not been measured.
 3. **Is there good advice hiding underneath?** Often there is. Keep the advice and drop the chemistry.
+
+None of this means dopamine is unimportant. It is one of the best-studied signals in the brain, and the real story, about learning, effort and wanting, is more interesting than the pleasure myth. The aim is to describe it accurately, not to dismiss it.
 
 Another myth worth retiring while you are here: that dopamine is "the addiction molecule". Many brain systems are involved in addiction, and different drugs act in different ways.
 

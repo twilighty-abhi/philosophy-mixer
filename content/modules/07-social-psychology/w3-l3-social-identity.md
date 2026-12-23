@@ -22,9 +22,9 @@ A natural assumption is that bias needs a reason: a history of conflict, a compe
 
 ## The minimal group paradigm
 
-In 1971 Henri Tajfel and his colleagues assigned schoolboys to groups on a trivial basis. According to secondary summaries, one version used a supposed preference between paintings by two artists, Klee and Kandinsky. A study design like this, in which groups are created on the most trivial grounds possible, is called the **minimal group paradigm**.
+In 1971 the psychologist Tajfel and his colleagues assigned schoolboys to groups on a trivial basis. According to secondary summaries, one version used a supposed preference between paintings by two artists, Klee and Kandinsky. A study design like this, in which groups are created on the most trivial grounds possible, is called the **minimal group paradigm**.
 
-The boys then divided real rewards and penalties between other boys. They did not know who these boys were, only which group each was in. They never gained anything themselves.
+The boys then divided real rewards and penalties between other boys. They did not know who these boys were, only which group each was in.
 
 Even with nothing but a fairly irrelevant label separating the groups, the boys favoured their own group.
 
@@ -41,14 +41,14 @@ minimal-groups-game
 ```
 
 ```check
-{"id": "md", "q": "A boy in the study could give his own group 19 points and the other group 25, or his own group 7 points and the other group 1. Choosing 7 and 1 shows which strategy?", "options": ["Maximum joint profit", "Maximum ingroup profit", "Maximum difference"], "answer": 2, "explain": "7 and 1 gives his own group fewer points than 19 would, and far less in total, but puts his group 6 points ahead instead of 6 behind. That is maximum difference: winning relative to the other group."}
+{"id": "md", "q": "Suppose a participant can give his own group 19 points and the other group 25, or his own group 7 points and the other group 1. Choosing 7 and 1 shows which strategy?", "options": ["Maximum joint profit", "Maximum ingroup profit", "Maximum difference"], "answer": 2, "explain": "7 and 1 gives his own group fewer points than 19 would, and far less in total, but puts his group 6 points ahead instead of 6 behind. That is maximum difference: winning relative to the other group."}
 ```
 
 ## Social identity theory
 
 Why would anyone sacrifice their own group's points just to beat a group defined by a painting?
 
-In 1979 Tajfel and John Turner put forward **social identity theory**. Its central idea is that part of your sense of who you are, your self-concept, comes from the groups you belong to. That part is your **social identity**.
+In 1979 Tajfel and Turner put forward **social identity theory**. Its central idea is that part of your sense of who you are, your self-concept, comes from the groups you belong to. That part is your **social identity**.
 
 People want to feel good about themselves, so they want a positive social identity. One way to get it is to see your group as better than others. Beating the other group, even on something meaningless, makes your group, and so you, look good by comparison.
 
@@ -79,7 +79,7 @@ Its famous demonstration is the **Robbers Cave study**, from 1954 in Oklahoma. A
 
 ## A more complicated story
 
-In 2018 the psychologist and writer Gina Perry published *The Lost Boys*, based on Sherif's archives and interviews. According to reviews of the book, she argues the 1954 camp was heavily shaped by the research staff. One review reports a former researcher telling her that staff "engineered events" and gave the boys misinformation so that one group would retaliate against the other.
+In 2018 the journalist and psychologist Gina Perry published *The Lost Boys*, based on Sherif's archives and interviews. According to reviews of the book, she argues the 1954 camp was heavily shaped by the research staff. One review reports a former researcher telling her that staff "engineered events" and gave the boys misinformation so that one group would retaliate against the other.
 
 Reviews also mention unpublished archive material about an earlier camp, in 1953. What happened there could not be confirmed for this course.
 

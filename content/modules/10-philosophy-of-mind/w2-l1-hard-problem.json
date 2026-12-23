@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Phenomenal consciousness is:",
+      "options": [
+        "Being awake rather than asleep",
+        "The ability to report your own thoughts",
+        "The felt, what-it-is-like side of experience",
+        "General intelligence"
+      ],
+      "answer": 2,
+      "explain": "Phenomenal consciousness is what it is like: the redness of red, the sting of pain. Reportability belongs to access consciousness."
+    },
+    {
+      "id": "q2",
+      "q": "Chalmers's \"easy problems\" are about:",
+      "options": [
+        "Explaining functions such as discrimination, attention, report and control of behaviour",
+        "Why any of those functions is accompanied by experience",
+        "Questions that science has already solved",
+        "Whether animals are conscious"
+      ],
+      "answer": 0,
+      "explain": "The easy problems are about function. They are not solved and not simple; they are easy only in that we know what kind of mechanism would answer them. The second option is the hard problem."
+    },
+    {
+      "id": "q3",
+      "q": "A Type-B materialist holds that:",
+      "options": [
+        "There is no hard problem beyond the easy ones",
+        "Experience cannot be derived from function, but is identical to physical states anyway",
+        "Experience is non-physical and causes nothing",
+        "The gap will close as neuroscience progresses"
+      ],
+      "answer": 1,
+      "explain": "Type-B accepts the explanatory gap but keeps physicalism, treating the identity as brute. The other options describe Type-A, Type-E and Type-C."
+    },
+    {
+      "id": "q4",
+      "q": "Biologists once thought life needed a special vital force, an idea that dissolved as mechanisms were found. What is this comparison used to suggest about consciousness?",
+      "options": [
+        "That consciousness is a life force",
+        "That biology cannot explain consciousness",
+        "That dualism is true",
+        "That a problem which seems beyond mechanism may dissolve as mechanisms are found"
+      ],
+      "answer": 3,
+      "explain": "The vitalism analogy is a physicalist reply. Chalmers's 1995 paper rejects it, saying experience cannot be discarded the way the vital spirit was."
+    },
+    {
+      "id": "q5",
+      "q": "What is the meta-problem of consciousness?",
+      "options": [
+        "Explaining why we think there is a hard problem",
+        "Explaining why some people are more conscious than others",
+        "The problem of defining the word consciousness",
+        "The hard problem as it applies to machines"
+      ],
+      "answer": 0,
+      "explain": "Why we judge and report that experience is mysterious is itself a question about function, so ordinary science can study it. Illusionists (week 3) think it is the right question to ask."
+    }
+  ],
+  "written": {
+    "prompt": "In four or five sentences, explain in your own words the difference between explaining what the brain does and explaining why that is felt. Use one example of an easy problem.",
+    "guidance": "A good answer picks an easy problem such as attention or colour discrimination and says that explaining it means finding a mechanism that does the job; notes that such an explanation seems complete once the mechanism is found; explains that the hard problem asks why the job is accompanied by experience at all; and mentions at least one response, such as the Type-A view that nothing is left over or the Type-B view that the identity is real but brute."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the hard problem of consciousness?", "back": "Why physical processing is accompanied by subjective experience at all." },
+    { "id": "c2", "front": "What are the easy problems?", "back": "Explaining functions such as discrimination, integration, attention, report and the control of behaviour." },
+    { "id": "c3", "front": "Who named the hard problem, and when?", "back": "David Chalmers, in 1995." },
+    { "id": "c4", "front": "What is phenomenal consciousness?", "back": "The felt, what-it-is-like aspect of experience." },
+    { "id": "c5", "front": "What is access consciousness?", "back": "Information available for reasoning, report and the control of action (Block, 1995)." },
+    { "id": "c6", "front": "What does Type-A materialism say?", "back": "There is no hard problem beyond the easy ones (Chalmers places Dennett here)." },
+    { "id": "c7", "front": "What does Type-F monism say?", "back": "Experience, or something like it, is built into the basic nature of matter." },
+    { "id": "c8", "front": "Where do the Type-A to Type-F labels come from?", "back": "Chalmers's later paper, \"Consciousness and its place in nature\" (2003), not the 1995 paper." },
+    { "id": "c9", "front": "What is the meta-problem?", "back": "Explaining why we believe there is a hard problem. It is itself an easy problem." }
+  ],
+  "reflection": "Pick an experience you had today that had a strong feel to it, such as a taste, a sound or a pain. Try to describe everything it did: what it made you notice, say and do. When you have finished, does anything about it seem left out of the description?",
+  "deeper": [
+    { "kind": "Paper", "title": "Chalmers (1995), Facing up to the problem of consciousness", "url": "https://consc.net/papers/facing.html", "why": "The founding text, free and very readable." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, Consciousness", "url": "https://plato.stanford.edu/entries/consciousness/", "why": "A survey of the whole field." },
+    { "kind": "Video", "title": "David Chalmers, How do you explain consciousness? (TED)", "url": "https://www.ted.com/talks/david_chalmers_how_do_you_explain_consciousness", "why": "An 18-minute introduction from the philosopher who named the problem." }
+  ]
+}

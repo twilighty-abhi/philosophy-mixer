@@ -73,6 +73,10 @@ Schachter and Singer tested their idea with a famous and ingenious experiment.
 
 The logic is clever. If you know the injection will make your heart race, you have an explanation for your arousal and should not borrow the actor's mood. If you have no explanation, you should look around for one, find the actor, and label your arousal as euphoria or anger.
 
+It helps to spell out the groups. Men in the **informed** group were told the true side effects of the injection, the bodily stirring adrenaline produces. Men in the **misinformed** group, used only in the euphoria condition, were told about side effects that were false, and men in the **ignorant** group were told nothing. A **placebo** group got an injection with no active ingredient, so they had no extra arousal at all.
+
+The theory makes a clear set of predictions. The informed men should borrow least from the actor, because they already know why they feel stirred up. The misinformed and ignorant men should borrow most. And the placebo men, with nothing to label, should feel less emotion than any injected group.
+
 Now look at how big the differences were. On the paper's own measure of how much the men joined in with the euphoric actor, these were the two groups that clearly differed:
 
 ```viz bars
@@ -112,6 +116,8 @@ None of the three theories is accepted today in its original form. But most mode
 1. **Bodily signals matter.** Sensing your body's inner state is called **interoception**, and you will meet it again later in this module.
 2. **Interpretation matters.** How you read a situation shapes what you feel. That idea grows into appraisal theory in lesson 3 of this week.
 3. **No simple line is right.** Neither "body first" nor "mind first" works. Emotion is better thought of as a loop, in which body and interpretation keep feeding each other.
+
+Each theory also got one thing right that the others missed. James was right that the body is part of the story. Cannon was right that very different emotions can look similar in the body, so the body alone struggles to tell them apart. Schachter and Singer were right that the situation helps decide what a bodily state becomes. The modern loop keeps all three insights.
 
 The next time your heart pounds on a trail, all three are probably happening: a fast bodily reaction, a brain that is busy making sense of it, and a feeling that comes out of both.
 

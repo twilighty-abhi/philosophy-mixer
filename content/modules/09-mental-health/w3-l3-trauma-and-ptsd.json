@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which of these is not one of the four DSM-5 symptom clusters of PTSD?",
+      "options": [
+        "Intrusion",
+        "Avoidance of reminders",
+        "Psychosis",
+        "Arousal and reactivity"
+      ],
+      "answer": 2,
+      "explain": "The four clusters are intrusion, avoidance, negative changes in thoughts and mood, and arousal and reactivity. Psychosis is not one of them."
+    },
+    {
+      "id": "q2",
+      "q": "In the review of 54 trajectory studies, which pattern was most common after potentially traumatic events?",
+      "options": [
+        "Resilience: stable, healthy functioning",
+        "Chronic symptoms that never ease",
+        "Delayed onset months or years later",
+        "Recovery after a period of marked symptoms"
+      ],
+      "answer": 0,
+      "explain": "Resilience averaged 65.7%, followed by recovery (20.8%), chronic symptoms (10.6%) and delayed onset (8.9%). Proportions differed between populations."
+    },
+    {
+      "id": "q3",
+      "q": "What did the Cochrane review of single-session psychological debriefing conclude?",
+      "options": [
+        "It halved the risk of PTSD",
+        "It helped only when given within 24 hours",
+        "There was no evidence it prevents PTSD, and compulsory debriefing should cease",
+        "It worked for children but not adults"
+      ],
+      "answer": 2,
+      "explain": "Pooled across trials, the odds ratio at 3 to 5 months was 1.0 (no difference), and one trial found higher risk at one year. The review recommended that compulsory debriefing stop."
+    },
+    {
+      "id": "q4",
+      "q": "According to dual representation theory, why might a flashback feel as if it is happening now?",
+      "options": [
+        "Because the person is choosing to relive the event",
+        "Because a sensory fragment of the memory is triggered without its link to time and place",
+        "Because the contextual memory has become too detailed",
+        "Because long-term memory has been erased"
+      ],
+      "answer": 1,
+      "explain": "The theory says sensory (verbatim) memories are poorly integrated with the contextual record in PTSD, so a reminder sets off the fragment without the tag that it belongs to the past."
+    },
+    {
+      "id": "q5",
+      "q": "A Cochrane review found trauma-focused CBT and EMDR reduced PTSD symptoms more than waiting list or usual care. How did the review's authors rate the evidence?",
+      "options": [
+        "High quality for every comparison",
+        "Moderate quality, with no concerns about bias",
+        "Very low quality, so the findings should be read with caution",
+        "They did not rate the evidence"
+      ],
+      "answer": 2,
+      "explain": "The authors rated the evidence for every comparison as very low quality, because of small trials, risk of bias and limited follow-up. Drop-out was also higher in the active treatment groups."
+    }
+  ],
+  "written": {
+    "prompt": "Most people exposed to a traumatic event do not develop PTSD. In four or five sentences, explain what the research in this lesson says about why, and what it says about predicting who will.",
+    "guidance": "A good answer contrasts common exposure (89.7% in a US survey) with much lower lifetime PTSD (8.3%). It explains that resilience is the most common trajectory (65.7% on average across 54 studies), and that resilience can include temporary symptoms. It notes from Brewin and colleagues' meta-analysis that every risk factor has a modest effect, that factors during and after the event such as severity, social support and further stress are somewhat stronger than pre-trauma factors, and that no single factor predicts PTSD. It does not claim anyone can be diagnosed or treated from this information."
+  },
+  "cards": [
+    { "id": "c1", "front": "What are the four DSM-5 symptom clusters of PTSD?", "back": "Intrusion, avoidance, negative changes in thoughts and mood, and arousal and reactivity." },
+    { "id": "c2", "front": "How long must PTSD symptoms last before the diagnosis applies?", "back": "More than one month." },
+    { "id": "c3", "front": "In Kilpatrick and colleagues (2013), what share of US adults reported a qualifying traumatic event, and what share had lifetime PTSD?", "back": "89.7% exposed; 8.3% lifetime PTSD (strictest, same-event definition)." },
+    { "id": "c4", "front": "What is resilience, in Bonanno's sense?", "back": "Stable, healthy functioning after loss or trauma. It can include temporary symptoms that fade." },
+    { "id": "c5", "front": "What were the four trajectories and their average shares across 54 studies?", "back": "Resilience 65.7%, recovery 20.8%, chronic 10.6%, delayed onset 8.9% (averaged separately, so they do not sum to 100%)." },
+    { "id": "c6", "front": "What did Brewin and colleagues (2000) find about PTSD risk factors?", "back": "Every factor had a modest effect; factors during and after the trauma were somewhat stronger than those before it." },
+    { "id": "c7", "front": "Dual representation theory: sensory versus contextual memory?", "back": "Sensory (verbatim): vivid fragments triggered automatically, felt as 'now'. Contextual: an integrated record with time and place that can be put into words." },
+    { "id": "c8", "front": "What is psychological debriefing, and what did the Cochrane review find?", "back": "A single early session of recounting the event and expressing emotion. No evidence it prevents PTSD (pooled odds ratio 1.0); compulsory debriefing should cease." }
+  ],
+  "reflection": "Think of the everyday ways people use the word \"traumatic\". After this lesson, how would you explain the difference between a very upsetting experience, a normal reaction in the weeks after a terrible event, and PTSD?",
+  "deeper": [
+    { "kind": "Paper", "title": "Rose and colleagues (2002), Psychological debriefing for preventing post traumatic stress disorder (Cochrane review)", "url": "https://doi.org/10.1002/14651858.CD000560", "why": "A clear example of an intervention that sounded sensible and did not work when tested." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 15: Psychological disorders", "url": "https://openstax.org/books/psychology-2e/pages/15-introduction", "why": "A free overview that includes trauma-related disorders; look for the PTSD section." },
+    { "kind": "Video", "title": "Trauma & Addiction: Crash Course Psychology #31", "url": "https://thecrashcourse.com/courses/trauma-addiction-crash-course-psychology-31/", "why": "No university lecture on PTSD was found. This short popular video covers PTSD, trauma and the brain, and treatment; it was not watched for this course and is not a research source." },
+    { "kind": "Text", "title": "NIMH, Post-traumatic stress disorder", "url": "https://www.nimh.nih.gov/health/topics/post-traumatic-stress-disorder-ptsd", "why": "A plain-language overview from the US National Institute of Mental Health." }
+  ]
+}

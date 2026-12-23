@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Where do Butlin and colleagues (2023) get their indicator properties from?",
+      "options": [
+        "From what AI systems say about themselves",
+        "From scientific theories of consciousness, such as global workspace and higher-order theories",
+        "From IQ-style test scores",
+        "From Turing test results"
+      ],
+      "answer": 1,
+      "explain": "They set aside self-reports and derive architectural and functional features from each leading theory, then check whether a system has them."
+    },
+    {
+      "id": "q2",
+      "q": "What did Butlin and colleagues conclude in their abstract?",
+      "options": [
+        "Several current AI systems are conscious",
+        "Machine consciousness is impossible in principle",
+        "No current AI systems are conscious, but there are no obvious technical barriers to building systems that satisfy the indicators",
+        "Consciousness in AI has been proven"
+      ],
+      "answer": 2,
+      "explain": "Their judgement concerns the systems that existed in 2023, made on the assumption of computational functionalism. Its second half points to the possibility of future systems that meet many indicators."
+    },
+    {
+      "id": "q3",
+      "q": "What is the main warning of the \"stochastic parrots\" paper?",
+      "options": [
+        "Language models can produce fluent text by stitching together forms by probability, without reference to meaning, so we should not read minds into them",
+        "Parrots are as intelligent as language models",
+        "Language models are too small to be useful",
+        "The text language models produce is random"
+      ],
+      "answer": 0,
+      "explain": "Bender and colleagues described models as stitching together linguistic forms by probability, without reference to meaning, and stressed social and environmental risks. Critics say larger models show capabilities that parroting does not capture."
+    },
+    {
+      "id": "q4",
+      "q": "What does integrated information theory (IIT) imply about conventional digital computers?",
+      "options": [
+        "They are as conscious as brains when running the right program",
+        "They have little consciousness whatever software they run",
+        "They are conscious only when connected to the internet",
+        "IIT says nothing about computers"
+      ],
+      "answer": 1,
+      "explain": "For IIT what matters is the causal structure of the hardware, not the program. Functionalist theories, by contrast, could allow machine consciousness, which is why the answer depends on which theory is right."
+    },
+    {
+      "id": "q5",
+      "q": "Which best describes Chalmers's 2023 assessment?",
+      "options": [
+        "Current large language models are certainly conscious",
+        "No machine could ever be conscious",
+        "It is \"somewhat unlikely\" that current large language models are conscious, but successors may be in the not-too-distant future",
+        "The question cannot be asked meaningfully"
+      ],
+      "answer": 2,
+      "explain": "He points to missing features such as recurrent processing, a global workspace and unified agency, while warning that we should take seriously the possibility of conscious successors. It is one expert's estimate."
+    }
+  ],
+  "written": {
+    "prompt": "A chatbot says \"I am conscious.\" Explain why that claim is weak evidence, and describe what researchers have proposed as stronger evidence. What assumption does that stronger approach depend on?",
+    "guidance": "A good answer says the system is trained on human text full of talk about feelings, so it would produce such claims fluently whether or not it is conscious; the claim is expected either way, so it cannot discriminate (the ELIZA effect). It explains the indicator-properties approach: derive architectural and functional features from theories of consciousness (for example a limited-capacity workspace with broadcast, metacognitive monitoring, predicting its own sensory input, a model of its own attention) and check whether the system has them. It names the assumption, computational functionalism, notes it is contested, and may mention that IIT would reach a different verdict."
+  },
+  "cards": [
+    { "id": "c1", "front": "What three questions should be kept apart when asking about AI minds?", "back": "Intelligence (can it solve problems?), understanding (do its states mean something to it?), consciousness (is there something it is like to be it?)." },
+    { "id": "c2", "front": "What are indicator properties?", "back": "Architectural or functional features, derived from theories of consciousness, whose presence counts as evidence of consciousness on that theory." },
+    { "id": "c3", "front": "What is computational functionalism?", "back": "The view that consciousness depends on the right kind of computation, not on what the system is made of." },
+    { "id": "c4", "front": "What did Butlin and colleagues (2023) conclude?", "back": "No current AI systems are conscious, but there are no obvious technical barriers to building systems that satisfy the indicators." },
+    { "id": "c5", "front": "What is a \"stochastic parrot\"?", "back": "Bender and colleagues' (2021) image of a language model: stitching together linguistic forms by probability, without reference to meaning." },
+    { "id": "c6", "front": "What was Chalmers's 2023 view?", "back": "\"Somewhat unlikely\" that current large language models are conscious; successors may be in the not-too-distant future." },
+    { "id": "c7", "front": "Why are an AI system's self-reports weak evidence of consciousness?", "back": "Trained on human text full of talk about feelings, it would produce such reports fluently whether or not it feels anything." },
+    { "id": "c8", "front": "Give one indicator property from global workspace theory and one from higher-order theories.", "back": "Workspace: a limited-capacity workspace broadcasting to many modules. Higher-order: metacognitive monitoring that tells reliable perception from noise." },
+    { "id": "c9", "front": "Why does the question of AI consciousness matter morally?", "back": "If AI systems could suffer, creating and deleting them would carry moral weight." }
+  ],
+  "reflection": "Have you ever caught yourself thanking a chatbot, apologising to it, or feeling that it was hurt? Now that you know why its words are weak evidence either way, what, if anything, would change your mind about whether a machine could feel?",
+  "deeper": [
+    { "kind": "Paper", "title": "Butlin and colleagues (2023), Consciousness in artificial intelligence", "url": "https://arxiv.org/abs/2308.08708", "why": "Free on arXiv. The full indicator-properties framework and the authors' assessment of current systems." },
+    { "kind": "Paper", "title": "Chalmers (2023), Could a large language model be conscious?", "url": "https://arxiv.org/abs/2303.07103", "why": "A clear weighing of reasons for and against. No free video lecture on machine consciousness was found, so this paper is the recommended reading." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, Ethics of Artificial Intelligence and Robotics", "url": "https://plato.stanford.edu/entries/ethics-ai/", "why": "A free overview of the ethical questions, including the moral status of artificial systems." },
+    { "kind": "Book", "title": "Birch (2024), The Edge of Sentience", "url": "https://doi.org/10.1093/9780191966729.001.0001", "why": "Open access. Extends the precautionary approach from animals to AI." }
+  ]
+}

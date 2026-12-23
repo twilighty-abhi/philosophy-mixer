@@ -1,0 +1,83 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "How does Kierkegaard distinguish anxiety from fear?",
+      "options": [
+        "Fear has an object; anxiety is about possibility itself, the dizziness of freedom",
+        "Anxiety is a mild form of fear",
+        "Fear is a sin; anxiety is a virtue",
+        "Anxiety is a medical condition and fear is not"
+      ],
+      "answer": 0,
+      "explain": "Fear is of something specific. Anxiety, for Kierkegaard, is the vertigo of seeing that you could do many things and nothing forces you. He treats it as part of being free, not as a diagnosis."
+    },
+    {
+      "id": "q2",
+      "q": "Where does Nietzsche first present the eternal recurrence as a demon's offer?",
+      "options": [
+        "Twilight of the Idols",
+        "On the Genealogy of Morality",
+        "The Gay Science, section 341",
+        "The Sickness unto Death"
+      ],
+      "answer": 2,
+      "explain": "The demon passage is The Gay Science section 341 (1882), where the idea is presented in hypothetical terms. The Sickness unto Death is Kierkegaard's."
+    },
+    {
+      "id": "q3",
+      "q": "What does Nietzsche mean by \"God is dead\"?",
+      "options": [
+        "He is celebrating the end of religion",
+        "Belief in a cosmic source of meaning has collapsed in European culture, and nothing has yet replaced it",
+        "Science has proved God does not exist",
+        "A god literally died at a point in history"
+      ],
+      "answer": 1,
+      "explain": "It is a diagnosis of a cultural event, not a cheer or a proof. The danger he saw in it was nihilism."
+    },
+    {
+      "id": "q4",
+      "q": "What did Seery, Holman and Silver (2010) find about lifetime adversity?",
+      "options": [
+        "The more adversity, the better people did later",
+        "People with no adversity did best",
+        "Adversity had no link with later wellbeing",
+        "People with some adversity did better than those with none or with a lot"
+      ],
+      "answer": 3,
+      "explain": "The pattern was U-shaped: some adversity went with lower distress and higher life satisfaction than none or a lot. It is one observational study with self-reported adversity, and no direct replication was found."
+    },
+    {
+      "id": "q5",
+      "q": "According to Kierkegaard in The Sickness unto Death, what is despair?",
+      "options": [
+        "A strong feeling of sadness",
+        "A failure to be oneself: refusing to be the self you are, or trying to be one you invent",
+        "Fear of death",
+        "Losing faith in reason"
+      ],
+      "answer": 1,
+      "explain": "Despair is a failure of the self to relate to itself properly, and Kierkegaard thought many people are in despair without knowing it. It is not simply a mood."
+    }
+  ],
+  "written": {
+    "prompt": "Would you say yes to Nietzsche's demon? Explain what the thought experiment is testing, which part of your life you would most want to change, and what that suggests about what you value.",
+    "guidance": "A good answer explains that the eternal recurrence is best read as a test of affirmation rather than a claim about physics; gives an honest reaction; identifies a specific part of life the writer would want to change; and draws a conclusion about values or about what is within their power to change. A strong answer notes that the test can be misused if it implies that people should affirm suffering they did not choose and could not prevent."
+  },
+  "cards": [
+    { "id": "c1", "front": "What did Kierkegaard call \"the dizziness of freedom\"?", "back": "Anxiety: the vertigo of seeing that you could do many things and nothing forces you." },
+    { "id": "c2", "front": "Name Kierkegaard's three ways of living.", "back": "Aesthetic (pleasure and novelty), ethical (duty and commitment), religious (a leap of faith)." },
+    { "id": "c3", "front": "Why did Kierkegaard write under pseudonyms?", "back": "To present different ways of living from the inside, such as Vigilius Haufniensis and Anti-Climacus." },
+    { "id": "c4", "front": "What does \"God is dead\" mean in Nietzsche?", "back": "Belief in a cosmic source of meaning has collapsed in European culture, leaving the danger of nihilism." },
+    { "id": "c5", "front": "What is the eternal recurrence?", "back": "A thought experiment (The Gay Science 341): could you welcome living your life again, identically, forever?" },
+    { "id": "c6", "front": "Where does \"That which does not kill me, makes me stronger\" come from?", "back": "Nietzsche, Twilight of the Idols (1888), \"Maxims and Arrows\"." },
+    { "id": "c7", "front": "What pattern did Seery and colleagues (2010) find between lifetime adversity and wellbeing?", "back": "A U shape: some adversity went with better outcomes than none or a lot." },
+    { "id": "c8", "front": "What is posttraumatic growth, and how is it measured?", "back": "Positive change some people report after trauma, measured with Tedeschi and Calhoun's 21-item Posttraumatic Growth Inventory. Whether it reflects real change is disputed." }
+  ],
+  "reflection": "Kierkegaard warned about living by the crowd's script. Is there a choice you have been making mainly because it is expected of you? What would it look like to own it, or to change it?",
+  "deeper": [
+    { "kind": "Paper", "title": "Seery, Holman and Silver (2010), Whatever does not kill us", "url": "https://doi.org/10.1037/a0021344", "why": "The study behind the U-shaped adversity pattern." },
+    { "kind": "Chapter", "title": "Stanford Encyclopedia of Philosophy, Friedrich Nietzsche", "url": "https://plato.stanford.edu/entries/nietzsche/", "why": "Read the section on the eternal recurrence and the debate about how to interpret it. No free lecture on Kierkegaard or Nietzsche was found." }
+  ]
+}

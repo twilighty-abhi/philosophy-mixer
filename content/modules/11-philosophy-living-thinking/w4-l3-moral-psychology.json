@@ -1,0 +1,142 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Haidt's social intuitionist model says that moral judgement is mostly:",
+      "options": [
+        "Fast intuition, with reasoning usually arriving afterwards to justify it",
+        "Slow, careful reasoning from principles",
+        "Imitation of whatever parents believe",
+        "Random"
+      ],
+      "answer": 0,
+      "explain": "Intuitions come first; reasoning is usually a construction after the fact, aimed mainly at justifying the judgement to others."
+    },
+    {
+      "id": "q2",
+      "q": "What did Royzman, Kim and Leeman (2015) report about moral dumbfounding in the siblings story?",
+      "options": [
+        "Almost everyone was dumbfounded",
+        "People tended not to believe the act was really harmless, and under a stricter procedure dumbfounding was estimated at about zero",
+        "Dumbfounding only occurs in children",
+        "People had no opinion about the story"
+      ],
+      "answer": 1,
+      "explain": "Many people still believed harm was involved, so their judgement could rest on a reason. Once beliefs about harm were accounted for, true dumbfounding almost vanished."
+    },
+    {
+      "id": "q3",
+      "q": "What is the main challenge Kahane and colleagues (2012) raised against Greene's dual-process interpretation?",
+      "options": [
+        "Brain scans cannot detect emotion",
+        "Utilitarian answers are always emotional",
+        "Brain differences tracked whether a judgement was intuitive or counter-intuitive, not whether it was utilitarian or deontological",
+        "The footbridge case is not a real dilemma"
+      ],
+      "answer": 2,
+      "explain": "Intuitiveness, not philosophical content, explained most of the neural differences. So the brain data do not show that deontology is emotional and utilitarianism rational."
+    },
+    {
+      "id": "q4",
+      "q": "What did the Landy and Goodwin (2015) meta-analysis of 50 studies find about incidental disgust and moral judgement?",
+      "options": [
+        "A large and robust effect",
+        "The opposite effect: disgust made people more lenient",
+        "No studies had tested it",
+        "A small effect (d = 0.11) that disappeared (d = -0.01) once publication bias was accounted for"
+      ],
+      "answer": 3,
+      "explain": "The pooled effect was small and, after correcting for publication bias, about zero. The authors treat even 0.11 as an upper bound."
+    },
+    {
+      "id": "q5",
+      "q": "Which is a fair limitation of the Moral Machine's 40 million decisions?",
+      "options": [
+        "It only included one country",
+        "It was too small to find any patterns",
+        "It measured how people actually drive",
+        "Players chose themselves, were likely skewed towards internet users, and gave stated preferences in an artificial game"
+      ],
+      "answer": 3,
+      "explain": "The sample is enormous and spans 233 countries and territories, but it is self-selected and measures choices in a game, not real behaviour."
+    }
+  ],
+  "written": {
+    "prompt": "Pick one moral case from this week (the switch, the footbridge, the siblings story or one of your own). In four or five sentences, describe whether your judgement or your reason came first, how you could tell, and what the research in this lesson suggests about how much to trust that judgement.",
+    "guidance": "A good answer describes the learner's own first reaction honestly; tries to state the principle behind it and tests it on a similar case; uses at least one finding accurately (Haidt's model, the disputed dumbfounding evidence, Kahane's intuitiveness finding, or Cushman and colleagues' result that some principles are not consciously available); and avoids concluding either that intuitions are worthless or that they are always right."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "front": "What is the social intuitionist model?",
+      "back": "Moral judgements arise mostly from fast intuitions; reasoning usually comes afterwards to justify them (Haidt 2001)."
+    },
+    {
+      "id": "c2",
+      "front": "What is moral dumbfounding?",
+      "back": "Holding on to a moral judgement while being unable to give reasons for it."
+    },
+    {
+      "id": "c3",
+      "front": "What five foundations does the 2011 Moral Foundations Questionnaire use?",
+      "back": "Harm/care, fairness/reciprocity, ingroup/loyalty, authority/respect, purity/sanctity. Liberty was proposed later."
+    },
+    {
+      "id": "c4",
+      "front": "What did Greene's dual-process model claim?",
+      "back": "Deontological answers come from fast emotional reactions; utilitarian answers from slow controlled reasoning."
+    },
+    {
+      "id": "c5",
+      "front": "What did Bartels and Pizarro (2011) find about \"utilitarian\" answers to sacrificial dilemmas?",
+      "back": "They went with higher psychopathy, Machiavellianism and a sense of life's meaninglessness."
+    },
+    {
+      "id": "c6",
+      "front": "Which harm principles did people cite in justifying judgements (Cushman, Young and Hauser 2006), and which not?",
+      "back": "They cited action versus omission and physical contact, but not means versus side effect."
+    },
+    {
+      "id": "c7",
+      "front": "What is the scale of the Moral Machine?",
+      "back": "40 million decisions, ten languages, 233 countries and territories, three major clusters of countries (Awad and colleagues 2018)."
+    },
+    {
+      "id": "c8",
+      "front": "What happened to the cleanliness and moral judgement effect under direct replication?",
+      "back": "Original d = -0.60 (N = 40) and -0.85 (N = 43); replications d = -0.01 (N = 208) and 0.01 (N = 126)."
+    },
+    {
+      "id": "c9",
+      "front": "What does WEIRD stand for?",
+      "back": "Western, educated, industrialised, rich, democratic: the kind of samples much psychology relies on."
+    }
+  ],
+  "reflection": "Think of a moral view you hold strongly, about food, family, politics or anything else. Can you state the principle behind it, and would you accept that principle in a different case where it leads somewhere you dislike? What would change your mind?",
+  "deeper": [
+    {
+      "kind": "Paper",
+      "title": "Haidt (2001), The emotional dog and its rational tail",
+      "url": "https://doi.org/10.1037/0033-295X.108.4.814",
+      "why": "The paper that launched the social intuitionist model."
+    },
+    {
+      "kind": "Text",
+      "title": "Stanford Encyclopedia of Philosophy, Empirical approaches to moral psychology",
+      "url": "https://plato.stanford.edu/entries/moral-psych-emp/",
+      "why": "A free survey of how experiments bear on moral philosophy."
+    },
+    {
+      "kind": "Lecture",
+      "title": "Open Yale PHIL 181 (Tamar Gendler), Lecture 15, Empirically-informed Responses",
+      "url": "https://oyc.yale.edu/philosophy/phil-181/lecture-15",
+      "why": "A free lecture on what the psychology of moral judgement means for ethics."
+    },
+    {
+      "kind": "Lecture",
+      "title": "Open Yale PHIL 181, Lecture 14, The Trolley Problem",
+      "url": "https://oyc.yale.edu/philosophy/phil-181/lecture-14",
+      "why": "The companion lecture on the cases used in these studies."
+    }
+  ]
+}

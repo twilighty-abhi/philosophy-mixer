@@ -84,6 +84,8 @@ Put the two meta-analyses together and you get a short list. Attitudes predict b
 - **Based on direct experience**: you formed the view by doing or meeting the thing, not by hearsay.
 - **Held with confidence**: you are sure of them.
 
+For example, your view of a restaurant you have eaten at several times is more likely to guide where you book than a view you picked up from one review. The first is based on direct experience, comes to mind easily and is held with confidence. The second is none of those.
+
 There is one more condition, and it explains a great deal. It is sometimes called the **matching principle**: an attitude predicts behaviour best when both are measured at the same level of specificity. A general attitude ("I care about the environment") predicts a general pattern of behaviour across many situations. A single specific act ("Will I take this flight in May?") is predicted by a specific attitude about that act.
 
 ```check
@@ -101,11 +103,24 @@ Myth: If you change someone's attitude, their behaviour will follow.
 Fact: Often it does not, especially when habits, cost or circumstances push the other way. Attitude change is only one input to behaviour, and the link is moderate at best.
 ```
 
+## Attitudes you may not report
+
+So far, every attitude in this lesson was measured by asking people. But you may hold evaluations you would not state, or are not fully aware of. **Implicit attitudes** are attitudes measured indirectly, from how people perform on a task, instead of by asking them.
+
+It is tempting to think these hidden attitudes are the "real" ones that drive behaviour. The evidence says their ability to predict behaviour is modest. Week 4 has a full lesson on the best-known implicit measure and the arguments about it.
+
+```myth
+Myth: Attitudes are always conscious, so asking people is enough.
+Fact: Some attitudes are measured only indirectly. But indirect measures predict behaviour only modestly too, so neither kind of measure gives a complete picture.
+```
+
 ## The arrow runs both ways
 
 So far the question has been whether attitudes cause behaviour. The last lesson showed the reverse. In the $1 and $20 study, telling someone a dull task was fun shifted people's attitude towards the task. Bem's self-perception theory says something similar: you sometimes learn what you think by watching what you do.
 
 A third example, the **foot-in-the-door** effect, where agreeing to a small request makes you more likely to agree to a bigger one, is covered in a later module on persuasion.
+
+This matters for how you read correlations like Kraus's .38. A link between attitudes and behaviour does not show which causes which. Some of that .38 may be attitudes shaping behaviour, and some may be behaviour shaping attitudes.
 
 The practical upshot cuts both ways. If you want to change what you do, waiting to feel differently first may not work. Acting first, in a small way, can sometimes shift the attitude after, though the last lesson showed the evidence for exactly how is mixed.
 

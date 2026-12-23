@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What does physical dependence mean?",
+      "options": [
+        "The person has lost all control over use",
+        "The body has adapted to the substance, so withdrawal occurs when it is stopped",
+        "The same thing as addiction",
+        "The person needs the substance for emotional reasons only"
+      ],
+      "answer": 1,
+      "explain": "Physical dependence is the body's adaptation. It can happen without addiction, for example with prescribed medicines. Addiction is continued use despite harm, with loss of control and craving."
+    },
+    {
+      "id": "q2",
+      "q": "Under the DSM-5 bands described in this lesson, how many criteria make a substance use disorder severe?",
+      "options": [
+        "Any one criterion",
+        "Two or three",
+        "Four or five",
+        "Six or more"
+      ],
+      "answer": 3,
+      "explain": "Two or three criteria is mild, four or five moderate, and six or more severe. The banding makes the diagnosis a spectrum."
+    },
+    {
+      "id": "q3",
+      "q": "Which of these is a criticism made by Hall, Carter and Forlini (2015) of the brain disease model?",
+      "options": [
+        "It has not led to more effective treatments, and the evidence is weaker than advocates suggest",
+        "It denies that the brain changes at all",
+        "It ignores genetics completely",
+        "It was invented by drug companies"
+      ],
+      "answer": 0,
+      "explain": "Their review argues the animal and neuroimaging evidence is weaker than claimed, the model has not delivered better treatments, its policy effect has been modest, and it focuses on a minority of severe cases."
+    },
+    {
+      "id": "q4",
+      "q": "How does Marc Lewis describe addiction?",
+      "options": [
+        "As a chronic, relapsing brain disease",
+        "As a purely moral failing",
+        "As deep habit learning during development, using normal brain processes",
+        "As an infection of the reward system"
+      ],
+      "answer": 2,
+      "explain": "Lewis argues addiction is not a disease but an intense form of learning. This is described from the Royal Institution page for his talk; his book was not read for this course."
+    },
+    {
+      "id": "q5",
+      "q": "A friend says, \"People with addiction respond to rewards and penalties, so it can't be a disease.\" What would a defender of the disease model reply?",
+      "options": [
+        "That people with addiction never respond to incentives",
+        "That responding to incentives is compatible with a disease, as with diabetes",
+        "That incentives make addiction worse in every case",
+        "That the disease model has been abandoned"
+      ],
+      "answer": 1,
+      "explain": "Defenders point out that behaviour in many recognised diseases, such as diabetes, responds to incentives. So responsiveness alone does not settle whether addiction is a disease."
+    }
+  ],
+  "written": {
+    "prompt": "In four or five sentences, explain how \"disease\" language and \"choice\" language can each capture something true about addiction.",
+    "guidance": "A good answer says the disease view captures real changes linked to repeated use (desensitised reward circuits, stronger conditioned responses and stress reactivity, weaker executive control) and that it reduces moral blame and supports medical treatment. It says the choice view captures that most people who meet criteria for addiction to illegal drugs quit by about age 30, usually without professional help, for reasons such as legal, money and family concerns, with choices distorted by steep discounting of the future. It may add that learning accounts sit between the two, and that defenders of the disease model note that responding to incentives is compatible with a disease. It concludes that the views emphasise different levels and need not exclude each other."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is tolerance?", "back": "Needing more of a substance to get the same effect." },
+    { "id": "c2", "front": "What is withdrawal?", "back": "Unpleasant symptoms when use of a substance stops, after the body has adapted to it." },
+    { "id": "c3", "front": "Can someone be physically dependent without being addicted?", "back": "Yes. For example, with prescribed medicines." },
+    { "id": "c4", "front": "What are the DSM-5 severity bands for substance use disorder?", "back": "2 to 3 criteria mild, 4 to 5 moderate, 6 or more severe (of 11)." },
+    { "id": "c5", "front": "What three brain changes does Volkow and colleagues' 2016 review emphasise?", "back": "Desensitised reward circuits, stronger conditioned responses and stress reactivity, and weakened executive control." },
+    { "id": "c6", "front": "What does Heyman (2013) report about quitting?", "back": "Most people who met criteria for addiction to illegal drugs quit by about age 30, usually without professional help." },
+    { "id": "c7", "front": "What is the lifetime prevalence of substance use disorder in the US NCS-R?", "back": "14.6%, with a median onset of about 20." },
+    { "id": "c8", "front": "What is the heritability of alcohol use disorder in Verhulst and colleagues' 2015 meta-analysis?", "back": "0.49 (95% CI 0.43 to 0.53), from 12 twin and 5 adoption studies." }
+  ],
+  "reflection": "Think about how you have heard addiction talked about, at home, in the news or among friends. Which of the three views (disease, learning, choice) does that talk lean on, and what does it leave out?",
+  "deeper": [
+    { "kind": "Paper", "title": "Volkow, Koob and McLellan (2016), Neurobiologic advances from the brain disease model of addiction", "url": "https://doi.org/10.1056/NEJMra1511480", "why": "The leading statement of the disease side. Read it alongside Hall and colleagues." },
+    { "kind": "Paper", "title": "Hall, Carter and Forlini (2015), The brain disease model of addiction: is it supported by the evidence and has it delivered on its promises?", "url": "https://doi.org/10.1016/s2215-0366(14)00126-6", "why": "The critical side of the same debate." },
+    { "kind": "Text", "title": "NIDA, Drugs, brains, and behavior: the science of addiction", "url": "https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction", "why": "Free, and the standard public statement of the disease model. Note that it argues for one side." },
+    { "kind": "Lecture", "title": "Marc Lewis, The neuroscience of addiction (Royal Institution podcast, 28 February 2017, about 63 minutes)", "url": "https://www.rigb.org/node/4823", "why": "The learning-not-disease view, in audio. No free university lecture on addiction was found." },
+    { "kind": "Video", "title": "Trauma & Addiction: Crash Course Psychology #31", "url": "https://thecrashcourse.com/courses/trauma-addiction-crash-course-psychology-31/", "why": "A short popular video; not watched for this course and not a research source." }
+  ]
+}

@@ -4,7 +4,9 @@ import type { ComponentType } from "react";
 import { ArgumentBuilder } from "./a-argument-builder";
 import { ConditionalGrid } from "./a-conditional-grid";
 import { FallacySpotter } from "./a-fallacy-spotter";
+import { GettierWalkthrough } from "./a-gettier-walkthrough";
 import { IgnoranceBayes } from "./a-ignorance-bayes";
+import { ScepticArgument } from "./a-sceptic-argument";
 import { TransferTest } from "./a-transfer-test";
 import { WasonLab } from "./a-wason-lab";
 
@@ -17,4 +19,6 @@ export const unit: Record<string, ComponentType<any>> = {
   "fallacy-spotter-practice": FallacySpotter,
   "fallacy-ignorance-bayes": IgnoranceBayes,
   "critical-thinking-transfer-test": TransferTest,
+  "gettier-case-walkthrough": GettierWalkthrough,
+  "sceptic-argument-routes": ScepticArgument,
 };

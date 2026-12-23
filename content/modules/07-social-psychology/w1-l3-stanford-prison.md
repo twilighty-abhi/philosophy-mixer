@@ -113,7 +113,9 @@ The Stanford study is now most useful as a case study in how not to draw conclus
 
 None of this means situations do not matter. The Milgram conditions in the last lesson show that they matter a great deal. It means that "the situation alone, regardless of the person" is too simple, and the Stanford study cannot support it.
 
-The study also raised serious ethical problems. Participants went through real distress, and the guards, according to Le Texier, were not even told they were being studied.
+The study also raised serious ethical problems. Participants went through real distress, and the guards, according to Le Texier, were not even told they were being studied. It is often presented today as a cautionary tale about research ethics as much as about prisons.
+
+Finally, notice how long the original story lasted. It was told in textbooks and films for decades, while the 1975 critique of its demand characteristics was already in print. A dramatic, simple story about human nature can travel much further than the careful objections to it.
 
 ```note What researchers still argue about
 **Coaching or absorption?** How much of the guards' behaviour came from instruction and how much from genuinely getting caught up in the role? Zimbardo disputes the strongest versions of the critique.

@@ -1,0 +1,60 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What did Broca's patient Leborgne, known as Tan, suggest?",
+      "options": ["Damage in the occipital lobe causes loss of speech", "The brain plays no special role in language", "Damage in a left frontal region is linked to problems producing speech", "Damage to the hippocampus causes loss of speech"],
+      "answer": 2,
+      "explain": "Leborgne understood speech but could barely speak, and Broca found damage in the left frontal region now called Broca's area. A 2007 MRI showed the damage also extended significantly into medial regions."
+    },
+    {
+      "id": "q2",
+      "q": "What did H.M. lose after his 1953 surgery?",
+      "options": ["All of his memories, old and new", "The ability to form new explicit memories", "The ability to learn new motor skills", "His intelligence"],
+      "answer": 1,
+      "explain": "He developed anterograde amnesia: he could not form new memories of facts and events. He kept his intelligence, memory over a few seconds, older memories to a degree, and the ability to learn motor skills."
+    },
+    {
+      "id": "q3",
+      "q": "Why are the hands and lips so large on the cortical body map?",
+      "options": ["Cortical space follows density of sensation and fineness of control", "The left and right hemispheres are different sizes", "Penfield measured these parts more carefully", "The map follows body size"],
+      "answer": 0,
+      "explain": "Parts that sense densely or are finely controlled get more space. The back and legs are large but get little, so size is not what sets the map."
+    },
+    {
+      "id": "q4",
+      "q": "Damage to region A impairs task 1 but not task 2. Damage to region B impairs task 2 but not task 1. What does this pattern suggest?",
+      "options": ["The two tasks share one mechanism", "Both regions do both tasks equally", "The two tasks rely on separable mechanisms", "Lesion evidence is meaningless"],
+      "answer": 2,
+      "explain": "This is a double dissociation, the strongest lesion pattern. Because each task can be lost without the other, they probably depend on separate mechanisms. Broca's and Wernicke's patients are a classic example."
+    },
+    {
+      "id": "q5",
+      "q": "Why is the Phineas Gage case weaker evidence than its fame suggests?",
+      "options": ["Gage never actually had a brain injury", "It is one case, the extent of damage is disputed, and the personality change may have been overstated", "Modern scans show his brain was undamaged", "His doctor never wrote about him"],
+      "answer": 1,
+      "explain": "Damasio's reconstruction found damage on both sides; later simulations suggest the left only. Historians argue he later adapted surprisingly well. And a single case, however vivid, is one person."
+    }
+  ],
+  "written": {
+    "prompt": "In four or five sentences, explain why we should be cautious about drawing strong conclusions from the Phineas Gage case.",
+    "guidance": "A good answer notes that it is a single case; that the exact damage is disputed (Damasio and colleagues reconstructed damage to both prefrontal cortices, later simulations suggest left only); that the evidence for a lasting, severe personality change is thin, and Macmillan and Lena argue he made a surprisingly good psychosocial recovery, later working as a coach driver in Chile; and that natural lesions cross region boundaries and brains reorganise after injury. It might add that strong conclusions need many patients, double dissociations and agreement with other methods."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is anterograde amnesia?", "back": "Inability to form new long-term explicit memories, as in H.M. after his 1953 surgery." },
+    { "id": "c2", "front": "What is a double dissociation?", "back": "Damage to A impairs task 1 but not 2, and damage to B impairs task 2 but not 1, suggesting separate mechanisms." },
+    { "id": "c3", "front": "What is the homunculus?", "back": "The orderly but distorted map of the body on the motor and somatosensory strips of cortex." },
+    { "id": "c4", "front": "Who was Tan?", "back": "Leborgne, Broca's 1861 patient, who understood speech but could say almost only \"tan\"." },
+    { "id": "c5", "front": "What did Penfield and Boldrey do?", "back": "Stimulated the exposed cortex of awake patients during surgery to map where movements and sensations arose." },
+    { "id": "c6", "front": "What was removed from H.M.'s brain?", "back": "Large parts of the medial temporal lobes on both sides, including most of the hippocampus." },
+    { "id": "c7", "front": "What is Wernicke's aphasia?", "back": "Fluent but meaningless speech with poor comprehension, after damage to the left posterior temporal area." },
+    { "id": "c8", "front": "What did the 2007 MRI of Broca's preserved brains show?", "back": "The damage extended significantly into medial regions, beyond the surface lesion Broca described." },
+    { "id": "c9", "front": "What did H.M.'s motor learning show?", "back": "He improved at a motor skill without remembering practising it: early evidence for separate memory systems." }
+  ],
+  "reflection": "Famous stories, like Gage's, grow more dramatic with each retelling. Think of a story about the mind or brain that you have repeated to someone. How sure are you of where it came from, and what would you need to check before telling it again?",
+  "deeper": [
+    { "kind": "Paper", "title": "Scoville and Milner (1957), Loss of recent memory after bilateral hippocampal lesions", "url": "https://doi.org/10.1136/jnnp.20.1.11", "why": "The original report on H.M. and the other patients." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, 3.4 The Brain and Spinal Cord", "url": "https://openstax.org/books/psychology-2e/pages/3-4-the-brain-and-spinal-cord", "why": "Free and beginner level; covers the lobes and the hippocampus, though not the Gage or H.M. stories." },
+    { "kind": "Lecture", "title": "MIT 9.00SC Introduction to Psychology, Lecture 3: Brain I (chapter: Localization of Mental Functions)", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/brain-i/", "why": "A lecture chapter on how functions were tied to brain regions. Not watched for this course." }
+  ]
+}

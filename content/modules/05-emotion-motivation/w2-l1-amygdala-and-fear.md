@@ -60,7 +60,7 @@ Try the circuit. Play the tone before and after conditioning, then damage the am
 fear-conditioning-circuit
 ```
 
-Notice that with the amygdala damaged, the tone is still heard: it still reaches the thalamus and cortex. What is lost is the link between the cue and the defensive response.
+Notice that with the amygdala damaged, the tone is still heard: it still reaches the thalamus and cortex. What is lost is the link between the cue and the defensive response. That distinction, between perceiving something and reacting to it as a threat, is exactly what the animal studies picked out.
 
 ```check
 {"id": "cs", "q": "In fear conditioning, which is the conditioned stimulus?", "options": ["The shock", "The neutral tone that has been paired with the shock", "The freezing"], "answer": 1, "explain": "The tone starts out neutral and becomes a trigger because it predicts the shock. The shock is the unconditioned stimulus, and the freezing is the response."}
@@ -69,6 +69,8 @@ Notice that with the amygdala damaged, the tone is still heard: it still reaches
 ## A woman without an amygdala
 
 Animal studies can show what the amygdala does for behaviour. They cannot ask the animal what it feels. For that, researchers need a person.
+
+Studying people with damage to a brain region, called a **lesion**, gives a different kind of evidence. If a part of the brain is damaged and a particular ability disappears while others remain, that part is probably involved in the lost ability. The catch is that such damage is rare, so the evidence often rests on one person.
 
 Patient **SM** has damage to the amygdala on both sides of her brain, caused by a rare condition called **Urbach-Wiethe disease**.
 

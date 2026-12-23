@@ -62,7 +62,7 @@ Over many coffees, your prediction settles where the errors average out to zero.
 Now run it yourself. Start with a reward of 5 at 100%, and run trials one at a time. Watch where the error shows up, then withhold a reward.
 
 ```viz
-reward-prediction-error
+reward-prediction-error-learner
 ```
 
 Three things to notice. At first the whole error sits at the reward. As the prediction grows, the error at the reward shrinks and the error at the cue grows, because the cue now carries the news. And when you withhold an expected reward, the error at the reward time goes negative: the dip. Try lowering the chance of reward to 50% too. The error never fully disappears, because the outcome stays uncertain.

@@ -1,0 +1,87 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which is the best translation of Aristotle's eudaimonia?",
+      "options": [
+        "Pleasure",
+        "Wealth",
+        "Flourishing",
+        "Calm"
+      ],
+      "answer": 2,
+      "explain": "Eudaimonia is usually translated \"flourishing\": excellent activity over a complete life, with enough external goods. It is a way of living, not a feeling."
+    },
+    {
+      "id": "q2",
+      "q": "A person has deep friendships but does not enjoy them or want them. Which theory of wellbeing says the friendships still make their life go better for them?",
+      "options": [
+        "Hedonism",
+        "Objective-list theory",
+        "Desire-satisfaction theory",
+        "None of them"
+      ],
+      "answer": 1,
+      "explain": "Objective-list theories say some things, such as friendship and knowledge, are good for you whether or not you enjoy or want them. Hedonism needs the pleasure; desire-satisfaction needs the wanting."
+    },
+    {
+      "id": "q3",
+      "q": "What did the 2023 adversarial collaboration conclude about income and day-to-day happiness?",
+      "options": [
+        "Happiness keeps rising with income for most people; it flattens only for the least happy",
+        "Happiness stops rising for everyone above about $75,000",
+        "Income has no relationship with happiness at all",
+        "Happiness falls as income rises"
+      ],
+      "answer": 0,
+      "explain": "Killingsworth, Kahneman and Mellers found happiness rising with log income for most groups, flattening only for the least happy and rising faster for the happiest. The 2010 plateau was overstated, partly because of a ceiling in its measure."
+    },
+    {
+      "id": "q4",
+      "q": "Why can studies like Holt-Lunstad's not prove that relationships cause longer life?",
+      "options": [
+        "Because the samples were too small",
+        "Because they only studied animals",
+        "Because they found no link at all",
+        "Because they are observational: healthier people may form better relationships, and other factors may drive both"
+      ],
+      "answer": 3,
+      "explain": "The association is large (148 studies, 308,849 people, odds ratio 1.50), but people were observed, not assigned to have more or fewer relationships. Reverse causation and confounding factors remain possible."
+    },
+    {
+      "id": "q5",
+      "q": "In psychology, how does the eudaimonic approach to wellbeing differ from the hedonic approach?",
+      "options": [
+        "It measures only physical health",
+        "It defines wellbeing by meaning and self-realisation, rather than by pleasure and pain avoidance",
+        "It was invented to replace Aristotle",
+        "It ignores how people feel entirely, and the two never overlap"
+      ],
+      "answer": 1,
+      "explain": "Ryan and Deci's 2001 review set the hedonic approach (pleasure gained, pain avoided) against the eudaimonic one (meaning, self-realisation, being fully functioning). In practice the two overlap heavily."
+    }
+  ],
+  "written": {
+    "prompt": "Write a five-sentence statement of what you take from this module about how to live. Name at least two traditions you draw on, one idea you reject and why, and one piece of evidence that shaped your view.",
+    "guidance": "A good answer is personal but specific. It names at least two schools from the module (for example Stoic virtue, Epicurean tranquillity, existentialist authenticity, Buddhist freedom from craving, Confucian relational virtue, Aristotle's flourishing) and says what it takes from each. It rejects one idea with a reason, not just a preference. It uses at least one finding accurately, such as the 2023 income reanalysis or the observational evidence on relationships, and notes its limits. It recognises that the traditions disagree about what matters and what can be changed."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is hedonism about wellbeing?", "back": "The view that wellbeing is pleasure and the absence of pain." },
+    { "id": "c2", "front": "What is an objective-list theory of wellbeing?", "back": "The view that some things, such as knowledge and friendship, are good for you whether or not you enjoy or want them." },
+    { "id": "c3", "front": "What is eudaimonia, for Aristotle?", "back": "Flourishing: virtuous, excellent rational activity over a complete life, with enough external goods." },
+    { "id": "c4", "front": "What is the function argument?", "back": "Aristotle's argument that the human good lies in excellent use of reason, the distinctively human function." },
+    { "id": "c5", "front": "Hedonic versus eudaimonic wellbeing in psychology?", "back": "Hedonic: pleasure gained and pain avoided. Eudaimonic: meaning, self-realisation, being fully functioning." },
+    { "id": "c6", "front": "What did Kahneman and Deaton (2010) report?", "back": "From over 450,000 responses: life evaluation kept rising with income; emotional wellbeing showed no further progress beyond about $75,000." },
+    { "id": "c7", "front": "What did the 2023 income reanalysis find?", "back": "Happiness keeps rising with log income for most; it flattens only for the least happy. The 2010 plateau was overstated." },
+    { "id": "c8", "front": "What did Holt-Lunstad and colleagues (2010) find?", "back": "Across 148 studies and 308,849 people, stronger social relationships went with 50% greater odds of survival (OR 1.50). Observational." },
+    { "id": "c9", "front": "What is a ceiling effect?", "back": "When a measure cannot record scores above a certain point, so real increases among high scorers are hidden." }
+  ],
+  "reflection": "Imagine someone who knows you well describing your life in twenty years. What would you want them to be able to say, and which of the traditions in this module comes closest to that picture?",
+  "deeper": [
+    { "kind": "Paper", "title": "Killingsworth, Kahneman and Mellers (2023), Income and emotional well-being: a conflict resolved", "url": "https://doi.org/10.1073/pnas.2208661120", "why": "A model of how researchers who disagree can settle a question together." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, Well-Being", "url": "https://plato.stanford.edu/entries/well-being/", "why": "A clear guide to hedonism, desire-satisfaction and objective-list theories." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, Aristotle's Ethics", "url": "https://plato.stanford.edu/entries/aristotle-ethics/", "why": "Covers eudaimonia, the function argument and the role of external goods." },
+    { "kind": "Lecture", "title": "Open Yale PSYC 110 (Paul Bloom), Lecture 20: The Good Life: Happiness", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-20", "why": "An introductory psychology lecture on happiness. Its contents were not checked for this course." },
+    { "kind": "Video", "title": "Crash Course Philosophy #46, What Is A Good Life?", "url": "https://thecrashcourse.com/courses/what-is-a-good-life-crash-course-philosophy-46/", "why": "A short video on Aristotle's picture of a good life, the experience machine and Sisyphus." }
+  ]
+}

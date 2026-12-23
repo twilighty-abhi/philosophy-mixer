@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "The 2016 Registered Replication Report of the pen-in-mouth study found a pooled difference of:",
+      "options": [
+        "0.82 rating units, the same as the original",
+        "About 0.03 units, with a 95% interval that included zero",
+        "A large negative effect",
+        "Nothing, because the study was never completed"
+      ],
+      "answer": 1,
+      "explain": "Across 17 labs and 1,894 participants, the difference was 0.03 (interval -0.11 to 0.16). The 0.82 was the original 1988 result."
+    },
+    {
+      "id": "q2",
+      "q": "What did the Many Smiles Collaboration (Coles and colleagues 2022) find?",
+      "options": [
+        "No facial feedback effect with any method",
+        "A large effect that appeared only in one country",
+        "That emotions are universal across cultures",
+        "Facial mimicry and voluntary facial action could amplify and initiate happy feelings; the pen-in-mouth evidence was less conclusive"
+      ],
+      "answer": 3,
+      "explain": "Deliberate, clear expressions showed small effects in 3,878 people across 19 countries. The subtle pen method remained unconvincing."
+    },
+    {
+      "id": "q3",
+      "q": "Regulatory flexibility, as Bonanno and Burton describe it, means:",
+      "options": [
+        "Reading the context, having a varied set of strategies, and adjusting when one is not working",
+        "Always using reappraisal, because it is the best strategy",
+        "Suppressing every strong feeling to stay calm",
+        "Feeling as little emotion as possible"
+      ],
+      "answer": 0,
+      "explain": "Its three parts are sensitivity to context, a diverse repertoire and responsiveness to feedback. Assuming one strategy is always best is the 'fallacy of uniform efficacy'."
+    },
+    {
+      "id": "q4",
+      "q": "What is the most useful general lesson from the facial feedback story?",
+      "options": [
+        "Psychology findings cannot be trusted",
+        "Replication projects are a waste of time",
+        "Ask which version of a finding was actually replicated",
+        "Smiling is harmful"
+      ],
+      "answer": 2,
+      "explain": "The surprising pen version failed, while a modest version with deliberate smiles survived. A headline like 'smiling makes you happy' hides which version holds up."
+    },
+    {
+      "id": "q5",
+      "q": "Which describes the weak version of the facial feedback hypothesis?",
+      "options": [
+        "Facial expressions are the only cause of emotions",
+        "Facial expressions can turn up or down feelings you already have",
+        "Facial expressions have no link to feeling",
+        "Facial expressions are universal across cultures"
+      ],
+      "answer": 1,
+      "explain": "The strong version says expressions cause emotions; the weak version says they modulate existing feelings. Many Smiles found deliberate expressions could both amplify and initiate happy feelings, with small effects."
+    }
+  ],
+  "written": {
+    "prompt": "Explain in a paragraph why a pooled estimate from 17 labs following one preregistered protocol is usually more trustworthy than one lab's original result. Then say why the debate about facial feedback still did not end in 2016.",
+    "guidance": "A good answer explains that many more participants give a more precise estimate; that fixing the protocol and analysis in advance stops results being shaped after seeing the data; and that many independent labs reduce the effect of any single lab's quirks or luck. It then notes that the original author raised procedural objections (such as the camera), that a replication tests one version of an idea, and that the later Many Smiles study found small effects for deliberate expressions while the pen method stayed unconvincing."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the facial feedback hypothesis?", "back": "The idea that the position of your facial muscles feeds back to the brain and can influence feelings." },
+    { "id": "c2", "front": "What was the original pen-in-mouth difference (Strack and colleagues 1988)?", "back": "0.82 rating units on a 10-point scale: cartoons rated funnier with the pen in the teeth." },
+    { "id": "c3", "front": "What was the pooled difference in the 2016 replication?", "back": "0.03 units (95% interval -0.11 to 0.16), across 17 labs and 1,894 participants." },
+    { "id": "c4", "front": "What is a Registered Replication Report?", "back": "A large replication in which many labs follow one shared protocol agreed in advance, then pool their results." },
+    { "id": "c5", "front": "How many people took part in Many Smiles, and where?", "back": "3,878 participants in 19 countries." },
+    { "id": "c6", "front": "Which methods did Many Smiles find supportive of facial feedback?", "back": "Facial mimicry and voluntary facial action, not the pen-in-mouth task." },
+    { "id": "c7", "front": "What is an adversarial collaboration?", "back": "Researchers with opposing views designing a study together." },
+    { "id": "c8", "front": "What are the three parts of regulatory flexibility?", "back": "Sensitivity to context, a varied repertoire of strategies, and responsiveness to feedback." },
+    { "id": "c9", "front": "What is the \"fallacy of uniform efficacy\"?", "back": "Bonanno and Burton's name for assuming one regulation strategy works best everywhere." }
+  ],
+  "reflection": "Which emotion regulation strategy do you lean on most? Think of one situation where it serves you well, and one where it might be the wrong tool. What would you try instead in the second situation?",
+  "deeper": [
+    { "kind": "Paper", "title": "Wagenmakers and colleagues (2016), Registered Replication Report: Strack, Martin, & Stepper (1988)", "url": "https://doi.org/10.1177/1745691616674458", "why": "An open model of how a large replication report works." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 10: Emotion and motivation", "url": "https://openstax.org/books/psychology-2e/pages/10-introduction", "why": "A free textbook chapter for background." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC, Lecture 15: Emotion and motivation", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/emotion-motivation/", "why": "Covers facial feedback, but dates from 2011, before the 2016 and 2022 replication projects: use it as the 'before' picture. No free lecture on regulatory flexibility was found." }
+  ]
+}

@@ -38,6 +38,8 @@ That meta-analysis, by Lu, Yuan and McLeod in 2012, is what turns one experiment
 
 Why does shared information win? The simplest reason is arithmetic: if three people know a fact, three people can mention it, while a unique fact has only one chance. It is also often suggested that shared facts feel more credible, because others confirm them, and that discussion rewards agreement. Those last two explanations were not checked against specific studies for this course.
 
+You can see the same structure outside the lab. A hiring panel where each interviewer asked different questions. A family deciding where an elderly parent should live, where each sibling has had different conversations with them. A project team where each person spoke to different customers. In each case, the decisive facts may be scattered, one per person, while the conversation keeps returning to what everyone already knows.
+
 ```myth
 Myth: A bigger group means more of the available information gets used.
 Fact: Groups tend to discuss what everyone already knows. Unique facts, often the ones that matter most, are the least likely to come up.
@@ -103,7 +105,7 @@ The hidden profile results suggest the main fix: get unshared information onto t
 
 These follow from the research above, but the evidence for each specific procedure was not reviewed for this course. The underlying point is solid: a group is only as good as the information that actually gets said out loud.
 
-This lesson also connects to the first week. Conformity pressure, from Asch's lesson, is part of why unique facts and dissenting views go unspoken.
+This lesson also connects to the first two weeks. Conformity pressure, from Asch's lesson, is part of why unique facts and dissenting views go unspoken: raising a fact that cuts against the emerging view means being the odd one out. And attribution errors, from week 2, affect how members read each other. A colleague who keeps pushing an unpopular point may be judged as stubborn, when in fact they hold information nobody else has.
 
 ```note What researchers still argue about
 **Is cohesion good or bad?** The evidence is mixed. Cohesion seems harmless or helpful in many groups, and risky in some conditions.

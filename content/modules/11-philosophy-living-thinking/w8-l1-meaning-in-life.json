@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What are the three components of meaning in the common psychological model?",
+      "options": [
+        "Joy, hope and calm",
+        "Coherence, purpose and significance",
+        "Presence, search and attitude",
+        "Wealth, health and relationships"
+      ],
+      "answer": 1,
+      "explain": "Coherence is life making sense, purpose is having aims and direction, and significance is life mattering. Presence and search are what the Meaning in Life Questionnaire measures, which is a different distinction."
+    },
+    {
+      "id": "q2",
+      "q": "In Baumeister and colleagues' 2013 survey, which went with meaning more than with happiness?",
+      "options": [
+        "Good health and enough money",
+        "Feeling good and having needs met in the present",
+        "Linking past, present and future, and giving to others",
+        "Having few worries"
+      ],
+      "answer": 2,
+      "explain": "Meaning went with connecting times in your life and with giving, and came with more stress and worry. Health, wealth and ease predicted happiness but not meaning."
+    },
+    {
+      "id": "q3",
+      "q": "What did De Brigard's \"already plugged in\" version of the experience machine suggest?",
+      "options": [
+        "Status quo bias shapes the intuition: many fewer people chose to unplug",
+        "People always choose reality, whichever version they get",
+        "People always choose the machine once they know about it",
+        "The original thought experiment was never tested"
+      ],
+      "answer": 0,
+      "explain": "When the machine was the starting point, many fewer people chose to leave it. That suggests part of the original refusal is a preference for staying put, not purely a preference for reality."
+    },
+    {
+      "id": "q4",
+      "q": "Susan Wolf's hybrid view says meaning arises when:",
+      "options": [
+        "You feel happy most of the time",
+        "Your life serves God's purpose",
+        "You find something objectively valuable, whether or not you care about it",
+        "Subjective attraction meets objective attractiveness"
+      ],
+      "answer": 3,
+      "explain": "You must care about something, and it must be worth caring about. A pure subjectivist would need only the caring; a pure objectivist only the worth."
+    },
+    {
+      "id": "q5",
+      "q": "Why does King and colleagues' 2006 work make researchers cautious about single ratings of meaning?",
+      "options": [
+        "Because meaning cannot be measured at all",
+        "Because putting people in a good mood raised their meaning ratings, so ratings partly reflect mood",
+        "Because people always rate their lives as meaningless",
+        "Because the questionnaires were found to be faked"
+      ],
+      "answer": 1,
+      "explain": "Mood boosted reported meaning in the moment. One study found no link between the two over two years, so meaning is not only mood, but a single day's rating is partly coloured by it."
+    }
+  ],
+  "written": {
+    "prompt": "Would you plug into the experience machine? Give your answer, then explain whether your reasons survive the \"already in the machine\" version.",
+    "guidance": "A good answer gives a clear choice and names its reasons in terms from the lesson (wanting to do things, to be a certain kind of person, contact with reality, or the hedonist view that experience is what matters). It then applies the same reasons to the twist: if reality matters, the person should want to unplug, and if they would not, they should ask whether status quo bias or fear of the unknown is at work. A strong answer notes that the twist adds new worries, so inconsistency weakens Nozick's argument without refuting it."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the experience machine?", "back": "Nozick's 1974 thought experiment: a machine giving any pleasant experiences. Most refuse it, which he took to show hedonism is false." },
+    { "id": "c2", "front": "What are the three components of psychological meaning?", "back": "Coherence, purpose and significance." },
+    { "id": "c3", "front": "What does the Meaning in Life Questionnaire measure?", "back": "The presence of meaning and the search for meaning, as two separate scores." },
+    { "id": "c4", "front": "How did happiness and meaning differ in Baumeister and colleagues (2013)?", "back": "Happiness went with ease and needs met in the present; meaning went with linking past and future, giving, and more stress and worry." },
+    { "id": "c5", "front": "What is Susan Wolf's hybrid view of meaning?", "back": "Meaning arises when subjective attraction meets objective attractiveness: caring about something that is worth caring about." },
+    { "id": "c6", "front": "What is status quo bias, in the experience machine debate?", "back": "A preference for staying in whatever state you are already in, which De Brigard argued shapes reactions to the machine." },
+    { "id": "c7", "front": "What did Heintzelman and King (2014) conclude?", "back": "Across diverse samples, people rate their lives significantly above the midpoint on meaning: life is pretty meaningful." },
+    { "id": "c8", "front": "What three sources of meaning did Frankl name?", "back": "Creating, loving, and the attitude taken toward unavoidable suffering." }
+  ],
+  "reflection": "Think of the most meaningful stretch of your life so far. Was it also the happiest? What does the gap, or the overlap, tell you about what you are looking for now?",
+  "deeper": [
+    { "kind": "Paper", "title": "Baumeister and colleagues (2013), Some key differences between a happy life and a meaningful life", "url": "https://doi.org/10.1080/17439760.2013.830764", "why": "The survey that separated the correlates of happiness from those of meaning." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, The Meaning of Life", "url": "https://plato.stanford.edu/entries/life-meaning/", "why": "A clear map of subjectivist, objectivist, hybrid, nihilist and supernaturalist views." },
+    { "kind": "Video", "title": "Crash Course Philosophy #46, What Is A Good Life?", "url": "https://thecrashcourse.com/courses/what-is-a-good-life-crash-course-philosophy-46/", "why": "A short video covering the experience machine, the myth of Sisyphus and Aristotle's picture of a good life. No free lecture on the psychology of meaning was found." }
+  ]
+}

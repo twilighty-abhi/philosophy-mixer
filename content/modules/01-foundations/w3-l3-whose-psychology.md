@@ -126,7 +126,7 @@ Before you move on, practise the question on the studies you have met so far.
 who-was-studied-check
 ```
 
-From now on, every claim in this course should prompt three questions: **who was studied, who is missing, and when?**
+From now on, every claim in this course should prompt three questions: **who was studied, who is missing, and when?** You will not always be able to answer them. Often the honest answer is "we do not know yet", and that is worth knowing too.
 
 ```note What researchers still argue about
 **How universal are basic processes?** Emotions, reasoning styles and moral intuitions are all candidates for universals, and all have been challenged (modules 5 and 7).

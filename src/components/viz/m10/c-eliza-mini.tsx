@@ -61,7 +61,7 @@ export function ElizaMini() {
 
   return (
     <Frame
-      title="Talk to it: a ten-rule chatbot"
+      title="Talk to it: a seven-rule chatbot"
       caption="A scripted toy written for this course in the spirit of ELIZA, not Weizenbaum's program and not an AI. It has no memory and no understanding: it matches a few word patterns and echoes your words back. Try 'I feel tired', 'My mother worries' or 'You are a machine'."
     >
       <ol className="max-h-72 space-y-2 overflow-y-auto" aria-live="polite">

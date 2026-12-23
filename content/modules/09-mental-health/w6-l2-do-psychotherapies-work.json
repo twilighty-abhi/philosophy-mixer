@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "By Cohen's conventions, a d of 0.5 is:",
+      "options": [
+        "Tiny",
+        "Medium",
+        "Huge",
+        "Negative"
+      ],
+      "answer": 1,
+      "explain": "0.2 is conventionally small, 0.5 medium and 0.8 large. At 0.5 the average treated person does better than about 69 percent of the comparison group."
+    },
+    {
+      "id": "q2",
+      "q": "Why can the same therapy produce g = 0.79 in one comparison and g = 0.06 in another?",
+      "options": [
+        "One of the numbers must be a mistake",
+        "The comparison groups differ: usual care or a waiting list in one, other psychotherapies in the other",
+        "Hedges' g changes randomly between studies",
+        "CBT works only in large trials"
+      ],
+      "answer": 1,
+      "explain": "In Cuijpers and colleagues (2023), CBT had a large advantage over control conditions such as waiting lists but almost none over other psychotherapies. The bar it has to clear is different."
+    },
+    {
+      "id": "q3",
+      "q": "What does the dodo bird verdict claim?",
+      "options": [
+        "Only CBT has evidence",
+        "Therapy never works better than a waiting list",
+        "Bona fide therapies tend to work about equally well on average",
+        "Psychodynamic therapy is always best for complex problems"
+      ],
+      "answer": 2,
+      "explain": "Named from Rosenzweig's 1936 paper, the claim is that head-to-head differences between bona fide therapies are small and shared common factors explain most of the benefit."
+    },
+    {
+      "id": "q4",
+      "q": "Which point would a critic of the dodo bird verdict raise?",
+      "options": [
+        "Exposure-based methods do especially well for phobias and OCD",
+        "The therapeutic alliance correlates with outcome",
+        "Waiting-list controls make therapies look good",
+        "Therapists' warmth matters"
+      ],
+      "answer": 0,
+      "explain": "Condition-specific advantages are the critics' main argument. The alliance finding supports the common-factors side."
+    },
+    {
+      "id": "q5",
+      "q": "The alliance correlates with outcome at about r = .28 across 295 studies. Why doesn't this prove that a good alliance causes improvement?",
+      "options": [
+        "The sample was too small",
+        "The correlation was negative",
+        "Patients who are already improving may rate the alliance more highly",
+        "The studies only used internet therapy"
+      ],
+      "answer": 2,
+      "explain": "Correlation is not causation. Researchers use designs that track the same patients over time to test which comes first, with mixed conclusions."
+    }
+  ],
+  "written": {
+    "prompt": "In four or five sentences, explain why the type of control group changes how impressive a therapy's effect size looks. Use the 2023 CBT meta-analysis as your example.",
+    "guidance": "A good answer explains that an effect size is a difference between groups, so it depends on what the comparison group received; contrasts waiting lists or usual care (little or no treatment) with active comparisons such as other therapies or medication; gives the Cuijpers figures (g = 0.79 against control conditions, 0.06 against other psychotherapies, no short-term difference from medication); and may add that masked assessors and corrections for publication bias also shrink effects."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is a randomised controlled trial?", "back": "A study that assigns people by chance to a treatment or a comparison group." },
+    { "id": "c2", "front": "What does Cohen's d measure?", "back": "The difference between two group averages in standard-deviation units. Hedges' g adds a small-sample correction." },
+    { "id": "c3", "front": "At d = 0.5, the average treated person beats roughly what share of controls?", "back": "About 69 percent." },
+    { "id": "c4", "front": "CBT for depression vs control conditions, and vs other psychotherapies (Cuijpers 2023)?", "back": "g = 0.79 vs controls such as usual care and waiting list; g = 0.06 vs other psychotherapies." },
+    { "id": "c5", "front": "What is the dodo bird verdict?", "back": "The claim that bona fide therapies work about equally well, so shared common factors explain most of the benefit." },
+    { "id": "c6", "front": "Name three common factors.", "back": "Any three of: a warm relationship, a believable rationale, expectation of improvement, therapist skill." },
+    { "id": "c7", "front": "What is the therapeutic alliance, and how strongly does it correlate with outcome?", "back": "Agreement on goals and tasks plus a bond. r = .278 across 295 studies (Flückiger 2018)." },
+    { "id": "c8", "front": "What is the claimed decline effect for CBT, and is it settled?", "back": "That CBT's effect on depression fell over the decades (Johnsen and Friborg 2015). Disputed: reanalyses differ, and Cuijpers 2023 found no fall by year." },
+    { "id": "c9", "front": "What is research allegiance?", "back": "Researchers' preference for the therapy they study, which can bias results in its favour." }
+  ],
+  "reflection": "Think of a time talking something through with someone helped you, or did not. Which of the common factors (relationship, a believable explanation, expectation, skill) were present? What does that suggest about why therapies with very different theories can produce similar results?",
+  "deeper": [
+    { "kind": "Paper", "title": "Cuijpers and colleagues (2023), CBT vs control conditions, other psychotherapies, pharmacotherapies and combined treatment for depression", "url": "https://doi.org/10.1002/wps.21069", "why": "The largest meta-analysis of CBT for depression. Open access." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, Treatment of psychological disorders", "url": "https://openstax.org/books/psychology-2e", "why": "A free textbook chapter. Wampold and Imel's The Great Psychotherapy Debate (2015) is the fuller case for common factors but is not free." },
+    { "kind": "Lecture", "title": "Open Yale PSYC 110, lecture 20: The good life: happiness", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-20", "why": "Paul Bloom asks whether therapy works before turning to happiness. Recorded in 2007, before the newer meta-analyses." },
+    { "kind": "Video", "title": "Crash Course Psychology #35: Getting help, psychotherapy", "url": "https://thecrashcourse.com/courses/getting-help-psychotherapy-crash-course-psychology-35/", "why": "A short, lighter overview of the main therapy types." }
+  ]
+}

@@ -24,6 +24,8 @@ Most definitions split it into two parts.
 
 Both philosophers and education researchers stress the dispositions. You can have every skill and never use it, especially when the conclusion is one you like.
 
+Here is the difference in practice. Imagine two people who can both spot a hasty generalisation. One uses that skill only on articles she already disagrees with. The other turns it on her own favourite claims too. They have the same skill. Only the second has the disposition, and only the second is thinking critically in the full sense.
+
 ```myth
 Myth: Critical thinking means being negative and finding fault.
 Fact: It means weighing reasons fairly, including the reasons against your own side. Agreeing with a good argument is as much a part of it as rejecting a bad one.
@@ -48,6 +50,8 @@ Why does this happen? Willingham, writing for teachers, gives a clear answer.
 An illustration (this course's, not Willingham's): a chess master reasons brilliantly about chess. That does not make her a good judge of a medical trial. Her expert thinking is built out of chess knowledge.
 
 The puzzles above show the hopeful side. The **deep structure** of both was the same: a small sample produced an extreme first result. If you saw that, you transferred. Seeing deep structure is exactly what knowledge of an area helps you do.
+
+The **surface features** were different: food in one, football in the other. It is easy to be steered by the surface: a puzzle about restaurants calls up thoughts about chefs and moods. Seeing past the surface to the structure is what lets a footballer's hot start remind you of a critic's first meal. That is why Willingham thinks general advice such as "consider other perspectives" does little on its own. You have to know enough to see what the problem really is.
 
 ```myth
 Myth: Critical thinking is a general skill. Learn it once and it works everywhere.
@@ -90,6 +94,10 @@ Take the theory at its strongest. It explains, in one stroke, why clever people 
 
 If that is right, the practical advice is clear. Reasoning alone, you need to supply the other side deliberately.
 
+Think about what myside bias looks like from the inside. When you search for reasons, the ones that support your view come to mind easily and feel convincing. The ones against it feel weak, or do not come to mind at all. Nothing feels biased. That is what makes it hard to catch, and why the remedy has to be a habit rather than a resolution.
+
+Keep the theory's status in mind, though. It is an ambitious hypothesis that fits a lot of findings, and it is contested. Treat it as a useful way of looking at your own reasoning, not as settled science.
+
 ```myth
 Myth: Being intelligent makes you a good critical thinker.
 Fact: Intelligence helps, but it does not protect you from myside bias. Clever people can be especially good at defending views they already hold.
@@ -104,7 +112,9 @@ Four habits follow from the research, and they suit someone studying alone:
 3. **Write down predictions in advance**, so you cannot quietly rewrite them later.
 4. **Steelman.** State the strongest version of the opposing view, the opposite of a straw man, before you criticise it.
 
-And because transfer is weak, practise on varied examples. Each time you meet an idea from this module in a new setting, take a moment to name the deep structure.
+Here is what step 3 looks like in practice. Before you read a new study on a diet you follow, write one line: "If it finds no benefit, I will take that seriously because..." Afterwards, you cannot quietly decide that the study was badly designed only because you dislike its result.
+
+And because transfer is weak, practise on varied examples. Each time you meet an idea from this module in a new setting, take a moment to name the deep structure. The P-and-not-Q test from lesson 2, the counterexample method from lesson 1 and the small-sample trap from this lesson all turn up far from where you learned them.
 
 ```note What researchers still argue about
 **General skill or a bundle of local skills?** McPeck (1981) argued there are no general thinking skills. Paul and Siegel criticised that argument, and Ennis pointed out that the idea of a "field" is vague and that some principles are shared across fields. Willingham is usually grouped with those who think skills are best built within subject teaching.

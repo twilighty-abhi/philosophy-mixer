@@ -1,0 +1,82 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What chiefly separates clinical obsessions from the intrusive thoughts most people have?",
+      "options": [
+        "Their content: people with OCD have thoughts nobody else has",
+        "How often they come, how intense they are, how hard they are to dismiss, and how they are interpreted",
+        "Whether they happen at night",
+        "The person's intelligence"
+      ],
+      "answer": 1,
+      "explain": "Rachman and de Silva found similar content in people with and without a disorder. Frequency, intensity and difficulty dismissing differed, and the cognitive model adds that the appraisal of the thought is key."
+    },
+    {
+      "id": "q2",
+      "q": "Why do compulsions tend to persist, on the cognitive-behavioural account?",
+      "options": [
+        "They remove anxiety permanently",
+        "They are pleasurable in themselves",
+        "They bring short-term relief, which rewards them, and the feared outcome is never tested",
+        "They happen at random"
+      ],
+      "answer": 2,
+      "explain": "Relief reinforces the ritual, and performing it prevents the person learning that the feared event would not have happened anyway."
+    },
+    {
+      "id": "q3",
+      "q": "In the US National Comorbidity Survey Replication, about what share of adults met lifetime criteria for OCD?",
+      "options": ["Over 25%", "About 10%", "2.3%", "0.01%"],
+      "answer": 2,
+      "explain": "2.3% lifetime and 1.2% in the past year. Over a quarter reported some obsessions or compulsions, which is the tempting wrong answer."
+    },
+    {
+      "id": "q4",
+      "q": "What did Öst and colleagues' 2015 meta-analysis of 37 trials find about ERP compared with cognitive therapy?",
+      "options": [
+        "ERP was far better than cognitive therapy",
+        "There was no significant difference between them",
+        "Cognitive therapy did not work at all",
+        "Neither beat a waiting list"
+      ],
+      "answer": 1,
+      "explain": "CBT showed very large effects against waiting lists and placebo, but ERP and cognitive therapy did not differ significantly (0.07). The authors also flagged methodological problems in the trials."
+    },
+    {
+      "id": "q5",
+      "q": "What is thought-action fusion?",
+      "options": [
+        "Believing that having a thought is as bad as doing it, or makes it more likely to happen",
+        "Acting without thinking",
+        "Being unable to think while moving",
+        "A brain scan finding in OCD"
+      ],
+      "answer": 0,
+      "explain": "It is one of the appraisals the cognitive model says can turn a common intrusive thought into an obsession."
+    }
+  ],
+  "written": {
+    "prompt": "A friend keeps asking their partner, 'Are you sure I locked the door?' several times every night. Using the cognitive-behavioural model, explain in four or five sentences how this reassurance seeking could keep the worry going. Note how strong the evidence is for this particular claim.",
+    "guidance": "A good answer describes the intrusive doubt and an appraisal such as inflated responsibility or need for certainty. It explains that the reassurance brings quick relief, which rewards asking again, and that the person never learns to tolerate the doubt or discover that nothing bad happens. It links this to the same loop as other compulsions. It notes that treating reassurance seeking as a compulsion is a claim of the clinical model, and that no trial testing it was reviewed in this lesson. It should not give treatment advice."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is an obsession?", "back": "A recurrent, unwanted thought, image or urge that causes distress." },
+    { "id": "c2", "front": "What is a compulsion?", "back": "A repetitive behaviour or mental act done rigidly or excessively to reduce distress or prevent a feared event." },
+    { "id": "c3", "front": "What does DSM-5 require for OCD, in terms of time or impact?", "back": "Obsessions, compulsions or both taking more than an hour a day, or causing significant distress or impairment." },
+    { "id": "c4", "front": "Do people without a disorder have intrusive thoughts?", "back": "Yes, very commonly, often with content similar to clinical obsessions (Rachman and de Silva 1978)." },
+    { "id": "c5", "front": "OCD prevalence in the US National Comorbidity Survey Replication?", "back": "2.3% lifetime and 1.2% past year (2,073 adults)." },
+    { "id": "c6", "front": "What did Salkovskis (1985) say turns an intrusion into an obsession?", "back": "Appraising it as meaningful, dangerous and the person's responsibility to prevent." },
+    { "id": "c7", "front": "What is ERP?", "back": "Exposure with response prevention: in trials, facing triggers gradually while not performing the compulsion, guided by a therapist." },
+    { "id": "c8", "front": "How big is the thought-suppression rebound effect?", "back": "Small to moderate and inconsistent across thoughts and measures (Abramowitz and colleagues 2001)." },
+    { "id": "c9", "front": "Which disorders does DSM-5 group with OCD?", "back": "Body dysmorphic disorder, hoarding disorder, trichotillomania (hair pulling) and excoriation (skin picking)." }
+  ],
+  "reflection": "Recall a strange or unwelcome thought that popped into your head recently. How did you interpret it in the moment? Notice how the meaning you gave it, more than the thought itself, shaped how you felt afterwards.",
+  "deeper": [
+    { "kind": "Paper", "title": "Ruscio and colleagues (2010), The epidemiology of OCD in the National Comorbidity Survey Replication", "url": "https://doi.org/10.1038/mp.2008.94", "why": "Real numbers on how common OCD and intrusive thoughts are." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 15 (includes an OCD section)", "url": "https://openstax.org/books/psychology-2e/pages/15-introduction", "why": "A free overview." },
+    { "kind": "Lecture", "title": "Open Yale PSYC 110, lecture 19", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-19", "why": "Its anxiety chapter covers OCD, compulsive checking and washing." },
+    { "kind": "Lecture", "title": "MIT 9.00SC, Psychopathology II", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/psychopathology-ii/", "why": "Covers OCD diagnosis and treatment." },
+    { "kind": "Text", "title": "NIMH, Obsessive-compulsive disorder", "url": "https://www.nimh.nih.gov/health/topics/obsessive-compulsive-disorder-ocd", "why": "A plain-language overview from the US National Institute of Mental Health." }
+  ]
+}

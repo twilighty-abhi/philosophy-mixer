@@ -1,0 +1,83 @@
+# Mindworks
+
+A personal course on how the human mind works: psychology first, with philosophy alongside it. It runs locally as a web app with no login. Lessons are written from a fact-checked research library that lives in this repository.
+
+Educational material only. Nothing here is medical or psychological advice.
+
+## Run it
+
+Requires Node.js 24 or later (the app uses the built-in `node:sqlite` module).
+
+```
+npm install
+npm run dev
+```
+
+Then open http://localhost:3000.
+
+To turn on the AI tutor, copy `.env.example` to `.env.local`, add your Anthropic API key, and restart. Everything else works without it.
+
+## What is in the app
+
+| Page | What it does |
+|---|---|
+| Course | The module map, your next lesson and today's review load |
+| Lesson | A finished lesson (explanation, interactive visuals, key study cards, quiz, written answer, reflection) or, where the lesson is not written yet, its research brief |
+| Review | Spaced-repetition flashcards, added automatically when you complete a lesson |
+| Labs | Classic experiments you run on yourself |
+| Journal | Your written answers and reflections |
+| Handbook | Every named effect, bias, model and thought experiment in the course, classified |
+| Library | Papers, books and free courses behind the lessons, plus data export |
+| Glossary | Every term, with a concept map across modules |
+| Evidence | Well-known findings and how they held up when others repeated them |
+| Progress | Completion, quiz accuracy and study time |
+
+## How the repository is organised
+
+```
+library/            The research library (the source of truth for facts)
+  modules/<nn>/     Per module: syllabus, one research brief per lesson, glossary,
+                    sources, and a verification report from the fact-check pass
+  replication/      How well ~190 famous findings have held up, with sources read
+  books/            Summaries of core books
+  courses/          Free university courses and lecture lists
+content/            What the learner sees
+  modules/<nn>/     Finished lessons: <lesson>.md plus <lesson>.json
+  handbook/         Handbook entries
+  AUTHORING.md      How finished lessons are written
+src/app/            Pages and JSON endpoints
+src/components/     UI, lesson blocks, visuals (viz/), labs, tutor
+src/lib/            Content loader, database, flashcard scheduling
+scripts/            Content and handbook validators
+data/mindworks.db   Your progress (created on first run, not in git)
+```
+
+Key documents:
+
+- [PLAN.md](PLAN.md): the curriculum and the build plan
+- [DECISIONS.md](DECISIONS.md): why things are the way they are
+- [AGENTS.md](AGENTS.md): rules for AI agents working in this repository
+- [library/README.md](library/README.md): formats and rules for the research library
+- [content/AUTHORING.md](content/AUTHORING.md): how to write a finished lesson
+
+## How content gets made
+
+1. **Research.** A brief is written for each lesson from papers, open textbooks and course material, with citations.
+2. **Verification.** A separate pass checks every number, attribution and replication status against the source and corrects the brief. Each module has a `verification-report` listing what was confirmed, corrected, or left unconfirmed.
+3. **Writing.** The finished lesson is written from the verified brief only. Anything the brief marks as unconfirmed is left out or labelled as uncertain.
+
+Every key study in a lesson carries an evidence badge: replicated, mixed, failed, disputed or not tested.
+
+## Checks
+
+```
+npm run lint
+npx tsc --noEmit
+npm run validate:content      # finished lessons: structure, quiz data, visuals
+node scripts/validate-handbook.mjs
+npm run build
+```
+
+## Your data
+
+Progress, flashcards, journal entries and lab results are stored in `data/mindworks.db` on your machine. The Library page has an export and import control for backups.

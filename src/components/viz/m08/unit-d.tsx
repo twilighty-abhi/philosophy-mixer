@@ -1,0 +1,16 @@
+"use client";
+
+import type { ComponentType } from "react";
+import { ConfessionExonerationDots } from "./d-confession-exonerations";
+import { ConfessionPressureSteps } from "./d-confession-steps";
+import { LieJudgeGame } from "./d-lie-judge";
+import { PolygraphBaseRate } from "./d-polygraph-base-rate";
+
+// Visuals registered by unit d of module 8. Names are quoted kebab-case and must be unique across the app.
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+export const unit: Record<string, ComponentType<any>> = {
+  "confession-pressure-steps": ConfessionPressureSteps,
+  "confession-dna-exonerations": ConfessionExonerationDots,
+  "lie-detection-judge-game": LieJudgeGame,
+  "polygraph-base-rate": PolygraphBaseRate,
+};

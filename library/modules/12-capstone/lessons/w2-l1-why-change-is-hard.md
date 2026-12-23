@@ -23,9 +23,9 @@ Almost everyone who joins a gym in January meant it. Many stop by March. If want
 
 ## Key studies
 - **Webb and Sheeran (2006), Psychological Bulletin 132(2), 249-268. DOI 10.1037/0033-2909.132.2.249.** Meta-analysis of 47 experimental tests; d = 0.66 for intention change leading to d = 0.36 for behaviour change (verified on Europe PMC abstract). Replication status: `replicated` (consistent with later work on the gap, e.g. Sheeran's follow-ups, not individually checked). Verified: true.
-- **Michie, van Stralen and West (2011), Implementation Science 6, 42. DOI 10.1186/1748-5908-6-42.** Systematic review of 19 frameworks and design of the Behaviour Change Wheel; reliability tested in tobacco control and obesity. Replication status: `not-tested` as a framework; widely used. Verified: true (abstract on Europe PMC).
-- **Michie et al. (2013), Annals of Behavioral Medicine 46(1), 81-95. DOI 10.1007/s12160-013-9486-6.** Taxonomy of 93 behaviour change techniques developed with expert consensus. Replication status: `not-tested`. Verified: true (DOI and the "93" in the title confirmed on Crossref; volume and pages from memory).
-- **Hagger et al. (2016), Perspectives on Psychological Science 11(4), 546-573. DOI 10.1177/1745691616652873.** Multilab registered replication of the ego-depletion effect, 23 labs; effect near zero. Sample size and exact effect not recorded here. Replication status: `failed` for the standard paradigm, source: the RRR itself; later papers dispute interpretation. Verified: true (title and DOI confirmed).
+- **Michie, van Stralen and West (2011), Implementation Science 6, 42. DOI 10.1186/1748-5908-6-42.** Systematic review of 19 frameworks and design of the Behaviour Change Wheel; reliability tested in tobacco control and obesity. Replication status: `not-tested` as a framework; widely used. Verified: true (abstract read via Europe PMC; 19 frameworks identified; Implementation Science 6, article 42).
+- **Michie et al. (2013), Annals of Behavioral Medicine 46(1), 81-95. DOI 10.1007/s12160-013-9486-6.** Taxonomy of 93 behaviour change techniques developed with expert consensus. Replication status: `not-tested`. Verified: true (abstract read via Europe PMC: 14 experts rated 124 candidate techniques, 18 grouped them, 93 techniques in 16 groups; volume 46(1), pages 81-95 confirmed on Crossref).
+- **Hagger et al. (2016), Perspectives on Psychological Science 11(4), 546-573. DOI 10.1177/1745691616652873.** Multilab registered replication of the ego-depletion effect, 23 labs, total N = 2,141; pooled d = 0.04, 95% CI [-0.07, 0.15]. Replication status: `failed` for the standard paradigm, source: the RRR itself and the replication library (which also lists Vohs et al. 2021, 36 labs, d = 0.06, as failed); proponents dispute whether the paradigm was a fair test. Verified: true (abstract read via Europe PMC).
 - **Kwasnicka, Dombrowski, White and Sniehotta (2016), Health Psychology Review 10(3), 277-296. DOI 10.1080/17437199.2016.1151372.** Systematic review: 117 theories identified, 100 included; five themes explaining maintenance (abstract on Europe PMC). Replication status: `not-tested` (theory review). Verified: true.
 
 ## Common misconceptions
@@ -61,7 +61,7 @@ Almost everyone who joins a gym in January meant it. Many stop by March. If want
 ## Go deeper
 - Primary paper: Michie et al. 2011, https://doi.org/10.1186/1748-5908-6-42 (open access).
 - Book chapter: Behaviour Change Wheel guide at https://www.behaviourchangewheel.com (the site hosts the book's materials; link confirmed live).
-- Free lecture: UCL Centre for Behaviour Change talks on YouTube; exact URL not confirmed. Verified: false.
+- Free lecture: no free lecture on the intention-action gap or the Behaviour Change Wheel was found in library/courses.
 
 ## Sources
 webb2006, michie2011, michie2013, hagger2016, kwasnicka2016

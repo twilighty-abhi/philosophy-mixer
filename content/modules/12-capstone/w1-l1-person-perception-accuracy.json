@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What is a thin slice?",
+      "options": [
+        "A statistical sample of survey answers",
+        "A very short sample of someone's behaviour used to form an impression of them",
+        "An interview cut short for ethical reasons",
+        "A thin layer of brain tissue examined under a microscope"
+      ],
+      "answer": 1,
+      "explain": "A thin slice is a few seconds to a few minutes of behaviour, such as a 10-second silent clip of a teacher. It refers to behaviour, not to survey data or tissue."
+    },
+    {
+      "id": "q2",
+      "q": "In the realistic accuracy model, which step comes straight after a cue becomes available to the judge?",
+      "options": [
+        "Utilisation",
+        "Relevance",
+        "Detection",
+        "Self-report"
+      ],
+      "answer": 2,
+      "explain": "The order is relevance, availability, detection, utilisation. Once the behaviour is where you could see it, you still have to notice it before you can interpret it."
+    },
+    {
+      "id": "q3",
+      "q": "Which trait do strangers usually judge most accurately?",
+      "options": [
+        "Extraversion",
+        "Neuroticism",
+        "Openness to new ideas",
+        "All traits about equally"
+      ],
+      "answer": 0,
+      "explain": "Extraversion shows up in loud, visible behaviour such as talking and joining in, so it passes all four gates easily. Neuroticism is mostly inner experience. In Vazire's study, strangers matched friends and the self on extraversion-related traits."
+    },
+    {
+      "id": "q4",
+      "q": "A study finds that judges' ratings of strangers correlate with the strangers' self-reports across 200 people. What does this not guarantee?",
+      "options": [
+        "That the judging process carries some information",
+        "That the result is more trustworthy than the same study with 13 people",
+        "That the judgements beat chance on average",
+        "That any one judge's impression of any one stranger is right"
+      ],
+      "answer": 3,
+      "explain": "Agreement across many people shows the process works on average. It says nothing certain about a single impression of a single person, which can still be badly wrong."
+    },
+    {
+      "id": "q5",
+      "q": "Why is the r = .76 from Ambady and Rosenthal's 1993 teacher study less solid than it sounds?",
+      "options": [
+        "It was based on only 13 teachers, so the true value could be quite different",
+        "The judges were allowed to hear what the teachers said",
+        "It was later shown to be fabricated",
+        "It measured teachers' height, not their teaching"
+      ],
+      "answer": 0,
+      "explain": "With 13 teachers a correlation is imprecise: rerun the same study and the number could move a lot. The clips were silent, and there is no suggestion of fraud; the issue is sample size."
+    }
+  ],
+  "written": {
+    "prompt": "Explain why you might know your own anxiety better than a close friend does, while that friend might judge your creativity or cleverness better than you do. Use the realistic accuracy model or the self-other knowledge asymmetry in your answer.",
+    "guidance": "A good answer says that anxiety is mostly internal, so the relevant cues are often not available to others (it fails at the relevance or availability gate), while you experience them directly. It says that creativity and intellect are evaluative and visible: others see the products and how you come across, and your own view is coloured by wanting to see yourself well. It names Vazire's 2010 finding that the self was best on neuroticism-related traits and friends on intellect-related ones, and concludes that combining self and other views gives the best picture."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is a thin slice?", "back": "A very short sample of behaviour (seconds to a few minutes) used to form an impression of a person." },
+    { "id": "c2", "front": "What are the four steps of Funder's realistic accuracy model, in order?", "back": "Relevance, availability, detection, utilisation." },
+    { "id": "c3", "front": "Which traits are easiest for strangers to judge, and why?", "back": "Visible, sociable traits such as extraversion, because they produce behaviour others can see and hear." },
+    { "id": "c4", "front": "What is the self-other knowledge asymmetry?", "back": "You know your inner, private traits (such as anxiety) better; others see your visible, evaluative traits (such as intellect) more clearly." },
+    { "id": "c5", "front": "What is the criterion problem in accuracy research?", "back": "Accuracy needs a yardstick (self-report, friends' ratings or behaviour), and every yardstick is imperfect." },
+    { "id": "c6", "front": "What average correlation did Ambady and Rosenthal's 1992 meta-analysis of thin slices report?", "back": "r = .39 across 38 studies, with slices under 30 seconds predicting about as well as longer ones." },
+    { "id": "c7", "front": "Why does a hunch that came true not prove you read someone well?", "back": "It may have been luck, or self-fulfilling: treating someone a certain way can make them act that way." },
+    { "id": "c8", "front": "Does watching someone for longer always make your impression more accurate?", "back": "Often only a little; much of the information arrives in the first moments. More varied situations help more." },
+    { "id": "c9", "front": "Of Funder's four factors that raise accuracy, which has the weakest evidence?", "back": "A good judge: a stable skill at reading people has been hard to demonstrate." }
+  ],
+  "reflection": "Think of someone you misjudged at first meeting, in either direction. Which of the four gates (relevance, availability, detection, utilisation) do you think failed, and what extra information eventually changed your view?",
+  "deeper": [
+    { "kind": "Paper", "title": "Funder (2012), Accurate personality judgment", "url": "https://doi.org/10.1177/0963721412445309", "why": "A short, readable summary of the whole field by the author of the realistic accuracy model." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, social psychology chapter", "url": "https://openstax.org/books/psychology-2e/pages/12-introduction", "why": "Free, accessible background on how we perceive and explain other people." },
+    { "kind": "Lecture", "title": "Open Yale PSYC 110, Lecture 16: Self and Other, Part I", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-16", "why": "A general social psychology lecture. No free lecture on person-perception accuracy itself was found, so this is a loose fit." }
+  ]
+}

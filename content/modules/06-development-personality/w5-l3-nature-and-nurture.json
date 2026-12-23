@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "A study reports that extraversion is 40% heritable. What does this mean?",
+      "options": [
+        "40% of each person's extraversion comes from their genes",
+        "In the population studied, 40% of the differences in extraversion are associated with genetic differences",
+        "Extraversion cannot be changed by experience",
+        "One gene controls 40% of extraversion"
+      ],
+      "answer": 1,
+      "explain": "Heritability is a population statistic about variation. It says nothing about the make-up of any one person, and nothing about whether a trait can change."
+    },
+    {
+      "id": "q2",
+      "q": "In a twin study, identical twins correlate .45 on a trait and fraternal twins correlate .20. What does the gap suggest?",
+      "options": [
+        "Shared family environment is the main influence",
+        "The measurement is broken",
+        "Fraternal twins are treated very differently by their parents",
+        "Genes contribute to differences in the trait"
+      ],
+      "answer": 3,
+      "explain": "Identical twins share nearly all their DNA, fraternal twins about half. If both grow up in similar shared environments, extra similarity in identical twins points to genes."
+    },
+    {
+      "id": "q3",
+      "q": "What is the non-shared environment?",
+      "options": [
+        "Experiences that siblings have in common, such as household income",
+        "Experiences that make siblings differ, plus measurement error",
+        "The genes that siblings do not share",
+        "The parenting style of the family"
+      ],
+      "answer": 1,
+      "explain": "Non-shared environment is everything that makes siblings in the same family different, including unique experiences, chance events and error."
+    },
+    {
+      "id": "q4",
+      "q": "What did Rohrer and colleagues (2015) find about birth order in three large national panels?",
+      "options": [
+        "First-borns were much more conscientious",
+        "Later-borns were much more extraverted",
+        "A slight decline in intelligence with later birth order, but no effects on the personality traits tested",
+        "No differences of any kind"
+      ],
+      "answer": 2,
+      "explain": "There was a slight intelligence effect and about a tenth of a standard deviation decline in self-reported intellect, but consistently no effects on extraversion, emotional stability, agreeableness, conscientiousness or imagination."
+    },
+    {
+      "id": "q5",
+      "q": "Compared with twin-study heritability, how much have genome-wide association studies of personality explained so far?",
+      "options": [
+        "Far less",
+        "About the same",
+        "Far more",
+        "Nothing at all: no locations were found"
+      ],
+      "answer": 0,
+      "explain": "The largest study found six locations, a small amount compared with twin estimates. This gap is called missing heritability."
+    }
+  ],
+  "written": {
+    "prompt": "Explain why a highly heritable trait could still be changed by the environment. Use at least one example and one idea about what heritability measures, in four or five sentences.",
+    "guidance": "A good answer explains that heritability describes the share of variation in a particular population and environment, not a fixed property of a trait or person; that it can change with the population, environment or age (intelligence heritability rises from about 20% to 60%); that poor eyesight is heritable yet corrected by glasses; and that genes often act through environments people select and evoke, so genes and environment are not separate."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is heritability?", "back": "The proportion of differences between people, in a particular population and time, associated with genetic differences." },
+    { "id": "c2", "front": "Average heritability across all twin-studied traits?", "back": "49% (Polderman and colleagues 2015, 17,804 traits)." },
+    { "id": "c3", "front": "Average heritability of personality?", "back": "About .40 (Vukasović and Bratko 2015). Twin studies .47, family and adoption studies .22." },
+    { "id": "c4", "front": "What are A, C and E in the twin model?", "back": "Additive genetic effects, shared environment, and non-shared environment plus measurement error." },
+    { "id": "c5", "front": "What did the Minnesota Study of Twins Reared Apart find about personality?", "back": "Identical twins raised apart were about as similar in personality and temperament as those raised together." },
+    { "id": "c6", "front": "What is gene-environment correlation?", "back": "Genes influence the environments people seek out or draw from others, such as a curious child seeking books." },
+    { "id": "c7", "front": "What is missing heritability?", "back": "The gap between twin-based heritability and the variation explained by identified genetic variants." },
+    { "id": "c8", "front": "Does birth order shape personality?", "back": "Not in large panels (Rohrer and colleagues 2015): no effects on the personality traits tested, though a slight intelligence decline." },
+    { "id": "c9", "front": "What is the equal environments assumption?", "back": "The twin-study assumption that identical and fraternal twins are not treated differently in ways that affect the trait. Critics challenge it." }
+  ],
+  "reflection": "Think of a brother, sister or cousin you grew up with. In what ways are your personalities different, and what experiences that you did not share might help explain it?",
+  "deeper": [
+    { "kind": "Paper", "title": "Polderman and colleagues (2015), Meta-analysis of the heritability of human traits based on fifty years of twin studies", "url": "https://doi.org/10.1038/ng.3285", "why": "Fifty years of twin research in one paper, across every kind of trait." },
+    { "kind": "Book", "title": "Plomin (2018), Blueprint", "why": "A book-length argument for the importance of genes by a leading behaviour geneticist. Library access; read it alongside the critiques." },
+    { "kind": "Lecture", "title": "Sapolsky, Human Behavioral Biology, lecture 6: Behavioral Genetics I", "url": "https://www.youtube.com/watch?v=e0WZx7lUOrY", "why": "A Stanford lecture on how twin and adoption studies work. It predates recent large genome-wide studies." },
+    { "kind": "Lecture", "title": "Sapolsky, Human Behavioral Biology, lecture 7: Behavioral Genetics II", "url": "https://www.youtube.com/watch?v=RG5fN6KrDJE", "why": "The follow-on lecture on behaviour genetics. Titles confirmed, content not checked against this lesson." }
+  ]
+}

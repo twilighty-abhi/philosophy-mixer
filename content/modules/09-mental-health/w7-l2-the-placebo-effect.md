@@ -124,6 +124,12 @@ Myth: Placebos only work if you are deceived.
 Fact: Open-label trials suggest benefits on self-reported outcomes even when people know. The trials are few, unblinded and varied, so this is promising but preliminary.
 ```
 
+## Why this matters for every drug trial
+
+Placebo responses are large in depression and pain trials. That has a direct consequence for how drug results look.
+
+Imagine a drug trial where both groups improve a lot. Most of that shared improvement is natural recovery, regression to the mean and expectation, and it shows up in both arms. The drug's own effect is only the gap between them. So a drug can be genuinely useful and still have a modest effect size, because the placebo group is doing so well. When you read that a treatment "only" beat placebo by a small margin, remember what the placebo group already contains.
+
 ## Putting it together
 
 The improvement you see in a placebo group is mostly not caused by the placebo. Once natural recovery, regression to the mean and bias are stripped away, the placebo effect itself is small in general, real for some subjective outcomes such as pain, and backed by genuine brain and body mechanisms. That is also why antidepressant effects (previous lesson) look small next to the total improvement in trials.

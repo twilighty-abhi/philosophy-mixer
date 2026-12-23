@@ -63,7 +63,7 @@ This lesson is methodological and draws on studies from other modules. Examples 
 ## Go deeper
 - Primary paper: Hagger et al. 2016, https://doi.org/10.1177/1745691616652873 (example of evidence changing a field).
 - Book chapter: SEP "Scientific Reduction", https://plato.stanford.edu/entries/scientific-reduction/.
-- Free lecture: any Open Yale or MIT OCW capstone-style lecture; URL not confirmed. Verified: false.
+- Free lecture: no capstone-style free lecture was found in library/courses.
 
 ## Sources
 hagger2016, tinbergen1963, engel1977, sep-scientific-reduction, sep-scientific-method

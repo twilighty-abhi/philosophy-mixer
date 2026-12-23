@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What is a reward prediction error?",
+      "options": [
+        "The amount of pleasure a reward produces",
+        "A mistake in remembering a reward",
+        "The reward actually received minus the reward expected",
+        "A brain scan that measures craving"
+      ],
+      "answer": 2,
+      "explain": "A prediction error is the gap between what you got and what you expected. A positive error means better than expected; a negative one means worse."
+    },
+    {
+      "id": "q2",
+      "q": "In the standard account of Schultz's experiments, what happens to dopamine activity once a cue reliably predicts the reward?",
+      "options": [
+        "The burst moves to the cue, and the expected reward itself produces no burst",
+        "The burst gets bigger at the reward every time",
+        "Dopamine activity stops altogether",
+        "The burst happens only when the reward is omitted"
+      ],
+      "answer": 0,
+      "explain": "Once the reward is predicted, it is no longer a surprise, so it produces no burst; the burst shifts to the cue that predicts it. An omitted reward produces a dip."
+    },
+    {
+      "id": "q3",
+      "q": "What does incentive sensitization theory claim?",
+      "options": [
+        "Liking and wanting always rise and fall together",
+        "Repeated drug use can make wanting hypersensitive even while liking stays the same or falls",
+        "Drugs stop being rewarding after the first use",
+        "Dopamine is the brain's pleasure chemical"
+      ],
+      "answer": 1,
+      "explain": "Robinson and Berridge separated wanting (incentive salience) from liking (pleasure) and proposed that drug use sensitizes wanting. The theory is based mainly on animal work and debated in humans."
+    },
+    {
+      "id": "q4",
+      "q": "Which is the fairest summary of Rat Park?",
+      "options": [
+        "It proved that addiction in humans is caused by social isolation",
+        "It showed colony rats drank no morphine at all",
+        "It was a large human trial of social support",
+        "Isolated rats drank much more morphine in the original papers, but the studies were never directly replicated and later rodent work gives only conceptual support"
+      ],
+      "answer": 3,
+      "explain": "The original papers reported large differences, but Petrie (1996) failed to reproduce them, the 2020 review found no successful direct replication, and the methods were not reliable by current standards. Enrichment research in rodents supports the general idea."
+    },
+    {
+      "id": "q5",
+      "q": "Why do most human brain studies of addiction leave open whether brain differences cause addiction?",
+      "options": [
+        "They use too many participants",
+        "They are mostly cross-sectional, comparing people at one point in time",
+        "They only study animals",
+        "They never include people with addiction"
+      ],
+      "answer": 1,
+      "explain": "A single snapshot cannot tell you whether a brain difference came before drug use or resulted from it."
+    }
+  ],
+  "written": {
+    "prompt": "In four or five sentences, explain why a fully expected natural reward produces no dopamine burst, and how researchers propose that a drug breaks this pattern.",
+    "guidance": "A good answer defines a reward prediction error as actual minus expected reward and explains that once a cue reliably predicts the reward, the reward is no longer surprising, so the error at the reward is about zero and learning levels off (the burst moves to the cue). It then explains the proposed model: many addictive drugs raise dopamine chemically, faster and more strongly than natural rewards, so the signal cannot be predicted away and the brain keeps learning that the drug and its cues are important. It links this to cue-driven craving and may mention that wanting can grow while liking does not. It says this is a model, not proven fact."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is a reward prediction error?", "back": "Actual reward minus expected reward." },
+    { "id": "c2", "front": "In the standard account, what does a dopamine burst signal?", "back": "A reward that is better than expected." },
+    { "id": "c3", "front": "Wanting versus liking?", "back": "Wanting (incentive salience) is the motivational pull towards a reward and its cues. Liking is the pleasure of consuming it." },
+    { "id": "c4", "front": "Who proposed incentive sensitization theory, and when?", "back": "Robinson and Berridge, 1993." },
+    { "id": "c5", "front": "What is cue reactivity?", "back": "Craving triggered by cues (places, people, moods, equipment) that have become linked to drug use through conditioning." },
+    { "id": "c6", "front": "In Hadaway and colleagues (1979), how much more morphine did isolated rats drink than colony rats?", "back": "Isolated females 5 times and isolated males 16 times as much, per kilogram." },
+    { "id": "c7", "front": "What is the replication status of Rat Park?", "back": "Mixed: no successful direct replication (Petrie 1996 failed), but later enrichment research in rodents gives conceptual support (Khoo 2020)." },
+    { "id": "c8", "front": "Where does liking appear to come from, according to Berridge and Kringelbach (2015)?", "back": "A smaller set of hedonic hot spots in the brain; the main dopamine reward pathway may not generate pleasure itself." }
+  ],
+  "reflection": "Think of a habit of your own, perhaps checking your phone, that is set off by a particular place, time or feeling. How do the ideas of cue reactivity and wanting versus liking help describe it? Where does the comparison with addiction stop working?",
+  "deeper": [
+    { "kind": "Paper", "title": "Schultz, Dayan and Montague (1997), A neural substrate of prediction and reward", "url": "https://doi.org/10.1126/science.275.5306.1593", "why": "The foundational paper on dopamine as a prediction error signal." },
+    { "kind": "Text", "title": "NIDA, Drugs, brains, and behavior: the science of addiction", "url": "https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction", "why": "A free overview of reward circuitry, written from the disease-model perspective." },
+    { "kind": "Lecture", "title": "Marc Lewis, The neuroscience of addiction (Royal Institution podcast)", "url": "https://www.rigb.org/node/4823", "why": "The developmental learning view. No free lecture dedicated to addiction or reward learning was found." },
+    { "kind": "Video", "title": "Trauma & Addiction: Crash Course Psychology #31", "url": "https://thecrashcourse.com/courses/trauma-addiction-crash-course-psychology-31/", "why": "A short popular video; not watched for this course and not a research source." }
+  ]
+}

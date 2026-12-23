@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What did Nisbett and Wilson (1977) conclude from their review?",
+      "options": [
+        "People lie about their reasons to look good",
+        "People often cannot report the real causes of their behaviour, and their explanations resemble an outsider's guesses",
+        "People can always report the causes of their behaviour if they think hard enough",
+        "Introspection is accurate for causes but not for feelings"
+      ],
+      "answer": 1,
+      "explain": "The claim is not about lying. People sincerely give reasons that look like the everyday theories an observer would use, and those reasons often miss the real cause. The status is mixed: later work argued the case was overstated."
+    },
+    {
+      "id": "q2",
+      "q": "According to the more moderate current view, introspection is most trustworthy for:",
+      "options": [
+        "The causes of complex decisions",
+        "Simple, recent, conscious contents, such as what you are feeling now",
+        "Long-ago motives for important life choices",
+        "Unconscious influences on your judgments"
+      ],
+      "answer": 1,
+      "explain": "Reports of simple, recent, conscious contents tend to be reliable. Reports of causes and of complex states are where introspection is weakest. Schwitzgebel argues that even current experience is shakier than we assume."
+    },
+    {
+      "id": "q3",
+      "q": "Two colleagues disagree about a decision. Each is sure their own motives were fair and suspects the other's were not. Which idea best explains this?",
+      "options": [
+        "The impact bias",
+        "The self-other knowledge asymmetry",
+        "The introspection illusion: trusting our own introspection while judging others by their behaviour",
+        "Idealisation"
+      ],
+      "answer": 2,
+      "explain": "Pronin and Kugler (2007) found that people trust their own introspection about bias but judge other people by their behaviour. Each side feels its own motives are transparent."
+    },
+    {
+      "id": "q4",
+      "q": "In Vazire's (2010) study, who was the best judge of intellect-related traits?",
+      "options": [
+        "Strangers",
+        "The person themselves",
+        "Friends",
+        "Self and friends were exactly equal"
+      ],
+      "answer": 2,
+      "explain": "Friends were best on intellect-related traits, the self was best on neuroticism-related traits, and self and friends were about equally good on extraversion-related traits."
+    },
+    {
+      "id": "q5",
+      "q": "You predict you would be unhappy for a year if you failed an exam. What does affective forecasting research suggest?",
+      "options": [
+        "You are probably overestimating how intense and long-lasting the unhappiness would be",
+        "You are probably underestimating it",
+        "Predictions about your own feelings are accurate because you know yourself",
+        "Feelings cannot be predicted at all"
+      ],
+      "answer": 0,
+      "explain": "The impact bias is the tendency to overestimate the intensity and duration of future feelings. It is widely found, though its size depends on how it is measured."
+    }
+  ],
+  "written": {
+    "prompt": "Design a two-week self-study to test one belief you hold about yourself (for example \"I work better late at night\" or \"I am more patient than most people\"). Say what you will record, who else you will ask, and what result would make you change your mind.",
+    "guidance": "A good answer states the belief as something checkable, plans to record behaviour and mood at the time rather than from memory, and decides in advance what counts as support or disconfirmation. It brings in at least one other person who knows the learner and explains why (others may see visible, evaluative patterns better, as in Vazire's model). It notes that a gap between self and others is data to investigate, not proof that either is right, and that two weeks of one person's data is structured self-observation, not science."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is introspection?", "back": "Looking inward to observe your own thoughts, feelings and reasons." },
+    { "id": "c2", "front": "Contents versus processes: which can people report better?", "back": "Contents (what you are thinking or feeling). Processes (what caused it) are often hidden." },
+    { "id": "c3", "front": "What was Nisbett and Wilson's (1977) main claim?", "back": "People often cannot report the real causes of their behaviour; their explanations look like an outsider's everyday theories." },
+    { "id": "c4", "front": "What is the introspection illusion?", "back": "Trusting your own introspection (for example about being unbiased) while judging other people by their behaviour." },
+    { "id": "c5", "front": "What is the bias blind spot?", "back": "Seeing yourself as less susceptible to biases than the average person, even after learning about the biases." },
+    { "id": "c6", "front": "What does the self-other knowledge asymmetry model say?", "back": "You know hidden, internal traits better (such as anxiety); others know visible, evaluative traits better (such as intellect)." },
+    { "id": "c7", "front": "What is the impact bias?", "back": "Overestimating how intense a future feeling will be and how long it will last." },
+    { "id": "c8", "front": "What should you do with a gap between your self-rating and others' ratings of you?", "back": "Treat it as data to investigate, for example by asking for examples. It is not a verdict on who is right." },
+    { "id": "c9", "front": "What did Schwitzgebel (2008) argue?", "back": "That even naive introspection of current conscious experience is surprisingly unreliable." }
+  ],
+  "reflection": "Pick one explanation you often give for your own behaviour (\"I procrastinate because I work better under pressure\"). Is it a report of a feeling, or a claim about a cause? What evidence, other than how it feels from the inside, could tell you whether it is true?",
+  "deeper": [
+    { "kind": "Paper", "title": "Nisbett and Wilson (1977), Telling more than we can know: verbal reports on mental processes", "url": "https://doi.org/10.1037/0033-295X.84.3.231", "why": "The classic review that started the modern debate about introspection." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, Self-Knowledge", "url": "https://plato.stanford.edu/entries/self-knowledge/", "why": "A free overview of what philosophers think we can and cannot know about ourselves." }
+  ]
+}

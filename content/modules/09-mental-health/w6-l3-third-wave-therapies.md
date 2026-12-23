@@ -119,6 +119,18 @@ Myth: Meditation is always safe.
 Fact: Possible adverse effects have been under-studied and are probably under-reported, one of the gaps the "Mind the hype" authors highlighted.
 ```
 
+## Reading these trials with care
+
+The same four questions come up again and again in this evidence. They are worth carrying into any therapy study you read.
+
+**What was the comparison?** ACT's effect fell from 0.82 against a waiting list, to 0.64 against usual care, to 0.51 against a psychological placebo, to no significant difference against CBT. A therapy can look strong or ordinary depending only on what it is measured against.
+
+**Could people tell which treatment they had?** In a drug trial, a placebo pill can hide who got what. In a therapy trial, everyone knows whether they spent weeks in a mindfulness group. That makes blind assessment hard and leaves room for expectation to shape what people report.
+
+**Who ran the trial?** Many ACT trials are small and come from research groups linked to its developers. Allegiance does not mean the results are wrong, but it is a reason to wait for independent replication.
+
+**Who benefited?** Averages hide differences. In Teasdale's trial, MBCT reduced relapse only in people with three or more past episodes. In Kuyken's pooled analysis, the benefit was larger for people with more leftover symptoms, and the number of past episodes did not clearly matter. Those two findings do not fully agree, which is itself a reminder that subgroup results are fragile.
+
 ## Putting it together
 
 Third-wave therapies share one move: instead of arguing with a thought, change your relationship to it. MBCT has good evidence for reducing relapse in recurrent depression, with modest effects. ACT beats waiting lists and usual care but has not been shown to beat CBT. DBT is best supported for borderline personality disorder and self-harm.

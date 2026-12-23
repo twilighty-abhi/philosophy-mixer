@@ -69,4 +69,4 @@ A newborn a day or two old will change how she sucks on a dummy so that she hear
 - Free lecture: Open Yale Courses, PSYC 110 (Paul Bloom), Lecture 5, "What Is It Like to Be a Baby: The Development of Thought", https://oyc.yale.edu/psychology/psyc-110/lecture-5 (page and title confirmed; it covers infant cognition rather than the prenatal stage, and I did not watch it). No free lecture on prenatal development specifically was found in the course catalogue.
 
 ## Sources
-decasper1980, moon2013, meltzoff1977, oostenbroek2016, barker1990, roseboom2006, werker1984, manybabies2020, rauscher1993, pietschnig2010, openstax2e
+decasper1980, moon2013, meltzoff1977, oostenbroek2016, barker1990, roseboom2006, werker1984, werker2002, manybabies2020, rauscher1993, pietschnig2010, openstax2e

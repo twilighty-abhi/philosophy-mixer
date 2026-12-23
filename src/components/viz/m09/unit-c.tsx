@@ -11,6 +11,7 @@ import { CbtMedicationCombined } from "./c-cbt-medication-combined";
 import { ThoughtStances } from "./c-thought-stances";
 import { PlaceboTrialDesigns } from "./c-placebo-trial-designs";
 import { RegressionToMean } from "./c-regression-to-mean";
+import { IncomeWellbeingCurves } from "./c-income-wellbeing";
 
 // Visuals registered by unit c of module 9. Names are quoted kebab-case and must be unique across the app.
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -25,4 +26,5 @@ export const unit: Record<string, ComponentType<any>> = {
   "third-wave-thought-stances": ThoughtStances,
   "placebo-trial-designs": PlaceboTrialDesigns,
   "placebo-regression-to-mean": RegressionToMean,
+  "income-wellbeing-curves": IncomeWellbeingCurves,
 };

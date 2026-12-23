@@ -22,8 +22,8 @@ A map of a city leaves out most of the city, and that is why it is useful. Every
 7. **Keep it falsifiable.** Add at least three predictions the model makes about your own behaviour (for example "When I am sleep-deprived I will rate neutral emails as more hostile"), with a way to check. Lesson W3-L3 turns predictions into scored forecasts.
 
 ## Key studies
-- **Tinbergen (1963), Zeitschrift für Tierpsychologie 20(4), 410-433. DOI 10.1111/j.1439-0310.1963.tb01161.x.** Essay "On aims and methods of ethology" setting out four questions. Replication status: `not-tested` (conceptual framework, still widely taught). Verified: true (title and DOI confirmed on Crossref; pages from memory).
-- **Engel (1977), Science 196(4286), 129-136. DOI 10.1126/science.847460.** Essay "The need for a new medical model: a challenge for biomedicine." Replication status: `not-tested` (conceptual). Verified: true (title confirmed; volume and pages from memory).
+- **Tinbergen (1963), Zeitschrift für Tierpsychologie 20(4), 410-433. DOI 10.1111/j.1439-0310.1963.tb01161.x.** Essay "On aims and methods of ethology" setting out four questions. Replication status: `not-tested` (conceptual framework, still widely taught). Verified: true (title "On aims and methods of Ethology", DOI, volume 20(4) and pages 410-433 confirmed on Crossref).
+- **Engel (1977), Science 196(4286), 129-136. DOI 10.1126/science.847460.** Essay "The need for a new medical model: a challenge for biomedicine." Replication status: `not-tested` (conceptual). Verified: true (abstract read via Europe PMC: a biopsychosocial model is proposed; volume 196(4286) and pages 129-136 confirmed on Crossref).
 - **Stanford Encyclopedia of Philosophy, "Models in Science."** https://plato.stanford.edu/entries/models-science/ (link confirmed live). Background reading, not a study.
 
 ## Common misconceptions
@@ -59,7 +59,7 @@ A map of a city leaves out most of the city, and that is why it is useful. Every
 ## Go deeper
 - Primary paper: Engel 1977, https://doi.org/10.1126/science.847460.
 - Book chapter: SEP entry "Models in Science", https://plato.stanford.edu/entries/models-science/.
-- Free lecture: Robert Sapolsky Stanford Human Behavioral Biology lecture 1 (uses multi-level explanations); URL not confirmed. Verified: false.
+- Free lecture: Stanford Human Behavioral Biology (Sapolsky), lecture 1, "Introduction to Human Behavioral Biology", https://www.youtube.com/watch?v=NNnIGh9g6fA (title confirmed through YouTube's oEmbed service as a Stanford upload; the claim that it uses multi-level explanations was not checked by watching it).
 
 ## Sources
 tinbergen1963, engel1977, sep-models-science

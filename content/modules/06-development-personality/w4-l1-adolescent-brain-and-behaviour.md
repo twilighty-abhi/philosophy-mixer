@@ -38,7 +38,7 @@ You may read elsewhere that different brain measures peak at different ages, wit
 
 ## The dual-systems idea
 
-The best-known explanation for teenage risk-taking comes from the psychologist Laurence Steinberg. It is called the **dual-systems model**.
+The best-known explanation for teenage risk-taking comes from Laurence Steinberg. It is called the **dual-systems model**.
 
 It says the brain has two broad systems that develop on different timetables:
 
@@ -63,10 +63,10 @@ Pfeifer and Allen's objection is not that teens take no extra risks. It is that 
 
 ## The friends-in-the-car experiment
 
-The cleanest evidence on peers comes from an experiment by Margo Gardner and Laurence Steinberg.
+The cleanest evidence on peers comes from an experiment by Gardner and Steinberg.
 
 ```study
-{"who": "Gardner and Steinberg", "year": "2005", "title": "Peer influence on risk taking, risk preference, and risky decision making in adolescence and adulthood: an experimental study. Developmental Psychology, 41(4)", "method": "People did risk-taking tasks, including a driving game, either alone or with two peers present. Who did which was decided at random.", "sample": "306 people in three age groups: 13 to 16, 18 to 22, and 24 and older.", "result": "Risk-taking fell with age. Everyone took more risks, focused more on benefits than costs, and made riskier decisions with peers than alone. The peer effect was stronger in adolescents and youths than in adults.", "status": "not-tested", "statusNote": "The course found and read no direct replication of this experiment, so its status is unconfirmed. Treat it as one well-designed study.", "href": "https://doi.org/10.1037/0012-1649.41.4.625"}
+{"who": "Gardner and Steinberg", "year": "2005", "title": "Peer influence on risk taking, risk preference, and risky decision making in adolescence and adulthood: an experimental study. Developmental Psychology", "method": "People did risk-taking tasks, including a driving game, either alone or with two peers present. Who did which was decided at random.", "sample": "306 people in three age groups: 13 to 16, 18 to 22, and 24 and older.", "result": "Risk-taking fell with age. Everyone took more risks, focused more on benefits than costs, and made riskier decisions with peers than alone. The peer effect was stronger in adolescents and youths than in adults.", "status": "not-tested", "statusNote": "The course found and read no direct replication of this experiment, so its status is unconfirmed. Treat it as one well-designed study.", "href": "https://doi.org/10.1037/0012-1649.41.4.625"}
 ```
 
 Notice what the study does and does not say. It does not show that teenagers are incapable of judging risk. Alone, the young groups took fewer risks than they did in company. The presence of peers changed the decision.
@@ -85,9 +85,9 @@ Fact: None of the sources this course checked names 25. A Lancet review says gro
 
 ## Storm and stress
 
-In 1904 the psychologist G. Stanley Hall described adolescence as a time of **storm and stress**: conflict, moodiness and recklessness.
+In 1904 G. Stanley Hall described adolescence as a time of **storm and stress**: conflict, moodiness and recklessness.
 
-Nearly a century later, Jeffrey Arnett (1999) reviewed the evidence. He concluded that a *modified* version holds up. Conflict with parents, mood swings and risky behaviour are more likely in adolescence than at other ages. But not every teenager goes through them, and the pattern differs between cultures.
+In 1999, Jeffrey Arnett reviewed the evidence. He concluded that a *modified* version holds up. Conflict with parents, mood swings and risky behaviour are more likely in adolescence than at other ages. But not every teenager goes through them, and the pattern differs between cultures.
 
 So storm and stress is a tendency, not a rule. Plenty of teenagers have an uneventful adolescence.
 

@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What does rank-order stability measure?",
+      "options": [
+        "Whether the group's average score changes",
+        "Whether people keep their position relative to each other",
+        "How much a single person's score changes",
+        "Whether a questionnaire gives the same result twice in one day"
+      ],
+      "answer": 1,
+      "explain": "Rank-order stability is the correlation between people's scores at two times. It ignores whether everyone moves up or down together."
+    },
+    {
+      "id": "q2",
+      "q": "Across 152 longitudinal studies, how did rank-order consistency change with age?",
+      "options": [
+        "It fell steadily from childhood to old age",
+        "It was the same at every age",
+        "It peaked in childhood and then collapsed",
+        "It rose from about .31 in childhood to a plateau of about .74 between 50 and 70"
+      ],
+      "answer": 3,
+      "explain": "Roberts and DelVecchio (2000) found .31, .54, .64 and about .74 for childhood, college years, age 30 and 50 to 70, with the test gap held constant."
+    },
+    {
+      "id": "q3",
+      "q": "Which change does the maturity principle describe?",
+      "options": [
+        "Adults tend to become more emotionally stable, conscientious and agreeable",
+        "Adults tend to become more open and less agreeable",
+        "Personality stops changing at 30",
+        "Older adults become more neurotic"
+      ],
+      "answer": 0,
+      "explain": "On average people become calmer, more reliable and warmer, mostly between 20 and 40, though change continues later."
+    },
+    {
+      "id": "q4",
+      "q": "Bleidorn and colleagues (2013) found that maturation started earlier in some cultures. Which ones?",
+      "options": [
+        "Cultures with the oldest populations",
+        "Cultures where adult-role responsibilities begin earlier",
+        "Cultures with the largest internet use",
+        "Cultures with the most schooling"
+      ],
+      "answer": 1,
+      "explain": "Earlier adult roles went with earlier maturation, a pattern that fits social-investment theory."
+    },
+    {
+      "id": "q5",
+      "q": "Over 50 years, from adolescence to later life, what did Damian and colleagues (2019) find?",
+      "options": [
+        "Near-perfect rank-order stability and no average change",
+        "Rank-order stability of about .31 (corrected) and about half a standard deviation of average maturation",
+        "No stability at all",
+        "Large changes in women only"
+      ],
+      "answer": 1,
+      "explain": "Over half a century, ranks were only loosely preserved and the group matured on average. Gender played little role."
+    }
+  ],
+  "written": {
+    "prompt": "Explain how a group's average conscientiousness can rise between 20 and 40 while the people in it stay in roughly the same order. Then say why this matters for the claim that \"personality is fixed by 30\". Use four or five sentences.",
+    "guidance": "A good answer distinguishes rank-order stability (a correlation of positions) from mean-level change (movement of the average); explains that if everyone becomes more conscientious by a similar amount, the order is preserved while the average rises; notes the maturity principle and the 20 to 40 window; and argues that rising but imperfect stability (.64 at 30, about .74 at 50 to 70, .31 over 50 years) plus continued mean-level change in middle and old age contradicts the idea that personality is fixed by 30."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is rank-order stability?", "back": "Whether people keep their relative standing over time, measured as a correlation." },
+    { "id": "c2", "front": "What is mean-level change?", "back": "Change in the group average of a trait over time." },
+    { "id": "c3", "front": "Rank-order consistency in childhood versus ages 50 to 70?", "back": "About .31 versus about .74 (Roberts and DelVecchio 2000, gap held at 6.7 years)." },
+    { "id": "c4", "front": "What is the maturity principle?", "back": "In adulthood people tend to become more emotionally stable, conscientious and agreeable." },
+    { "id": "c5", "front": "What is social-investment theory?", "back": "Taking on adult roles such as work, partner and parent rewards responsible behaviour and pushes personality towards maturity." },
+    { "id": "c6", "front": "Over 50 years, what was corrected rank-order stability?", "back": "About .31 (.23 uncorrected), with about half an SD of average maturation (Damian and colleagues 2019)." },
+    { "id": "c7", "front": "Selection versus socialisation effects of life events?", "back": "Selection: personality predicts which events happen to you. Socialisation: events change your personality." },
+    { "id": "c8", "front": "Why does personality stability rise with age, according to Briley and Tucker-Drob (2014)?", "back": "Mainly because the environmental contribution to stability grows; the genetic contribution stays moderate and roughly constant." }
+  ],
+  "reflection": "Compare yourself now with yourself ten years ago. On which traits have you moved, and in which direction? Can you link any change to a new role or a major life event?",
+  "deeper": [
+    { "kind": "Paper", "title": "Roberts and DelVecchio (2000), The rank-order consistency of personality traits from childhood to old age", "url": "https://doi.org/10.1037/0033-2909.126.1.3", "why": "The meta-analysis behind the rising stability figures." },
+    { "kind": "Book", "title": "McAdams, The Person", "why": "A personality textbook covering stability and change. Library access; not checked by the course." },
+    { "kind": "Lecture", "title": "Sapolsky, Human Behavioral Biology, lecture 25: Individual Differences", "url": "https://www.youtube.com/watch?v=-PpDq1WUtAw", "why": "A Stanford lecture on individual differences. Not checked for how much it covers stability." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC, Adult Development", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/adult-development/", "why": "An alternative general lecture on adulthood." }
+  ]
+}

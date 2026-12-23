@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What was Mischel's \"personality coefficient\"?",
+      "options": [
+        "The typical correlation of about .90 between two personality tests",
+        "A ceiling of about .30 on correlations between a trait measure and behaviour in a particular situation",
+        "The share of personality explained by genes",
+        "A score for how consistent a person is"
+      ],
+      "answer": 1,
+      "explain": "Mischel argued that trait-behaviour correlations in single situations rarely exceeded about .30."
+    },
+    {
+      "id": "q2",
+      "q": "According to secondary summaries of Funder and Ozer (1983), how did famous situational effects compare with trait effects once both were expressed as correlations?",
+      "options": [
+        "Situational effects were about ten times larger",
+        "Situational effects were close to zero",
+        "They were roughly comparable in size",
+        "Situational effects were negative"
+      ],
+      "answer": 2,
+      "explain": "Re-expressed as correlations, the classic situational effects came out at roughly .36 to .42 (figure from secondary sources): about the same ballpark as the personality coefficient."
+    },
+    {
+      "id": "q3",
+      "q": "Why does averaging behaviour over many occasions raise its correlation with a trait?",
+      "options": [
+        "Day-to-day noise tends to cancel out, so the stable difference between people shows through",
+        "It removes the people who behave inconsistently",
+        "It makes the trait questionnaire more accurate",
+        "It changes the situations people are in"
+      ],
+      "answer": 0,
+      "explain": "A single occasion is a noisy measure. Aggregation averages out the noise."
+    },
+    {
+      "id": "q4",
+      "q": "In Fleeson's experience-sampling studies, what was stable?",
+      "options": [
+        "Each person's behaviour from moment to moment",
+        "Each person's average level, and even how much they varied",
+        "Nothing: behaviour was random",
+        "Only extraversion"
+      ],
+      "answer": 1,
+      "explain": "People varied a great deal moment to moment, but their averages were almost perfectly stable, and the amount they varied was itself a stable difference."
+    },
+    {
+      "id": "q5",
+      "q": "Two children are equally aggressive on average. One flares up when teased by peers, the other when warned by adults. Which idea describes the difference?",
+      "options": [
+        "The personality coefficient",
+        "Aggregation",
+        "The lexical hypothesis",
+        "If-then signatures"
+      ],
+      "answer": 3,
+      "explain": "Mischel and Shoda's if-then signatures describe stable patterns of behaviour across kinds of situations, which averages hide."
+    }
+  ],
+  "written": {
+    "prompt": "Explain how two people with the same average friendliness could still differ in personality. Use both Fleeson's density distributions and Mischel and Shoda's if-then signatures in four or five sentences.",
+    "guidance": "A good answer explains that a trait can be seen as a distribution of momentary states, so two people with the same centre can differ in how widely they vary; that how much people vary is itself a stable difference; that if-then signatures describe when someone is friendly (for example with strangers but not with colleagues); and that two people with the same average can have opposite signatures, which lets you predict specific situations better than the average alone."
+  },
+  "cards": [
+    { "id": "c1", "front": "What was the personality coefficient?", "back": "Mischel's (1968) roughly .30 ceiling on trait-behaviour correlations in single situations." },
+    { "id": "c2", "front": "What share of variation does a correlation of .30 account for?", "back": "About 9% (.30 squared)." },
+    { "id": "c3", "front": "What did Funder and Ozer (1983) show?", "back": "Famous situational effects, re-expressed as correlations, were about the same size as trait effects (roughly .36 to .42 in secondary summaries)." },
+    { "id": "c4", "front": "What is aggregation?", "back": "Averaging behaviour across many occasions so that noise cancels out." },
+    { "id": "c5", "front": "What is experience sampling?", "back": "Repeated in-the-moment reports of behaviour or feelings during daily life." },
+    { "id": "c6", "front": "What is a density distribution of states?", "back": "Fleeson's view of a trait as how often a person is at each level of it, not one fixed level." },
+    { "id": "c7", "front": "What is an if-then signature?", "back": "A stable pattern of behaviour in particular kinds of situations: if A, then X; if B, then Y." },
+    { "id": "c8", "front": "What is Funder's personality triad?", "back": "Behaviour depends on the person, the situation and the behaviour itself; study all three together." }
+  ],
+  "reflection": "Pick one trait you would use to describe yourself. In which situations do you act against it? Write your own if-then signature for that trait.",
+  "deeper": [
+    { "kind": "Paper", "title": "Fleeson (2001), Traits as density distributions of states", "url": "https://doi.org/10.1037/0022-3514.80.6.1011", "why": "The paper that showed how much people vary from moment to moment, and how stable they are on average." },
+    { "kind": "Book", "title": "Funder, The Personality Puzzle", "why": "A textbook by one of the debate's main participants. Library access." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC, Personality", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/personality/", "why": "The nearest free lecture found. No lecture on the person-situation debate itself was found, and this one may not cover it." }
+  ]
+}

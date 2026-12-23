@@ -23,10 +23,10 @@ A smartwatch counts your steps and many people walk more. Is it the watch, the n
 8. **Self-experiment honestly.** Treat the plan as an experiment: one change at a time, measure, compare with a baseline week, and be prepared to drop what does not work. This also trains the scientific habits from Module 0.
 
 ## Key studies
-- **Locke and Latham (2002), American Psychologist 57(9), 705-717. DOI 10.1037/0003-066X.57.9.705.** Review of 35 years of goal-setting research (title: "Building a practically useful theory of goal setting and task motivation"). Replication status: `replicated` for task performance across many studies (source: the review; not independently re-checked). Verified: true (title and DOI confirmed).
-- **Harkin et al. (2016), Psychological Bulletin 142(2), 198-229. DOI 10.1037/bul0000025.** Meta-analysis of 138 studies, N = 19,951; monitoring frequency d+ = 1.98, goal attainment d+ = 0.40 (abstract on Europe PMC). Replication status: `replicated` in the sense of a large meta-analysis; publication-bias checks not re-examined by me. Verified: true.
-- **Mertens, Herberz, Hahnel and Brosch (2022), PNAS 119(1), e2107346118. DOI 10.1073/pnas.2107346118.** Meta-analysis of choice-architecture studies, overall d = 0.45 (0.39-0.52); the number of studies not recorded here. Replication status: `disputed`, see next entry. Verified: true (PubMed snippet).
-- **Maier et al. (2022), PNAS 119(31), e2200300119. DOI 10.1073/pnas.2200300119.** Reanalysis arguing the nudge meta-analysis shows no clear evidence for nudging after adjusting for publication bias. Replication status: `disputed`; other researchers argue adjustments are too aggressive (source for that: reply letters, not individually verified). Verified: true (title and DOI confirmed; volume from memory).
+- **Locke and Latham (2002), American Psychologist 57(9), 705-717. DOI 10.1037/0003-066X.57.9.705.** Review of 35 years of goal-setting research (title: "Building a practically useful theory of goal setting and task motivation"). Replication status: `replicated` for task performance across many studies (source: the review; not independently re-checked; no abstract retrievable). Verified: true (title, DOI, volume 57(9) and pages 705-717 confirmed on Crossref).
+- **Harkin et al. (2016), Psychological Bulletin 142(2), 198-229. DOI 10.1037/bul0000025.** Meta-analysis of 138 studies, N = 19,951; monitoring frequency d+ = 1.98, 95% CI [1.71, 2.24]; goal attainment d+ = 0.40, 95% CI [0.32, 0.48]; larger effects when outcomes were made public or physically recorded (abstract read via Europe PMC). Replication status: `replicated` in the sense of a large meta-analysis; publication-bias checks not re-examined by me. Verified: true.
+- **Mertens, Herberz, Hahnel and Brosch (2022), PNAS 119(1), e2107346118. DOI 10.1073/pnas.2107346118.** Meta-analysis of more than 200 studies reporting over 450 effect sizes (n = 2,149,683), overall d = 0.45 (0.39-0.52); effects up to 2.5 times larger for food choices, and a moderate publication bias toward positive results was reported by the authors themselves. Replication status: `disputed`, see next entry. Verified: true (abstract read via Europe PMC; published online December 2021, issue year 2022).
+- **Maier et al. (2022), PNAS 119(31), e2200300119. DOI 10.1073/pnas.2200300119.** Reanalysis arguing the nudge meta-analysis shows no clear evidence for nudging after adjusting for publication bias. The letter argues that the Egger coefficient reported by Mertens et al. indicates severe publication bias, and that a robust Bayesian correction leaves no evidence for an effect (the abstract text read confirms the headline). Replication status: `disputed`; the claim that other researchers argue the adjustments are too aggressive is not verified and remains an open caveat. Verified: true (title, DOI and volume 119(31) confirmed on Crossref).
 - **Kwasnicka et al. (2016)**, as in Lesson W2-L1. Verified: true.
 
 ## Common misconceptions
@@ -62,7 +62,7 @@ A smartwatch counts your steps and many people walk more. Is it the watch, the n
 ## Go deeper
 - Primary paper: Harkin et al. 2016, https://doi.org/10.1037/bul0000025.
 - Book chapter: Michie et al. 2013 taxonomy, https://doi.org/10.1007/s12160-013-9486-6 (full list of techniques).
-- Free lecture: Katy Milkman or BJ Fogg talks; URLs not confirmed. Verified: false.
+- Free lecture: no free lecture on goal setting, monitoring or nudges was found in library/courses.
 
 ## Sources
 locke2002, harkin2016, mertens2022, maier2022, kwasnicka2016, michie2013

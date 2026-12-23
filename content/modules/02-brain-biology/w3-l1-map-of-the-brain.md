@@ -14,6 +14,18 @@ Start with one you may have heard in a business talk or a self-help book.
 {"id": "hook", "q": "A speaker says: \"When you panic, your lizard brain takes over from your rational human brain.\" What does comparative anatomy, the study of brains across species, say about the idea of a lizard brain inside ours?", "options": ["It is accurate: we have a reptile brain wrapped in mammal and human layers", "It is not supported: brains did not evolve by stacking new layers on an old reptile core", "It is accurate for the brainstem but not the cortex"], "answer": 1, "explain": "The 'triune brain' picture of three stacked layers is not supported. Reptiles and birds have structures that correspond to parts of our cortex, and brain evolution did not happen as a stack of layers. More below."}
 ```
 
+## How to hold the map in your head
+
+Do not try to learn every name at once. Build the map in layers, the way you might learn a new city: first the districts, then the main roads, then the landmarks.
+
+In this lesson the layers are:
+
+1. **Three big divisions** running from the spinal cord upwards.
+2. **The major structures** inside them, each with one or two jobs to remember.
+3. **The lobes** of the cortex, the outer sheet.
+
+For each structure, aim to remember where it sits in the scheme and one thing it is known for. Details can hang on that frame later. The flashcards at the end follow the same order.
+
 ## Three divisions
 
 Anatomists commonly divide the adult brain into three parts.
@@ -56,6 +68,10 @@ The **basal ganglia** are a set of deep structures involved in starting and sele
 {"id": "relay", "q": "Which structure passes most incoming sensory information on to the cortex?", "options": ["The hypothalamus", "The thalamus", "The pons"], "answer": 1, "explain": "The thalamus is the relay for every sense except smell. The hypothalamus regulates body states and hormones, and the pons is part of the brainstem."}
 ```
 
+## An expensive organ to run
+
+All of this costs a lot to run. The brain is about 2 percent of body weight but uses about a fifth of the body's energy. Keep that number in mind when you reach the 10 percent myth below: an organ that costly is not sitting mostly idle.
+
 ## The cortex: a folded sheet
 
 The **cerebral cortex** is the outer layer, and it is a sheet only about 2 to 4 millimetres thick. It comes in two halves, the left and right **hemispheres**.
@@ -79,7 +95,7 @@ Each hemisphere is divided into four **lobes**. Here are the jobs they are best 
 
 Some authors add a fifth, the **insula**, linked to the sense of the body's internal state and to taste, and sometimes a "limbic lobe".
 
-Within the lobes, there is a useful distinction. **Primary cortex** handles the first stage of a sense or a movement: primary visual cortex for vision, for example. **Association cortex** combines information from several sources. In humans, association cortex takes up most of the cortex.
+Within the lobes, there is a useful distinction. **Primary cortex** handles the first stage of a sense or a movement: primary visual cortex for vision, for example. **Association cortex** combines information from several sources. In humans, association cortex takes up most of the cortex. So when you look at a scene, primary visual cortex handles only the first stage of the image. Making sense of what you see, and linking it to everything else you know, depends on association areas well beyond it.
 
 Lobe labels are convenient, but each lobe contains many different areas. How many? One widely cited atlas, built by Glasser and colleagues from several kinds of brain scan, marks out 180 areas in each hemisphere. Other atlases draw the boundaries differently.
 

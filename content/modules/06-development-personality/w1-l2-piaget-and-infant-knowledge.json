@@ -1,0 +1,81 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "A toddler who knows the word \"dog\" sees a cat and says \"dog\". In Piaget's terms, what is she doing?",
+      "options": ["Accommodation", "Assimilation", "Equilibration", "Conservation"],
+      "answer": 1,
+      "explain": "She is fitting a new experience into an existing schema, which is assimilation. Accommodation would be changing the schema, for example learning that cats are a separate kind of animal."
+    },
+    {
+      "id": "q2",
+      "q": "In a violation-of-expectation study, babies look longer at an impossible event. Which statement best describes how researchers read this?",
+      "options": [
+        "It proves the babies have a mature understanding of physics",
+        "It shows the babies were hungry or tired",
+        "It shows they noticed a difference, but whether that reflects knowledge or simple novelty is debated",
+        "It shows the babies were imitating the experimenter"
+      ],
+      "answer": 2,
+      "explain": "Longer looking shows the baby noticed something. The rich reading says she expected the hidden object to block the screen; the lean reading says looking tracks familiarity, novelty or simple visual features."
+    },
+    {
+      "id": "q3",
+      "q": "What did Bogartz, Shinskey and Schilling (2000) find when they re-ran the rotating-screen design?",
+      "options": [
+        "Looking times followed how familiar or novel the test events were, not whether they were possible",
+        "Babies looked longer at the impossible event, confirming object permanence at 5.5 months",
+        "Babies did not look at the screen at all",
+        "Babies searched correctly under the blanket"
+      ],
+      "answer": 0,
+      "explain": "With 36 and then 52 babies, looking followed familiarity and novelty relative to habituation. They argued the 1985 study should not be read as showing object permanence."
+    },
+    {
+      "id": "q4",
+      "q": "Which of these is a well-supported criticism of Piaget?",
+      "options": [
+        "He never studied real children",
+        "He denied that children's thinking changes with age",
+        "He thought children learn passively from adults",
+        "His tasks often underestimated what younger children can do"
+      ],
+      "answer": 3,
+      "explain": "When tasks are simplified, younger children often succeed. Piaget did study children, did describe change, and saw children as active builders of knowledge."
+    },
+    {
+      "id": "q5",
+      "q": "According to Spelke and Kinzler's core knowledge proposal, babies start with:",
+      "options": [
+        "A blank slate with no structure",
+        "A small set of early systems, for objects, actions, number and space, and perhaps social partners",
+        "A complete adult understanding of the world",
+        "Knowledge only of language"
+      ],
+      "answer": 1,
+      "explain": "Core knowledge is a starting kit of four systems, perhaps five. It is neither a blank slate nor a finished adult theory."
+    }
+  ],
+  "written": {
+    "prompt": "Babies of about five months look longer when a screen seems to pass through a hidden box. Give one rich and one lean explanation for this, and say what kind of study could help decide between them.",
+    "guidance": "A good answer gives the rich explanation (the baby represented the hidden box and expected it to block the screen, so the impossible event surprised her) and a lean one (looking tracks how familiar or new the test event is compared with habituation, or simple visual differences). It suggests a design that separates possibility from familiarity, as Bogartz and colleagues did, and notes that larger samples or multiple labs would make any answer more trustworthy."
+  },
+  "cards": [
+    { "id": "c1", "front": "What are Piaget's four stages, in order?", "back": "Sensorimotor (0-2), preoperational (2-7), concrete operational (7-11), formal operational (11+). Ages approximate." },
+    { "id": "c2", "front": "What is a schema?", "back": "An organised mental pattern used to understand experience." },
+    { "id": "c3", "front": "Assimilation versus accommodation?", "back": "Assimilation fits new experience into an existing schema; accommodation changes the schema to fit the experience." },
+    { "id": "c4", "front": "What is the A-not-B error?", "back": "A baby of roughly 8-12 months searches where an object was found before (A), not where she just saw it hidden (B)." },
+    { "id": "c5", "front": "What is the violation-of-expectation (VoE) method?", "back": "Show possible and impossible events; longer looking at the impossible one is taken as a sign the baby expected something else." },
+    { "id": "c6", "front": "Rich versus lean interpretation of looking time?", "back": "Rich: babies have real early knowledge. Lean: looking reflects novelty, familiarity or simple visual features." },
+    { "id": "c7", "front": "What did Bogartz and colleagues (2000) conclude about the rotating-screen study?", "back": "Looking followed familiarity and novelty, not possibility, so it should not be read as showing object permanence." },
+    { "id": "c8", "front": "What is conservation?", "back": "Understanding that an amount stays the same when its appearance changes, such as water poured into a taller glass." },
+    { "id": "c9", "front": "What part of Piaget's theory survives best?", "back": "The child as an active builder of knowledge, whose thinking really differs from an adult's." }
+  ],
+  "reflection": "Think of a time you held on to a belief by fitting new facts into it (assimilation), and a time you had to change your mind (accommodation). What made the second one happen?",
+  "deeper": [
+    { "kind": "Paper", "title": "Baillargeon, Spelke and Wasserman (1985), Object permanence in five-month-old infants", "url": "https://doi.org/10.1016/0010-0277(85)90008-3", "why": "The rotating-screen study at the heart of the debate." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 9: Lifespan Development", "url": "https://openstax.org/books/psychology-2e/pages/9-introduction", "why": "A free introductory chapter covering Piaget's stages." },
+    { "kind": "Lecture", "title": "Open Yale PSYC 110, Lecture 5: What Is It Like to Be a Baby: The Development of Thought", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-5", "why": "A free lecture on infant thinking." },
+    { "kind": "Lecture", "title": "MIT OCW 9.85 Infant and Early Childhood Cognition, lecture notes 2, 3 and 5", "url": "https://ocw.mit.edu/courses/9-85-infant-and-early-childhood-cognition-fall-2012/pages/lecture-notes/", "why": "Notes on Piaget, theories after Piaget, and object knowledge, for more depth." }
+  ]
+}

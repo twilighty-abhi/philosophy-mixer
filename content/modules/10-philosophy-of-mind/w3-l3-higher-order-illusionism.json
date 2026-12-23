@@ -1,0 +1,135 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "A higher-order theory says a mental state is conscious when:",
+      "options": [
+        "It is broadcast across the brain",
+        "It is highly integrated",
+        "The subject has a suitable higher-order representation of being in it",
+        "It is non-physical"
+      ],
+      "answer": 2,
+      "explain": "Broadcast is the workspace theory and integration is IIT. Higher-order theories say a state becomes conscious when it is the target of a thought or perception about being in it."
+    },
+    {
+      "id": "q2",
+      "q": "Illusionism holds that:",
+      "options": [
+        "Phenomenal properties, as usually described, do not exist; it only seems that they do",
+        "Nothing exists outside the mind",
+        "The external world is an illusion",
+        "Consciousness is an emergent force"
+      ],
+      "answer": 0,
+      "explain": "Illusionism is about the special properties introspection seems to reveal, such as raw, ineffable qualia. It does not say the world is an illusion or that you are not conscious."
+    },
+    {
+      "id": "q3",
+      "q": "What is the \"illusion problem\"?",
+      "options": [
+        "Explaining how optical illusions work",
+        "Explaining why we dream",
+        "Showing that illusions are rare",
+        "Explaining why introspection gives us a convincing but false picture of having phenomenal properties"
+      ],
+      "answer": 3,
+      "explain": "Illusionism replaces the hard problem with this task. It is close to Chalmers's meta-problem: why we think there is a hard problem."
+    },
+    {
+      "id": "q4",
+      "q": "What does blindsight most directly suggest?",
+      "options": [
+        "That everyone with visual-cortex damage can see normally",
+        "That visual information can guide responses without the person being aware of it",
+        "That vision depends on language",
+        "That blind people are lying"
+      ],
+      "answer": 1,
+      "explain": "People with damage to primary visual cortex who deny seeing can still guess above chance about stimuli. Higher-order theorists read this as first-order states without higher-order awareness."
+    },
+    {
+      "id": "q5",
+      "q": "Which is a standard objection to higher-order thought theory?",
+      "options": [
+        "Animals and infants may lack higher-order thoughts yet seem to have experiences",
+        "It denies that the brain exists",
+        "It was falsified by the Cogitate study",
+        "It requires consciousness to be in the posterior cortex"
+      ],
+      "answer": 0,
+      "explain": "If consciousness needs a thought about one's own state, creatures that may lack such thoughts would lack conscious states, which many find hard to accept. The Cogitate study did not test higher-order theory."
+    }
+  ],
+  "written": {
+    "prompt": "Compare illusionism with the hard problem in four or five sentences. How does each treat our conviction that experience is mysterious?",
+    "guidance": "A good answer says the hard problem treats the conviction as tracking something real (experience with properties function does not explain), while illusionism treats it as the product of a misleading introspective model; notes that illusionism turns the task into the illusion problem, close to Chalmers's meta-problem; gives the main objection to illusionism (the seeming seems itself to be felt, and it seems to deny what we are most sure of) and the illusionist reply (the seeming is a judgement, not a quale); and does not need to say which view is right."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "front": "What does higher-order thought (HOT) theory say?",
+      "back": "A state is conscious when one has a suitable, non-inferential thought about being in it."
+    },
+    {
+      "id": "c2",
+      "front": "Who developed HOT theory?",
+      "back": "David Rosenthal."
+    },
+    {
+      "id": "c3",
+      "front": "What is the targetless case?",
+      "back": "A higher-order thought that one is seeing red with no red state present. Rosenthal says it would still suffice for consciousness."
+    },
+    {
+      "id": "c4",
+      "front": "What is illusionism?",
+      "back": "The view that phenomenal properties are a misrepresentation by introspection: they only seem to exist."
+    },
+    {
+      "id": "c5",
+      "front": "Who defends illusionism?",
+      "back": "Keith Frankish (2016); it is related to Daniel Dennett's earlier views."
+    },
+    {
+      "id": "c6",
+      "front": "What is the illusion problem?",
+      "back": "Explaining why introspection gives us such a convincing but false picture of our experience."
+    },
+    {
+      "id": "c7",
+      "front": "What is blindsight?",
+      "back": "Above-chance responding to stimuli a person denies seeing, after damage to primary visual cortex."
+    },
+    {
+      "id": "c8",
+      "front": "Which theory ties consciousness to the posterior cortex?",
+      "back": "Integrated information theory."
+    },
+    {
+      "id": "c9",
+      "front": "What is the main objection to illusionism?",
+      "back": "The illusion of experience seems itself to be an experience. Reply: the seeming is a judgement, not a quale."
+    }
+  ],
+  "reflection": "Pick a feeling you are having right now, even a faint one. How sure are you that it has a special inner quality, beyond what it makes you think, notice and do? Could you be wrong about that, the way you can be wrong about an optical illusion?",
+  "deeper": [
+    {
+      "kind": "Paper",
+      "title": "Frankish (2016), Illusionism as a theory of consciousness, Journal of Consciousness Studies 23(11-12)",
+      "why": "The main statement of illusionism. A preprint can be found by searching the title; no DOI was recorded."
+    },
+    {
+      "kind": "Text",
+      "title": "Stanford Encyclopedia of Philosophy, Higher-Order Theories of Consciousness",
+      "url": "https://plato.stanford.edu/entries/consciousness-higher/",
+      "why": "A thorough overview of higher-order theories and their objections."
+    },
+    {
+      "kind": "Video",
+      "title": "Anil Seth, Your brain hallucinates your conscious reality (TED)",
+      "url": "https://www.ted.com/talks/anil_seth_your_brain_hallucinates_your_conscious_reality",
+      "why": "A contrasting view. No free lecture on higher-order theories or illusionism was found."
+    }
+  ]
+}

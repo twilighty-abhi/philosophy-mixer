@@ -16,7 +16,7 @@ This lesson has two halves. The first is about **identity**: how adolescents and
 
 ## Erikson: identity versus role confusion
 
-The psychoanalyst Erik Erikson described the whole of life as a series of eight **psychosocial stages**. Each stage centres on a tension that the person has to work through.
+Erik Erikson described the whole of life as a series of eight **psychosocial stages**. Each stage centres on a tension that the person has to work through.
 
 In adolescence, Erikson's tension is **identity versus role confusion**. The task is to work out who you are, what you value and where you fit. If it goes well, you come out with a sense of a coherent self. If not, you may feel unsure what you stand for.
 
@@ -24,7 +24,7 @@ This is the standard textbook account of Erikson. The course did not check the d
 
 ## Marcia: four ways to stand
 
-Erikson's ideas were hard to measure. The psychologist James Marcia (1966) turned them into something researchers could study, using two questions:
+Erikson's ideas were hard to measure. James Marcia (1966) turned them into something researchers could study, using two questions:
 
 1. **Exploration.** Has the person seriously considered alternatives?
 2. **Commitment.** Have they made firm choices, about work, beliefs or values?
@@ -67,7 +67,7 @@ Temperament is the raw material personality grows from. Personality, covered nex
 
 ### Thomas and Chess: goodness of fit
 
-In the New York Longitudinal Study, the psychiatrists Alexander Thomas and Stella Chess described nine dimensions of infant temperament and three broad patterns: **easy**, **difficult** and **slow-to-warm-up**. (Their 1977 book exists, but the course did not check these details against it.)
+In the New York Longitudinal Study, Alexander Thomas and Stella Chess described nine dimensions of infant temperament and three broad patterns: **easy**, **difficult** and **slow-to-warm-up**. (Their 1977 book exists, but the course did not check these details against it.)
 
 Their most useful idea was **goodness of fit**. How a child turns out depends not just on the child's temperament, but on how well it matches the demands and style of the people and setting around them. A very active child may thrive in a relaxed, outdoor family and struggle in a cramped flat with exhausted parents.
 
@@ -81,17 +81,17 @@ Fact: Temperament is partly inborn, so some babies are harder to soothe from the
 Jerome Kagan studied toddlers at the extremes: those who were very restrained and cautious with unfamiliar people and things, and those who were very spontaneous. He called the cautious style **behavioural inhibition**.
 
 ```study
-{"who": "Kagan, Reznick and Snidman", "year": "1988", "title": "Biological bases of childhood shyness. Science, 240", "method": "Two longitudinal studies followed 2-year-olds who were extreme in either behavioural restraint or spontaneity with unfamiliar events, up to age 7.", "sample": "Toddlers selected for being at the extremes. Group sizes are not given in the paper's summary.", "result": "By age 7, a majority of the restrained children were quiet and socially avoidant with unfamiliar children and adults, and a majority of the spontaneous children were talkative and sociable. Differences in body physiology led the authors to suggest that inherited differences in how easily limbic brain regions are aroused may contribute.", "status": "mixed", "statusNote": "Labelled mixed in the course's research notes. The direction is widely cited, but the course did not read a direct replication, and the physiological explanation is a suggestion, not a demonstration.", "href": "https://doi.org/10.1126/science.3353713"}
+{"who": "Kagan, Reznick and Snidman", "year": "1988", "title": "Biological bases of childhood shyness. Science", "method": "Two longitudinal studies followed 2-year-olds who were extreme in either behavioural restraint or spontaneity with unfamiliar events, up to age 7.", "sample": "Toddlers selected for being at the extremes. Group sizes are not given in the paper's summary.", "result": "By age 7, a majority of the restrained children were quiet and socially avoidant with unfamiliar children and adults, and a majority of the spontaneous children were talkative and sociable. Differences in body physiology led the authors to suggest that inherited differences in how easily limbic brain regions are aroused may contribute.", "status": "mixed", "statusNote": "Labelled mixed in the course's research notes. The direction is widely cited, but the course did not read a direct replication, and the physiological explanation is a suggestion, not a demonstration.", "href": "https://doi.org/10.1126/science.3353713"}
 ```
 
 Notice the word *majority*. Not all inhibited toddlers stayed quiet. Some changed a lot.
 
 ## From age 3 to age 26
 
-The strongest test of continuity comes from a cohort in Dunedin, New Zealand, where researchers have followed about a thousand people since birth.
+The strongest test of continuity comes from a New Zealand cohort study that followed a thousand children from age 3 into adulthood.
 
 ```study
-{"who": "Caspi and colleagues", "year": "2003", "title": "Children's behavioral styles at age 3 are linked to their adult personality traits at age 26. Journal of Personality, 71(4)", "method": "Children were observed at age 3 and sorted into five temperament types, then reassessed at 26 using their own reports and reports from people who knew them well.", "sample": "1,000 children; 96% were reassessed at age 26.", "result": "Children's early behavioural styles foretold characteristic ways of behaving, thinking and feeling in adulthood.", "status": "not-tested", "statusNote": "The course read no replication in another cohort, so the status is unconfirmed. The summary gives no effect sizes, so how strong the links are is not stated here.", "href": "https://doi.org/10.1111/1467-6494.7104001"}
+{"who": "Caspi and colleagues", "year": "2003", "title": "Children's behavioral styles at age 3 are linked to their adult personality traits at age 26. Journal of Personality", "method": "Children were observed at age 3 and sorted into five temperament types, then reassessed at 26 using their own reports and reports from people who knew them well.", "sample": "1,000 children; 96% were reassessed at age 26.", "result": "Children's early behavioural styles foretold characteristic ways of behaving, thinking and feeling in adulthood.", "status": "not-tested", "statusNote": "The course read no replication in another cohort, so the status is unconfirmed. The summary gives no effect sizes, so how strong the links are is not stated here.", "href": "https://doi.org/10.1111/1467-6494.7104001"}
 ```
 
 It is tempting to read this as "the adult is fixed by age 3". The study does not say that. It shows *continuity*: early style is linked to adult personality. Without effect sizes you cannot tell how tight the link is, and other evidence in this module shows personality keeps changing for decades.
@@ -102,20 +102,20 @@ It is tempting to read this as "the adult is fixed by age 3". The study does not
 
 ## Self-control, and the marshmallow test
 
-The same Dunedin cohort produced a famous result about **self-control**, the ability to hold back impulses and stick to goals.
+A similar long-running cohort study produced a famous result about **self-control**, the ability to hold back impulses and stick to goals.
 
 ```study
-{"who": "Moffitt and colleagues", "year": "2011", "title": "A gradient of childhood self-control predicts health, wealth, and public safety. PNAS, 108(7)", "method": "Measured self-control in childhood and followed people to adulthood. A second, separate sample compared brothers and sisters within the same families.", "sample": "1,000 children followed from birth to age 32, plus 500 sibling pairs in a second cohort.", "result": "Lower childhood self-control predicted worse physical health, more substance dependence, worse finances and more criminal offending, in a smooth gradient. The links held after taking intelligence and social class into account. In the sibling sample, the sibling with lower self-control did worse, despite sharing a family background.", "status": "mixed", "statusNote": "Labelled mixed in the course's research notes. The sibling comparison reduces, but does not remove, the worry that family background explains the link. Whether training self-control would change outcomes is a separate, debated question.", "href": "https://doi.org/10.1073/pnas.1010076108"}
+{"who": "Moffitt and colleagues", "year": "2011", "title": "A gradient of childhood self-control predicts health, wealth, and public safety. PNAS", "method": "Measured self-control in childhood and followed people to adulthood. A second, separate sample compared brothers and sisters within the same families.", "sample": "1,000 children followed from birth to age 32, plus 500 sibling pairs in a second cohort.", "result": "Lower childhood self-control predicted worse physical health, more substance dependence, worse finances and more criminal offending, in a smooth gradient. The links held after taking intelligence and social class into account. In the sibling sample, the sibling with lower self-control did worse, despite sharing a family background.", "status": "mixed", "statusNote": "Labelled mixed in the course's research notes. The sibling comparison reduces, but does not remove, the worry that family background explains the link. Whether training self-control would change outcomes is a separate, debated question.", "href": "https://doi.org/10.1073/pnas.1010076108"}
 ```
 
 The sibling comparison matters. Siblings share parents, home and neighbourhood, so if the lower-self-control sibling still does worse, family background cannot be the whole story.
 
-The best-known self-control study of all is the **marshmallow test**. Four-year-olds were offered one treat now, or two if they could wait. Early studies reported that longer waiting went with better outcomes years later.
+The best-known self-control study of all is the **marshmallow test**. Young children are offered a treat now, or more if they can wait. Early studies reported that longer waiting went with better outcomes years later.
 
-In 2018, Tyler Watts and colleagues repeated the idea with a larger and more varied group of children.
+In 2018, Watts and colleagues asked the same question with new data, focusing on children whose mothers had not completed college.
 
 ```study
-{"who": "Watts, Duncan and Quan", "year": "2018", "title": "Revisiting the marshmallow test: a conceptual replication investigating links between early gratification delay and later outcomes. Psychological Science, 29(7)", "method": "A conceptual replication: the same question asked with new data. It concentrated on children whose mothers had not completed college, and took family background, early ability and home environment into account.", "sample": "About 900 children (918 according to the course's replication notes).", "result": "Each extra minute waited at age 4 went with about a tenth of a standard deviation higher achievement at 15. That link was half the size found in the original studies, and fell by two thirds once background was controlled for. Most of the effect came from waiting at least 20 seconds. Links to behaviour were much smaller and rarely significant.", "status": "mixed", "statusNote": "Mixed. A link survives, but it is much smaller than the original studies suggested, and most of it is explained by family background and early ability.", "href": "https://doi.org/10.1177/0956797618761661"}
+{"who": "Watts, Duncan and Quan", "year": "2018", "title": "Revisiting the marshmallow test: a conceptual replication investigating links between early gratification delay and later outcomes. Psychological Science", "method": "A conceptual replication: the same question asked with new data. It concentrated on children whose mothers had not completed college, and took family background, early ability and home environment into account.", "sample": "About 900 children (918 according to the course's replication notes).", "result": "Each extra minute waited at age 4 went with about a tenth of a standard deviation higher achievement at 15. That link was half the size found in the original studies, and fell by two thirds once background was controlled for. Most of the effect came from waiting at least 20 seconds. Links to behaviour were much smaller and rarely significant.", "status": "mixed", "statusNote": "Mixed. A link survives, but it is much smaller than the original studies suggested, and most of it is explained by family background and early ability.", "href": "https://doi.org/10.1177/0956797618761661"}
 ```
 
 Here is the shrinkage, shown relative to the original studies.

@@ -1,0 +1,78 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "In the Bucharest Early Intervention Project, how were children placed in foster care?",
+      "options": [
+        "Their carers chose which children seemed most ready",
+        "Children were randomly assigned to foster care or to continued institutional care",
+        "All the children were adopted abroad",
+        "Only the youngest children were moved"
+      ],
+      "answer": 1,
+      "explain": "Random assignment is what makes the BEIP a randomised controlled trial. If carers had chosen, differences could reflect how the children were chosen rather than foster care itself."
+    },
+    {
+      "id": "q2",
+      "q": "In the English and Romanian Adoptees study, which outcome had returned to typical levels by young adulthood in the group with more than six months of deprivation?",
+      "options": ["Inattention and overactivity", "Autism-like patterns", "Cognitive impairment", "Disinhibited social engagement"],
+      "answer": 2,
+      "explain": "Cognitive impairment faded by young adulthood. The other three persisted."
+    },
+    {
+      "id": "q3",
+      "q": "How does a sensitive period differ from a critical period?",
+      "options": [
+        "A sensitive period is graded, so later experience can still help; a critical period is a strict window",
+        "A sensitive period is stricter than a critical period",
+        "Sensitive periods only occur in animals",
+        "There is no difference; the terms mean the same"
+      ],
+      "answer": 0,
+      "explain": "A critical period is a door that shuts. A sensitive period is a door that gets heavier: earlier is better on average, but recovery is often still possible later."
+    },
+    {
+      "id": "q4",
+      "q": "Which is the best definition of resilience?",
+      "options": [
+        "An inborn toughness that some people have",
+        "Not feeling distress during hard times",
+        "Having a high IQ",
+        "Positive adaptation despite significant adversity, arising from the person, family and environment"
+      ],
+      "answer": 3,
+      "explain": "Resilience is seen as a process, not a fixed trait. It depends on relationships, resources and later experiences as well as on the person."
+    },
+    {
+      "id": "q5",
+      "q": "Why should the Romanian findings not be applied directly to children of parents who work long hours?",
+      "options": [
+        "Because the Romanian children were older",
+        "Because the institutions involved extreme deprivation, far beyond ordinary stress",
+        "Because the studies found no effects at all",
+        "Because the studies were done only in the UK"
+      ],
+      "answer": 1,
+      "explain": "The institutions were extreme. The findings show what happens after the most severe deprivation; they do not tell us that ordinary stresses have the same effects."
+    }
+  ],
+  "written": {
+    "prompt": "About one in five of the young adults who spent more than six months in Romanian institutions had no problems at any assessment. Explain why this matters for how we read group averages, and what it suggests about resilience.",
+    "guidance": "A good answer explains that averages describe the group, not each person: the over-six-months group was worse on average on several outcomes, yet 15 of 72 had no problems at all, so the average hides wide variation. It says this means early deprivation raises risk rather than fixing an outcome. It links this to resilience as a process involving the child, family and environment, and may note that researchers cannot yet predict who will recover."
+  },
+  "cards": [
+    { "id": "c1", "front": "Deprivation versus threat?", "back": "Deprivation: missing expected experiences (responsive care, language, play). Threat: harmful experiences such as abuse or violence." },
+    { "id": "c2", "front": "What is the ERA study?", "back": "The English and Romanian Adoptees study: a natural experiment following Romanian children adopted into UK families, assessed at 6, 11, 15 and 22-25." },
+    { "id": "c3", "front": "What is the BEIP?", "back": "The Bucharest Early Intervention Project: a randomised trial of foster care versus continued institutional care." },
+    { "id": "c4", "front": "In ERA, what persisted into adulthood after more than six months of deprivation?", "back": "Autism-like patterns, inattention and overactivity, and disinhibited social engagement (indiscriminate friendliness)." },
+    { "id": "c5", "front": "In ERA, what faded and what appeared late?", "back": "Cognitive impairment faded by young adulthood. Emotional problems appeared late, mainly in young adulthood." },
+    { "id": "c6", "front": "Sensitive versus critical period?", "back": "Sensitive: graded responsiveness, earlier is better on average. Critical: a strict window after which the ability cannot develop." },
+    { "id": "c7", "front": "What share of the long-deprivation ERA group had no problems at any assessment?", "back": "About one in five: 15 of 72." },
+    { "id": "c8", "front": "What did BEIP find about age of placement?", "back": "Gains at 42 and 54 months were largest for children placed in foster care youngest." }
+  ],
+  "reflection": "Think about a difficult period in your own life or someone close to you. Which relationships, resources or later experiences helped, or would have helped? How does seeing resilience as a process rather than a trait change how you think about it?",
+  "deeper": [
+    { "kind": "Paper", "title": "Nelson and colleagues (2007), Cognitive recovery in socially deprived young children: the Bucharest Early Intervention Project", "url": "https://doi.org/10.1126/science.1143921", "why": "The randomised trial of foster care versus institutional care." },
+    { "kind": "Paper", "title": "Sonuga-Barke and colleagues (2017), the young adult follow-up of the English and Romanian Adoptees study", "url": "https://doi.org/10.1016/s0140-6736(17)30045-4", "why": "The primary reading on long-term outcomes. No verified book chapter or free lecture on these studies was found." }
+  ]
+}

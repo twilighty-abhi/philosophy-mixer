@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which list gives Tinbergen's four questions about a behaviour?",
+      "options": [
+        "Who, what, when and where",
+        "Nature, nurture, culture and chance",
+        "Mechanism, development, function and evolution",
+        "Biological, psychological, social and spiritual"
+      ],
+      "answer": 2,
+      "explain": "Tinbergen (1963) asked what causes a behaviour now (mechanism), how it arose in the individual's life (development), what it achieves (function) and how it arose in the species (evolution)."
+    },
+    {
+      "id": "q2",
+      "q": "A friend's theory of personality can explain any behaviour you describe, whatever it is. What is the main problem with it as a model?",
+      "options": [
+        "It predicts nothing, because no result could count against it",
+        "It is too simple to be useful",
+        "It has not been published in a journal",
+        "There is no problem: explaining everything is the sign of a strong model"
+      ],
+      "answer": 0,
+      "explain": "A good model makes risky predictions that could fail. If every possible outcome fits, the model tells you nothing about what will happen next."
+    },
+    {
+      "id": "q3",
+      "q": "What did Engel (1977) argue?",
+      "options": [
+        "That psychology should become a branch of neuroscience",
+        "That medicine's focus on biology alone missed psychological and social contributions to illness",
+        "That mental illness is caused mainly by childhood experience",
+        "That models in medicine should be mathematical"
+      ],
+      "answer": 1,
+      "explain": "Engel proposed the biopsychosocial model, which asks about biological, psychological and social factors together. Critics say it can be vague about how those layers interact."
+    },
+    {
+      "id": "q4",
+      "q": "Why is a metro map a good example of a model?",
+      "options": [
+        "Because it copies the city exactly",
+        "Because it is the only accurate kind of map",
+        "Because it shows that models cannot be used for real decisions",
+        "Because it leaves out geography on purpose and is excellent for its job of travel"
+      ],
+      "answer": 3,
+      "explain": "Models simplify on purpose (idealisation). A model is judged by how well it serves a purpose, not by whether it copies everything."
+    },
+    {
+      "id": "q5",
+      "q": "One researcher explains a habit by brain activity during the behaviour; another explains it by what the habit achieves for the person. How do these explanations relate?",
+      "options": [
+        "They answer different questions, mechanism and function, so both can be right",
+        "They conflict, so one of them must be wrong",
+        "The brain explanation is the real one and the other is only a description",
+        "They are the same explanation in different words"
+      ],
+      "answer": 0,
+      "explain": "Tinbergen's point is that the levels do not cancel each other. A mechanism answer and a function answer address separate questions."
+    }
+  ],
+  "written": {
+    "prompt": "Pick one behaviour of your own (for example checking your phone in the morning or avoiding a difficult conversation). Give one possible explanation at each of Tinbergen's four levels, and say which of the four you would find hardest to test and why.",
+    "guidance": "A good answer gives one explanation each for mechanism (what triggers it now), development (how it arose in your life), function (what it achieves) and evolution (how it might have arisen in the species), and keeps them clearly separate. It notes that these do not compete with each other. It picks the hardest one to test, usually evolution, and explains that stories about ancestors are easy to invent and hard to check, while mechanism and development can be studied more directly."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is a model, in science?", "back": "A simplified representation of something, used to explain, predict or decide." },
+    { "id": "c2", "front": "What is idealisation?", "back": "Leaving things out of a model on purpose so that it is usable." },
+    { "id": "c3", "front": "What are Tinbergen's four questions?", "back": "Mechanism, development, function and evolution." },
+    { "id": "c4", "front": "Mechanism versus function: what is the difference?", "back": "Mechanism is how a behaviour is caused now; function is what it achieves." },
+    { "id": "c5", "front": "What is the biopsychosocial model, and who proposed it?", "back": "Explaining health and behaviour through biological, psychological and social factors together. Engel, 1977." },
+    { "id": "c6", "front": "What is the main criticism of the biopsychosocial model?", "back": "It can be vague about how the biological, psychological and social layers interact." },
+    { "id": "c7", "front": "Why should a model of your mind include predictions?", "back": "So that it can be tested and could turn out wrong. A model that predicts nothing is a story." },
+    { "id": "c8", "front": "Why attach a confidence to each arrow in your model?", "back": "To separate what you know from what you are guessing, so you know which parts to test first." },
+    { "id": "c9", "front": "Name five tests of a good model.", "back": "Fits the evidence, makes risky predictions, simple enough to use, says what would count against it, clear about its scope." }
+  ],
+  "reflection": "Look at the first draft of your model. Which arrow are you most confident about, and what is that confidence actually based on: a lesson with a strong evidence badge, one striking study, or just your own experience?",
+  "deeper": [
+    { "kind": "Paper", "title": "Engel (1977), The need for a new medical model: a challenge for biomedicine", "url": "https://doi.org/10.1126/science.847460", "why": "The short essay that proposed the biopsychosocial model." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, Models in Science", "url": "https://plato.stanford.edu/entries/models-science/", "why": "A free, thorough overview of what models are and how philosophers think about them." },
+    { "kind": "Lecture", "title": "Stanford Human Behavioral Biology (Sapolsky), lecture 1: Introduction to Human Behavioral Biology", "url": "https://www.youtube.com/watch?v=NNnIGh9g6fA", "why": "A free introductory lecture on human behavioural biology. Its title is confirmed; whether it uses multi-level explanations was not checked by watching it." }
+  ]
+}

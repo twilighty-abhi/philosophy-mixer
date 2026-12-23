@@ -55,7 +55,7 @@
   "deeper": [
     { "kind": "Paper", "title": "Herculano-Houzel (2009), The human brain in numbers: a linearly scaled-up primate brain", "url": "https://doi.org/10.3389/neuro.09.031.2009", "why": "Open access, and the clearest account of how the counting was done." },
     { "kind": "Chapter", "title": "OpenStax Psychology 2e, 3.2 Cells of the Nervous System", "url": "https://openstax.org/books/psychology-2e/pages/3-2-cells-of-the-nervous-system", "why": "Free and beginner level. It still says about 100 billion neurons, so read it alongside this lesson." },
-    { "kind": "Lecture", "title": "Sapolsky, Stanford Human Behavioral Biology, lecture 10: Introduction to Neuroscience I", "url": "https://www.youtube.com/watch?v=5031rWXgdYo", "why": "A long, lively general lecture on the nervous system. Its exact topics were not checked for this course." },
+    { "kind": "Lecture", "title": "Sapolsky, Stanford Human Behavioral Biology, lecture 10: Introduction to Neuroscience I", "url": "https://www.youtube.com/watch?v=5031rWXgdYo", "why": "A general lecture on the nervous system. Its exact topics were not checked for this course." },
     { "kind": "Lecture", "title": "MIT 9.00SC Introduction to Psychology, Lecture 3: Brain I", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/brain-i/", "why": "An alternative overview covering historical viewpoints, neurons and gross anatomy." }
   ]
 }

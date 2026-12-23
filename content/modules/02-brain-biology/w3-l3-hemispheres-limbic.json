@@ -1,0 +1,61 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "A word is flashed to the left visual field of a split-brain patient whose speech is in the left hemisphere. What happens?",
+      "options": ["They name it aloud easily", "They cannot name it, but the left hand can pick out the matching object", "They see nothing and the left hand cannot find it either", "They name it, but in a different language"],
+      "answer": 1,
+      "explain": "The left visual field goes to the right hemisphere. With the corpus callosum cut, the speaking left hemisphere never gets the word, but the right hemisphere controls the left hand, which finds the object."
+    },
+    {
+      "id": "q2",
+      "q": "What did Nielsen and colleagues (2013) find in 1,011 people?",
+      "options": ["Most people are left-brained", "Women are mostly right-brained", "Lateralised hubs exist, but no sign that individuals have an overall stronger left or right side", "Every network is strongly lateralised in everyone"],
+      "answer": 2,
+      "explain": "They found nine left-lateralised and eleven right-lateralised hubs, but lateralisation was a local property of connections. Individuals did not show an overall left or right dominance."
+    },
+    {
+      "id": "q3",
+      "q": "Which structure is most closely tied to forming new explicit memories?",
+      "options": ["The amygdala", "The cerebellum", "The pons", "The hippocampus"],
+      "answer": 3,
+      "explain": "The hippocampus is critical for forming new explicit memories, as H.M. showed, and for spatial navigation. The amygdala is the tempting wrong answer: it is involved in emotional significance, threat, reward and novelty."
+    },
+    {
+      "id": "q4",
+      "q": "Why do many neuroscientists question the idea of a 'limbic system'?",
+      "options": ["Its proposed members do many other jobs, and emotion involves far wider areas", "It contains no neurons", "It has never been studied", "It exists only in rats"],
+      "answer": 0,
+      "explain": "The regions grouped as the limbic system, such as the hippocampus, do much besides emotion, and emotion draws on many more areas than those regions. So the label is seen as incomplete or outdated."
+    },
+    {
+      "id": "q5",
+      "q": "Which is a real, well-supported asymmetry between the hemispheres?",
+      "options": ["The right hemisphere is the seat of creativity", "For most right-handed people, language relies strongly on left-hemisphere regions", "Men use mainly the left hemisphere and women the right", "Each person has one dominant hemisphere for everything"],
+      "answer": 1,
+      "explain": "Language is strongly left-lateralised in most right-handed people, and the right hemisphere has larger roles in spatial attention, faces and some emotional tone of speech. These are differences of degree, not personality types."
+    }
+  ],
+  "written": {
+    "prompt": "In four or five sentences, explain what split-brain studies do and do not show about whether a person can have \"two minds\".",
+    "guidance": "A good answer describes the procedure (flashing information to one visual field so it reaches one hemisphere) and the key result (a word in the left visual field cannot be named but the left hand can pick the object); says this shows the hemispheres need to communicate for integrated awareness; mentions Gazzaniga's left-hemisphere interpreter; notes that patients behave as unified people in everyday life and the separation appears only under special tests; and says the two-minds interpretation is debated, partly because patients were few, had unusual brains, and later work found more preserved integration."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the corpus callosum?", "back": "The main bundle of axons connecting the two hemispheres (on the order of 200 to 250 million)." },
+    { "id": "c2", "front": "Who shared a Nobel Prize for split-brain research, and when?", "back": "Roger Sperry, in 1981." },
+    { "id": "c3", "front": "What is the left-hemisphere 'interpreter'?", "back": "Gazzaniga's term for the left hemisphere's tendency to build explanations for behaviour." },
+    { "id": "c4", "front": "Does the evidence support left-brained and right-brained personalities?", "back": "No. Nielsen and colleagues (2013) found no overall left or right dominance in 1,011 people." },
+    { "id": "c5", "front": "What is the amygdala involved in?", "back": "Detecting and learning about emotionally significant events, especially threat, and also reward and novelty." },
+    { "id": "c6", "front": "What is the hippocampus critical for?", "back": "Forming new explicit memories and spatial navigation." },
+    { "id": "c7", "front": "What do the basal ganglia do?", "back": "Help select actions and form habits." },
+    { "id": "c8", "front": "Which hemisphere is typically dominant for language?", "back": "The left, in most right-handed people." },
+    { "id": "c9", "front": "Which visual field reaches which hemisphere?", "back": "Each visual field goes to the opposite hemisphere: left field to right hemisphere, right field to left hemisphere." }
+  ],
+  "reflection": "Have you ever described yourself or someone else as \"left-brained\" or \"right-brained\"? What were you really trying to say about that person, and how could you say it without the brain myth?",
+  "deeper": [
+    { "kind": "Paper", "title": "Nielsen and colleagues (2013), An evaluation of the left-brain vs. right-brain hypothesis with resting state functional connectivity magnetic resonance imaging", "url": "https://doi.org/10.1371/journal.pone.0071275", "why": "Open access. The large test of the left-brain, right-brain idea." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, 3.4 The Brain and Spinal Cord", "url": "https://openstax.org/books/psychology-2e/pages/3-4-the-brain-and-spinal-cord", "why": "Free and beginner level; covers the corpus callosum, split-brain research and lateralisation." },
+    { "kind": "Lecture", "title": "Sapolsky, Stanford Human Behavioral Biology, lecture 14: Limbic System", "url": "https://www.youtube.com/watch?v=CAOnSbDSaOw", "why": "Not watched for this course. It predates the modern critique of the limbic concept, so read it alongside Cesario and colleagues (2020)." },
+    { "kind": "Lecture", "title": "MIT 9.00SC Introduction to Psychology, Lecture 3: Brain I (chapter: Hemispheric Specialization)", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/brain-i/", "why": "A lecture chapter on what each hemisphere specialises in." }
+  ]
+}

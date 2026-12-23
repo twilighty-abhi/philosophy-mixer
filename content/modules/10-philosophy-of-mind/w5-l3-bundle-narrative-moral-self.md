@@ -100,7 +100,9 @@ The same authors then looked at real cases.
 
 These findings say something striking about **folk psychology**, the everyday theory people use to understand each other. In it, the "deep self" is tied most closely to moral character, not to memory.
 
-That challenges Locke's memory theory, from lesson 1, as a description of how ordinary people think. People judged that losing memories changes a person less than losing their moral character.
+That challenges Locke's memory theory, from lesson 1, as a description of how ordinary people think. People judged that losing memories changes a person less than losing their moral character. The 2015 study points the same way with real illnesses: memory loss had no measurable effect on whether someone seemed to have become a different person, while damage to moral functioning did.
+
+It also fits awkwardly with the psychological continuity view from lesson 1, at least as everyday thinking. That view treats memory, intention, belief and character as strands of the same rope. The folk picture seems to give one strand, moral character, far more weight than the rest.
 
 But notice the limit. These are judgements about identity. They show what people *think* makes someone the same person. They do not show what personal identity metaphysically *is*.
 
@@ -118,6 +120,8 @@ You now have three ways of thinking about the self:
 - **The moral self** (Strohminger and Nichols): in everyday thinking, a person's core is their moral character.
 
 The first two are philosophical answers to what a self is. The third is a finding about what people believe. They can all be true at once.
+
+They also connect. Hume asks what you find in a single moment, and finds no self. The narrative view asks what holds a life together across years, and points to a story. The moral-self studies ask what other people would miss if you changed, and find it is your character. Each question is a fair one; they are just not the same question.
 
 ```note What researchers still argue about
 **Unity.** Can the bundle view explain why all your experiences belong to one consciousness? Hume himself was not satisfied.

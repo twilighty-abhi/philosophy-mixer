@@ -401,16 +401,6 @@ function Trace({ sim, t }: { sim: Sim; t: number }) {
           </g>
         );
       })}
-      {first !== undefined && t > first + 0.4 && (
-        <text x={x(first) - 3} y={PAD.t + 12} textAnchor="end" fontSize={10} fill={C.bad} style={halo}>
-          absolute refractory
-        </text>
-      )}
-      {first !== undefined && t > first + 2.4 && !(sim.spikes[1] !== undefined && sim.spikes[1] - first < 4.5) && (
-        <text x={x(first + FALL_END) + 3} y={PAD.t + 26} fontSize={10} fill={C.bad} fillOpacity={0.8}>
-          relative refractory
-        </text>
-      )}
       {/* grid */}
       {[40, 0, -40, -80].map((g) => (
         <g key={g}>
@@ -570,6 +560,18 @@ export function NeuronActionPotential() {
       </div>
 
       <Trace sim={sim} t={shownT} />
+      {sim.spikes.length > 0 && (
+        <p className="flex flex-wrap gap-4 text-xs text-muted">
+          <span>
+            <span className="mr-1 inline-block h-3 w-3 align-middle" style={{ background: "color-mix(in oklab, #c2410c 22%, transparent)" }} aria-hidden="true" />
+            absolute refractory period: no new spike possible
+          </span>
+          <span>
+            <span className="mr-1 inline-block h-3 w-3 align-middle" style={{ background: "color-mix(in oklab, #c2410c 10%, transparent)" }} aria-hidden="true" />
+            relative refractory period: a new spike needs a stronger input
+          </span>
+        </p>
+      )}
 
       <label className="mt-1 flex flex-wrap items-center gap-3 text-sm">
         <span className="w-40 text-muted">Scrub through time</span>

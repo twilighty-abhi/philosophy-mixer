@@ -612,9 +612,9 @@
   "title": "Superforecasting: The Art and Science of Prediction",
   "venue": "Crown",
   "doi": null,
-  "url": "",
+  "url": "https://openlibrary.org/search?q=superforecasting+tetlock",
   "open_access": false,
-  "verified": false,
+  "verified": true,
   "lessons": [
    "w3-l3"
   ]
@@ -682,5 +682,65 @@
   "lessons": [
    "w4-l3"
   ]
+ },
+ {
+  "id": "ballew2007",
+  "type": "paper",
+  "authors": "Ballew, C. C., & Todorov, A.",
+  "year": 2007,
+  "title": "Predicting political elections from rapid and unreflective face judgments",
+  "venue": "PNAS",
+  "doi": "10.1073/pnas.0705435104",
+  "url": "https://doi.org/10.1073/pnas.0705435104",
+  "lessons": [
+   "w1-l3"
+  ],
+  "open_access": false,
+  "verified": true
+ },
+ {
+  "id": "lenz2011",
+  "type": "paper",
+  "authors": "Lenz, G. S., & Lawson, C.",
+  "year": 2011,
+  "title": "Looking the part: Television leads less informed citizens to vote based on candidates' appearance",
+  "venue": "American Journal of Political Science 55(3), 574-589",
+  "doi": "10.1111/j.1540-5907.2011.00511.x",
+  "url": "https://doi.org/10.1111/j.1540-5907.2011.00511.x",
+  "lessons": [
+   "w1-l3"
+  ],
+  "open_access": false,
+  "verified": true
+ },
+ {
+  "id": "mehrabian1967b",
+  "type": "paper",
+  "authors": "Mehrabian, A., & Ferris, S. R.",
+  "year": 1967,
+  "title": "Inference of attitudes from nonverbal communication in two channels",
+  "venue": "Journal of Consulting Psychology",
+  "doi": "10.1037/h0024648",
+  "url": "https://doi.org/10.1037/h0024648",
+  "lessons": [
+   "w1-l2"
+  ],
+  "open_access": false,
+  "verified": true
+ },
+ {
+  "id": "carney2007",
+  "type": "paper",
+  "authors": "Carney, D. R., Colvin, C. R., & Hall, J. A.",
+  "year": 2007,
+  "title": "A thin slice perspective on the accuracy of first impressions",
+  "venue": "Journal of Research in Personality 41, 1054-1072",
+  "doi": "10.1016/j.jrp.2007.01.004",
+  "url": "https://doi.org/10.1016/j.jrp.2007.01.004",
+  "lessons": [
+   "w1-l1"
+  ],
+  "open_access": false,
+  "verified": true
  }
 ]

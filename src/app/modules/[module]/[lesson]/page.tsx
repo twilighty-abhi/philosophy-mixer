@@ -7,6 +7,7 @@ import { CompleteButton } from "@/components/progress";
 import { Segments } from "@/components/lesson/blocks";
 import { LessonQuiz, StudyTimer, TextEntry } from "@/components/lesson/interactive";
 import { TutorPanel } from "@/components/tutor";
+import { ReadingProgress } from "@/components/site-header";
 
 export function generateStaticParams() {
   return getAllLessons().map((l) => ({ module: l.moduleSlug, lesson: l.id }));
@@ -96,6 +97,7 @@ export default async function LessonPage({ params }: PageProps<"/modules/[module
     return (
       <article className="mx-auto max-w-3xl">
         <StudyTimer />
+        <ReadingProgress />
         <Link href={`/modules/${slug}`} className="text-sm text-muted hover:text-foreground">
           ← {meta.title}
         </Link>

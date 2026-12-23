@@ -120,7 +120,7 @@ const CLEFT_BOT = 196;
 const VES_X = [252, 280, 308, 336, 364, 392];
 const RECEPTORS = [222, 260, 298, 336, 374, 412];
 const OPEN_ORDER = [2, 4, 0, 5, 1, 3];
-const CA_X = [214, 426];
+const CA_X = [232, 408];
 const TRANSPORTERS = [{ x: 190, y: 150 }, { x: 450, y: 150 }];
 const ENZYMES = [{ x: 205, y: 180 }, { x: 435, y: 180 }];
 const PER_VESICLE = 6;
@@ -275,7 +275,7 @@ function SynapseScene({ drug, model, t, motion }: { drug: DrugId; model: ReturnT
             );
           }),
         )}
-      <text x={CA_X[0] - 12} y={140} textAnchor="end" fontSize={10} fill="#0d9488" style={halo}>
+      <text x={CA_X[1] + 2} y={140} textAnchor="middle" fontSize={10} fill="#0d9488" style={halo}>
         calcium channel
       </text>
 
@@ -326,13 +326,13 @@ function SynapseScene({ drug, model, t, motion }: { drug: DrugId; model: ReturnT
       {/* receptors */}
       {RECEPTORS.map((x, j) => {
         const open = openSet.has(j);
+        const drugBound = drug === "agonist" && OPEN_ORDER.indexOf(j) < 3;
         return (
           <g key={j}>
             <rect x={x - (open ? 10 : 7)} y={190} width={6} height={18} rx={2} fill={C.a} fillOpacity={open ? 0.9 : 0.45} />
             <rect x={x + (open ? 4 : 1)} y={190} width={6} height={18} rx={2} fill={C.a} fillOpacity={open ? 0.9 : 0.45} />
-            {open && drug !== "agonist" && <circle cx={x} cy={188} r={3} fill={C.a} />}
-            {open && drug === "agonist" && j < 3 && <path d={`M${x - 4} 191 L ${x + 4} 191 L ${x} 184 Z`} fill={C.b} />}
-            {open && drug === "agonist" && j >= 3 && <circle cx={x} cy={188} r={3} fill={C.a} />}
+            {open && !drugBound && <circle cx={x} cy={188} r={3} fill={C.a} />}
+            {open && drugBound && <path d={`M${x - 4} 191 L ${x + 4} 191 L ${x} 184 Z`} fill={C.b} />}
             {drug === "antagonist" && <rect x={x - 5} y={181} width={10} height={9} rx={1} fill={C.b} />}
             {open &&
               [0, 1].map((k) => {

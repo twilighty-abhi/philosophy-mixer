@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getCourse, getFinishedKeys, getWeeks, MODULES } from "@/lib/content";
 import { LessonTick, ProgressBar } from "@/components/progress";
+import { labsFor } from "@/lib/labs";
 
 export function generateStaticParams() {
   return getCourse().map((m) => ({ module: m.slug }));
@@ -73,12 +74,28 @@ export default async function ModulePage({ params }: PageProps<"/modules/[module
                   </Link>
                 </li>
               ))}
-              {w.lab && (
+              {labsFor(slug, w.number).map((lab) => (
+                <li key={lab.id}>
+                  <Link
+                    href={`/labs/${lab.id}`}
+                    className="flex items-start gap-3 px-5 py-3 text-sm hover:bg-black/[0.03] dark:hover:bg-white/[0.04]"
+                  >
+                    <span className="mt-0.5 rounded bg-accent px-1.5 py-0.5 text-[11px] font-semibold uppercase tracking-wide text-background">
+                      Lab
+                    </span>
+                    <span>
+                      <span className="block font-medium">{lab.title}</span>
+                      <span className="block text-muted">{lab.description}</span>
+                    </span>
+                  </Link>
+                </li>
+              ))}
+              {w.lab && labsFor(slug, w.number).length === 0 && (
                 <li className="flex items-start gap-3 px-5 py-3 text-sm text-muted">
                   <span className="mt-0.5 rounded border border-line px-1.5 py-0.5 text-[11px] font-medium uppercase tracking-wide">
-                    Lab
+                    Lab idea
                   </span>
-                  <span>{w.lab} (not built yet)</span>
+                  <span>{w.lab}. The lesson visuals cover this; no separate lab page.</span>
                 </li>
               )}
             </ul>

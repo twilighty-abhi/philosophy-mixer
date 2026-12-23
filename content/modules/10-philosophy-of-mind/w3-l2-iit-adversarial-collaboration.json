@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Integrated information theory starts from:",
+      "options": [
+        "Brain anatomy",
+        "The essential features of experience itself",
+        "Computer science",
+        "Observations of behaviour"
+      ],
+      "answer": 1,
+      "explain": "IIT begins with axioms about experience (it is intrinsic, structured, specific, unified and definite) and turns them into postulates about physical systems. Only then does it look at the brain."
+    },
+    {
+      "id": "q2",
+      "q": "What does phi measure, roughly?",
+      "options": [
+        "How much a system as a whole constrains its own past and future beyond what its parts do independently",
+        "How many neurons a system has",
+        "How fast a system reacts",
+        "How intelligent a system is"
+      ],
+      "answer": 0,
+      "explain": "Phi is about integration: what the whole does beyond its parts. A system that splits into independent pieces has a phi of zero."
+    },
+    {
+      "id": "q3",
+      "q": "What does IIT imply about an ordinary digital computer running a program?",
+      "options": [
+        "It is highly conscious if the program is complex",
+        "It is conscious only while connected to the internet",
+        "Its hardware is not integrated enough, so it has little or no consciousness, whatever the program",
+        "The theory says nothing about computers"
+      ],
+      "answer": 2,
+      "explain": "On IIT, consciousness depends on physical causal structure, not software. A richly interconnected physical lattice might have more than a standard computer."
+    },
+    {
+      "id": "q4",
+      "q": "What is an adversarial collaboration?",
+      "options": [
+        "A replication of an earlier study by a different lab",
+        "A meta-analysis of many studies",
+        "A legal dispute between researchers",
+        "A study designed jointly by rival theorists, who agree on predictions and preregister methods before collecting data"
+      ],
+      "answer": 3,
+      "explain": "Rivals agree in advance what each theory predicts and what would count as failure. That makes it harder to reinterpret the results afterwards."
+    },
+    {
+      "id": "q5",
+      "q": "What was the overall result of the Cogitate study (2025)?",
+      "options": [
+        "Global workspace theory was confirmed and IIT falsified",
+        "IIT was confirmed and global workspace theory falsified",
+        "Results aligned with some predictions of each theory while substantially challenging key tenets of both",
+        "No differences were found in the brain at all"
+      ],
+      "answer": 2,
+      "explain": "Both theories were challenged: IIT by the lack of sustained synchronisation within posterior cortex; the workspace theory by the lack of ignition at offset and limited prefrontal coding. Neither was falsified."
+    }
+  ],
+  "written": {
+    "prompt": "Summarise in four or five sentences what the Cogitate study found and why it matters, whatever you think of the two theories.",
+    "guidance": "A good answer says it was a preregistered adversarial collaboration with 256 participants and three recording methods; names at least one challenge to each theory (no sustained posterior synchronisation for IIT; lack of ignition at offset or limited prefrontal coding for the workspace theory); notes that it also found content information in visual, ventrotemporal and inferior frontal cortex; says neither theory was falsified and the interpretation is disputed; and explains that its importance lies partly in showing rival theories can agree on a fair test."
+  },
+  "cards": [
+    { "id": "c1", "front": "Who proposed integrated information theory, and when?", "back": "Giulio Tononi, 2004 (later developed with Christof Koch and others)." },
+    { "id": "c2", "front": "What is phi?", "back": "IIT's measure of integrated information: how much a system as a whole constrains its own past and future beyond its parts." },
+    { "id": "c3", "front": "Which brain region does IIT tie consciousness to?", "back": "A posterior \"hot zone\" of the cortex." },
+    { "id": "c4", "front": "Does IIT depend on software or physical structure?", "back": "Physical causal structure, not software." },
+    { "id": "c5", "front": "What is an adversarial collaboration?", "back": "Rival theorists jointly design and preregister a test, agreeing in advance what each theory predicts." },
+    { "id": "c6", "front": "How many people took part in Cogitate (2025), by method?", "back": "256: fMRI 120, MEG 102, intracranial EEG 34." },
+    { "id": "c7", "front": "Which Cogitate finding challenged IIT?", "back": "No sustained synchronisation within posterior cortex." },
+    { "id": "c8", "front": "Why was IIT called pseudoscience in 2023?", "back": "An open letter (IIT-Concerned, reported 124 signatories) argued the theory as a whole is not empirically testable." }
+  ],
+  "reflection": "Think of a belief you hold strongly about people or the world. What result, agreed in advance, would make you change your mind about it? How easy is it to state that before you look at the evidence?",
+  "deeper": [
+    { "kind": "Paper", "title": "Cogitate Consortium (2025), Adversarial testing of global neuronal workspace and integrated information theories of consciousness", "url": "https://www.nature.com/articles/s41586-025-08888-1", "why": "Open access; also available at https://pmc.ncbi.nlm.nih.gov/articles/PMC12137136." },
+    { "kind": "Paper", "title": "Seth and Bayne (2022), Theories of consciousness", "url": "https://doi.org/10.1038/s41583-022-00587-4", "why": "A neutral comparison of the main theories." },
+    { "kind": "Video", "title": "Anil Seth, Your brain hallucinates your conscious reality (TED)", "url": "https://www.ted.com/talks/anil_seth_your_brain_hallucinates_your_conscious_reality", "why": "An alternative view of consciousness. No free lecture on integrated information theory itself was found." }
+  ]
+}

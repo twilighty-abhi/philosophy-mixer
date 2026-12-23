@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What happened to the claim that flourishing requires a positive-to-negative emotion ratio of about 2.9?",
+      "options": [
+        "It was replicated in many countries",
+        "The mathematical model behind it was shown to have no valid basis, and the journal withdrew that part of the paper",
+        "It was confirmed but the ratio was revised to 5",
+        "It was only ever about sleep"
+      ],
+      "answer": 1,
+      "explain": "Brown, Sokal and Friedman (2013) showed the borrowed fluid-dynamics equations were unjustified. The modelling portion of the 2005 paper was formally withdrawn."
+    },
+    {
+      "id": "q2",
+      "q": "Hedonic wellbeing refers to:",
+      "options": [
+        "Purpose and personal growth",
+        "Income and possessions",
+        "Feeling good: pleasant emotions, few unpleasant ones, and life satisfaction",
+        "Intelligence"
+      ],
+      "answer": 2,
+      "explain": "Hedonic wellbeing is about feeling good. Eudaimonic wellbeing is about functioning well: purpose, growth, autonomy and good relationships."
+    },
+    {
+      "id": "q3",
+      "q": "What did the 2023 adversarial collaboration on income and happiness find?",
+      "options": [
+        "A plateau at $75,000 for everyone",
+        "No link between income and happiness",
+        "Happiness rose with income for most people, levelling off only for the least happy group",
+        "Higher income made people less happy"
+      ],
+      "answer": 2,
+      "explain": "Flattening appeared only for about the unhappiest 20 percent, around $100,000. Among happier people happiness kept rising with log income."
+    },
+    {
+      "id": "q4",
+      "q": "In Holt-Lunstad and colleagues' meta-analysis of 148 studies, what did stronger social relationships predict?",
+      "options": [
+        "Higher IQ",
+        "A 50 percent higher likelihood of survival",
+        "No difference in survival",
+        "Higher income"
+      ],
+      "answer": 1,
+      "explain": "The odds ratio was 1.50, which the authors compared with well-established risks such as smoking. The direction of cause is complicated, since illness also reduces social contact."
+    },
+    {
+      "id": "q5",
+      "q": "Why did estimates for positive psychology interventions shrink from Sin and Lyubomirsky (2009) to White and colleagues (2019)?",
+      "options": [
+        "Later analyses allowed for publication bias and small-sample bias",
+        "The interventions were changed to be weaker",
+        "Later studies only included people who were already happy",
+        "The early estimates were miscopied"
+      ],
+      "answer": 0,
+      "explain": "Bolier found signs of publication bias, and White, Uttl and Holder's correction for small-sample bias left an effect on wellbeing of about r = .10."
+    }
+  ],
+  "written": {
+    "prompt": "In four or five sentences, explain why publication bias and small samples matter when judging positive psychology interventions such as gratitude exercises.",
+    "guidance": "A good answer explains that small studies vary a lot by chance and those with impressive results are more likely to be published, inflating the average; traces the shrinking estimates from Sin and Lyubomirsky (r = .29 for wellbeing) to Bolier (0.34, 0.20, 0.23, with signs of publication bias) to White and colleagues (about r = .10, depression effect usually not significant); and concludes that benefits are modest and variable, so claims should be scaled to the evidence."
+  },
+  "cards": [
+    { "id": "c1", "front": "Hedonic versus eudaimonic wellbeing?", "back": "Feeling good versus functioning well, with purpose, growth and good relationships." },
+    { "id": "c2", "front": "Who launched positive psychology, and when?", "back": "Seligman and Csikszentmihalyi, in 2000." },
+    { "id": "c3", "front": "Life evaluation versus experienced wellbeing?", "back": "A single overall judgement of life versus feelings sampled in the moment." },
+    { "id": "c4", "front": "What is an adversarial collaboration?", "back": "Rival researchers jointly design a study or analysis to resolve their disagreement." },
+    { "id": "c5", "front": "What is hedonic adaptation, and how complete is it?", "back": "Drifting back towards a baseline after good or bad changes. Often only partial; long-term disability showed little adaptation." },
+    { "id": "c6", "front": "What did Brickman and colleagues (1978) report about lottery winners?", "back": "They were not happier than controls and took less pleasure from everyday events. Small study, imperfect groups." },
+    { "id": "c7", "front": "Social relationships and survival (Holt-Lunstad 2010)?", "back": "Odds ratio 1.50 for survival with stronger relationships, across 148 studies and 308,849 people." },
+    { "id": "c8", "front": "What was wrong with the positivity ratio?", "back": "Its fluid-dynamics model had no valid basis; the journal withdrew that part of the 2005 paper." },
+    { "id": "c9", "front": "Effect of positive psychology interventions on wellbeing after correcting for small-sample bias (White 2019)?", "back": "Small but significant, about r = .10." }
+  ],
+  "reflection": "Which wellbeing claim have you believed or repeated, such as a money threshold, a happiness ratio or a life-changing habit? Having seen how these claims fared, what would you now want to know before passing one on?",
+  "deeper": [
+    { "kind": "Paper", "title": "Killingsworth, Kahneman and Mellers (2023), Income and emotional well-being: a conflict resolved", "url": "https://doi.org/10.1073/pnas.2208661120", "why": "A model adversarial collaboration that settled the $75,000 debate. Open access." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, Emotion, and Stress, lifestyle and health", "url": "https://openstax.org/books/psychology-2e", "why": "Free textbook chapters on emotion and wellbeing." },
+    { "kind": "Lecture", "title": "Open Yale PSYC 110, lecture 20: The good life: happiness", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-20", "why": "Paul Bloom's survey of happiness research. From 2007, before the income and positivity-ratio corrections." },
+    { "kind": "Lecture", "title": "Coursera, The Science of Well-Being (Laurie Santos)", "url": "https://www.coursera.org/learn/the-science-of-well-being", "why": "A popular full course. Free audit access was not confirmed, so check when you enrol." }
+  ]
+}

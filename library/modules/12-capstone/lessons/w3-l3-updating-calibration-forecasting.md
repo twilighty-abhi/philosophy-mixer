@@ -23,9 +23,9 @@ You say you are "90 percent sure". If you say that about 100 different things, h
 8. **Guardrails.** Keep sample sizes in mind: ten predictions say little. Do not over-read noise, and do not treat your own record as science; treat it as structured self-observation.
 
 ## Key studies
-- **Mellers et al. (2014), Psychological Science 25(5), 1106-1115. DOI 10.1177/0956797614524255.** "Psychological strategies for winning a geopolitical forecasting tournament." Participants were randomly assigned to training, teaming or tracking conditions; each improved accuracy. Sample size not recorded here. Replication status: `replicated` in the sense that the tournament ran over several years with consistent patterns (source: tournament reports; not individually verified). Verified: true (title and DOI confirmed; volume and pages from memory).
+- **Mellers et al. (2014), Psychological Science 25(5), 1106-1115. DOI 10.1177/0956797614524255.** "Psychological strategies for winning a geopolitical forecasting tournament." Five university groups competed in a 2-year tournament; this group tested training, teaming and tracking (placing the top 2% from Year 1 in elite teams), and each improved calibration and resolution. The abstract does not state the number of forecasters or the random-assignment design, so those are not recorded. Replication status: `replicated` in the sense that the replication library lists a follow-up (Mellers et al. 2015) in which culled top performers kept their accuracy for two years; the library entry rests on abstracts. Verified: true (abstract read via Europe PMC; volume 25(5) and pages 1106-1115 confirmed on Crossref).
 - **Wilson and Gilbert (2005)** on forecasting feelings, see Lesson W3-L2.
-- Book (not verified as a paper): Tetlock and Gardner, Superforecasting (2015). Verified: false in this unit; details of claims are not used beyond the general point.
+- Book (not verified as a paper): Tetlock and Gardner, Superforecasting (2015). The book's existence is confirmed in Open Library (Tetlock and Gardner, 2015); details of its claims are not used beyond the general point, and the replication library's superforecasting entry rests on Mellers et al. (2014, 2015) abstracts instead.
 
 ## Common misconceptions
 - **"Confidence shows competence."** It often does not; check calibration.
@@ -60,7 +60,7 @@ You say you are "90 percent sure". If you say that about 100 different things, h
 ## Go deeper
 - Primary paper: Mellers et al. 2014, https://doi.org/10.1177/0956797614524255.
 - Book chapter: Tetlock and Gardner, Superforecasting, chapters on calibration (library or purchase; no free legal copy confirmed).
-- Free lecture: Philip Tetlock talks on YouTube; URL not confirmed. Verified: false.
+- Free lecture: no free lecture on forecasting was found in library/courses.
 
 ## Sources
 mellers2014, wilson2005, tetlock2015

@@ -5,6 +5,7 @@ import { AddictionModelSorter } from "./b-addiction-sorter";
 import { AddictionSeverityScale } from "./b-addiction-severity";
 import { CandidateGeneSampleSizes } from "./b-candidate-gene";
 import { DepressionModelsCompared } from "./b-depression-models";
+import { HarmReductionEvidence } from "./b-harm-reduction-evidence";
 import { AddictionDrugPredictionError } from "./b-drug-prediction-error";
 import { BipolarMoodTimeline } from "./b-mood-timeline";
 import { RatParkClaimCheck } from "./b-rat-park";
@@ -25,4 +26,5 @@ export const unit: Record<string, ComponentType<any>> = {
   "addiction-model-sorter": AddictionModelSorter,
   "addiction-drug-prediction-error": AddictionDrugPredictionError,
   "rat-park-claim-check": RatParkClaimCheck,
+  "harm-reduction-evidence": HarmReductionEvidence,
 };

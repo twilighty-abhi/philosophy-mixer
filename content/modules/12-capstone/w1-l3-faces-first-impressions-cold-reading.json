@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "In Willis and Todorov's 2006 experiments, how did trait ratings made after 100 milliseconds compare with ratings made with no time limit?",
+      "options": [
+        "They were completely random",
+        "They were already very similar; extra time mainly raised confidence",
+        "They were much less accurate about the person's real character",
+        "People could not form any impression that quickly"
+      ],
+      "answer": 1,
+      "explain": "Ratings after 100 ms correlated highly with untimed ratings, and more time mostly made people surer. Note that the study compared ratings with ratings, not with the person's real character."
+    },
+    {
+      "id": "q2",
+      "q": "The candidate whose face looked more competent won 68.8% of the 2004 US Senate races. What does this show?",
+      "options": [
+        "That faces reveal how competent politicians are",
+        "That the study was fraudulent",
+        "That appearance influences some voters' choices",
+        "That voters always pick the most competent candidate"
+      ],
+      "answer": 2,
+      "explain": "It shows faces sway votes, not that faces reveal competence. Lenz and Lawson's later work suggests the effect is concentrated among poorly informed voters who watch a lot of television."
+    },
+    {
+      "id": "q3",
+      "q": "What is the Barnum or Forer effect?",
+      "options": [
+        "Accepting vague, general statements as an accurate personal description",
+        "Judging faces within a tenth of a second",
+        "Disliking flattering feedback",
+        "Inferring good qualities from one attractive feature"
+      ],
+      "answer": 0,
+      "explain": "In Forer's 1949 demonstration, students rated an identical sketch as a very good description of themselves. The last option is the halo effect, a different shortcut."
+    },
+    {
+      "id": "q4",
+      "q": "In Bond and DePaulo's 2006 meta-analysis, what was the average accuracy at telling lies from truths?",
+      "options": [
+        "About 75%, and higher for trained experts",
+        "About 90%",
+        "About 20%",
+        "About 54%, where chance is 50%"
+      ],
+      "answer": 3,
+      "explain": "Across 206 documents and 24,483 judges, accuracy was 54%. People got 61% of truths right but only 47% of lies, and training or experience added little."
+    },
+    {
+      "id": "q5",
+      "q": "A psychic says you will \"face an important choice this year\". Which protection rule shows most clearly why this is worthless as evidence?",
+      "options": [
+        "Compare with the person's baseline",
+        "Prefer predictions that could fail",
+        "Seek independent opinions",
+        "Weight appearance over actions"
+      ],
+      "answer": 1,
+      "explain": "Almost everyone faces an important choice in a year, so the prediction cannot fail. A prediction that could turn out wrong is the only kind that can be tested. It also fails the swap test."
+    }
+  ],
+  "written": {
+    "prompt": "Explain why agreement among many judges about a face (for example, that it looks trustworthy) does not show that the face tells you anything about the person. Use at least one study from this lesson.",
+    "guidance": "A good answer distinguishes consensus from accuracy: judges can agree because they share the same shortcuts, such as reading a face's resemblance to an emotional expression or babyfaced features as character. It cites Todorov and colleagues' 2015 review concluding that accuracy is low or unclear for most traits, or Willis and Todorov's finding that impressions form in 100 ms, before there is any information about the person beyond the face. It may use the election studies to show that faces have consequences without being accurate, and notes that only a comparison with an independent yardstick of the person's real behaviour could show accuracy."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the Barnum or Forer effect?", "back": "Accepting vague, general statements as an accurate personal description." },
+    { "id": "c2", "front": "How long a look at a face is enough for trait ratings similar to untimed ones?", "back": "About 100 milliseconds (Willis and Todorov 2006). Extra time mainly raises confidence." },
+    { "id": "c3", "front": "What was average lie-detection accuracy in Bond and DePaulo's 2006 meta-analysis?", "back": "54%, where chance is 50% (47% of lies and 61% of truths correct)." },
+    { "id": "c4", "front": "What is the halo effect?", "back": "Inferring unrelated good qualities from one good feature, such as attractiveness or a warm voice." },
+    { "id": "c5", "front": "Why is agreement between judges not the same as accuracy?", "back": "Judges can agree because they share a stereotype or shortcut, without any of them being right about the person." },
+    { "id": "c6", "front": "What is the swap test?", "back": "Ask whether a statement in a reading would also fit a random other person. If yes, it says nothing about you." },
+    { "id": "c7", "front": "Why keep a full tally of a reader's hits and misses?", "back": "Memory tends to favour hits, so a reader looks more accurate in hindsight than they were." },
+    { "id": "c8", "front": "What did the competence-face election studies show, and not show?", "back": "Faces judged more competent won between 68.6% and 72.4% of the races studied: faces sway voters. They did not show faces reveal competence." },
+    { "id": "c9", "front": "Three things that raise acceptance of a Barnum reading?", "back": "Flattering content, a prestigious source, and the belief it was written just for you." }
+  ],
+  "reflection": "Recall a horoscope, personality quiz or \"reading\" that felt accurate to you. Run the swap test on what you remember of it. How much of it would fit a friend, and what would a reading that could actually fail have looked like?",
+  "deeper": [
+    { "kind": "Paper", "title": "Todorov, Olivola, Dotsch and Mende-Siedlecki (2015), Social attributions from faces", "url": "https://doi.org/10.1146/annurev-psych-113011-143831", "why": "The review of what drives face impressions, what they lead to, and how accurate they are." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, social psychology chapter", "url": "https://openstax.org/books/psychology-2e/pages/12-introduction", "why": "Free background on stereotypes and impressions." }
+  ]
+}

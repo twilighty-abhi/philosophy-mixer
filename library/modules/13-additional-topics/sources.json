@@ -1,0 +1,1445 @@
+[
+ {
+  "id": "watson2019an",
+  "type": "paper",
+  "authors": "Watson HJ et al.",
+  "year": 2019,
+  "title": "Genome-wide association study identifies eight risk loci and implicates metabo-psychiatric origins for anorexia nervosa",
+  "venue": "Nature Genetics",
+  "doi": "10.1038/s41588-019-0439-2",
+  "url": "https://doi.org/10.1038/s41588-019-0439-2",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "galmiche2019",
+  "type": "paper",
+  "authors": "Galmiche M, Dechelotte P, Lambert G, Tavolacci MP",
+  "year": 2019,
+  "title": "Prevalence of eating disorders over the 2000-2018 period: a systematic literature review",
+  "venue": "Am J Clin Nutr",
+  "doi": "10.1093/ajcn/nqy342",
+  "url": "https://doi.org/10.1093/ajcn/nqy342",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "keshaviah2014",
+  "type": "paper",
+  "authors": "Keshaviah A et al.",
+  "year": 2014,
+  "title": "Re-examining premature mortality in anorexia nervosa: a meta-analysis redux",
+  "venue": "Compr Psychiatry",
+  "doi": "10.1016/j.comppsych.2014.07.017",
+  "url": "https://doi.org/10.1016/j.comppsych.2014.07.017",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "lai2026an",
+  "type": "paper",
+  "authors": "Lai ET et al.",
+  "year": 2026,
+  "title": "Systematic review and meta-analysis of mortality in patients with anorexia nervosa",
+  "venue": "Int J Eat Disord",
+  "doi": "10.1111/eat.70002",
+  "url": "https://doi.org/10.1111/eat.70002",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "lock2024fbt",
+  "type": "paper",
+  "authors": "Lock J, Le Grange D, Bohon C, Matheson B, Jo B",
+  "year": 2024,
+  "title": "Who responds to an adaptive intervention for adolescents with anorexia nervosa being treated with family-based treatment? Outcomes from a randomized clinical trial",
+  "venue": "J Am Acad Child Adolesc Psychiatry",
+  "doi": "10.1016/j.jaac.2023.10.012",
+  "url": "https://doi.org/10.1016/j.jaac.2023.10.012",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "spielmans2013",
+  "type": "paper",
+  "authors": "Spielmans GI et al.",
+  "year": 2013,
+  "title": "Specificity of psychological treatments for bulimia nervosa and binge eating disorder? A meta-analysis of direct comparisons",
+  "venue": "Clin Psychol Rev",
+  "doi": "10.1016/j.cpr.2013.01.008",
+  "url": "https://doi.org/10.1016/j.cpr.2013.01.008",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "linardon2018",
+  "type": "paper",
+  "authors": "Linardon J, Messer M, Fuller-Tyszkiewicz M",
+  "year": 2018,
+  "title": "Meta-analysis of the effects of cognitive-behavioral therapy for binge-eating-type disorders on abstinence rates in nonrandomized effectiveness studies",
+  "venue": "Int J Eat Disord",
+  "doi": "10.1002/eat.22986",
+  "url": "https://doi.org/10.1002/eat.22986",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "ellwanger2026",
+  "type": "paper",
+  "authors": "Ellwanger MP et al.",
+  "year": 2026,
+  "title": "Efficacy, safety and tolerability of lisdexamfetamine dimesylate compared with placebo in adults with binge-eating disorder: systematic review and meta-analysis",
+  "venue": "Eur Eat Disord Rev",
+  "doi": "10.1002/erv.70070",
+  "url": "https://doi.org/10.1002/erv.70070",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "hodrob2026",
+  "type": "paper",
+  "authors": "Hodrob T et al.",
+  "year": 2026,
+  "title": "Efficacy and safety of lisdexamfetamine versus topiramate versus naltrexone/bupropion in binge eating disorder: a network meta-analysis",
+  "venue": "Eur Eat Disord Rev",
+  "doi": "10.1002/erv.70035",
+  "url": "https://doi.org/10.1002/erv.70035",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "faria2026",
+  "type": "paper",
+  "authors": "Faria C et al.",
+  "year": 2026,
+  "title": "The global prevalence of eating disorders in children and young people: a systematic review and meta-analysis",
+  "venue": "Eur Child Adolesc Psychiatry",
+  "doi": "10.1007/s00787-025-02933-0",
+  "url": "https://doi.org/10.1007/s00787-025-02933-0",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "nasser2026",
+  "type": "paper",
+  "authors": "Nasser SN et al.",
+  "year": 2026,
+  "title": "Prevalence of eating disorders and disordered eating in athletes: a systematic review and meta-analysis",
+  "venue": "Br J Sports Med",
+  "doi": "10.1136/bjsports-2025-110678",
+  "url": "https://doi.org/10.1136/bjsports-2025-110678",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "oyc-psyc123",
+  "type": "lecture",
+  "authors": "Brownell K (Yale)",
+  "year": null,
+  "title": "PSYC 123 The Science of Eating (lecture 13, Eating Disorders and Obesity)",
+  "venue": "Open Yale Courses",
+  "doi": null,
+  "url": "https://oyc.yale.edu/psychology/psyc-123",
+  "open_access": true,
+  "verified": false,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "crashcourse33",
+  "type": "lecture",
+  "authors": "Crash Course (Hank Green)",
+  "year": null,
+  "title": "Crash Course Psychology 33: Eating and Body Dysmorphic Disorders",
+  "venue": "Crash Course",
+  "doi": null,
+  "url": "https://thecrashcourse.com/courses/eating-and-body-dysmorphic-disorders-crash-course-psychology-33/",
+  "open_access": true,
+  "verified": false,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "salari2022",
+  "type": "paper",
+  "authors": "Salari N et al.",
+  "year": 2022,
+  "title": "The global prevalence of autism spectrum disorder: a comprehensive systematic review and meta-analysis",
+  "venue": "Ital J Pediatr",
+  "doi": "10.1186/s13052-022-01310-w",
+  "url": "https://doi.org/10.1186/s13052-022-01310-w",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "issac2025",
+  "type": "paper",
+  "authors": "Issac A et al.",
+  "year": 2025,
+  "title": "The global prevalence of autism spectrum disorder in children: a systematic review and meta-analysis",
+  "venue": "Osong Public Health Res Perspect",
+  "doi": "10.24171/j.phrp.2024.0286",
+  "url": "https://doi.org/10.24171/j.phrp.2024.0286",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "russell2022",
+  "type": "paper",
+  "authors": "Russell G et al.",
+  "year": 2022,
+  "title": "Time trends in autism diagnosis over 20 years: a UK population-based cohort study",
+  "venue": "J Child Psychol Psychiatry",
+  "doi": "10.1111/jcpp.13505",
+  "url": "https://doi.org/10.1111/jcpp.13505",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "bai2019",
+  "type": "paper",
+  "authors": "Bai D et al.",
+  "year": 2019,
+  "title": "Association of genetic and environmental factors with autism in a 5-country cohort",
+  "venue": "JAMA Psychiatry",
+  "doi": "10.1001/jamapsychiatry.2019.1411",
+  "url": "https://doi.org/10.1001/jamapsychiatry.2019.1411",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "taylor2014",
+  "type": "paper",
+  "authors": "Taylor LE, Swerdfeger AL, Eslick GD",
+  "year": 2014,
+  "title": "Vaccines are not associated with autism: an evidence-based meta-analysis of case-control and cohort studies",
+  "venue": "Vaccine",
+  "doi": "10.1016/j.vaccine.2014.04.085",
+  "url": "https://doi.org/10.1016/j.vaccine.2014.04.085",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "godlee2011",
+  "type": "paper",
+  "authors": "Godlee F, Smith J, Marcovitch H",
+  "year": 2011,
+  "title": "Wakefield's article linking MMR vaccine and autism was fraudulent",
+  "venue": "BMJ 342:c7452",
+  "doi": null,
+  "url": "https://www.bmj.com/content/342/bmj.c7452",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "wakefield1998-retraction",
+  "type": "paper",
+  "authors": "The Editors of The Lancet",
+  "year": 2010,
+  "title": "Retraction: Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children",
+  "venue": "Lancet",
+  "doi": "10.1016/s0140-6736(10)60175-4",
+  "url": "https://doi.org/10.1016/s0140-6736(10)60175-4",
+  "open_access": null,
+  "verified": false,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "hunt2024",
+  "type": "paper",
+  "authors": "Hunt AD, Procyshyn TL",
+  "year": 2024,
+  "title": "Changing perspectives on autism: overlapping contributions of evolutionary psychiatry and the neurodiversity movement",
+  "venue": "Autism Res",
+  "doi": "10.1002/aur.3078",
+  "url": "https://doi.org/10.1002/aur.3078",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "dwyer2026",
+  "type": "paper",
+  "authors": "Dwyer P et al.",
+  "year": 2026,
+  "title": "Neurodiversity movement identification and perceived appropriateness of terms used to describe autism",
+  "venue": "Autism in Adulthood",
+  "doi": "10.1089/aut.2024.0297",
+  "url": "https://doi.org/10.1089/aut.2024.0297",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "house2026",
+  "type": "paper",
+  "authors": "House A",
+  "year": 2026,
+  "title": "Making up autism: can reading philosopher Ian Hacking help us with the neurodiversity and overdiagnosis debate?",
+  "venue": "BJPsych Bulletin",
+  "doi": "10.1192/bjb.2026.10316",
+  "url": "https://doi.org/10.1192/bjb.2026.10316",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "cdc-asd-dx",
+  "type": "web",
+  "authors": "CDC",
+  "year": null,
+  "title": "Autism diagnosis for clinicians (DSM-5 criteria summary)",
+  "venue": "cdc.gov",
+  "doi": null,
+  "url": "https://www.cdc.gov/autism/hcp/diagnosis/index.html",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "mit985",
+  "type": "lecture",
+  "authors": "Schulz L (MIT)",
+  "year": 2012,
+  "title": "9.85 Infant and Early Childhood Cognition, lecture 13 (theory of mind and autism)",
+  "venue": "MIT OpenCourseWare",
+  "doi": null,
+  "url": "https://ocw.mit.edu/courses/9-85-infant-and-early-childhood-cognition-fall-2012/pages/lecture-notes/",
+  "open_access": true,
+  "verified": false,
+  "lessons": [
+   "w1-l2",
+   "w1-l4"
+  ]
+ },
+ {
+  "id": "demontis2019",
+  "type": "paper",
+  "authors": "Demontis D et al.",
+  "year": 2019,
+  "title": "Discovery of the first genome-wide significant risk loci for attention deficit/hyperactivity disorder",
+  "venue": "Nature Genetics",
+  "doi": "10.1038/s41588-018-0269-7",
+  "url": "https://doi.org/10.1038/s41588-018-0269-7",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "salari2023adhd",
+  "type": "paper",
+  "authors": "Salari N et al.",
+  "year": 2023,
+  "title": "The global prevalence of ADHD in children and adolescents: a systematic review and meta-analysis",
+  "venue": "Ital J Pediatr",
+  "doi": "10.1186/s13052-023-01456-1",
+  "url": "https://doi.org/10.1186/s13052-023-01456-1",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "storebo2015",
+  "type": "paper",
+  "authors": "Storebo OJ et al.",
+  "year": 2015,
+  "title": "Methylphenidate for children and adolescents with attention deficit hyperactivity disorder (ADHD)",
+  "venue": "Cochrane Database Syst Rev",
+  "doi": "10.1002/14651858.CD009885.pub2",
+  "url": "https://doi.org/10.1002/14651858.CD009885.pub2",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "cortese2018",
+  "type": "paper",
+  "authors": "Cortese S et al.",
+  "year": 2018,
+  "title": "Comparative efficacy and tolerability of medications for ADHD in children, adolescents, and adults: a systematic review and network meta-analysis",
+  "venue": "Lancet Psychiatry",
+  "doi": "10.1016/S2215-0366(18)30269-4",
+  "url": "https://doi.org/10.1016/S2215-0366(18)30269-4",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "luo2026",
+  "type": "paper",
+  "authors": "Luo Y et al.",
+  "year": 2026,
+  "title": "Younger among peers, higher at risk? A systematic review and meta-analysis of the relative age effect on ADHD diagnosis and treatment",
+  "venue": "Behav Sci",
+  "doi": "10.3390/bs16112172",
+  "url": "https://doi.org/10.3390/bs16112172",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "simba2023",
+  "type": "paper",
+  "authors": "SIMBA study group",
+  "year": 2023,
+  "title": "Association between relative age at school and persistence of ADHD in prospective studies: an individual participant data meta-analysis",
+  "venue": "Lancet Psychiatry",
+  "doi": "10.1016/S2215-0366(23)00272-9",
+  "url": "https://doi.org/10.1016/S2215-0366(23)00272-9",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "bonea2026",
+  "type": "paper",
+  "authors": "Bonea M et al.",
+  "year": 2026,
+  "title": "The ADHD paradox: why are recorded diagnoses rising? A structured narrative review",
+  "venue": "Medicina",
+  "doi": "10.3390/medicina62112168",
+  "url": "https://doi.org/10.3390/medicina62112168",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "moseleybraund2026",
+  "type": "paper",
+  "authors": "Moseley-Braund RL et al.",
+  "year": 2026,
+  "title": "Autism and ADHD prevalence estimates: balancing concerns about overdiagnosis with a history of under-detection",
+  "venue": "BMC Medicine",
+  "doi": "10.1186/s12916-026-05431-5",
+  "url": "https://doi.org/10.1186/s12916-026-05431-5",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "peterson2015",
+  "type": "paper",
+  "authors": "Peterson RL, Pennington BF",
+  "year": 2015,
+  "title": "Developmental dyslexia",
+  "venue": "Annu Rev Clin Psychol",
+  "doi": "10.1146/annurev-clinpsy-032814-112842",
+  "url": "https://doi.org/10.1146/annurev-clinpsy-032814-112842",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l4"
+  ]
+ },
+ {
+  "id": "arnett2017",
+  "type": "paper",
+  "authors": "Arnett AB et al.",
+  "year": 2017,
+  "title": "Explaining the sex difference in dyslexia",
+  "venue": "J Child Psychol Psychiatry",
+  "doi": "10.1111/jcpp.12691",
+  "url": "https://doi.org/10.1111/jcpp.12691",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l4",
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "maulik2011",
+  "type": "paper",
+  "authors": "Maulik PK et al.",
+  "year": 2011,
+  "title": "Prevalence of intellectual disability: a meta-analysis of population-based studies",
+  "venue": "Res Dev Disabil",
+  "doi": "10.1016/j.ridd.2010.12.018",
+  "url": "https://doi.org/10.1016/j.ridd.2010.12.018",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l4"
+  ]
+ },
+ {
+  "id": "jafari2022",
+  "type": "paper",
+  "authors": "Jafari F et al.",
+  "year": 2022,
+  "title": "Systematic review and meta-analysis of Tourette syndrome prevalence; 1986 to 2022",
+  "venue": "Pediatr Neurol",
+  "doi": "10.1016/j.pediatrneurol.2022.08.010",
+  "url": "https://doi.org/10.1016/j.pediatrneurol.2022.08.010",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l4"
+  ]
+ },
+ {
+  "id": "abbasi2023",
+  "type": "paper",
+  "authors": "Abbasi P, Tanhaie S, Kazeminia M",
+  "year": 2023,
+  "title": "Prevalence of depression and anxiety in patients with Tourette syndrome; 1997 to 2022",
+  "venue": "Ital J Pediatr",
+  "doi": "10.1186/s13052-023-01562-0",
+  "url": "https://doi.org/10.1186/s13052-023-01562-0",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l4"
+  ]
+ },
+ {
+  "id": "piacentini2010",
+  "type": "paper",
+  "authors": "Piacentini J et al.",
+  "year": 2010,
+  "title": "Behavior therapy for children with Tourette disorder: a randomized controlled trial",
+  "venue": "JAMA",
+  "doi": "10.1001/jama.2010.607",
+  "url": "https://doi.org/10.1001/jama.2010.607",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l4"
+  ]
+ },
+ {
+  "id": "lin2022",
+  "type": "paper",
+  "authors": "Lin X et al.",
+  "year": 2022,
+  "title": "Comparison of efficacy of deep brain stimulation, repeat transcranial magnetic stimulation, and behavioral therapy in Tourette syndrome",
+  "venue": "Heliyon",
+  "doi": "10.1016/j.heliyon.2022.e10952",
+  "url": "https://doi.org/10.1016/j.heliyon.2022.e10952",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l4"
+  ]
+ },
+ {
+  "id": "yan2026",
+  "type": "paper",
+  "authors": "Yan X, Wang Z",
+  "year": 2026,
+  "title": "Culture shapes the neural functional alteration and its development in children with dyslexia: a cross-linguistic meta-analysis",
+  "venue": "Dev Sci",
+  "doi": "10.1111/desc.70265",
+  "url": "https://doi.org/10.1111/desc.70265",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l4"
+  ]
+ },
+ {
+  "id": "morgan2026",
+  "type": "paper",
+  "authors": "Morgan MJ, Malanchini M, Robinson EB, Ronald A",
+  "year": 2026,
+  "title": "Multivariate genetic analyses test for the presence of a general 'n' factor underlying neurodevelopmental conditions",
+  "venue": "JCPP Advances",
+  "doi": "10.1002/jcv2.70168",
+  "url": "https://doi.org/10.1002/jcv2.70168",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l4"
+  ]
+ },
+ {
+  "id": "ding2026",
+  "type": "paper",
+  "authors": "Ding S",
+  "year": 2026,
+  "title": "From genes to networks: neurobiological bases of neurodiversity across common developmental disorders",
+  "venue": "Front Neurosci",
+  "doi": "10.3389/fnins.2026.1761279",
+  "url": "https://doi.org/10.3389/fnins.2026.1761279",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l4"
+  ]
+ },
+ {
+  "id": "liu2027",
+  "type": "paper",
+  "authors": "Liu S et al.",
+  "year": 2027,
+  "title": "Familial co-aggregation of neurodevelopmental conditions and childhood-onset type 1 diabetes",
+  "venue": "Acta Paediatr",
+  "doi": "10.1111/apa.70732",
+  "url": "https://doi.org/10.1111/apa.70732",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l4"
+  ]
+ },
+ {
+  "id": "austin2026",
+  "type": "paper",
+  "authors": "Austin CR et al.",
+  "year": 2026,
+  "title": "Dispelling myths and misunderstandings about defining and remediating dyslexia",
+  "venue": "Dyslexia",
+  "doi": "10.1002/dys.70049",
+  "url": "https://doi.org/10.1002/dys.70049",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l4"
+  ]
+ },
+ {
+  "id": "hyde2005",
+  "type": "paper",
+  "authors": "Hyde JS",
+  "year": 2005,
+  "title": "The gender similarities hypothesis",
+  "venue": "American Psychologist",
+  "doi": "10.1037/0003-066x.60.6.581",
+  "url": "https://doi.org/10.1037/0003-066x.60.6.581",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "zell2015",
+  "type": "paper",
+  "authors": "Zell E, Krizan Z, Teeter SR",
+  "year": 2015,
+  "title": "Evaluating gender similarities and differences using metasynthesis",
+  "venue": "American Psychologist",
+  "doi": "10.1037/a0038208",
+  "url": "https://doi.org/10.1037/a0038208",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "su2015",
+  "type": "paper",
+  "authors": "Su R, Rounds J",
+  "year": 2015,
+  "title": "All STEM fields are not created equal: people and things interests explain gender disparities across STEM fields",
+  "venue": "Front Psychol",
+  "doi": "10.3389/fpsyg.2015.00189",
+  "url": "https://doi.org/10.3389/fpsyg.2015.00189",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "hervin2026",
+  "type": "paper",
+  "authors": "Hervin J, Gibson CL",
+  "year": 2026,
+  "title": "A systematic review and meta-analysis examining sex differences in mental rotation ability",
+  "venue": "Q J Exp Psychol",
+  "doi": "10.1177/17470218261419079",
+  "url": "https://doi.org/10.1177/17470218261419079",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "kung2024",
+  "type": "paper",
+  "authors": "Kung KTF, Louie K, Spencer D, Hines M",
+  "year": 2024,
+  "title": "Prenatal androgen exposure and sex-typical play behaviour: a meta-analysis of classic congenital adrenal hyperplasia studies",
+  "venue": "Neurosci Biobehav Rev",
+  "doi": "10.1016/j.neubiorev.2024.105616",
+  "url": "https://doi.org/10.1016/j.neubiorev.2024.105616",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "brunner2026",
+  "type": "paper",
+  "authors": "Brunner M, Ludtke O, Preckel F, Keller L",
+  "year": 2026,
+  "title": "Gender similarities, not differences, characterize students' science achievement and motivation: an individual participant data meta-analysis across 112 countries (preprint)",
+  "venue": "PsyArXiv",
+  "doi": "10.31234/osf.io/wx5em_v1",
+  "url": "https://doi.org/10.31234/osf.io/wx5em_v1",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "forde2020",
+  "type": "paper",
+  "authors": "Forde NJ et al.",
+  "year": 2020,
+  "title": "Sex differences in variability of brain structure across the lifespan",
+  "venue": "Cerebral Cortex",
+  "doi": "10.1093/cercor/bhaa123",
+  "url": "https://doi.org/10.1093/cercor/bhaa123",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "johnson2008",
+  "type": "paper",
+  "authors": "Johnson W, Carothers A, Deary IJ",
+  "year": 2008,
+  "title": "Sex differences in variability in general intelligence: a new look at the old question",
+  "venue": "Perspect Psychol Sci",
+  "doi": "10.1111/j.1745-6924.2008.00096.x",
+  "url": "https://doi.org/10.1111/j.1745-6924.2008.00096.x",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "turkheimer2009",
+  "type": "paper",
+  "authors": "Turkheimer E, Halpern DF",
+  "year": 2009,
+  "title": "Sex differences in variability for cognitive measures: do the ends justify the genes?",
+  "venue": "Perspect Psychol Sci",
+  "doi": "10.1111/j.1745-6924.2009.01169.x",
+  "url": "https://doi.org/10.1111/j.1745-6924.2009.01169.x",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "harrison2022",
+  "type": "paper",
+  "authors": "Harrison LM, Noble DWA, Jennions MD",
+  "year": 2022,
+  "title": "A meta-analysis of sex differences in animal personality: no evidence for the greater male variability hypothesis",
+  "venue": "Biol Rev",
+  "doi": "10.1111/brv.12818",
+  "url": "https://doi.org/10.1111/brv.12818",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "bettencourt1996",
+  "type": "paper",
+  "authors": "Bettencourt BA, Miller N",
+  "year": 1996,
+  "title": "Gender differences in aggression as a function of provocation: a meta-analysis",
+  "venue": "Psychol Bull",
+  "doi": "10.1037/0033-2909.119.3.422",
+  "url": "https://doi.org/10.1037/0033-2909.119.3.422",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "nassim2026",
+  "type": "paper",
+  "authors": "Nassim S",
+  "year": 2026,
+  "title": "Gender similarities in language learning preferences among Indian and Omani school students in Oman (preprint)",
+  "venue": "Research Square",
+  "doi": "10.21203/rs.3.rs-11232470/v1",
+  "url": "https://doi.org/10.21203/rs.3.rs-11232470/v1",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "meyer2003",
+  "type": "paper",
+  "authors": "Meyer IH",
+  "year": 2003,
+  "title": "Prejudice, social stress, and mental health in lesbian, gay, and bisexual populations: conceptual issues and research evidence",
+  "venue": "Psychol Bull",
+  "doi": "10.1037/0033-2909.129.5.674",
+  "url": "https://doi.org/10.1037/0033-2909.129.5.674",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "ganna2019",
+  "type": "paper",
+  "authors": "Ganna A et al.",
+  "year": 2019,
+  "title": "Large-scale GWAS reveals insights into the genetic architecture of same-sex sexual behavior",
+  "venue": "Science",
+  "doi": "10.1126/science.aat7693",
+  "url": "https://doi.org/10.1126/science.aat7693",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "hamer2021",
+  "type": "paper",
+  "authors": "Hamer D, Mustanski B, Sell R, Sanders SA, Garcia JR",
+  "year": 2021,
+  "title": "Comment on 'Large-scale GWAS reveals insights into the genetic architecture of same-sex sexual behavior'",
+  "venue": "Science",
+  "doi": "10.1126/science.aba2941",
+  "url": "https://doi.org/10.1126/science.aba2941",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "bailey2016",
+  "type": "paper",
+  "authors": "Bailey JM et al.",
+  "year": 2016,
+  "title": "Sexual orientation, controversy, and science",
+  "venue": "Psychol Sci Public Interest",
+  "doi": "10.1177/1529100616637616",
+  "url": "https://doi.org/10.1177/1529100616637616",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "ujma2026",
+  "type": "paper",
+  "authors": "Ujma PP, Haltigan JD, Bailey JM",
+  "year": 2026,
+  "title": "How much is sexual minority stress confounded with familial causes? A systematic multilevel meta-analysis",
+  "venue": "Psychol Med",
+  "doi": "10.1017/S0033291726105546",
+  "url": "https://doi.org/10.1017/S0033291726105546",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "kassing2026",
+  "type": "paper",
+  "authors": "Kassing F, Newins AR, Wilson LC, Casanova T",
+  "year": 2026,
+  "title": "Broadening conceptualizations of trauma among transgender and gender-diverse populations: a meta-analysis of gender minority stress and posttraumatic stress symptoms",
+  "venue": "American Psychologist",
+  "doi": "10.1037/amp0001615",
+  "url": "https://doi.org/10.1037/amp0001615",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "pellicane2025",
+  "type": "paper",
+  "authors": "Pellicane MJ, Quinn ME, Ciesla JA",
+  "year": 2025,
+  "title": "Transgender and gender-diverse minority stress and substance use frequency and problems: systematic review and meta-analysis",
+  "venue": "Transgender Health",
+  "doi": "10.1089/trgh.2023.0025",
+  "url": "https://doi.org/10.1089/trgh.2023.0025",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "drescher2015",
+  "type": "paper",
+  "authors": "Drescher J",
+  "year": 2015,
+  "title": "Out of DSM: depathologizing homosexuality",
+  "venue": "Behav Sci",
+  "doi": "10.3390/bs5040565",
+  "url": "https://doi.org/10.3390/bs5040565",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "urwin2021",
+  "type": "paper",
+  "authors": "Urwin S, Mason T, Whittaker W",
+  "year": 2021,
+  "title": "Do different means of recording sexual orientation affect its relationship with health and wellbeing?",
+  "venue": "Health Econ",
+  "doi": "10.1002/hec.4422",
+  "url": "https://doi.org/10.1002/hec.4422",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "casella2026",
+  "type": "paper",
+  "authors": "Casella C et al.",
+  "year": 2026,
+  "title": "Medico-legal and ethical considerations in the pharmacological management of gender dysphoria: a focus on Italy",
+  "venue": "Healthcare",
+  "doi": "10.3390/healthcare14234128",
+  "url": "https://doi.org/10.3390/healthcare14234128",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "engel1977-unread",
+  "type": "paper",
+  "authors": "Engel GL",
+  "year": 1977,
+  "title": "The need for a new medical model: a challenge for biomedicine",
+  "venue": "Science",
+  "doi": null,
+  "url": null,
+  "open_access": null,
+  "verified": false,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "alvarez2012",
+  "type": "paper",
+  "authors": "Alvarez AS, Pagani M, Meucci P",
+  "year": 2012,
+  "title": "The clinical application of the biopsychosocial model in mental health: a research critique",
+  "venue": "Am J Phys Med Rehabil",
+  "doi": "10.1097/phm.0b013e31823d54be",
+  "url": "https://doi.org/10.1097/phm.0b013e31823d54be",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "cohen1991",
+  "type": "paper",
+  "authors": "Cohen S, Tyrrell DA, Smith AP",
+  "year": 1991,
+  "title": "Psychological stress and susceptibility to the common cold",
+  "venue": "N Engl J Med",
+  "doi": "10.1056/nejm199108293250903",
+  "url": "https://doi.org/10.1056/nejm199108293250903",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "segerstrom2004",
+  "type": "paper",
+  "authors": "Segerstrom SC, Miller GE",
+  "year": 2004,
+  "title": "Psychological stress and the human immune system: a meta-analytic study of 30 years of inquiry",
+  "venue": "Psychol Bull",
+  "doi": "10.1037/0033-2909.130.4.601",
+  "url": "https://doi.org/10.1037/0033-2909.130.4.601",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "holtlunstad2010",
+  "type": "paper",
+  "authors": "Holt-Lunstad J, Smith TB, Layton JB",
+  "year": 2010,
+  "title": "Social relationships and mortality risk: a meta-analytic review",
+  "venue": "PLoS Med",
+  "doi": "10.1371/journal.pmed.1000316",
+  "url": "https://doi.org/10.1371/journal.pmed.1000316",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "holtlunstad2015",
+  "type": "paper",
+  "authors": "Holt-Lunstad J et al.",
+  "year": 2015,
+  "title": "Loneliness and social isolation as risk factors for mortality: a meta-analytic review",
+  "venue": "Perspect Psychol Sci",
+  "doi": "10.1177/1745691614568352",
+  "url": "https://doi.org/10.1177/1745691614568352",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "kivimaki2012",
+  "type": "paper",
+  "authors": "Kivimaki M et al.",
+  "year": 2012,
+  "title": "Job strain as a risk factor for coronary heart disease: a collaborative meta-analysis of individual participant data",
+  "venue": "Lancet",
+  "doi": "10.1016/s0140-6736(12)60994-5",
+  "url": "https://doi.org/10.1016/s0140-6736(12)60994-5",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "xu2015",
+  "type": "paper",
+  "authors": "Xu S et al.",
+  "year": 2015,
+  "title": "The association between job strain and coronary heart disease: a meta-analysis of prospective cohort studies",
+  "venue": "Ann Med",
+  "doi": "10.3109/07853890.2015.1075658",
+  "url": "https://doi.org/10.3109/07853890.2015.1075658",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "fu2026",
+  "type": "paper",
+  "authors": "Fu JY et al.",
+  "year": 2026,
+  "title": "Effectiveness of arts-based and creative interventions for reducing loneliness among older adults: a systematic review and meta-analysis",
+  "venue": "Arch Gerontol Geriatr",
+  "doi": "10.1016/j.archger.2026.106510",
+  "url": "https://doi.org/10.1016/j.archger.2026.106510",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "sanchezgomez2026",
+  "type": "paper",
+  "authors": "Sanchez-Gomez C et al.",
+  "year": 2026,
+  "title": "Effectiveness of interventions for reducing loneliness among adult cancer survivors: a systematic review and meta-analysis",
+  "venue": "Cancers",
+  "doi": "10.3390/cancers18193101",
+  "url": "https://doi.org/10.3390/cancers18193101",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "bechliouli2026",
+  "type": "paper",
+  "authors": "Bechliouli A et al.",
+  "year": 2026,
+  "title": "Relationship between social isolation, loneliness, and systemic inflammation: a scoping review",
+  "venue": "Diseases",
+  "doi": "10.3390/diseases14100388",
+  "url": "https://doi.org/10.3390/diseases14100388",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "kaushik2026",
+  "type": "paper",
+  "authors": "Kaushik S et al.",
+  "year": 2026,
+  "title": "Social isolation and loneliness across the cardiovascular disease spectrum: a narrative review",
+  "venue": "Cardiol Rev",
+  "doi": "10.1097/crd.0000000000001505",
+  "url": "https://doi.org/10.1097/crd.0000000000001505",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "crashcourse26",
+  "type": "lecture",
+  "authors": "Crash Course (Hank Green)",
+  "year": null,
+  "title": "Crash Course Psychology 26: Emotion, Stress and Health",
+  "venue": "Crash Course",
+  "doi": null,
+  "url": "https://thecrashcourse.com/courses/emotion-stress-and-health-crash-course-psychology-26/",
+  "open_access": true,
+  "verified": false,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "openstax14",
+  "type": "chapter",
+  "authors": "OpenStax",
+  "year": null,
+  "title": "Psychology 2e, chapter 14: Stress, Lifestyle, and Health (title not verified)",
+  "venue": "OpenStax",
+  "doi": null,
+  "url": "https://openstax.org/details/books/psychology-2e",
+  "open_access": true,
+  "verified": false,
+  "lessons": [
+   "w2-l3",
+   "w2-l4"
+  ]
+ },
+ {
+  "id": "nieuwlaat2014",
+  "type": "paper",
+  "authors": "Nieuwlaat R et al.",
+  "year": 2014,
+  "title": "Interventions for enhancing medication adherence",
+  "venue": "Cochrane Database Syst Rev",
+  "doi": "10.1002/14651858.CD000011.pub4",
+  "url": "https://doi.org/10.1002/14651858.CD000011.pub4",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l4"
+  ]
+ },
+ {
+  "id": "armitage2001",
+  "type": "paper",
+  "authors": "Armitage CJ, Conner M",
+  "year": 2001,
+  "title": "Efficacy of the theory of planned behaviour: a meta-analytic review",
+  "venue": "Br J Soc Psychol",
+  "doi": "10.1348/014466601164939",
+  "url": "https://doi.org/10.1348/014466601164939",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l4"
+  ]
+ },
+ {
+  "id": "mceachan2011-unread",
+  "type": "paper",
+  "authors": "McEachan RRC, Conner M, Taylor N, Lawton RJ",
+  "year": 2011,
+  "title": "Prospective prediction of health-related behaviors with the theory of planned behavior: a meta-analysis",
+  "venue": "Health Psychol Rev",
+  "doi": "10.1080/17437199.2010.521684",
+  "url": "https://doi.org/10.1080/17437199.2010.521684",
+  "open_access": null,
+  "verified": false,
+  "lessons": [
+   "w2-l4"
+  ]
+ },
+ {
+  "id": "webb2006",
+  "type": "paper",
+  "authors": "Webb TL, Sheeran P",
+  "year": 2006,
+  "title": "Does changing behavioral intentions engender behavior change? A meta-analysis of the experimental evidence",
+  "venue": "Psychol Bull",
+  "doi": "10.1037/0033-2909.132.2.249",
+  "url": "https://doi.org/10.1037/0033-2909.132.2.249",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l4"
+  ]
+ },
+ {
+  "id": "gollwitzer2006",
+  "type": "paper",
+  "authors": "Gollwitzer PM, Sheeran P",
+  "year": 2006,
+  "title": "Implementation intentions and goal achievement: a meta-analysis of effects and processes",
+  "venue": "Adv Exp Soc Psychol 38",
+  "doi": "10.1016/S0065-2601(06)38002-1",
+  "url": "https://doi.org/10.1016/S0065-2601(06)38002-1",
+  "open_access": null,
+  "verified": false,
+  "lessons": [
+   "w2-l4"
+  ]
+ },
+ {
+  "id": "hartmannboyce2018",
+  "type": "paper",
+  "authors": "Hartmann-Boyce J et al.",
+  "year": 2018,
+  "title": "Nicotine replacement therapy versus control for smoking cessation",
+  "venue": "Cochrane Database Syst Rev",
+  "doi": "10.1002/14651858.CD000146.pub5",
+  "url": "https://doi.org/10.1002/14651858.CD000146.pub5",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l4"
+  ]
+ },
+ {
+  "id": "cochrane-nma-smoking",
+  "type": "paper",
+  "authors": "Cahill K, Stevens S, Perera R, Lancaster T",
+  "year": 2013,
+  "title": "Pharmacological interventions for smoking cessation: an overview and network meta-analysis",
+  "venue": "Cochrane Database Syst Rev",
+  "doi": "10.1002/14651858.CD009329.pub2",
+  "url": "https://doi.org/10.1002/14651858.CD009329.pub2",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l4"
+  ]
+ },
+ {
+  "id": "theodoulou2023",
+  "type": "paper",
+  "authors": "Theodoulou A et al.",
+  "year": 2023,
+  "title": "Different doses, durations and modes of delivery of nicotine replacement therapy for smoking cessation",
+  "venue": "Cochrane Database Syst Rev",
+  "doi": "10.1002/14651858.CD013308.pub2",
+  "url": "https://doi.org/10.1002/14651858.CD013308.pub2",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l4"
+  ]
+ },
+ {
+  "id": "breitwieser2026",
+  "type": "paper",
+  "authors": "Breitwieser J, Reinelt T",
+  "year": 2026,
+  "title": "The effectiveness of implementation intentions in children: a systematic review and meta-analysis",
+  "venue": "Br J Psychol",
+  "doi": "10.1111/bjop.70065",
+  "url": "https://doi.org/10.1111/bjop.70065",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l4"
+  ]
+ },
+ {
+  "id": "liu2026walking",
+  "type": "paper",
+  "authors": "Liu Z, Zhang S",
+  "year": 2026,
+  "title": "Effects of community-based group walking on physical activity and depressive symptoms in adults: a systematic review and meta-analysis of RCTs",
+  "venue": "Front Public Health",
+  "doi": "10.3389/fpubh.2026.1958790",
+  "url": "https://doi.org/10.3389/fpubh.2026.1958790",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l4"
+  ]
+ },
+ {
+  "id": "meiring2026",
+  "type": "paper",
+  "authors": "Meiring RM et al.",
+  "year": 2026,
+  "title": "Effects of behaviour change interventions combined with exercise on device-measured physical activity in people with hip and knee osteoarthritis",
+  "venue": "J Aging Res",
+  "doi": "10.1155/jare/5852133",
+  "url": "https://doi.org/10.1155/jare/5852133",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l4"
+  ]
+ },
+ {
+  "id": "preuhs2026",
+  "type": "paper",
+  "authors": "Preuhs K et al.",
+  "year": 2026,
+  "title": "Effective behavior change techniques for successful weight loss and weight loss maintenance among adults with overweight and obesity",
+  "venue": "Obes Rev",
+  "doi": "10.1111/obr.70195",
+  "url": "https://doi.org/10.1111/obr.70195",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l4"
+  ]
+ },
+ {
+  "id": "samuelson2026",
+  "type": "paper",
+  "authors": "Samuelson M et al.",
+  "year": 2026,
+  "title": "Self-regulatory moderators of the intention-behavior gap in physical activity: an ecological momentary assessment study among young adults",
+  "venue": "Front Digit Health",
+  "doi": "10.3389/fdgth.2026.1924099",
+  "url": "https://doi.org/10.3389/fdgth.2026.1924099",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l4"
+  ]
+ },
+ {
+  "id": "moussaoui2021",
+  "type": "paper",
+  "authors": "Moussaoui LS, Claxton N, Desrichard O",
+  "year": 2021,
+  "title": "Fear appeals to promote better health behaviors: an investigation of potential mediators",
+  "venue": "Health Psychol Behav Med",
+  "doi": "10.1080/21642850.2021.1947290",
+  "url": "https://doi.org/10.1080/21642850.2021.1947290",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l4"
+  ]
+ },
+ {
+  "id": "ogden2015-unread",
+  "type": "paper",
+  "authors": "Ogden J",
+  "year": 2015,
+  "title": "Time to retire the theory of planned behaviour?: one of us will have to go! A commentary on Sniehotta, Presseau and Araujo-Soares",
+  "venue": "Health Psychol Rev",
+  "doi": "10.1080/17437199.2014.898679",
+  "url": "https://doi.org/10.1080/17437199.2014.898679",
+  "open_access": null,
+  "verified": false,
+  "lessons": [
+   "w2-l4"
+  ]
+ }
+]

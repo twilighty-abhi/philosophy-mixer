@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What are the two domains on which autism spectrum disorder is diagnosed in DSM-5?",
+      "options": [
+        "Attention, and hyperactivity-impulsivity",
+        "Social communication and interaction, and restricted, repetitive patterns of behaviour, interests or activities",
+        "Intelligence, and language ability",
+        "Anxiety, and low mood"
+      ],
+      "answer": 1,
+      "explain": "The two domains are social communication and interaction, and restricted, repetitive patterns. Attention and hyperactivity describe ADHD; intelligence, language, anxiety and mood are separate constructs."
+    },
+    {
+      "id": "q2",
+      "q": "Taylor and colleagues (2014) found an odds ratio of 0.99 (95% CI 0.92 to 1.06) for vaccination and autism. What does that mean?",
+      "options": [
+        "Vaccination raises the risk of autism by 99%",
+        "Vaccination fully protects against autism",
+        "The result is inconclusive because it is below 1",
+        "There is no detectable association, because the interval comfortably includes 1"
+      ],
+      "answer": 3,
+      "explain": "An odds ratio of 1 means no difference. 0.99 with an interval running from below to above 1 is a clear finding of no detectable association, not a hint of protection or harm."
+    },
+    {
+      "id": "q3",
+      "q": "The UK study found a 787% rise in recorded autism diagnoses from 1998 to 2018. How did its authors interpret it?",
+      "options": [
+        "As most likely due to increased reporting and diagnosis, not a true rise",
+        "As caused by an environmental toxin",
+        "As a pure recording error",
+        "As caused by vaccination"
+      ],
+      "answer": 0,
+      "explain": "The authors favoured better recognition, partly because so much growth came among adults, females and people with fewer support needs. They did not claim to have proved that true incidence was flat."
+    },
+    {
+      "id": "q4",
+      "q": "The five-country study estimated autism heritability at about 80%. Which reading is correct?",
+      "options": [
+        "Genes determine each autistic person's traits",
+        "Maternal effects explain most of the rest",
+        "Most of the variation in autism risk across these populations was associated with genetic differences",
+        "Autism is caused by a single gene in 80% of cases"
+      ],
+      "answer": 2,
+      "explain": "Heritability is a population statistic about variation. Maternal effects were small (0.4-1.6%), and high heritability does not imply one gene."
+    },
+    {
+      "id": "q5",
+      "q": "What is a 'looping effect', as used in the 2026 philosophical paper on autism?",
+      "options": [
+        "A repetitive behaviour that is one of the diagnostic features",
+        "When a category for people changes how those people see themselves and are treated, which in turn changes the category",
+        "When a study's results are copied into later studies without checking",
+        "When diagnosis rates rise and fall in cycles"
+      ],
+      "answer": 1,
+      "explain": "Ian Hacking's idea is that classifying people affects the people classified, and their changed behaviour and self-understanding feed back into the category. The paper uses this to argue for possible over-diagnosis at the mild end."
+    }
+  ],
+  "written": {
+    "prompt": "Give one argument for and one argument against treating autism mainly as a natural variation in minds rather than as a disorder. Then say what kind of evidence, if any, could help settle the question.",
+    "guidance": "A good answer gives the neurodiversity argument (much disability comes from environments that do not fit, and changing the setting is an option) and the medical-model argument (some autistic people have high support needs and real impairment that may call for support or treatment). It notes that terminology preferences vary, including among autistic people. A strong answer recognises that the question is partly about values, not only data, so evidence can inform it (for example, on what helps people live well) but cannot settle it alone."
+  },
+  "cards": [
+    { "id": "c1", "front": "What are the two DSM-5 domains for autism spectrum disorder?", "back": "Social communication and interaction; restricted, repetitive patterns of behaviour, interests or activities." },
+    { "id": "c2", "front": "What does 'spectrum' mean in autism spectrum disorder?", "back": "One diagnosis covering very different profiles and support needs, replacing several earlier separate labels." },
+    { "id": "c3", "front": "What global prevalence did the 2022 meta-analysis (Salari and colleagues) estimate?", "back": "0.6% (95% CI 0.4% to 1%), from 74 studies." },
+    { "id": "c4", "front": "How much did recorded autism diagnoses rise in UK primary care from 1998 to 2018?", "back": "787%. The authors judged better recognition and reporting the likelier driver." },
+    { "id": "c5", "front": "What is the difference between incidence and recorded incidence?", "back": "Incidence is how many new cases arise; recorded incidence is how many new diagnoses get written down." },
+    { "id": "c6", "front": "What median heritability did the five-country study find?", "back": "About 80.8% (2,001,631 people, five countries)." },
+    { "id": "c7", "front": "What odds ratio did Taylor and colleagues (2014) find for MMR and autism?", "back": "0.84 (95% CI 0.70 to 1.01): no detectable association." },
+    { "id": "c8", "front": "When was the 1998 Lancet vaccine paper retracted, and who investigated it in the BMJ?", "back": "Retracted in 2010. Investigated by Godlee, Smith and Marcovitch, BMJ 2011." },
+    { "id": "c9", "front": "What does the neurodiversity view claim about autism?", "back": "It is a natural variation in minds; much of the disability comes from environments that do not fit." }
+  ],
+  "reflection": "Think of a time you used or heard a label for a group of people, medical or not. Did the label change how those people were treated, or how they saw themselves? What does that suggest about the looping effects Ian Hacking described?",
+  "deeper": [
+    { "kind": "Paper", "title": "Bai and colleagues (2019), Association of genetic and environmental factors with autism in a 5-country cohort", "url": "https://doi.org/10.1001/jamapsychiatry.2019.1411", "why": "The very large registry study behind the heritability estimates in this lesson." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.85 Infant and Early Childhood Cognition, lecture 13: Continued theory of mind, and autism", "url": "https://ocw.mit.edu/courses/9-85-infant-and-early-childhood-cognition-fall-2012/pages/lecture-notes/", "why": "Lecture notes from a university course. A video was not confirmed, and no dedicated free autism lecture series was found." }
+  ]
+}

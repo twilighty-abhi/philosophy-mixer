@@ -19,7 +19,7 @@
   "type": "paper",
   "authors": "Moon, C., Lagercrantz, H. & Kuhl, P. K.",
   "year": 2013,
-  "title": "Language experienced in utero affects vocal perception after birth: a two-country study",
+  "title": "Language experienced in utero affects vowel perception after birth: a two-country study",
   "venue": "Acta Paediatrica",
   "doi": "10.1111/apa.12098",
   "url": "https://doi.org/10.1111/apa.12098",
@@ -114,11 +114,12 @@
   "doi": null,
   "url": "https://openstax.org/details/books/psychology-2e",
   "open_access": true,
-  "verified": false,
+  "verified": true,
   "lessons": [
    "w1-l1",
    "w1-l2"
-  ]
+  ],
+  "verification_note": "Checked 2026 fact-check pass: Open Library or Crossref (book/paper exists); contents not re-read"
  },
  {
   "id": "baillargeon1985",
@@ -175,10 +176,11 @@
   "doi": null,
   "url": null,
   "open_access": false,
-  "verified": false,
+  "verified": true,
   "lessons": [
    "w1-l2"
-  ]
+  ],
+  "verification_note": "Checked 2026 fact-check pass: Open Library or Crossref (book/paper exists); contents not re-read"
  },
  {
   "id": "piaget1954",
@@ -190,10 +192,11 @@
   "doi": null,
   "url": null,
   "open_access": false,
-  "verified": false,
+  "verified": true,
   "lessons": [
    "w1-l2"
-  ]
+  ],
+  "verification_note": "Checked 2026 fact-check pass: Open Library or Crossref (book/paper exists); contents not re-read"
  },
  {
   "id": "piaget1932",
@@ -205,10 +208,11 @@
   "doi": null,
   "url": null,
   "open_access": false,
-  "verified": false,
+  "verified": true,
   "lessons": [
    "w3-l1"
-  ]
+  ],
+  "verification_note": "Checked 2026 fact-check pass: Open Library or Crossref (book/paper exists); contents not re-read"
  },
  {
   "id": "vygotsky1978",
@@ -220,10 +224,11 @@
   "doi": null,
   "url": null,
   "open_access": false,
-  "verified": false,
+  "verified": true,
   "lessons": [
    "w1-l3"
-  ]
+  ],
+  "verification_note": "Checked 2026 fact-check pass: Open Library or Crossref (book/paper exists); contents not re-read"
  },
  {
   "id": "wood1976",
@@ -370,10 +375,11 @@
   "doi": null,
   "url": null,
   "open_access": false,
-  "verified": false,
+  "verified": true,
   "lessons": [
    "w2-l1"
-  ]
+  ],
+  "verification_note": "Checked 2026 fact-check pass: Open Library or Crossref (book/paper exists); contents not re-read"
  },
  {
   "id": "bowlby1969",
@@ -385,10 +391,11 @@
   "doi": null,
   "url": null,
   "open_access": false,
-  "verified": false,
+  "verified": true,
   "lessons": [
    "w2-l1"
-  ]
+  ],
+  "verification_note": "Checked 2026 fact-check pass: Open Library or Crossref (book/paper exists); contents not re-read"
  },
  {
   "id": "mainsolomon1990",
@@ -403,7 +410,8 @@
   "verified": false,
   "lessons": [
    "w2-l1"
-  ]
+  ],
+  "verification_note": "Containing book confirmed in Open Library; the chapter itself not individually confirmed"
  },
  {
   "id": "vanijzendoorn1988",
@@ -539,7 +547,8 @@
   "verified": false,
   "lessons": [
    "w2-l2"
-  ]
+  ],
+  "verification_note": "Containing book confirmed in Open Library; the chapter itself not individually confirmed"
  },
  {
   "id": "kagan1984",
@@ -551,10 +560,11 @@
   "doi": null,
   "url": null,
   "open_access": false,
-  "verified": false,
+  "verified": true,
   "lessons": [
    "w2-l2"
-  ]
+  ],
+  "verification_note": "Checked 2026 fact-check pass: Open Library or Crossref (book/paper exists); contents not re-read"
  },
  {
   "id": "sonugabarke2017",
@@ -609,13 +619,14 @@
   "year": 1983,
   "title": "A longitudinal study of moral judgment",
   "venue": "Monographs of the Society for Research in Child Development, 48(1-2)",
-  "doi": null,
-  "url": null,
+  "doi": "10.2307/1165935",
+  "url": "https://doi.org/10.2307/1165935",
   "open_access": false,
-  "verified": false,
+  "verified": true,
   "lessons": [
    "w3-l1"
-  ]
+  ],
+  "verification_note": "Checked 2026 fact-check pass: Open Library or Crossref (book/paper exists); contents not re-read"
  },
  {
   "id": "blasi1980",
@@ -624,13 +635,14 @@
   "year": 1980,
   "title": "Bridging moral cognition and moral action: a critical review of the literature",
   "venue": "Psychological Bulletin",
-  "doi": null,
-  "url": null,
+  "doi": "10.1037/0033-2909.88.1.1",
+  "url": "https://doi.org/10.1037/0033-2909.88.1.1",
   "open_access": false,
-  "verified": false,
+  "verified": true,
   "lessons": [
    "w3-l1"
-  ]
+  ],
+  "verification_note": "Checked 2026 fact-check pass: Open Library or Crossref (book/paper exists); contents not re-read"
  },
  {
   "id": "kohlberg1969",
@@ -645,7 +657,8 @@
   "verified": false,
   "lessons": [
    "w3-l1"
-  ]
+  ],
+  "verification_note": "Containing book confirmed in Open Library; the chapter itself not individually confirmed"
  },
  {
   "id": "haidt2001",
@@ -718,10 +731,11 @@
   "doi": null,
   "url": null,
   "open_access": false,
-  "verified": false,
+  "verified": true,
   "lessons": [
    "w3-l2"
-  ]
+  ],
+  "verification_note": "Checked 2026 fact-check pass: Open Library or Crossref (book/paper exists); contents not re-read"
  },
  {
   "id": "hamlin2007",
@@ -808,10 +822,11 @@
   "doi": null,
   "url": null,
   "open_access": false,
-  "verified": false,
+  "verified": true,
   "lessons": [
    "w3-l3"
-  ]
+  ],
+  "verification_note": "Checked 2026 fact-check pass: Open Library or Crossref (book/paper exists); contents not re-read"
  },
  {
   "id": "steinberg2008",
@@ -1003,10 +1018,11 @@
   "doi": null,
   "url": null,
   "open_access": false,
-  "verified": false,
+  "verified": true,
   "lessons": [
    "w4-l2"
-  ]
+  ],
+  "verification_note": "Checked 2026 fact-check pass: Open Library or Crossref (book/paper exists); contents not re-read"
  },
  {
   "id": "hartshorne2015",
@@ -1138,10 +1154,11 @@
   "doi": null,
   "url": null,
   "open_access": false,
-  "verified": false,
+  "verified": true,
   "lessons": [
    "w4-l3"
-  ]
+  ],
+  "verification_note": "Checked 2026 fact-check pass: Open Library or Crossref (book/paper exists); contents not re-read"
  },
  {
   "id": "goldberg1990",
@@ -1276,10 +1293,11 @@
   "doi": null,
   "url": null,
   "open_access": false,
-  "verified": false,
+  "verified": true,
   "lessons": [
    "w5-l2"
-  ]
+  ],
+  "verification_note": "Checked 2026 fact-check pass: Open Library or Crossref (book/paper exists); contents not re-read"
  },
  {
   "id": "funder1983",
@@ -1438,13 +1456,14 @@
   "year": 1987,
   "title": "Why are children in the same family so different from one another?",
   "venue": "Behavioral and Brain Sciences",
-  "doi": null,
-  "url": null,
+  "doi": "10.1017/S0140525X00055941",
+  "url": "https://doi.org/10.1017/S0140525X00055941",
   "open_access": false,
-  "verified": false,
+  "verified": true,
   "lessons": [
    "w5-l3"
-  ]
+  ],
+  "verification_note": "Checked 2026 fact-check pass: Open Library or Crossref (book/paper exists); contents not re-read"
  },
  {
   "id": "roberts2000",
@@ -1596,7 +1615,8 @@
   "verified": true,
   "lessons": [
    "w6-l3"
-  ]
+  ],
+  "verification_note": "Abstract seen via library catalogue record only"
  },
  {
   "id": "fraley2019",
@@ -1635,12 +1655,398 @@
   "year": 1949,
   "title": "The fallacy of personal validation: a classroom demonstration of gullibility",
   "venue": "Journal of Abnormal and Social Psychology",
-  "doi": null,
-  "url": null,
+  "doi": "10.1037/h0059240",
+  "url": "https://doi.org/10.1037/h0059240",
   "open_access": false,
-  "verified": false,
+  "verified": true,
+  "lessons": [
+   "w6-l3"
+  ],
+  "verification_note": "Checked 2026 fact-check pass: Open Library or Crossref (book/paper exists); contents not re-read"
+ },
+ {
+  "id": "manybabies2020",
+  "type": "paper",
+  "authors": "ManyBabies Consortium",
+  "year": 2020,
+  "title": "Quantifying sources of variability in infancy research using the infant-directed-speech preference",
+  "venue": "Advances in Methods and Practices in Psychological Science",
+  "doi": "10.1177/2515245919900809",
+  "url": "https://doi.org/10.1177/2515245919900809",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "rauscher1993",
+  "type": "paper",
+  "authors": "Rauscher, F. H., Shaw, G. L. & Ky, K. N.",
+  "year": 1993,
+  "title": "Music and spatial task performance",
+  "venue": "Nature 365, 611",
+  "doi": "10.1038/365611a0",
+  "url": "https://doi.org/10.1038/365611a0",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ],
+  "verification_note": "Letter; no abstract indexed"
+ },
+ {
+  "id": "pietschnig2010",
+  "type": "paper",
+  "authors": "Pietschnig, J., Voracek, M. & Formann, A. K.",
+  "year": 2010,
+  "title": "Mozart effect-Shmozart effect: a meta-analysis",
+  "venue": "Intelligence 38(3)",
+  "doi": "10.1016/j.intell.2010.03.001",
+  "url": "https://doi.org/10.1016/j.intell.2010.03.001",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ],
+  "verification_note": "Abstract not read; details from secondary summaries"
+ },
+ {
+  "id": "bogartz2000",
+  "type": "paper",
+  "authors": "Bogartz, R. S., Shinskey, J. L. & Schilling, T. H.",
+  "year": 2000,
+  "title": "Object permanence in five-and-a-half-month-old infants?",
+  "venue": "Infancy 1(4), 403-428",
+  "doi": null,
+  "url": "https://repository.royalholloway.ac.uk/items/2311a455-f0fe-6428-1aa0-34d93e2a33eb/1/2000_Bogartz_Shinskey_&_Schilling.pdf",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ],
+  "verification_note": "Full text read; DOI not confirmed"
+ },
+ {
+  "id": "dorrenberg2018",
+  "type": "paper",
+  "authors": "Dörrenberg, S., Rakoczy, H. & Liszkowski, U.",
+  "year": 2018,
+  "title": "How (not) to measure infant theory of mind: testing the replicability and validity of four non-verbal measures",
+  "venue": "Cognitive Development",
+  "doi": "10.1016/j.cogdev.2018.01.001",
+  "url": "https://doi.org/10.1016/j.cogdev.2018.01.001",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "schuwerk2018",
+  "type": "paper",
+  "authors": "Schuwerk, T., Priewasser, B., Sodian, B. & Perner, J.",
+  "year": 2018,
+  "title": "The robustness and generalizability of findings on spontaneous false belief sensitivity: a replication attempt",
+  "venue": "Royal Society Open Science 5",
+  "doi": "10.1098/rsos.172273",
+  "url": "https://doi.org/10.1098/rsos.172273",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "kampis2021",
+  "type": "paper",
+  "authors": "Kampis, D., Kármán, P., Csibra, G., Southgate, V. & Hernik, M.",
+  "year": 2021,
+  "title": "A two-lab direct replication attempt of Southgate, Senju and Csibra (2007)",
+  "venue": "Royal Society Open Science 8",
+  "doi": "10.1098/rsos.210190",
+  "url": "https://doi.org/10.1098/rsos.210190",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "barone2019",
+  "type": "paper",
+  "authors": "Barone, P., Corradi, G. & Gomila, A.",
+  "year": 2019,
+  "title": "Infants' performance in spontaneous-response false belief tasks: a review and meta-analysis",
+  "venue": "Infant Behavior and Development 57",
+  "doi": "10.1016/j.infbeh.2019.101350",
+  "url": "https://doi.org/10.1016/j.infbeh.2019.101350",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "manybabies2project",
+  "type": "web",
+  "authors": "ManyBabies Consortium",
+  "year": 2024,
+  "title": "ManyBabies 2: Theory of Mind in infancy (project page)",
+  "venue": "LMU Munich",
+  "doi": "",
+  "url": "https://www.lmu.de/psy/en/chairs/clinical-psychology-of-childhood-and-adolescence/research/manybabies2/",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ],
+  "verification_note": "Project page only; no results found"
+ },
+ {
+  "id": "werker2002",
+  "type": "paper",
+  "authors": "Werker, J. F. & Tees, R. C.",
+  "year": 2002,
+  "title": "Cross-language speech perception: evidence for perceptual reorganization during the first year of life (reprint of the 1984 paper)",
+  "venue": "Infant Behavior and Development 25",
+  "doi": "10.1016/S0163-6383(02)00093-0",
+  "url": "https://doi.org/10.1016/S0163-6383(02)00093-0",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ],
+  "verification_note": "Full text read"
+ },
+ {
+  "id": "groh2017",
+  "type": "paper",
+  "authors": "Groh, A. M., Narayan, A. J., Bakermans-Kranenburg, M. J., Roisman, G. I., Vaughn, B. E., Fearon, R. M. P. & van IJzendoorn, M. H.",
+  "year": 2017,
+  "title": "Attachment and temperament in the early life course: a meta-analytic review",
+  "venue": "Child Development",
+  "doi": "10.1111/cdev.12677",
+  "url": "https://doi.org/10.1111/cdev.12677",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "fearon2006",
+  "type": "paper",
+  "authors": "Fearon, R. M. P., van IJzendoorn, M. H., Fonagy, P., Bakermans-Kranenburg, M. J., Schuengel, C. & Bokhorst, C. L.",
+  "year": 2006,
+  "title": "In search of shared and nonshared environmental factors in security of attachment: a behavior-genetic study of the association between sensitivity and attachment security",
+  "venue": "Developmental Psychology 42(6)",
+  "doi": "10.1037/0012-1649.42.6.1026",
+  "url": "https://doi.org/10.1037/0012-1649.42.6.1026",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "snarey1985",
+  "type": "paper",
+  "authors": "Snarey, J. R.",
+  "year": 1985,
+  "title": "Cross-cultural universality of social-moral development: a critical review of Kohlbergian research",
+  "venue": "Psychological Bulletin 97(2), 202-232",
+  "doi": "10.1037/0033-2909.97.2.202",
+  "url": "https://doi.org/10.1037/0033-2909.97.2.202",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l1"
+  ],
+  "verification_note": "Metadata via Crossref; findings secondary"
+ },
+ {
+  "id": "walker1984",
+  "type": "paper",
+  "authors": "Walker, L. J.",
+  "year": 1984,
+  "title": "Sex differences in the development of moral reasoning: a critical review",
+  "venue": "Child Development 55(3), 677-691",
+  "doi": "10.2307/1130121",
+  "url": "https://doi.org/10.2307/1130121",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l1"
+  ],
+  "verification_note": "Metadata via Crossref; findings secondary"
+ },
+ {
+  "id": "schlingloff2020",
+  "type": "paper",
+  "authors": "Schlingloff, L., Csibra, G. & Tatone, D.",
+  "year": 2020,
+  "title": "Do 15-month-old infants prefer helpers? A replication of Hamlin et al. (2007)",
+  "venue": "Royal Society Open Science 7",
+  "doi": "10.1098/rsos.191795",
+  "url": "https://doi.org/10.1098/rsos.191795",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "lucca2025",
+  "type": "paper",
+  "authors": "Lucca, K. et al. (ManyBabies 4)",
+  "year": 2025,
+  "title": "Infants' social evaluation of helpers and hinderers: a large-scale, multi-lab, coordinated replication study",
+  "venue": "Developmental Science 28(1)",
+  "doi": "10.1111/desc.13581",
+  "url": "https://doi.org/10.1111/desc.13581",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ],
+  "verification_note": "Correction notice 10.1111/desc.70029 not read"
+ },
+ {
+  "id": "scarf2012",
+  "type": "paper",
+  "authors": "Scarf, D., Imuta, K., Colombo, M. & Hayne, H.",
+  "year": 2012,
+  "title": "Social evaluation or simple association? Simple associations may explain moral reasoning in infants",
+  "venue": "PLoS ONE",
+  "doi": "10.1371/journal.pone.0042698",
+  "url": "https://doi.org/10.1371/journal.pone.0042698",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "pfeifer2012",
+  "type": "paper",
+  "authors": "Pfeifer, J. H. & Allen, N. B.",
+  "year": 2012,
+  "title": "Arrested development? Reconsidering dual-systems models of brain function in adolescence and disorders",
+  "venue": "Trends in Cognitive Sciences",
+  "doi": "10.1016/j.tics.2012.04.011",
+  "url": "https://doi.org/10.1016/j.tics.2012.04.011",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "watts2018",
+  "type": "paper",
+  "authors": "Watts, T. W., Duncan, G. J. & Quan, H.",
+  "year": 2018,
+  "title": "Revisiting the marshmallow test: a conceptual replication investigating links between early gratification delay and later outcomes",
+  "venue": "Psychological Science",
+  "doi": "10.1177/0956797618761661",
+  "url": "https://doi.org/10.1177/0956797618761661",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "rohrer2015",
+  "type": "paper",
+  "authors": "Rohrer, J. M., Egloff, B. & Schmukle, S. C.",
+  "year": 2015,
+  "title": "Examining the effects of birth order on personality",
+  "venue": "PNAS",
+  "doi": "10.1073/pnas.1506451112",
+  "url": "https://doi.org/10.1073/pnas.1506451112",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "briley2014",
+  "type": "paper",
+  "authors": "Briley, D. A. & Tucker-Drob, E. M.",
+  "year": 2014,
+  "title": "Genetic and environmental continuity in personality development: a meta-analysis",
+  "venue": "Psychological Bulletin",
+  "doi": "10.1037/a0037091",
+  "url": "https://doi.org/10.1037/a0037091",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l1"
+  ]
+ },
+ {
+  "id": "shoda1994",
+  "type": "paper",
+  "authors": "Shoda, Y., Mischel, W. & Wright, J. C.",
+  "year": 1994,
+  "title": "Intraindividual stability in the organization and patterning of behavior: incorporating psychological situations into the idiographic analysis of personality",
+  "venue": "Journal of Personality and Social Psychology 67(4), 674-687",
+  "doi": "10.1037/0022-3514.67.4.674",
+  "url": "https://doi.org/10.1037/0022-3514.67.4.674",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ],
+  "verification_note": "Metadata via Crossref; findings via Mischel & Shoda 1995"
+ },
+ {
+  "id": "mccrae1989",
+  "type": "paper",
+  "authors": "McCrae, R. R. & Costa, P. T.",
+  "year": 1989,
+  "title": "Reinterpreting the Myers-Briggs Type Indicator from the perspective of the five-factor model of personality",
+  "venue": "Journal of Personality",
+  "doi": "10.1111/j.1467-6494.1989.tb00759.x",
+  "url": "https://doi.org/10.1111/j.1467-6494.1989.tb00759.x",
+  "open_access": false,
+  "verified": true,
   "lessons": [
    "w6-l3"
   ]
+ },
+ {
+  "id": "bess2002",
+  "type": "paper",
+  "authors": "Bess, T. L. & Harvey, R. J.",
+  "year": 2002,
+  "title": "Bimodal score distributions and the Myers-Briggs Type Indicator: fact or artifact?",
+  "venue": "Journal of Personality Assessment",
+  "doi": "10.1207/s15327752jpa7801_11",
+  "url": "https://doi.org/10.1207/s15327752jpa7801_11",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l3"
+  ]
+ },
+ {
+  "id": "randall2017",
+  "type": "paper",
+  "authors": "Randall, K., Isaacson, M. & Ciro, C.",
+  "year": 2017,
+  "title": "Validity and reliability of the Myers-Briggs Personality Type Indicator: a systematic review and meta-analysis",
+  "venue": "Journal of Best Practices in Health Professions Diversity 10(1)",
+  "doi": null,
+  "url": "https://www.Gwern.net/doc/psychology/personality/2017-randall.pdf",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l3"
+  ],
+  "verification_note": "Full text read; DOI not confirmed"
  }
 ]

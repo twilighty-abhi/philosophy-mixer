@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which feature separates bulimia nervosa from binge-eating disorder?",
+      "options": [
+        "Repeated binge eating",
+        "A body weight below the normal range",
+        "Regular compensating behaviours after binges",
+        "The age at which it begins"
+      ],
+      "answer": 2,
+      "explain": "Both involve repeated binges. Bulimia adds regular compensating behaviours; binge-eating disorder does not. Low body weight is part of the description of anorexia, and age of onset is not a defining feature."
+    },
+    {
+      "id": "q2",
+      "q": "A review reports that the point prevalence of eating disorders rose from 3.5% in 2000-2006 to 7.8% in 2013-2018. What is the most careful conclusion?",
+      "options": [
+        "The true number of people with eating disorders more than doubled",
+        "The rise may partly reflect changing methods and awareness, so it is not clean proof of a real increase",
+        "The earlier studies must have been wrong",
+        "Eating disorders are now more common in men than in women"
+      ],
+      "answer": 1,
+      "explain": "Reviews pool studies that used different methods at different times, while awareness and detection were also changing. A rise in the numbers is compatible with a real rise, but it does not prove one."
+    },
+    {
+      "id": "q3",
+      "q": "Anorexia is described as about 50-60% heritable in twin studies. What does that mean?",
+      "options": [
+        "About 50-60% of the variation in risk between people in a population is associated with genetic differences",
+        "About 50-60% of any one person's illness is caused by genes",
+        "The illness cannot be treated",
+        "A single gene causes about half of cases"
+      ],
+      "answer": 0,
+      "explain": "Heritability is a population statistic about variation between people. It cannot be divided up inside one person, says nothing about treatability, and the genetics study found many genetic regions, not one gene."
+    },
+    {
+      "id": "q4",
+      "q": "In the 2024 family-based treatment trial, what happened when intensive parental coaching was added for families whose child had not responded early?",
+      "options": [
+        "Outcomes improved for every family",
+        "Outcomes got worse",
+        "It was never tested against usual treatment",
+        "It did not improve outcomes overall"
+      ],
+      "answer": 3,
+      "explain": "The add-on did not improve outcomes overall, except where parents' confidence in their ability to help was low. It is a single trial, so this is not the final word."
+    },
+    {
+      "id": "q5",
+      "q": "Why did the same kind of population, athletes, show 11.9% screening positive on one measure and 28.3% on another?",
+      "options": [
+        "Athletes in one group were much more ill",
+        "Different instruments ask different questions and set different thresholds, so they count different people",
+        "One of the numbers must be a typing error",
+        "Interview measures always find more cases"
+      ],
+      "answer": 1,
+      "explain": "Prevalence depends on how you measure. An interview-based measure and a broader questionnaire draw the line in different places, so they produce very different counts from similar groups."
+    }
+  ],
+  "written": {
+    "prompt": "Someone says: \"Eating disorders are basically about wanting to look thin, so they're a choice.\" In four or five sentences, explain what the research in this lesson says against that view, and where the evidence is still uncertain.",
+    "guidance": "A good answer mentions the substantial heritability from twin studies (and that heritability describes population variation, not destiny); the 2019 genetics study linking anorexia to both psychiatric and metabolic traits; the high mortality (about five times expected, with suicide and heart-related causes prominent); and that culture and pressure are part of the picture but not the whole of it. It should also note uncertainties: the metabolic view is a proposal, and treatment success rates are modest."
+  },
+  "cards": [
+    { "id": "c1", "front": "What are the core features of anorexia nervosa?", "back": "Restricting food and an intense fear of gaining weight, leading to low body weight." },
+    { "id": "c2", "front": "What are the core features of bulimia nervosa?", "back": "Repeated binge eating followed by regular compensating behaviours." },
+    { "id": "c3", "front": "How does binge-eating disorder differ from bulimia?", "back": "Repeated, distressing binges without regular compensating behaviours." },
+    { "id": "c4", "front": "What is OSFED?", "back": "Other specified feeding or eating disorder: a large group whose symptoms do not fit the three main diagnoses neatly." },
+    { "id": "c5", "front": "What is a standardised mortality ratio (SMR)?", "back": "Observed deaths in a group divided by the deaths expected for people of the same age and sex. 1 means no extra risk." },
+    { "id": "c6", "front": "What pooled all-cause SMR for anorexia did the 2026 meta-analysis find?", "back": "5.06 (30 studies, 33,176 patients), close to the 5.2 found in 2014." },
+    { "id": "c7", "front": "What does 'metabo-psychiatric' mean in anorexia research?", "back": "Its genetic risk overlaps with both psychiatric traits and metabolic, lipid and physical-activity traits (Watson and colleagues 2019)." },
+    { "id": "c8", "front": "About what recovery rate do the authors of the 2024 FBT trial give for adolescent anorexia?", "back": "About 40%." },
+    { "id": "c9", "front": "What did Spielmans and colleagues (2013) conclude about CBT for bulimia and binge eating?", "back": "Little support that CBT's specific techniques beat other genuine, structured therapies. CBT researchers dispute this." }
+  ],
+  "reflection": "Think about the messages about food, bodies and weight that you grew up with or see now. Which of them would you now read differently, knowing that eating disorders are partly heritable and genetically linked to metabolism, not simply a matter of choice?",
+  "deeper": [
+    { "kind": "Paper", "title": "Watson and colleagues (2019), Genome-wide association study identifies eight risk loci and implicates metabo-psychiatric origins for anorexia nervosa", "url": "https://doi.org/10.1038/s41588-019-0439-2", "why": "The genetics study behind the idea that anorexia has metabolic as well as psychiatric roots." },
+    { "kind": "Lecture", "title": "Open Yale Courses, PSYC 123 The Science of Eating (Kelly Brownell), lecture 13: Eating Disorders and Obesity", "url": "https://oyc.yale.edu/psychology/psyc-123", "why": "A free university lecture with guest B. Timothy Walsh. The link goes to the course page; find lecture 13 in the list." },
+    { "kind": "Video", "title": "Crash Course Psychology 33: Eating and Body Dysmorphic Disorders", "url": "https://thecrashcourse.com/courses/eating-and-body-dysmorphic-disorders-crash-course-psychology-33/", "why": "A short, accessible overview to watch after the lesson." }
+  ]
+}

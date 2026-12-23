@@ -1,0 +1,80 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Zell, Krizan and Teeter (2015) pooled 386 effects from 106 meta-analyses. What was the average absolute difference between males and females?",
+      "options": ["d = 1.5", "d = 0.90", "d = 0.21", "Exactly zero"],
+      "answer": 2,
+      "explain": "The average was d = 0.21 (SD 0.14), with 46% of effects small and 39% very small. Small, but not zero, and it varied by domain."
+    },
+    {
+      "id": "q2",
+      "q": "What is the main criticism of using an average like d = 0.21 to argue that the sexes are psychologically similar?",
+      "options": [
+        "Averaging across many traits can hide a few large and important differences",
+        "The studies pooled were all very small",
+        "Effect sizes cannot be compared across different tests",
+        "The average was calculated only for children"
+      ],
+      "answer": 0,
+      "explain": "An average over hundreds of variables can be small even if a handful of differences, such as in interests or mental rotation, are sizeable."
+    },
+    {
+      "id": "q3",
+      "q": "Two groups have identical average scores, but one is more spread out. What do you expect at the extremes?",
+      "options": [
+        "No difference, because the averages are equal",
+        "More of the more variable group at the high end only",
+        "More of the more variable group at both the high and the low end",
+        "The two distributions no longer overlap"
+      ],
+      "answer": 2,
+      "explain": "Greater spread puts more people in both tails. Equal averages do not guarantee equal numbers at the extremes."
+    },
+    {
+      "id": "q4",
+      "q": "What does the meta-analysis of children with congenital adrenal hyperplasia (CAH) suggest?",
+      "options": [
+        "Social pressure alone explains sex-typed play",
+        "Prenatal androgens affect play behaviour, alongside other influences",
+        "Prenatal hormones have no effect on play",
+        "Boys with CAH differ greatly from other boys"
+      ],
+      "answer": 1,
+      "explain": "Girls with CAH differed from control girls on sex-typed play (g 0.95 to 1.08), while boys with CAH differed little. The authors also discussed social and cognitive influences, and the causal reading is debated."
+    },
+    {
+      "id": "q5",
+      "q": "A 2022 meta-analysis of more than 2,100 effects from 220 animal species looked at variability in personality. What did it find?",
+      "options": [
+        "Males were clearly more variable",
+        "Females were clearly more variable",
+        "Variability depended on body size",
+        "No evidence that males were more variable"
+      ],
+      "answer": 3,
+      "explain": "It found no evidence for greater male variability in animal personality, which weakens the argument that evolution should make males more variable in general."
+    }
+  ],
+  "written": {
+    "prompt": "A headline says: \"Study proves men are better at mental rotation than women.\" Using what you learned about effect sizes and overlap, explain in four or five sentences what the finding does and does not mean.",
+    "guidance": "A good answer gives the size of the average difference (d = 0.60 in the 2026 meta-analysis) and says it is a group average; explains that the two distributions still overlap a great deal, so many women outscore many men; says the finding cannot tell you about any individual; notes that results varied a lot between studies and that how much of the gap reflects training and culture is still debated."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the gender similarities hypothesis?", "back": "Hyde's (2005) claim that males and females are similar on most, but not all, psychological variables, with differences that vary by age and context." },
+    { "id": "c2", "front": "What average absolute sex difference did Zell and colleagues (2015) find across 386 effects?", "back": "d = 0.21 (SD 0.14). 46% of effects were small and 39% very small." },
+    { "id": "c3", "front": "What is Cohen's d?", "back": "The gap between two group averages divided by the spread of scores within the groups. A small d means heavily overlapping distributions." },
+    { "id": "c4", "front": "How large is the mental rotation difference in the 2026 meta-analysis?", "back": "d = 0.60 favouring males (95% CI 0.54 to 0.67), from 41 studies, with high variation between studies." },
+    { "id": "c5", "front": "Which vocational interest showed the largest average sex difference in Su and Rounds (2015)?", "back": "Engineering, d = 0.83 to 1.21 favouring men. Social sciences and medical services favoured women (d = -0.33 and -0.40)." },
+    { "id": "c6", "front": "What happens to the sex difference in aggression when people are provoked (Bettencourt and Miller 1996)?", "back": "It shrinks markedly. Unprovoked, men were more aggressive on average." },
+    { "id": "c7", "front": "What is greater male variability?", "back": "The claim that males are more spread out than females on some traits, even when the averages match, giving more males at both extremes." },
+    { "id": "c8", "front": "Why is CAH used as a natural experiment?", "back": "Children with classic CAH are exposed to high androgen levels before birth, so comparing them with other children asks what prenatal androgens do." },
+    { "id": "c9", "front": "What overlap corresponds to d values of 0.31 to 0.45, according to one 2026 paper?", "back": "About 82 to 88% overlap between the two distributions." }
+  ],
+  "reflection": "Think of a belief you hold about how men and women differ. Is it about an average, about spread, or about individuals? How large would the effect size need to be before it told you anything useful about a particular person you know?",
+  "deeper": [
+    { "kind": "Paper", "title": "Zell, Krizan and Teeter (2015), Evaluating gender similarities and differences using metasynthesis", "url": "https://doi.org/10.1037/a0038208", "why": "The largest test of the gender similarities hypothesis: 106 meta-analyses and 386 effects in one place." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, sections on gender and sexuality", "why": "A free introductory textbook treatment. It is found in the lifespan and personality chapters; it was not checked against the studies in this lesson." },
+    { "kind": "Lecture", "title": "Sapolsky, Stanford Human Behavioral Biology, lectures 15 to 17 (Human Sexual Behavior)", "url": "https://www.youtube.com/playlist?list=PL848F2368C90DDC3D", "why": "Broad lectures on the biology of sexual behaviour. They predate many later findings, so check claims against newer work. No free lecture dedicated to the evidence on sex differences was found." }
+  ]
+}

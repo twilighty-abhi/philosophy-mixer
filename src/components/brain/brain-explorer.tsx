@@ -279,10 +279,10 @@ export function BrainExplorer({ highlight, view: viewProp }: { highlight?: strin
             <path d={CEREBRUM} fill="color-mix(in oklab, currentColor 6%, transparent)" stroke="none" pointerEvents="none" />
             {lobeOrArea.map(renderShape)}
             {def.core && <path d={def.core} fill="color-mix(in oklab, currentColor 9%, var(--card))" stroke={C.grid} />}
+            <path d={CEREBRUM} fill="none" stroke="color-mix(in oklab, currentColor 60%, transparent)" strokeWidth={2} pointerEvents="none" />
             {def.over.filter((s) => !s.deep).map(renderShape)}
             {decor}
             {def.over.filter((s) => s.deep).map(renderShape)}
-            <path d={CEREBRUM} fill="none" stroke="color-mix(in oklab, currentColor 60%, transparent)" strokeWidth={2} pointerEvents="none" />
 
             {showLabels && (
               <>

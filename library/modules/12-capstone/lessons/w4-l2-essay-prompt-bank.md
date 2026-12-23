@@ -76,7 +76,7 @@ Most prompts are open questions; do not expect an answer in the sources. Where e
 ## Go deeper
 - Primary paper: choose from the evidence list above.
 - Book chapter: SEP "Scientific Method", https://plato.stanford.edu/entries/scientific-method/.
-- Free lecture: Open Yale Courses PSYC 110 Introduction to Psychology, https://oyc.yale.edu/psychology/psyc-110 (URL not re-checked here; verified: false).
+- Free lecture: Open Yale PSYC 110 Lecture 1, "Introduction", https://oyc.yale.edu/psychology/psyc-110/lecture-1 (listed as confirmed in library/courses; the bare course URL https://oyc.yale.edu/psychology/psyc-110 returns a 404 and should not be used). It is a general survey, not a capstone.
 
 ## Sources
 hagger2016, bond2006, webb2006, maier2022, nisbett1977, sep-scientific-method

@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "A student has firmly committed to her parents' religion and political views without ever seriously considering any alternatives. Which of Marcia's statuses fits?",
+      "options": [
+        "Achievement",
+        "Moratorium",
+        "Foreclosure",
+        "Diffusion"
+      ],
+      "answer": 2,
+      "explain": "Foreclosure is commitment without exploration. Achievement would require her to have explored alternatives first, even if she ended up with the same views."
+    },
+    {
+      "id": "q2",
+      "q": "What does Thomas and Chess's idea of goodness of fit say?",
+      "options": [
+        "Children turn out well when their temperament matches the demands and style of their environment",
+        "Easy babies always have better outcomes than difficult ones",
+        "Parents should try to change a child's temperament to fit the family",
+        "Temperament only matters if it fits the child's intelligence"
+      ],
+      "answer": 0,
+      "explain": "Goodness of fit puts the outcome in the match between child and setting, not in the temperament alone."
+    },
+    {
+      "id": "q3",
+      "q": "Why is the sibling comparison in Moffitt and colleagues (2011) important?",
+      "options": [
+        "It doubled the sample size",
+        "It proved that self-control causes adult outcomes",
+        "It showed that siblings have identical self-control",
+        "Siblings share a family background, so it reduces the chance that background explains the link"
+      ],
+      "answer": 3,
+      "explain": "If the sibling with lower self-control still does worse, shared family background cannot be the whole explanation. It still does not prove cause."
+    },
+    {
+      "id": "q4",
+      "q": "In the 2018 marshmallow replication, what happened to the link between waiting at 4 and achievement at 15?",
+      "options": [
+        "It was twice as strong as in the original studies",
+        "It was half the original size, and fell by two thirds after controlling for background",
+        "It disappeared completely",
+        "It was the same size as in the original studies"
+      ],
+      "answer": 1,
+      "explain": "A link survived, but it was much smaller than first reported, and family background, early ability and the home environment explained most of it."
+    },
+    {
+      "id": "q5",
+      "q": "According to Arnett, where does emerging adulthood exist?",
+      "options": [
+        "In every human society",
+        "Only in societies that allow a long period of independent exploration before adult roles",
+        "Only among university students",
+        "Only in people born after 2000"
+      ],
+      "answer": 1,
+      "explain": "Arnett himself limited the stage to cultures that delay marriage, parenthood and settled work and allow prolonged exploration."
+    }
+  ],
+  "written": {
+    "prompt": "A parent reads that toddler temperament is linked to adult personality and worries that their very shy 2-year-old is set for life. In four or five sentences, explain what the evidence in this lesson does and does not show.",
+    "guidance": "A good answer says that inhibited toddlers are more likely than others to be quiet and avoidant later (Kagan), and that early style is linked to adult personality (Caspi); that these are tendencies, with only a majority, not all, continuing; that no effect sizes are given so the strength of the link is unclear; that goodness of fit means the environment shapes how temperament plays out; and that personality keeps changing across adulthood."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is temperament?", "back": "Early-appearing, biologically influenced differences in emotional reactivity and self-regulation." },
+    { "id": "c2", "front": "What two questions define Marcia's identity statuses?", "back": "Has the person explored alternatives? Have they committed?" },
+    { "id": "c3", "front": "Name Marcia's four identity statuses.", "back": "Achievement (explored, committed), moratorium (exploring, not committed), foreclosure (committed, not explored), diffusion (neither)." },
+    { "id": "c4", "front": "What is Erikson's central tension of adolescence?", "back": "Identity versus role confusion." },
+    { "id": "c5", "front": "What is emerging adulthood?", "back": "Arnett's proposed phase, about 18 to 25, of identity exploration and instability, existing only in cultures that allow a long transition." },
+    { "id": "c6", "front": "What three temperament patterns did Thomas and Chess describe?", "back": "Easy, difficult and slow-to-warm-up." },
+    { "id": "c7", "front": "What is behavioural inhibition?", "back": "Kagan's term for a toddler's restrained, cautious reaction to unfamiliar people and events." },
+    { "id": "c8", "front": "What did Caspi and colleagues (2003) find?", "back": "Behavioural style at age 3 was linked to adult personality at 26, in 1,000 children with 96% followed up." },
+    { "id": "c9", "front": "What did the 2018 marshmallow replication find?", "back": "The link with achievement was half the original size and fell by two thirds with background controls." }
+  ],
+  "reflection": "Think about your own temperament as a young child, from what you remember or have been told. Which parts can you still see in yourself, and which have changed? What in your surroundings helped or hindered the fit?",
+  "deeper": [
+    { "kind": "Paper", "title": "Caspi and colleagues (2003), Children's behavioral styles at age 3 are linked to their adult personality traits at age 26", "url": "https://doi.org/10.1111/1467-6494.7104001", "why": "The long-term continuity study at the centre of this lesson." },
+    { "kind": "Book", "title": "Kagan (1994), Galen's Prophecy", "why": "Kagan's book-length account of temperament and behavioural inhibition. Library access." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC, Child Development", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/child-development/", "why": "A general lecture on child development. No free lecture on temperament or this cohort study was found, and this one may not cover temperament." }
+  ]
+}

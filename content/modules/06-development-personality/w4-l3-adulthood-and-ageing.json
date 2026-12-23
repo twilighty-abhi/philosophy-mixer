@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "A cross-sectional study finds that 75-year-olds score far below 25-year-olds on a reasoning test. Which problem could make the gap look bigger than real ageing?",
+      "options": [
+        "Practice effects from repeated testing",
+        "Cohort differences between people born in different decades",
+        "Too many participants",
+        "Dropout of the least healthy people"
+      ],
+      "answer": 1,
+      "explain": "Cross-sectional designs mix age with generation. Practice effects and dropout are problems of longitudinal studies, and practice effects make decline look smaller, not bigger."
+    },
+    {
+      "id": "q2",
+      "q": "Why did Salthouse argue that longitudinal studies underestimate early cognitive decline?",
+      "options": [
+        "Because people improve with practice when they take the same tests again",
+        "Because longitudinal studies only include young people",
+        "Because older people refuse to take tests",
+        "Because cohort effects inflate later scores"
+      ],
+      "answer": 0,
+      "explain": "Retest gains mask real decline, so once they are allowed for, some decline appears to begin in the twenties and thirties."
+    },
+    {
+      "id": "q3",
+      "q": "According to socioemotional selectivity theory, what mainly drives the shift towards emotionally meaningful goals?",
+      "options": [
+        "Declining memory",
+        "Retirement from work",
+        "Age itself, regardless of circumstances",
+        "How much time a person feels they have left"
+      ],
+      "answer": 3,
+      "explain": "Perceived time is the driver. Younger people given a time limit show the same shift."
+    },
+    {
+      "id": "q4",
+      "q": "What is the main critique of the U-shaped happiness curve made by Galambos and colleagues (2020)?",
+      "options": [
+        "It only uses data from men",
+        "Cross-sectional data cannot show within-person change, and longitudinal support is mixed",
+        "It ignores income completely",
+        "Its samples are too small to analyse"
+      ],
+      "answer": 1,
+      "explain": "Most evidence for the U compares different people of different ages. Whether individuals actually dip in midlife is less clear."
+    },
+    {
+      "id": "q5",
+      "q": "In Stone and colleagues' 2010 US survey, which of these fell steeply from the early twenties?",
+      "options": [
+        "Sadness",
+        "Worry",
+        "Stress and anger",
+        "Overall life evaluation"
+      ],
+      "answer": 2,
+      "explain": "Stress and anger fell steeply from the early twenties. Worry stayed high through middle age, sadness was essentially flat, and overall wellbeing was U-shaped."
+    }
+  ],
+  "written": {
+    "prompt": "Explain how older adults can show some cognitive decline and still report good emotional wellbeing. Use at least two ideas from the lesson in four or five sentences.",
+    "guidance": "A good answer notes that abilities change on different timetables, so not everything declines and stored knowledge can hold up; that reviews describe the paradox as adaptation, with better emotion regulation and goal choice; that socioemotional selectivity theory says limited perceived time shifts people towards emotionally meaningful goals and close relationships; and that stress and anger fall from early adulthood. It might also note that much of this evidence is cross-sectional."
+  },
+  "cards": [
+    { "id": "c1", "front": "Cross-sectional versus longitudinal study?", "back": "Different people of different ages at one time, versus the same people followed over time." },
+    { "id": "c2", "front": "What is a cohort effect?", "back": "Differences between generations (schooling, health, technology) that can be mistaken for effects of age in a cross-sectional study." },
+    { "id": "c3", "front": "Why can longitudinal studies underestimate decline?", "back": "Practice effects: people improve when they take the same test again, which hides some real decline." },
+    { "id": "c4", "front": "What did Hartshorne and Germine (2015) find?", "back": "Different cognitive abilities peak at very different ages, from around the end of school to the forties or later. 48,537 online participants." },
+    { "id": "c5", "front": "Fluid versus crystallised abilities?", "back": "Reasoning with new problems and speed, versus stored knowledge such as vocabulary. Roughly, fluid declines earlier." },
+    { "id": "c6", "front": "What is socioemotional selectivity theory?", "back": "When time feels limited, people prioritise emotionally meaningful goals and close relationships (Carstensen)." },
+    { "id": "c7", "front": "Where is the low point of the happiness U in Blanchflower's 145-country analysis?", "back": "Around age 50." },
+    { "id": "c8", "front": "How many dementia risk factors did the 2020 Lancet Commission list, and what share of dementia did it estimate could in theory be prevented or delayed?", "back": "12 risk factors; around 40%, a modelled estimate that assumes the links are causal." }
+  ],
+  "reflection": "Think of an older person you know well. Does their social life fit socioemotional selectivity theory? What else might explain the pattern you see?",
+  "deeper": [
+    { "kind": "Paper", "title": "Hartshorne and Germine (2015), When does cognitive functioning peak?", "url": "https://doi.org/10.1177/0956797614567339", "why": "The study behind 'no single peak age'. Clear figures across many tasks." },
+    { "kind": "Book", "title": "Waldinger and Schulz (2023), The Good Life", "why": "A popular account of the Harvard Study of Adult Development. Library access; read it as a popular summary of observational findings." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC, Adult Development", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/adult-development/", "why": "A general lecture on adult development. Its content was not checked against this lesson's studies." }
+  ]
+}

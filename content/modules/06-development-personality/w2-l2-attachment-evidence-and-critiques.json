@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "A meta-analysis finds that attachment security is linked to peer competence with d = 0.39. How is this best described?",
+      "options": [
+        "A huge effect that predicts each child's friendships",
+        "A small-to-moderate effect with a lot of overlap between groups",
+        "No effect at all",
+        "Proof that security causes peer competence"
+      ],
+      "answer": 1,
+      "explain": "d = 0.39 sits between the rough conventions for small (0.2) and medium (0.5). The groups overlap heavily, and the study is correlational, so it does not prove cause."
+    },
+    {
+      "id": "q2",
+      "q": "Pinquart and colleagues (2013) found no significant attachment stability over intervals longer than about 15 years. What does that mean?",
+      "options": [
+        "Attachment never matters for anything",
+        "Infant attachment tells you little about attachment measured decades later",
+        "All the earlier studies were wrong",
+        "Attachment becomes more stable with age"
+      ],
+      "answer": 1,
+      "explain": "Over long gaps, the link between first and later measurements fades. Stability was also lower in at-risk samples where circumstances change."
+    },
+    {
+      "id": "q3",
+      "q": "What is the temperament critique of the Strange Situation, and how did it fare?",
+      "options": [
+        "That babies' behaviour partly reflects inborn reactivity; a large meta-analysis found temperament only weakly linked to security",
+        "That the procedure takes too long; it was shortened",
+        "That culture explains everything; it was confirmed",
+        "That babies are too young to have temperament; it was rejected"
+      ],
+      "answer": 0,
+      "explain": "Kagan argued temperament shapes Strange Situation behaviour. Groh and colleagues (2017) found a weak link with security (d = 0.14) and a modest one with resistant attachment (d = 0.30)."
+    },
+    {
+      "id": "q4",
+      "q": "Randomised interventions that train parents to respond to their baby's cues:",
+      "options": [
+        "Have no measurable effect",
+        "Eliminate insecure attachment",
+        "Work only in wealthy families",
+        "Modestly improve sensitivity and modestly increase secure attachment"
+      ],
+      "answer": 3,
+      "explain": "Bakermans-Kranenburg and colleagues (2003) found d = 0.33 for sensitivity and d = 0.20 for attachment insecurity, with moderate-length, behaviour-focused programmes doing best."
+    },
+    {
+      "id": "q5",
+      "q": "What is the 'transmission gap'?",
+      "options": [
+        "The years between infancy and adulthood when attachment is not measured",
+        "The difference between mothers' and fathers' attachment",
+        "Parents' attachment predicts their child's more than parental sensitivity can explain",
+        "The gap between Western and non-Western attachment rates"
+      ],
+      "answer": 2,
+      "explain": "Parents' attachment representations correlate with their children's attachment, but sensitivity accounts for only part of that link, so something else is also involved."
+    }
+  ],
+  "written": {
+    "prompt": "A parenting blog says: \"Insecure babies grow up to have behaviour problems, so your baby's attachment at one year decides their future.\" Using the evidence in this lesson, explain in four or five sentences what is right and wrong about this claim.",
+    "guidance": "A good answer says there is a real link (insecure d = 0.31, disorganised d = 0.34 with externalising problems) but it is small to moderate, with large overlap: many insecure children do fine. It notes the link is correlational, so a third factor could explain it. It points out that stability is moderate (r = .39) and not significant over gaps of more than about 15 years. It may add that interventions can modestly improve sensitivity and security, so patterns are not fixed."
+  },
+  "cards": [
+    { "id": "c1", "front": "How stable is attachment from infancy to early adulthood?", "back": "Overall r = .39, with no significant stability over gaps longer than about 15 years (Pinquart and colleagues 2013)." },
+    { "id": "c2", "front": "What is Cohen's d?", "back": "The difference between two group averages in standard-deviation units. Roughly: 0.2 small, 0.5 medium, 0.8 large." },
+    { "id": "c3", "front": "How strongly is insecure attachment linked to externalising problems?", "back": "d = 0.31 for insecure, d = 0.34 for disorganised (Fearon and colleagues 2010, 69 samples)." },
+    { "id": "c4", "front": "How strongly is security linked to peer competence?", "back": "d = 0.39 (Groh and colleagues 2014, 80 samples)." },
+    { "id": "c5", "front": "What do sensitivity interventions achieve?", "back": "Modest gains: sensitivity d = 0.33, attachment security d = 0.20." },
+    { "id": "c6", "front": "What is the transmission gap?", "back": "Parents' attachment predicts children's attachment more than parental sensitivity can explain." },
+    { "id": "c7", "front": "How strongly is temperament linked to attachment security?", "back": "Weakly, d = 0.14; modestly with resistant attachment, d = 0.30 (Groh and colleagues 2017, 109 samples)." },
+    { "id": "c8", "front": "Are adult attachment-style questionnaires a readout of infant attachment?", "back": "No. Their link to infant Strange Situation classifications is weak." }
+  ],
+  "reflection": "Have you ever read or taken an 'attachment style' quiz? Given what you now know about stability and effect sizes, how much weight would you put on the result, and why?",
+  "deeper": [
+    { "kind": "Paper", "title": "Pinquart, Feussner and Ahnert (2013), Meta-analytic evidence for stability in attachments from infancy to early adulthood", "url": "https://doi.org/10.1080/14616734.2013.746257", "why": "The large stability meta-analysis behind the r = .39 figure." },
+    { "kind": "Book", "title": "Cassidy and Shaver (eds.), Handbook of Attachment", "why": "The standard reference handbook. Available through libraries." },
+    { "kind": "Lecture", "title": "MIT OCW 9.85 Infant and Early Childhood Cognition, lecture 12 notes: Continued attachment", "url": "https://ocw.mit.edu/courses/9-85-infant-and-early-childhood-cognition-fall-2012/pages/lecture-notes/", "why": "The closest free lecture. No free lecture on the stability and cross-cultural critiques was found." }
+  ]
+}

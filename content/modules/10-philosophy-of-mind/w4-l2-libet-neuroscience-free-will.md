@@ -38,7 +38,7 @@ Switch between the figures below. Then switch the reading and watch how the same
 libet-rp-timeline
 ```
 
-Libet's own conclusion was measured. The conscious urge, he argued, does not start the process. But free will might still act as a **veto**: in the last 100 to 200 ms before the movement, you might stop an act your brain had already set going. Others went much further and said free will is an illusion.
+Libet's own conclusion was measured. The conscious urge, he argued, does not start the process. Something in the brain is already under way by the time you feel you have decided. But free will might still act as a **veto**: in the last 100 to 200 ms before the movement, you might stop an act your brain had already set going. On this picture, conscious will does not start actions, but it can still decide which ones go ahead. Others went much further and said free will is an illusion, and that is the version that reached the headlines.
 
 ```myth
 Myth: Libet proved that free will is an illusion.
@@ -52,6 +52,8 @@ A quarter of a century later, Soon, Haynes and colleagues used **fMRI**, which t
 ```study
 {"who": "Soon, Brass, Heinze and Haynes", "year": "2008", "title": "Unconscious determinants of free decisions in the human brain. Nature Neuroscience, 11(5), 543-545", "method": "Participants freely chose to press a left or a right button. A computer program tried to predict the choice from earlier patterns of fMRI activity, and the timing was compared with when the decision entered awareness.", "sample": "14 participants in the scanner, selected from 36 screened.", "result": "Patterns in frontopolar cortex and in a region towards the back of the brain (precuneus and posterior cingulate) predicted the choice 7 seconds before the decision, up to about 10 seconds once the slow fMRI signal is allowed for. Accuracy was only modestly above the 50% chance level.", "status": "disputed", "statusNote": "The same group re-ran the task in a stronger 7 tesla scanner (Bode and colleagues 2011) with the same kind of result. What the decoding means is contested; later critiques were not checked for this course.", "href": "https://doi.org/10.1038/nn.2112"}
 ```
+
+Why two lead times, 7 and 10 seconds? fMRI does not measure brain cells firing directly. It measures changes in blood flow that follow the activity, and that signal is slow. Allowing for the delay pushes the estimated lead back from about 7 seconds to about 10.
 
 The headline was "your brain decides seconds before you know it". The accuracy is the key detail. The paper's main text gives no single figure. Read from its figures and from secondary accounts, the best accuracy was roughly 60%. Guessing would give 50%.
 

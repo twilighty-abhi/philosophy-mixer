@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What did the 2019 genome-wide study of 477,522 people find about same-sex sexual behaviour?",
+      "options": [
+        "A single gene that largely determines it",
+        "Five genetic locations with small effects, explaining only part of the variation and giving no useful prediction for individuals",
+        "No genetic influence at all",
+        "A single continuum running from opposite-sex to same-sex behaviour"
+      ],
+      "answer": 1,
+      "explain": "Five locations reached significance; common variants together accounted for 8 to 25% of the variation and could not meaningfully predict any individual. The authors concluded there is no single continuum."
+    },
+    {
+      "id": "q2",
+      "q": "According to Meyer's minority stress model, what produces the higher rates of mental health problems in lesbian, gay and bisexual people?",
+      "options": [
+        "Stress created by stigma, prejudice and discrimination",
+        "The act of being diagnosed",
+        "Genetic differences alone",
+        "Personal choice"
+      ],
+      "answer": 0,
+      "explain": "The model proposes that a hostile, stigmatising environment creates stress, through processes such as prejudice events, expecting rejection, concealment and internalised homophobia."
+    },
+    {
+      "id": "q3",
+      "q": "What did the 2026 meta-analysis of 17 twin and sibling studies by Ujma, Haltigan and Bailey report?",
+      "options": [
+        "It proved that minority stress causes the whole gap",
+        "It found no mental health gap between groups",
+        "Most of the gap was eliminated after controlling for family-genetic factors, and the interpretation is contested",
+        "It did not include any twins"
+      ],
+      "answer": 2,
+      "explain": "Up to about two-thirds of the gap disappeared in identical twins who differ in orientation. The authors favour shared familial causes; minority stress researchers contest that reading, and the paper is recent and based on few studies."
+    },
+    {
+      "id": "q4",
+      "q": "What happened in 1973?",
+      "options": [
+        "Homosexuality was added to the DSM for the first time",
+        "The American Psychiatric Association removed homosexuality as a diagnosis from DSM-II",
+        "The fifth edition of the DSM was published",
+        "A single genetic discovery led to a change in the DSM"
+      ],
+      "answer": 1,
+      "explain": "The APA removed the diagnosis from DSM-II. The history involves competing theories, activism and social change, not one discovery."
+    },
+    {
+      "id": "q5",
+      "q": "Why can a study's choice of measure (attraction, behaviour or identity) change its results?",
+      "options": [
+        "The three measures always identify exactly the same people",
+        "Only identity can be measured reliably",
+        "Measurement has no effect if the sample is large",
+        "The three overlap but differ, and can change over time, so they pick out different groups"
+      ],
+      "answer": 3,
+      "explain": "A UK longitudinal analysis found that how orientation was recorded, and whether changes over time were captured, altered the estimated link with health and wellbeing, in different directions for different groups."
+    }
+  ],
+  "written": {
+    "prompt": "Surveys show a mental health gap between sexual minority and heterosexual people. In four or five sentences, explain how a researcher could try to separate the effects of stigma from those of shared family and genetic background, and what the limits of that approach are.",
+    "guidance": "A good answer explains that an ordinary survey cannot tell the explanations apart because both predict a gap; describes comparing twins or siblings who differ in orientation, which holds shared family background constant; says the 2026 meta-analysis of 17 such studies found much of the gap disappeared but that its interpretation is contested; and notes that following people over time can show whether stress comes before symptoms. It should not claim the question is settled."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is minority stress?", "back": "The idea that stigma, prejudice and discrimination create a stressful environment that harms the mental health of minority group members (Meyer 2003)." },
+    { "id": "c2", "front": "How many genetic locations did the 2019 GWAS link to same-sex sexual behaviour?", "back": "Five, each with a small effect. Common variants together accounted for 8 to 25% of the variation." },
+    { "id": "c3", "front": "What was the main criticism in the 2021 comment on the GWAS?", "back": "Its measure lumped people who had tried a same-sex experience once with people mainly attracted to the same sex." },
+    { "id": "c4", "front": "When, and from which manual, was homosexuality removed as a diagnosis?", "back": "1973, from DSM-II, by the American Psychiatric Association." },
+    { "id": "c5", "front": "In a 2026 meta-analysis of TGD samples, how strongly did rejection correlate with post-traumatic stress symptoms?", "back": "r = .39, a moderate association, mostly from studies that measured both at one time." },
+    { "id": "c6", "front": "What did Ujma, Haltigan and Bailey (2026) analyse, and what is the status of their conclusion?", "back": "17 twin and sibling studies. Most of the gap vanished after controlling for family-genetic factors; the interpretation is contested." },
+    { "id": "c7", "front": "Name the three ways sexual orientation is measured.", "back": "Attraction, behaviour and identity. They overlap but differ, and results depend on which is used." },
+    { "id": "c8", "front": "What is a confound?", "back": "A hidden common cause that affects two things and makes them look linked, such as shared family background affecting both orientation and mental health." }
+  ],
+  "reflection": "Think of a time you heard a claim about why some group differs from another. Which explanation did the speaker assume, and what kind of study would have been needed to rule out the alternatives?",
+  "deeper": [
+    { "kind": "Paper", "title": "Meyer (2003), Prejudice, social stress, and mental health in lesbian, gay, and bisexual populations", "url": "https://doi.org/10.1037/0033-2909.129.5.674", "why": "The paper that set out the minority stress model, with the evidence it was built on." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, sections on gender and sexual orientation", "why": "A free introductory textbook overview. It was not checked against the studies in this lesson." },
+    { "kind": "Lecture", "title": "Sapolsky, Stanford Human Behavioral Biology, lectures 15 to 17 (Human Sexual Behavior)", "url": "https://www.youtube.com/playlist?list=PL848F2368C90DDC3D", "why": "Broad lectures on the biology of sexual behaviour. The course predates the 2019 GWAS, so check its claims against newer work. No other free lecture was confirmed." }
+  ]
+}

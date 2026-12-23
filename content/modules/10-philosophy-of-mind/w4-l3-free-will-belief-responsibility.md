@@ -32,6 +32,8 @@ freewill-abstract-concrete-survey
 
 Same universe, same determinism. In the abstract, most said no one could be fully responsible. Faced with Bill, most said he was.
 
+How big is the shift? Later work pooled many repeats of this kind of study in a **meta-analysis**, a study that combines the results of earlier experiments. The direction held up: emotional cases do push people towards holding someone responsible. But the effect was very small, accounting for about 1% of the differences between people's answers. So framing matters, but it is far from the whole story.
+
 Nichols and Knobe's interpretation was that people's underlying theory leans incompatibilist, but in the vivid case strong emotion produces a **performance error**: it pushes them to apply responsibility where their own theory says it should not apply. Whatever the explanation, ordinary intuitions turn out to be neither clearly incompatibilist nor clearly compatibilist.
 
 ```myth
@@ -73,6 +75,10 @@ freewill-belief-replication-ledger
 
 Finally, Genschow and colleagues (2023) pooled 145 experiments that tried to change people's belief in free will, 95 of them unpublished. According to the abstract and secondary coverage, belief could be shifted, but there was no evidence that shifting it changed moral behaviour.
 
+The number of unpublished experiments matters. Studies that find nothing are less likely to be published, so a review built only on published papers can make an effect look bigger than it is. Including unpublished work gives a fairer picture.
+
+The pattern here is a common one. A small original study finds a striking effect. Later studies, much larger and with their plans fixed in advance, find little or nothing. That does not mean the original authors did anything wrong. It means one small study is weak evidence, however interesting its result.
+
 ```check
 {"id": "replication", "q": "What is the best summary of the evidence on Vohs and Schooler's cheating effect?", "options": ["It replicated in every study", "Belief in free will can be nudged by reading, but the effect on cheating did not hold up in large replications", "No one has been able to change belief in free will at all"], "answer": 1, "explain": "The Genschow meta-analysis found belief could be shifted. But Many Labs 5, Nadelhoffer and colleagues and others found no reliable effect on cheating."}
 ```
@@ -96,7 +102,7 @@ The philosophical question matters most for punishment.
 
 **Retributivists** say wrongdoers deserve punishment because they are responsible for what they did. Desert is the justification.
 
-If no one is ultimately responsible, as the "no free will either way" view from lesson 1 claims, some argue that deserved punishment loses its footing. Punishment could then be justified only by its effects: to **deter** others, to **protect** the public, or to **rehabilitate** the offender.
+If no one is ultimately responsible, as the "no free will either way" view from lesson 1 claims, some argue that deserved punishment loses its footing. Punishment could then be justified only by its effects: to **deter** others, to **protect** the public, or to **rehabilitate** the offender. These are forward-looking reasons: they look to what punishment will achieve, not back to what the person deserves.
 
 **Compatibilists** keep desert. On their view, a person who responds to reasons, and acted from their own reasons without coercion, can deserve blame even in a determined world. Holding people responsible does not excuse everyone; it picks out those who acted freely in this sense.
 

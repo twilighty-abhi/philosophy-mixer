@@ -51,6 +51,8 @@ addiction-severity-scale
 
 This design was deliberate. DSM-5 merged two older labels, "abuse" and "dependence", into one diagnosis with grades. So addiction, as defined, is explicitly a matter of degree.
 
+This matters for everything that follows. When researchers argue about what addiction "is", they are often picturing different parts of the spectrum. Someone imagining a person with severe addiction who has relapsed many times will find the disease picture natural. Someone imagining the larger number of people with mild problems, many of whom stop on their own, will find it less so. Keep asking which part of the spectrum a claim is about.
+
 How common is it? In the US National Comorbidity Survey Replication, a survey of 9,282 adults, 14.6% had met criteria for a substance use disorder at some point in their lives. The median age of onset was about 20.
 
 ```myth
@@ -70,12 +72,14 @@ The US National Institute on Drug Abuse promotes the view that addiction is a **
 
 Supporters stress two benefits. Calling addiction a disease reduces moral blame, and it justifies treating it medically.
 
+Notice what kind of evidence this is. A review by the model's leading advocates is a strong statement of one side, not a neutral verdict. The same is true of the critics' review that follows. In a debate like this, it helps to read both and to check which claims rest on data and which on interpretation.
+
 ## The case against the disease model
 
 Hall, Carter and Forlini (2015) asked whether the model is supported by the evidence and whether it has delivered on its promises.
 
 ```study
-{"who": "Hall, Carter and Forlini", "year": "2015", "title": "The brain disease model of addiction: is it supported by the evidence and has it delivered on its promises? The Lancet Psychiatry, 2(1)", "method": "A critical review of the evidence and claims for the brain disease model.", "sample": "A review, not a single study.", "result": "Argues that animal and neuroimaging evidence does not support the model as strongly as its advocates suggest, that it has not led to more effective treatments, that its effect on drug policy has been modest, and that it focuses on a minority of severely addicted people.", "status": "not-tested", "statusNote": "A position review; no replication status applies. It is read here as the critical counterpart to Volkow and colleagues.", "href": "https://doi.org/10.1016/s2215-0366(14)00126-6"}
+{"who": "Hall, Carter and Forlini", "year": "2015", "title": "The brain disease model of addiction: is it supported by the evidence and has it delivered on its promises? The Lancet Psychiatry, 2(1)", "method": "A critical review of the evidence and claims for the brain disease model.", "sample": "A review, not a single study.", "result": "Argues that animal and neuroimaging evidence does not support the model as strongly as its advocates suggest, that it has not led to more effective treatments, that its effect on drug policy has been modest, and that it focuses on a minority of people with severe addiction.", "status": "not-tested", "statusNote": "A position review; no replication status applies. It is read here as the critical counterpart to Volkow and colleagues.", "href": "https://doi.org/10.1016/s2215-0366(14)00126-6"}
 ```
 
 One argument often comes up in reply: people with addiction respond to incentives, so surely it is a choice? Defenders of the disease model answer that responding to incentives is compatible with having a disease. People with diabetes, for example, respond to incentives to manage their condition, and diabetes is still a disease.
@@ -85,6 +89,8 @@ One argument often comes up in reply: people with addiction respond to incentive
 Marc Lewis argues, in a 2015 book, that addiction is not a disease at all. His view, as described on the Royal Institution page for his talk, is that addiction is a form of deep habit learning during development, using the brain's normal learning processes rather than a defect. (The book itself was not read for this course.)
 
 The timing fits a developmental story. Substance use disorders typically begin young (the median onset of about 20 you saw above), at an age when the brain is still strongly shaped by reward and experience.
+
+The learning view does not deny that the brain changes. It reinterprets the changes. Where the disease model sees damage, the learning view sees the ordinary results of very intense, repeated learning. The next lesson looks at that learning machinery in detail.
 
 ## View three: choice, with distorted values
 

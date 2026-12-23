@@ -1,0 +1,73 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What do Mehrabian's 7-38-55 figures actually describe?",
+      "options": [
+        "How much of all human communication is carried by words, voice and face",
+        "How people judged a speaker's feeling from single words when tone or face clashed with them, in an artificial lab setup",
+        "How long listeners look at a speaker's face during a conversation",
+        "How well people understand telephone calls compared with face-to-face talk"
+      ],
+      "answer": 1,
+      "explain": "The weights were fitted to judgements of feeling from single words, such as \"maybe\", with clashing tone or face photos. Mehrabian has said they apply only to feelings and attitudes, not to communication in general."
+    },
+    {
+      "id": "q2",
+      "q": "Barrett and colleagues' 2019 review concluded that facial movements:",
+      "options": [
+        "Are identical across all cultures",
+        "Never relate to emotion",
+        "Are related to emotion above chance, but vary so much across people, cultures and situations that the face alone is not a safe guide",
+        "Are controlled by the words a person is saying"
+      ],
+      "answer": 2,
+      "explain": "People do smile when happy more often than chance, so \"never\" is wrong. But the same face can go with several emotions, and expression varies widely, so reading an inner state from the face alone is not safe."
+    },
+    {
+      "id": "q3",
+      "q": "In Porter and ten Brinke's 2008 frame-by-frame study, how common were microexpressions?",
+      "options": [
+        "Rare: about 2 percent of expressions, in about 22 percent of participants",
+        "Present in most deceptive expressions",
+        "Present in every expression, but too fast for untrained people to see",
+        "Common, but only in the eyes"
+      ],
+      "answer": 0,
+      "explain": "Across 697 expressions they were rare, and when they appeared they were in the upper or lower half of the face only. Untrained observers were only slightly above chance."
+    },
+    {
+      "id": "q4",
+      "q": "A colleague who normally chats freely is suddenly quiet and keeps looking at the floor in a meeting. What is the best evidence-based response?",
+      "options": [
+        "Conclude they are hiding something, since gaze aversion signals lying",
+        "Ignore it, since nonverbal cues carry no information",
+        "Decide they are angry with you",
+        "Treat it as a sign that something has changed for them, and ask rather than conclude"
+      ],
+      "answer": 3,
+      "explain": "A change from someone's own baseline is more informative than a single gesture, but it does not tell you what changed or why. Gaze aversion is not a reliable lie cue, and nonverbal cues are not meaningless either."
+    }
+  ],
+  "written": {
+    "prompt": "A friend tells you that their date crossed their arms the whole evening, so \"they obviously weren't interested\". Using this lesson, explain in four or five sentences why crossed arms are weak evidence about someone's feelings, and what would be better evidence.",
+    "guidance": "A good answer says that nonverbal cues are probabilistic and context-dependent (Hall, Horgan and Murphy 2019), that people cross their arms for many reasons such as being cold, comfortable or in the habit, and that without knowing the person's usual behaviour there is no baseline to compare with. It notes that a single cue is weak and the same behaviour can mean different things, as Barrett and colleagues found for faces. Better evidence would be several cues together, a change from the person's normal behaviour, what they actually said and did, and simply asking."
+  },
+  "cards": [
+    { "id": "c1", "front": "Where does the \"93 percent of communication is nonverbal\" claim come from?", "back": "Two small 1967 studies by Mehrabian and colleagues on judging feelings from single words with clashing tone or face photos. It applies only to that narrow setup." },
+    { "id": "c2", "front": "What weights did Mehrabian propose for words, voice and face?", "back": ".07, .38 and .55, for judging feelings when the channels clashed. Not a rule for communication in general." },
+    { "id": "c3", "front": "What is a microexpression?", "back": "A very brief flash of a facial expression, a fifth of a second or less." },
+    { "id": "c4", "front": "How common were microexpressions in Porter and ten Brinke (2008)?", "back": "Rare: about 2 percent of expressions, in about 22 percent of participants, and only in the upper or lower face." },
+    { "id": "c5", "front": "Is a scowl always a sign of anger?", "back": "No. The same facial configuration can go with several emotions depending on the person and situation (Barrett and colleagues 2019)." },
+    { "id": "c6", "front": "What are the two key words in Hall, Horgan and Murphy's summary of what nonverbal cues tell you?", "back": "Probabilistic (a cue shifts the odds, it does not prove) and context-dependent." },
+    { "id": "c7", "front": "Why compare with a person's baseline?", "back": "People differ a lot in how they normally move and look; a change from their own normal is more informative than one gesture." },
+    { "id": "c8", "front": "Are gaze aversion and fidgeting reliable signs of lying?", "back": "No. Reviews of lie judgements find nonverbal deception cues faint and inconsistent (Hartwig and Bond 2011)." },
+    { "id": "c9", "front": "What is the best default stance towards a nonverbal cue?", "back": "A hypothesis to check, ideally by asking, not a conclusion." }
+  ],
+  "reflection": "Think of a body-language \"rule\" you have used to judge someone, perhaps at work or in a relationship. Where did you learn it, and what would you now want to know about the person and the situation before trusting it?",
+  "deeper": [
+    { "kind": "Paper", "title": "Barrett and colleagues (2019), Emotional expressions reconsidered", "url": "https://doi.org/10.1177/1529100619832930", "why": "Open access, long but very clear. The main source for the one-face-one-emotion critique." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, emotion chapter", "url": "https://openstax.org/books/psychology-2e/pages/10-introduction", "why": "Free background on emotion that overlaps with Module 5." },
+    { "kind": "Lecture", "title": "Open Yale PSYC 110, Lecture 11: Emotions, Part I", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-11", "why": "A 2007 lecture presenting the classic basic-emotions view, with an Ekman film clip. Watch it as the position Barrett and colleagues challenge. No free lecture on the critique itself was found." }
+  ]
+}

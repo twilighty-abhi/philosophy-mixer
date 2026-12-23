@@ -62,7 +62,7 @@ You now know a lot of names for what people do. The temptation is to use them as
 ## Go deeper
 - Primary paper: Bond and DePaulo 2006, https://doi.org/10.1207/s15327957pspr1003_2.
 - Book chapter: APA Ethics Code, https://www.apa.org/ethics/code.
-- Free lecture: any open ethics-in-psychology lecture; URL not confirmed. Verified: false.
+- Free lecture: no free lecture on research or practice ethics in psychology was found in library/courses.
 
 ## Sources
 bond2006, webb2006, apa-ethics-code, henrich2010

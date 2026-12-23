@@ -23,12 +23,12 @@ Ask yourself why you chose the product you bought, the partner you like, the job
 8. **A practical method.** Keep a short log of situations, behaviours and moods for two weeks; ask two people who know you to rate you on a few traits; compare with your own ratings; treat gaps as data. This is a small self-experiment in the spirit of Module 1 methods.
 
 ## Key studies
-- **Nisbett and Wilson (1977), Psychological Review 84(3), 231-259. DOI 10.1037/0033-295X.84.3.231.** Review of studies showing people cannot always report the causes of their own behaviour. Replication status: `mixed`; some demonstrations (such as the position effect) have been questioned or partly replicated, and the strongest claim is disputed (source: later critiques; not individually verified). Verified: true (title and DOI confirmed; pages from memory).
-- **Schwitzgebel (2008), The Philosophical Review 117(2), 245-273. DOI 10.1215/00318108-2007-037.** Philosophical argument that naive introspection of current conscious experience is unreliable. Replication status: `not-tested` (argument and anecdote). Verified: true (title and DOI confirmed; pages from memory).
-- **Pronin, Lin and Ross (2002), Personality and Social Psychology Bulletin 28(3), 369-381. DOI 10.1177/0146167202286008.** Series of studies on the bias blind spot with US student samples; people reported being less biased than average. Sample sizes not recorded. Replication status: `replicated` in many later studies (source: later reviews; not individually verified). Verified: true (title and DOI confirmed).
-- **Pronin and Kugler (2007), Journal of Experimental Social Psychology 43(4), 565-578. DOI 10.1016/j.jesp.2006.05.011.** Studies on the introspection illusion. Replication status: `not-tested` as direct replication. Verified: true.
+- **Nisbett and Wilson (1977), Psychological Review 84(3), 231-259. DOI 10.1037/0033-295X.84.3.231.** Review of studies showing people cannot always report the causes of their own behaviour. Replication status: `mixed`; some demonstrations (such as the position effect) have been questioned or partly replicated, and the strongest claim is disputed (source: later critiques; not individually verified). Verified: true (title "Telling more than we can know", DOI, volume 84(3) and pages 231-259 confirmed on Crossref; no abstract retrievable).
+- **Schwitzgebel (2008), The Philosophical Review 117(2), 245-273. DOI 10.1215/00318108-2007-037.** Philosophical argument that naive introspection of current conscious experience is unreliable. Replication status: `not-tested` (argument and anecdote). Verified: true (title "The Unreliability of Naive Introspection", DOI, volume 117(2) and pages 245-273 confirmed on Crossref).
+- **Pronin, Lin and Ross (2002), Personality and Social Psychology Bulletin 28(3), 369-381. DOI 10.1177/0146167202286008.** Series of studies on the bias blind spot with US student samples; people reported being less biased than average. Sample sizes not recorded (no abstract retrievable). Replication status: `replicated`: a 2021 preregistered replication of two of the original experiments across three experiments (overall N = 969, Judgment and Decision Making) is reported in a search summary; I did not open it. Verified: true (title, DOI, volume 28(3) and pages 369-381 confirmed on Crossref).
+- **Pronin and Kugler (2007), Journal of Experimental Social Psychology 43(4), 565-578. DOI 10.1016/j.jesp.2006.05.011.** Studies on the introspection illusion as a source of the bias blind spot (title "Valuing thoughts, ignoring behavior"). Replication status: `not-tested` as direct replication. Verified: true (title, DOI, volume 43(4) and pages 565-578 confirmed on Crossref; no abstract retrievable).
 - **Vazire (2010), Journal of Personality and Social Psychology 98(2). DOI 10.1037/a0017908.** See Lesson W1-L1. Verified: true.
-- **Wilson and Gilbert (2005), Current Directions in Psychological Science 14(3), 131-134. DOI 10.1111/j.0963-7214.2005.00355.x.** Short review "Affective forecasting." Replication status: `mixed` (impact bias widely found but its size depends on method). Verified: true (title and DOI confirmed).
+- **Wilson and Gilbert (2005), Current Directions in Psychological Science 14(3), 131-134. DOI 10.1111/j.0963-7214.2005.00355.x.** Short review "Affective forecasting." Replication status: `mixed` (impact bias widely found but its size depends on method). Verified: true (title "Affective Forecasting", DOI, volume 14(3) and pages 131-134 confirmed on Crossref).
 
 ## Common misconceptions
 - **"I know my own mind better than anyone."** For inner states yes; for causes and patterns, not always.
@@ -63,7 +63,7 @@ Ask yourself why you chose the product you bought, the partner you like, the job
 ## Go deeper
 - Primary paper: Nisbett and Wilson 1977, https://doi.org/10.1037/0033-295X.84.3.231.
 - Book chapter: SEP "Self-Knowledge", https://plato.stanford.edu/entries/self-knowledge/ (link confirmed live).
-- Free lecture: Wilson's "Strangers to Ourselves" talks; URL not confirmed. Verified: false.
+- Free lecture: no free lecture on introspection or self-knowledge was found in library/courses.
 
 ## Sources
 nisbett1977, schwitzgebel2008, pronin2002, pronin2007, vazire2010, wilson2005, sep-self-knowledge

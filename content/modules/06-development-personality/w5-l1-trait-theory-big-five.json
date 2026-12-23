@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What does the lexical hypothesis claim?",
+      "options": [
+        "Personality is mostly about how well people use language",
+        "The most important differences between people become encoded in everyday language",
+        "There are exactly five personality words in every language",
+        "Traits should be measured by analysing people's speech"
+      ],
+      "answer": 1,
+      "explain": "If a difference between people matters, languages develop words for it. That is why researchers started from dictionaries of trait words."
+    },
+    {
+      "id": "q2",
+      "q": "Which of these is not one of the Big Five?",
+      "options": [
+        "Openness to experience",
+        "Neuroticism",
+        "Agreeableness",
+        "Honesty-Humility"
+      ],
+      "answer": 3,
+      "explain": "Honesty-Humility is the sixth factor added by the HEXACO model. The Big Five are Openness, Conscientiousness, Extraversion, Agreeableness and Neuroticism."
+    },
+    {
+      "id": "q3",
+      "q": "In Soto's 2019 replication project, how did the replicated trait-outcome effects compare with the originals?",
+      "options": [
+        "They were typically about 77% as strong",
+        "They were typically twice as strong",
+        "Almost none replicated",
+        "They were identical in size"
+      ],
+      "answer": 0,
+      "explain": "87% replicated in the expected direction, but typically at about 77% of the original strength: largely reliable, with some inflation in the original literature."
+    },
+    {
+      "id": "q4",
+      "q": "A study finds that conscientiousness correlates about .2 with a work outcome. Given the yardstick from Richard and colleagues (2003), how should you read this?",
+      "options": [
+        "Too small to mean anything",
+        "Strong enough to predict each individual accurately",
+        "About typical for effects in social psychology: modest for one person, useful across many",
+        "Proof that conscientiousness causes the outcome"
+      ],
+      "answer": 2,
+      "explain": "The typical effect across a century of social psychology was about r = .21. A correlation also says nothing on its own about cause."
+    },
+    {
+      "id": "q5",
+      "q": "Roberts and colleagues (2007) compared personality with socioeconomic status and cognitive ability as predictors of mortality, divorce and career attainment. What did they find?",
+      "options": [
+        "Personality predicted much worse than both",
+        "Personality predicted about as well as both",
+        "Personality only predicted divorce",
+        "Socioeconomic status predicted nothing"
+      ],
+      "answer": 1,
+      "explain": "In prospective studies, the effects of traits were statistically indistinguishable from those of socioeconomic status and cognitive ability."
+    }
+  ],
+  "written": {
+    "prompt": "A friend says: \"Big Five scores are just made-up categories, they don't tell you anything real.\" In four or five sentences, give a balanced reply using evidence from the lesson.",
+    "guidance": "A good answer explains that the five dimensions emerged repeatedly from factor analyses of everyday trait words (Goldberg), and held up across many cultures and in observer ratings (Schmitt; McCrae); that traits predict mortality, divorce and career attainment about as well as socioeconomic status and ability, and that most such links replicated (87%, at about 77% strength); but that scores are approximate self-reports, traits describe rather than explain, effects are modest for individuals, and five traits leave out goals, values and life stories."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is a trait?", "back": "A relatively stable pattern of thinking, feeling and behaving that differs between people. A description, not an explanation." },
+    { "id": "c2", "front": "What is the lexical hypothesis?", "back": "The most important differences between people become encoded in everyday language." },
+    { "id": "c3", "front": "What is factor analysis?", "back": "A statistical method that finds groups of items that vary together." },
+    { "id": "c4", "front": "What are the Big Five (OCEAN)?", "back": "Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism." },
+    { "id": "c5", "front": "What does the HEXACO model add?", "back": "A sixth factor, Honesty-Humility: sincere, fair, modest, not greedy." },
+    { "id": "c6", "front": "What did Soto (2019) find?", "back": "87% of 78 trait-outcome links replicated in the expected direction, typically at 77% of the original strength." },
+    { "id": "c7", "front": "What is a typical effect size in social psychology?", "back": "About r = .21, from a summary of more than 25,000 studies (Richard and colleagues 2003)." },
+    { "id": "c8", "front": "What are McAdams and Pals' three layers of personality?", "back": "Dispositional traits, characteristic adaptations (goals, values, coping) and life narratives, all within culture." },
+    { "id": "c9", "front": "What is a percentile score?", "back": "Your position relative to a reference group: the 70th percentile means scoring higher than 70% of that group." }
+  ],
+  "reflection": "Look at your rough profile from the demonstration. Which trait surprised you, and which situations in your life pull you away from your usual position on it?",
+  "deeper": [
+    { "kind": "Paper", "title": "Soto (2019), How replicable are links between personality traits and consequential life outcomes?", "url": "https://doi.org/10.1177/0956797619831612", "why": "A model of how to test a field's claims honestly, and the best single source on what traits predict." },
+    { "kind": "Chapter", "title": "John and Srivastava (1999), The Big Five trait taxonomy", "why": "A classic overview of where the Big Five came from. Not checked by the course; library access or the authors' PDF." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC, Personality", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/personality/", "why": "A general university lecture on personality. Not checked against this lesson." },
+    { "kind": "Video", "title": "Crash Course Psychology #22, Measuring Personality", "url": "https://thecrashcourse.com/courses/measuring-personality-crash-course-psychology-22/", "why": "A short introduction to personality measurement. Not checked against this lesson." }
+  ]
+}

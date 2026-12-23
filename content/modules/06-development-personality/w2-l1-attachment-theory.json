@@ -1,0 +1,79 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "In Harlow's studies, where did infant monkeys spend most of their time?",
+      "options": [
+        "On the wire mother that held the feeding bottle",
+        "Equally on both surrogates",
+        "On the cloth-covered mother, even though it gave no milk",
+        "Alone in a corner of the cage"
+      ],
+      "answer": 2,
+      "explain": "The infants clung to the cloth mother and ran to her when frightened, even if they fed from the wire one. The wire-mother answer is what the old 'cupboard love' view predicted."
+    },
+    {
+      "id": "q2",
+      "q": "A baby is very distressed at separation. At reunion she demands to be picked up, then angrily pushes her mother away and cannot be settled. Which pattern is this?",
+      "options": ["Secure (B)", "Avoidant (A)", "Disorganised (D)", "Resistant or ambivalent (C)"],
+      "answer": 3,
+      "explain": "Seeking contact while also resisting it, and being hard to settle, defines the resistant pattern. Disorganised behaviour is contradictory or odd, such as freezing."
+    },
+    {
+      "id": "q3",
+      "q": "What did the 1988 cross-cultural meta-analysis of the Strange Situation find?",
+      "options": [
+        "Secure was the most common pattern in every country studied, and differences within countries were larger than between them",
+        "Secure was rare outside the United States",
+        "Each country had its own unique pattern with no overlap",
+        "Only American babies were studied"
+      ],
+      "answer": 0,
+      "explain": "Across 32 samples from 8 countries, B was modal everywhere, and within-country differences were nearly 1.5 times the between-country differences."
+    },
+    {
+      "id": "q4",
+      "q": "What does a 'secure base' allow a child to do?",
+      "options": [
+        "Stay close to the caregiver at all times",
+        "Explore with confidence, knowing she can return for comfort",
+        "Avoid strangers completely",
+        "Stop needing comfort once she can walk"
+      ],
+      "answer": 1,
+      "explain": "A secure base is a platform for exploration. A child who trusts the caregiver explores more, because the caregiver is also a safe haven to come back to."
+    },
+    {
+      "id": "q5",
+      "q": "Which statement about a Strange Situation classification is correct?",
+      "options": [
+        "It is a clinical diagnosis of the child",
+        "It is a fixed personality trait that stays the same for life",
+        "It describes the pattern of one relationship, with one caregiver, at one time",
+        "An insecure classification means the child has a disorder"
+      ],
+      "answer": 2,
+      "explain": "The classification is a research description of a relationship pattern in a lab setting. Insecure is not the same as disordered."
+    }
+  ],
+  "written": {
+    "prompt": "Explain what Harlow's monkey studies showed and did not show about why infants bond with caregivers. Include one limitation of the studies.",
+    "guidance": "A good answer explains that the studies challenged the view that infants love caregivers mainly because they feed them: the monkeys preferred the cloth mother for clinging and comfort even when the wire mother gave milk. It says the studies show contact comfort matters, not that only a biological mother will do. It names a limitation, such as the crude surrogates, the use of monkeys rather than humans, the lack of a direct modern replication, or the ethical problems of the later isolation studies."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is attachment?", "back": "An emotional bond to a specific caregiver, used for protection and comfort." },
+    { "id": "c2", "front": "Safe haven versus secure base?", "back": "Safe haven: where the child goes for comfort when upset. Secure base: the platform from which she explores." },
+    { "id": "c3", "front": "What is an internal working model?", "back": "The child's expectations, built from experience, about whether others are available and whether she is worth caring for." },
+    { "id": "c4", "front": "What view did Harlow's monkey studies challenge?", "back": "That infants love the mother mainly because she feeds them (the 'cupboard love' or drive-reduction view)." },
+    { "id": "c5", "front": "Who devised the Strange Situation, and what is its key moment?", "back": "Mary Ainsworth. The key observation is the infant's behaviour at reunion with the caregiver." },
+    { "id": "c6", "front": "Name the four attachment patterns.", "back": "Secure (B), avoidant (A), resistant or ambivalent (C), disorganised (D, added by Main and Solomon)." },
+    { "id": "c7", "front": "What is the sensitivity hypothesis?", "back": "Caregivers who notice, correctly read and promptly respond to a baby's signals tend to have securely attached babies." },
+    { "id": "c8", "front": "Within or between countries: where were Strange Situation differences larger?", "back": "Within countries, by nearly 1.5 times (van IJzendoorn and Kroonenberg 1988, 32 samples, 8 countries)." }
+  ],
+  "reflection": "Think of a person who has been a secure base for you, at any age. What did they do that made it easier for you to take risks or explore? Is there anyone for whom you play that role?",
+  "deeper": [
+    { "kind": "Paper", "title": "van IJzendoorn and Kroonenberg (1988), Cross-cultural patterns of attachment: a meta-analysis of the Strange Situation", "url": "https://doi.org/10.2307/1130396", "why": "The classic cross-cultural comparison of attachment patterns." },
+    { "kind": "Book", "title": "Bowlby (1969), Attachment and Loss, vol. 1: Attachment, introductory chapters", "why": "The founding statement of attachment theory. Available through libraries." },
+    { "kind": "Lecture", "title": "MIT OCW 9.85 Infant and Early Childhood Cognition, lecture notes 11 and 12 (agency and attachment)", "url": "https://ocw.mit.edu/courses/9-85-infant-and-early-childhood-cognition-fall-2012/pages/lecture-notes/", "why": "Lecture notes on attachment. Open Yale PSYC 110 has no dedicated attachment lecture." }
+  ]
+}

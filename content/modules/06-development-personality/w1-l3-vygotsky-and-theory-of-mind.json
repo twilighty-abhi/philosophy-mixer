@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What is the zone of proximal development?",
+      "options": [
+        "What a child can do entirely on her own",
+        "The gap between what a child can do alone and what she can do with skilled help",
+        "The youngest age at which a skill can appear",
+        "A region of the brain involved in language"
+      ],
+      "answer": 1,
+      "explain": "The ZPD is the middle ground: tasks just beyond solo ability that become possible with help. Vygotsky argued teaching works best there."
+    },
+    {
+      "id": "q2",
+      "q": "In the chocolate task, a typical three-year-old says Maxi will look:",
+      "options": [
+        "In the green cupboard, where he left it",
+        "In both cupboards at once",
+        "Nowhere, because he does not know",
+        "In the blue cupboard, where the chocolate really is"
+      ],
+      "answer": 3,
+      "explain": "Three-year-olds typically answer from reality, not from Maxi's false belief. Passing requires predicting his action from what he wrongly believes."
+    },
+    {
+      "id": "q3",
+      "q": "What makes scaffolding different from simply giving instructions?",
+      "options": [
+        "The help is adjusted to the learner and faded as she gains skill",
+        "The help is fixed and the same for every learner",
+        "The helper completes the task while the child watches",
+        "It only works with physical building tasks"
+      ],
+      "answer": 0,
+      "explain": "Scaffolding is temporary, adjustable support. It responds to how the learner is doing and is removed as skill grows."
+    },
+    {
+      "id": "q4",
+      "q": "Kampis and colleagues (2021) ran a preregistered two-lab replication of an infant false-belief task with 160 children. What did they conclude?",
+      "options": [
+        "Infants definitely lack any theory of mind",
+        "The task cannot assess false belief in 2-year-olds, though this does not show infants lack theory of mind",
+        "The original finding was replicated in full",
+        "Children only fail because of language problems"
+      ],
+      "answer": 1,
+      "explain": "They found no evidence of action anticipation and concluded the method does not work for this purpose. They were careful not to claim babies have no understanding of minds."
+    },
+    {
+      "id": "q5",
+      "q": "The 2019 meta-analysis of infant false-belief studies found an overall effect. Why does that not settle the question?",
+      "options": [
+        "Because it included only adults",
+        "Because the effect was negative",
+        "Because the effect shrank with publication year and there were signs of publication bias",
+        "Because it pooled only two studies"
+      ],
+      "answer": 2,
+      "explain": "Barone and colleagues pooled 56 conditions and 1,469 infants. A shrinking effect and missing small-effect studies both suggest the published average overstates the truth."
+    }
+  ],
+  "written": {
+    "prompt": "A three-year-old fails the chocolate task. Give two different explanations for her failure that do not say she lacks any idea of belief, and explain why researchers turned to looking-time studies with babies.",
+    "guidance": "A good answer names two non-conceptual explanations, such as executive function (difficulty inhibiting the pull of where the chocolate really is), difficulty holding two views in mind at once, or the language demands of the story and question. It explains that if the verbal task hides real understanding, a task without words might reveal it, which is why researchers used looking-time and anticipatory-looking methods. A strong answer adds that those infant findings have since replicated poorly."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the zone of proximal development (ZPD)?", "back": "The range of tasks a child can do with skilled help but not yet alone." },
+    { "id": "c2", "front": "Where does the term scaffolding come from?", "back": "Wood, Bruner and Ross (1976): temporary, adjustable help that fades as the learner gains skill." },
+    { "id": "c3", "front": "What is inner speech, in Vygotsky's account?", "back": "Speech first used with others, then turned inwards to guide one's own thinking." },
+    { "id": "c4", "front": "What is a false belief?", "back": "A belief that does not match reality." },
+    { "id": "c5", "front": "At what age do children typically pass verbal false-belief tasks?", "back": "Three-year-olds typically fail, five-year-olds typically pass, with a transition around four (Wellman and colleagues 2001, 178 studies)." },
+    { "id": "c6", "front": "Name two skills that predict false-belief performance.", "back": "Language and executive function." },
+    { "id": "c7", "front": "What is anticipatory looking?", "back": "Measuring where a baby looks before an actor acts, as if predicting where she will search." },
+    { "id": "c8", "front": "Why is infant theory of mind contested?", "back": "Several preregistered replications of anticipatory-looking tasks failed (Kulke 2018, Dörrenberg 2018, Schuwerk 2018, Kampis 2021), and a meta-analysis showed a shrinking effect and publication bias." },
+    { "id": "c9", "front": "What is publication bias?", "back": "Studies with striking results are more likely to be published, so the published average overstates the true effect." }
+  ],
+  "reflection": "Think of something you learned with a good teacher, coach or friend. What did they do that kept you in your zone of proximal development, and when did they step back?",
+  "deeper": [
+    { "kind": "Paper", "title": "Wellman, Cross and Watson (2001), Meta-analysis of theory-of-mind development: the truth about false belief", "url": "https://doi.org/10.1111/1467-8624.00304", "why": "The meta-analysis behind the standard age pattern." },
+    { "kind": "Book", "title": "Vygotsky (1978), Mind in Society, chapter on the zone of proximal development", "why": "The original statement of the ZPD. Available through libraries." },
+    { "kind": "Lecture", "title": "MIT OCW 9.85 Infant and Early Childhood Cognition, lecture notes 12 and 13 (theory of mind)", "url": "https://ocw.mit.edu/courses/9-85-infant-and-early-childhood-cognition-fall-2012/pages/lecture-notes/", "why": "Lecture notes on representational theory of mind. No free video lecture on the false-belief replication problem was found." }
+  ]
+}

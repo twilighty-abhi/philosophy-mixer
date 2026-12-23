@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "In Sobell and colleagues' two surveys (1996), what share of people who had recovered from an alcohol problem did so without any help or treatment?",
+      "options": [
+        "About 5%",
+        "About 20%",
+        "About 77%",
+        "All of them"
+      ],
+      "answer": 2,
+      "explain": "77.5% and 77.7% in the two surveys. Many also went on to drink moderately rather than not at all. These are self-reported, retrospective data."
+    },
+    {
+      "id": "q2",
+      "q": "What did the Cochrane review of AA and Twelve-Step Facilitation (Kelly and colleagues 2020) find?",
+      "options": [
+        "AA/TSF produced higher continuous abstinence at 12 months than other treatments, with high-certainty evidence for that outcome",
+        "AA was harmful compared with other treatments",
+        "There was no evidence at all either way",
+        "AA/TSF was better than other treatments on every outcome, all with high certainty"
+      ],
+      "answer": 0,
+      "explain": "The 12-month continuous abstinence result (risk ratio 1.21, 2 studies, 1,936 people) was rated high certainty. On other outcomes AA/TSF did about as well as other treatments, with moderate or very low certainty."
+    },
+    {
+      "id": "q3",
+      "q": "What is harm reduction?",
+      "options": [
+        "Punishing drug use to discourage it",
+        "Reducing the harms of drug use without requiring people to stop using first",
+        "A treatment that cures addiction quickly",
+        "Making drugs more widely available"
+      ],
+      "answer": 1,
+      "explain": "Harm reduction is a public-health approach. Examples include syringe services, naloxone distribution, opioid agonist therapy and drug checking."
+    },
+    {
+      "id": "q4",
+      "q": "Which statement about the evidence for take-home naloxone is accurate, according to the review in this lesson?",
+      "options": [
+        "It rests on several large randomised trials",
+        "It showed no effect on overdose deaths",
+        "It comes from 22 observational studies, which concluded that programmes reduce overdose deaths, with no randomised evidence",
+        "It was rated high certainty by a Cochrane review"
+      ],
+      "answer": 2,
+      "explain": "McDonald and Strang (2016) reviewed 22 observational studies, could not pool them in a meta-analysis, and concluded that the programmes reduce overdose deaths with few adverse events."
+    },
+    {
+      "id": "q5",
+      "q": "What does the Vietnam follow-up suggest, and what are its limits?",
+      "options": [
+        "Heroin is harmless, because the soldiers stopped easily",
+        "Context strongly shapes addiction, but the men were young, under wartime stress, and one population at one moment",
+        "Biology plays no part in addiction",
+        "All the soldiers relapsed within a year"
+      ],
+      "answer": 1,
+      "explain": "After return, use and addiction fell to about pre-Vietnam levels, which points to the power of environment. But the setting was unique, so it does not show biology is irrelevant."
+    }
+  ],
+  "written": {
+    "prompt": "In four or five sentences, explain how the finding that most people with addiction recover without treatment and the view of addiction as a chronic disease could both be partly right.",
+    "guidance": "A good answer cites the recovery evidence: about 77% of people who recovered from alcohol problems did so without help (Sobell 1996), and most people meeting criteria for addiction to illegal drugs quit by about 30 (Heyman 2013). It notes the caveat that milder cases recover more easily, while people seen in clinics tend to have more severe problems, so the disease picture may fit the severe minority better. It may add that relapse is common and researchers suggest reading it like other long-term conditions with remission, and that benefit from treatment fits the disease view while recovery without treatment fits the learning and choice views. It does not give treatment advice."
+  },
+  "cards": [
+    { "id": "c1", "front": "In Sobell and colleagues (1996), what share of recovered people recovered without treatment?", "back": "77.5% and 77.7% in the two surveys (recovery of a year or more)." },
+    { "id": "c2", "front": "What happened to opiate addiction among soldiers after they returned from Vietnam?", "back": "About 20% reported opiate addiction in Vietnam; after return, use and addiction fell to about pre-Vietnam levels. The exact relapse percentage was not confirmed." },
+    { "id": "c3", "front": "What is Twelve-Step Facilitation (TSF)?", "back": "A professionally delivered therapy that encourages involvement in twelve-step mutual help such as AA." },
+    { "id": "c4", "front": "What was the Cochrane headline result for AA/TSF?", "back": "Higher continuous abstinence at 12 months than other treatments (risk ratio 1.21, 95% CI 1.03 to 1.42), high certainty; similar on most other outcomes." },
+    { "id": "c5", "front": "How did the 2023 Cochrane review rate the evidence for motivational interviewing?", "back": "Low or very low certainty; small short-term effects against no intervention, none long term." },
+    { "id": "c6", "front": "What is harm reduction?", "back": "A public-health approach that reduces the harms of drug use without requiring abstinence first." },
+    { "id": "c7", "front": "Name four examples of harm reduction.", "back": "Syringe services, naloxone distribution, opioid agonist therapy (methadone or buprenorphine), drug checking." },
+    { "id": "c8", "front": "What does it mean when a ratio's 95% confidence interval includes 1?", "back": "The data are consistent with no difference, so the result is not statistically significant." },
+    { "id": "c9", "front": "Why are observational results about AA hard to interpret?", "back": "Self-selection and attrition: people choose to attend and many drop out, so those who stay may differ from those who leave." }
+  ],
+  "reflection": "Think of a habit you, or someone you know, changed without any formal help. What made the change possible: a life event, a change of setting, other people? How does that compare with the drivers of recovery described in this lesson?",
+  "deeper": [
+    { "kind": "Paper", "title": "Kelly and colleagues (2020), Alcoholics Anonymous and other 12-step programs for alcohol use disorder (Cochrane review)", "url": "https://doi.org/10.1002/14651858.CD012880.pub2", "why": "A rigorous review of a famous programme, and a good example of how certainty is rated outcome by outcome." },
+    { "kind": "Text", "title": "NIDA, Drugs, brains, and behavior: the science of addiction (treatment section)", "url": "https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction", "why": "A free summary of treatment approaches." },
+    { "kind": "Lecture", "title": "Marc Lewis, The neuroscience of addiction (Royal Institution podcast, about 63 minutes)", "url": "https://www.rigb.org/node/4823", "why": "The developmental view; its page mentions treatment in only one line. No free lecture on addiction treatment or harm reduction was found." },
+    { "kind": "Video", "title": "Trauma & Addiction: Crash Course Psychology #31", "url": "https://thecrashcourse.com/courses/trauma-addiction-crash-course-psychology-31/", "why": "Optional short popular video; not watched for this course." }
+  ]
+}

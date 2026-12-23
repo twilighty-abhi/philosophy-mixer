@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "In global workspace theory, a mental state is conscious when it is:",
+      "options": [
+        "Very complex",
+        "Broadcast widely, so that many specialised brain systems can use it",
+        "Located at the back of the cortex",
+        "Stored in long-term memory"
+      ],
+      "answer": 1,
+      "explain": "Being conscious is being on the stage and broadcast to the whole audience of processors. Storage in memory is one thing broadcast makes possible, not what consciousness is."
+    },
+    {
+      "id": "q2",
+      "q": "What does \"ignition\" refer to in the global neuronal workspace?",
+      "options": [
+        "An eye movement towards a stimulus",
+        "Waking up from sleep",
+        "The first response of the visual cortex to light",
+        "A sudden, self-sustaining wave of activity spreading across long-range brain networks"
+      ],
+      "answer": 3,
+      "explain": "Ignition is the jump from local processing to widespread, self-sustaining activity. The early visual response happens whether or not ignition follows."
+    },
+    {
+      "id": "q3",
+      "q": "In masking experiments, what typically happens to a briefly flashed, masked word that people say they did not see?",
+      "options": [
+        "It still activates visual and some word-recognition areas, without the wider frontal and parietal response",
+        "It produces no brain activity at all",
+        "It is processed just as deeply as a visible word",
+        "It is remembered later"
+      ],
+      "answer": 0,
+      "explain": "The unseen word is processed locally. A visible word also recruits a wide frontal and parietal network, which the theory identifies with the broadcast."
+    },
+    {
+      "id": "q4",
+      "q": "What is the \"report confound\" objection to global workspace theory?",
+      "options": [
+        "That the theory cannot be tested",
+        "That it ignores the brain",
+        "That frontal activity in these experiments may reflect the act of reporting, not consciousness itself",
+        "That it requires dualism"
+      ],
+      "answer": 2,
+      "explain": "Most experiments ask people to report what they saw, so signals tied to reporting may be mistaken for signals of consciousness. No-report experiments try to remove this."
+    },
+    {
+      "id": "q5",
+      "q": "What did the Cogitate test (2025) find for global neuronal workspace theory?",
+      "options": [
+        "It confirmed every prediction",
+        "A general lack of ignition at stimulus offset and limited prefrontal representation of some conscious dimensions",
+        "That consciousness is located in the posterior cortex alone",
+        "Nothing, because the study was cancelled"
+      ],
+      "answer": 1,
+      "explain": "Those two findings challenged the theory. The study also challenged its rival, integrated information theory. Its replication status is disputed."
+    }
+  ],
+  "written": {
+    "prompt": "Explain in four or five sentences how the theatre metaphor accounts for the difference between conscious and unconscious processing. Then give one objection.",
+    "guidance": "A good answer describes the specialised unconscious processors (the audience) and the limited stage; says that content on the stage is broadcast to all processors and so becomes available for report, memory and reasoning; links this to ignition and to masking or the attentional blink, where processing happens without broadcast; and gives one objection, such as the report confound, the prefrontal dispute, graded awareness, or that the theory explains access but not experience."
+  },
+  "cards": [
+    { "id": "c1", "front": "Who proposed global workspace theory, and when?", "back": "Bernard Baars, 1988." },
+    { "id": "c2", "front": "Who developed the neuronal version of the theory?", "back": "Stanislas Dehaene, Jean-Pierre Changeux and colleagues (the global neuronal workspace)." },
+    { "id": "c3", "front": "What is ignition?", "back": "A sudden, widespread, self-sustaining brain response linked to conscious access." },
+    { "id": "c4", "front": "What is the attentional blink?", "back": "Missing a second target that appears shortly after a first one in a rapid stream." },
+    { "id": "c5", "front": "What is masking?", "back": "A briefly flashed stimulus is immediately replaced by a pattern, and often goes unseen while still being processed." },
+    { "id": "c6", "front": "What is the report confound?", "back": "Brain signals in these experiments may reflect reporting, not consciousness itself." },
+    { "id": "c7", "front": "What did Cogitate (2025) find for the workspace theory?", "back": "A general lack of ignition at stimulus offset and limited prefrontal coding of some conscious dimensions." },
+    { "id": "c8", "front": "Which kind of consciousness does global workspace theory mainly address?", "back": "Access consciousness: information available for report, reasoning and action." }
+  ],
+  "reflection": "Think of a moment when something you had been ignoring suddenly \"popped\" into awareness: your name in a noisy room, a clock you had stopped hearing. Did it feel like a gradual rise or a sudden switch? How would global workspace theory describe what happened?",
+  "deeper": [
+    { "kind": "Paper", "title": "Mashour, Roelfsema, Changeux and Dehaene (2020), Conscious processing and the global neuronal workspace hypothesis", "url": "https://doi.org/10.1016/j.neuron.2020.01.026", "why": "An up-to-date review of the theory and its evidence." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, The Neuroscience of Consciousness", "url": "https://plato.stanford.edu/entries/consciousness-neuroscience/", "why": "A clean comparison of the scientific theories." },
+    { "kind": "Paper", "title": "Cogitate Consortium (2025), Adversarial testing of global neuronal workspace and integrated information theories of consciousness", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12137136", "why": "The open-access paper. No free lecture on global workspace theory specifically was found." },
+    { "kind": "Video", "title": "Anil Seth, Your brain hallucinates your conscious reality (TED)", "url": "https://www.ted.com/talks/anil_seth_your_brain_hallucinates_your_conscious_reality", "why": "About 17 minutes. A general talk on perception and consciousness, not a lecture on this theory." }
+  ]
+}

@@ -61,7 +61,7 @@ Be careful with the word, though. Researchers also use "interneuron" in a narrow
 The name **glia** comes from the Greek word for glue. For a long time these cells were pictured as packing material that held the neurons in place. They do much more than that.
 
 - **Astrocytes** manage the chemical environment around neurons and help control their blood supply.
-- **Oligodendrocytes** wrap axons in an insulating layer called myelin inside the brain and spinal cord. **Schwann cells** do the same job in the rest of the body. Lesson 3 explains why that insulation matters so much.
+- **Oligodendrocytes** wrap axons in an insulating layer called myelin inside the brain and spinal cord. **Schwann cells** do the same job in the rest of the body. The third lesson this week explains why that insulation matters so much.
 - **Microglia** are the brain's own immune cells. They are also reported to trim away synapses, though that claim was not checked for this course.
 
 Whether glia also take part in processing information, rather than only supporting neurons, is an open research question.

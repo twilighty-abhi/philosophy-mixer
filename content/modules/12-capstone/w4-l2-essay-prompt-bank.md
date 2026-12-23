@@ -25,6 +25,10 @@ Each of the fifteen prompts has three parts:
 
 For example, "Is habit the secret of self-change?" draws on Modules 5, 12 (week 2) and 4. The tension is between the habit evidence (Lally, Wood) and the failures of willpower research and the weak nudge literature.
 
+Choose by curiosity, not by what seems easiest. A prompt you find comfortable usually means you already have a side, and the essay turns into a defence of it. A prompt that makes you slightly uneasy, because you can feel the pull of both sides of the tension, is the one most likely to change your mind, and changing your mind is the point. "How much of who you are is chosen?" is a good example: it asks you to set behavioural genetics and temperament from Modules 2 and 6 against the free-will debates in Module 10, and neither side wins easily.
+
+Notice too that several prompts mix levels of explanation. "Does culture change the brain?" sits between biology and social psychology, and the tools from [what is a model of the mind?](/modules/12-capstone/w3-l1-what-is-a-model-of-mind) will help you keep those levels apart.
+
 Use the matchmaker below. Set how much each area interests you, pick a prompt, and it shows you the tension and which lessons to reread first.
 
 ```viz

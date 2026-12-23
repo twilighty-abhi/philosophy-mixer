@@ -1,0 +1,83 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "After finishing this course, what can you responsibly do with what you learned about mental disorders?",
+      "options": [
+        "Diagnose friends and family when their behaviour fits a description",
+        "Discuss disorders and the evidence about them, without diagnosing other people",
+        "Use online checklists to confirm a diagnosis",
+        "Nothing, because the topic is too complex for a course"
+      ],
+      "answer": 1,
+      "explain": "Diagnosis needs structured assessment, history and training, and even clinicians disagree. A course equips you to understand concepts and evidence, not to label people."
+    },
+    {
+      "id": "q2",
+      "q": "Which is the best quick test of whether an influence technique is ethical?",
+      "options": [
+        "Whether it works quickly",
+        "Whether it is legal",
+        "Whether the person would endorse it if they knew exactly what you were doing",
+        "Whether it is cheap to use"
+      ],
+      "answer": 2,
+      "explain": "The transparency test catches most manipulation. It sits alongside consent (can they say no?), truth and mutual benefit."
+    },
+    {
+      "id": "q3",
+      "q": "What does WEIRD stand for?",
+      "options": [
+        "Western, educated, industrialised, rich, democratic",
+        "World, ethics, ideas, research, data",
+        "Weakly evidenced, irrelevant research designs",
+        "Wide, early, intense, rapid, deep"
+      ],
+      "answer": 0,
+      "explain": "Henrich, Heine and Norenzayan (2010) argued that most behavioural-science samples come from such societies, which are unusual in many respects, so findings should be generalised with care."
+    },
+    {
+      "id": "q4",
+      "q": "Bond and DePaulo's meta-analysis found that people judge truths and lies correctly about 54% of the time. What follows for everyday life?",
+      "options": [
+        "Body language reliably reveals lies once you know what to look for",
+        "A suspicion that someone is lying is a weak hint, best treated as a reason to ask",
+        "People are worse than chance at spotting lies",
+        "Lie detection is accurate for truths and lies equally"
+      ],
+      "answer": 1,
+      "explain": "54% is only a little above the 50% of pure guessing (61% for truths, 47% for lies). Treat readings of other people as hypotheses."
+    },
+    {
+      "id": "q5",
+      "q": "Someone you know seems to be in serious distress. What is the right resource?",
+      "options": [
+        "A personality quiz to understand what is going on",
+        "The course glossary",
+        "An online debate about their symptoms",
+        "A qualified clinician or a local crisis service"
+      ],
+      "answer": 3,
+      "explain": "Psychology knowledge is not therapy. In distress, the right help comes from qualified professionals or crisis services."
+    }
+  ],
+  "written": {
+    "prompt": "Write your 12-month learning plan in five bullet points. For each, say what you will do and how you will know it is working.",
+    "guidance": "A good plan chooses a depth track (clinical, cognitive neuroscience, social and influence, or philosophy of mind), names a reading rhythm such as one core book per quarter, keeps weekly spaced review of cards, includes at least one self-experiment with a protocol written in advance, and schedules synthesis essays and monthly scoring of personal-model predictions. Strong answers include a way to check progress (for example a quarterly \"what have I stopped believing?\" review) and a source of corrections such as replication databases."
+  },
+  "cards": [
+    { "id": "c1", "front": "Why should you not diagnose others from a course?", "back": "Diagnosis needs training, structured assessment and consent; an untrained label is unreliable and can harm." },
+    { "id": "c2", "front": "What are the four practical tests for ethical influence?", "back": "Transparency, consent, truthfulness and mutual benefit." },
+    { "id": "c3", "front": "What does WEIRD stand for?", "back": "Western, educated, industrialised, rich, democratic: the societies most research samples come from." },
+    { "id": "c4", "front": "How accurate are people at detecting lies, on average?", "back": "About 54%, where 50% is chance (Bond and DePaulo 2006)." },
+    { "id": "c5", "front": "Name four general principles in the APA ethics code.", "back": "Any four of: beneficence and non-maleficence, fidelity, integrity, justice, respect for people's rights and dignity." },
+    { "id": "c6", "front": "Why does every lesson carry a replication badge?", "back": "Many findings are weaker than textbooks suggest; the badge shows how well each has held up." },
+    { "id": "c7", "front": "What is a calibrated stance?", "back": "Saying how confident you are and why, including \"the evidence is mixed\" or \"I do not know\"." },
+    { "id": "c8", "front": "What is the quarterly belief check?", "back": "Ask what you believed before that you no longer believe, and what evidence changed your mind." }
+  ],
+  "reflection": "Think of a time you used a psychological term about someone else (\"she's a narcissist\", \"that's just confirmation bias\"). Looking back with what you know now, was it a description backed by evidence, or a label? What would you say instead?",
+  "deeper": [
+    { "kind": "Paper", "title": "Bond and DePaulo (2006), Accuracy of deception judgments", "url": "https://doi.org/10.1207/s15327957pspr1003_2", "why": "The meta-analysis behind the limits on reading other people." },
+    { "kind": "Text", "title": "American Psychological Association, Ethical Principles of Psychologists and Code of Conduct", "url": "https://www.apa.org/ethics/code", "why": "The professional code whose general principles underlie the four practical tests. Free to read." }
+  ]
+}

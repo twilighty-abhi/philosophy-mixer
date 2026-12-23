@@ -3,6 +3,8 @@
 import type { ComponentType } from "react";
 import { CalibrationQuiz } from "./b-calibration-quiz";
 import { EssayPlanner } from "./b-essay-planner";
+import { EthicsCheck } from "./b-ethics-check";
+import { EvidenceLimitsSorter } from "./b-evidence-limits-sorter";
 import { ModelBuilder } from "./b-model-builder";
 import { ModuleMap } from "./b-module-map";
 import { PredictionLedger } from "./b-prediction-ledger";
@@ -25,4 +27,6 @@ export const unit: Record<string, ComponentType<any>> = {
   "capstone-relation-sorter": RelationSorter,
   "capstone-prompt-picker": PromptPicker,
   "capstone-essay-planner": EssayPlanner,
+  "capstone-evidence-limits-sorter": EvidenceLimitsSorter,
+  "capstone-influence-ethics-check": EthicsCheck,
 };

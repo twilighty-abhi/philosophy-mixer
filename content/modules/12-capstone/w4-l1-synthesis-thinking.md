@@ -90,6 +90,8 @@ Findings are not equal. A replicated meta-analysis counts for more than a single
 
 Ego depletion is a clear example of evidence changing a field, covered in [ego depletion and the willpower debate](/modules/05-emotion-motivation/w5-l2-ego-depletion-and-willpower). Every lesson in this course carries an evidence badge. Your synthesis should show them.
 
+The type of evidence matters as much as the badge. An experiment that changes one thing and measures the result can support a causal claim. A correlation cannot do that on its own, as [correlation and causation](/modules/00-orientation/w2-l2-correlation-and-causation) showed: two things that rise together may both be driven by a third. A meta-analysis pools many studies, which makes it stronger than any one of them, but only as strong as the studies it pools. A theory or framework, like Tinbergen's questions, is not evidence at all; it is a way of organising evidence. When you write a claim-evidence-limits card, name the type, because it tells the reader what kind of claim the evidence can carry.
+
 ```myth
 Myth: More citations make a stronger argument.
 Fact: Quality, replication status and relevance matter far more than the count. Three replicated findings beat ten studies that were never retested.

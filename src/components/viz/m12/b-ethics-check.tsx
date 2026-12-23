@@ -33,9 +33,9 @@ const SCENARIOS: { title: string; text: string; model: Record<Test, Answer>; dis
   },
   {
     title: "The opening offer",
-    text: "Selling your car, you open with a price above what you expect to get, knowing that first offers can anchor negotiations. Everything you say about the car is accurate.",
+    text: "Selling your car, you open with a price above what you expect to get, hoping the high number will anchor the buyer's sense of the price. Everything you say about the car is accurate.",
     model: { know: "unsure", no: "yes", truth: "yes", mutual: "unsure" },
-    discussion: "A harder case. The buyer can walk away and nothing is false, and opening high is a widely understood part of bargaining. Whether they would endorse being anchored is debatable. Reasonable people disagree here, which is the point: some cases sit near the line between persuasion and manipulation.",
+    discussion: "A harder case. The buyer can walk away, nothing is false, and the buyer can see that it is only an opening offer. Whether they would endorse being anchored is debatable. Reasonable people disagree here, which is the point: some cases sit near the line between persuasion and manipulation.",
   },
   {
     title: "The hidden survey nudge",

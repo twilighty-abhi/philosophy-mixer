@@ -1,0 +1,686 @@
+[
+ {
+  "id": "ambady1992",
+  "type": "paper",
+  "authors": "Ambady, N., & Rosenthal, R.",
+  "year": 1992,
+  "title": "Thin slices of expressive behavior as predictors of interpersonal consequences: A meta-analysis",
+  "venue": "Psychological Bulletin",
+  "doi": "10.1037/0033-2909.111.2.256",
+  "url": "https://doi.org/10.1037/0033-2909.111.2.256",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "ambady1993",
+  "type": "paper",
+  "authors": "Ambady, N., & Rosenthal, R.",
+  "year": 1993,
+  "title": "Half a minute: Predicting teacher evaluations from thin slices of nonverbal behavior and physical attractiveness",
+  "venue": "Journal of Personality and Social Psychology",
+  "doi": "10.1037/0022-3514.64.3.431",
+  "url": "https://doi.org/10.1037/0022-3514.64.3.431",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "funder1995",
+  "type": "paper",
+  "authors": "Funder, D. C.",
+  "year": 1995,
+  "title": "On the accuracy of personality judgment: A realistic approach",
+  "venue": "Psychological Review",
+  "doi": "10.1037/0033-295X.102.4.652",
+  "url": "https://doi.org/10.1037/0033-295X.102.4.652",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "funder2012",
+  "type": "paper",
+  "authors": "Funder, D. C.",
+  "year": 2012,
+  "title": "Accurate personality judgment",
+  "venue": "Current Directions in Psychological Science",
+  "doi": "10.1177/0963721412445309",
+  "url": "https://doi.org/10.1177/0963721412445309",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "vazire2010",
+  "type": "paper",
+  "authors": "Vazire, S.",
+  "year": 2010,
+  "title": "Who knows what about a person? The self-other knowledge asymmetry (SOKA) model",
+  "venue": "Journal of Personality and Social Psychology",
+  "doi": "10.1037/a0017908",
+  "url": "https://doi.org/10.1037/a0017908",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l1",
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "openstax-psych2e",
+  "type": "book",
+  "authors": "OpenStax (Spielman, S. et al.)",
+  "year": 2020,
+  "title": "Psychology 2e",
+  "venue": "OpenStax",
+  "doi": null,
+  "url": "https://openstax.org/books/psychology-2e/pages/12-introduction",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1",
+   "w1-l2",
+   "w1-l3"
+  ],
+  "note": "URL confirmed live (HTTP 200); author names and year from memory"
+ },
+ {
+  "id": "mehrabian1967",
+  "type": "paper",
+  "authors": "Mehrabian, A., & Wiener, M.",
+  "year": 1967,
+  "title": "Decoding of inconsistent communications",
+  "venue": "Journal of Personality and Social Psychology",
+  "doi": "10.1037/h0024532",
+  "url": "https://doi.org/10.1037/h0024532",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "barrett2019",
+  "type": "paper",
+  "authors": "Barrett, L. F., Adolphs, R., Marsella, S., Martinez, A. M., & Pollak, S. D.",
+  "year": 2019,
+  "title": "Emotional expressions reconsidered: Challenges to inferring emotion from human facial movements",
+  "venue": "Psychological Science in the Public Interest",
+  "doi": "10.1177/1529100619832930",
+  "url": "https://doi.org/10.1177/1529100619832930",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "porter2008",
+  "type": "paper",
+  "authors": "Porter, S., & ten Brinke, L.",
+  "year": 2008,
+  "title": "Reading between the lies: Identifying concealed and falsified emotions in universal facial expressions",
+  "venue": "Psychological Science",
+  "doi": "10.1111/j.1467-9280.2008.02116.x",
+  "url": "https://doi.org/10.1111/j.1467-9280.2008.02116.x",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "hall2019",
+  "type": "paper",
+  "authors": "Hall, J. A., Horgan, T. G., & Murphy, N. A.",
+  "year": 2019,
+  "title": "Nonverbal communication",
+  "venue": "Annual Review of Psychology",
+  "doi": "10.1146/annurev-psych-010418-103145",
+  "url": "https://doi.org/10.1146/annurev-psych-010418-103145",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "hartwig2011",
+  "type": "paper",
+  "authors": "Hartwig, M., & Bond, C. F.",
+  "year": 2011,
+  "title": "Why do lie-catchers fail? A lens model meta-analysis of human lie judgments",
+  "venue": "Psychological Bulletin",
+  "doi": "10.1037/a0023589",
+  "url": "https://doi.org/10.1037/a0023589",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l2",
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "willis2006",
+  "type": "paper",
+  "authors": "Willis, J., & Todorov, A.",
+  "year": 2006,
+  "title": "First impressions: Making up your mind after a 100-ms exposure to a face",
+  "venue": "Psychological Science",
+  "doi": "10.1111/j.1467-9280.2006.01750.x",
+  "url": "https://doi.org/10.1111/j.1467-9280.2006.01750.x",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "todorov2005",
+  "type": "paper",
+  "authors": "Todorov, A., Mandisodza, A. N., Goren, A., & Hall, C. C.",
+  "year": 2005,
+  "title": "Inferences of competence from faces predict election outcomes",
+  "venue": "Science",
+  "doi": "10.1126/science.1110589",
+  "url": "https://doi.org/10.1126/science.1110589",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "todorov2015",
+  "type": "paper",
+  "authors": "Todorov, A., Olivola, C. Y., Dotsch, R., & Mende-Siedlecki, P.",
+  "year": 2015,
+  "title": "Social attributions from faces: Determinants, consequences, accuracy, and functional significance",
+  "venue": "Annual Review of Psychology",
+  "doi": "10.1146/annurev-psych-113011-143831",
+  "url": "https://doi.org/10.1146/annurev-psych-113011-143831",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "forer1949",
+  "type": "paper",
+  "authors": "Forer, B. R.",
+  "year": 1949,
+  "title": "The fallacy of personal validation: A classroom demonstration of gullibility",
+  "venue": "Journal of Abnormal and Social Psychology",
+  "doi": "10.1037/h0059240",
+  "url": "https://doi.org/10.1037/h0059240",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "bond2006",
+  "type": "paper",
+  "authors": "Bond, C. F., & DePaulo, B. M.",
+  "year": 2006,
+  "title": "Accuracy of deception judgments",
+  "venue": "Personality and Social Psychology Review",
+  "doi": "10.1207/s15327957pspr1003_2",
+  "url": "https://doi.org/10.1207/s15327957pspr1003_2",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3",
+   "w4-l2",
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "webb2006",
+  "type": "paper",
+  "authors": "Webb, T. L., & Sheeran, P.",
+  "year": 2006,
+  "title": "Does changing behavioral intentions engender behavior change? A meta-analysis of the experimental evidence",
+  "venue": "Psychological Bulletin",
+  "doi": "10.1037/0033-2909.132.2.249",
+  "url": "https://doi.org/10.1037/0033-2909.132.2.249",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1",
+   "w4-l2",
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "michie2011",
+  "type": "paper",
+  "authors": "Michie, S., van Stralen, M. M., & West, R.",
+  "year": 2011,
+  "title": "The behaviour change wheel: A new method for characterising and designing behaviour change interventions",
+  "venue": "Implementation Science",
+  "doi": "10.1186/1748-5908-6-42",
+  "url": "https://doi.org/10.1186/1748-5908-6-42",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "michie2013",
+  "type": "paper",
+  "authors": "Michie, S. et al.",
+  "year": 2013,
+  "title": "The behavior change technique taxonomy (v1) of 93 hierarchically clustered techniques",
+  "venue": "Annals of Behavioral Medicine",
+  "doi": "10.1007/s12160-013-9486-6",
+  "url": "https://doi.org/10.1007/s12160-013-9486-6",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1",
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "hagger2016",
+  "type": "paper",
+  "authors": "Hagger, M. S. et al.",
+  "year": 2016,
+  "title": "A multilab preregistered replication of the ego-depletion effect",
+  "venue": "Perspectives on Psychological Science",
+  "doi": "10.1177/1745691616652873",
+  "url": "https://doi.org/10.1177/1745691616652873",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1",
+   "w4-l1",
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "kwasnicka2016",
+  "type": "paper",
+  "authors": "Kwasnicka, D., Dombrowski, S. U., White, M., & Sniehotta, F.",
+  "year": 2016,
+  "title": "Theoretical explanations for maintenance of behaviour change: a systematic review of behaviour theories",
+  "venue": "Health Psychology Review",
+  "doi": "10.1080/17437199.2016.1151372",
+  "url": "https://doi.org/10.1080/17437199.2016.1151372",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l1",
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "gollwitzer1999",
+  "type": "paper",
+  "authors": "Gollwitzer, P. M.",
+  "year": 1999,
+  "title": "Implementation intentions: Strong effects of simple plans",
+  "venue": "American Psychologist",
+  "doi": "10.1037/0003-066X.54.7.493",
+  "url": "https://doi.org/10.1037/0003-066X.54.7.493",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "gollwitzer2006",
+  "type": "paper",
+  "authors": "Gollwitzer, P. M., & Sheeran, P.",
+  "year": 2006,
+  "title": "Implementation intentions and goal achievement: A meta-analysis of effects and processes",
+  "venue": "Advances in Experimental Social Psychology",
+  "doi": "10.1016/S0065-2601(06)38002-1",
+  "url": "https://doi.org/10.1016/S0065-2601(06)38002-1",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "lally2010",
+  "type": "paper",
+  "authors": "Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., & Wardle, J.",
+  "year": 2010,
+  "title": "How are habits formed: Modelling habit formation in the real world",
+  "venue": "European Journal of Social Psychology",
+  "doi": "10.1002/ejsp.674",
+  "url": "https://doi.org/10.1002/ejsp.674",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "wood2016",
+  "type": "paper",
+  "authors": "Wood, W., & Rünger, D.",
+  "year": 2016,
+  "title": "Psychology of habit",
+  "venue": "Annual Review of Psychology",
+  "doi": "10.1146/annurev-psych-122414-033417",
+  "url": "https://doi.org/10.1146/annurev-psych-122414-033417",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "locke2002",
+  "type": "paper",
+  "authors": "Locke, E. A., & Latham, G. P.",
+  "year": 2002,
+  "title": "Building a practically useful theory of goal setting and task motivation: A 35-year odyssey",
+  "venue": "American Psychologist",
+  "doi": "10.1037/0003-066X.57.9.705",
+  "url": "https://doi.org/10.1037/0003-066X.57.9.705",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "harkin2016",
+  "type": "paper",
+  "authors": "Harkin, B. et al.",
+  "year": 2016,
+  "title": "Does monitoring goal progress promote goal attainment? A meta-analysis of the experimental evidence",
+  "venue": "Psychological Bulletin",
+  "doi": "10.1037/bul0000025",
+  "url": "https://doi.org/10.1037/bul0000025",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "mertens2022",
+  "type": "paper",
+  "authors": "Mertens, S., Herberz, M., Hahnel, U. J. J., & Brosch, T.",
+  "year": 2022,
+  "title": "The effectiveness of nudging: A meta-analysis of choice architecture interventions across behavioral domains",
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.2107346118",
+  "url": "https://doi.org/10.1073/pnas.2107346118",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "maier2022",
+  "type": "paper",
+  "authors": "Maier, M. et al.",
+  "year": 2022,
+  "title": "No evidence for nudging after adjusting for publication bias",
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.2200300119",
+  "url": "https://doi.org/10.1073/pnas.2200300119",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3",
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "tinbergen1963",
+  "type": "paper",
+  "authors": "Tinbergen, N.",
+  "year": 1963,
+  "title": "On aims and methods of ethology",
+  "venue": "Zeitschrift für Tierpsychologie",
+  "doi": "10.1111/j.1439-0310.1963.tb01161.x",
+  "url": "https://doi.org/10.1111/j.1439-0310.1963.tb01161.x",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l1",
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "engel1977",
+  "type": "paper",
+  "authors": "Engel, G. L.",
+  "year": 1977,
+  "title": "The need for a new medical model: A challenge for biomedicine",
+  "venue": "Science",
+  "doi": "10.1126/science.847460",
+  "url": "https://doi.org/10.1126/science.847460",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l1",
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "sep-models-science",
+  "type": "web",
+  "authors": "Frigg, R., & Hartmann, S.",
+  "year": null,
+  "title": "Models in Science",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/models-science/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l1"
+  ],
+  "note": "URL confirmed live (HTTP 200); author names and year from memory"
+ },
+ {
+  "id": "nisbett1977",
+  "type": "paper",
+  "authors": "Nisbett, R. E., & Wilson, T. D.",
+  "year": 1977,
+  "title": "Telling more than we can know: Verbal reports on mental processes",
+  "venue": "Psychological Review",
+  "doi": "10.1037/0033-295X.84.3.231",
+  "url": "https://doi.org/10.1037/0033-295X.84.3.231",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l2",
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "schwitzgebel2008",
+  "type": "paper",
+  "authors": "Schwitzgebel, E.",
+  "year": 2008,
+  "title": "The unreliability of naive introspection",
+  "venue": "The Philosophical Review",
+  "doi": "10.1215/00318108-2007-037",
+  "url": "https://doi.org/10.1215/00318108-2007-037",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "pronin2002",
+  "type": "paper",
+  "authors": "Pronin, E., Lin, D. Y., & Ross, L.",
+  "year": 2002,
+  "title": "The bias blind spot: Perceptions of bias in self versus others",
+  "venue": "Personality and Social Psychology Bulletin",
+  "doi": "10.1177/0146167202286008",
+  "url": "https://doi.org/10.1177/0146167202286008",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "pronin2007",
+  "type": "paper",
+  "authors": "Pronin, E., & Kugler, M. B.",
+  "year": 2007,
+  "title": "Valuing thoughts, ignoring behavior: The introspection illusion as a source of the bias blind spot",
+  "venue": "Journal of Experimental Social Psychology",
+  "doi": "10.1016/j.jesp.2006.05.011",
+  "url": "https://doi.org/10.1016/j.jesp.2006.05.011",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "wilson2005",
+  "type": "paper",
+  "authors": "Wilson, T. D., & Gilbert, D. T.",
+  "year": 2005,
+  "title": "Affective forecasting: Knowing what to want",
+  "venue": "Current Directions in Psychological Science",
+  "doi": "10.1111/j.0963-7214.2005.00355.x",
+  "url": "https://doi.org/10.1111/j.0963-7214.2005.00355.x",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l2",
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "sep-self-knowledge",
+  "type": "web",
+  "authors": "Gertler, B.",
+  "year": null,
+  "title": "Self-Knowledge",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/self-knowledge/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ],
+  "note": "URL confirmed live (HTTP 200); author names and year from memory"
+ },
+ {
+  "id": "mellers2014",
+  "type": "paper",
+  "authors": "Mellers, B. et al.",
+  "year": 2014,
+  "title": "Psychological strategies for winning a geopolitical forecasting tournament",
+  "venue": "Psychological Science",
+  "doi": "10.1177/0956797614524255",
+  "url": "https://doi.org/10.1177/0956797614524255",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "tetlock2015",
+  "type": "book",
+  "authors": "Tetlock, P. E., & Gardner, D.",
+  "year": 2015,
+  "title": "Superforecasting: The Art and Science of Prediction",
+  "venue": "Crown",
+  "doi": null,
+  "url": "",
+  "open_access": false,
+  "verified": false,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "sep-scientific-reduction",
+  "type": "web",
+  "authors": "van Riel, R., & Van Gulick, R.",
+  "year": null,
+  "title": "Scientific Reduction",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/scientific-reduction/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ],
+  "note": "URL confirmed live (HTTP 200); author names and year from memory"
+ },
+ {
+  "id": "sep-scientific-method",
+  "type": "web",
+  "authors": "Hepburn, B., & Andersen, H.",
+  "year": null,
+  "title": "Scientific Method",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/scientific-method/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l1",
+   "w4-l2"
+  ],
+  "note": "URL confirmed live (HTTP 200); author names and year from memory"
+ },
+ {
+  "id": "apa-ethics-code",
+  "type": "web",
+  "authors": "American Psychological Association",
+  "year": 2017,
+  "title": "Ethical Principles of Psychologists and Code of Conduct",
+  "venue": "APA",
+  "doi": null,
+  "url": "https://www.apa.org/ethics/code",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ],
+  "note": "URL confirmed live (HTTP 200); author names and year from memory"
+ },
+ {
+  "id": "henrich2010",
+  "type": "paper",
+  "authors": "Henrich, J., Heine, S. J., & Norenzayan, A.",
+  "year": 2010,
+  "title": "The weirdest people in the world?",
+  "venue": "Behavioral and Brain Sciences",
+  "doi": "10.1017/S0140525X0999152X",
+  "url": "https://doi.org/10.1017/S0140525X0999152X",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ }
+]

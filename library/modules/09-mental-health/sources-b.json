@@ -1,0 +1,1735 @@
+[
+  {
+    "id": "rosenhan1973",
+    "type": "paper",
+    "authors": "Rosenhan, D. L.",
+    "year": 1973,
+    "title": "On being sane in insane places",
+    "venue": "Science",
+    "doi": "10.1126/science.179.4070.250",
+    "url": "https://doi.org/10.1126/science.179.4070.250",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w5-l1"
+    ]
+  },
+  {
+    "id": "vanos2009",
+    "type": "paper",
+    "authors": "van Os, J., Linscott, R. J., Myin-Germeys, I., Delespaul, P., Krabbendam, L.",
+    "year": 2009,
+    "title": "A systematic review and meta-analysis of the psychosis continuum: evidence for a psychosis proneness-persistence-impairment model of psychotic disorder",
+    "venue": "Psychological Medicine",
+    "doi": "10.1017/S0033291708003814",
+    "url": "https://doi.org/10.1017/S0033291708003814",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w5-l1"
+    ]
+  },
+  {
+    "id": "sullivan2003",
+    "type": "paper",
+    "authors": "Sullivan, P. F., Kendler, K. S., Neale, M. C.",
+    "year": 2003,
+    "title": "Schizophrenia as a complex trait: evidence from a meta-analysis of twin studies",
+    "venue": "Archives of General Psychiatry",
+    "doi": "10.1001/archpsyc.60.12.1187",
+    "url": "https://doi.org/10.1001/archpsyc.60.12.1187",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w5-l1",
+      "w5-l2"
+    ]
+  },
+  {
+    "id": "powers2017",
+    "type": "paper",
+    "authors": "Powers, A. R., Mathys, C., Corlett, P. R.",
+    "year": 2017,
+    "title": "Pavlovian conditioning-induced hallucinations result from overweighting of perceptual priors",
+    "venue": "Science",
+    "doi": "10.1126/science.aan3458",
+    "url": "https://doi.org/10.1126/science.aan3458",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w5-l1"
+    ]
+  },
+  {
+    "id": "johns2004",
+    "type": "paper",
+    "authors": "Johns, L. C., et al.",
+    "year": 2004,
+    "title": "Prevalence and correlates of self-reported psychotic symptoms in the British population",
+    "venue": "British Journal of Psychiatry",
+    "doi": "10.1192/bjp.185.4.298",
+    "url": "https://doi.org/10.1192/bjp.185.4.298",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w5-l1"
+    ]
+  },
+  {
+    "id": "trubetskoy2022",
+    "type": "paper",
+    "authors": "Trubetskoy, V., et al.",
+    "year": 2022,
+    "title": "Mapping genomic loci implicates genes and synaptic biology in schizophrenia",
+    "venue": "Nature",
+    "doi": "10.1038/s41586-022-04434-5",
+    "url": "https://doi.org/10.1038/s41586-022-04434-5",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w5-l2"
+    ]
+  },
+  {
+    "id": "sekar2016",
+    "type": "paper",
+    "authors": "Sekar, A., et al.",
+    "year": 2016,
+    "title": "Schizophrenia risk from complex variation of complement component 4",
+    "venue": "Nature",
+    "doi": "10.1038/nature16549",
+    "url": "https://doi.org/10.1038/nature16549",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w5-l2"
+    ]
+  },
+  {
+    "id": "howes2009",
+    "type": "paper",
+    "authors": "Howes, O. D., Kapur, S.",
+    "year": 2009,
+    "title": "The dopamine hypothesis of schizophrenia: version III - the final common pathway",
+    "venue": "Schizophrenia Bulletin",
+    "doi": "10.1093/schbul/sbp006",
+    "url": "https://doi.org/10.1093/schbul/sbp006",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w5-l2"
+    ]
+  },
+  {
+    "id": "diforti2019",
+    "type": "paper",
+    "authors": "Di Forti, M., et al.",
+    "year": 2019,
+    "title": "The contribution of cannabis use to variation in the incidence of psychotic disorder across Europe (EU-GEI)",
+    "venue": "The Lancet Psychiatry",
+    "doi": "10.1016/S2215-0366(19)30048-3",
+    "url": "https://doi.org/10.1016/S2215-0366(19)30048-3",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w5-l2"
+    ]
+  },
+  {
+    "id": "huhn2019",
+    "type": "paper",
+    "authors": "Huhn, M., et al.",
+    "year": 2019,
+    "title": "Comparative efficacy and tolerability of 32 oral antipsychotics for the acute treatment of adults with multi-episode schizophrenia: a systematic review and network meta-analysis",
+    "venue": "The Lancet",
+    "doi": "10.1016/S0140-6736(19)31135-3",
+    "url": "https://doi.org/10.1016/S0140-6736(19)31135-3",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w5-l2"
+    ]
+  },
+  {
+    "id": "varese2012",
+    "type": "paper",
+    "authors": "Varese, F., Smeets, F., Drukker, M., Lieverse, R., Lataster, T., Viechtbauer, W., Read, J., van Os, J., & Bentall, R. P.",
+    "year": 2012,
+    "title": "Childhood adversities increase the risk of psychosis: a meta-analysis of patient-control, prospective- and cross-sectional cohort studies",
+    "venue": "Schizophrenia Bulletin",
+    "doi": "10.1093/schbul/sbs050",
+    "url": "https://doi.org/10.1093/schbul/sbs050",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w5-l2"
+    ]
+  },
+  {
+    "id": "jauhar2014",
+    "type": "paper",
+    "authors": "Jauhar, S., et al.",
+    "year": 2014,
+    "title": "Cognitive-behavioural therapy for the symptoms of schizophrenia: systematic review and meta-analysis with examination of potential bias",
+    "venue": "British Journal of Psychiatry",
+    "doi": "10.1192/bjp.bp.112.116285",
+    "url": "https://doi.org/10.1192/bjp.bp.112.116285",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w5-l2"
+    ]
+  },
+  {
+    "id": "kane2016",
+    "type": "paper",
+    "authors": "Kane, J. M., et al.",
+    "year": 2016,
+    "title": "Comprehensive versus usual community care for first-episode psychosis: 2-year outcomes from the NIMH RAISE Early Treatment Program",
+    "venue": "American Journal of Psychiatry",
+    "doi": "10.1176/appi.ajp.2015.15050632",
+    "url": "https://doi.org/10.1176/appi.ajp.2015.15050632",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w5-l2"
+    ]
+  },
+  {
+    "id": "jaaskelainen2013",
+    "type": "paper",
+    "authors": "Jääskeläinen, E., et al.",
+    "year": 2013,
+    "title": "A systematic review and meta-analysis of recovery in schizophrenia",
+    "venue": "Schizophrenia Bulletin",
+    "doi": "10.1093/schbul/sbs130",
+    "url": "https://doi.org/10.1093/schbul/sbs130",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w5-l2"
+    ]
+  },
+  {
+    "id": "wunderink2013",
+    "type": "paper",
+    "authors": "Wunderink, L., et al.",
+    "year": 2013,
+    "title": "Recovery in remitted first-episode psychosis at 7 years of follow-up of an early dose reduction/discontinuation or maintenance treatment strategy",
+    "venue": "JAMA Psychiatry",
+    "doi": "10.1001/jamapsychiatry.2013.19",
+    "url": "https://doi.org/10.1001/jamapsychiatry.2013.19",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w5-l2"
+    ]
+  },
+  {
+    "id": "tyrer2015",
+    "type": "paper",
+    "authors": "Tyrer, P., Reed, G. M., Crawford, M. J.",
+    "year": 2015,
+    "title": "Classification, assessment, prevalence, and effect of personality disorder",
+    "venue": "The Lancet",
+    "doi": "10.1016/S0140-6736(14)61995-4",
+    "url": "https://doi.org/10.1016/S0140-6736(14)61995-4",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w5-l3"
+    ]
+  },
+  {
+    "id": "kotov2017",
+    "type": "paper",
+    "authors": "Kotov, R., et al.",
+    "year": 2017,
+    "title": "The Hierarchical Taxonomy of Psychopathology (HiTOP): a dimensional alternative to traditional nosologies",
+    "venue": "Journal of Abnormal Psychology",
+    "doi": "10.1037/abn0000258",
+    "url": "https://doi.org/10.1037/abn0000258",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w5-l3"
+    ]
+  },
+  {
+    "id": "linehan1991",
+    "type": "paper",
+    "authors": "Linehan, M. M., Armstrong, H. E., Suarez, A., Allmon, D., Heard, H. L.",
+    "year": 1991,
+    "title": "Cognitive-behavioral treatment of chronically parasuicidal borderline patients",
+    "venue": "Archives of General Psychiatry",
+    "doi": "10.1001/archpsyc.1991.01810360024003",
+    "url": "https://doi.org/10.1001/archpsyc.1991.01810360024003",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w5-l3",
+      "w6-l3"
+    ]
+  },
+  {
+    "id": "stoffers2012",
+    "type": "paper",
+    "authors": "Stoffers-Winterling, J. M., et al.",
+    "year": 2012,
+    "title": "Psychological therapies for people with borderline personality disorder",
+    "venue": "Cochrane Database of Systematic Reviews",
+    "doi": "10.1002/14651858.CD005652.pub2",
+    "url": "https://doi.org/10.1002/14651858.CD005652.pub2",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w5-l3"
+    ]
+  },
+  {
+    "id": "zanarini2012",
+    "type": "paper",
+    "authors": "Zanarini, M. C., et al.",
+    "year": 2012,
+    "title": "Attainment and stability of sustained symptomatic remission and recovery among patients with borderline personality disorder and axis II comparison subjects: a 16-year prospective follow-up study",
+    "venue": "American Journal of Psychiatry",
+    "doi": "10.1176/appi.ajp.2011.11101550",
+    "url": "https://doi.org/10.1176/appi.ajp.2011.11101550",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w5-l3"
+    ]
+  },
+  {
+    "id": "paulhus2002",
+    "type": "paper",
+    "authors": "Paulhus, D. L., Williams, K. M.",
+    "year": 2002,
+    "title": "The Dark Triad of personality: narcissism, Machiavellianism, and psychopathy",
+    "venue": "Journal of Research in Personality",
+    "doi": "10.1016/S0092-6566(02)00505-6",
+    "url": "https://doi.org/10.1016/S0092-6566(02)00505-6",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w6-l1"
+    ]
+  },
+  {
+    "id": "skeem2011",
+    "type": "paper",
+    "authors": "Skeem, J. L., Polaschek, D. L. L., Patrick, C. J., Lilienfeld, S. O.",
+    "year": 2011,
+    "title": "Psychopathic personality: bridging the gap between scientific evidence and public policy",
+    "venue": "Psychological Science in the Public Interest",
+    "doi": "10.1177/1529100611426706",
+    "url": "https://doi.org/10.1177/1529100611426706",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w6-l1"
+    ]
+  },
+  {
+    "id": "moshagen2018",
+    "type": "paper",
+    "authors": "Moshagen, M., Hilbig, B. E., Zettler, I.",
+    "year": 2018,
+    "title": "The dark core of personality",
+    "venue": "Psychological Review",
+    "doi": "10.1037/rev0000111",
+    "url": "https://doi.org/10.1037/rev0000111",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w6-l1"
+    ]
+  },
+  {
+    "id": "muris2017",
+    "type": "paper",
+    "authors": "Muris, P., Merckelbach, H., Otgaar, H., Meijer, E.",
+    "year": 2017,
+    "title": "The malevolent side of human nature: a meta-analysis and critical review of the literature on the Dark Triad",
+    "venue": "Perspectives on Psychological Science",
+    "doi": "10.1177/1745691616666070",
+    "url": "https://doi.org/10.1177/1745691616666070",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w6-l1"
+    ]
+  },
+  {
+    "id": "hofmann2012",
+    "type": "paper",
+    "authors": "Hofmann, S. G., Asnaani, A., Vonk, I. J. J., Sawyer, A. T., Fang, A.",
+    "year": 2012,
+    "title": "The efficacy of cognitive behavioral therapy: a review of meta-analyses",
+    "venue": "Cognitive Therapy and Research",
+    "doi": "10.1007/s10608-012-9476-1",
+    "url": "https://doi.org/10.1007/s10608-012-9476-1",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w6-l2"
+    ]
+  },
+  {
+    "id": "cuijpers2023",
+    "type": "paper",
+    "authors": "Cuijpers, P., et al.",
+    "year": 2023,
+    "title": "Cognitive behavior therapy vs. control conditions, other psychotherapies, pharmacotherapies and combined treatment for depression: a comprehensive meta-analysis including 409 trials with 52,702 patients",
+    "venue": "World Psychiatry",
+    "doi": "10.1002/wps.21069",
+    "url": "https://doi.org/10.1002/wps.21069",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w6-l2"
+    ]
+  },
+  {
+    "id": "shedler2010",
+    "type": "paper",
+    "authors": "Shedler, J.",
+    "year": 2010,
+    "title": "The efficacy of psychodynamic psychotherapy",
+    "venue": "American Psychologist",
+    "doi": "10.1037/a0018378",
+    "url": "https://doi.org/10.1037/a0018378",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w6-l2"
+    ]
+  },
+  {
+    "id": "leichsenring2008",
+    "type": "paper",
+    "authors": "Leichsenring, F., Rabung, S.",
+    "year": 2008,
+    "title": "Effectiveness of long-term psychodynamic psychotherapy: a meta-analysis",
+    "venue": "JAMA",
+    "doi": "10.1001/jama.300.13.1551",
+    "url": "https://doi.org/10.1001/jama.300.13.1551",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w6-l2"
+    ]
+  },
+  {
+    "id": "fluckiger2018",
+    "type": "paper",
+    "authors": "Flückiger, C., Del Re, A. C., Wampold, B. E., Horvath, A. O.",
+    "year": 2018,
+    "title": "The alliance in adult psychotherapy: a meta-analytic synthesis",
+    "venue": "Psychotherapy",
+    "doi": "10.1037/pst0000172",
+    "url": "https://doi.org/10.1037/pst0000172",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w6-l2"
+    ]
+  },
+  {
+    "id": "rosenzweig1936",
+    "type": "paper",
+    "authors": "Rosenzweig, S.",
+    "year": 1936,
+    "title": "Some implicit common factors in diverse methods of psychotherapy",
+    "venue": "American Journal of Orthopsychiatry",
+    "doi": null,
+    "url": "https://www.canonsociaalwerk.eu/1936_dodo/1936,%20Rosenzweig,%20common%20factors%20OCR%20C.pdf",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w6-l2"
+    ],
+    "note": "Existence, journal, volume (6), issue (3) and pages (412-415) confirmed from bibliographic records and an OCR scan; no DOI found."
+  },
+  {
+    "id": "johnsen2015",
+    "type": "paper",
+    "authors": "Johnsen, T. J., Friborg, O.",
+    "year": 2015,
+    "title": "The effects of cognitive behavioral therapy as an anti-depressive treatment is falling: a meta-analysis",
+    "venue": "Psychological Bulletin",
+    "doi": "10.1037/bul0000015",
+    "url": "https://doi.org/10.1037/bul0000015",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w6-l2"
+    ]
+  },
+  {
+    "id": "ljotsson2017",
+    "type": "paper",
+    "authors": "Ljótsson, B., et al.",
+    "year": 2017,
+    "title": "The effects of cognitive-behavioral therapy for depression are not falling: a re-analysis of Johnsen and Friborg (2015)",
+    "venue": "Psychological Bulletin",
+    "doi": "10.1037/bul0000055",
+    "url": "https://doi.org/10.1037/bul0000055",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w6-l2"
+    ]
+  },
+  {
+    "id": "friborg2017",
+    "type": "paper",
+    "authors": "Friborg, O., Johnsen, T. J.",
+    "year": 2017,
+    "title": "The effect of cognitive-behavioral therapy as an antidepressive treatment is falling: reply to Ljótsson et al. (2017) and Cristea et al. (2017)",
+    "venue": "Psychological Bulletin",
+    "doi": "10.1037/bul0000090",
+    "url": "https://doi.org/10.1037/bul0000090",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w6-l2"
+    ]
+  },
+  {
+    "id": "teasdale2000",
+    "type": "paper",
+    "authors": "Teasdale, J. D., et al.",
+    "year": 2000,
+    "title": "Prevention of relapse/recurrence in major depression by mindfulness-based cognitive therapy",
+    "venue": "Journal of Consulting and Clinical Psychology",
+    "doi": "10.1037/0022-006X.68.4.615",
+    "url": "https://doi.org/10.1037/0022-006X.68.4.615",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w6-l3"
+    ]
+  },
+  {
+    "id": "kuyken2016",
+    "type": "paper",
+    "authors": "Kuyken, W., et al.",
+    "year": 2016,
+    "title": "Efficacy of mindfulness-based cognitive therapy in prevention of depressive relapse: an individual patient data meta-analysis from randomized trials",
+    "venue": "JAMA Psychiatry",
+    "doi": "10.1001/jamapsychiatry.2016.0076",
+    "url": "https://doi.org/10.1001/jamapsychiatry.2016.0076",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w6-l3"
+    ]
+  },
+  {
+    "id": "hayes2006",
+    "type": "paper",
+    "authors": "Hayes, S. C., Luoma, J. B., Bond, F. W., Masuda, A., Lillis, J.",
+    "year": 2006,
+    "title": "Acceptance and commitment therapy: model, processes and outcomes",
+    "venue": "Behaviour Research and Therapy",
+    "doi": "10.1016/j.brat.2005.06.006",
+    "url": "https://doi.org/10.1016/j.brat.2005.06.006",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w6-l3"
+    ]
+  },
+  {
+    "id": "atjak2015",
+    "type": "paper",
+    "authors": "A-Tjak, J. G. L., et al.",
+    "year": 2015,
+    "title": "A meta-analysis of the efficacy of acceptance and commitment therapy for clinically relevant mental and physical health problems",
+    "venue": "Psychotherapy and Psychosomatics",
+    "doi": "10.1159/000365764",
+    "url": "https://doi.org/10.1159/000365764",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w6-l3"
+    ]
+  },
+  {
+    "id": "vandam2018",
+    "type": "paper",
+    "authors": "Van Dam, N. T., et al.",
+    "year": 2018,
+    "title": "Mind the hype: a critical evaluation and prescriptive agenda for research on mindfulness and meditation",
+    "venue": "Perspectives on Psychological Science",
+    "doi": "10.1177/1745691617709589",
+    "url": "https://doi.org/10.1177/1745691617709589",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w6-l3"
+    ]
+  },
+  {
+    "id": "cipriani2018",
+    "type": "paper",
+    "authors": "Cipriani, A., et al.",
+    "year": 2018,
+    "title": "Comparative efficacy and acceptability of 21 antidepressant drugs for the acute treatment of adults with major depressive disorder: a systematic review and network meta-analysis",
+    "venue": "The Lancet",
+    "doi": "10.1016/S0140-6736(17)32802-7",
+    "url": "https://doi.org/10.1016/S0140-6736(17)32802-7",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w7-l1"
+    ]
+  },
+  {
+    "id": "kirsch2008",
+    "type": "paper",
+    "authors": "Kirsch, I., et al.",
+    "year": 2008,
+    "title": "Initial severity and antidepressant benefits: a meta-analysis of data submitted to the Food and Drug Administration",
+    "venue": "PLoS Medicine",
+    "doi": "10.1371/journal.pmed.0050045",
+    "url": "https://doi.org/10.1371/journal.pmed.0050045",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w7-l1"
+    ]
+  },
+  {
+    "id": "fournier2010",
+    "type": "paper",
+    "authors": "Fournier, J. C., et al.",
+    "year": 2010,
+    "title": "Antidepressant drug effects and depression severity: a patient-level meta-analysis",
+    "venue": "JAMA",
+    "doi": "10.1001/jama.2009.1943",
+    "url": "https://doi.org/10.1001/jama.2009.1943",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w7-l1"
+    ]
+  },
+  {
+    "id": "turner2008",
+    "type": "paper",
+    "authors": "Turner, E. H., et al.",
+    "year": 2008,
+    "title": "Selective publication of antidepressant trials and its influence on apparent efficacy",
+    "venue": "New England Journal of Medicine",
+    "doi": "10.1056/NEJMsa065779",
+    "url": "https://doi.org/10.1056/NEJMsa065779",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w7-l1"
+    ]
+  },
+  {
+    "id": "moncrieff2022",
+    "type": "paper",
+    "authors": "Moncrieff, J., Cooper, R. E., Stockmann, T., Amendola, S., Hengartner, M. P., Horowitz, M. A.",
+    "year": 2022,
+    "title": "The serotonin theory of depression: a systematic umbrella review of the evidence",
+    "venue": "Molecular Psychiatry",
+    "doi": "10.1038/s41380-022-01661-0",
+    "url": "https://doi.org/10.1038/s41380-022-01661-0",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w7-l1"
+    ]
+  },
+  {
+    "id": "jauhar2023",
+    "type": "paper",
+    "authors": "Jauhar, S., Cowen, P. J., & Browning, M.",
+    "year": 2023,
+    "title": "Fifty years on: serotonin and depression",
+    "venue": "Journal of Psychopharmacology",
+    "doi": "10.1177/02698811231161813",
+    "url": "https://doi.org/10.1177/02698811231161813",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w7-l1"
+    ]
+  },
+  {
+    "id": "rush2006",
+    "type": "paper",
+    "authors": "Rush, A. J., et al.",
+    "year": 2006,
+    "title": "Acute and longer-term outcomes in depressed outpatients requiring one or several treatment steps: a STAR*D report",
+    "venue": "American Journal of Psychiatry",
+    "doi": "10.1176/ajp.2006.163.11.1905",
+    "url": "https://doi.org/10.1176/ajp.2006.163.11.1905",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w7-l1"
+    ]
+  },
+  {
+    "id": "davies2019",
+    "type": "paper",
+    "authors": "Davies, J., Read, J.",
+    "year": 2019,
+    "title": "A systematic review into the incidence, severity and duration of antidepressant withdrawal effects: are guidelines evidence-based?",
+    "venue": "Addictive Behaviors",
+    "doi": "10.1016/j.addbeh.2018.08.027",
+    "url": "https://doi.org/10.1016/j.addbeh.2018.08.027",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w7-l1"
+    ]
+  },
+  {
+    "id": "lacasse2005",
+    "type": "paper",
+    "authors": "Lacasse, J. R., Leo, J.",
+    "year": 2005,
+    "title": "Serotonin and depression: a disconnect between the advertisements and the scientific literature",
+    "venue": "PLoS Medicine",
+    "doi": "10.1371/journal.pmed.0020392",
+    "url": "https://doi.org/10.1371/journal.pmed.0020392",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w7-l1"
+    ]
+  },
+  {
+    "id": "leucht2012",
+    "type": "paper",
+    "authors": "Leucht, S., et al.",
+    "year": 2012,
+    "title": "Putting the efficacy of psychiatric and general medicine medication into perspective: review of meta-analyses",
+    "venue": "British Journal of Psychiatry",
+    "doi": "10.1192/bjp.bp.111.096594",
+    "url": "https://doi.org/10.1192/bjp.bp.111.096594",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w7-l1"
+    ]
+  },
+  {
+    "id": "horowitz2019",
+    "type": "paper",
+    "authors": "Horowitz, M. A., Taylor, D.",
+    "year": 2019,
+    "title": "Tapering of SSRI treatment to mitigate withdrawal symptoms",
+    "venue": "The Lancet Psychiatry",
+    "doi": "10.1016/S2215-0366(19)30032-X",
+    "url": "https://doi.org/10.1016/S2215-0366(19)30032-X",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w7-l1"
+    ]
+  },
+  {
+    "id": "beecher1955",
+    "type": "paper",
+    "authors": "Beecher, H. K.",
+    "year": 1955,
+    "title": "The powerful placebo",
+    "venue": "JAMA",
+    "doi": "10.1001/jama.1955.02960340022006",
+    "url": "https://doi.org/10.1001/jama.1955.02960340022006",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w7-l2"
+    ]
+  },
+  {
+    "id": "hrobjartsson2010",
+    "type": "paper",
+    "authors": "Hróbjartsson, A., Gøtzsche, P. C.",
+    "year": 2010,
+    "title": "Placebo interventions for all clinical conditions",
+    "venue": "Cochrane Database of Systematic Reviews",
+    "doi": "10.1002/14651858.CD003974.pub3",
+    "url": "https://doi.org/10.1002/14651858.CD003974.pub3",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w7-l2"
+    ]
+  },
+  {
+    "id": "wager2004",
+    "type": "paper",
+    "authors": "Wager, T. D., et al.",
+    "year": 2004,
+    "title": "Placebo-induced changes in fMRI in the anticipation and experience of pain",
+    "venue": "Science",
+    "doi": "10.1126/science.1093065",
+    "url": "https://doi.org/10.1126/science.1093065",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w7-l2"
+    ]
+  },
+  {
+    "id": "kaptchuk2010",
+    "type": "paper",
+    "authors": "Kaptchuk, T. J., et al.",
+    "year": 2010,
+    "title": "Placebos without deception: a randomized controlled trial in irritable bowel syndrome",
+    "venue": "PLoS ONE",
+    "doi": "10.1371/journal.pone.0015591",
+    "url": "https://doi.org/10.1371/journal.pone.0015591",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w7-l2"
+    ]
+  },
+  {
+    "id": "carvalho2016",
+    "type": "paper",
+    "authors": "Carvalho, C., et al.",
+    "year": 2016,
+    "title": "Open-label placebo treatment in chronic low back pain: a randomized controlled trial",
+    "venue": "Pain",
+    "doi": "10.1097/j.pain.0000000000000700",
+    "url": "https://doi.org/10.1097/j.pain.0000000000000700",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w7-l2"
+    ]
+  },
+  {
+    "id": "vonwernsdorff2021",
+    "type": "paper",
+    "authors": "von Wernsdorff, M., Loef, M., Tuschen-Caffier, B., Schmidt, S.",
+    "year": 2021,
+    "title": "Effects of open-label placebos in clinical trials: a systematic review and meta-analysis",
+    "venue": "Scientific Reports",
+    "doi": "10.1038/s41598-021-83148-6",
+    "url": "https://doi.org/10.1038/s41598-021-83148-6",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w7-l2"
+    ]
+  },
+  {
+    "id": "kamhansen2014",
+    "type": "paper",
+    "authors": "Kam-Hansen, S., et al.",
+    "year": 2014,
+    "title": "Altered placebo and drug labeling changes the outcome of episodic migraine attacks",
+    "venue": "Science Translational Medicine",
+    "doi": "10.1126/scitranslmed.3006175",
+    "url": "https://doi.org/10.1126/scitranslmed.3006175",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w7-l2"
+    ]
+  },
+  {
+    "id": "colloca2020",
+    "type": "paper",
+    "authors": "Colloca, L., Barsky, A. J.",
+    "year": 2020,
+    "title": "Placebo and nocebo effects",
+    "venue": "New England Journal of Medicine",
+    "doi": "10.1056/NEJMra1907805",
+    "url": "https://doi.org/10.1056/NEJMra1907805",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w7-l2"
+    ]
+  },
+  {
+    "id": "seligman2000",
+    "type": "paper",
+    "authors": "Seligman, M. E. P., Csikszentmihalyi, M.",
+    "year": 2000,
+    "title": "Positive psychology: an introduction",
+    "venue": "American Psychologist",
+    "doi": "10.1037/0003-066X.55.1.5",
+    "url": "https://doi.org/10.1037/0003-066X.55.1.5",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w7-l3"
+    ]
+  },
+  {
+    "id": "fredrickson2005",
+    "type": "paper",
+    "authors": "Fredrickson, B. L., Losada, M. F.",
+    "year": 2005,
+    "title": "Positive affect and the complex dynamics of human flourishing",
+    "venue": "American Psychologist",
+    "doi": "10.1037/0003-066X.60.7.678",
+    "url": "https://doi.org/10.1037/0003-066X.60.7.678",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w7-l3"
+    ]
+  },
+  {
+    "id": "brown2013",
+    "type": "paper",
+    "authors": "Brown, N. J. L., Sokal, A. D., Friedman, H. L.",
+    "year": 2013,
+    "title": "The complex dynamics of wishful thinking: the critical positivity ratio",
+    "venue": "American Psychologist",
+    "doi": "10.1037/a0032850",
+    "url": "https://doi.org/10.1037/a0032850",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w7-l3"
+    ]
+  },
+  {
+    "id": "fredrickson2013",
+    "type": "paper",
+    "authors": "Fredrickson, B. L., et al.",
+    "year": 2013,
+    "title": "A functional genomic perspective on human well-being",
+    "venue": "PNAS",
+    "doi": "10.1073/pnas.1305419110",
+    "url": "https://doi.org/10.1073/pnas.1305419110",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w7-l3"
+    ]
+  },
+  {
+    "id": "brown2014",
+    "type": "paper",
+    "authors": "Brown, N. J. L., MacDonald, D. A., Samanta, M. P., Friedman, H. L., Coyne, J. C.",
+    "year": 2014,
+    "title": "A critical reanalysis of the relationship between genomics and well-being",
+    "venue": "PNAS",
+    "doi": "10.1073/pnas.1407057111",
+    "url": "https://doi.org/10.1073/pnas.1407057111",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w7-l3"
+    ]
+  },
+  {
+    "id": "kahneman2010",
+    "type": "paper",
+    "authors": "Kahneman, D., Deaton, A.",
+    "year": 2010,
+    "title": "High income improves evaluation of life but not emotional well-being",
+    "venue": "PNAS",
+    "doi": "10.1073/pnas.1011492107",
+    "url": "https://doi.org/10.1073/pnas.1011492107",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w7-l3"
+    ]
+  },
+  {
+    "id": "killingsworth2021",
+    "type": "paper",
+    "authors": "Killingsworth, M. A.",
+    "year": 2021,
+    "title": "Experienced well-being rises with income, even above $75,000 per year",
+    "venue": "PNAS",
+    "doi": "10.1073/pnas.2016976118",
+    "url": "https://doi.org/10.1073/pnas.2016976118",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w7-l3"
+    ]
+  },
+  {
+    "id": "killingsworth2023",
+    "type": "paper",
+    "authors": "Killingsworth, M. A., Kahneman, D., Mellers, B.",
+    "year": 2023,
+    "title": "Income and emotional well-being: a conflict resolved",
+    "venue": "PNAS",
+    "doi": "10.1073/pnas.2208661120",
+    "url": "https://doi.org/10.1073/pnas.2208661120",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w7-l3"
+    ]
+  },
+  {
+    "id": "brickman1978",
+    "type": "paper",
+    "authors": "Brickman, P., Coates, D., Janoff-Bulman, R.",
+    "year": 1978,
+    "title": "Lottery winners and accident victims: is happiness relative?",
+    "venue": "Journal of Personality and Social Psychology",
+    "doi": "10.1037/0022-3514.36.8.917",
+    "url": "https://doi.org/10.1037/0022-3514.36.8.917",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w7-l3"
+    ]
+  },
+  {
+    "id": "lucas2007",
+    "type": "paper",
+    "authors": "Lucas, R. E.",
+    "year": 2007,
+    "title": "Adaptation and the set-point model of subjective well-being: does happiness change after major life events?",
+    "venue": "Current Directions in Psychological Science",
+    "doi": "10.1111/j.1467-8721.2007.00479.x",
+    "url": "https://doi.org/10.1111/j.1467-8721.2007.00479.x",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w7-l3"
+    ],
+    "note": "Current Directions in Psychological Science 16(2), 75-79, \"Adaptation and the set-point model of subjective well-being: does happiness change after major life events?\" Existence confirmed from the APS journal page; DOI resolves (publisher blocks automated reads)."
+  },
+  {
+    "id": "diener2006",
+    "type": "paper",
+    "authors": "Diener, E., Lucas, R. E., Scollon, C. N.",
+    "year": 2006,
+    "title": "Beyond the hedonic treadmill: revising the adaptation theory of well-being",
+    "venue": "American Psychologist",
+    "doi": "10.1037/0003-066X.61.4.305",
+    "url": "https://doi.org/10.1037/0003-066X.61.4.305",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w7-l3"
+    ]
+  },
+  {
+    "id": "holtlunstad2010",
+    "type": "paper",
+    "authors": "Holt-Lunstad, J., Smith, T. B., Layton, J. B.",
+    "year": 2010,
+    "title": "Social relationships and mortality risk: a meta-analytic review",
+    "venue": "PLoS Medicine",
+    "doi": "10.1371/journal.pmed.1000316",
+    "url": "https://doi.org/10.1371/journal.pmed.1000316",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w7-l3"
+    ]
+  },
+  {
+    "id": "killingsworth2010",
+    "type": "paper",
+    "authors": "Killingsworth, M. A., Gilbert, D. T.",
+    "year": 2010,
+    "title": "A wandering mind is an unhappy mind",
+    "venue": "Science",
+    "doi": "10.1126/science.1192439",
+    "url": "https://doi.org/10.1126/science.1192439",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w6-l3",
+      "w7-l3"
+    ]
+  },
+  {
+    "id": "dunn2008",
+    "type": "paper",
+    "authors": "Dunn, E. W., Aknin, L. B., Norton, M. I.",
+    "year": 2008,
+    "title": "Spending money on others promotes happiness",
+    "venue": "Science",
+    "doi": "10.1126/science.1150952",
+    "url": "https://doi.org/10.1126/science.1150952",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w7-l3"
+    ]
+  },
+  {
+    "id": "sin2009",
+    "type": "paper",
+    "authors": "Sin, N. L., Lyubomirsky, S.",
+    "year": 2009,
+    "title": "Enhancing well-being and alleviating depressive symptoms with positive psychology interventions: a practice-friendly meta-analysis",
+    "venue": "Journal of Clinical Psychology",
+    "doi": "10.1002/jclp.20593",
+    "url": "https://doi.org/10.1002/jclp.20593",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w7-l3"
+    ]
+  },
+  {
+    "id": "bolier2013",
+    "type": "paper",
+    "authors": "Bolier, L., et al.",
+    "year": 2013,
+    "title": "Positive psychology interventions: a meta-analysis of randomized controlled studies",
+    "venue": "BMC Public Health",
+    "doi": "10.1186/1471-2458-13-119",
+    "url": "https://doi.org/10.1186/1471-2458-13-119",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w7-l3"
+    ]
+  },
+  {
+    "id": "white2019",
+    "type": "paper",
+    "authors": "White, C. A., Uttl, B., Holder, M. D.",
+    "year": 2019,
+    "title": "Meta-analyses of positive psychology interventions: the effects are much smaller than previously reported",
+    "venue": "PLoS ONE",
+    "doi": "10.1371/journal.pone.0216588",
+    "url": "https://doi.org/10.1371/journal.pone.0216588",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w7-l3"
+    ]
+  },
+  {
+    "id": "mcgrath2008",
+    "type": "paper",
+    "authors": "McGrath, J., Saha, S., Chant, D., & Welham, J.",
+    "year": 2008,
+    "title": "Schizophrenia: a concise overview of incidence, prevalence, and mortality",
+    "venue": "Epidemiologic Reviews",
+    "doi": "10.1093/epirev/mxn001",
+    "url": "https://doi.org/10.1093/epirev/mxn001",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w5-l1"
+    ],
+    "note": "Median lifetime morbid risk 7.2 per 1,000; male:female incidence 1.4:1."
+  },
+  {
+    "id": "saha2005",
+    "type": "paper",
+    "authors": "Saha, S., Chant, D., Welham, J., & McGrath, J.",
+    "year": 2005,
+    "title": "A systematic review of the prevalence of schizophrenia",
+    "venue": "PLoS Medicine",
+    "doi": "10.1371/journal.pmed.0020141",
+    "url": "https://doi.org/10.1371/journal.pmed.0020141",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w5-l1"
+    ]
+  },
+  {
+    "id": "spitzer1976",
+    "type": "paper",
+    "authors": "Spitzer, R. L.",
+    "year": 1976,
+    "title": "More on pseudoscience in science and the case for psychiatric diagnosis: a critique of D. L. Rosenhan's 'On being sane in insane places'",
+    "venue": "Archives of General Psychiatry, 33(4), 459",
+    "doi": "10.1001/archpsyc.1976.01770040029007",
+    "url": "https://doi.org/10.1001/archpsyc.1976.01770040029007",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w5-l1"
+    ]
+  },
+  {
+    "id": "cahalan2019",
+    "type": "book",
+    "authors": "Cahalan, S.",
+    "year": 2019,
+    "title": "The Great Pretender: The Undercover Mission That Changed Our Understanding of Madness",
+    "venue": "Grand Central Publishing",
+    "doi": null,
+    "url": null,
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w5-l1"
+    ],
+    "note": "Journalistic book, not peer reviewed. Existence confirmed from publisher and review listings."
+  },
+  {
+    "id": "fazel2009",
+    "type": "paper",
+    "authors": "Fazel, S., Gulati, G., Linsell, L., Geddes, J. R., & Grann, M.",
+    "year": 2009,
+    "title": "Schizophrenia and violence: systematic review and meta-analysis",
+    "venue": "PLoS Medicine",
+    "doi": "10.1371/journal.pmed.1000120",
+    "url": "https://doi.org/10.1371/journal.pmed.1000120",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w5-l1"
+    ]
+  },
+  {
+    "id": "desmarais2014",
+    "type": "paper",
+    "authors": "Desmarais, S. L., Van Dorn, R. A., Johnson, K. L., Grimm, K. J., Douglas, K. S., & Swartz, M. S.",
+    "year": 2014,
+    "title": "Community violence perpetration and victimization among adults with mental illnesses",
+    "venue": "American Journal of Public Health",
+    "doi": "10.2105/AJPH.2013.301680",
+    "url": "https://doi.org/10.2105/AJPH.2013.301680",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w5-l1"
+    ]
+  },
+  {
+    "id": "pepper2018",
+    "type": "paper",
+    "authors": "Pepper, E. J., Pathmanathan, S., McIlrae, S., Rehman, F. U., & Cardno, A. G.",
+    "year": 2018,
+    "title": "Associations between risk factors for schizophrenia and concordance in four monozygotic twin samples",
+    "venue": "American Journal of Medical Genetics B",
+    "doi": "10.1002/ajmg.b.32640",
+    "url": "https://doi.org/10.1002/ajmg.b.32640",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w5-l2"
+    ]
+  },
+  {
+    "id": "siskind2016",
+    "type": "paper",
+    "authors": "Siskind, D., McCartney, L., Goldschlager, R., & Kisely, S.",
+    "year": 2016,
+    "title": "Clozapine v. first- and second-generation antipsychotics in treatment-refractory schizophrenia: systematic review and meta-analysis",
+    "venue": "British Journal of Psychiatry",
+    "doi": "10.1192/bjp.bp.115.177261",
+    "url": "https://doi.org/10.1192/bjp.bp.115.177261",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w5-l2"
+    ]
+  },
+  {
+    "id": "kane1988",
+    "type": "paper",
+    "authors": "Kane, J., Honigfeld, G., Singer, J., & Meltzer, H.",
+    "year": 1988,
+    "title": "Clozapine for the treatment-resistant schizophrenic: a double-blind comparison with chlorpromazine",
+    "venue": "Archives of General Psychiatry",
+    "doi": "10.1001/archpsyc.1988.01800330013001",
+    "url": "https://doi.org/10.1001/archpsyc.1988.01800330013001",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w5-l2"
+    ]
+  },
+  {
+    "id": "distel2008",
+    "type": "paper",
+    "authors": "Distel, M. A., Trull, T. J., Derom, C. A., et al.",
+    "year": 2008,
+    "title": "Heritability of borderline personality disorder features is similar across three countries",
+    "venue": "Psychological Medicine",
+    "doi": "10.1017/S0033291707002024",
+    "url": "https://doi.org/10.1017/S0033291707002024",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w5-l3"
+    ]
+  },
+  {
+    "id": "winsper2020",
+    "type": "paper",
+    "authors": "Winsper, C., Bilgin, A., Thompson, A., et al.",
+    "year": 2020,
+    "title": "The prevalence of personality disorders in the community: a global systematic review and meta-analysis",
+    "venue": "British Journal of Psychiatry",
+    "doi": "10.1192/bjp.2019.166",
+    "url": "https://doi.org/10.1192/bjp.2019.166",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w5-l3"
+    ]
+  },
+  {
+    "id": "bach2018",
+    "type": "paper",
+    "authors": "Bach, B., & First, M. B.",
+    "year": 2018,
+    "title": "Application of the ICD-11 classification of personality disorders",
+    "venue": "BMC Psychiatry",
+    "doi": "10.1186/s12888-018-1908-3",
+    "url": "https://doi.org/10.1186/s12888-018-1908-3",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w5-l3"
+    ],
+    "note": "Secondary description of ICD-11; WHO ICD-11 browser not opened."
+  },
+  {
+    "id": "babiak2010",
+    "type": "paper",
+    "authors": "Babiak, P., Neumann, C. S., & Hare, R. D.",
+    "year": 2010,
+    "title": "Corporate psychopathy: talking the walk",
+    "venue": "Behavioral Sciences and the Law, 28, 174-193",
+    "doi": "10.1002/bsl.925",
+    "url": "https://doi.org/10.1002/bsl.925",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w6-l1"
+    ],
+    "note": "Abstract read: 203 corporate professionals selected for management development programmes."
+  },
+  {
+    "id": "cleckley1941",
+    "type": "book",
+    "authors": "Cleckley, H.",
+    "year": 1941,
+    "title": "The Mask of Sanity",
+    "venue": "C. V. Mosby (St. Louis)",
+    "doi": null,
+    "url": null,
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w6-l1"
+    ],
+    "note": "First edition 1941 confirmed from library and encyclopaedia records."
+  },
+  {
+    "id": "hare1999",
+    "type": "book",
+    "authors": "Hare, R. D.",
+    "year": 1999,
+    "title": "Without Conscience: The Disturbing World of the Psychopaths Among Us",
+    "venue": "Guilford Press (paperback edition, 1999)",
+    "doi": null,
+    "url": null,
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w6-l1"
+    ]
+  },
+  {
+    "id": "smit2012",
+    "type": "paper",
+    "authors": "Smit, Y., Huibers, M. J. H., Ioannidis, J. P. A., van Dyck, R., van Tilburg, W., & Arntz, A.",
+    "year": 2012,
+    "title": "The effectiveness of long-term psychoanalytic psychotherapy: a meta-analysis of randomized controlled trials",
+    "venue": "Clinical Psychology Review",
+    "doi": "10.1016/j.cpr.2011.11.003",
+    "url": "https://doi.org/10.1016/j.cpr.2011.11.003",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w6-l2"
+    ]
+  },
+  {
+    "id": "leichsenring2013",
+    "type": "paper",
+    "authors": "Leichsenring, F., Abbass, A., Luyten, P., Hilsenroth, M., & Rabung, S.",
+    "year": 2013,
+    "title": "The emerging evidence for long-term psychodynamic therapy",
+    "venue": "Psychodynamic Psychiatry",
+    "doi": "10.1521/pdps.2013.41.3.361",
+    "url": "https://doi.org/10.1521/pdps.2013.41.3.361",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w6-l2"
+    ]
+  },
+  {
+    "id": "wampold2015",
+    "type": "book",
+    "authors": "Wampold, B. E., & Imel, Z. E.",
+    "year": 2015,
+    "title": "The Great Psychotherapy Debate: The Evidence for What Makes Psychotherapy Work (2nd ed.)",
+    "venue": "Routledge",
+    "doi": null,
+    "url": null,
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w6-l2"
+    ]
+  },
+  {
+    "id": "segal2012",
+    "type": "book",
+    "authors": "Segal, Z. V., Williams, J. M. G., & Teasdale, J. D.",
+    "year": 2012,
+    "title": "Mindfulness-Based Cognitive Therapy for Depression (2nd ed.)",
+    "venue": "Guilford Press",
+    "doi": null,
+    "url": null,
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w6-l3"
+    ],
+    "note": "Second edition dated 2012 on the publisher listing (some sources say 2013)."
+  },
+  {
+    "id": "hayes2019",
+    "type": "book",
+    "authors": "Hayes, S. C.",
+    "year": 2019,
+    "title": "A Liberated Mind: How to Pivot Toward What Matters",
+    "venue": "Avery",
+    "doi": null,
+    "url": null,
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w6-l3"
+    ]
+  },
+  {
+    "id": "pigott2023",
+    "type": "paper",
+    "authors": "Pigott, H. E., Kim, T., Xu, C., Kirsch, I., & Amsterdam, J.",
+    "year": 2023,
+    "title": "What are the treatment remission, response and extent of improvement rates after up to four trials of antidepressant therapies in real-world depressed patients? A reanalysis of the STAR*D study's patient-level data",
+    "venue": "BMJ Open",
+    "doi": "10.1136/bmjopen-2022-063095",
+    "url": "https://doi.org/10.1136/bmjopen-2022-063095",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w7-l1"
+    ]
+  },
+  {
+    "id": "henssler2024",
+    "type": "paper",
+    "authors": "Henssler, J., Schmidt, Y., Schmidt, U., Schwarzer, G., Bschor, T., & Baethge, C.",
+    "year": 2024,
+    "title": "Incidence of antidepressant discontinuation symptoms: a systematic review and meta-analysis",
+    "venue": "Lancet Psychiatry",
+    "doi": "10.1016/S2215-0366(24)00133-0",
+    "url": "https://doi.org/10.1016/S2215-0366(24)00133-0",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w7-l1"
+    ]
+  },
+  {
+    "id": "kienle1997",
+    "type": "paper",
+    "authors": "Kienle, G. S., & Kiene, H.",
+    "year": 1997,
+    "title": "The powerful placebo effect: fact or fiction?",
+    "venue": "Journal of Clinical Epidemiology",
+    "doi": "10.1016/S0895-4356(97)00203-5",
+    "url": "https://doi.org/10.1016/S0895-4356(97)00203-5",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w7-l2"
+    ]
+  },
+  {
+    "id": "fredrickson2013reply",
+    "type": "paper",
+    "authors": "Fredrickson, B. L.",
+    "year": 2013,
+    "title": "Updated thinking on positivity ratios",
+    "venue": "American Psychologist, 68(9), 814-822",
+    "doi": "10.1037/a0033584",
+    "url": "https://doi.org/10.1037/a0033584",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w7-l3"
+    ]
+  },
+  {
+    "id": "ehrenreich2009",
+    "type": "book",
+    "authors": "Ehrenreich, B.",
+    "year": 2009,
+    "title": "Bright-sided: How the Relentless Promotion of Positive Thinking Has Undermined America",
+    "venue": "Metropolitan Books",
+    "doi": null,
+    "url": null,
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w7-l3"
+    ],
+    "note": "Popular book; published in the UK as Smile or Die."
+  },
+  {
+    "id": "harvardgazette2017",
+    "type": "web",
+    "authors": "Harvard Gazette",
+    "year": 2017,
+    "title": "Over nearly 80 years, Harvard Study has been showing how to live a healthy and happy life",
+    "venue": "Harvard Gazette (news article)",
+    "doi": null,
+    "url": "https://news.harvard.edu/gazette/story/2017/04/over-nearly-80-years-harvard-study-has-been-showing-how-to-live-a-healthy-and-happy-life/",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w7-l3"
+    ],
+    "note": "Institutional news article, secondary source for the Harvard Study of Adult Development."
+  },
+  {
+    "id": "apamonitor2013",
+    "type": "web",
+    "authors": "APA Monitor on Psychology",
+    "year": 2013,
+    "title": "Model of emotions disputed (partial withdrawal of Fredrickson and Losada 2005)",
+    "venue": "APA Monitor, December 2013",
+    "doi": null,
+    "url": "https://www.apa.org/monitor/2013/12/model-emotions",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w7-l3"
+    ]
+  },
+  {
+    "id": "sapolsky24",
+    "type": "lecture",
+    "authors": "Sapolsky, R.",
+    "year": 2010,
+    "title": "Stanford Human Behavioral Biology, lecture 24: Schizophrenia",
+    "venue": "YouTube (Stanford)",
+    "doi": null,
+    "url": "https://www.youtube.com/watch?v=nEnklxGAmak",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w5-l1",
+      "w5-l2"
+    ],
+    "note": "YouTube page title confirmed. Course predates modern genomics (Trubetskoy 2022)."
+  },
+  {
+    "id": "yale110-19",
+    "type": "lecture",
+    "authors": "Bloom, P.",
+    "year": 2007,
+    "title": "PSYC 110 lecture 19: What Happens When Things Go Wrong: Mental Illness, Part II",
+    "venue": "Open Yale Courses",
+    "doi": null,
+    "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-19",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w5-l1",
+      "w5-l3",
+      "w6-l1"
+    ],
+    "note": "Page opened; covers schizophrenia, dissociative and personality disorders, brief history of therapy. Recorded 2007."
+  },
+  {
+    "id": "yale110-20",
+    "type": "lecture",
+    "authors": "Bloom, P.",
+    "year": 2007,
+    "title": "PSYC 110 lecture 20: The Good Life: Happiness (includes treatment efficacy)",
+    "venue": "Open Yale Courses",
+    "doi": null,
+    "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-20",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w6-l2",
+      "w7-l2",
+      "w7-l3"
+    ],
+    "note": "Page opened; covers whether therapy works, then happiness research. Recorded 2007, before the replication-crisis revisions."
+  },
+  {
+    "id": "mit900-psychopath2",
+    "type": "lecture",
+    "authors": "Gabrieli, J.",
+    "year": 2011,
+    "title": "MIT 9.00SC Psychopathology II (treatments incl. drugs, CBT, depression)",
+    "venue": "MIT OpenCourseWare",
+    "doi": null,
+    "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/psychopathology-ii/",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w7-l1"
+    ],
+    "note": "Page opened; overview covers behavioural and drug therapies for OCD, depression, ADHD. 2011."
+  },
+  {
+    "id": "benish2008",
+    "type": "paper",
+    "authors": "Benish, S. G., Imel, Z. E., & Wampold, B. E.",
+    "year": 2008,
+    "title": "The relative efficacy of bona fide psychotherapies for treating post-traumatic stress disorder: a meta-analysis of direct comparisons",
+    "venue": "Clinical Psychology Review",
+    "doi": "10.1016/j.cpr.2007.10.005",
+    "url": "https://doi.org/10.1016/j.cpr.2007.10.005",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w6-l2"
+    ]
+  },
+  {
+    "id": "luhrmann2015",
+    "type": "paper",
+    "authors": "Luhrmann, T. M., Padmavati, R., Tharoor, H., & Osei, A.",
+    "year": 2015,
+    "title": "Differences in voice-hearing experiences of people with psychosis in the USA, India and Ghana: interview-based study",
+    "venue": "British Journal of Psychiatry",
+    "doi": "10.1192/bjp.bp.113.139048",
+    "url": "https://doi.org/10.1192/bjp.bp.113.139048",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w5-l1"
+    ]
+  },
+  {
+    "id": "moore2007",
+    "type": "paper",
+    "authors": "Moore, T. H. M., Zammit, S., Lingford-Hughes, A., et al.",
+    "year": 2007,
+    "title": "Cannabis use and risk of psychotic or affective mental health outcomes: a systematic review",
+    "venue": "Lancet",
+    "doi": "10.1016/S0140-6736(07)61162-3",
+    "url": "https://doi.org/10.1016/S0140-6736(07)61162-3",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w5-l2"
+    ]
+  },
+  {
+    "id": "leucht2013",
+    "type": "paper",
+    "authors": "Leucht, S., Cipriani, A., Spineli, L., et al.",
+    "year": 2013,
+    "title": "Comparative efficacy and tolerability of 15 antipsychotic drugs in schizophrenia: a multiple-treatments meta-analysis",
+    "venue": "Lancet",
+    "doi": "10.1016/S0140-6736(13)60733-3",
+    "url": "https://doi.org/10.1016/S0140-6736(13)60733-3",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w5-l2"
+    ]
+  },
+  {
+    "id": "turner2022",
+    "type": "paper",
+    "authors": "Turner, E. H., Cipriani, A., Furukawa, T. A., Salanti, G., & de Vries, Y. A.",
+    "year": 2022,
+    "title": "Selective publication of antidepressant trials and its influence on apparent efficacy: updated comparisons and meta-analyses of newer versus older trials",
+    "venue": "PLoS Medicine",
+    "doi": "10.1371/journal.pmed.1003886",
+    "url": "https://doi.org/10.1371/journal.pmed.1003886",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w7-l1"
+    ]
+  },
+  {
+    "id": "levine1978",
+    "type": "paper",
+    "authors": "Levine, J. D., Gordon, N. C., & Fields, H. L.",
+    "year": 1978,
+    "title": "The mechanism of placebo analgesia",
+    "venue": "Lancet",
+    "doi": "10.1016/S0140-6736(78)92762-9",
+    "url": "https://doi.org/10.1016/S0140-6736(78)92762-9",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w7-l2"
+    ]
+  },
+  {
+    "id": "lucas2007b",
+    "type": "paper",
+    "authors": "Lucas, R. E.",
+    "year": 2007,
+    "title": "Long-term disability is associated with lasting changes in subjective well-being: evidence from two nationally representative longitudinal studies",
+    "venue": "Journal of Personality and Social Psychology",
+    "doi": "10.1037/0022-3514.92.4.717",
+    "url": "https://doi.org/10.1037/0022-3514.92.4.717",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w7-l3"
+    ]
+  },
+  {
+    "id": "ahmed2024",
+    "type": "paper",
+    "authors": "Ahmed, D. R.",
+    "year": 2024,
+    "title": "Letter to the editor concerning: \"The serotonin theory of depression: a systematic umbrella review of the evidence\"",
+    "venue": "Molecular Psychiatry",
+    "doi": "10.1038/s41380-024-02461-4",
+    "url": "https://doi.org/10.1038/s41380-024-02461-4",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w7-l1"
+    ]
+  },
+  {
+    "id": "crashcourse35",
+    "type": "lecture",
+    "authors": "Green, H. (Crash Course)",
+    "year": null,
+    "title": "Crash Course Psychology #35: Getting Help - Psychotherapy",
+    "venue": "Crash Course",
+    "doi": null,
+    "url": "https://thecrashcourse.com/courses/getting-help-psychotherapy-crash-course-psychology-35/",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w6-l2"
+    ],
+    "note": "Page opened; year is not confirmed and was removed below."
+  }
+]

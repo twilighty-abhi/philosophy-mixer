@@ -1,0 +1,1847 @@
+[
+ {
+  "id": "wakefield1992",
+  "type": "paper",
+  "authors": "Wakefield, J. C.",
+  "year": 1992,
+  "title": "The concept of mental disorder: On the boundary between biological facts and social values",
+  "venue": "American Psychologist 47(3)",
+  "doi": "10.1037/0003-066X.47.3.373",
+  "url": "https://doi.org/10.1037/0003-066X.47.3.373",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "szasz1960",
+  "type": "paper",
+  "authors": "Szasz, T. S.",
+  "year": 1960,
+  "title": "The myth of mental illness",
+  "venue": "American Psychologist 15(2)",
+  "doi": "10.1037/h0046535",
+  "url": "https://doi.org/10.1037/h0046535",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "kendell2003",
+  "type": "paper",
+  "authors": "Kendell, R., Jablensky, A.",
+  "year": 2003,
+  "title": "Distinguishing between the validity and utility of psychiatric diagnoses",
+  "venue": "American Journal of Psychiatry 160(1)",
+  "doi": "10.1176/appi.ajp.160.1.4",
+  "url": "https://doi.org/10.1176/appi.ajp.160.1.4",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "kessler2005",
+  "type": "paper",
+  "authors": "Kessler, R. C., et al.",
+  "year": 2005,
+  "title": "Lifetime prevalence and age-of-onset distributions of DSM-IV disorders in the National Comorbidity Survey Replication",
+  "venue": "Archives of General Psychiatry 62(6)",
+  "doi": "10.1001/archpsyc.62.6.593",
+  "url": "https://doi.org/10.1001/archpsyc.62.6.593",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1",
+   "w1-l3",
+   "w2-l1",
+   "w2-l3",
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "horwitz2007",
+  "type": "book",
+  "authors": "Horwitz, A. V., Wakefield, J. C.",
+  "year": 2007,
+  "title": "The Loss of Sadness: How Psychiatry Transformed Normal Sorrow into Depressive Disorder",
+  "venue": "Oxford University Press",
+  "doi": null,
+  "url": "https://global.oup.com/academic/product/the-loss-of-sadness-9780195313048",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ],
+  "isbn": "9780195313048",
+  "note": "Book existence, authors (Horwitz and Wakefield), publisher (Oxford University Press) and year confirmed via Open Library; contents not read."
+ },
+ {
+  "id": "rosenhan1973",
+  "type": "paper",
+  "authors": "Rosenhan, D. L.",
+  "year": 1973,
+  "title": "On being sane in insane places",
+  "venue": "Science 179(4070)",
+  "doi": "10.1126/science.179.4070.250",
+  "url": "https://doi.org/10.1126/science.179.4070.250",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "spitzer1975",
+  "type": "paper",
+  "authors": "Spitzer, R. L.",
+  "year": 1975,
+  "title": "On pseudoscience in science, logic in remission, and psychiatric diagnosis: A critique of Rosenhan's 'On being sane in insane places'",
+  "venue": "Journal of Abnormal Psychology 84(5)",
+  "doi": "10.1037/h0077124",
+  "url": "https://doi.org/10.1037/h0077124",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "regier2013",
+  "type": "paper",
+  "authors": "Regier, D. A., et al.",
+  "year": 2013,
+  "title": "DSM-5 field trials in the United States and Canada, Part II: Test-retest reliability of selected categorical diagnoses",
+  "venue": "American Journal of Psychiatry 170(1)",
+  "doi": "10.1176/appi.ajp.2012.12070999",
+  "url": "https://doi.org/10.1176/appi.ajp.2012.12070999",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "cahalan2019",
+  "type": "book",
+  "authors": "Cahalan, S.",
+  "year": 2019,
+  "title": "The Great Pretender: The Undercover Mission That Changed Our Understanding of Madness",
+  "venue": "Grand Central Publishing",
+  "doi": null,
+  "url": "",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ],
+  "isbn": "9781538715287",
+  "note": "Book existence, author, publisher (Grand Central / Canongate) and year confirmed via Open Library; contents not read. Claims about its allegations come from peer-reviewed Scull 2023 (abstract) and secondary summaries."
+ },
+ {
+  "id": "scull2023",
+  "type": "paper",
+  "authors": "Scull, A.",
+  "year": 2023,
+  "title": "Rosenhan revisited: successful scientific fraud",
+  "venue": "History of Psychiatry 34(2), 180-195",
+  "doi": "10.1177/0957154X221150878",
+  "url": "https://doi.org/10.1177/0957154X221150878",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ],
+  "note": "Abstract read via PubMed (PMID 36737877). Detail of the allegations is from Scull's own Spectator summary (secondary)."
+ },
+ {
+  "id": "frances2013",
+  "type": "book",
+  "authors": "Frances, A.",
+  "year": 2013,
+  "title": "Saving Normal: An Insider's Revolt Against Out-of-Control Psychiatric Diagnosis, DSM-5, Big Pharma, and the Medicalization of Ordinary Life",
+  "venue": "William Morrow",
+  "doi": null,
+  "url": "",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ],
+  "isbn": "9780062229250",
+  "note": "Book existence, author, publisher (HarperCollins / William Morrow) and year confirmed via Open Library; contents not read."
+ },
+ {
+  "id": "kotov2017",
+  "type": "paper",
+  "authors": "Kotov, R., et al.",
+  "year": 2017,
+  "title": "The Hierarchical Taxonomy of Psychopathology (HiTOP): A dimensional alternative to traditional nosologies",
+  "venue": "Journal of Abnormal Psychology 126(4)",
+  "doi": "10.1037/abn0000258",
+  "url": "https://doi.org/10.1037/abn0000258",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "caspi2014",
+  "type": "paper",
+  "authors": "Caspi, A., et al.",
+  "year": 2014,
+  "title": "The p factor: One general psychopathology factor in the structure of psychiatric disorders?",
+  "venue": "Clinical Psychological Science 2(2) (online 2013)",
+  "doi": "10.1177/2167702613497473",
+  "url": "https://doi.org/10.1177/2167702613497473",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "insel2010",
+  "type": "paper",
+  "authors": "Insel, T., et al.",
+  "year": 2010,
+  "title": "Research Domain Criteria (RDoC): Toward a new classification framework for research on mental disorders",
+  "venue": "American Journal of Psychiatry 167(7)",
+  "doi": "10.1176/appi.ajp.2010.09091379",
+  "url": "https://doi.org/10.1176/appi.ajp.2010.09091379",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "kendler2012",
+  "type": "paper",
+  "authors": "Kendler, K. S.",
+  "year": 2012,
+  "title": "The dappled nature of causes of psychiatric illness: replacing the organic-functional/hardware-software dichotomy with empirically based pluralism",
+  "venue": "Molecular Psychiatry 17",
+  "doi": "10.1038/mp.2011.182",
+  "url": "https://doi.org/10.1038/mp.2011.182",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "mineka1993",
+  "type": "paper",
+  "authors": "Mineka, S., Cook, M.",
+  "year": 1993,
+  "title": "Mechanisms involved in the observational conditioning of fear",
+  "venue": "Journal of Experimental Psychology: General 122(1)",
+  "doi": "10.1037/0096-3445.122.1.23",
+  "url": "https://doi.org/10.1037/0096-3445.122.1.23",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "ohman2001",
+  "type": "paper",
+  "authors": "Öhman, A., Mineka, S.",
+  "year": 2001,
+  "title": "Fears, phobias, and preparedness: Toward an evolved module of fear and fear learning",
+  "venue": "Psychological Review 108(3)",
+  "doi": "10.1037/0033-295X.108.3.483",
+  "url": "https://doi.org/10.1037/0033-295X.108.3.483",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "clark1986",
+  "type": "paper",
+  "authors": "Clark, D. M.",
+  "year": 1986,
+  "title": "A cognitive approach to panic",
+  "venue": "Behaviour Research and Therapy 24(4)",
+  "doi": "10.1016/0005-7967(86)90011-2",
+  "url": "https://doi.org/10.1016/0005-7967(86)90011-2",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "craske2014",
+  "type": "paper",
+  "authors": "Craske, M. G., et al.",
+  "year": 2014,
+  "title": "Maximizing exposure therapy: An inhibitory learning approach",
+  "venue": "Behaviour Research and Therapy 58",
+  "doi": "10.1016/j.brat.2014.04.006",
+  "url": "https://doi.org/10.1016/j.brat.2014.04.006",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l1",
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "craske2016",
+  "type": "paper",
+  "authors": "Craske, M. G., Stein, M. B.",
+  "year": 2016,
+  "title": "Anxiety",
+  "venue": "The Lancet 388",
+  "doi": "10.1016/S0140-6736(16)30381-6",
+  "url": "https://doi.org/10.1016/S0140-6736(16)30381-6",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "powell2014",
+  "type": "paper",
+  "authors": "Powell, R. A., et al.",
+  "year": 2014,
+  "title": "Correcting the record on Watson, Rayner, and Little Albert: Albert Barger as 'Psychology's lost boy'",
+  "venue": "American Psychologist",
+  "doi": "10.1037/a0036854",
+  "url": "https://doi.org/10.1037/a0036854",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "digdon2014",
+  "type": "paper",
+  "authors": "Digdon, N., Powell, R. A., Harris, B.",
+  "year": 2014,
+  "title": "Little Albert's alleged neurological impairment: Watson, Rayner, and historical revision",
+  "venue": "History of Psychology",
+  "doi": "10.1037/a0037325",
+  "url": "https://doi.org/10.1037/a0037325",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "rachman1978",
+  "type": "paper",
+  "authors": "Rachman, S., de Silva, P.",
+  "year": 1978,
+  "title": "Abnormal and normal obsessions",
+  "venue": "Behaviour Research and Therapy 16(4)",
+  "doi": "10.1016/0005-7967(78)90022-0",
+  "url": "https://doi.org/10.1016/0005-7967(78)90022-0",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "salkovskis1985",
+  "type": "paper",
+  "authors": "Salkovskis, P. M.",
+  "year": 1985,
+  "title": "Obsessional-compulsive problems: A cognitive-behavioural analysis",
+  "venue": "Behaviour Research and Therapy 23(5)",
+  "doi": "10.1016/0005-7967(85)90105-6",
+  "url": "https://doi.org/10.1016/0005-7967(85)90105-6",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "ruscio2008",
+  "type": "paper",
+  "authors": "Ruscio, A. M., et al.",
+  "year": 2008,
+  "title": "The epidemiology of obsessive-compulsive disorder in the National Comorbidity Survey Replication",
+  "venue": "Molecular Psychiatry 15",
+  "doi": "10.1038/mp.2008.94",
+  "url": "https://doi.org/10.1038/mp.2008.94",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "gbd2022",
+  "type": "paper",
+  "authors": "GBD 2019 Mental Disorders Collaborators",
+  "year": 2022,
+  "title": "Global, regional, and national burden of 12 mental disorders in 204 countries and territories, 1990-2019",
+  "venue": "The Lancet Psychiatry 9",
+  "doi": "10.1016/S2215-0366(21)00395-3",
+  "url": "https://doi.org/10.1016/S2215-0366(21)00395-3",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ],
+  "note": "Abstract read. GBD 2019 data (pre-pandemic): 125.3 million DALYs from mental disorders in 2019, 4.9% of global DALYs; top ten causes of burden. The abstract does not say that depression and anxiety are the most frequent, and it does not cover COVID-19 (see santomauro2021)."
+ },
+ {
+  "id": "fried2015",
+  "type": "paper",
+  "authors": "Fried, E. I., Nesse, R. M.",
+  "year": 2015,
+  "title": "Depression is not a consistent syndrome: An investigation of unique symptom patterns in the STAR*D study",
+  "venue": "Journal of Affective Disorders 172",
+  "doi": "10.1016/j.jad.2014.10.010",
+  "url": "https://doi.org/10.1016/j.jad.2014.10.010",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "fried2017",
+  "type": "paper",
+  "authors": "Fried, E. I.",
+  "year": 2017,
+  "title": "The 52 symptoms of major depression: Lack of content overlap among seven common depression scales",
+  "venue": "Journal of Affective Disorders 208",
+  "doi": "10.1016/j.jad.2016.10.019",
+  "url": "https://doi.org/10.1016/j.jad.2016.10.019",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "kendler2006",
+  "type": "paper",
+  "authors": "Kendler, K. S., et al.",
+  "year": 2006,
+  "title": "A Swedish national twin study of lifetime major depression",
+  "venue": "American Journal of Psychiatry 163(1)",
+  "doi": "10.1176/appi.ajp.163.1.109",
+  "url": "https://doi.org/10.1176/appi.ajp.163.1.109",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "sullivan2000",
+  "type": "paper",
+  "authors": "Sullivan, P. F., Neale, M. C., Kendler, K. S.",
+  "year": 2000,
+  "title": "Genetic epidemiology of major depression: Review and meta-analysis",
+  "venue": "American Journal of Psychiatry 157(10)",
+  "doi": "10.1176/appi.ajp.157.10.1552",
+  "url": "https://doi.org/10.1176/appi.ajp.157.10.1552",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "howard2019",
+  "type": "paper",
+  "authors": "Howard, D. M., et al.",
+  "year": 2019,
+  "title": "Genome-wide meta-analysis of depression identifies 102 independent variants and highlights the importance of the prefrontal brain regions",
+  "venue": "Nature Neuroscience 22",
+  "doi": "10.1038/s41593-018-0326-7",
+  "url": "https://doi.org/10.1038/s41593-018-0326-7",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "caspi2003",
+  "type": "paper",
+  "authors": "Caspi, A., et al.",
+  "year": 2003,
+  "title": "Influence of life stress on depression: Moderation by a polymorphism in the 5-HTT gene",
+  "venue": "Science 301",
+  "doi": "10.1126/science.1083968",
+  "url": "https://doi.org/10.1126/science.1083968",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l1"
+  ]
+ },
+ {
+  "id": "border2019",
+  "type": "paper",
+  "authors": "Border, R., et al.",
+  "year": 2019,
+  "title": "No support for historical candidate gene or candidate gene-by-interaction hypotheses for major depression across multiple large samples",
+  "venue": "American Journal of Psychiatry 176(5)",
+  "doi": "10.1176/appi.ajp.2018.18070881",
+  "url": "https://doi.org/10.1176/appi.ajp.2018.18070881",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l1"
+  ]
+ },
+ {
+  "id": "seligman1967",
+  "type": "paper",
+  "authors": "Seligman, M. E. P., Maier, S. F.",
+  "year": 1967,
+  "title": "Failure to escape traumatic shock",
+  "venue": "Journal of Experimental Psychology 74(1)",
+  "doi": "10.1037/h0024514",
+  "url": "https://doi.org/10.1037/h0024514",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l1"
+  ]
+ },
+ {
+  "id": "maier2016",
+  "type": "paper",
+  "authors": "Maier, S. F., Seligman, M. E. P.",
+  "year": 2016,
+  "title": "Learned helplessness at fifty: Insights from neuroscience",
+  "venue": "Psychological Review 123(4)",
+  "doi": "10.1037/rev0000033",
+  "url": "https://doi.org/10.1037/rev0000033",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l1"
+  ]
+ },
+ {
+  "id": "beck2008",
+  "type": "paper",
+  "authors": "Beck, A. T.",
+  "year": 2008,
+  "title": "The evolution of the cognitive model of depression and its neurobiological correlates",
+  "venue": "American Journal of Psychiatry 165(8)",
+  "doi": "10.1176/appi.ajp.2008.08050721",
+  "url": "https://doi.org/10.1176/appi.ajp.2008.08050721",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l1"
+  ]
+ },
+ {
+  "id": "merikangas2011",
+  "type": "paper",
+  "authors": "Merikangas, K. R., et al.",
+  "year": 2011,
+  "title": "Prevalence and correlates of bipolar spectrum disorder in the World Mental Health Survey Initiative",
+  "venue": "Archives of General Psychiatry 68(3)",
+  "doi": "10.1001/archgenpsychiatry.2011.12",
+  "url": "https://doi.org/10.1001/archgenpsychiatry.2011.12",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "mullins2021",
+  "type": "paper",
+  "authors": "Mullins, N., et al.",
+  "year": 2021,
+  "title": "Genome-wide association study of more than 40,000 bipolar disorder cases provides new insights into the underlying biology",
+  "venue": "Nature Genetics 53",
+  "doi": "10.1038/s41588-021-00857-4",
+  "url": "https://doi.org/10.1038/s41588-021-00857-4",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "kilpatrick2013",
+  "type": "paper",
+  "authors": "Kilpatrick, D. G., et al.",
+  "year": 2013,
+  "title": "National estimates of exposure to traumatic events and PTSD prevalence using DSM-IV and DSM-5 criteria",
+  "venue": "Journal of Traumatic Stress 26(5)",
+  "doi": "10.1002/jts.21848",
+  "url": "https://doi.org/10.1002/jts.21848",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "kessler1995",
+  "type": "paper",
+  "authors": "Kessler, R. C., et al.",
+  "year": 1995,
+  "title": "Posttraumatic stress disorder in the National Comorbidity Survey",
+  "venue": "Archives of General Psychiatry 52(12)",
+  "doi": "10.1001/archpsyc.1995.03950240066012",
+  "url": "https://doi.org/10.1001/archpsyc.1995.03950240066012",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "brewin2000",
+  "type": "paper",
+  "authors": "Brewin, C. R., Andrews, B., Valentine, J. D.",
+  "year": 2000,
+  "title": "Meta-analysis of risk factors for posttraumatic stress disorder in trauma-exposed adults",
+  "venue": "Journal of Consulting and Clinical Psychology 68(5)",
+  "doi": "10.1037/0022-006X.68.5.748",
+  "url": "https://doi.org/10.1037/0022-006X.68.5.748",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "brewin1996",
+  "type": "paper",
+  "authors": "Brewin, C. R., Dalgleish, T., Joseph, S.",
+  "year": 1996,
+  "title": "A dual representation theory of posttraumatic stress disorder",
+  "venue": "Psychological Review 103(4)",
+  "doi": "10.1037/0033-295X.103.4.670",
+  "url": "https://doi.org/10.1037/0033-295X.103.4.670",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "bonanno2004",
+  "type": "paper",
+  "authors": "Bonanno, G. A.",
+  "year": 2004,
+  "title": "Loss, trauma, and human resilience: Have we underestimated the human capacity to thrive after extremely aversive events?",
+  "venue": "American Psychologist 59(1)",
+  "doi": "10.1037/0003-066X.59.1.20",
+  "url": "https://doi.org/10.1037/0003-066X.59.1.20",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "rose2002",
+  "type": "paper",
+  "authors": "Rose, S., et al.",
+  "year": 2002,
+  "title": "Psychological debriefing for preventing post traumatic stress disorder (PTSD)",
+  "venue": "Cochrane Database of Systematic Reviews CD000560",
+  "doi": "10.1002/14651858.CD000560",
+  "url": "https://doi.org/10.1002/14651858.CD000560",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "bisson2013",
+  "type": "paper",
+  "authors": "Bisson, J. I., et al.",
+  "year": 2013,
+  "title": "Psychological therapies for chronic post-traumatic stress disorder (PTSD) in adults",
+  "venue": "Cochrane Database of Systematic Reviews CD003388",
+  "doi": "10.1002/14651858.CD003388.pub4",
+  "url": "https://doi.org/10.1002/14651858.CD003388.pub4",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "volkow2016",
+  "type": "paper",
+  "authors": "Volkow, N. D., Koob, G. F., McLellan, A. T.",
+  "year": 2016,
+  "title": "Neurobiologic advances from the brain disease model of addiction",
+  "venue": "New England Journal of Medicine 374",
+  "doi": "10.1056/NEJMra1511480",
+  "url": "https://doi.org/10.1056/NEJMra1511480",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "hall2015",
+  "type": "paper",
+  "authors": "Hall, W., Carter, A., Forlini, C.",
+  "year": 2015,
+  "title": "The brain disease model of addiction: is it supported by the evidence and has it delivered on its promises?",
+  "venue": "The Lancet Psychiatry 2(1)",
+  "doi": "10.1016/s2215-0366(14)00126-6",
+  "url": "https://doi.org/10.1016/s2215-0366(14)00126-6",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "heyman2013",
+  "type": "paper",
+  "authors": "Heyman, G. M.",
+  "year": 2013,
+  "title": "Addiction and choice: theory and new data",
+  "venue": "Frontiers in Psychiatry 4",
+  "doi": "10.3389/fpsyt.2013.00031",
+  "url": "https://doi.org/10.3389/fpsyt.2013.00031",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l1",
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "lewis2015",
+  "type": "book",
+  "authors": "Lewis, M.",
+  "year": 2015,
+  "title": "The Biology of Desire: Why Addiction Is Not a Disease",
+  "venue": "PublicAffairs",
+  "doi": null,
+  "url": "",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ],
+  "isbn": "9781610394376",
+  "note": "Book existence, author, publisher (PublicAffairs) and year confirmed via Open Library; contents not read."
+ },
+ {
+  "id": "schultz1997",
+  "type": "paper",
+  "authors": "Schultz, W., Dayan, P., Montague, P. R.",
+  "year": 1997,
+  "title": "A neural substrate of prediction and reward",
+  "venue": "Science 275(5306)",
+  "doi": "10.1126/science.275.5306.1593",
+  "url": "https://doi.org/10.1126/science.275.5306.1593",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "robinson1993",
+  "type": "paper",
+  "authors": "Robinson, T. E., Berridge, K. C.",
+  "year": 1993,
+  "title": "The neural basis of drug craving: An incentive-sensitization theory of addiction",
+  "venue": "Brain Research Reviews 18(3)",
+  "doi": "10.1016/0165-0173(93)90013-P",
+  "url": "https://doi.org/10.1016/0165-0173(93)90013-P",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "alexander1981",
+  "type": "paper",
+  "authors": "Alexander, B. K., et al.",
+  "year": 1981,
+  "title": "Effect of early and later colony housing on oral ingestion of morphine in rats",
+  "venue": "Pharmacology Biochemistry and Behavior 15(4)",
+  "doi": "10.1016/0091-3057(81)90211-2",
+  "url": "https://doi.org/10.1016/0091-3057(81)90211-2",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "hadaway1979",
+  "type": "paper",
+  "authors": "Hadaway, P. F., et al.",
+  "year": 1979,
+  "title": "The effect of housing and gender on preference for morphine-sucrose solutions in rats",
+  "venue": "Psychopharmacology 66",
+  "doi": "10.1007/bf00431995",
+  "url": "https://doi.org/10.1007/bf00431995",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "petrie1996",
+  "type": "paper",
+  "authors": "Petrie, B. F.",
+  "year": 1996,
+  "title": "Environment is not the most important variable in determining oral morphine consumption in Wistar rats",
+  "venue": "Psychological Reports 78(2), 391-400",
+  "doi": "10.2466/pr0.1996.78.2.391",
+  "url": "https://doi.org/10.2466/pr0.1996.78.2.391",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ],
+  "note": "Abstract read via PubMed (PMID 9148292). Two studies; the colony advantage was not reproduced (isolated rats drank less than expected); author speculates about strain differences."
+ },
+ {
+  "id": "robins1974",
+  "type": "paper",
+  "authors": "Robins, L. N., Davis, D. H., Goodwin, D. W.",
+  "year": 1974,
+  "title": "Drug use by U.S. Army enlisted men in Vietnam: a follow-up on their return home",
+  "venue": "American Journal of Epidemiology 99(4)",
+  "doi": "10.1093/oxfordjournals.aje.a121608",
+  "url": "https://doi.org/10.1093/oxfordjournals.aje.a121608",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ],
+  "note": "Abstract not available in PubMed or Europe PMC; figures for readdiction after return were NOT confirmed. See robins1975 and robins1993 (abstracts read)."
+ },
+ {
+  "id": "sobell1996",
+  "type": "paper",
+  "authors": "Sobell, L. C., Cunningham, J. A., Sobell, M. B.",
+  "year": 1996,
+  "title": "Recovery from alcohol problems with and without treatment: prevalence in two population surveys",
+  "venue": "American Journal of Public Health 86(7)",
+  "doi": "10.2105/AJPH.86.7.966",
+  "url": "https://doi.org/10.2105/AJPH.86.7.966",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "kelly2020",
+  "type": "paper",
+  "authors": "Kelly, J. F., et al.",
+  "year": 2020,
+  "title": "Alcoholics Anonymous and other 12-step programs for alcohol use disorder",
+  "venue": "Cochrane Database of Systematic Reviews",
+  "doi": "10.1002/14651858.CD012880.pub2",
+  "url": "https://doi.org/10.1002/14651858.CD012880.pub2",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "millerrollnick",
+  "type": "book",
+  "authors": "Miller, W. R., Rollnick, S.",
+  "year": 2012,
+  "title": "Motivational Interviewing: Helping People Change (3rd ed.)",
+  "venue": "Guilford Press",
+  "doi": null,
+  "url": "",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ],
+  "isbn": "9781462507566",
+  "note": "3rd edition (Guilford Press, 2012) existence confirmed via Open Library; contents not read. Evidence on MI effectiveness comes from the Cochrane review schwenker2023."
+ },
+ {
+  "id": "openstax15-intro",
+  "type": "web",
+  "authors": "",
+  "year": null,
+  "title": "OpenStax Psychology 2e, ch. 15 Psychological Disorders (introduction)",
+  "venue": "OpenStax",
+  "doi": null,
+  "url": "https://openstax.org/books/psychology-2e/pages/15-introduction",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l3",
+   "w2-l2",
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "openstax15-1",
+  "type": "web",
+  "authors": "",
+  "year": null,
+  "title": "OpenStax Psychology 2e, 15.1 What are psychological disorders?",
+  "venue": "OpenStax",
+  "doi": null,
+  "url": "https://openstax.org/books/psychology-2e/pages/15-1-what-are-psychological-disorders",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "openstax15-2",
+  "type": "web",
+  "authors": "",
+  "year": null,
+  "title": "OpenStax Psychology 2e, 15.2 Diagnosing and classifying psychological disorders",
+  "venue": "OpenStax",
+  "doi": null,
+  "url": "https://openstax.org/books/psychology-2e/pages/15-2-diagnosing-and-classifying-psychological-disorders",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "noba-anxiety",
+  "type": "web",
+  "authors": "",
+  "year": null,
+  "title": "Noba Project: Anxiety and related disorders",
+  "venue": "Noba",
+  "doi": null,
+  "url": "https://nobaproject.com/modules/anxiety-and-related-disorders",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "noba-mood",
+  "type": "web",
+  "authors": "",
+  "year": null,
+  "title": "Noba Project: Mood disorders",
+  "venue": "Noba",
+  "doi": null,
+  "url": "https://nobaproject.com/modules/mood-disorders",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3",
+   "w3-l1",
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "sep-mental-disorder",
+  "type": "web",
+  "authors": "",
+  "year": null,
+  "title": "Stanford Encyclopedia of Philosophy: Mental disorder",
+  "venue": "SEP",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/mental-disorder/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "yale-psyc110-l18",
+  "type": "web",
+  "authors": "",
+  "year": null,
+  "title": "Open Yale PSYC 110 Lecture 18: Mental Illness Part I (Nolen-Hoeksema)",
+  "venue": "Open Yale Courses",
+  "doi": null,
+  "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-18",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1",
+   "w1-l3",
+   "w2-l3",
+   "w3-l1",
+   "w3-l2"
+  ],
+  "note": "Open Yale PSYC 110 lecture 18 (guest Susan Nolen-Hoeksema): criteria for disorder (distress, dysfunction, deviance; DSM), depression, bipolar disorder, theories and treatments. URL returns 200; outline read. Page title numbers it \"Part I\"."
+ },
+ {
+  "id": "yale-psyc110-l19",
+  "type": "web",
+  "authors": "",
+  "year": null,
+  "title": "Open Yale PSYC 110 Lecture 19: Mental Illness Part II",
+  "venue": "Open Yale Courses",
+  "doi": null,
+  "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-19",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l2",
+   "w2-l1",
+   "w2-l2"
+  ],
+  "note": "Open Yale PSYC 110 lecture 19 (Paul Bloom): boundaries of mental illness, schizophrenia, anxiety disorders including OCD, dissociative and personality disorders. No dedicated depression, PTSD or addiction content. URL returns 200; outline read."
+ },
+ {
+  "id": "sapolsky-depression",
+  "type": "web",
+  "authors": "",
+  "year": null,
+  "title": "Sapolsky on depression (Stanford lecture, YouTube)",
+  "venue": "Stanford / YouTube",
+  "doi": null,
+  "url": "https://www.youtube.com/watch?v=NOAgplgTxfc",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3",
+   "w3-l1"
+  ]
+ },
+ {
+  "id": "hitop-site",
+  "type": "web",
+  "authors": "",
+  "year": null,
+  "title": "HiTOP consortium",
+  "venue": "HiTOP",
+  "doi": null,
+  "url": "https://www.hitop-system.org/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "nimh-anxiety",
+  "type": "web",
+  "authors": "",
+  "year": null,
+  "title": "NIMH: Anxiety disorders",
+  "venue": "NIMH",
+  "doi": null,
+  "url": "https://www.nimh.nih.gov/health/topics/anxiety-disorders",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "nimh-ocd",
+  "type": "web",
+  "authors": "",
+  "year": null,
+  "title": "NIMH: Obsessive-compulsive disorder",
+  "venue": "NIMH",
+  "doi": null,
+  "url": "https://www.nimh.nih.gov/health/topics/obsessive-compulsive-disorder-ocd",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "nimh-depression",
+  "type": "web",
+  "authors": "",
+  "year": null,
+  "title": "NIMH: Depression",
+  "venue": "NIMH",
+  "doi": null,
+  "url": "https://www.nimh.nih.gov/health/topics/depression",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "nimh-bipolar",
+  "type": "web",
+  "authors": "",
+  "year": null,
+  "title": "NIMH: Bipolar disorder",
+  "venue": "NIMH",
+  "doi": null,
+  "url": "https://www.nimh.nih.gov/health/topics/bipolar-disorder",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "nimh-ptsd",
+  "type": "web",
+  "authors": "",
+  "year": null,
+  "title": "NIMH: Post-traumatic stress disorder",
+  "venue": "NIMH",
+  "doi": null,
+  "url": "https://www.nimh.nih.gov/health/topics/post-traumatic-stress-disorder-ptsd",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "nida-science",
+  "type": "web",
+  "authors": "",
+  "year": null,
+  "title": "NIDA: Drugs, brains, and behavior: the science of addiction",
+  "venue": "NIDA",
+  "doi": null,
+  "url": "https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l1",
+   "w4-l2",
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "rigb-lewis",
+  "type": "web",
+  "authors": "",
+  "year": null,
+  "title": "Royal Institution podcast: The neuroscience of addiction with Marc Lewis",
+  "venue": "Royal Institution",
+  "doi": null,
+  "url": "https://www.rigb.org/node/4823",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l1",
+   "w4-l3",
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "choe2008",
+  "type": "paper",
+  "authors": "Choe, J. Y., Teplin, L. A., Abram, K. M.",
+  "year": 2008,
+  "title": "Perpetration of violence, violent victimization, and severe mental illness: balancing public health concerns",
+  "venue": "Psychiatric Services 59(2), 153-164",
+  "doi": "10.1176/ps.2008.59.2.153",
+  "url": "https://doi.org/10.1176/ps.2008.59.2.153",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ],
+  "pmid": "18245157",
+  "note": "Abstract read (PubMed). Severe mental illness: victimization a greater public health concern than perpetration."
+ },
+ {
+  "id": "steel2014",
+  "type": "paper",
+  "authors": "Steel, Z., Marnane, C., Iranpour, C., et al.",
+  "year": 2014,
+  "title": "The global prevalence of common mental disorders: a systematic review and meta-analysis 1980-2013",
+  "venue": "International Journal of Epidemiology 43(2), 476-493",
+  "doi": "10.1093/ije/dyu038",
+  "url": "https://doi.org/10.1093/ije/dyu038",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ],
+  "pmid": "24648481",
+  "note": "Abstract read (PubMed). 174 surveys; pooled lifetime prevalence of common mental disorders (mood, anxiety, substance) 29.2%."
+ },
+ {
+  "id": "santomauro2021",
+  "type": "paper",
+  "authors": "COVID-19 Mental Disorders Collaborators",
+  "year": 2021,
+  "title": "Global prevalence and burden of depressive and anxiety disorders in 204 countries and territories in 2020 due to the COVID-19 pandemic",
+  "venue": "The Lancet 398(10312), 1700-1712",
+  "doi": "10.1016/S0140-6736(21)02143-7",
+  "url": "https://doi.org/10.1016/S0140-6736(21)02143-7",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ],
+  "pmid": "34634250",
+  "note": "Abstract read (PubMed). Modelled estimates: +53.2 million major depression cases (+27.6%), +76.2 million anxiety cases (+25.6%)."
+ },
+ {
+  "id": "hettema2001",
+  "type": "paper",
+  "authors": "Hettema, J. M., Neale, M. C., Kendler, K. S.",
+  "year": 2001,
+  "title": "A review and meta-analysis of the genetic epidemiology of anxiety disorders",
+  "venue": "American Journal of Psychiatry 158(10), 1568-1578",
+  "doi": "10.1176/appi.ajp.158.10.1568",
+  "url": "https://doi.org/10.1176/appi.ajp.158.10.1568",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1",
+   "w2-l2"
+  ],
+  "pmid": "11578982",
+  "note": "Abstract read (PubMed). Twin heritability 0.43 panic disorder, 0.32 generalised anxiety disorder."
+ },
+ {
+  "id": "taylor2011",
+  "type": "paper",
+  "authors": "Taylor, S.",
+  "year": 2011,
+  "title": "Etiology of obsessions and compulsions: a meta-analysis and narrative review of twin studies",
+  "venue": "Clinical Psychology Review 31(8), 1361-1372",
+  "doi": "10.1016/j.cpr.2011.09.008",
+  "url": "https://doi.org/10.1016/j.cpr.2011.09.008",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ],
+  "pmid": "22024245",
+  "note": "Abstract read (PubMed). 37 twin samples; additive genetic and non-shared environment explain most variance; no percentages in the abstract."
+ },
+ {
+  "id": "ost2015",
+  "type": "paper",
+  "authors": "Öst, L.-G., Havnen, A., Hansen, B., Kvale, G.",
+  "year": 2015,
+  "title": "Cognitive behavioral treatments of obsessive-compulsive disorder. A systematic review and meta-analysis of studies published 1993-2014",
+  "venue": "Clinical Psychology Review 40, 156-169",
+  "doi": "10.1016/j.cpr.2015.06.003",
+  "url": "https://doi.org/10.1016/j.cpr.2015.06.003",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ],
+  "pmid": "26117062",
+  "note": "Abstract read (PubMed). 37 RCTs; CBT vs waiting list effect size 1.31; ERP vs cognitive therapy 0.07 (not significant); authors flag methodological problems."
+ },
+ {
+  "id": "skapinakis2016",
+  "type": "paper",
+  "authors": "Skapinakis, P., Caldwell, D. M., Hollingworth, W., et al.",
+  "year": 2016,
+  "title": "Pharmacological and psychotherapeutic interventions for management of obsessive-compulsive disorder in adults: a systematic review and network meta-analysis",
+  "venue": "The Lancet Psychiatry 3(8), 730-739",
+  "doi": "10.1016/S2215-0366(16)30069-4",
+  "url": "https://doi.org/10.1016/S2215-0366(16)30069-4",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ],
+  "pmid": "27318812",
+  "note": "Abstract read (PubMed). 54 trials, 6,652 participants; behavioural therapy MD -14.48 on Y-BOCS vs placebo; SSRIs class effect -3.49; most psychotherapy trials allowed stable antidepressant doses."
+ },
+ {
+  "id": "carpenter2018",
+  "type": "paper",
+  "authors": "Carpenter, J. K., Andrews, L. A., Witcraft, S. M., et al.",
+  "year": 2018,
+  "title": "Cognitive behavioral therapy for anxiety and related disorders: a meta-analysis of randomized placebo-controlled trials",
+  "venue": "Depression and Anxiety 35(6), 502-514",
+  "doi": "10.1002/da.22728",
+  "url": "https://doi.org/10.1002/da.22728",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1",
+   "w2-l2"
+  ],
+  "pmid": "29451967",
+  "note": "Abstract read (PubMed). 41 studies, N = 2,843; Hedges g = 0.56 vs placebo; large for OCD, small-to-moderate for panic disorder; exposure-based protocols had larger effects (not significant)."
+ },
+ {
+  "id": "jacoby2016",
+  "type": "paper",
+  "authors": "Jacoby, R. J., Abramowitz, J. S.",
+  "year": 2016,
+  "title": "Inhibitory learning approaches to exposure therapy: a critical review and translation to obsessive-compulsive disorder",
+  "venue": "Clinical Psychology Review 49, 28-40",
+  "doi": "10.1016/j.cpr.2016.07.001",
+  "url": "https://doi.org/10.1016/j.cpr.2016.07.001",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ],
+  "pmid": "27521505",
+  "note": "Abstract read (PubMed). ILT consistent with evidence questioning habituation account."
+ },
+ {
+  "id": "jessup2026",
+  "type": "paper",
+  "authors": "Jessup, S. C., Olatunji, B. O.",
+  "year": 2026,
+  "title": "Examination of the benefits of inhibitory retrieval strategies across human fear extinction and exposure-based interventions: a qualitative and meta-analytic review",
+  "venue": "Psychological Bulletin 152(11-12), 853-884",
+  "doi": "10.1037/bul0000539",
+  "url": "https://doi.org/10.1037/bul0000539",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ],
+  "pmid": "43130756",
+  "note": "Abstract read (PubMed). 40 exposure studies, n = 2,200: no significant overall difference in return of fear versus traditional exposure; small effects on some outcomes; small non-clinical samples."
+ },
+ {
+  "id": "abramowitz2001",
+  "type": "paper",
+  "authors": "Abramowitz, J. S., Tolin, D. F., Street, G. P.",
+  "year": 2001,
+  "title": "Paradoxical effects of thought suppression: a meta-analysis of controlled studies",
+  "venue": "Clinical Psychology Review 21(5), 683-703",
+  "doi": "10.1016/S0272-7358(00)00057-X",
+  "url": "https://doi.org/10.1016/S0272-7358(00)00057-X",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ],
+  "pmid": "11434226",
+  "note": "Abstract read (PubMed). Small to moderate rebound effect, varying with thought type and measure."
+ },
+ {
+  "id": "mcguffin2003",
+  "type": "paper",
+  "authors": "McGuffin, P., Rijsdijk, F., Andrew, M., et al.",
+  "year": 2003,
+  "title": "The heritability of bipolar affective disorder and the genetic relationship to unipolar depression",
+  "venue": "Archives of General Psychiatry 60(5), 497-502",
+  "doi": "10.1001/archpsyc.60.5.497",
+  "url": "https://doi.org/10.1001/archpsyc.60.5.497",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ],
+  "pmid": "12742871",
+  "note": "Abstract read (PubMed). 67 twin pairs with a bipolar proband; heritability 85% (95% CI 0.73-0.93)."
+ },
+ {
+  "id": "kieseppa2004",
+  "type": "paper",
+  "authors": "Kieseppä, T., Partonen, T., Haukka, J., Kaprio, J., Lönnqvist, J.",
+  "year": 2004,
+  "title": "High concordance of bipolar I disorder in a nationwide sample of twins",
+  "venue": "American Journal of Psychiatry 161(10), 1814-1821",
+  "doi": "10.1176/ajp.161.10.1814",
+  "url": "https://doi.org/10.1176/ajp.161.10.1814",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ],
+  "pmid": "15465978",
+  "note": "Abstract read (PubMed). 38 pairs; heritability 0.93 (95% CI 0.69-1.00); small sample."
+ },
+ {
+  "id": "miura2014",
+  "type": "paper",
+  "authors": "Miura, T., Noma, H., Furukawa, T. A., et al.",
+  "year": 2014,
+  "title": "Comparative efficacy and tolerability of pharmacological treatments in the maintenance treatment of bipolar disorder: a systematic review and network meta-analysis",
+  "venue": "The Lancet Psychiatry 1(5), 351-359",
+  "doi": "10.1016/S2215-0366(14)70314-1",
+  "url": "https://doi.org/10.1016/S2215-0366(14)70314-1",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ],
+  "pmid": "26360999",
+  "note": "Abstract read (PubMed). 33 RCTs, 6,846 participants; most drugs lowered relapse risk versus placebo (not aripiprazole, carbamazepine, imipramine, paliperidone); lithium the established standard."
+ },
+ {
+  "id": "dagani2017",
+  "type": "paper",
+  "authors": "Dagani, J., Signorini, G., Nielssen, O., et al.",
+  "year": 2017,
+  "title": "Meta-analysis of the interval between the onset and management of bipolar disorder",
+  "venue": "Canadian Journal of Psychiatry 62(4), 247-258",
+  "doi": "10.1177/0706743716656607",
+  "url": "https://doi.org/10.1177/0706743716656607",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ],
+  "pmid": "27462036",
+  "note": "Abstract read (PubMed). 27 studies, 9,415 patients; pooled interval 5.8 years; very high heterogeneity."
+ },
+ {
+  "id": "viktorin2014",
+  "type": "paper",
+  "authors": "Viktorin, A., Lichtenstein, P., Thase, M. E., et al.",
+  "year": 2014,
+  "title": "The risk of switch to mania in patients with bipolar disorder during treatment with an antidepressant alone and in combination with a mood stabilizer",
+  "venue": "American Journal of Psychiatry 171(10), 1067-1073",
+  "doi": "10.1176/appi.ajp.2014.13111501",
+  "url": "https://doi.org/10.1176/appi.ajp.2014.13111501",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ],
+  "pmid": "24935197",
+  "note": "Abstract read (PubMed). Swedish registry, 3,240 patients; antidepressant monotherapy HR 2.83 (CI 1.12-7.19) for mania."
+ },
+ {
+  "id": "verhulst2015",
+  "type": "paper",
+  "authors": "Verhulst, B., Neale, M. C., Kendler, K. S.",
+  "year": 2015,
+  "title": "The heritability of alcohol use disorders: a meta-analysis of twin and adoption studies",
+  "venue": "Psychological Medicine 45(5), 1061-1072",
+  "doi": "10.1017/S0033291714002165",
+  "url": "https://doi.org/10.1017/S0033291714002165",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ],
+  "pmid": "25171596",
+  "note": "Abstract read (PubMed). Heritability 0.49 (95% CI 0.43-0.53). Alcohol only."
+ },
+ {
+  "id": "cook1990",
+  "type": "paper",
+  "authors": "Cook, M., Mineka, S.",
+  "year": 1990,
+  "title": "Selective associations in the observational conditioning of fear in rhesus monkeys",
+  "venue": "Journal of Experimental Psychology: Animal Behavior Processes 16(4), 372-389",
+  "doi": null,
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2230660/",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ],
+  "pmid": "2230660",
+  "note": "Abstract read (PubMed). Observers acquired fear of snakes but not flowers. No DOI found."
+ },
+ {
+  "id": "galatzer2018",
+  "type": "paper",
+  "authors": "Galatzer-Levy, I. R., Huang, S. H., Bonanno, G. A.",
+  "year": 2018,
+  "title": "Trajectories of resilience and dysfunction following potential trauma: a review and statistical evaluation",
+  "venue": "Clinical Psychology Review 63, 41-55",
+  "doi": "10.1016/j.cpr.2018.05.008",
+  "url": "https://doi.org/10.1016/j.cpr.2018.05.008",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ],
+  "pmid": "29902711",
+  "note": "Abstract read (PubMed). 54 studies; resilience the modal trajectory (average 65.7%), recovery 20.8%, chronic 10.6%, delayed 8.9%."
+ },
+ {
+  "id": "robins1975",
+  "type": "paper",
+  "authors": "Robins, L. N., Helzer, J. E., Davis, D. H.",
+  "year": 1975,
+  "title": "Narcotic use in southeast Asia and afterward: an interview study of 898 Vietnam returnees",
+  "venue": "Archives of General Psychiatry 32(8), 955-961",
+  "doi": "10.1001/archpsyc.1975.01760260019001",
+  "url": "https://doi.org/10.1001/archpsyc.1975.01760260019001",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ],
+  "pmid": "1156114",
+  "note": "Abstract read (PubMed). Random sample of 943 selected (470 general, 495 drug-positive); almost half of the general sample tried narcotics in Vietnam, 20% reported opiate addiction; after return use and addiction fell to pre-Vietnam levels."
+ },
+ {
+  "id": "robins1993",
+  "type": "paper",
+  "authors": "Robins, L. N.",
+  "year": 1993,
+  "title": "Vietnam veterans' rapid recovery from heroin addiction: a fluke or normal expectation?",
+  "venue": "Addiction 88(8), 1041-1054",
+  "doi": "10.1111/j.1360-0443.1993.tb02123.x",
+  "url": "https://doi.org/10.1111/j.1360-0443.1993.tb02123.x",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ],
+  "pmid": "8401158",
+  "note": "Abstract read (PubMed); no numbers in the abstract."
+ },
+ {
+  "id": "schwenker2023",
+  "type": "paper",
+  "authors": "Schwenker, R., Dietrich, C. E., Hirpa, S., et al.",
+  "year": 2023,
+  "title": "Motivational interviewing for substance use reduction",
+  "venue": "Cochrane Database of Systematic Reviews 2023(12), CD008063",
+  "doi": "10.1002/14651858.CD008063.pub3",
+  "url": "https://doi.org/10.1002/14651858.CD008063.pub3",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ],
+  "pmid": "38084817",
+  "note": "Abstract read (PubMed). 93 studies, 22,776 participants; small effects, mostly low or very low certainty evidence; update of Smedslund 2011."
+ },
+ {
+  "id": "decrescenzo2018",
+  "type": "paper",
+  "authors": "De Crescenzo, F., Ciabattini, M., D'Alò, G. L., et al.",
+  "year": 2018,
+  "title": "Comparative efficacy and acceptability of psychosocial interventions for individuals with cocaine and amphetamine addiction: a systematic review and network meta-analysis",
+  "venue": "PLoS Medicine 15(12), e1002715",
+  "doi": "10.1371/journal.pmed.1002715",
+  "url": "https://doi.org/10.1371/journal.pmed.1002715",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ],
+  "pmid": "30586362",
+  "note": "Abstract read (PubMed). 50 RCTs, 6,942 participants; contingency management plus community reinforcement approach the only intervention beating usual care for abstinence (OR 2.84)."
+ },
+ {
+  "id": "santo2021",
+  "type": "paper",
+  "authors": "Santo, T., Clark, B., Hickman, M., et al.",
+  "year": 2021,
+  "title": "Association of opioid agonist treatment with all-cause mortality and specific causes of death among people with opioid dependence: a systematic review and meta-analysis",
+  "venue": "JAMA Psychiatry 78(9), 979-993",
+  "doi": "10.1001/jamapsychiatry.2021.0976",
+  "url": "https://doi.org/10.1001/jamapsychiatry.2021.0976",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ],
+  "pmid": "34076676",
+  "note": "Abstract read (PubMed). Cohort studies: all-cause mortality RR 0.47 on OAT versus off; observational so confounding is possible."
+ },
+ {
+  "id": "mattick2009",
+  "type": "paper",
+  "authors": "Mattick, R. P., Breen, C., Kimber, J., Davoli, M.",
+  "year": 2009,
+  "title": "Methadone maintenance therapy versus no opioid replacement therapy for opioid dependence",
+  "venue": "Cochrane Database of Systematic Reviews 2009(3), CD002209",
+  "doi": "10.1002/14651858.CD002209.pub2",
+  "url": "https://doi.org/10.1002/14651858.CD002209.pub2",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ],
+  "pmid": "19588333",
+  "note": "Abstract read (PubMed). 11 RCTs, 1,969 participants; methadone retained patients and reduced heroin use (6 RCTs, RR 0.66, 95% CI 0.56-0.78) but did not significantly reduce criminal activity (3 RCTs) or mortality (4 RCTs, RR 0.48, CI 0.10-2.39)."
+ },
+ {
+  "id": "mcdonald2016",
+  "type": "paper",
+  "authors": "McDonald, R., Strang, J.",
+  "year": 2016,
+  "title": "Are take-home naloxone programmes effective? Systematic review utilizing application of the Bradford Hill criteria",
+  "venue": "Addiction 111(7), 1177-1187",
+  "doi": "10.1111/add.13326",
+  "url": "https://doi.org/10.1111/add.13326",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ],
+  "pmid": "27028542",
+  "note": "Abstract read (PubMed). 22 observational studies, narrative synthesis; programmes associated with lower overdose mortality and low adverse event rates."
+ },
+ {
+  "id": "aspinall2014",
+  "type": "paper",
+  "authors": "Aspinall, E. J., Nambiar, D., Goldberg, D. J., et al.",
+  "year": 2014,
+  "title": "Are needle and syringe programmes associated with a reduction in HIV transmission among people who inject drugs: a systematic review and meta-analysis",
+  "venue": "International Journal of Epidemiology 43(1), 235-248",
+  "doi": "10.1093/ije/dyt243",
+  "url": "https://doi.org/10.1093/ije/dyt243",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ],
+  "pmid": "24374889",
+  "note": "Abstract read (PubMed). 12 studies; pooled effect 0.66 (0.43-1.01) across all, 0.42 (0.22-0.81) in six higher-quality studies."
+ },
+ {
+  "id": "maghsoudi2022",
+  "type": "paper",
+  "authors": "Maghsoudi, N., Tanguay, J., Scarfone, K., et al.",
+  "year": 2022,
+  "title": "Drug checking services for people who use drugs: a systematic review",
+  "venue": "Addiction 117(3), 532-544",
+  "doi": "10.1111/add.15734",
+  "url": "https://doi.org/10.1111/add.15734",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ],
+  "pmid": "34729849",
+  "note": "Abstract read (PubMed). 90 studies, 88% cross-sectional; services appear to influence behaviour, but evidence is observational."
+ },
+ {
+  "id": "khoo2020",
+  "type": "paper",
+  "authors": "Khoo, S. Y.-S.",
+  "year": 2020,
+  "title": "Have we reproduced Rat Park? Conceptual but not direct replication of the protective effects of social and environmental enrichment in addiction",
+  "venue": "Journal for Reproducibility in Neuroscience 1, 1318",
+  "doi": "10.31885/jrn.1.2020.1318",
+  "url": "https://doi.org/10.31885/jrn.1.2020.1318",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ],
+  "note": "Abstract read via Crossref and Semantic Scholar. Never directly replicated; conceptual support from enrichment studies, with some null results."
+ },
+ {
+  "id": "alexander1978",
+  "type": "paper",
+  "authors": "Alexander, B. K., Coambs, R. B., Hadaway, P. F.",
+  "year": 1978,
+  "title": "The effect of housing and gender on morphine self-administration in rats",
+  "venue": "Psychopharmacology 58(2), 175-179",
+  "doi": "10.1007/BF00426903",
+  "url": "https://doi.org/10.1007/BF00426903",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ],
+  "pmid": "98787",
+  "note": "Abstract read (PubMed). Morphine in plain water solution (0.5 mg/ml); isolated rats drank more than rats in an 8.8 square-metre colony box. replication-status.json lists this paper as the Rat Park original."
+ },
+ {
+  "id": "mit-9-00sc-psychopathology-1",
+  "type": "lecture",
+  "authors": "Gabrieli, J. D. E. (MIT OpenCourseWare)",
+  "year": 2011,
+  "title": "9.00SC Introduction to Psychology, Psychopathology I",
+  "venue": "MIT OpenCourseWare",
+  "doi": null,
+  "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/psychopathology-i/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1",
+   "w1-l2"
+  ],
+  "note": "Page returns 200; chapters read: history of psychopathology, what is a mental disorder, how disorders are diagnosed, schizophrenia."
+ },
+ {
+  "id": "mit-9-00sc-psychopathology-2",
+  "type": "lecture",
+  "authors": "Gabrieli, J. D. E. (MIT OpenCourseWare)",
+  "year": 2011,
+  "title": "9.00SC Introduction to Psychology, Psychopathology II",
+  "venue": "MIT OpenCourseWare",
+  "doi": null,
+  "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/psychopathology-ii/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l2",
+   "w2-l3",
+   "w3-l1"
+  ],
+  "note": "Page returns 200; covers depression (diagnosis, neural basis, treatments), OCD and ADHD, behavioural versus drug therapy."
+ },
+ {
+  "id": "crashcourse-31",
+  "type": "lecture",
+  "authors": "Green, H. (Crash Course)",
+  "year": null,
+  "title": "Trauma & Addiction: Crash Course Psychology #31",
+  "venue": "Crash Course",
+  "doi": null,
+  "url": "https://thecrashcourse.com/courses/trauma-addiction-crash-course-psychology-31/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l3",
+   "w4-l1",
+   "w4-l2",
+   "w4-l3"
+  ],
+  "note": "Page returns 200; description covers PTSD, trauma and the brain, addiction and treatments. Popular short video, not a research source."
+ },
+ {
+  "id": "lahey2012",
+  "type": "paper",
+  "authors": "Lahey, B. B., Applegate, B., Hakes, J. K., Zald, D. H., Hariri, A. R., Rathouz, P. J.",
+  "year": 2012,
+  "title": "Is there a general factor of prevalent psychopathology during adulthood?",
+  "venue": "Journal of Abnormal Psychology",
+  "doi": "10.1037/a0028355",
+  "url": "https://doi.org/10.1037/a0028355",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ],
+  "note": "Abstract read via Europe PMC. Bifactor model with a general factor fit a nationally representative adult sample modestly better than a 3-factor model; the general factor predicted outcomes independently."
+ },
+ {
+  "id": "vandenheuvel2022",
+  "type": "paper",
+  "authors": "van den Heuvel, O. A., Boedhoe, P. S. W., Bertolin, S., et al.",
+  "year": 2022,
+  "title": "An overview of the first 5 years of the ENIGMA obsessive-compulsive disorder working group: the power of worldwide collaboration",
+  "venue": "Human Brain Mapping 43, 23-36",
+  "doi": "10.1002/hbm.24972",
+  "url": "https://doi.org/10.1002/hbm.24972",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ],
+  "pmid": "32154629",
+  "note": "Abstract read (PubMed). Notes neuroimaging studies of OCD have been limited by small samples; ENIGMA pools 2,323 patients and 2,325 controls. Findings are not summarised in the abstract."
+ },
+ {
+  "id": "culverhouse2018",
+  "type": "paper",
+  "authors": "Culverhouse, R. C., et al.",
+  "year": 2018,
+  "title": "Collaborative meta-analysis finds no evidence of a strong interaction between stress and 5-HTTLPR genotype contributing to the development of depression",
+  "venue": "Molecular Psychiatry",
+  "doi": "10.1038/mp.2017.44",
+  "url": "https://doi.org/10.1038/mp.2017.44",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l1"
+  ],
+  "pmid": "28373689",
+  "note": "Abstract read (Europe PMC). 31 data sets, 38,802 European-ancestry participants; no significant interaction in any subgroup; life stressors a strong risk factor, 5-HTTLPR genotype no main effect."
+ },
+ {
+  "id": "craddock2013",
+  "type": "paper",
+  "authors": "Craddock, N., Sklar, P.",
+  "year": 2013,
+  "title": "Genetics of bipolar disorder",
+  "venue": "The Lancet 381(9878), 1654-1662",
+  "doi": "10.1016/S0140-6736(13)60855-7",
+  "url": "https://doi.org/10.1016/S0140-6736(13)60855-7",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ],
+  "pmid": "23663951",
+  "note": "Abstract read (PubMed). Family and twin studies show genetic factors matter; polygenic contribution; overlap of risk with schizophrenia; no heritability percentage in the abstract."
+ },
+ {
+  "id": "berridge2015",
+  "type": "paper",
+  "authors": "Berridge, K. C., Kringelbach, M. L.",
+  "year": 2015,
+  "title": "Pleasure systems in the brain",
+  "venue": "Neuron 86(3), 646-664",
+  "doi": "10.1016/j.neuron.2015.02.018",
+  "url": "https://doi.org/10.1016/j.neuron.2015.02.018",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ],
+  "pmid": "25950633",
+  "note": "Abstract read (PubMed). Wanting generated by a large distributed system; liking by a smaller set of hedonic hot spots; the mesolimbic dopamine system may not generate pleasure. The abstract does not name opioid or endocannabinoid hot spots."
+ },
+ {
+  "id": "berridge2016",
+  "type": "paper",
+  "authors": "Berridge, K. C., Robinson, T. E.",
+  "year": 2016,
+  "title": "Liking, wanting, and the incentive-sensitization theory of addiction",
+  "venue": "American Psychologist 71(8), 670-679",
+  "doi": "10.1037/amp0000059",
+  "url": "https://doi.org/10.1037/amp0000059",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ],
+  "pmid": "27977239",
+  "note": "Abstract read (PubMed). By the theory's own authors: wanting and liking dissociable; liking not dependent on dopamine; evidence 'has continued to grow' in support (authors' own view)."
+ },
+ {
+  "id": "colledgefrisby2023",
+  "type": "paper",
+  "authors": "Colledge-Frisby, S., Rathnayake, K., Nielsen, S., et al.",
+  "year": 2023,
+  "title": "Injection drug use frequency before and after take-home naloxone training",
+  "venue": "JAMA Network Open 6(8), e2327319",
+  "doi": "10.1001/jamanetworkopen.2023.27319",
+  "url": "https://doi.org/10.1001/jamanetworkopen.2023.27319",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ],
+  "pmid": "37540514",
+  "note": "Abstract read (PubMed). Cohort of people who inject drugs, 189 analysed; no change in injecting frequency after naloxone training (IRR 0.91, 95% CI 0.69-1.20). Observational, one cohort in Melbourne."
+ }
+]

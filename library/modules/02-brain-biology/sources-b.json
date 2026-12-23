@@ -1,0 +1,2078 @@
+[
+ {
+  "id": "hecht1942",
+  "type": "paper",
+  "authors": "Hecht, S., Shlaer, S., Pirenne, M. H.",
+  "year": 1942,
+  "title": "Energy, quanta, and vision",
+  "venue": "J Gen Physiol",
+  "doi": "10.1085/jgp.25.6.819",
+  "url": "https://doi.org/10.1085/jgp.25.6.819",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w6-l1"
+  ]
+ },
+ {
+  "id": "stanislaw1999",
+  "type": "paper",
+  "authors": "Stanislaw, H., Todorov, N.",
+  "year": 1999,
+  "title": "Calculation of signal detection theory measures",
+  "venue": "Behav Res Methods Instrum Comput",
+  "doi": "10.3758/BF03207704",
+  "url": "https://doi.org/10.3758/BF03207704",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l1"
+  ]
+ },
+ {
+  "id": "green1966",
+  "type": "book",
+  "authors": "Green, D. M., Swets, J. A.",
+  "year": 1966,
+  "title": "Signal Detection Theory and Psychophysics",
+  "venue": "Wiley (reprinted by Krieger)",
+  "doi": null,
+  "url": "https://openlibrary.org/works/OL13278410W",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l1"
+  ]
+ },
+ {
+  "id": "hubel1962",
+  "type": "paper",
+  "authors": "Hubel, D. H., Wiesel, T. N.",
+  "year": 1962,
+  "title": "Receptive fields, binocular interaction and functional architecture in the cat's visual cortex",
+  "venue": "J Physiol",
+  "doi": "10.1113/jphysiol.1962.sp006837",
+  "url": "https://doi.org/10.1113/jphysiol.1962.sp006837",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l2"
+  ]
+ },
+ {
+  "id": "goodale1992",
+  "type": "paper",
+  "authors": "Goodale, M. A., Milner, A. D.",
+  "year": 1992,
+  "title": "Separate visual pathways for perception and action",
+  "venue": "Trends Neurosci",
+  "doi": "10.1016/0166-2236(92)90344-8",
+  "url": "https://doi.org/10.1016/0166-2236(92)90344-8",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l2"
+  ]
+ },
+ {
+  "id": "land1971",
+  "type": "paper",
+  "authors": "Land, E. H., McCann, J. J.",
+  "year": 1971,
+  "title": "Lightness and retinex theory",
+  "venue": "J Opt Soc Am",
+  "doi": "10.1364/JOSA.61.000001",
+  "url": "https://doi.org/10.1364/JOSA.61.000001",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l2",
+   "w6-l3"
+  ]
+ },
+ {
+  "id": "segall1963",
+  "type": "paper",
+  "authors": "Segall, M. H., Campbell, D. T., Herskovits, M. J.",
+  "year": 1963,
+  "title": "Cultural differences in the perception of geometric illusions",
+  "venue": "Science",
+  "doi": "10.1126/science.139.3556.769",
+  "url": "https://doi.org/10.1126/science.139.3556.769",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l3"
+  ]
+ },
+ {
+  "id": "henrich2010",
+  "type": "paper",
+  "authors": "Henrich, J., Heine, S. J., Norenzayan, A.",
+  "year": 2010,
+  "title": "The weirdest people in the world?",
+  "venue": "Behav Brain Sci",
+  "doi": "10.1017/S0140525X0999152X",
+  "url": "https://doi.org/10.1017/S0140525X0999152X",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l3"
+  ]
+ },
+ {
+  "id": "ernst2002",
+  "type": "paper",
+  "authors": "Ernst, M. O., Banks, M. S.",
+  "year": 2002,
+  "title": "Humans integrate visual and haptic information in a statistically optimal fashion",
+  "venue": "Nature",
+  "doi": "10.1038/415429a",
+  "url": "https://doi.org/10.1038/415429a",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l3"
+  ]
+ },
+ {
+  "id": "lafersousa2015",
+  "type": "paper",
+  "authors": "Lafer-Sousa, R., Hermann, K. L., Conway, B. R.",
+  "year": 2015,
+  "title": "Striking individual differences in color perception uncovered by 'the dress' photograph",
+  "venue": "Curr Biol",
+  "doi": "10.1016/j.cub.2015.04.053",
+  "url": "https://doi.org/10.1016/j.cub.2015.04.053",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w6-l3"
+  ]
+ },
+ {
+  "id": "wagemans2012",
+  "type": "paper",
+  "authors": "Wagemans, J., et al.",
+  "year": 2012,
+  "title": "A century of Gestalt psychology in visual perception: I. Perceptual grouping and figure-ground organization",
+  "venue": "Psychol Bull",
+  "doi": "10.1037/a0029333",
+  "url": "https://doi.org/10.1037/a0029333",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w6-l3"
+  ]
+ },
+ {
+  "id": "gregory1980",
+  "type": "paper",
+  "authors": "Gregory, R. L.",
+  "year": 1980,
+  "title": "Perceptions as hypotheses",
+  "venue": "Philos Trans R Soc Lond B",
+  "doi": "10.1098/rstb.1980.0090",
+  "url": "https://doi.org/10.1098/rstb.1980.0090",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l3"
+  ]
+ },
+ {
+  "id": "cherry1953",
+  "type": "paper",
+  "authors": "Cherry, E. C.",
+  "year": 1953,
+  "title": "Some experiments on the recognition of speech, with one and with two ears",
+  "venue": "J Acoust Soc Am",
+  "doi": "10.1121/1.1907229",
+  "url": "https://doi.org/10.1121/1.1907229",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w7-l1"
+  ]
+ },
+ {
+  "id": "mcgurk1976",
+  "type": "paper",
+  "authors": "McGurk, H., MacDonald, J.",
+  "year": 1976,
+  "title": "Hearing lips and seeing voices",
+  "venue": "Nature",
+  "doi": "10.1038/264746a0",
+  "url": "https://doi.org/10.1038/264746a0",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w7-l1"
+  ]
+ },
+ {
+  "id": "kujawa2009",
+  "type": "paper",
+  "authors": "Kujawa, S. G., Liberman, M. C.",
+  "year": 2009,
+  "title": "Adding insult to injury: cochlear nerve degeneration after 'temporary' noise-induced hearing loss",
+  "venue": "J Neurosci",
+  "doi": "10.1523/JNEUROSCI.2845-09.2009",
+  "url": "https://doi.org/10.1523/JNEUROSCI.2845-09.2009",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w7-l1"
+  ]
+ },
+ {
+  "id": "shepard1964",
+  "type": "paper",
+  "authors": "Shepard, R. N.",
+  "year": 1964,
+  "title": "Circularity in judgments of relative pitch",
+  "venue": "J Acoust Soc Am",
+  "doi": "10.1121/1.1919362",
+  "url": "https://doi.org/10.1121/1.1919362",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w7-l1"
+  ]
+ },
+ {
+  "id": "botvinick1998",
+  "type": "paper",
+  "authors": "Botvinick, M., Cohen, J.",
+  "year": 1998,
+  "title": "Rubber hands 'feel' touch that eyes see",
+  "venue": "Nature",
+  "doi": "10.1038/35784",
+  "url": "https://doi.org/10.1038/35784",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w7-l2"
+  ]
+ },
+ {
+  "id": "ehrsson2004",
+  "type": "paper",
+  "authors": "Ehrsson, H. H., Spence, C., Passingham, R. E.",
+  "year": 2004,
+  "title": "That's my hand! Activity in premotor cortex reflects feeling of ownership of a limb",
+  "venue": "Science",
+  "doi": "10.1126/science.1097011",
+  "url": "https://doi.org/10.1126/science.1097011",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w7-l2"
+  ]
+ },
+ {
+  "id": "lenggenhager2007",
+  "type": "paper",
+  "authors": "Lenggenhager, B., Tadi, T., Metzinger, T., Blanke, O.",
+  "year": 2007,
+  "title": "Video ergo sum: manipulating bodily self-consciousness",
+  "venue": "Science",
+  "doi": "10.1126/science.1143439",
+  "url": "https://doi.org/10.1126/science.1143439",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w7-l2"
+  ]
+ },
+ {
+  "id": "olausson2002",
+  "type": "paper",
+  "authors": "Olausson, H., et al.",
+  "year": 2002,
+  "title": "Unmyelinated tactile afferents signal touch and project to insular cortex",
+  "venue": "Nat Neurosci",
+  "doi": "10.1038/nn896",
+  "url": "https://doi.org/10.1038/nn896",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w7-l2"
+  ]
+ },
+ {
+  "id": "ramachandran1996",
+  "type": "paper",
+  "authors": "Ramachandran, V. S., Rogers-Ramachandran, D.",
+  "year": 1996,
+  "title": "Synaesthesia in phantom limbs induced with mirrors",
+  "venue": "Proc R Soc Lond B",
+  "doi": "10.1098/rspb.1996.0058",
+  "url": "https://doi.org/10.1098/rspb.1996.0058",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w7-l2"
+  ]
+ },
+ {
+  "id": "melzack1965",
+  "type": "paper",
+  "authors": "Melzack, R., Wall, P. D.",
+  "year": 1965,
+  "title": "Pain mechanisms: a new theory",
+  "venue": "Science",
+  "doi": "10.1126/science.150.3699.971",
+  "url": "https://doi.org/10.1126/science.150.3699.971",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w7-l3"
+  ]
+ },
+ {
+  "id": "cox2006",
+  "type": "paper",
+  "authors": "Cox, J. J., et al.",
+  "year": 2006,
+  "title": "An SCN9A channelopathy causes congenital inability to experience pain",
+  "venue": "Nature",
+  "doi": "10.1038/nature05413",
+  "url": "https://doi.org/10.1038/nature05413",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w7-l3"
+  ]
+ },
+ {
+  "id": "wager2013",
+  "type": "paper",
+  "authors": "Wager, T. D., et al.",
+  "year": 2013,
+  "title": "An fMRI-based neurologic signature of physical pain",
+  "venue": "N Engl J Med",
+  "doi": "10.1056/NEJMoa1204471",
+  "url": "https://doi.org/10.1056/NEJMoa1204471",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w7-l3"
+  ]
+ },
+ {
+  "id": "eisenberger2003",
+  "type": "paper",
+  "authors": "Eisenberger, N. I., Lieberman, M. D., Williams, K. D.",
+  "year": 2003,
+  "title": "Does rejection hurt? An fMRI study of social exclusion",
+  "venue": "Science",
+  "doi": "10.1126/science.1089134",
+  "url": "https://doi.org/10.1126/science.1089134",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w7-l3"
+  ]
+ },
+ {
+  "id": "woo2014",
+  "type": "paper",
+  "authors": "Woo, C.-W., et al.",
+  "year": 2014,
+  "title": "Separate neural representations for physical pain and social rejection",
+  "venue": "Nat Commun",
+  "doi": "10.1038/ncomms6380",
+  "url": "https://doi.org/10.1038/ncomms6380",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w7-l3"
+  ]
+ },
+ {
+  "id": "hrobjartsson2010",
+  "type": "paper",
+  "authors": "Hrobjartsson, A., Gotzsche, P. C.",
+  "year": 2010,
+  "title": "Placebo interventions for all clinical conditions",
+  "venue": "Cochrane Database Syst Rev",
+  "doi": "10.1002/14651858.CD003974.pub3",
+  "url": "https://doi.org/10.1002/14651858.CD003974.pub3",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w7-l3"
+  ]
+ },
+ {
+  "id": "wager2004",
+  "type": "paper",
+  "authors": "Wager, T. D., et al.",
+  "year": 2004,
+  "title": "Placebo-induced changes in fMRI in the anticipation and experience of pain",
+  "venue": "Science",
+  "doi": "10.1126/science.1093065",
+  "url": "https://doi.org/10.1126/science.1093065",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w7-l3"
+  ],
+  "note": "Earlier DOI 10.1126/science.1093577 did not resolve; corrected after title search."
+ },
+ {
+  "id": "aserinsky1953",
+  "type": "paper",
+  "authors": "Aserinsky, E., Kleitman, N.",
+  "year": 1953,
+  "title": "Regularly occurring periods of eye motility, and concomitant phenomena, during sleep",
+  "venue": "Science",
+  "doi": "10.1126/science.118.3062.273",
+  "url": "https://doi.org/10.1126/science.118.3062.273",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w8-l1"
+  ]
+ },
+ {
+  "id": "hobson1977",
+  "type": "paper",
+  "authors": "Hobson, J. A., McCarley, R. W.",
+  "year": 1977,
+  "title": "The brain as a dream state generator: an activation-synthesis hypothesis of the dream process",
+  "venue": "Am J Psychiatry",
+  "doi": "10.1176/ajp.134.12.1335",
+  "url": "https://doi.org/10.1176/ajp.134.12.1335",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w8-l1"
+  ]
+ },
+ {
+  "id": "hobson2005",
+  "type": "paper",
+  "authors": "Hobson, J. A.",
+  "year": 2005,
+  "title": "Sleep is of the brain, by the brain and for the brain",
+  "venue": "Nature",
+  "doi": "10.1038/nature04283",
+  "url": "https://doi.org/10.1038/nature04283",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w8-l1"
+  ]
+ },
+ {
+  "id": "vandongen2003",
+  "type": "paper",
+  "authors": "Van Dongen, H. P. A., Maislin, G., Mullington, J. M., Dinges, D. F.",
+  "year": 2003,
+  "title": "The cumulative cost of additional wakefulness: dose-response effects on neurobehavioral functions and sleep physiology from chronic sleep restriction and total sleep deprivation",
+  "venue": "Sleep",
+  "doi": "10.1093/sleep/26.2.117",
+  "url": "https://doi.org/10.1093/sleep/26.2.117",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w8-l2"
+  ]
+ },
+ {
+  "id": "lim2010",
+  "type": "paper",
+  "authors": "Lim, J., Dinges, D. F.",
+  "year": 2010,
+  "title": "A meta-analysis of the impact of short-term sleep deprivation on cognitive variables",
+  "venue": "Psychol Bull",
+  "doi": "10.1037/a0018883",
+  "url": "https://doi.org/10.1037/a0018883",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w8-l2"
+  ]
+ },
+ {
+  "id": "cappuccio2010",
+  "type": "paper",
+  "authors": "Cappuccio, F. P., et al.",
+  "year": 2010,
+  "title": "Sleep duration and all-cause mortality: a systematic review and meta-analysis of prospective studies",
+  "venue": "Sleep",
+  "doi": "10.1093/sleep/33.5.585",
+  "url": "https://doi.org/10.1093/sleep/33.5.585",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w8-l2"
+  ]
+ },
+ {
+  "id": "xie2013",
+  "type": "paper",
+  "authors": "Xie, L., et al.",
+  "year": 2013,
+  "title": "Sleep drives metabolite clearance from the adult brain",
+  "venue": "Science",
+  "doi": "10.1126/science.1241224",
+  "url": "https://doi.org/10.1126/science.1241224",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w8-l2"
+  ]
+ },
+ {
+  "id": "tononi2014",
+  "type": "paper",
+  "authors": "Tononi, G., Cirelli, C.",
+  "year": 2014,
+  "title": "Sleep and the price of plasticity: from synaptic and cellular homeostasis to memory consolidation and integration",
+  "venue": "Neuron",
+  "doi": "10.1016/j.neuron.2013.12.025",
+  "url": "https://doi.org/10.1016/j.neuron.2013.12.025",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w8-l2"
+  ]
+ },
+ {
+  "id": "diekelmann2010",
+  "type": "paper",
+  "authors": "Diekelmann, S., Born, J.",
+  "year": 2010,
+  "title": "The memory function of sleep",
+  "venue": "Nat Rev Neurosci",
+  "doi": "10.1038/nrn2762",
+  "url": "https://doi.org/10.1038/nrn2762",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w8-l2"
+  ]
+ },
+ {
+  "id": "rasch2013",
+  "type": "paper",
+  "authors": "Rasch, B., Born, J.",
+  "year": 2013,
+  "title": "About sleep's role in memory",
+  "venue": "Physiol Rev",
+  "doi": "10.1152/physrev.00032.2012",
+  "url": "https://doi.org/10.1152/physrev.00032.2012",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w8-l2"
+  ]
+ },
+ {
+  "id": "watson2015",
+  "type": "paper",
+  "authors": "Watson, N. F., et al.",
+  "year": 2015,
+  "title": "Recommended amount of sleep for a healthy adult: a joint consensus statement",
+  "venue": "Sleep",
+  "doi": "10.5665/sleep.4716",
+  "url": "https://doi.org/10.5665/sleep.4716",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w8-l2"
+  ]
+ },
+ {
+  "id": "hirshkowitz2015",
+  "type": "paper",
+  "authors": "Hirshkowitz, M., et al.",
+  "year": 2015,
+  "title": "National Sleep Foundation's sleep time duration recommendations: methodology and results summary",
+  "venue": "Sleep Health",
+  "doi": "10.1016/j.sleh.2014.12.010",
+  "url": "https://doi.org/10.1016/j.sleh.2014.12.010",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w8-l2"
+  ]
+ },
+ {
+  "id": "guzey2019",
+  "type": "web",
+  "authors": "Guzey, A.",
+  "year": 2019,
+  "title": "Matthew Walker's Why We Sleep is riddled with scientific and factual errors",
+  "venue": "guzey.com",
+  "doi": null,
+  "url": "https://guzey.com/books/why-we-sleep/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w8-l2"
+  ],
+  "note": "Read via a summarising fetch tool; not peer reviewed."
+ },
+ {
+  "id": "walker2017",
+  "type": "book",
+  "authors": "Walker, M.",
+  "year": 2017,
+  "title": "Why We Sleep",
+  "venue": "Scribner (US); Allen Lane/Penguin (UK)",
+  "doi": null,
+  "url": "https://openlibrary.org/works/OL20168133W",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w8-l2"
+  ]
+ },
+ {
+  "id": "konopka1971",
+  "type": "paper",
+  "authors": "Konopka, R. J., Benzer, S.",
+  "year": 1971,
+  "title": "Clock mutants of Drosophila melanogaster",
+  "venue": "Proc Natl Acad Sci USA",
+  "doi": "10.1073/pnas.68.9.2112",
+  "url": "https://doi.org/10.1073/pnas.68.9.2112",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w8-l3"
+  ]
+ },
+ {
+  "id": "czeisler1999",
+  "type": "paper",
+  "authors": "Czeisler, C. A., et al.",
+  "year": 1999,
+  "title": "Stability, precision, and near-24-hour period of the human circadian pacemaker",
+  "venue": "Science",
+  "doi": "10.1126/science.284.5423.2177",
+  "url": "https://doi.org/10.1126/science.284.5423.2177",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w8-l3"
+  ]
+ },
+ {
+  "id": "hattar2002",
+  "type": "paper",
+  "authors": "Hattar, S., Liao, H.-W., Takao, M., Berson, D. M., Yau, K.-W.",
+  "year": 2002,
+  "title": "Melanopsin-containing retinal ganglion cells: architecture, projections, and intrinsic photosensitivity",
+  "venue": "Science",
+  "doi": "10.1126/science.1069609",
+  "url": "https://doi.org/10.1126/science.1069609",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w8-l3"
+  ]
+ },
+ {
+  "id": "wright2013",
+  "type": "paper",
+  "authors": "Wright, K. P., et al.",
+  "year": 2013,
+  "title": "Entrainment of the human circadian clock to the natural light-dark cycle",
+  "venue": "Curr Biol",
+  "doi": "10.1016/j.cub.2013.06.039",
+  "url": "https://doi.org/10.1016/j.cub.2013.06.039",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w8-l3"
+  ]
+ },
+ {
+  "id": "chang2015",
+  "type": "paper",
+  "authors": "Chang, A.-M., Aeschbach, D., Duffy, J. F., Czeisler, C. A.",
+  "year": 2015,
+  "title": "Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness",
+  "venue": "Proc Natl Acad Sci USA",
+  "doi": "10.1073/pnas.1418490112",
+  "url": "https://doi.org/10.1073/pnas.1418490112",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w8-l3"
+  ]
+ },
+ {
+  "id": "roenneberg2012",
+  "type": "paper",
+  "authors": "Roenneberg, T., et al.",
+  "year": 2012,
+  "title": "Social jetlag and obesity",
+  "venue": "Curr Biol",
+  "doi": "10.1016/j.cub.2012.03.038",
+  "url": "https://doi.org/10.1016/j.cub.2012.03.038",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w8-l3"
+  ]
+ },
+ {
+  "id": "dunster2018",
+  "type": "paper",
+  "authors": "Dunster, G. P., et al.",
+  "year": 2018,
+  "title": "Sleepmore in Seattle: later school start times are associated with more sleep and better performance in high school students",
+  "venue": "Sci Adv",
+  "doi": "10.1126/sciadv.aau6200",
+  "url": "https://doi.org/10.1126/sciadv.aau6200",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w8-l3"
+  ]
+ },
+ {
+  "id": "jones2019",
+  "type": "paper",
+  "authors": "Jones, S. E., et al.",
+  "year": 2019,
+  "title": "Genome-wide association analyses of chronotype in 697,828 individuals provides insights into circadian rhythms",
+  "venue": "Nat Commun",
+  "doi": "10.1038/s41467-018-08259-7",
+  "url": "https://doi.org/10.1038/s41467-018-08259-7",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w8-l3"
+  ]
+ },
+ {
+  "id": "wolfson1998",
+  "type": "paper",
+  "authors": "Wolfson, A. R., Carskadon, M. A.",
+  "year": 1998,
+  "title": "Sleep schedules and daytime functioning in adolescents",
+  "venue": "Child Dev",
+  "doi": "10.2307/1132351",
+  "url": "https://doi.org/10.2307/1132351",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w8-l3"
+  ]
+ },
+ {
+  "id": "selye1936",
+  "type": "paper",
+  "authors": "Selye, H.",
+  "year": 1936,
+  "title": "A syndrome produced by diverse nocuous agents",
+  "venue": "Nature",
+  "doi": "10.1038/138032a0",
+  "url": "https://doi.org/10.1038/138032a0",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w9-l1"
+  ]
+ },
+ {
+  "id": "mcewen1998",
+  "type": "paper",
+  "authors": "McEwen, B. S.",
+  "year": 1998,
+  "title": "Protective and damaging effects of stress mediators",
+  "venue": "N Engl J Med",
+  "doi": "10.1056/NEJM199801153380307",
+  "url": "https://doi.org/10.1056/NEJM199801153380307",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w9-l1"
+  ]
+ },
+ {
+  "id": "sapolsky2000",
+  "type": "paper",
+  "authors": "Sapolsky, R. M., Romero, L. M., Munck, A. U.",
+  "year": 2000,
+  "title": "How do glucocorticoids influence stress responses? Integrating permissive, suppressive, stimulatory, and preparative actions",
+  "venue": "Endocr Rev",
+  "doi": "10.1210/edrv.21.1.0389",
+  "url": "https://doi.org/10.1210/edrv.21.1.0389",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w9-l1"
+  ]
+ },
+ {
+  "id": "dickerson2004",
+  "type": "paper",
+  "authors": "Dickerson, S. S., Kemeny, M. E.",
+  "year": 2004,
+  "title": "Acute stressors and cortisol responses: a theoretical integration and synthesis of laboratory research",
+  "venue": "Psychol Bull",
+  "doi": "10.1037/0033-2909.130.3.355",
+  "url": "https://doi.org/10.1037/0033-2909.130.3.355",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w9-l1"
+  ]
+ },
+ {
+  "id": "taylor2000",
+  "type": "paper",
+  "authors": "Taylor, S. E., et al.",
+  "year": 2000,
+  "title": "Biobehavioral responses to stress in females: tend-and-befriend, not fight-or-flight",
+  "venue": "Psychol Rev",
+  "doi": "10.1037/0033-295X.107.3.411",
+  "url": "https://doi.org/10.1037/0033-295X.107.3.411",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w9-l1"
+  ]
+ },
+ {
+  "id": "eisenegger2011",
+  "type": "paper",
+  "authors": "Eisenegger, C., Haushofer, J., Fehr, E.",
+  "year": 2011,
+  "title": "The role of testosterone in social interaction",
+  "venue": "Trends Cogn Sci",
+  "doi": "10.1016/j.tics.2011.04.008",
+  "url": "https://doi.org/10.1016/j.tics.2011.04.008",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w9-l1"
+  ]
+ },
+ {
+  "id": "kosfeld2005",
+  "type": "paper",
+  "authors": "Kosfeld, M., Heinrichs, M., Zak, P. J., Fischbacher, U., Fehr, E.",
+  "year": 2005,
+  "title": "Oxytocin increases trust in humans",
+  "venue": "Nature",
+  "doi": "10.1038/nature03701",
+  "url": "https://doi.org/10.1038/nature03701",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w9-l1"
+  ]
+ },
+ {
+  "id": "nave2015",
+  "type": "paper",
+  "authors": "Nave, G., Camerer, C., McCullough, M.",
+  "year": 2015,
+  "title": "Does oxytocin increase trust in humans? A critical review of research",
+  "venue": "Perspect Psychol Sci",
+  "doi": "10.1177/1745691615600138",
+  "url": "https://doi.org/10.1177/1745691615600138",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w9-l1"
+  ]
+ },
+ {
+  "id": "carney2010",
+  "type": "paper",
+  "authors": "Carney, D. R., Cuddy, A. J. C., Yap, A. J.",
+  "year": 2010,
+  "title": "Power posing: brief nonverbal displays affect neuroendocrine levels and risk tolerance",
+  "venue": "Psychol Sci",
+  "doi": "10.1177/0956797610383437",
+  "url": "https://doi.org/10.1177/0956797610383437",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w9-l1"
+  ]
+ },
+ {
+  "id": "ranehill2015",
+  "type": "paper",
+  "authors": "Ranehill, E., et al.",
+  "year": 2015,
+  "title": "Assessing the robustness of power posing: no effect on hormones and risk tolerance in a large sample of men and women",
+  "venue": "Psychol Sci",
+  "doi": "10.1177/0956797614553946",
+  "url": "https://doi.org/10.1177/0956797614553946",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w9-l1"
+  ]
+ },
+ {
+  "id": "simmons2017",
+  "type": "paper",
+  "authors": "Simmons, J. P., Simonsohn, U.",
+  "year": 2017,
+  "title": "Power posing: P-curving the evidence",
+  "venue": "Psychol Sci",
+  "doi": "10.1177/0956797616658563",
+  "url": "https://doi.org/10.1177/0956797616658563",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w9-l1"
+  ]
+ },
+ {
+  "id": "cohen1991",
+  "type": "paper",
+  "authors": "Cohen, S., Tyrrell, D. A. J., Smith, A. P.",
+  "year": 1991,
+  "title": "Psychological stress and susceptibility to the common cold",
+  "venue": "N Engl J Med",
+  "doi": "10.1056/NEJM199108293250903",
+  "url": "https://doi.org/10.1056/NEJM199108293250903",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w9-l2"
+  ]
+ },
+ {
+  "id": "segerstrom2004",
+  "type": "paper",
+  "authors": "Segerstrom, S. C., Miller, G. E.",
+  "year": 2004,
+  "title": "Psychological stress and the human immune system: a meta-analytic study of 30 years of inquiry",
+  "venue": "Psychol Bull",
+  "doi": "10.1037/0033-2909.130.4.601",
+  "url": "https://doi.org/10.1037/0033-2909.130.4.601",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w9-l2"
+  ]
+ },
+ {
+  "id": "cohen2012",
+  "type": "paper",
+  "authors": "Cohen, S., et al.",
+  "year": 2012,
+  "title": "Chronic stress, glucocorticoid receptor resistance, inflammation, and disease risk",
+  "venue": "Proc Natl Acad Sci USA",
+  "doi": "10.1073/pnas.1118355109",
+  "url": "https://doi.org/10.1073/pnas.1118355109",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w9-l2"
+  ]
+ },
+ {
+  "id": "kivimaki2012",
+  "type": "paper",
+  "authors": "Kivimaki, M., et al.",
+  "year": 2012,
+  "title": "Job strain as a risk factor for coronary heart disease: a collaborative meta-analysis of individual participant data",
+  "venue": "Lancet",
+  "doi": "10.1016/S0140-6736(12)60994-5",
+  "url": "https://doi.org/10.1016/S0140-6736(12)60994-5",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w9-l2"
+  ]
+ },
+ {
+  "id": "marmot1991",
+  "type": "paper",
+  "authors": "Marmot, M. G., et al.",
+  "year": 1991,
+  "title": "Health inequalities among British civil servants: the Whitehall II study",
+  "venue": "Lancet",
+  "doi": "10.1016/0140-6736(91)93068-K",
+  "url": "https://doi.org/10.1016/0140-6736(91)93068-K",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w9-l2"
+  ]
+ },
+ {
+  "id": "felitti1998",
+  "type": "paper",
+  "authors": "Felitti, V. J., et al.",
+  "year": 1998,
+  "title": "Relationship of childhood abuse and household dysfunction to many of the leading causes of death in adults: the Adverse Childhood Experiences (ACE) study",
+  "venue": "Am J Prev Med",
+  "doi": "10.1016/S0749-3797(98)00017-8",
+  "url": "https://doi.org/10.1016/S0749-3797(98)00017-8",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w9-l2"
+  ]
+ },
+ {
+  "id": "holmes1967",
+  "type": "paper",
+  "authors": "Holmes, T. H., Rahe, R. H.",
+  "year": 1967,
+  "title": "The social readjustment rating scale",
+  "venue": "J Psychosom Res",
+  "doi": "10.1016/0022-3999(67)90010-4",
+  "url": "https://doi.org/10.1016/0022-3999(67)90010-4",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w9-l2"
+  ]
+ },
+ {
+  "id": "crum2013",
+  "type": "paper",
+  "authors": "Crum, A. J., Salovey, P., Achor, S.",
+  "year": 2013,
+  "title": "Rethinking stress: the role of mindsets in determining the stress response",
+  "venue": "J Pers Soc Psychol",
+  "doi": "10.1037/a0031201",
+  "url": "https://doi.org/10.1037/a0031201",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w9-l2"
+  ]
+ },
+ {
+  "id": "keller2012",
+  "type": "paper",
+  "authors": "Keller, A., et al.",
+  "year": 2012,
+  "title": "Does the perception that stress affects health matter? The association with health and mortality",
+  "venue": "Health Psychol",
+  "doi": "10.1037/a0026743",
+  "url": "https://doi.org/10.1037/a0026743",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w9-l2"
+  ]
+ },
+ {
+  "id": "seery2010",
+  "type": "paper",
+  "authors": "Seery, M. D., Holman, E. A., Silver, R. C.",
+  "year": 2010,
+  "title": "Whatever does not kill us: cumulative lifetime adversity, vulnerability, and resilience",
+  "venue": "J Pers Soc Psychol",
+  "doi": "10.1037/a0021344",
+  "url": "https://doi.org/10.1037/a0021344",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w9-l2"
+  ]
+ },
+ {
+  "id": "bonanno2004",
+  "type": "paper",
+  "authors": "Bonanno, G. A.",
+  "year": 2004,
+  "title": "Loss, trauma, and human resilience: have we underestimated the human capacity to thrive after extremely aversive events?",
+  "venue": "Am Psychol",
+  "doi": "10.1037/0003-066X.59.1.20",
+  "url": "https://doi.org/10.1037/0003-066X.59.1.20",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w9-l2"
+  ]
+ },
+ {
+  "id": "buss1989",
+  "type": "paper",
+  "authors": "Buss, D. M.",
+  "year": 1989,
+  "title": "Sex differences in human mate preferences: evolutionary hypotheses tested in 37 cultures",
+  "venue": "Behav Brain Sci",
+  "doi": "10.1017/S0140525X00023992",
+  "url": "https://doi.org/10.1017/S0140525X00023992",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w9-l3"
+  ]
+ },
+ {
+  "id": "buss1993",
+  "type": "paper",
+  "authors": "Buss, D. M., Schmitt, D. P.",
+  "year": 1993,
+  "title": "Sexual strategies theory: an evolutionary perspective on human mating",
+  "venue": "Psychol Rev",
+  "doi": "10.1037/0033-295X.100.2.204",
+  "url": "https://doi.org/10.1037/0033-295X.100.2.204",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w9-l3"
+  ]
+ },
+ {
+  "id": "walter2020",
+  "type": "paper",
+  "authors": "Walter, K. V., et al.",
+  "year": 2020,
+  "title": "Sex differences in mate preferences across 45 countries: a large-scale replication",
+  "venue": "Psychol Sci",
+  "doi": "10.1177/0956797620904154",
+  "url": "https://doi.org/10.1177/0956797620904154",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w9-l3"
+  ]
+ },
+ {
+  "id": "eastwick2008",
+  "type": "paper",
+  "authors": "Eastwick, P. W., Finkel, E. J.",
+  "year": 2008,
+  "title": "Sex differences in mate preferences revisited: do people know what they initially desire in a romantic partner?",
+  "venue": "J Pers Soc Psychol",
+  "doi": "10.1037/0022-3514.94.2.245",
+  "url": "https://doi.org/10.1037/0022-3514.94.2.245",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w9-l3"
+  ]
+ },
+ {
+  "id": "cosmides1989",
+  "type": "paper",
+  "authors": "Cosmides, L.",
+  "year": 1989,
+  "title": "The logic of social exchange: has natural selection shaped how humans reason? Studies with the Wason selection task",
+  "venue": "Cognition",
+  "doi": "10.1016/0010-0277(89)90023-1",
+  "url": "https://doi.org/10.1016/0010-0277(89)90023-1",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w9-l3"
+  ]
+ },
+ {
+  "id": "gould1979",
+  "type": "paper",
+  "authors": "Gould, S. J., Lewontin, R. C.",
+  "year": 1979,
+  "title": "The spandrels of San Marco and the Panglossian paradigm: a critique of the adaptationist programme",
+  "venue": "Proc R Soc Lond B",
+  "doi": "10.1098/rspb.1979.0086",
+  "url": "https://doi.org/10.1098/rspb.1979.0086",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w9-l3"
+  ]
+ },
+ {
+  "id": "eagly1999",
+  "type": "paper",
+  "authors": "Eagly, A. H., Wood, W.",
+  "year": 1999,
+  "title": "The origins of sex differences in human behavior: evolved dispositions versus social roles",
+  "venue": "Am Psychol",
+  "doi": "10.1037/0003-066X.54.6.408",
+  "url": "https://doi.org/10.1037/0003-066X.54.6.408",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w9-l3"
+  ]
+ },
+ {
+  "id": "hyde2005",
+  "type": "paper",
+  "authors": "Hyde, J. S.",
+  "year": 2005,
+  "title": "The gender similarities hypothesis",
+  "venue": "Am Psychol",
+  "doi": "10.1037/0003-066X.60.6.581",
+  "url": "https://doi.org/10.1037/0003-066X.60.6.581",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w9-l3"
+  ]
+ },
+ {
+  "id": "confer2010",
+  "type": "paper",
+  "authors": "Confer, J. C., et al.",
+  "year": 2010,
+  "title": "Evolutionary psychology: controversies, questions, prospects, and limitations",
+  "venue": "Am Psychol",
+  "doi": "10.1037/a0018413",
+  "url": "https://doi.org/10.1037/a0018413",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w9-l3"
+  ]
+ },
+ {
+  "id": "jones2018",
+  "type": "paper",
+  "authors": "Jones, B. C., et al.",
+  "year": 2018,
+  "title": "No compelling evidence that preferences for facial masculinity track changes in women's hormonal status",
+  "venue": "Psychol Sci",
+  "doi": "10.1177/0956797618760197",
+  "url": "https://doi.org/10.1177/0956797618760197",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w9-l3"
+  ]
+ },
+ {
+  "id": "dunbar1992",
+  "type": "paper",
+  "authors": "Dunbar, R. I. M.",
+  "year": 1992,
+  "title": "Neocortex size as a constraint on group size in primates",
+  "venue": "J Hum Evol",
+  "doi": "10.1016/0047-2484(92)90081-J",
+  "url": "https://doi.org/10.1016/0047-2484(92)90081-J",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w9-l3"
+  ]
+ },
+ {
+  "id": "lindenfors2021",
+  "type": "paper",
+  "authors": "Lindenfors, P., Wartel, A., Lind, J.",
+  "year": 2021,
+  "title": "'Dunbar's number' deconstructed",
+  "venue": "Biol Lett",
+  "doi": "10.1098/rsbl.2021.0158",
+  "url": "https://doi.org/10.1098/rsbl.2021.0158",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w9-l3"
+  ]
+ },
+ {
+  "id": "sep-evpsych",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Evolutionary psychology",
+  "venue": "SEP",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/evolutionary-psychology/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w9-l3"
+  ]
+ },
+ {
+  "id": "noba-evolution",
+  "type": "web",
+  "authors": "Noba Project",
+  "year": null,
+  "title": "Evolutionary theories in psychology",
+  "venue": "Noba",
+  "doi": null,
+  "url": "https://nobaproject.com/modules/evolutionary-theories-in-psychology",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w9-l3"
+  ]
+ },
+ {
+  "id": "noba-hearing",
+  "type": "web",
+  "authors": "Noba Project",
+  "year": null,
+  "title": "Hearing",
+  "venue": "Noba",
+  "doi": null,
+  "url": "https://nobaproject.com/modules/hearing",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w7-l1"
+  ]
+ },
+ {
+  "id": "tooby1992",
+  "type": "chapter",
+  "authors": "Tooby, J., Cosmides, L.",
+  "year": 1992,
+  "title": "The psychological foundations of culture",
+  "venue": "In Barkow, Cosmides & Tooby (Eds.), The Adapted Mind, Oxford University Press",
+  "doi": null,
+  "url": "https://openlibrary.org/works/OL18333666W",
+  "open_access": false,
+  "verified": false,
+  "lessons": [
+   "w9-l3"
+  ],
+  "note": "Book The Adapted Mind (Oxford University Press, 1992) confirmed at Open Library; the chapter title was not independently confirmed."
+ },
+ {
+  "id": "polderman2015",
+  "type": "paper",
+  "authors": "Polderman, T. J. C., et al.",
+  "year": 2015,
+  "title": "Meta-analysis of the heritability of human traits based on fifty years of twin studies",
+  "venue": "Nat Genet",
+  "doi": "10.1038/ng.3285",
+  "url": "https://doi.org/10.1038/ng.3285",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w10-l1"
+  ]
+ },
+ {
+  "id": "turkheimer2000",
+  "type": "paper",
+  "authors": "Turkheimer, E.",
+  "year": 2000,
+  "title": "Three laws of behavior genetics and what they mean",
+  "venue": "Curr Dir Psychol Sci",
+  "doi": "10.1111/1467-8721.00084",
+  "url": "https://doi.org/10.1111/1467-8721.00084",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w10-l1",
+   "w10-l3"
+  ]
+ },
+ {
+  "id": "bouchard1990",
+  "type": "paper",
+  "authors": "Bouchard, T. J., Lykken, D. T., McGue, M., Segal, N. L., Tellegen, A.",
+  "year": 1990,
+  "title": "Sources of human psychological differences: the Minnesota study of twins reared apart",
+  "venue": "Science",
+  "doi": "10.1126/science.2218526",
+  "url": "https://doi.org/10.1126/science.2218526",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w10-l1"
+  ]
+ },
+ {
+  "id": "bouchard2003",
+  "type": "paper",
+  "authors": "Bouchard, T. J., McGue, M.",
+  "year": 2003,
+  "title": "Genetic and environmental influences on human psychological differences",
+  "venue": "J Neurobiol",
+  "doi": "10.1002/neu.10160",
+  "url": "https://doi.org/10.1002/neu.10160",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w10-l1"
+  ]
+ },
+ {
+  "id": "turkheimer2003",
+  "type": "paper",
+  "authors": "Turkheimer, E., Haley, A., Waldron, M., D'Onofrio, B., Gottesman, I. I.",
+  "year": 2003,
+  "title": "Socioeconomic status modifies heritability of IQ in young children",
+  "venue": "Psychol Sci",
+  "doi": "10.1046/j.0956-7976.2003.psci_1475.x",
+  "url": "https://doi.org/10.1046/j.0956-7976.2003.psci_1475.x",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w10-l1"
+  ]
+ },
+ {
+  "id": "chabris2015",
+  "type": "paper",
+  "authors": "Chabris, C. F., Lee, J. J., Cesarini, D., Benjamin, D. J., Laibson, D. I.",
+  "year": 2015,
+  "title": "The fourth law of behavior genetics",
+  "venue": "Curr Dir Psychol Sci",
+  "doi": "10.1177/0963721415580430",
+  "url": "https://doi.org/10.1177/0963721415580430",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w10-l1"
+  ]
+ },
+ {
+  "id": "visscher2008",
+  "type": "paper",
+  "authors": "Visscher, P. M., Hill, W. G., Wray, N. R.",
+  "year": 2008,
+  "title": "Heritability in the genomics era: concepts and misconceptions",
+  "venue": "Nat Rev Genet",
+  "doi": "10.1038/nrg2322",
+  "url": "https://doi.org/10.1038/nrg2322",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w10-l1",
+   "w10-l3"
+  ]
+ },
+ {
+  "id": "caspi2003",
+  "type": "paper",
+  "authors": "Caspi, A., et al.",
+  "year": 2003,
+  "title": "Influence of life stress on depression: moderation by a polymorphism in the 5-HTT gene",
+  "venue": "Science",
+  "doi": "10.1126/science.1083968",
+  "url": "https://doi.org/10.1126/science.1083968",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w10-l2"
+  ]
+ },
+ {
+  "id": "risch2009",
+  "type": "paper",
+  "authors": "Risch, N., et al.",
+  "year": 2009,
+  "title": "Interaction between the serotonin transporter gene (5-HTTLPR), stressful life events, and risk of depression: a meta-analysis",
+  "venue": "JAMA",
+  "doi": "10.1001/jama.2009.878",
+  "url": "https://doi.org/10.1001/jama.2009.878",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w10-l2"
+  ]
+ },
+ {
+  "id": "border2019",
+  "type": "paper",
+  "authors": "Border, R., et al.",
+  "year": 2019,
+  "title": "No support for historical candidate gene or candidate gene-by-interaction hypotheses for major depression across multiple large samples",
+  "venue": "Am J Psychiatry",
+  "doi": "10.1176/appi.ajp.2018.18070881",
+  "url": "https://doi.org/10.1176/appi.ajp.2018.18070881",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w10-l2"
+  ]
+ },
+ {
+  "id": "chabris2012",
+  "type": "paper",
+  "authors": "Chabris, C. F., et al.",
+  "year": 2012,
+  "title": "Most reported genetic associations with general intelligence are probably false positives",
+  "venue": "Psychol Sci",
+  "doi": "10.1177/0956797611435528",
+  "url": "https://doi.org/10.1177/0956797611435528",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w10-l2"
+  ]
+ },
+ {
+  "id": "duncan2011",
+  "type": "paper",
+  "authors": "Duncan, L. E., Keller, M. C.",
+  "year": 2011,
+  "title": "A critical review of the first 10 years of candidate gene-by-environment interaction research in psychiatry",
+  "venue": "Am J Psychiatry",
+  "doi": "10.1176/appi.ajp.2011.11020191",
+  "url": "https://doi.org/10.1176/appi.ajp.2011.11020191",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w10-l2"
+  ]
+ },
+ {
+  "id": "manolio2009",
+  "type": "paper",
+  "authors": "Manolio, T. A., et al.",
+  "year": 2009,
+  "title": "Finding the missing heritability of complex diseases",
+  "venue": "Nature",
+  "doi": "10.1038/nature08494",
+  "url": "https://doi.org/10.1038/nature08494",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w10-l2"
+  ]
+ },
+ {
+  "id": "lee2018",
+  "type": "paper",
+  "authors": "Lee, J. J., et al.",
+  "year": 2018,
+  "title": "Gene discovery and polygenic prediction from a genome-wide association study of educational attainment in 1.1 million individuals",
+  "venue": "Nat Genet",
+  "doi": "10.1038/s41588-018-0147-3",
+  "url": "https://doi.org/10.1038/s41588-018-0147-3",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w10-l2"
+  ]
+ },
+ {
+  "id": "okbay2022",
+  "type": "paper",
+  "authors": "Okbay, A., et al.",
+  "year": 2022,
+  "title": "Polygenic prediction of educational attainment within and between families from genome-wide association analyses in 3 million individuals",
+  "venue": "Nat Genet",
+  "doi": "10.1038/s41588-022-01016-z",
+  "url": "https://doi.org/10.1038/s41588-022-01016-z",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w10-l2"
+  ]
+ },
+ {
+  "id": "howe2022",
+  "type": "paper",
+  "authors": "Howe, L. J., et al.",
+  "year": 2022,
+  "title": "Within-sibship genome-wide association analyses decrease bias in estimates of direct genetic effects",
+  "venue": "Nat Genet",
+  "doi": "10.1038/s41588-022-01062-7",
+  "url": "https://doi.org/10.1038/s41588-022-01062-7",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w10-l2",
+   "w10-l3"
+  ]
+ },
+ {
+  "id": "kong2018",
+  "type": "paper",
+  "authors": "Kong, A., et al.",
+  "year": 2018,
+  "title": "The nature of nurture: effects of parental genotypes",
+  "venue": "Science",
+  "doi": "10.1126/science.aan6877",
+  "url": "https://doi.org/10.1126/science.aan6877",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w10-l2",
+   "w10-l3"
+  ]
+ },
+ {
+  "id": "zuk2012",
+  "type": "paper",
+  "authors": "Zuk, O., Hechter, E., Sunyaev, S. R., Lander, E. S.",
+  "year": 2012,
+  "title": "The mystery of missing heritability: genetic interactions create phantom heritability",
+  "venue": "Proc Natl Acad Sci USA",
+  "doi": "10.1073/pnas.1119675109",
+  "url": "https://doi.org/10.1073/pnas.1119675109",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w10-l2"
+  ]
+ },
+ {
+  "id": "wray2018",
+  "type": "paper",
+  "authors": "Wray, N. R., et al.",
+  "year": 2018,
+  "title": "Genome-wide association analyses identify 44 risk variants and refine the genetic architecture of major depression",
+  "venue": "Nat Genet",
+  "doi": "10.1038/s41588-018-0090-3",
+  "url": "https://doi.org/10.1038/s41588-018-0090-3",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w10-l2"
+  ]
+ },
+ {
+  "id": "plomin2018",
+  "type": "paper",
+  "authors": "Plomin, R., von Stumm, S.",
+  "year": 2018,
+  "title": "The new genetics of intelligence",
+  "venue": "Nat Rev Genet",
+  "doi": "10.1038/nrg.2017.104",
+  "url": "https://doi.org/10.1038/nrg.2017.104",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w10-l2"
+  ]
+ },
+ {
+  "id": "martin2019",
+  "type": "paper",
+  "authors": "Martin, A. R., et al.",
+  "year": 2019,
+  "title": "Clinical use of current polygenic risk scores may exacerbate health disparities",
+  "venue": "Nat Genet",
+  "doi": "10.1038/s41588-019-0379-x",
+  "url": "https://doi.org/10.1038/s41588-019-0379-x",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w10-l2",
+   "w10-l3"
+  ]
+ },
+ {
+  "id": "sirugo2019",
+  "type": "paper",
+  "authors": "Sirugo, G., Williams, S. M., Tishkoff, S. A.",
+  "year": 2019,
+  "title": "The missing diversity in human genetic studies",
+  "venue": "Cell",
+  "doi": "10.1016/j.cell.2019.02.048",
+  "url": "https://doi.org/10.1016/j.cell.2019.02.048",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w10-l2"
+  ]
+ },
+ {
+  "id": "harden2021",
+  "type": "book",
+  "authors": "Harden, K. P.",
+  "year": 2021,
+  "title": "The Genetic Lottery: Why DNA Matters for Social Equality",
+  "venue": "Princeton University Press",
+  "doi": null,
+  "url": "https://openlibrary.org/works/OL25023789W",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w10-l3"
+  ]
+ },
+ {
+  "id": "plomin2018b",
+  "type": "book",
+  "authors": "Plomin, R.",
+  "year": 2018,
+  "title": "Blueprint: How DNA Makes Us Who We Are",
+  "venue": "Allen Lane / MIT Press",
+  "doi": null,
+  "url": "https://openlibrary.org/works/OL21200955W",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w10-l3"
+  ]
+ },
+ {
+  "id": "openstax-psych2e-ch3",
+  "type": "web",
+  "authors": "OpenStax",
+  "year": 2020,
+  "title": "Psychology 2e, chapter 3: Psychology and the brain",
+  "venue": "OpenStax",
+  "doi": null,
+  "url": "https://openstax.org/books/psychology-2e/pages/3-introduction",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w10-l1",
+   "w10-l2",
+   "w10-l3"
+  ]
+ },
+ {
+  "id": "openstax-psych2e-ch4",
+  "type": "web",
+  "authors": "OpenStax",
+  "year": 2020,
+  "title": "Psychology 2e, chapter 4: States of consciousness",
+  "venue": "OpenStax",
+  "doi": null,
+  "url": "https://openstax.org/books/psychology-2e/pages/4-introduction",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w8-l1",
+   "w8-l2",
+   "w8-l3"
+  ]
+ },
+ {
+  "id": "openstax-psych2e-ch5",
+  "type": "web",
+  "authors": "OpenStax",
+  "year": 2020,
+  "title": "Psychology 2e, chapter 5: Sensation and perception",
+  "venue": "OpenStax",
+  "doi": null,
+  "url": "https://openstax.org/books/psychology-2e/pages/5-introduction",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w6-l1",
+   "w6-l2",
+   "w6-l3",
+   "w7-l2",
+   "w7-l3"
+  ]
+ },
+ {
+  "id": "openstax-psych2e-ch14",
+  "type": "web",
+  "authors": "OpenStax",
+  "year": 2020,
+  "title": "Psychology 2e, chapter 14: Stress, lifestyle, and health",
+  "venue": "OpenStax",
+  "doi": null,
+  "url": "https://openstax.org/books/psychology-2e/pages/14-introduction",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w9-l1",
+   "w9-l2"
+  ]
+ },
+ {
+  "id": "tinsley2016",
+  "type": "paper",
+  "authors": "Tinsley, J. N. et al.",
+  "year": 2016,
+  "title": "Direct detection of a single photon by humans",
+  "venue": "Nat Commun",
+  "doi": "10.1038/ncomms12172",
+  "url": "https://doi.org/10.1038/ncomms12172",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l1"
+  ]
+ },
+ {
+  "id": "curcio1990",
+  "type": "paper",
+  "authors": "Curcio, C. A., Sloan, K. R., Kalina, R. E., Hendrickson, A. E.",
+  "year": 1990,
+  "title": "Human photoreceptor topography",
+  "venue": "J Comp Neurol",
+  "doi": "10.1002/cne.902920402",
+  "url": "https://doi.org/10.1002/cne.902920402",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l2"
+  ]
+ },
+ {
+  "id": "zunhammer2018",
+  "type": "paper",
+  "authors": "Zunhammer, M., Bingel, U., Wager, T. D.",
+  "year": 2018,
+  "title": "Placebo effects on the neurologic pain signature: a meta-analysis of individual participant functional magnetic resonance imaging data",
+  "venue": "JAMA Neurol",
+  "doi": "10.1001/jamaneurol.2018.2017",
+  "url": "https://doi.org/10.1001/jamaneurol.2018.2017",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w7-l3"
+  ]
+ },
+ {
+  "id": "miao2024",
+  "type": "paper",
+  "authors": "Miao, A. et al.",
+  "year": 2024,
+  "title": "Brain clearance is reduced during sleep and anesthesia",
+  "venue": "Nat Neurosci",
+  "doi": "10.1038/s41593-024-01638-y",
+  "url": "https://doi.org/10.1038/s41593-024-01638-y",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w8-l2"
+  ]
+ },
+ {
+  "id": "conway2001",
+  "type": "paper",
+  "authors": "Conway, A. R. A., Cowan, N., Bunting, M. F.",
+  "year": 2001,
+  "title": "The cocktail party phenomenon revisited: the importance of working memory capacity",
+  "venue": "Psychon Bull Rev",
+  "doi": "10.3758/BF03196169",
+  "url": "https://doi.org/10.3758/BF03196169",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w7-l1"
+  ]
+ },
+ {
+  "id": "walker2019response",
+  "type": "web",
+  "authors": "Walker, M.",
+  "year": 2019,
+  "title": "Why We Sleep: responses to questions from readers",
+  "venue": "sleepdiplomat.wordpress.com",
+  "doi": null,
+  "url": "https://sleepdiplomat.wordpress.com/2019/12/19/why-we-sleep-responses-to-questions-from-readers/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w8-l2"
+  ]
+ },
+ {
+  "id": "retractionwatch2020",
+  "type": "web",
+  "authors": "Retraction Watch",
+  "year": 2020,
+  "title": "High-profile sleep researcher loses paper for duplication",
+  "venue": "retractionwatch.com",
+  "doi": null,
+  "url": "https://retractionwatch.com/2020/07/28/high-profile-sleep-researcher-loses-paper-for-duplication",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w8-l2"
+  ]
+ },
+ {
+  "id": "mit9-00sc-vision1",
+  "type": "lecture",
+  "authors": "Gabrieli, J.",
+  "year": 2011,
+  "title": "Vision I (MIT 9.00SC Introduction to Psychology)",
+  "venue": "MIT OpenCourseWare",
+  "doi": null,
+  "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/vision-i/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w6-l1",
+   "w6-l2"
+  ]
+ },
+ {
+  "id": "mit9-00sc-vision2",
+  "type": "lecture",
+  "authors": "Gabrieli, J.",
+  "year": 2011,
+  "title": "Vision II (MIT 9.00SC Introduction to Psychology)",
+  "venue": "MIT OpenCourseWare",
+  "doi": null,
+  "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/vision-ii/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w6-l2"
+  ]
+ },
+ {
+  "id": "mit9-00sc-stress",
+  "type": "lecture",
+  "authors": "Gabrieli, J.",
+  "year": 2011,
+  "title": "Stress (MIT 9.00SC Introduction to Psychology)",
+  "venue": "MIT OpenCourseWare",
+  "doi": null,
+  "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/stress/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w9-l1",
+   "w9-l2"
+  ]
+ },
+ {
+  "id": "yale110-guest-chun",
+  "type": "lecture",
+  "authors": "Chun, M.",
+  "year": 2007,
+  "title": "PSYC 110 guest lecture: Brain and Perception",
+  "venue": "Open Yale Courses",
+  "doi": null,
+  "url": "https://oyc.yale.edu/psychology/psyc-110/guest-lecture-1",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w6-l3"
+  ]
+ },
+ {
+  "id": "yale110-l17",
+  "type": "lecture",
+  "authors": "Bloom, P.",
+  "year": 2007,
+  "title": "PSYC 110 Lecture 17: Self and Other, Part II; Some Mysteries: Sleep, Dreams, and Laughter",
+  "venue": "Open Yale Courses",
+  "doi": null,
+  "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-17",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w8-l1",
+   "w8-l2"
+  ]
+ },
+ {
+  "id": "mit9-13-l15",
+  "type": "lecture",
+  "authors": "Kanwisher, N.",
+  "year": 2019,
+  "title": "9.13 The Human Brain, Lecture 15: Hearing and Speech",
+  "venue": "MIT OpenCourseWare",
+  "doi": null,
+  "url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/resources/lecture-15-hearing-and-speech/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w7-l1"
+  ]
+ },
+ {
+  "id": "mit9-13-l10",
+  "type": "lecture",
+  "authors": "Kanwisher, N.",
+  "year": 2019,
+  "title": "9.13 The Human Brain, Lecture 10: Development, Nature & Nurture I",
+  "venue": "MIT OpenCourseWare",
+  "doi": null,
+  "url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/resources/lecture-10-development-nature-nurture-i/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w10-l3"
+  ]
+ },
+ {
+  "id": "sapolsky-l2",
+  "type": "lecture",
+  "authors": "Sapolsky, R.",
+  "year": 2010,
+  "title": "Human Behavioral Biology, lecture 2: Behavioral Evolution",
+  "venue": "Stanford (YouTube)",
+  "doi": null,
+  "url": "https://www.youtube.com/watch?v=Y0Oa4Lp5fLE",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w9-l3"
+  ]
+ },
+ {
+  "id": "sapolsky-l3",
+  "type": "lecture",
+  "authors": "Sapolsky, R.",
+  "year": 2010,
+  "title": "Human Behavioral Biology, lecture 3: Behavioral Evolution II",
+  "venue": "Stanford (YouTube)",
+  "doi": null,
+  "url": "https://www.youtube.com/watch?v=oKNAzl-XN4I",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w9-l3"
+  ]
+ },
+ {
+  "id": "sapolsky-l6",
+  "type": "lecture",
+  "authors": "Sapolsky, R.",
+  "year": 2010,
+  "title": "Human Behavioral Biology, lecture 6: Behavioral Genetics I",
+  "venue": "Stanford (YouTube)",
+  "doi": null,
+  "url": "https://www.youtube.com/watch?v=e0WZx7lUOrY",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w10-l1"
+  ]
+ },
+ {
+  "id": "sapolsky-l7",
+  "type": "lecture",
+  "authors": "Sapolsky, R.",
+  "year": 2010,
+  "title": "Human Behavioral Biology, lecture 7: Behavioral Genetics II",
+  "venue": "Stanford (YouTube)",
+  "doi": null,
+  "url": "https://www.youtube.com/watch?v=RG5fN6KrDJE",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w10-l1"
+  ]
+ },
+ {
+  "id": "sapolsky-l12",
+  "type": "lecture",
+  "authors": "Sapolsky, R.",
+  "year": 2010,
+  "title": "Human Behavioral Biology, lecture 12: Endocrinology",
+  "venue": "Stanford (YouTube)",
+  "doi": null,
+  "url": "https://www.youtube.com/watch?v=yETVsV4zfFw",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w9-l1"
+  ]
+ },
+ {
+  "id": "crashcourse-sleep",
+  "type": "lecture",
+  "authors": "Hank Green",
+  "year": 2014,
+  "title": "To Sleep, Perchance to Dream: Crash Course Psychology #9",
+  "venue": "Crash Course",
+  "doi": null,
+  "url": "https://thecrashcourse.com/courses/to-sleep-perchance-to-dream-crash-course-psychology-9/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w8-l3"
+  ]
+ }
+]

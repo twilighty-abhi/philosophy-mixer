@@ -1,0 +1,1546 @@
+[
+ {
+  "id": "james1884",
+  "type": "paper",
+  "authors": "James, W.",
+  "year": 1884,
+  "title": "What is an emotion?",
+  "venue": "Mind, 9(34), 188-205",
+  "doi": "10.1093/mind/os-IX.34.188",
+  "url": "https://doi.org/10.1093/mind/os-IX.34.188",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "cannon1927",
+  "type": "paper",
+  "authors": "Cannon, W. B.",
+  "year": 1927,
+  "title": "The James-Lange theory of emotions: a critical examination and an alternative theory",
+  "venue": "American Journal of Psychology, 39, 106-124",
+  "doi": "10.2307/1415404",
+  "url": "https://doi.org/10.2307/1415404",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "schachter1962",
+  "type": "paper",
+  "authors": "Schachter, S., & Singer, J. E.",
+  "year": 1962,
+  "title": "Cognitive, social, and physiological determinants of emotional state",
+  "venue": "Psychological Review, 69(5), 379-399",
+  "doi": "10.1037/h0046234",
+  "url": "https://doi.org/10.1037/h0046234",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "reisenzein1983",
+  "type": "paper",
+  "authors": "Reisenzein, R.",
+  "year": 1983,
+  "title": "The Schachter theory of emotion: two decades later",
+  "venue": "Psychological Bulletin, 94(2), 239-264",
+  "doi": "10.1037/0033-2909.94.2.239",
+  "url": "https://doi.org/10.1037/0033-2909.94.2.239",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "dutton1974",
+  "type": "paper",
+  "authors": "Dutton, D. G., & Aron, A. P.",
+  "year": 1974,
+  "title": "Some evidence for heightened sexual attraction under conditions of high anxiety",
+  "venue": "Journal of Personality and Social Psychology, 30(4), 510-517",
+  "doi": "10.1037/h0037031",
+  "url": "https://doi.org/10.1037/h0037031",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "ekman1971",
+  "type": "paper",
+  "authors": "Ekman, P., & Friesen, W. V.",
+  "year": 1971,
+  "title": "Constants across cultures in the face and emotion",
+  "venue": "Journal of Personality and Social Psychology, 17(2), 124-129",
+  "doi": "10.1037/h0030377",
+  "url": "https://doi.org/10.1037/h0030377",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "ekman1992",
+  "type": "paper",
+  "authors": "Ekman, P.",
+  "year": 1992,
+  "title": "An argument for basic emotions",
+  "venue": "Cognition and Emotion, 6(3-4), 169-200",
+  "doi": "10.1080/02699939208411068",
+  "url": "https://doi.org/10.1080/02699939208411068",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "barrett2019",
+  "type": "paper",
+  "authors": "Barrett, L. F., Adolphs, R., Marsella, S., Martinez, A. M., & Pollak, S. D.",
+  "year": 2019,
+  "title": "Emotional expressions reconsidered: challenges to inferring emotion from human facial movements",
+  "venue": "Psychological Science in the Public Interest, 20(1), 1-68",
+  "doi": "10.1177/1529100619832930",
+  "url": "https://doi.org/10.1177/1529100619832930",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ],
+  "note": "Free full text in PubMed Central (PMC6640856, per Europe PMC)."
+ },
+ {
+  "id": "cowen2017",
+  "type": "paper",
+  "authors": "Cowen, A. S., & Keltner, D.",
+  "year": 2017,
+  "title": "Self-report captures 27 distinct categories of emotion bridged by continuous gradients",
+  "venue": "PNAS, 114(38), E7900-E7909",
+  "doi": "10.1073/pnas.1702247114",
+  "url": "https://doi.org/10.1073/pnas.1702247114",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l2",
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "jack2012",
+  "type": "paper",
+  "authors": "Jack, R. E., Garrod, O. G. B., Yu, H., Caldara, R., & Schyns, P. G.",
+  "year": 2012,
+  "title": "Facial expressions of emotion are not culturally universal",
+  "venue": "PNAS, 109(19), 7241-7244",
+  "doi": "10.1073/pnas.1200155109",
+  "url": "https://doi.org/10.1073/pnas.1200155109",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "sauter2010",
+  "type": "paper",
+  "authors": "Sauter, D. A., Eisner, F., Ekman, P., & Scott, S. K.",
+  "year": 2010,
+  "title": "Cross-cultural recognition of basic emotions through nonverbal emotional vocalizations",
+  "venue": "PNAS, 107(6), 2408-2412",
+  "doi": "10.1073/pnas.0908239106",
+  "url": "https://doi.org/10.1073/pnas.0908239106",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "gendron2014",
+  "type": "paper",
+  "authors": "Gendron, M., Roberson, D., van der Vyver, J. M., & Barrett, L. F.",
+  "year": 2014,
+  "title": "Perceptions of emotion from facial expressions are not culturally universal: evidence from a remote culture",
+  "venue": "Emotion, 14(2), 251-262",
+  "doi": "10.1037/a0036052",
+  "url": "https://doi.org/10.1037/a0036052",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "barrett2017",
+  "type": "paper",
+  "authors": "Barrett, L. F.",
+  "year": 2017,
+  "title": "The theory of constructed emotion: an active inference account of interoception and categorization",
+  "venue": "Social Cognitive and Affective Neuroscience, 12(1), 1-23",
+  "doi": "10.1093/scan/nsw154",
+  "url": "https://doi.org/10.1093/scan/nsw154",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "lindquist2012",
+  "type": "paper",
+  "authors": "Lindquist, K. A., Wager, T. D., Kober, H., Bliss-Moreau, E., & Barrett, L. F.",
+  "year": 2012,
+  "title": "The brain basis of emotion: a meta-analytic review",
+  "venue": "Behavioral and Brain Sciences, 35(3), 121-143",
+  "doi": "10.1017/S0140525X11000446",
+  "url": "https://doi.org/10.1017/S0140525X11000446",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l3",
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "barrett2007",
+  "type": "paper",
+  "authors": "Barrett, L. F., Mesquita, B., Ochsner, K. N., & Gross, J. J.",
+  "year": 2007,
+  "title": "The experience of emotion",
+  "venue": "Annual Review of Psychology, 58, 373-403",
+  "doi": "10.1146/annurev.psych.58.110405.085709",
+  "url": "https://doi.org/10.1146/annurev.psych.58.110405.085709",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "russell1980",
+  "type": "paper",
+  "authors": "Russell, J. A.",
+  "year": 1980,
+  "title": "A circumplex model of affect",
+  "venue": "Journal of Personality and Social Psychology, 39(6), 1161-1178",
+  "doi": "10.1037/h0077714",
+  "url": "https://doi.org/10.1037/h0077714",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "moors2013",
+  "type": "paper",
+  "authors": "Moors, A., Ellsworth, P. C., Scherer, K. R., & Frijda, N. H.",
+  "year": 2013,
+  "title": "Appraisal theories of emotion: state of the art and future development",
+  "venue": "Emotion Review, 5(2), 119-124",
+  "doi": "10.1177/1754073912468165",
+  "url": "https://doi.org/10.1177/1754073912468165",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "kashdan2015",
+  "type": "paper",
+  "authors": "Kashdan, T. B., Barrett, L. F., & McKnight, P. E.",
+  "year": 2015,
+  "title": "Unpacking emotion differentiation: transforming unpleasant experience by perceiving distinctions in negativity",
+  "venue": "Current Directions in Psychological Science, 24(1), 10-16",
+  "doi": "10.1177/0963721414550708",
+  "url": "https://doi.org/10.1177/0963721414550708",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "ledoux2000",
+  "type": "paper",
+  "authors": "LeDoux, J. E.",
+  "year": 2000,
+  "title": "Emotion circuits in the brain",
+  "venue": "Annual Review of Neuroscience, 23, 155-184",
+  "doi": "10.1146/annurev.neuro.23.1.155",
+  "url": "https://doi.org/10.1146/annurev.neuro.23.1.155",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "ledoux2016",
+  "type": "paper",
+  "authors": "LeDoux, J. E., & Pine, D. S.",
+  "year": 2016,
+  "title": "Using neuroscience to help understand fear and anxiety: a two-system framework",
+  "venue": "American Journal of Psychiatry, 173(11), 1083-1093",
+  "doi": "10.1176/appi.ajp.2016.16030353",
+  "url": "https://doi.org/10.1176/appi.ajp.2016.16030353",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "feinstein2011",
+  "type": "paper",
+  "authors": "Feinstein, J. S., Adolphs, R., Damasio, A., & Tranel, D.",
+  "year": 2011,
+  "title": "The human amygdala and the induction and experience of fear",
+  "venue": "Current Biology, 21(1), 34-38",
+  "doi": "10.1016/j.cub.2010.11.042",
+  "url": "https://doi.org/10.1016/j.cub.2010.11.042",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "adolphs1994",
+  "type": "paper",
+  "authors": "Adolphs, R., Tranel, D., Damasio, H., & Damasio, A.",
+  "year": 1994,
+  "title": "Impaired recognition of emotion in facial expressions following bilateral damage to the human amygdala",
+  "venue": "Nature, 372, 669-672",
+  "doi": "10.1038/372669a0",
+  "url": "https://doi.org/10.1038/372669a0",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "olds1954",
+  "type": "paper",
+  "authors": "Olds, J., & Milner, P.",
+  "year": 1954,
+  "title": "Positive reinforcement produced by electrical stimulation of septal area and other regions of rat brain",
+  "venue": "Journal of Comparative and Physiological Psychology, 47(6), 419-427",
+  "doi": "10.1037/h0058775",
+  "url": "https://doi.org/10.1037/h0058775",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2",
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "schultz1997",
+  "type": "paper",
+  "authors": "Schultz, W., Dayan, P., & Montague, P. R.",
+  "year": 1997,
+  "title": "A neural substrate of prediction and reward",
+  "venue": "Science, 275(5306), 1593-1599",
+  "doi": "10.1126/science.275.5306.1593",
+  "url": "https://doi.org/10.1126/science.275.5306.1593",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "berridge1998",
+  "type": "paper",
+  "authors": "Berridge, K. C., & Robinson, T. E.",
+  "year": 1998,
+  "title": "What is the role of dopamine in reward: hedonic impact, reward learning, or incentive salience?",
+  "venue": "Brain Research Reviews, 28(3), 309-369",
+  "doi": "10.1016/S0165-0173(98)00019-8",
+  "url": "https://doi.org/10.1016/S0165-0173(98)00019-8",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2",
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "berridge2016",
+  "type": "paper",
+  "authors": "Berridge, K. C., & Robinson, T. E.",
+  "year": 2016,
+  "title": "Liking, wanting, and the incentive-sensitization theory of addiction",
+  "venue": "American Psychologist, 71(8), 670-679",
+  "doi": "10.1037/amp0000059",
+  "url": "https://doi.org/10.1037/amp0000059",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "berridge2015",
+  "type": "paper",
+  "authors": "Berridge, K. C., & Kringelbach, M. L.",
+  "year": 2015,
+  "title": "Pleasure systems in the brain",
+  "venue": "Neuron, 86(3), 646-664",
+  "doi": "10.1016/j.neuron.2015.02.018",
+  "url": "https://doi.org/10.1016/j.neuron.2015.02.018",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l2",
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "salamone2012",
+  "type": "paper",
+  "authors": "Salamone, J. D., & Correa, M.",
+  "year": 2012,
+  "title": "The mysterious motivational functions of mesolimbic dopamine",
+  "venue": "Neuron, 76(3), 470-485",
+  "doi": "10.1016/j.neuron.2012.10.021",
+  "url": "https://doi.org/10.1016/j.neuron.2012.10.021",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "hamid2016",
+  "type": "paper",
+  "authors": "Hamid, A. A., Pettibone, J. R., Mabrouk, O. S., et al.",
+  "year": 2016,
+  "title": "Mesolimbic dopamine signals the value of work",
+  "venue": "Nature Neuroscience, 19(1), 117-126",
+  "doi": "10.1038/nn.4173",
+  "url": "https://doi.org/10.1038/nn.4173",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l2",
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "gross1998",
+  "type": "paper",
+  "authors": "Gross, J. J.",
+  "year": 1998,
+  "title": "The emerging field of emotion regulation: an integrative review",
+  "venue": "Review of General Psychology, 2(3), 271-299",
+  "doi": "10.1037/1089-2680.2.3.271",
+  "url": "https://doi.org/10.1037/1089-2680.2.3.271",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l1"
+  ]
+ },
+ {
+  "id": "gross2003",
+  "type": "paper",
+  "authors": "Gross, J. J., & John, O. P.",
+  "year": 2003,
+  "title": "Individual differences in two emotion regulation processes: implications for affect, relationships, and well-being",
+  "venue": "Journal of Personality and Social Psychology, 85(2), 348-362",
+  "doi": "10.1037/0022-3514.85.2.348",
+  "url": "https://doi.org/10.1037/0022-3514.85.2.348",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l1",
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "gross2015",
+  "type": "paper",
+  "authors": "Gross, J. J.",
+  "year": 2015,
+  "title": "Emotion regulation: current status and future prospects",
+  "venue": "Psychological Inquiry, 26(1), 1-26",
+  "doi": "10.1080/1047840X.2014.940781",
+  "url": "https://doi.org/10.1080/1047840X.2014.940781",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w3-l1"
+  ]
+ },
+ {
+  "id": "webb2012",
+  "type": "paper",
+  "authors": "Webb, T. L., Miles, E., & Sheeran, P.",
+  "year": 2012,
+  "title": "Dealing with feeling: a meta-analysis of the effectiveness of strategies derived from the process model of emotion regulation",
+  "venue": "Psychological Bulletin, 138(4), 775-808",
+  "doi": "10.1037/a0027600",
+  "url": "https://doi.org/10.1037/a0027600",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l1",
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "ochsner2002",
+  "type": "paper",
+  "authors": "Ochsner, K. N., Bunge, S. A., Gross, J. J., & Gabrieli, J. D. E.",
+  "year": 2002,
+  "title": "Rethinking feelings: an fMRI study of the cognitive regulation of emotion",
+  "venue": "Journal of Cognitive Neuroscience, 14(8), 1215-1229",
+  "doi": "10.1162/089892902760807212",
+  "url": "https://doi.org/10.1162/089892902760807212",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "lieberman2007",
+  "type": "paper",
+  "authors": "Lieberman, M. D., Eisenberger, N. I., Crockett, M. J., et al.",
+  "year": 2007,
+  "title": "Putting feelings into words: affect labeling disrupts amygdala activity in response to affective stimuli",
+  "venue": "Psychological Science, 18(5), 421-428",
+  "doi": "10.1111/j.1467-9280.2007.01916.x",
+  "url": "https://doi.org/10.1111/j.1467-9280.2007.01916.x",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "torre2018",
+  "type": "paper",
+  "authors": "Torre, J. B., & Lieberman, M. D.",
+  "year": 2018,
+  "title": "Putting feelings into words: affect labeling as implicit emotion regulation",
+  "venue": "Emotion Review, 10(2), 116-124",
+  "doi": "10.1177/1754073917742706",
+  "url": "https://doi.org/10.1177/1754073917742706",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "aldao2010",
+  "type": "paper",
+  "authors": "Aldao, A., Nolen-Hoeksema, S., & Schweizer, S.",
+  "year": 2010,
+  "title": "Emotion-regulation strategies across psychopathology: a meta-analytic review",
+  "venue": "Clinical Psychology Review, 30(2), 217-237",
+  "doi": "10.1016/j.cpr.2009.11.004",
+  "url": "https://doi.org/10.1016/j.cpr.2009.11.004",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l1",
+   "w3-l2",
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "bonanno2013",
+  "type": "paper",
+  "authors": "Bonanno, G. A., & Burton, C. L.",
+  "year": 2013,
+  "title": "Regulatory flexibility: an individual differences perspective on coping and emotion regulation",
+  "venue": "Perspectives on Psychological Science, 8(6), 591-612",
+  "doi": "10.1177/1745691613504116",
+  "url": "https://doi.org/10.1177/1745691613504116",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "strack1988",
+  "type": "paper",
+  "authors": "Strack, F., Martin, L. L., & Stepper, S.",
+  "year": 1988,
+  "title": "Inhibiting and facilitating conditions of the human smile: a nonobtrusive test of the facial feedback hypothesis",
+  "venue": "Journal of Personality and Social Psychology, 54(5), 768-777",
+  "doi": "10.1037/0022-3514.54.5.768",
+  "url": "https://doi.org/10.1037/0022-3514.54.5.768",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "wagenmakers2016",
+  "type": "paper",
+  "authors": "Wagenmakers, E.-J., Beek, T., Dijkhoff, L., et al.",
+  "year": 2016,
+  "title": "Registered Replication Report: Strack, Martin, & Stepper (1988)",
+  "venue": "Perspectives on Psychological Science, 11(6), 917-928",
+  "doi": "10.1177/1745691616674458",
+  "url": "https://doi.org/10.1177/1745691616674458",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "coles2022",
+  "type": "paper",
+  "authors": "Coles, N. A., March, D. S., Marmolejo-Ramos, F., et al.",
+  "year": 2022,
+  "title": "A multi-lab test of the facial feedback hypothesis by the Many Smiles Collaboration",
+  "venue": "Nature Human Behaviour, 6, 1731-1742",
+  "doi": "10.1038/s41562-022-01458-9",
+  "url": "https://doi.org/10.1038/s41562-022-01458-9",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "maslow1943",
+  "type": "paper",
+  "authors": "Maslow, A. H.",
+  "year": 1943,
+  "title": "A theory of human motivation",
+  "venue": "Psychological Review, 50(4), 370-396",
+  "doi": "10.1037/h0054346",
+  "url": "https://doi.org/10.1037/h0054346",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "tay2011",
+  "type": "paper",
+  "authors": "Tay, L., & Diener, E.",
+  "year": 2011,
+  "title": "Needs and subjective well-being around the world",
+  "venue": "Journal of Personality and Social Psychology, 101(2), 354-365",
+  "doi": "10.1037/a0023779",
+  "url": "https://doi.org/10.1037/a0023779",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l1",
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "ryan2000",
+  "type": "paper",
+  "authors": "Ryan, R. M., & Deci, E. L.",
+  "year": 2000,
+  "title": "Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being",
+  "venue": "American Psychologist, 55(1), 68-78",
+  "doi": "10.1037/0003-066X.55.1.68",
+  "url": "https://doi.org/10.1037/0003-066X.55.1.68",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "deci1971",
+  "type": "paper",
+  "authors": "Deci, E. L.",
+  "year": 1971,
+  "title": "Effects of externally mediated rewards on intrinsic motivation",
+  "venue": "Journal of Personality and Social Psychology, 18(1), 105-115",
+  "doi": "10.1037/h0030644",
+  "url": "https://doi.org/10.1037/h0030644",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "lepper1973",
+  "type": "paper",
+  "authors": "Lepper, M. R., Greene, D., & Nisbett, R. E.",
+  "year": 1973,
+  "title": "Undermining children's intrinsic interest with extrinsic reward: a test of the \"overjustification\" hypothesis",
+  "venue": "Journal of Personality and Social Psychology, 28(1), 129-137",
+  "doi": "10.1037/h0035519",
+  "url": "https://doi.org/10.1037/h0035519",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "deci1999",
+  "type": "paper",
+  "authors": "Deci, E. L., Koestner, R., & Ryan, R. M.",
+  "year": 1999,
+  "title": "A meta-analytic review of experiments examining the effects of extrinsic rewards on intrinsic motivation",
+  "venue": "Psychological Bulletin, 125(6), 627-668",
+  "doi": "10.1037/0033-2909.125.6.627",
+  "url": "https://doi.org/10.1037/0033-2909.125.6.627",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l2",
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "cerasoli2014",
+  "type": "paper",
+  "authors": "Cerasoli, C. P., Nicklin, J. M., & Ford, M. T.",
+  "year": 2014,
+  "title": "Intrinsic motivation and extrinsic incentives jointly predict performance: a 40-year meta-analysis",
+  "venue": "Psychological Bulletin, 140(4), 980-1008",
+  "doi": "10.1037/a0035661",
+  "url": "https://doi.org/10.1037/a0035661",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "ng2012",
+  "type": "paper",
+  "authors": "Ng, J. Y. Y., Ntoumanis, N., Thogersen-Ntoumani, C., et al.",
+  "year": 2012,
+  "title": "Self-determination theory applied to health contexts: a meta-analysis",
+  "venue": "Perspectives on Psychological Science, 7(4), 325-340",
+  "doi": "10.1177/1745691612447309",
+  "url": "https://doi.org/10.1177/1745691612447309",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "locke2002",
+  "type": "paper",
+  "authors": "Locke, E. A., & Latham, G. P.",
+  "year": 2002,
+  "title": "Building a practically useful theory of goal setting and task motivation: a 35-year odyssey",
+  "venue": "American Psychologist, 57(9), 705-717",
+  "doi": "10.1037/0003-066X.57.9.705",
+  "url": "https://doi.org/10.1037/0003-066X.57.9.705",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "bandura1977",
+  "type": "paper",
+  "authors": "Bandura, A.",
+  "year": 1977,
+  "title": "Self-efficacy: toward a unifying theory of behavioral change",
+  "venue": "Psychological Review, 84(2), 191-215",
+  "doi": "10.1037/0033-295X.84.2.191",
+  "url": "https://doi.org/10.1037/0033-295X.84.2.191",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "wood2007",
+  "type": "paper",
+  "authors": "Wood, W., & Neal, D. T.",
+  "year": 2007,
+  "title": "A new look at habits and the habit-goal interface",
+  "venue": "Psychological Review, 114(4), 843-863",
+  "doi": "10.1037/0033-295X.114.4.843",
+  "url": "https://doi.org/10.1037/0033-295X.114.4.843",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "wood2002",
+  "type": "paper",
+  "authors": "Wood, W., Quinn, J. M., & Kashy, D. A.",
+  "year": 2002,
+  "title": "Habits in everyday life: thought, emotion, and action",
+  "venue": "Journal of Personality and Social Psychology, 83(6), 1281-1297",
+  "doi": "10.1037/0022-3514.83.6.1281",
+  "url": "https://doi.org/10.1037/0022-3514.83.6.1281",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "lally2010",
+  "type": "paper",
+  "authors": "Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., & Wardle, J.",
+  "year": 2010,
+  "title": "How are habits formed: modelling habit formation in the real world",
+  "venue": "European Journal of Social Psychology, 40(6), 998-1009",
+  "doi": "10.1002/ejsp.674",
+  "url": "https://doi.org/10.1002/ejsp.674",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "gardner2012",
+  "type": "paper",
+  "authors": "Gardner, B., Lally, P., & Wardle, J.",
+  "year": 2012,
+  "title": "Making health habitual: the psychology of habit-formation and general practice",
+  "venue": "British Journal of General Practice, 62(605), 664-666",
+  "doi": "10.3399/bjgp12X659466",
+  "url": "https://doi.org/10.3399/bjgp12X659466",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "baumeister1998",
+  "type": "paper",
+  "authors": "Baumeister, R. F., Bratslavsky, E., Muraven, M., & Tice, D. M.",
+  "year": 1998,
+  "title": "Ego depletion: is the active self a limited resource?",
+  "venue": "Journal of Personality and Social Psychology, 74(5), 1252-1265",
+  "doi": "10.1037/0022-3514.74.5.1252",
+  "url": "https://doi.org/10.1037/0022-3514.74.5.1252",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "hagger2010",
+  "type": "paper",
+  "authors": "Hagger, M. S., Wood, C., Stiff, C., & Chatzisarantis, N. L. D.",
+  "year": 2010,
+  "title": "Ego depletion and the strength model of self-control: a meta-analysis",
+  "venue": "Psychological Bulletin, 136(4), 495-525",
+  "doi": "10.1037/a0019486",
+  "url": "https://doi.org/10.1037/a0019486",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "carter2015",
+  "type": "paper",
+  "authors": "Carter, E. C., Kofler, L. M., Forster, D. E., & McCullough, M. E.",
+  "year": 2015,
+  "title": "A series of meta-analytic tests of the depletion effect: self-control does not seem to rely on a limited resource",
+  "venue": "Journal of Experimental Psychology: General, 144(4), 796-815",
+  "doi": "10.1037/xge0000083",
+  "url": "https://doi.org/10.1037/xge0000083",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "hagger2016",
+  "type": "paper",
+  "authors": "Hagger, M. S., Chatzisarantis, N. L. D., Alberts, H., et al.",
+  "year": 2016,
+  "title": "A multilab preregistered replication of the ego-depletion effect",
+  "venue": "Perspectives on Psychological Science, 11(4), 546-573",
+  "doi": "10.1177/1745691616652873",
+  "url": "https://doi.org/10.1177/1745691616652873",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "vohs2021",
+  "type": "paper",
+  "authors": "Vohs, K. D., Schmeichel, B. J., Lohmann, S., et al.",
+  "year": 2021,
+  "title": "A multisite preregistered paradigmatic test of the ego-depletion effect",
+  "venue": "Psychological Science, 32(10), 1566-1581",
+  "doi": "10.1177/0956797621989733",
+  "url": "https://doi.org/10.1177/0956797621989733",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "inzlicht2012",
+  "type": "paper",
+  "authors": "Inzlicht, M., & Schmeichel, B. J.",
+  "year": 2012,
+  "title": "What is ego depletion? Toward a mechanistic revision of the resource model of self-control",
+  "venue": "Perspectives on Psychological Science, 7(5), 450-463",
+  "doi": "10.1177/1745691612454134",
+  "url": "https://doi.org/10.1177/1745691612454134",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "mischel1972",
+  "type": "paper",
+  "authors": "Mischel, W., Ebbesen, E. B., & Zeiss, A. R.",
+  "year": 1972,
+  "title": "Cognitive and attentional mechanisms in delay of gratification",
+  "venue": "Journal of Personality and Social Psychology, 21(2), 204-218",
+  "doi": "10.1037/h0032198",
+  "url": "https://doi.org/10.1037/h0032198",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "watts2018",
+  "type": "paper",
+  "authors": "Watts, T. W., Duncan, G. J., & Quan, H.",
+  "year": 2018,
+  "title": "Revisiting the marshmallow test: a conceptual replication investigating links between early delay of gratification and later outcomes",
+  "venue": "Psychological Science, 29(7), 1159-1177",
+  "doi": "10.1177/0956797618761661",
+  "url": "https://doi.org/10.1177/0956797618761661",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "kidd2013",
+  "type": "paper",
+  "authors": "Kidd, C., Palmeri, H., & Aslin, R. N.",
+  "year": 2013,
+  "title": "Rational snacking: young children's decision-making on the marshmallow task is moderated by beliefs about environmental reliability",
+  "venue": "Cognition, 126(1), 109-114",
+  "doi": "10.1016/j.cognition.2012.08.004",
+  "url": "https://doi.org/10.1016/j.cognition.2012.08.004",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "gollwitzer1999",
+  "type": "paper",
+  "authors": "Gollwitzer, P. M.",
+  "year": 1999,
+  "title": "Implementation intentions: strong effects of simple plans",
+  "venue": "American Psychologist, 54(7), 493-503",
+  "doi": "10.1037/0003-066X.54.7.493",
+  "url": "https://doi.org/10.1037/0003-066X.54.7.493",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "gollwitzer2006",
+  "type": "paper",
+  "authors": "Gollwitzer, P. M., & Sheeran, P.",
+  "year": 2006,
+  "title": "Implementation intentions and goal achievement: a meta-analysis of effects and processes",
+  "venue": "Advances in Experimental Social Psychology, 38, 69-119",
+  "doi": "10.1016/S0065-2601(06)38002-1",
+  "url": "https://doi.org/10.1016/S0065-2601(06)38002-1",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "openstax-psych2e-ch10",
+  "type": "book",
+  "authors": "OpenStax (Spielman, R. M., et al.)",
+  "year": 2020,
+  "title": "Psychology 2e, chapter 10: Emotion and motivation",
+  "venue": "OpenStax",
+  "doi": null,
+  "url": "https://openstax.org/books/psychology-2e/pages/10-introduction",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1",
+   "w1-l2",
+   "w1-l3",
+   "w2-l1",
+   "w2-l2",
+   "w2-l3",
+   "w3-l1",
+   "w3-l2",
+   "w3-l3",
+   "w4-l1",
+   "w4-l2",
+   "w4-l3",
+   "w5-l1",
+   "w5-l2",
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "barrett2017book",
+  "type": "book",
+  "authors": "Barrett, L. F.",
+  "year": 2017,
+  "title": "How Emotions Are Made: The Secret Life of the Brain",
+  "venue": "Houghton Mifflin Harcourt",
+  "doi": null,
+  "url": "https://www.goodreads.com/book/show/32191407-how-emotions-are-made",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "ledoux1996",
+  "type": "book",
+  "authors": "LeDoux, J. E.",
+  "year": 1996,
+  "title": "The Emotional Brain",
+  "venue": "Simon & Schuster",
+  "doi": null,
+  "url": "https://openlibrary.org/search?q=the+emotional+brain+ledoux",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "deci2017book",
+  "type": "book",
+  "authors": "Ryan, R. M., & Deci, E. L.",
+  "year": 2017,
+  "title": "Self-Determination Theory: Basic Psychological Needs in Motivation, Development, and Wellness",
+  "venue": "Guilford Press",
+  "doi": null,
+  "url": "https://www.guilford.com/books/Self-Determination-Theory/Ryan-Deci/9781462538966",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ],
+  "note": "Publisher page loaded: title, authors, Guilford Press, hardcover 2017 (ISBN 9781462528769), paperback 2018 (ISBN 9781462538966)."
+ },
+ {
+  "id": "wood2019book",
+  "type": "book",
+  "authors": "Wood, W.",
+  "year": 2019,
+  "title": "Good Habits, Bad Habits: The Science of Making Positive Changes That Stick",
+  "venue": "Farrar, Straus and Giroux",
+  "doi": null,
+  "url": "https://openlibrary.org/search?q=good+habits+bad+habits+wood",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "berridge-lab",
+  "type": "web",
+  "authors": "Berridge, K. C.",
+  "year": null,
+  "title": "Affective Neuroscience and Biopsychology Lab (liking and wanting)",
+  "venue": "University of Michigan",
+  "doi": null,
+  "url": "https://sites.lsa.umich.edu/berridge-lab/research-overview/neuroscience-of-linking-and-wanting/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ],
+  "note": "URL found in search results (title: Neuroscience of Liking and Wanting, Berridge Lab). Automated fetch returned HTTP 403, so content not opened. The earlier URL on lsa.umich.edu/psych also returned 403."
+ },
+ {
+  "id": "sdt-site",
+  "type": "web",
+  "authors": "Center for Self-Determination Theory",
+  "year": null,
+  "title": "Self-Determination Theory: theory, measures and publications",
+  "venue": "selfdeterminationtheory.org",
+  "doi": null,
+  "url": "https://selfdeterminationtheory.org/theory/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ],
+  "note": "Page loaded when checked (overview of SDT and the three needs)."
+ },
+ {
+  "id": "barrett-ted",
+  "type": "lecture",
+  "authors": "Barrett, L. F.",
+  "year": 2018,
+  "title": "You aren't at the mercy of your emotions: your brain creates them",
+  "venue": "TED",
+  "doi": null,
+  "url": "https://www.ted.com/talks/lisa_feldman_barrett_you_aren_t_at_the_mercy_of_your_emotions_your_brain_creates_them",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l2",
+   "w1-l3",
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "noba-emotion",
+  "type": "chapter",
+  "authors": "Noba Project",
+  "year": null,
+  "title": "Noba Project: Emotion and Motivation modules",
+  "venue": "Noba",
+  "doi": null,
+  "url": "https://nobaproject.com/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "sep-emotion",
+  "type": "web",
+  "authors": "Deonna, J., & Teroni, F. (SEP)",
+  "year": null,
+  "title": "Stanford Encyclopedia of Philosophy: Emotion (search entry)",
+  "venue": "SEP",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/emotion/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "kenrick1979",
+  "type": "paper",
+  "authors": "Kenrick, D. T., Cialdini, R. B., & Linder, D. E.",
+  "year": 1979,
+  "title": "Misattribution under fear-producing circumstances: four failures to replicate",
+  "venue": "Personality and Social Psychology Bulletin, 5(3), 329-334",
+  "doi": "10.1177/014616727900500312",
+  "url": "https://doi.org/10.1177/014616727900500312",
+  "note": "Citation confirmed in Crossref; abstract read via the replication file (replication-status.json), not re-fetched.",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "szczucka2012",
+  "type": "paper",
+  "authors": "Szczucka, K.",
+  "year": 2012,
+  "title": "Attraction at first fright? What Dutton & Aron really demonstrated almost 40 years ago",
+  "venue": "Polish Psychological Bulletin, 43(3), 191-198",
+  "doi": "10.2478/v10059-012-0021-6",
+  "url": "https://doi.org/10.2478/v10059-012-0021-6",
+  "open_access": true,
+  "note": "Critique of Dutton & Aron (1974); read as a PDF. Used only for the Study 1 sample figure, which it quotes from the original (secondary).",
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "darwin1872",
+  "type": "book",
+  "authors": "Darwin, C.",
+  "year": 1872,
+  "title": "The Expression of the Emotions in Man and Animals",
+  "venue": "John Murray",
+  "url": "https://openlibrary.org/search?q=darwin+expression+of+the+emotions+in+man+and+animals",
+  "open_access": true,
+  "note": "Existence, author and 1872 date confirmed in Open Library; public-domain text. Not read for this brief.",
+  "doi": null,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "panksepp1998",
+  "type": "book",
+  "authors": "Panksepp, J.",
+  "year": 1998,
+  "title": "Affective Neuroscience: The Foundations of Human and Animal Emotions",
+  "venue": "Oxford University Press",
+  "url": "https://openlibrary.org/search?q=panksepp+affective+neuroscience",
+  "open_access": false,
+  "note": "Existence, author, publisher and 1998 date confirmed in Open Library. Content (the named primary-process systems) is general knowledge and was not re-read.",
+  "doi": null,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "adolphs2005",
+  "type": "paper",
+  "authors": "Adolphs, R., Gosselin, F., Buchanan, T. W., Tranel, D., Schyns, P., & Damasio, A. R.",
+  "year": 2005,
+  "title": "A mechanism for impaired fear recognition after amygdala damage",
+  "venue": "Nature, 433, 68-72",
+  "doi": "10.1038/nature03086",
+  "url": "https://doi.org/10.1038/nature03086",
+  "open_access": false,
+  "note": "Abstract read in Europe PMC; author list confirmed there.",
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "feinstein2013",
+  "type": "paper",
+  "authors": "Feinstein, J. S., Buzza, C., Hurlemann, R., Follmer, R. L., Dahdaleh, N. S., Coryell, W. H., Welsh, M. J., Tranel, D., & Wemmie, J. A.",
+  "year": 2013,
+  "title": "Fear and panic in humans with bilateral amygdala damage",
+  "venue": "Nature Neuroscience, 16(3), 270-272",
+  "doi": "10.1038/nn.3323",
+  "url": "https://doi.org/10.1038/nn.3323",
+  "open_access": true,
+  "note": "Abstract read in Europe PMC (PMC3739474); author list confirmed there.",
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "wyvell2000",
+  "type": "paper",
+  "authors": "Wyvell, C. L., & Berridge, K. C.",
+  "year": 2000,
+  "title": "Intra-accumbens amphetamine increases the conditioned incentive salience of sucrose reward: enhancement of reward 'wanting' without enhanced 'liking' or response reinforcement",
+  "venue": "Journal of Neuroscience, 20(21), 8122-8130",
+  "doi": "10.1523/JNEUROSCI.20-21-08122.2000",
+  "url": "https://doi.org/10.1523/JNEUROSCI.20-21-08122.2000",
+  "open_access": true,
+  "note": "Abstract read in Europe PMC (PMC6772712).",
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "wang2021",
+  "type": "paper",
+  "authors": "Wang, K., Goldenberg, A., Dorison, C. A., et al. (Psychological Science Accelerator)",
+  "year": 2021,
+  "title": "A multi-country test of brief reappraisal interventions on emotions during the COVID-19 pandemic",
+  "venue": "Nature Human Behaviour",
+  "doi": "10.1038/s41562-021-01173-x",
+  "url": "https://doi.org/10.1038/s41562-021-01173-x",
+  "open_access": true,
+  "note": "Abstract read in Europe PMC (PMC8742248): 87 countries and regions, n = 21,644.",
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "grinspoon2020",
+  "type": "web",
+  "authors": "Grinspoon, P.",
+  "year": 2020,
+  "title": "Dopamine fasting: misunderstanding science spawns a maladaptive fad",
+  "venue": "Harvard Health Publishing blog, 26 February 2020",
+  "url": "https://www.harvardhealth.org/blog/dopamine-fasting-misunderstanding-science-spawns-a-maladaptive-fad-2020022618917",
+  "open_access": true,
+  "note": "Read in full. Health-blog article, not a study. Source for the origin of dopamine fasting (Cameron Sepah). The original URL on health.harvard.edu redirects here.",
+  "doi": null,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "hull1943",
+  "type": "book",
+  "authors": "Hull, C. L.",
+  "year": 1943,
+  "title": "Principles of Behavior: An Introduction to Behavior Theory",
+  "venue": "Appleton-Century (later Appleton-Century-Crofts)",
+  "url": "https://openlibrary.org/search?q=hull+principles+of+behavior",
+  "open_access": false,
+  "note": "Existence, author and 1943 date confirmed in Open Library and library catalogue records. Not read.",
+  "doi": null,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "cannon1932",
+  "type": "book",
+  "authors": "Cannon, W. B.",
+  "year": 1932,
+  "title": "The Wisdom of the Body",
+  "venue": "W. W. Norton",
+  "url": "https://openlibrary.org/search?q=cannon+wisdom+of+the+body",
+  "open_access": false,
+  "note": "Existence, author and 1932 date confirmed in Open Library and library catalogue records. Not read.",
+  "doi": null,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "harlow1950",
+  "type": "paper",
+  "authors": "Harlow, H. F., Harlow, M. K., & Meyer, D. R.",
+  "year": 1950,
+  "title": "Learning motivated by a manipulation drive",
+  "venue": "Journal of Experimental Psychology, 40(2), 228-234",
+  "doi": "10.1037/h0056906",
+  "url": "https://doi.org/10.1037/h0056906",
+  "open_access": false,
+  "note": "Citation confirmed in Europe PMC; no abstract available, so the finding as described in the lesson is general knowledge.",
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "bridgman2019",
+  "type": "paper",
+  "authors": "Bridgman, T., Cummings, S., & Ballard, J.",
+  "year": 2019,
+  "title": "Who built Maslow's pyramid? A history of the creation of management studies' most famous symbol and its implications for management education",
+  "venue": "Academy of Management Learning & Education, 18(1), 81-98",
+  "doi": "10.5465/amle.2017.0351",
+  "url": "https://doi.org/10.5465/amle.2017.0351",
+  "open_access": true,
+  "note": "Citation confirmed in Crossref; finding (no pyramid in Maslow's writings) from search-result summaries and an open-access copy listing; full text not read.",
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "shoda1990",
+  "type": "paper",
+  "authors": "Shoda, Y., Mischel, W., & Peake, P. K.",
+  "year": 1990,
+  "title": "Predicting adolescent cognitive and self-regulatory competencies from preschool delay of gratification: identifying diagnostic conditions",
+  "venue": "Developmental Psychology, 26(6), 978-986",
+  "doi": "10.1037/0012-1649.26.6.978",
+  "url": "https://doi.org/10.1037/0012-1649.26.6.978",
+  "open_access": false,
+  "note": "Citation confirmed in Crossref; abstract and the 185 follow-up figure via search summaries (secondary).",
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "gailliot2007",
+  "type": "paper",
+  "authors": "Gailliot, M. T., Baumeister, R. F., DeWall, C. N., Maner, J. K., Plant, E. A., Tice, D. M., Brewer, L. E., & Schmeichel, B. J.",
+  "year": 2007,
+  "title": "Self-control relies on glucose as a limited energy source: willpower is more than a metaphor",
+  "venue": "Journal of Personality and Social Psychology, 92(2), 325-336",
+  "doi": "10.1037/0022-3514.92.2.325",
+  "url": "https://doi.org/10.1037/0022-3514.92.2.325",
+  "open_access": false,
+  "note": "Abstract read in Europe PMC.",
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "vadillo2016",
+  "type": "paper",
+  "authors": "Vadillo, M. A., Gold, N., & Osman, M.",
+  "year": 2016,
+  "title": "The bitter truth about sugar and willpower: the limited evidential value of the glucose model of ego depletion",
+  "venue": "Psychological Science, 27(9)",
+  "doi": "10.1177/0956797616654911",
+  "url": "https://doi.org/10.1177/0956797616654911",
+  "open_access": false,
+  "note": "Abstract read in Europe PMC.",
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "manylabs3-ego2018",
+  "type": "paper",
+  "authors": "Vadillo, M. A., Gold, N., & Osman, M.",
+  "year": 2018,
+  "title": "Searching for the bottom of the ego well: failure to uncover ego depletion in Many Labs 3",
+  "venue": "Royal Society Open Science",
+  "doi": "10.1098/rsos.180390",
+  "url": "https://doi.org/10.1098/rsos.180390",
+  "open_access": true,
+  "note": "Abstract read in Europe PMC (PMC6124090); authors confirmed in Europe PMC. Reanalysis of Many Labs 3 data, more than 2,000 participants.",
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "baumeister2011book",
+  "type": "book",
+  "authors": "Baumeister, R. F., & Tierney, J.",
+  "year": 2011,
+  "title": "Willpower: Rediscovering the Greatest Human Strength",
+  "venue": "Penguin Press",
+  "url": "https://openlibrary.org/search?q=baumeister+tierney+willpower",
+  "open_access": false,
+  "note": "Existence, authors, publisher and 2011 date confirmed in Open Library (subtitle from memory). Not read; written before the large replications.",
+  "doi": null,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "ucl-habit-21days",
+  "type": "web",
+  "authors": "UCL Behavioural Science and Health",
+  "year": 2012,
+  "title": "Busting the 21 days habit formation myth",
+  "venue": "UCL blog, 29 June 2012",
+  "url": "https://blogs.ucl.ac.uk/bsh/2012/06/29/busting-the-21-days-habit-formation-myth/",
+  "open_access": true,
+  "note": "Read. Traces the 21-day claim to Maltz (1960, Psycho-Cybernetics) and reports 66 days as the average time to plateau, range 18 to 254.",
+  "doi": null,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "yale-psyc110-l11",
+  "type": "lecture",
+  "authors": "Bloom, P.",
+  "year": 2007,
+  "title": "Open Yale PSYC 110, Lecture 11: Evolution, Emotion, and Reason: Emotions, Part I",
+  "venue": "Yale University (Open Yale Courses)",
+  "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-11",
+  "open_access": true,
+  "note": "Page read: functions of emotions, facial expressions and Ekman, smiles, fear. Does not cover James-Lange, Cannon-Bard, Schachter or appraisal. Recorded 2007.",
+  "doi": null,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "mit-9-00sc-l15",
+  "type": "lecture",
+  "authors": "Gabrieli, J.",
+  "year": 2011,
+  "title": "MIT 9.00SC Introduction to Psychology, Lecture 15: Emotion & Motivation",
+  "venue": "MIT OpenCourseWare",
+  "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/emotion-motivation/",
+  "open_access": true,
+  "note": "Page read: video chapters on studying emotion, bodily events, universality, brain basis; theories section names James-Lange, Cannon-Bard and Schachter-Singer; keywords include amygdala, fear conditioning and facial feedback. Does not cover Maslow, drive or intrinsic motivation. Lecturer name taken from the course library file; not re-checked.",
+  "doi": null,
+  "verified": true,
+  "lessons": [
+   "w1-l1",
+   "w2-l1",
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "yale-phil181-l11",
+  "type": "lecture",
+  "authors": "Gendler, T.",
+  "year": 2011,
+  "title": "Open Yale PHIL 181, Lecture 11: Weakness of the Will and Procrastination",
+  "venue": "Yale University (Open Yale Courses)",
+  "url": "https://oyc.yale.edu/philosophy/phil-181/lecture-11",
+  "open_access": true,
+  "note": "Page read: situationist critique of virtue ethics, Aristotle on weakness of will, hyperbolic discounting, Mischel marshmallow work, self-regulation strategies. Recording year inferred in the course library file.",
+  "doi": null,
+  "verified": true,
+  "lessons": [
+   "w5-l1",
+   "w5-l2",
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "crashcourse-psych17",
+  "type": "lecture",
+  "authors": "Green, H.",
+  "year": 2014,
+  "title": "Crash Course Psychology #17: The Power of Motivation",
+  "venue": "Crash Course",
+  "url": "https://thecrashcourse.com/courses/the-power-of-motivation-crash-course-psychology-17/",
+  "open_access": true,
+  "note": "Page read: says it covers four theories of motivation and evolutionary perspectives; theories not named and a playable video was not confirmed from the page text. Presenter and year from the course library / general knowledge; not re-checked.",
+  "doi": null,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ }
+]

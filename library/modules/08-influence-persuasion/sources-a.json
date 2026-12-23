@@ -1,0 +1,1477 @@
+[
+ {
+  "id": "cialdini2021",
+  "type": "book",
+  "authors": "Cialdini, R. B.",
+  "year": 2021,
+  "title": "Influence, New and Expanded: The Psychology of Persuasion",
+  "venue": "Harper Business",
+  "doi": null,
+  "url": "https://openlibrary.org/works/OL24348752W",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l1",
+   "w1-l2"
+  ],
+  "note": "Open Library: Harper Business 2021, ISBN 9780062937650. Unity chapter confirmed from secondary reports."
+ },
+ {
+  "id": "cialdini2009",
+  "type": "paper",
+  "authors": "Cialdini, R. B.",
+  "year": 2009,
+  "title": "We have to break up",
+  "venue": "Perspectives on Psychological Science",
+  "doi": "10.1111/j.1745-6924.2009.01091.x",
+  "url": "https://doi.org/10.1111/j.1745-6924.2009.01091.x",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "osc2015",
+  "type": "paper",
+  "authors": "Open Science Collaboration",
+  "year": 2015,
+  "title": "Estimating the reproducibility of psychological science",
+  "venue": "Science",
+  "doi": "10.1126/science.aac4716",
+  "url": "https://doi.org/10.1126/science.aac4716",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "gouldner1960",
+  "type": "paper",
+  "authors": "Gouldner, A. W.",
+  "year": 1960,
+  "title": "The norm of reciprocity: A preliminary statement",
+  "venue": "American Sociological Review",
+  "doi": "10.2307/2092623",
+  "url": "https://doi.org/10.2307/2092623",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "regan1971",
+  "type": "paper",
+  "authors": "Regan, D. T.",
+  "year": 1971,
+  "title": "Effects of a favor and liking on compliance",
+  "venue": "Journal of Experimental Social Psychology",
+  "doi": "10.1016/0022-1031(71)90025-4",
+  "url": "https://doi.org/10.1016/0022-1031(71)90025-4",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "falk2007",
+  "type": "paper",
+  "authors": "Falk, A.",
+  "year": 2007,
+  "title": "Gift exchange in the field",
+  "venue": "Econometrica",
+  "doi": "10.1111/j.1468-0262.2007.00800.x",
+  "url": "https://doi.org/10.1111/j.1468-0262.2007.00800.x",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "lokhorst2011",
+  "type": "paper",
+  "authors": "Lokhorst, A. M., Werner, C., Staats, H., van Dijk, E., Gale, J. L.",
+  "year": 2013,
+  "title": "Commitment and behavior change: A meta-analysis and critical review of commitment-making strategies in environmental research",
+  "venue": "Environment and Behavior",
+  "doi": "10.1177/0013916511411477",
+  "url": "https://doi.org/10.1177/0013916511411477",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ],
+  "note": "Published online 2011, print Environment and Behavior 45(1), 3-34 (2013). Crossref confirmed."
+ },
+ {
+  "id": "cialdini1990",
+  "type": "paper",
+  "authors": "Cialdini, R. B., Reno, R. R., Kallgren, C. A.",
+  "year": 1990,
+  "title": "A focus theory of normative conduct",
+  "venue": "Journal of Personality and Social Psychology",
+  "doi": "10.1037/0022-3514.58.6.1015",
+  "url": "https://doi.org/10.1037/0022-3514.58.6.1015",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "goldstein2008",
+  "type": "paper",
+  "authors": "Goldstein, N. J., Cialdini, R. B., Griskevicius, V.",
+  "year": 2008,
+  "title": "A room with a viewpoint: Using social norms to motivate environmental conservation in hotels",
+  "venue": "Journal of Consumer Research",
+  "doi": "10.1086/586910",
+  "url": "https://doi.org/10.1086/586910",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "schultz2007",
+  "type": "paper",
+  "authors": "Schultz, P. W., Nolan, J. M., Cialdini, R. B., Goldstein, N. J., Griskevicius, V.",
+  "year": 2007,
+  "title": "The constructive, destructive, and reconstructive power of social norms",
+  "venue": "Psychological Science",
+  "doi": "10.1111/j.1467-9280.2007.01917.x",
+  "url": "https://doi.org/10.1111/j.1467-9280.2007.01917.x",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "milgram1963",
+  "type": "paper",
+  "authors": "Milgram, S.",
+  "year": 1963,
+  "title": "Behavioral study of obedience",
+  "venue": "Journal of Abnormal and Social Psychology",
+  "doi": "10.1037/h0040525",
+  "url": "https://doi.org/10.1037/h0040525",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "bond1996",
+  "type": "paper",
+  "authors": "Bond, R., Smith, P. B.",
+  "year": 1996,
+  "title": "Culture and conformity: A meta-analysis of studies using Asch's line judgment task",
+  "venue": "Psychological Bulletin",
+  "doi": "10.1037/0033-2909.119.1.111",
+  "url": "https://doi.org/10.1037/0033-2909.119.1.111",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "burger2004",
+  "type": "paper",
+  "authors": "Burger, J. M., Messian, N., Patel, S., del Prado, A., Anderson, C.",
+  "year": 2004,
+  "title": "What a coincidence! The effects of incidental similarity on compliance",
+  "venue": "Personality and Social Psychology Bulletin",
+  "doi": "10.1177/0146167203258838",
+  "url": "https://doi.org/10.1177/0146167203258838",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "worchel1975",
+  "type": "paper",
+  "authors": "Worchel, S., Lee, J., Adewole, A.",
+  "year": 1975,
+  "title": "Effects of supply and demand on ratings of object value",
+  "venue": "Journal of Personality and Social Psychology",
+  "doi": "10.1037/0022-3514.32.5.906",
+  "url": "https://doi.org/10.1037/0022-3514.32.5.906",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "lynn1991",
+  "type": "paper",
+  "authors": "Lynn, M.",
+  "year": 1991,
+  "title": "Scarcity effects on value: A quantitative review of the commodity theory literature",
+  "venue": "Psychology and Marketing",
+  "doi": "10.1002/mar.4220080105",
+  "url": "https://doi.org/10.1002/mar.4220080105",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "odonnell2021",
+  "type": "paper",
+  "authors": "O'Donnell, M., et al.",
+  "year": 2021,
+  "title": "Empirical audit and review and an assessment of evidentiary value in research on the psychological consequences of scarcity",
+  "venue": "PNAS",
+  "doi": "10.1073/pnas.2103313118",
+  "url": "https://doi.org/10.1073/pnas.2103313118",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "shah2012",
+  "type": "paper",
+  "authors": "Shah, A. K., Mullainathan, S., Shafir, E.",
+  "year": 2012,
+  "title": "Some consequences of having too little",
+  "venue": "Science",
+  "doi": "10.1126/science.1222426",
+  "url": "https://doi.org/10.1126/science.1222426",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "petty1981",
+  "type": "paper",
+  "authors": "Petty, R. E., Cacioppo, J. T., Goldman, R.",
+  "year": 1981,
+  "title": "Personal involvement as a determinant of argument-based persuasion",
+  "venue": "Journal of Personality and Social Psychology",
+  "doi": "10.1037/0022-3514.41.5.847",
+  "url": "https://doi.org/10.1037/0022-3514.41.5.847",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "petty1984",
+  "type": "paper",
+  "authors": "Petty, R. E., Cacioppo, J. T.",
+  "year": 1984,
+  "title": "The effects of involvement on responses to argument quantity and quality: Central and peripheral routes to persuasion",
+  "venue": "Journal of Personality and Social Psychology",
+  "doi": "10.1037/0022-3514.46.1.69",
+  "url": "https://doi.org/10.1037/0022-3514.46.1.69",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ],
+  "note": "DOI, authors, JPSP 46(1) 69-81 confirmed by Crossref. Findings as described in the lesson not confirmed."
+ },
+ {
+  "id": "petty1986",
+  "type": "chapter",
+  "authors": "Petty, R. E., Cacioppo, J. T.",
+  "year": 1986,
+  "title": "The elaboration likelihood model of persuasion",
+  "venue": "Advances in Experimental Social Psychology, vol. 19",
+  "doi": "10.1016/S0065-2601(08)60214-2",
+  "url": "https://doi.org/10.1016/S0065-2601(08)60214-2",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "petty1983",
+  "type": "paper",
+  "authors": "Petty, R. E., Cacioppo, J. T., Schumann, D.",
+  "year": 1983,
+  "title": "Central and peripheral routes to advertising effectiveness",
+  "venue": "Journal of Consumer Research",
+  "doi": "10.1086/208954",
+  "url": "https://doi.org/10.1086/208954",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "cacioppo1982",
+  "type": "paper",
+  "authors": "Cacioppo, J. T., Petty, R. E.",
+  "year": 1982,
+  "title": "The need for cognition",
+  "venue": "Journal of Personality and Social Psychology",
+  "doi": "10.1037/0022-3514.42.1.116",
+  "url": "https://doi.org/10.1037/0022-3514.42.1.116",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "chaiken1980",
+  "type": "paper",
+  "authors": "Chaiken, S.",
+  "year": 1980,
+  "title": "Heuristic versus systematic information processing and the use of source versus message cues in persuasion",
+  "venue": "Journal of Personality and Social Psychology",
+  "doi": "10.1037/0022-3514.39.5.752",
+  "url": "https://doi.org/10.1037/0022-3514.39.5.752",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "hovland1951",
+  "type": "paper",
+  "authors": "Hovland, C. I., Weiss, W.",
+  "year": 1951,
+  "title": "The influence of source credibility on communication effectiveness",
+  "venue": "Public Opinion Quarterly",
+  "doi": "10.1086/266350",
+  "url": "https://doi.org/10.1086/266350",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "kumkale2004",
+  "type": "paper",
+  "authors": "Kumkale, G. T., Albarracin, D.",
+  "year": 2004,
+  "title": "The sleeper effect in persuasion: A meta-analytic review",
+  "venue": "Psychological Bulletin",
+  "doi": "10.1037/0033-2909.130.1.143",
+  "url": "https://doi.org/10.1037/0033-2909.130.1.143",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "pornpitakpan2004",
+  "type": "paper",
+  "authors": "Pornpitakpan, C.",
+  "year": 2004,
+  "title": "The persuasiveness of source credibility: A critical review of five decades' evidence",
+  "venue": "Journal of Applied Social Psychology",
+  "doi": "10.1111/j.1559-1816.2004.tb02547.x",
+  "url": "https://doi.org/10.1111/j.1559-1816.2004.tb02547.x",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "witte2000",
+  "type": "paper",
+  "authors": "Witte, K., Allen, M.",
+  "year": 2000,
+  "title": "A meta-analysis of fear appeals: Implications for effective public health campaigns",
+  "venue": "Health Education and Behavior",
+  "doi": "10.1177/109019810002700506",
+  "url": "https://doi.org/10.1177/109019810002700506",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "tannenbaum2015",
+  "type": "paper",
+  "authors": "Tannenbaum, M. B., et al.",
+  "year": 2015,
+  "title": "Appealing to fear: A meta-analysis of fear appeal effectiveness and theories",
+  "venue": "Psychological Bulletin",
+  "doi": "10.1037/a0039729",
+  "url": "https://doi.org/10.1037/a0039729",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "tversky1981",
+  "type": "paper",
+  "authors": "Tversky, A., Kahneman, D.",
+  "year": 1981,
+  "title": "The framing of decisions and the psychology of choice",
+  "venue": "Science",
+  "doi": "10.1126/science.7455683",
+  "url": "https://doi.org/10.1126/science.7455683",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "klein2014",
+  "type": "paper",
+  "authors": "Klein, R. A., et al.",
+  "year": 2014,
+  "title": "Investigating variation in replicability: A 'many labs' replication project",
+  "venue": "Social Psychology",
+  "doi": "10.1027/1864-9335/a000178",
+  "url": "https://doi.org/10.1027/1864-9335/a000178",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3",
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "klein2018",
+  "type": "paper",
+  "authors": "Klein, R. A., et al.",
+  "year": 2018,
+  "title": "Many Labs 2: Investigating variation in replicability across samples and settings",
+  "venue": "Advances in Methods and Practices in Psychological Science",
+  "doi": "10.1177/2515245918810225",
+  "url": "https://doi.org/10.1177/2515245918810225",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "kuhberger1998",
+  "type": "paper",
+  "authors": "Kuhberger, A.",
+  "year": 1998,
+  "title": "The influence of framing on risky decisions: A meta-analysis",
+  "venue": "Organizational Behavior and Human Decision Processes",
+  "doi": "10.1006/obhd.1998.2781",
+  "url": "https://doi.org/10.1006/obhd.1998.2781",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "levin1998",
+  "type": "paper",
+  "authors": "Levin, I. P., Schneider, S. L., Gaeth, G. J.",
+  "year": 1998,
+  "title": "All frames are not created equal: A typology and critical analysis of framing effects",
+  "venue": "Organizational Behavior and Human Decision Processes",
+  "doi": "10.1006/obhd.1998.2804",
+  "url": "https://doi.org/10.1006/obhd.1998.2804",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "bargh1996",
+  "type": "paper",
+  "authors": "Bargh, J. A., Chen, M., Burrows, L.",
+  "year": 1996,
+  "title": "Automaticity of social behavior: Direct effects of trait construct and stereotype activation on action",
+  "venue": "Journal of Personality and Social Psychology",
+  "doi": "10.1037/0022-3514.71.2.230",
+  "url": "https://doi.org/10.1037/0022-3514.71.2.230",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "doyen2012",
+  "type": "paper",
+  "authors": "Doyen, S., Klein, O., Pichon, C.-L., Cleeremans, A.",
+  "year": 2012,
+  "title": "Behavioral priming: It's all in the mind, but whose mind?",
+  "venue": "PLoS ONE",
+  "doi": "10.1371/journal.pone.0029081",
+  "url": "https://doi.org/10.1371/journal.pone.0029081",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "shanks2013",
+  "type": "paper",
+  "authors": "Shanks, D. R., et al.",
+  "year": 2013,
+  "title": "Priming intelligent behavior: An elusive phenomenon",
+  "venue": "PLoS ONE",
+  "doi": "10.1371/journal.pone.0056515",
+  "url": "https://doi.org/10.1371/journal.pone.0056515",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "rohrer2015",
+  "type": "paper",
+  "authors": "Rohrer, D., Pashler, H., Harris, C. R.",
+  "year": 2015,
+  "title": "Do subtle reminders of money change people's political views?",
+  "venue": "Journal of Experimental Psychology: General",
+  "doi": "10.1037/xge0000058",
+  "url": "https://doi.org/10.1037/xge0000058",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "weingarten2016",
+  "type": "paper",
+  "authors": "Weingarten, E., et al.",
+  "year": 2016,
+  "title": "From primed concepts to action: A meta-analysis of the behavioral effects of incidentally presented words",
+  "venue": "Psychological Bulletin",
+  "doi": "10.1037/bul0000030",
+  "url": "https://doi.org/10.1037/bul0000030",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "stroebe2014",
+  "type": "paper",
+  "authors": "Stroebe, W., Strack, F.",
+  "year": 2014,
+  "title": "The alleged crisis and the illusion of exact replication",
+  "venue": "Perspectives on Psychological Science",
+  "doi": "10.1177/1745691613514450",
+  "url": "https://doi.org/10.1177/1745691613514450",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "freedman1966",
+  "type": "paper",
+  "authors": "Freedman, J. L., Fraser, S. C.",
+  "year": 1966,
+  "title": "Compliance without pressure: The foot-in-the-door technique",
+  "venue": "Journal of Personality and Social Psychology",
+  "doi": "10.1037/h0023552",
+  "url": "https://doi.org/10.1037/h0023552",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l1"
+  ]
+ },
+ {
+  "id": "cialdini1975",
+  "type": "paper",
+  "authors": "Cialdini, R. B., Vincent, J. E., Lewis, S. K., Catalan, J., Wheeler, D., Darby, B. L.",
+  "year": 1975,
+  "title": "Reciprocal concessions procedure for inducing compliance: The door-in-the-face technique",
+  "venue": "Journal of Personality and Social Psychology",
+  "doi": "10.1037/h0076284",
+  "url": "https://doi.org/10.1037/h0076284",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l1"
+  ]
+ },
+ {
+  "id": "cialdini1978",
+  "type": "paper",
+  "authors": "Cialdini, R. B., Cacioppo, J. T., Bassett, R., Miller, J. A.",
+  "year": 1978,
+  "title": "Low-ball procedure for producing compliance: Commitment then cost",
+  "venue": "Journal of Personality and Social Psychology",
+  "doi": "10.1037/0022-3514.36.5.463",
+  "url": "https://doi.org/10.1037/0022-3514.36.5.463",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l1"
+  ]
+ },
+ {
+  "id": "burger1986",
+  "type": "paper",
+  "authors": "Burger, J. M.",
+  "year": 1986,
+  "title": "Increasing compliance by improving the deal: The that's-not-all technique",
+  "venue": "Journal of Personality and Social Psychology",
+  "doi": "10.1037/0022-3514.51.2.277",
+  "url": "https://doi.org/10.1037/0022-3514.51.2.277",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l1"
+  ]
+ },
+ {
+  "id": "dillard1984",
+  "type": "paper",
+  "authors": "Dillard, J. P., Hunter, J. E., Burgoon, M.",
+  "year": 1984,
+  "title": "Sequential-request persuasive strategies: Meta-analysis of foot-in-the-door and door-in-the-face",
+  "venue": "Human Communication Research",
+  "doi": "10.1111/j.1468-2958.1984.tb00028.x",
+  "url": "https://doi.org/10.1111/j.1468-2958.1984.tb00028.x",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l1"
+  ]
+ },
+ {
+  "id": "feeley2012",
+  "type": "paper",
+  "authors": "Feeley, T. H., Anker, A. E., Aloe, A. M.",
+  "year": 2012,
+  "title": "The door-in-the-face persuasive message strategy: A meta-analysis of the first 35 years",
+  "venue": "Communication Monographs",
+  "doi": "10.1080/03637751.2012.697631",
+  "url": "https://doi.org/10.1080/03637751.2012.697631",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l1"
+  ]
+ },
+ {
+  "id": "burger1999",
+  "type": "paper",
+  "authors": "Burger, J. M.",
+  "year": 1999,
+  "title": "The foot-in-the-door compliance procedure: A multiple-process analysis and review",
+  "venue": "Personality and Social Psychology Review",
+  "doi": "10.1207/s15327957pspr0304_2",
+  "url": "https://doi.org/10.1207/s15327957pspr0304_2",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l1"
+  ]
+ },
+ {
+  "id": "zajonc1968",
+  "type": "paper",
+  "authors": "Zajonc, R. B.",
+  "year": 1968,
+  "title": "Attitudinal effects of mere exposure",
+  "venue": "Journal of Personality and Social Psychology",
+  "doi": "10.1037/h0025848",
+  "url": "https://doi.org/10.1037/h0025848",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "bornstein1989",
+  "type": "paper",
+  "authors": "Bornstein, R. F.",
+  "year": 1989,
+  "title": "Exposure and affect: Overview and meta-analysis of research, 1968-1987",
+  "venue": "Psychological Bulletin",
+  "doi": "10.1037/0033-2909.106.2.265",
+  "url": "https://doi.org/10.1037/0033-2909.106.2.265",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "karremans2006",
+  "type": "paper",
+  "authors": "Karremans, J. C., Stroebe, W., Claus, J.",
+  "year": 2006,
+  "title": "Beyond Vicary's fantasies: The impact of subliminal priming and brand choice",
+  "venue": "Journal of Experimental Social Psychology",
+  "doi": "10.1016/j.jesp.2005.12.002",
+  "url": "https://doi.org/10.1016/j.jesp.2005.12.002",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "mcclure2004",
+  "type": "paper",
+  "authors": "McClure, S. M., Li, J., Tomlin, D., Cypert, K. S., Montague, L. M., Montague, P. R.",
+  "year": 2004,
+  "title": "Neural correlates of behavioral preference for culturally familiar drinks",
+  "venue": "Neuron",
+  "doi": "10.1016/j.neuron.2004.09.019",
+  "url": "https://doi.org/10.1016/j.neuron.2004.09.019",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "plassmann2008",
+  "type": "paper",
+  "authors": "Plassmann, H., O'Doherty, J., Shiv, B., Rangel, A.",
+  "year": 2008,
+  "title": "Marketing actions can modulate neural representations of experienced pleasantness",
+  "venue": "PNAS",
+  "doi": "10.1073/pnas.0706929105",
+  "url": "https://doi.org/10.1073/pnas.0706929105",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "lewis2015",
+  "type": "paper",
+  "authors": "Lewis, R. A., Rao, J. M.",
+  "year": 2015,
+  "title": "The unfavorable economics of measuring the returns to advertising",
+  "venue": "Quarterly Journal of Economics",
+  "doi": "10.1093/qje/qjv023",
+  "url": "https://doi.org/10.1093/qje/qjv023",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "kalla2018",
+  "type": "paper",
+  "authors": "Kalla, J. L., Broockman, D. E.",
+  "year": 2018,
+  "title": "The minimal persuasive effects of campaign contact in general elections: Evidence from 49 field experiments",
+  "venue": "American Political Science Review",
+  "doi": "10.1017/S0003055417000363",
+  "url": "https://doi.org/10.1017/S0003055417000363",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "tversky1974",
+  "type": "paper",
+  "authors": "Tversky, A., Kahneman, D.",
+  "year": 1974,
+  "title": "Judgment under uncertainty: Heuristics and biases",
+  "venue": "Science",
+  "doi": "10.1126/science.185.4157.1124",
+  "url": "https://doi.org/10.1126/science.185.4157.1124",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "ariely2003",
+  "type": "paper",
+  "authors": "Ariely, D., Loewenstein, G., Prelec, D.",
+  "year": 2003,
+  "title": "Coherent arbitrariness: Stable demand curves without stable preferences",
+  "venue": "Quarterly Journal of Economics",
+  "doi": "10.1162/00335530360535153",
+  "url": "https://doi.org/10.1162/00335530360535153",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "huber1982",
+  "type": "paper",
+  "authors": "Huber, J., Payne, J. W., Puto, C.",
+  "year": 1982,
+  "title": "Adding asymmetrically dominated alternatives: Violations of regularity and the similarity hypothesis",
+  "venue": "Journal of Consumer Research",
+  "doi": "10.1086/208899",
+  "url": "https://doi.org/10.1086/208899",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "shampanier2007",
+  "type": "paper",
+  "authors": "Shampanier, K., Mazar, N., Ariely, D.",
+  "year": 2007,
+  "title": "Zero as a special price: The true value of free products",
+  "venue": "Marketing Science",
+  "doi": "10.1287/mksc.1060.0254",
+  "url": "https://doi.org/10.1287/mksc.1060.0254",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "iyengar2000",
+  "type": "paper",
+  "authors": "Iyengar, S. S., Lepper, M. R.",
+  "year": 2000,
+  "title": "When choice is demotivating: Can one desire too much of a good thing?",
+  "venue": "Journal of Personality and Social Psychology",
+  "doi": "10.1037/0022-3514.79.6.995",
+  "url": "https://doi.org/10.1037/0022-3514.79.6.995",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "scheibehenne2010",
+  "type": "paper",
+  "authors": "Scheibehenne, B., Greifeneder, R., Todd, P. M.",
+  "year": 2010,
+  "title": "Can there ever be too many options? A meta-analytic review of choice overload",
+  "venue": "Journal of Consumer Research",
+  "doi": "10.1086/651235",
+  "url": "https://doi.org/10.1086/651235",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "chernev2015",
+  "type": "paper",
+  "authors": "Chernev, A., Bockenholt, U., Goodman, J.",
+  "year": 2015,
+  "title": "Choice overload: A conceptual review and meta-analysis",
+  "venue": "Journal of Consumer Psychology",
+  "doi": "10.1016/j.jcps.2014.08.002",
+  "url": "https://doi.org/10.1016/j.jcps.2014.08.002",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "johnson2003",
+  "type": "paper",
+  "authors": "Johnson, E. J., Goldstein, D.",
+  "year": 2003,
+  "title": "Do defaults save lives?",
+  "venue": "Science",
+  "doi": "10.1126/science.1091721",
+  "url": "https://doi.org/10.1126/science.1091721",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "madrian2001",
+  "type": "paper",
+  "authors": "Madrian, B. C., Shea, D. F.",
+  "year": 2001,
+  "title": "The power of suggestion: Inertia in 401(k) participation and savings behavior",
+  "venue": "Quarterly Journal of Economics",
+  "doi": "10.1162/003355301753265543",
+  "url": "https://doi.org/10.1162/003355301753265543",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "thaler2004",
+  "type": "paper",
+  "authors": "Thaler, R. H., Benartzi, S.",
+  "year": 2004,
+  "title": "Save More Tomorrow: Using behavioral economics to increase employee saving",
+  "venue": "Journal of Political Economy",
+  "doi": "10.1086/380085",
+  "url": "https://doi.org/10.1086/380085",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "mertens2022",
+  "type": "paper",
+  "authors": "Mertens, S., Herberz, M., Hahnel, U. J. J., Brosch, T.",
+  "year": 2022,
+  "title": "The effectiveness of nudging: A meta-analysis of choice architecture interventions across behavioral domains",
+  "venue": "PNAS",
+  "doi": "10.1073/pnas.2107346118",
+  "url": "https://doi.org/10.1073/pnas.2107346118",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l3",
+   "w4-l1"
+  ],
+  "note": "Corrected values (PNAS correction doi 10.1073/pnas.2204059119): d = 0.43 [0.38, 0.48], k = 447, n = 2,148,439. Original abstract gave 0.45 [0.39, 0.52]."
+ },
+ {
+  "id": "maier2022",
+  "type": "paper",
+  "authors": "Maier, M., et al.",
+  "year": 2022,
+  "title": "No evidence for nudging after adjusting for publication bias",
+  "venue": "PNAS",
+  "doi": "10.1073/pnas.2200300119",
+  "url": "https://doi.org/10.1073/pnas.2200300119",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ],
+  "note": "Letter without abstract (PubMed). Robust Bayesian meta-analysis of the Mertens data."
+ },
+ {
+  "id": "dellavigna2022",
+  "type": "paper",
+  "authors": "DellaVigna, S., Linos, E.",
+  "year": 2022,
+  "title": "RCTs to scale: Comprehensive evidence from two nudge units",
+  "venue": "Econometrica",
+  "doi": "10.3982/ECTA18709",
+  "url": "https://doi.org/10.3982/ECTA18709",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "hummel2019",
+  "type": "paper",
+  "authors": "Hummel, D., Maedche, A.",
+  "year": 2019,
+  "title": "How effective is nudging? A quantitative review on the effect sizes and limits of empirical nudging studies",
+  "venue": "Journal of Behavioral and Experimental Economics",
+  "doi": "10.1016/j.socec.2019.03.005",
+  "url": "https://doi.org/10.1016/j.socec.2019.03.005",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "szaszi2018",
+  "type": "paper",
+  "authors": "Szaszi, B., Palinkas, A., Palfi, B., Szollosi, A., Aczel, B.",
+  "year": 2018,
+  "title": "A systematic scoping review of the choice architecture movement: Toward understanding when and why nudges work",
+  "venue": "Journal of Behavioral Decision Making",
+  "doi": "10.1002/bdm.2035",
+  "url": "https://doi.org/10.1002/bdm.2035",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "thalersunstein2008",
+  "type": "book",
+  "authors": "Thaler, R. H., Sunstein, C. R.",
+  "year": 2008,
+  "title": "Nudge: Improving Decisions About Health, Wealth, and Happiness",
+  "venue": "Yale University Press",
+  "doi": null,
+  "url": "https://openlibrary.org/search?q=nudge+thaler+sunstein",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ],
+  "note": "Open Library lists Nudge, Thaler and Sunstein, 2008, Yale University Press (also Penguin editions)."
+ },
+ {
+  "id": "gray2018",
+  "type": "paper",
+  "authors": "Gray, C. M., Kou, Y., Battles, B., Hoggatt, J., Toombs, A. L.",
+  "year": 2018,
+  "title": "The dark (patterns) side of UX design",
+  "venue": "CHI 2018",
+  "doi": "10.1145/3173574.3174108",
+  "url": "https://doi.org/10.1145/3173574.3174108",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "mathur2019",
+  "type": "paper",
+  "authors": "Mathur, A., et al.",
+  "year": 2019,
+  "title": "Dark patterns at scale: Findings from a crawl of 11K shopping websites",
+  "venue": "Proceedings of the ACM on Human-Computer Interaction (CSCW)",
+  "doi": "10.1145/3359183",
+  "url": "https://doi.org/10.1145/3359183",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "luguri2021",
+  "type": "paper",
+  "authors": "Luguri, J., Strahilevitz, L. J.",
+  "year": 2021,
+  "title": "Shining a light on dark patterns",
+  "venue": "Journal of Legal Analysis",
+  "doi": "10.1093/jla/laaa006",
+  "url": "https://doi.org/10.1093/jla/laaa006",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "narayanan2020",
+  "type": "paper",
+  "authors": "Narayanan, A., Mathur, A., Chetty, M., Kshirsagar, M.",
+  "year": 2020,
+  "title": "Dark patterns: Past, present, and future",
+  "venue": "ACM Queue",
+  "doi": "10.1145/3400899.3400901",
+  "url": "https://doi.org/10.1145/3400899.3400901",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "deceptivedesign",
+  "type": "web",
+  "authors": "Brignull, H.",
+  "year": null,
+  "title": "Deceptive Design (formerly darkpatterns.org)",
+  "venue": "deceptive.design",
+  "doi": null,
+  "url": "https://www.deceptive.design",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "ftc2022",
+  "type": "web",
+  "authors": "US Federal Trade Commission",
+  "year": 2022,
+  "title": "Bringing dark patterns to light (staff report)",
+  "venue": "FTC",
+  "doi": null,
+  "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/P214800%20Dark%20Patterns%20Report%209.14.2022%20-%20FINAL.pdf",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ],
+  "note": "URL and press release found by web search; report not opened."
+ },
+ {
+  "id": "galinsky2001",
+  "type": "paper",
+  "authors": "Galinsky, A. D., Mussweiler, T.",
+  "year": 2001,
+  "title": "First offers as anchors: The role of perspective-taking and negotiator focus",
+  "venue": "Journal of Personality and Social Psychology",
+  "doi": "10.1037/0022-3514.81.4.657",
+  "url": "https://doi.org/10.1037/0022-3514.81.4.657",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "magee2007",
+  "type": "paper",
+  "authors": "Magee, J. C., Galinsky, A. D., Gruenfeld, D. H.",
+  "year": 2007,
+  "title": "Power, propensity to negotiate, and moving first in competitive interactions",
+  "venue": "Personality and Social Psychology Bulletin",
+  "doi": "10.1177/0146167206294413",
+  "url": "https://doi.org/10.1177/0146167206294413",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "mason2013",
+  "type": "paper",
+  "authors": "Mason, M. F., Lee, A. J., Wiley, E. A., Ames, D. R.",
+  "year": 2013,
+  "title": "Precise offers are potent anchors: Conciliatory counteroffers and attributions of knowledge in negotiations",
+  "venue": "Journal of Experimental Social Psychology",
+  "doi": "10.1016/j.jesp.2013.02.012",
+  "url": "https://doi.org/10.1016/j.jesp.2013.02.012",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "galinsky2008",
+  "type": "paper",
+  "authors": "Galinsky, A. D., Maddux, W. W., Gilin, D., White, J. B.",
+  "year": 2008,
+  "title": "Why it pays to get inside the head of your opponent",
+  "venue": "Psychological Science",
+  "doi": "10.1111/j.1467-9280.2008.02096.x",
+  "url": "https://doi.org/10.1111/j.1467-9280.2008.02096.x",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "thompson2010",
+  "type": "paper",
+  "authors": "Thompson, L. L., Wang, J., Gunia, B. C.",
+  "year": 2010,
+  "title": "Negotiation",
+  "venue": "Annual Review of Psychology",
+  "doi": "10.1146/annurev.psych.093008.100458",
+  "url": "https://doi.org/10.1146/annurev.psych.093008.100458",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "mazei2015",
+  "type": "paper",
+  "authors": "Mazei, J., Huffmeier, J., Freund, P. A., Stuhlmacher, A. F., Bilke, L., Hertel, G.",
+  "year": 2015,
+  "title": "A meta-analysis on gender differences in negotiation outcomes and their moderators",
+  "venue": "Psychological Bulletin",
+  "doi": "10.1037/a0038184",
+  "url": "https://doi.org/10.1037/a0038184",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "fisherury1981",
+  "type": "book",
+  "authors": "Fisher, R., Ury, W.",
+  "year": 1981,
+  "title": "Getting to Yes: Negotiating Agreement Without Giving In",
+  "venue": "Houghton Mifflin",
+  "doi": null,
+  "url": "https://openlibrary.org/works/OL1837566W",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ],
+  "note": "Open Library: Getting to Yes, Houghton Mifflin 1981; later editions add Bruce Patton."
+ },
+ {
+  "id": "noba_persuasion",
+  "type": "web",
+  "authors": "Levine, R. V.",
+  "year": null,
+  "title": "Persuasion: So Easily Fooled",
+  "venue": "Noba Project (Diener Education Fund)",
+  "doi": null,
+  "url": "https://nobaproject.com/modules/persuasion-so-easily-fooled",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1",
+   "w1-l2",
+   "w2-l1",
+   "w2-l2",
+   "w3-l1",
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "mit900sc_social1",
+  "type": "lecture",
+  "authors": "Gabrieli, J. D. E.",
+  "year": 2011,
+  "title": "MIT OCW 9.00SC Introduction to Psychology, Social Psychology I (video)",
+  "venue": "MIT OpenCourseWare",
+  "doi": null,
+  "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/social-psychology-i/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1",
+   "w1-l2",
+   "w1-l3",
+   "w3-l1"
+  ]
+ },
+ {
+  "id": "yale110_l16",
+  "type": "lecture",
+  "authors": "Bloom, P.",
+  "year": 2007,
+  "title": "PSYC 110 Lecture 16: A Person in the World of People: Self and Other, Part I (transcript, audio, slides; no video)",
+  "venue": "Open Yale Courses",
+  "doi": null,
+  "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-16",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l3",
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "yale123_l16",
+  "type": "lecture",
+  "authors": "Brownell, K.",
+  "year": null,
+  "title": "PSYC 123 Lecture 16: Everyone but Me: The Pervasive Reach and Powerful Influence of Food Marketing on Food Choices",
+  "venue": "Open Yale Courses",
+  "doi": null,
+  "url": "https://oyc.yale.edu/psychology/psyc-123/lecture-16",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "bohner2014",
+  "type": "paper",
+  "authors": "Bohner, G., Schlueter, L. E.",
+  "year": 2014,
+  "title": "A room with a viewpoint revisited: Descriptive norms and hotel guests' towel reuse behavior",
+  "venue": "PLoS ONE",
+  "doi": "10.1371/journal.pone.0104086",
+  "url": "https://doi.org/10.1371/journal.pone.0104086",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "allcott2011",
+  "type": "paper",
+  "authors": "Allcott, H.",
+  "year": 2011,
+  "title": "Social norms and energy conservation",
+  "venue": "Journal of Public Economics",
+  "doi": "10.1016/j.jpubeco.2011.03.003",
+  "url": "https://doi.org/10.1016/j.jpubeco.2011.03.003",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "ebersole2016",
+  "type": "paper",
+  "authors": "Ebersole, C. R., Atherton, O. E., Belanger, A. L., et al.",
+  "year": 2016,
+  "title": "Many Labs 3: Evaluating participant pool quality across the academic semester via replication",
+  "venue": "Journal of Experimental Social Psychology",
+  "doi": "10.1016/j.jesp.2015.10.012",
+  "url": "https://doi.org/10.1016/j.jesp.2015.10.012",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "luttrell2017",
+  "type": "paper",
+  "authors": "Luttrell, A., Petty, R. E., Xu, M.",
+  "year": 2017,
+  "title": "Replicating and fixing failed replications: The case of need for cognition and argument quality",
+  "venue": "Journal of Experimental Social Psychology",
+  "doi": "10.1016/j.jesp.2016.09.006",
+  "url": "https://doi.org/10.1016/j.jesp.2016.09.006",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "gillig1974",
+  "type": "paper",
+  "authors": "Gillig, P. M., Greenwald, A. G.",
+  "year": 1974,
+  "title": "Is it time to lay the sleeper effect to rest?",
+  "venue": "Journal of Personality and Social Psychology",
+  "doi": "10.1037/h0035744",
+  "url": "https://doi.org/10.1037/h0035744",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "pratkanis1988",
+  "type": "paper",
+  "authors": "Pratkanis, A. R., Greenwald, A. G., Leippe, M. R., Baumgardner, M. H.",
+  "year": 1988,
+  "title": "In search of reliable persuasion effects: III. The sleeper effect is dead: Long live the sleeper effect",
+  "venue": "Journal of Personality and Social Psychology",
+  "doi": "10.1037/0022-3514.54.2.203",
+  "url": "https://doi.org/10.1037/0022-3514.54.2.203",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "odonnell2018",
+  "type": "paper",
+  "authors": "O'Donnell, M., Nelson, L. D., Ackermann, E., et al.",
+  "year": 2018,
+  "title": "Registered Replication Report: Dijksterhuis and van Knippenberg (1998)",
+  "venue": "Perspectives on Psychological Science",
+  "doi": "10.1177/1745691618755704",
+  "url": "https://doi.org/10.1177/1745691618755704",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "burger2015",
+  "type": "paper",
+  "authors": "Burger, J. M., Caputo, D.",
+  "year": 2015,
+  "title": "The low-ball compliance procedure: A meta-analysis",
+  "venue": "Social Influence",
+  "doi": "10.1080/15534510.2015.1049203",
+  "url": "https://doi.org/10.1080/15534510.2015.1049203",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l1"
+  ]
+ },
+ {
+  "id": "fudenberg2012",
+  "type": "paper",
+  "authors": "Fudenberg, D., Levine, D. K., Maniadis, Z.",
+  "year": 2012,
+  "title": "On the robustness of anchoring effects in WTP and WTA experiments",
+  "venue": "American Economic Journal: Microeconomics",
+  "doi": "10.1257/mic.4.2.131",
+  "url": "https://doi.org/10.1257/mic.4.2.131",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "frederick2014",
+  "type": "paper",
+  "authors": "Frederick, S., Lee, L., Baskin, E.",
+  "year": 2014,
+  "title": "The limits of attraction",
+  "venue": "Journal of Marketing Research",
+  "doi": "10.1509/jmr.12.0061",
+  "url": "https://doi.org/10.1509/jmr.12.0061",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "szaszi2022",
+  "type": "paper",
+  "authors": "Szaszi, B., Higney, A., Charlton, A., et al.",
+  "year": 2022,
+  "title": "No reason to expect large and consistent effects of nudge interventions",
+  "venue": "PNAS",
+  "doi": "10.1073/pnas.2200732119",
+  "url": "https://doi.org/10.1073/pnas.2200732119",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ }
+]

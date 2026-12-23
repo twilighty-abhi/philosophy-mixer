@@ -1,0 +1,1966 @@
+[
+ {
+  "id": "asch1956",
+  "type": "paper",
+  "authors": "Asch, S. E.",
+  "year": 1956,
+  "title": "Studies of independence and conformity: I. A minority of one against a unanimous majority",
+  "venue": "Psychological Monographs 70(9)",
+  "doi": "10.1037/h0093718",
+  "url": "https://doi.org/10.1037/h0093718",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l1",
+   "w1-lab"
+  ]
+ },
+ {
+  "id": "bond1996",
+  "type": "paper",
+  "authors": "Bond, R., & Smith, P. B.",
+  "year": 1996,
+  "title": "Culture and conformity: A meta-analysis of studies using Asch's line judgment task",
+  "venue": "Psychological Bulletin 119(1)",
+  "doi": "10.1037/0033-2909.119.1.111",
+  "url": "https://doi.org/10.1037/0033-2909.119.1.111",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l1",
+   "w7-l3"
+  ]
+ },
+ {
+  "id": "franzen2023",
+  "type": "paper",
+  "authors": "Franzen, A., & Mader, S.",
+  "year": 2023,
+  "title": "The power of social influence: A replication and extension of the Asch experiment",
+  "venue": "PLoS ONE 18(11): e0294325",
+  "doi": "10.1371/journal.pone.0294325",
+  "url": "https://doi.org/10.1371/journal.pone.0294325",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "deutsch1955",
+  "type": "paper",
+  "authors": "Deutsch, M., & Gerard, H. B.",
+  "year": 1955,
+  "title": "A study of normative and informational social influences upon individual judgment",
+  "venue": "Journal of Abnormal and Social Psychology 51(3)",
+  "doi": "10.1037/h0046408",
+  "url": "https://doi.org/10.1037/h0046408",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "milgram1963",
+  "type": "paper",
+  "authors": "Milgram, S.",
+  "year": 1963,
+  "title": "Behavioral study of obedience",
+  "venue": "Journal of Abnormal and Social Psychology 67(4)",
+  "doi": "10.1037/h0040525",
+  "url": "https://doi.org/10.1037/h0040525",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "burger2009",
+  "type": "paper",
+  "authors": "Burger, J. M.",
+  "year": 2009,
+  "title": "Replicating Milgram: Would people still obey today?",
+  "venue": "American Psychologist 64(1)",
+  "doi": "10.1037/a0010932",
+  "url": "https://doi.org/10.1037/a0010932",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "haslam2014",
+  "type": "paper",
+  "authors": "Haslam, S. A., Reicher, S. D., & Birney, M. E.",
+  "year": 2014,
+  "title": "Nothing by mere authority: Evidence that in an experimental analogue of the Milgram paradigm participants are motivated not by orders but by appeals to science",
+  "venue": "Journal of Social Issues 70(3)",
+  "doi": "10.1111/josi.12072",
+  "url": "https://doi.org/10.1111/josi.12072",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "haslam2012",
+  "type": "paper",
+  "authors": "Haslam, S. A., & Reicher, S. D.",
+  "year": 2012,
+  "title": "Contesting the 'nature' of conformity: What Milgram and Zimbardo's studies really show",
+  "venue": "PLoS Biology 10(11): e1001426",
+  "doi": "10.1371/journal.pbio.1001426",
+  "url": "https://doi.org/10.1371/journal.pbio.1001426",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l2",
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "gibson2013",
+  "type": "paper",
+  "authors": "Gibson, S.",
+  "year": 2013,
+  "title": "Milgram's obedience experiments: A rhetorical analysis",
+  "venue": "British Journal of Social Psychology 52(2)",
+  "doi": "10.1111/j.2044-8309.2011.02070.x",
+  "url": "https://doi.org/10.1111/j.2044-8309.2011.02070.x",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "perry2013",
+  "type": "book",
+  "authors": "Perry, G.",
+  "year": 2012,
+  "title": "Behind the Shock Machine: The Untold Story of the Notorious Milgram Psychology Experiments",
+  "venue": "The New Press / Scribe",
+  "doi": null,
+  "url": "https://openlibrary.org/search?q=behind+the+shock+machine",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "haney1973",
+  "type": "paper",
+  "authors": "Haney, C., Banks, C., & Zimbardo, P.",
+  "year": 1973,
+  "title": "Interpersonal dynamics in a simulated prison",
+  "venue": "International Journal of Criminology and Penology 1, 69-97",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ],
+  "note": "citation confirmed in Le Texier 2019 reference list and Carnahan and McFarland 2007 abstract; no copy of the report read"
+ },
+ {
+  "id": "banuazizi1975",
+  "type": "paper",
+  "authors": "Banuazizi, A., & Movahedi, S.",
+  "year": 1975,
+  "title": "Interpersonal dynamics in a simulated prison: A methodological analysis",
+  "venue": "American Psychologist 30(2), 152-160",
+  "doi": "10.1037/h0076835",
+  "url": "https://doi.org/10.1037/h0076835",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ],
+  "note": "earlier DOI 10.1037/0003-066X.30.2.152 returned 404; corrected via Crossref"
+ },
+ {
+  "id": "carnahan2007",
+  "type": "paper",
+  "authors": "Carnahan, T., & McFarland, S.",
+  "year": 2007,
+  "title": "Revisiting the Stanford Prison Experiment: Could participant self-selection have led to the cruelty?",
+  "venue": "Personality and Social Psychology Bulletin 33(5)",
+  "doi": "10.1177/0146167206292689",
+  "url": "https://doi.org/10.1177/0146167206292689",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "reicher2006",
+  "type": "paper",
+  "authors": "Reicher, S., & Haslam, S. A.",
+  "year": 2006,
+  "title": "Rethinking the psychology of tyranny: The BBC prison study",
+  "venue": "British Journal of Social Psychology 45(1)",
+  "doi": "10.1348/014466605X48998",
+  "url": "https://doi.org/10.1348/014466605X48998",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "leTexier2019",
+  "type": "paper",
+  "authors": "Le Texier, T.",
+  "year": 2019,
+  "title": "Debunking the Stanford Prison Experiment",
+  "venue": "American Psychologist 74(7)",
+  "doi": "10.1037/amp0000401",
+  "url": "https://doi.org/10.1037/amp0000401",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "jones1967",
+  "type": "paper",
+  "authors": "Jones, E. E., & Harris, V. A.",
+  "year": 1967,
+  "title": "The attribution of attitudes",
+  "venue": "Journal of Experimental Social Psychology 3(1)",
+  "doi": "10.1016/0022-1031(67)90034-0",
+  "url": "https://doi.org/10.1016/0022-1031(67)90034-0",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "ross1977",
+  "type": "chapter",
+  "authors": "Ross, L.",
+  "year": 1977,
+  "title": "The intuitive psychologist and his shortcomings: Distortions in the attribution process",
+  "venue": "Advances in Experimental Social Psychology 10",
+  "doi": "10.1016/S0065-2601(08)60357-3",
+  "url": "https://doi.org/10.1016/S0065-2601(08)60357-3",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "gilbert1995",
+  "type": "paper",
+  "authors": "Gilbert, D. T., & Malone, P. S.",
+  "year": 1995,
+  "title": "The correspondence bias",
+  "venue": "Psychological Bulletin 117(1)",
+  "doi": "10.1037/0033-2909.117.1.21",
+  "url": "https://doi.org/10.1037/0033-2909.117.1.21",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "malle2006",
+  "type": "paper",
+  "authors": "Malle, B. F.",
+  "year": 2006,
+  "title": "The actor-observer asymmetry in attribution: A (surprising) meta-analysis",
+  "venue": "Psychological Bulletin 132(6)",
+  "doi": "10.1037/0033-2909.132.6.895",
+  "url": "https://doi.org/10.1037/0033-2909.132.6.895",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "heider1958",
+  "type": "book",
+  "authors": "Heider, F.",
+  "year": 1958,
+  "title": "The Psychology of Interpersonal Relations",
+  "venue": "Wiley",
+  "doi": null,
+  "url": "https://openlibrary.org/search?q=heider+psychology+of+interpersonal+relations",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "festinger1959",
+  "type": "paper",
+  "authors": "Festinger, L., & Carlsmith, J. M.",
+  "year": 1959,
+  "title": "Cognitive consequences of forced compliance",
+  "venue": "Journal of Abnormal and Social Psychology 58(2)",
+  "doi": "10.1037/h0041593",
+  "url": "https://doi.org/10.1037/h0041593",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "aronson1959",
+  "type": "paper",
+  "authors": "Aronson, E., & Mills, J.",
+  "year": 1959,
+  "title": "The effect of severity of initiation on liking for a group",
+  "venue": "Journal of Abnormal and Social Psychology 59(2)",
+  "doi": "10.1037/h0047195",
+  "url": "https://doi.org/10.1037/h0047195",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "chen2010",
+  "type": "paper",
+  "authors": "Chen, M. K., & Risen, J. L.",
+  "year": 2010,
+  "title": "How choice affects and reflects preferences: Revisiting the free-choice paradigm",
+  "venue": "Journal of Personality and Social Psychology 99(4)",
+  "doi": "10.1037/a0020217",
+  "url": "https://doi.org/10.1037/a0020217",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "bem1967",
+  "type": "paper",
+  "authors": "Bem, D. J.",
+  "year": 1967,
+  "title": "Self-perception: An alternative interpretation of cognitive dissonance phenomena",
+  "venue": "Psychological Review 74(3)",
+  "doi": "10.1037/h0024835",
+  "url": "https://doi.org/10.1037/h0024835",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "figureau2024",
+  "type": "web",
+  "authors": "Figureau, T., Priolo, D., et al. (incl. Vaidis, D. C.)",
+  "year": 2024,
+  "title": "RR: Influence of self-construal and culture on cognitive dissonance in the induced compliance paradigm (Registered Report, secondary analysis of a multi-lab dataset)",
+  "venue": "PsyArXiv preprint",
+  "doi": "10.31234/osf.io/fk3pd",
+  "url": "https://doi.org/10.31234/osf.io/fk3pd",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "vaidis2024",
+  "type": "paper",
+  "authors": "Vaidis, D. C., Sleegers, W. W. A., et al.",
+  "year": 2024,
+  "title": "A multilab replication of the induced-compliance paradigm of cognitive dissonance",
+  "venue": "Advances in Methods and Practices in Psychological Science 7(1)",
+  "doi": "10.1177/25152459231213375",
+  "url": "https://doi.org/10.1177/25152459231213375",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "laPiere1934",
+  "type": "paper",
+  "authors": "LaPiere, R. T.",
+  "year": 1934,
+  "title": "Attitudes vs. actions",
+  "venue": "Social Forces 13(2)",
+  "doi": "10.2307/2570339",
+  "url": "https://doi.org/10.2307/2570339",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "kraus1995",
+  "type": "paper",
+  "authors": "Kraus, S. J.",
+  "year": 1995,
+  "title": "Attitudes and the prediction of behavior: A meta-analysis of the empirical literature",
+  "venue": "Personality and Social Psychology Bulletin 21(1)",
+  "doi": "10.1177/0146167295211007",
+  "url": "https://doi.org/10.1177/0146167295211007",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "glasman2006",
+  "type": "paper",
+  "authors": "Glasman, L. R., & Albarracin, D.",
+  "year": 2006,
+  "title": "Forming attitudes that predict future behavior: A meta-analysis of the attitude-behavior relation",
+  "venue": "Psychological Bulletin 132(5)",
+  "doi": "10.1037/0033-2909.132.5.778",
+  "url": "https://doi.org/10.1037/0033-2909.132.5.778",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "triplett1898",
+  "type": "paper",
+  "authors": "Triplett, N.",
+  "year": 1898,
+  "title": "The dynamogenic factors in pacemaking and competition",
+  "venue": "American Journal of Psychology 9(4)",
+  "doi": "10.2307/1412188",
+  "url": "https://doi.org/10.2307/1412188",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l1"
+  ]
+ },
+ {
+  "id": "bond1983",
+  "type": "paper",
+  "authors": "Bond, C. F., & Titus, L. J.",
+  "year": 1983,
+  "title": "Social facilitation: A meta-analysis of 241 studies",
+  "venue": "Psychological Bulletin 94(2)",
+  "doi": "10.1037/0033-2909.94.2.265",
+  "url": "https://doi.org/10.1037/0033-2909.94.2.265",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l1"
+  ]
+ },
+ {
+  "id": "latane1979",
+  "type": "paper",
+  "authors": "Latane, B., Williams, K., & Harkins, S.",
+  "year": 1979,
+  "title": "Many hands make light the work: The causes and consequences of social loafing",
+  "venue": "Journal of Personality and Social Psychology 37(6)",
+  "doi": "10.1037/0022-3514.37.6.822",
+  "url": "https://doi.org/10.1037/0022-3514.37.6.822",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l1"
+  ]
+ },
+ {
+  "id": "karau1993",
+  "type": "paper",
+  "authors": "Karau, S. J., & Williams, K. D.",
+  "year": 1993,
+  "title": "Social loafing: A meta-analytic review and theoretical integration",
+  "venue": "Journal of Personality and Social Psychology 65(4)",
+  "doi": "10.1037/0022-3514.65.4.681",
+  "url": "https://doi.org/10.1037/0022-3514.65.4.681",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l1"
+  ]
+ },
+ {
+  "id": "stasser1985",
+  "type": "paper",
+  "authors": "Stasser, G., & Titus, W.",
+  "year": 1985,
+  "title": "Pooling of unshared information in group decision making: Biased information sampling during discussion",
+  "venue": "Journal of Personality and Social Psychology 48(6)",
+  "doi": "10.1037/0022-3514.48.6.1467",
+  "url": "https://doi.org/10.1037/0022-3514.48.6.1467",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "isenberg1986",
+  "type": "paper",
+  "authors": "Isenberg, D. J.",
+  "year": 1986,
+  "title": "Group polarization: A critical review and meta-analysis",
+  "venue": "Journal of Personality and Social Psychology 50(6)",
+  "doi": "10.1037/0022-3514.50.6.1141",
+  "url": "https://doi.org/10.1037/0022-3514.50.6.1141",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "janis1972",
+  "type": "book",
+  "authors": "Janis, I. L.",
+  "year": 1972,
+  "title": "Victims of Groupthink",
+  "venue": "Houghton Mifflin",
+  "doi": null,
+  "url": "https://openlibrary.org/search?q=janis+victims+of+groupthink",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "tajfel1971",
+  "type": "paper",
+  "authors": "Tajfel, H., Billig, M. G., Bundy, R. P., & Flament, C.",
+  "year": 1971,
+  "title": "Social categorization and intergroup behaviour",
+  "venue": "European Journal of Social Psychology 1(2)",
+  "doi": "10.1002/ejsp.2420010202",
+  "url": "https://doi.org/10.1002/ejsp.2420010202",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "tajfel1979",
+  "type": "chapter",
+  "authors": "Tajfel, H., & Turner, J. C.",
+  "year": 1979,
+  "title": "An integrative theory of intergroup conflict",
+  "venue": "In Austin & Worchel (eds), The Social Psychology of Intergroup Relations, Brooks/Cole",
+  "doi": null,
+  "url": null,
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ],
+  "note": "edited volume confirmed in Open Library (Brooks/Cole 1979); chapter pages not checked"
+ },
+ {
+  "id": "sherif1961",
+  "type": "book",
+  "authors": "Sherif, M., Harvey, O. J., White, B. J., Hood, W. R., & Sherif, C. W.",
+  "year": 1961,
+  "title": "Intergroup Conflict and Group Relations: The Robbers Cave Experiment",
+  "venue": "University of Oklahoma Institute of Group Relations",
+  "doi": null,
+  "url": "https://openlibrary.org/search?q=robbers+cave+experiment+sherif",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ],
+  "note": "1961 report and 1988 reissue confirmed in Open Library"
+ },
+ {
+  "id": "perry2018",
+  "type": "book",
+  "authors": "Perry, G.",
+  "year": 2018,
+  "title": "The Lost Boys: Inside Muzafer Sherif's Robbers Cave Experiment",
+  "venue": "Scribe",
+  "doi": null,
+  "url": "https://openlibrary.org/search?q=perry+lost+boys",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "hewstone2002",
+  "type": "paper",
+  "authors": "Hewstone, M., Rubin, M., & Willis, H.",
+  "year": 2002,
+  "title": "Intergroup bias",
+  "venue": "Annual Review of Psychology 53",
+  "doi": "10.1146/annurev.psych.53.100901.135109",
+  "url": "https://doi.org/10.1146/annurev.psych.53.100901.135109",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "fiske2002",
+  "type": "paper",
+  "authors": "Fiske, S. T., Cuddy, A. J. C., Glick, P., & Xu, J.",
+  "year": 2002,
+  "title": "A model of (often mixed) stereotype content: Competence and warmth respectively follow from perceived status and competition",
+  "venue": "Journal of Personality and Social Psychology 82(6)",
+  "doi": "10.1037/0022-3514.82.6.878",
+  "url": "https://doi.org/10.1037/0022-3514.82.6.878",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "devine1989",
+  "type": "paper",
+  "authors": "Devine, P. G.",
+  "year": 1989,
+  "title": "Stereotypes and prejudice: Their automatic and controlled components",
+  "venue": "Journal of Personality and Social Psychology 56(1)",
+  "doi": "10.1037/0022-3514.56.1.5",
+  "url": "https://doi.org/10.1037/0022-3514.56.1.5",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "snyder1977",
+  "type": "paper",
+  "authors": "Snyder, M., Tanke, E. D., & Berscheid, E.",
+  "year": 1977,
+  "title": "Social perception and interpersonal behavior: On the self-fulfilling nature of social stereotypes",
+  "venue": "Journal of Personality and Social Psychology 35(9)",
+  "doi": "10.1037/0022-3514.35.9.656",
+  "url": "https://doi.org/10.1037/0022-3514.35.9.656",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "greenwald1998",
+  "type": "paper",
+  "authors": "Greenwald, A. G., McGhee, D. E., & Schwartz, J. L. K.",
+  "year": 1998,
+  "title": "Measuring individual differences in implicit cognition: The Implicit Association Test",
+  "venue": "Journal of Personality and Social Psychology 74(6)",
+  "doi": "10.1037/0022-3514.74.6.1464",
+  "url": "https://doi.org/10.1037/0022-3514.74.6.1464",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l2",
+   "w4-lab"
+  ]
+ },
+ {
+  "id": "greenwald2003",
+  "type": "paper",
+  "authors": "Greenwald, A. G., Nosek, B. A., & Banaji, M. R.",
+  "year": 2003,
+  "title": "Understanding and using the Implicit Association Test: I. An improved scoring algorithm",
+  "venue": "Journal of Personality and Social Psychology 85(2)",
+  "doi": "10.1037/0022-3514.85.2.197",
+  "url": "https://doi.org/10.1037/0022-3514.85.2.197",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "greenwald2009",
+  "type": "paper",
+  "authors": "Greenwald, A. G., Poehlman, T. A., Uhlmann, E. L., & Banaji, M. R.",
+  "year": 2009,
+  "title": "Understanding and using the Implicit Association Test: III. Meta-analysis of predictive validity",
+  "venue": "Journal of Personality and Social Psychology 97(1)",
+  "doi": "10.1037/a0015575",
+  "url": "https://doi.org/10.1037/a0015575",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "oswald2013",
+  "type": "paper",
+  "authors": "Oswald, F. L., Mitchell, G., Blanton, H., Jaccard, J., & Tetlock, P. E.",
+  "year": 2013,
+  "title": "Predicting ethnic and racial discrimination: A meta-analysis of IAT criterion studies",
+  "venue": "Journal of Personality and Social Psychology 105(2)",
+  "doi": "10.1037/a0032734",
+  "url": "https://doi.org/10.1037/a0032734",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "forscher2019",
+  "type": "paper",
+  "authors": "Forscher, P. S., et al.",
+  "year": 2019,
+  "title": "A meta-analysis of procedures to change implicit measures",
+  "venue": "Journal of Personality and Social Psychology 117(3)",
+  "doi": "10.1037/pspa0000160",
+  "url": "https://doi.org/10.1037/pspa0000160",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w4-l2",
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "schimmack2021",
+  "type": "paper",
+  "authors": "Schimmack, U.",
+  "year": 2021,
+  "title": "The Implicit Association Test: A method in search of a construct",
+  "venue": "Perspectives on Psychological Science 16(2)",
+  "doi": "10.1177/1745691619863798",
+  "url": "https://doi.org/10.1177/1745691619863798",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "pettigrew2006",
+  "type": "paper",
+  "authors": "Pettigrew, T. F., & Tropp, L. R.",
+  "year": 2006,
+  "title": "A meta-analytic test of intergroup contact theory",
+  "venue": "Journal of Personality and Social Psychology 90(5)",
+  "doi": "10.1037/0022-3514.90.5.751",
+  "url": "https://doi.org/10.1037/0022-3514.90.5.751",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "paluck2019",
+  "type": "paper",
+  "authors": "Paluck, E. L., Green, S. A., & Green, D. P.",
+  "year": 2019,
+  "title": "The contact hypothesis re-evaluated",
+  "venue": "Behavioural Public Policy 3(2)",
+  "doi": "10.1017/bpp.2018.25",
+  "url": "https://doi.org/10.1017/bpp.2018.25",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "paluck2009",
+  "type": "paper",
+  "authors": "Paluck, E. L., & Green, D. P.",
+  "year": 2009,
+  "title": "Prejudice reduction: What works? A review and assessment of research and practice",
+  "venue": "Annual Review of Psychology 60",
+  "doi": "10.1146/annurev.psych.60.110707.163607",
+  "url": "https://doi.org/10.1146/annurev.psych.60.110707.163607",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "paluck2021",
+  "type": "paper",
+  "authors": "Paluck, E. L., Porat, R., Clark, C. S., & Green, D. P.",
+  "year": 2021,
+  "title": "Prejudice reduction: Progress and challenges",
+  "venue": "Annual Review of Psychology 72",
+  "doi": "10.1146/annurev-psych-071620-030619",
+  "url": "https://doi.org/10.1146/annurev-psych-071620-030619",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "steele1995",
+  "type": "paper",
+  "authors": "Steele, C. M., & Aronson, J.",
+  "year": 1995,
+  "title": "Stereotype threat and the intellectual test performance of African Americans",
+  "venue": "Journal of Personality and Social Psychology 69(5)",
+  "doi": "10.1037/0022-3514.69.5.797",
+  "url": "https://doi.org/10.1037/0022-3514.69.5.797",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "flore2015",
+  "type": "paper",
+  "authors": "Flore, P. C., & Wicherts, J. M.",
+  "year": 2015,
+  "title": "Does stereotype threat influence performance of girls in stereotyped domains? A meta-analysis",
+  "venue": "Journal of School Psychology 53(1)",
+  "doi": "10.1016/j.jsp.2014.10.002",
+  "url": "https://doi.org/10.1016/j.jsp.2014.10.002",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "zajonc1968",
+  "type": "paper",
+  "authors": "Zajonc, R. B.",
+  "year": 1968,
+  "title": "Attitudinal effects of mere exposure",
+  "venue": "Journal of Personality and Social Psychology Monograph Supplement 9(2, Pt 2)",
+  "doi": "10.1037/h0025848",
+  "url": "https://doi.org/10.1037/h0025848",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "bornstein1989",
+  "type": "paper",
+  "authors": "Bornstein, R. F.",
+  "year": 1989,
+  "title": "Exposure and affect: Overview and meta-analysis of research, 1968-1987",
+  "venue": "Psychological Bulletin 106(2)",
+  "doi": "10.1037/0033-2909.106.2.265",
+  "url": "https://doi.org/10.1037/0033-2909.106.2.265",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "festinger1950",
+  "type": "book",
+  "authors": "Festinger, L., Schachter, S., & Back, K.",
+  "year": 1950,
+  "title": "Social Pressures in Informal Groups",
+  "venue": "Harper",
+  "doi": null,
+  "url": "https://openlibrary.org/search?q=social+pressures+in+informal+groups",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "montoya2008",
+  "type": "paper",
+  "authors": "Montoya, R. M., Horton, R. S., & Kirchner, J.",
+  "year": 2008,
+  "title": "Is actual similarity necessary for attraction? A meta-analysis of actual and perceived similarity",
+  "venue": "Journal of Social and Personal Relationships 25(6)",
+  "doi": "10.1177/0265407508096700",
+  "url": "https://doi.org/10.1177/0265407508096700",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "eastwick2008",
+  "type": "paper",
+  "authors": "Eastwick, P. W., & Finkel, E. J.",
+  "year": 2008,
+  "title": "Sex differences in mate preferences revisited: Do people know what they initially desire in a romantic partner?",
+  "venue": "Journal of Personality and Social Psychology 94(2)",
+  "doi": "10.1037/0022-3514.94.2.245",
+  "url": "https://doi.org/10.1037/0022-3514.94.2.245",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "joel2017",
+  "type": "paper",
+  "authors": "Joel, S., Eastwick, P. W., & Finkel, E. J.",
+  "year": 2017,
+  "title": "Is romantic desire predictable? Machine learning applied to initial romantic attraction",
+  "venue": "Psychological Science 28(10)",
+  "doi": "10.1177/0956797617714580",
+  "url": "https://doi.org/10.1177/0956797617714580",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "hazan1987",
+  "type": "paper",
+  "authors": "Hazan, C., & Shaver, P.",
+  "year": 1987,
+  "title": "Romantic love conceptualized as an attachment process",
+  "venue": "Journal of Personality and Social Psychology 52(3)",
+  "doi": "10.1037/0022-3514.52.3.511",
+  "url": "https://doi.org/10.1037/0022-3514.52.3.511",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "gottman1992",
+  "type": "paper",
+  "authors": "Gottman, J. M., & Levenson, R. W.",
+  "year": 1992,
+  "title": "Marital processes predictive of later dissolution: Behavior, physiology, and health",
+  "venue": "Journal of Personality and Social Psychology 63(2)",
+  "doi": "10.1037/0022-3514.63.2.221",
+  "url": "https://doi.org/10.1037/0022-3514.63.2.221",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "rusbult1980",
+  "type": "paper",
+  "authors": "Rusbult, C. E.",
+  "year": 1980,
+  "title": "Commitment and satisfaction in romantic associations: A test of the investment model",
+  "venue": "Journal of Experimental Social Psychology 16(2)",
+  "doi": "10.1016/0022-1031(80)90007-4",
+  "url": "https://doi.org/10.1016/0022-1031(80)90007-4",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l3",
+   "w5-lab"
+  ]
+ },
+ {
+  "id": "le2010",
+  "type": "paper",
+  "authors": "Le, B., Dove, N. L., Agnew, C. R., Korn, M. S., & Mutso, A. A.",
+  "year": 2010,
+  "title": "Predicting nonmarital romantic relationship dissolution: A meta-analytic synthesis",
+  "venue": "Personal Relationships 17(3)",
+  "doi": "10.1111/j.1475-6811.2010.01285.x",
+  "url": "https://doi.org/10.1111/j.1475-6811.2010.01285.x",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "darley1968",
+  "type": "paper",
+  "authors": "Darley, J. M., & Latane, B.",
+  "year": 1968,
+  "title": "Bystander intervention in emergencies: Diffusion of responsibility",
+  "venue": "Journal of Personality and Social Psychology 8(4)",
+  "doi": "10.1037/h0025589",
+  "url": "https://doi.org/10.1037/h0025589",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l1",
+   "w6-lab"
+  ]
+ },
+ {
+  "id": "fischer2011",
+  "type": "paper",
+  "authors": "Fischer, P., et al.",
+  "year": 2011,
+  "title": "The bystander-effect: A meta-analytic review on bystander intervention in dangerous and non-dangerous emergencies",
+  "venue": "Psychological Bulletin 137(4)",
+  "doi": "10.1037/a0023304",
+  "url": "https://doi.org/10.1037/a0023304",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l1"
+  ]
+ },
+ {
+  "id": "manning2007",
+  "type": "paper",
+  "authors": "Manning, R., Levine, M., & Collins, A.",
+  "year": 2007,
+  "title": "The Kitty Genovese murder and the social psychology of helping: The parable of the 38 witnesses",
+  "venue": "American Psychologist 62(6)",
+  "doi": "10.1037/0003-066X.62.6.555",
+  "url": "https://doi.org/10.1037/0003-066X.62.6.555",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l1"
+  ]
+ },
+ {
+  "id": "philpot2020",
+  "type": "paper",
+  "authors": "Philpot, R., Liebst, L. S., Levine, M., Bernasco, W., & Lindegaard, M. R.",
+  "year": 2020,
+  "title": "Would I be helped? Cross-national CCTV footage shows that intervention is the norm in public conflicts",
+  "venue": "American Psychologist 75(1)",
+  "doi": "10.1037/amp0000469",
+  "url": "https://doi.org/10.1037/amp0000469",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l1"
+  ]
+ },
+ {
+  "id": "levine2005",
+  "type": "paper",
+  "authors": "Levine, M., Prosser, A., Evans, D., & Reicher, S.",
+  "year": 2005,
+  "title": "Identity and emergency intervention: How social group membership and inclusiveness of group boundaries shape helping behavior",
+  "venue": "Personality and Social Psychology Bulletin 31(4)",
+  "doi": "10.1177/0146167204271651",
+  "url": "https://doi.org/10.1177/0146167204271651",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l1"
+  ]
+ },
+ {
+  "id": "darley1973",
+  "type": "paper",
+  "authors": "Darley, J. M., & Batson, C. D.",
+  "year": 1973,
+  "title": "From Jerusalem to Jericho: A study of situational and dispositional variables in helping behavior",
+  "venue": "Journal of Personality and Social Psychology 27(1)",
+  "doi": "10.1037/h0034449",
+  "url": "https://doi.org/10.1037/h0034449",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l2"
+  ]
+ },
+ {
+  "id": "fehr2002",
+  "type": "paper",
+  "authors": "Fehr, E., & Gachter, S.",
+  "year": 2002,
+  "title": "Altruistic punishment in humans",
+  "venue": "Nature 415",
+  "doi": "10.1038/415137a",
+  "url": "https://doi.org/10.1038/415137a",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l2"
+  ]
+ },
+ {
+  "id": "rand2013",
+  "type": "paper",
+  "authors": "Rand, D. G., & Nowak, M. A.",
+  "year": 2013,
+  "title": "Human cooperation",
+  "venue": "Trends in Cognitive Sciences 17(8)",
+  "doi": "10.1016/j.tics.2013.06.003",
+  "url": "https://doi.org/10.1016/j.tics.2013.06.003",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l2"
+  ]
+ },
+ {
+  "id": "batson2011",
+  "type": "book",
+  "authors": "Batson, C. D.",
+  "year": 2011,
+  "title": "Altruism in Humans",
+  "venue": "Oxford University Press",
+  "doi": null,
+  "url": "https://openlibrary.org/search?q=batson+altruism+in+humans",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l2"
+  ]
+ },
+ {
+  "id": "bandura1961",
+  "type": "paper",
+  "authors": "Bandura, A., Ross, D., & Ross, S. A.",
+  "year": 1961,
+  "title": "Transmission of aggression through imitation of aggressive models",
+  "venue": "Journal of Abnormal and Social Psychology 63(3)",
+  "doi": "10.1037/h0045925",
+  "url": "https://doi.org/10.1037/h0045925",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l3"
+  ]
+ },
+ {
+  "id": "anderson2001",
+  "type": "paper",
+  "authors": "Anderson, C. A., & Bushman, B. J.",
+  "year": 2001,
+  "title": "Effects of violent video games on aggressive behavior, aggressive cognition, aggressive affect, physiological arousal, and prosocial behavior: A meta-analytic review of the scientific literature",
+  "venue": "Psychological Science 12(5)",
+  "doi": "10.1111/1467-9280.00366",
+  "url": "https://doi.org/10.1111/1467-9280.00366",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l3"
+  ]
+ },
+ {
+  "id": "anderson2002",
+  "type": "paper",
+  "authors": "Anderson, C. A., & Bushman, B. J.",
+  "year": 2002,
+  "title": "Human aggression",
+  "venue": "Annual Review of Psychology 53",
+  "doi": "10.1146/annurev.psych.53.100901.135231",
+  "url": "https://doi.org/10.1146/annurev.psych.53.100901.135231",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l3"
+  ]
+ },
+ {
+  "id": "anderson2010",
+  "type": "paper",
+  "authors": "Anderson, C. A., et al.",
+  "year": 2010,
+  "title": "Violent video game effects on aggression, empathy, and prosocial behavior in Eastern and Western countries: A meta-analytic review",
+  "venue": "Psychological Bulletin 136(2)",
+  "doi": "10.1037/a0018251",
+  "url": "https://doi.org/10.1037/a0018251",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l3"
+  ]
+ },
+ {
+  "id": "ferguson2015",
+  "type": "paper",
+  "authors": "Ferguson, C. J.",
+  "year": 2015,
+  "title": "Do Angry Birds make for angry children? A meta-analysis of video game influences on children's and adolescents' aggression, mental health, prosocial behavior, and academic performance",
+  "venue": "Perspectives on Psychological Science 10(5)",
+  "doi": "10.1177/1745691615592234",
+  "url": "https://doi.org/10.1177/1745691615592234",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l3"
+  ]
+ },
+ {
+  "id": "hilgard2017",
+  "type": "paper",
+  "authors": "Hilgard, J., Engelhardt, C. R., & Rouder, J. N.",
+  "year": 2017,
+  "title": "Overstated evidence for short-term effects of violent games on affect and behavior: A reanalysis of Anderson et al. (2010)",
+  "venue": "Psychological Bulletin 143(7)",
+  "doi": "10.1037/bul0000074",
+  "url": "https://doi.org/10.1037/bul0000074",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l3"
+  ]
+ },
+ {
+  "id": "lebon1895",
+  "type": "book",
+  "authors": "Le Bon, G.",
+  "year": 1895,
+  "title": "The Crowd: A Study of the Popular Mind (Psychologie des foules)",
+  "venue": "Fisher Unwin (English ed. 1896)",
+  "doi": null,
+  "url": "https://openlibrary.org/search?q=le+bon+the+crowd",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w7-l1"
+  ]
+ },
+ {
+  "id": "diener1976",
+  "type": "paper",
+  "authors": "Diener, E., Fraser, S. C., Beaman, A. L., & Kelem, R. T.",
+  "year": 1976,
+  "title": "Effects of deindividuation variables on stealing among Halloween trick-or-treaters",
+  "venue": "Journal of Personality and Social Psychology 33(2)",
+  "doi": "10.1037/0022-3514.33.2.178",
+  "url": "https://doi.org/10.1037/0022-3514.33.2.178",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w7-l1"
+  ]
+ },
+ {
+  "id": "postmes1998",
+  "type": "paper",
+  "authors": "Postmes, T., & Spears, R.",
+  "year": 1998,
+  "title": "Deindividuation and antinormative behavior: A meta-analysis",
+  "venue": "Psychological Bulletin 123(3)",
+  "doi": "10.1037/0033-2909.123.3.238",
+  "url": "https://doi.org/10.1037/0033-2909.123.3.238",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w7-l1"
+  ]
+ },
+ {
+  "id": "reicher1984",
+  "type": "paper",
+  "authors": "Reicher, S. D.",
+  "year": 1984,
+  "title": "The St. Pauls' riot: An explanation of the limits of crowd action in terms of a social identity model",
+  "venue": "European Journal of Social Psychology 14(1)",
+  "doi": "10.1002/ejsp.2420140102",
+  "url": "https://doi.org/10.1002/ejsp.2420140102",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w7-l1"
+  ]
+ },
+ {
+  "id": "drury2009",
+  "type": "paper",
+  "authors": "Drury, J., & Reicher, S.",
+  "year": 2009,
+  "title": "Collective psychological empowerment as a model of social change: Researching crowds and power",
+  "venue": "Journal of Social Issues 65(4)",
+  "doi": "10.1111/j.1540-4560.2009.01622.x",
+  "url": "https://doi.org/10.1111/j.1540-4560.2009.01622.x",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w7-l1"
+  ]
+ },
+ {
+  "id": "cialdini1990",
+  "type": "paper",
+  "authors": "Cialdini, R. B., Reno, R. R., & Kallgren, C. A.",
+  "year": 1990,
+  "title": "A focus theory of normative conduct: Recycling the concept of norms to reduce littering in public places",
+  "venue": "Journal of Personality and Social Psychology 58(6)",
+  "doi": "10.1037/0022-3514.58.6.1015",
+  "url": "https://doi.org/10.1037/0022-3514.58.6.1015",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w7-l2"
+  ]
+ },
+ {
+  "id": "prentice1993",
+  "type": "paper",
+  "authors": "Prentice, D. A., & Miller, D. T.",
+  "year": 1993,
+  "title": "Pluralistic ignorance and alcohol use on campus: Some consequences of misperceiving the social norm",
+  "venue": "Journal of Personality and Social Psychology 64(2)",
+  "doi": "10.1037/0022-3514.64.2.243",
+  "url": "https://doi.org/10.1037/0022-3514.64.2.243",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w7-l2"
+  ]
+ },
+ {
+  "id": "kramer2014",
+  "type": "paper",
+  "authors": "Kramer, A. D. I., Guillory, J. E., & Hancock, J. T.",
+  "year": 2014,
+  "title": "Experimental evidence of massive-scale emotional contagion through social networks",
+  "venue": "Proceedings of the National Academy of Sciences 111(24)",
+  "doi": "10.1073/pnas.1320040111",
+  "url": "https://doi.org/10.1073/pnas.1320040111",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w7-l2"
+  ]
+ },
+ {
+  "id": "hatfield1994",
+  "type": "book",
+  "authors": "Hatfield, E., Cacioppo, J. T., & Rapson, R. L.",
+  "year": 1994,
+  "title": "Emotional Contagion",
+  "venue": "Cambridge University Press",
+  "doi": null,
+  "url": "https://openlibrary.org/search?q=hatfield+emotional+contagion",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w7-l2"
+  ]
+ },
+ {
+  "id": "henrich2010",
+  "type": "paper",
+  "authors": "Henrich, J., Heine, S. J., & Norenzayan, A.",
+  "year": 2010,
+  "title": "The weirdest people in the world?",
+  "venue": "Behavioral and Brain Sciences 33(2-3)",
+  "doi": "10.1017/S0140525X0999152X",
+  "url": "https://doi.org/10.1017/S0140525X0999152X",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w7-l3",
+   "w7-lab"
+  ]
+ },
+ {
+  "id": "osc2015",
+  "type": "paper",
+  "authors": "Open Science Collaboration",
+  "year": 2015,
+  "title": "Estimating the reproducibility of psychological science",
+  "venue": "Science 349(6251): aac4716",
+  "doi": "10.1126/science.aac4716",
+  "url": "https://doi.org/10.1126/science.aac4716",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w7-l3"
+  ]
+ },
+ {
+  "id": "klein2014",
+  "type": "paper",
+  "authors": "Klein, R. A., et al.",
+  "year": 2014,
+  "title": "Investigating variation in replicability: A 'Many Labs' replication project",
+  "venue": "Social Psychology 45(3)",
+  "doi": "10.1027/1864-9335/a000178",
+  "url": "https://doi.org/10.1027/1864-9335/a000178",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w7-l3"
+  ]
+ },
+ {
+  "id": "klein2018",
+  "type": "paper",
+  "authors": "Klein, R. A., et al.",
+  "year": 2018,
+  "title": "Many Labs 2: Investigating variation in replicability across samples and settings",
+  "venue": "Advances in Methods and Practices in Psychological Science 1(4)",
+  "doi": "10.1177/2515245918810225",
+  "url": "https://doi.org/10.1177/2515245918810225",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w7-l3"
+  ]
+ },
+ {
+  "id": "haslam2014meta",
+  "type": "paper",
+  "authors": "Haslam, S. A., Loughnan, S., & Perry, G.",
+  "year": 2014,
+  "title": "Meta-Milgram: an empirical synthesis of the obedience experiments",
+  "venue": "PLoS ONE 9(4): e93927",
+  "doi": "10.1371/journal.pone.0093927",
+  "url": "https://doi.org/10.1371/journal.pone.0093927",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "perry2020",
+  "type": "paper",
+  "authors": "Perry, G., Brannigan, A., Wanner, R. A., & Stam, H.",
+  "year": 2020,
+  "title": "Credibility and incredulity in Milgram's obedience experiments: a reanalysis of an unpublished test",
+  "venue": "Social Psychology Quarterly 83(1)",
+  "doi": "10.1177/0190272519861952",
+  "url": "https://doi.org/10.1177/0190272519861952",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "strube2005",
+  "type": "paper",
+  "authors": "Strube, M. J.",
+  "year": 2005,
+  "title": "What did Triplett really find? A contemporary analysis of the first experiment in social psychology",
+  "venue": "American Journal of Psychology 118(2)",
+  "doi": "10.2307/30039059",
+  "url": "https://doi.org/10.2307/30039059",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l1"
+  ]
+ },
+ {
+  "id": "zajonc1965",
+  "type": "paper",
+  "authors": "Zajonc, R. B.",
+  "year": 1965,
+  "title": "Social facilitation",
+  "venue": "Science 149(3681), 269-274",
+  "doi": "10.1126/science.149.3681.269",
+  "url": "https://doi.org/10.1126/science.149.3681.269",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l1"
+  ]
+ },
+ {
+  "id": "lu2012",
+  "type": "paper",
+  "authors": "Lu, L., Yuan, Y. C., & McLeod, P. L.",
+  "year": 2012,
+  "title": "Twenty-five years of hidden profiles in group decision making: a meta-analysis",
+  "venue": "Personality and Social Psychology Review 16(1)",
+  "doi": "10.1177/1088868311417243",
+  "url": "https://doi.org/10.1177/1088868311417243",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "mullen1994",
+  "type": "paper",
+  "authors": "Mullen, B., Anthony, T., Salas, E., & Driskell, J. E.",
+  "year": 1994,
+  "title": "Group cohesiveness and quality of decision making: an integration of tests of the groupthink hypothesis",
+  "venue": "Small Group Research 25(2), 189-204",
+  "doi": "10.1177/1046496494252003",
+  "url": "https://doi.org/10.1177/1046496494252003",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "esser1998",
+  "type": "paper",
+  "authors": "Esser, J. K.",
+  "year": 1998,
+  "title": "Alive and well after 25 years: a review of groupthink research",
+  "venue": "Organizational Behavior and Human Decision Processes 73(2/3), 116-141",
+  "doi": "10.1006/obhd.1998.2758",
+  "url": "https://doi.org/10.1006/obhd.1998.2758",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "cuddy2009",
+  "type": "paper",
+  "authors": "Cuddy, A. J. C., Fiske, S. T., Kwan, V. S. Y., Glick, P., et al.",
+  "year": 2009,
+  "title": "Stereotype content model across cultures: towards universal similarities and some differences",
+  "venue": "British Journal of Social Psychology 48(1), 1-33",
+  "doi": "10.1348/014466608X314935",
+  "url": "https://doi.org/10.1348/014466608X314935",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "quillian2017",
+  "type": "paper",
+  "authors": "Quillian, L., Pager, D., Hexel, O., & Midtboen, A. H.",
+  "year": 2017,
+  "title": "Meta-analysis of field experiments shows no change in racial discrimination in hiring over time",
+  "venue": "PNAS 114(41), 10870-10875",
+  "doi": "10.1073/pnas.1706255114",
+  "url": "https://doi.org/10.1073/pnas.1706255114",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "greenwald2015",
+  "type": "paper",
+  "authors": "Greenwald, A. G., Banaji, M. R., & Nosek, B. A.",
+  "year": 2015,
+  "title": "Statistically small effects of the Implicit Association Test can have societally large effects",
+  "venue": "Journal of Personality and Social Psychology 108(4), 553-561",
+  "doi": "10.1037/pspa0000016",
+  "url": "https://doi.org/10.1037/pspa0000016",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "gawronski2017",
+  "type": "paper",
+  "authors": "Gawronski, B., Morrison, M., Phills, C. E., & Galdi, S.",
+  "year": 2017,
+  "title": "Temporal stability of implicit and explicit measures: a longitudinal analysis",
+  "venue": "Personality and Social Psychology Bulletin 43(3), 300-312",
+  "doi": "10.1177/0146167216684131",
+  "url": "https://doi.org/10.1177/0146167216684131",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "barAnan2014",
+  "type": "paper",
+  "authors": "Bar-Anan, Y., & Nosek, B. A.",
+  "year": 2014,
+  "title": "A comparative investigation of seven indirect attitude measures",
+  "venue": "Behavior Research Methods 46(3), 668-688",
+  "doi": "10.3758/s13428-013-0410-6",
+  "url": "https://doi.org/10.3758/s13428-013-0410-6",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "flore2018",
+  "type": "paper",
+  "authors": "Flore, P. C., Mulder, J., & Wicherts, J. M.",
+  "year": 2018,
+  "title": "The influence of gender stereotype threat on mathematics test scores of Dutch high school students: a registered report",
+  "venue": "Comprehensive Results in Social Psychology",
+  "doi": "10.1080/23743603.2018.1559647",
+  "url": "https://doi.org/10.1080/23743603.2018.1559647",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "asch1955",
+  "type": "paper",
+  "authors": "Asch, S. E.",
+  "year": 1955,
+  "title": "Opinions and social pressure",
+  "venue": "Scientific American 193(5), 31-35",
+  "doi": null,
+  "url": "https://archive.org/details/solomon-asch_confirmaty",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "montoya2017",
+  "type": "paper",
+  "authors": "Montoya, R. M., Horton, R. S., Vevea, J. L., Citkowicz, M., & Lauber, E. A.",
+  "year": 2017,
+  "title": "A re-examination of the mere exposure effect: The influence of repeated exposure on recognition, familiarity, and liking",
+  "venue": "Psychological Bulletin 143(5)",
+  "doi": "10.1037/bul0000085",
+  "url": "https://doi.org/10.1037/bul0000085",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "selterman2015",
+  "type": "paper",
+  "authors": "Selterman, D., Chagnon, E., & MacKinnon, S.",
+  "year": 2015,
+  "title": "Do men and women exhibit different preferences for mates? A replication of Eastwick and Finkel (2008)",
+  "venue": "SAGE Open",
+  "doi": "10.1177/2158244015605160",
+  "url": "https://doi.org/10.1177/2158244015605160",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "mickelson1997",
+  "type": "paper",
+  "authors": "Mickelson, K. D., Kessler, R. C., & Shaver, P. R.",
+  "year": 1997,
+  "title": "Adult attachment in a nationally representative sample",
+  "venue": "Journal of Personality and Social Psychology 73(5)",
+  "doi": "10.1037/0022-3514.73.5.1092",
+  "url": "https://doi.org/10.1037/0022-3514.73.5.1092",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "heyman2001",
+  "type": "paper",
+  "authors": "Heyman, R. E., & Smith Slep, A. M.",
+  "year": 2001,
+  "title": "The hazards of predicting divorce without cross-validation",
+  "venue": "Journal of Marriage and Family 63(2)",
+  "doi": null,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1622921",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "le2003",
+  "type": "paper",
+  "authors": "Le, B., & Agnew, C. R.",
+  "year": 2003,
+  "title": "Commitment and its theorized determinants: A meta-analysis of the Investment Model",
+  "venue": "Personal Relationships 10(1)",
+  "doi": "10.1111/1475-6811.00035",
+  "url": "https://doi.org/10.1111/1475-6811.00035",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "rusbult1991",
+  "type": "paper",
+  "authors": "Rusbult, C. E., Verette, J., Whitney, G. A., Slovik, L. F., & Lipkus, I.",
+  "year": 1991,
+  "title": "Accommodation processes in close relationships: Theory and preliminary empirical evidence",
+  "venue": "Journal of Personality and Social Psychology 60(1)",
+  "doi": "10.1037/0022-3514.60.1.53",
+  "url": "https://doi.org/10.1037/0022-3514.60.1.53",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "kettrey2019",
+  "type": "paper",
+  "authors": "Kettrey, H. H., & Marx, R. A.",
+  "year": 2019,
+  "title": "Does the gendered approach of bystander programs matter in the prevention of sexual assault among adolescents and college students? A systematic review and meta-analysis",
+  "venue": "Archives of Sexual Behavior 48",
+  "doi": "10.1007/s10508-019-01503-1",
+  "url": "https://doi.org/10.1007/s10508-019-01503-1",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l1"
+  ]
+ },
+ {
+  "id": "latane1970",
+  "type": "book",
+  "authors": "Latane, B., & Darley, J. M.",
+  "year": 1970,
+  "title": "The Unresponsive Bystander: Why Doesn't He Help?",
+  "venue": "Appleton-Century-Crofts",
+  "doi": null,
+  "url": "https://openlibrary.org/search?q=the+unresponsive+bystander",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l1"
+  ]
+ },
+ {
+  "id": "herrmann2008",
+  "type": "paper",
+  "authors": "Herrmann, B., Thoni, C., & Gachter, S.",
+  "year": 2008,
+  "title": "Antisocial punishment across societies",
+  "venue": "Science 319",
+  "doi": "10.1126/science.1153808",
+  "url": "https://doi.org/10.1126/science.1153808",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l2"
+  ]
+ },
+ {
+  "id": "bushman2002",
+  "type": "paper",
+  "authors": "Bushman, B. J.",
+  "year": 2002,
+  "title": "Does venting anger feed or extinguish the flame? Catharsis, rumination, distraction, anger, and aggressive responding",
+  "venue": "Personality and Social Psychology Bulletin 28(6)",
+  "doi": "10.1177/0146167202288010",
+  "url": "https://doi.org/10.1177/0146167202288010",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l3"
+  ]
+ },
+ {
+  "id": "drury2009b",
+  "type": "paper",
+  "authors": "Drury, J., Cocking, C., & Reicher, S.",
+  "year": 2009,
+  "title": "Everyone for themselves? A comparative study of crowd solidarity among emergency survivors",
+  "venue": "British Journal of Social Psychology",
+  "doi": "10.1348/014466608X357893",
+  "url": "https://doi.org/10.1348/014466608X357893",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w7-l1"
+  ]
+ },
+ {
+  "id": "schultz2007",
+  "type": "paper",
+  "authors": "Schultz, P. W., Nolan, J. M., Cialdini, R. B., Goldstein, N. J., & Griskevicius, V.",
+  "year": 2007,
+  "title": "The constructive, destructive, and reconstructive power of social norms",
+  "venue": "Psychological Science 18(5)",
+  "doi": "10.1111/j.1467-9280.2007.01917.x",
+  "url": "https://doi.org/10.1111/j.1467-9280.2007.01917.x",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w7-l2"
+  ]
+ },
+ {
+  "id": "borsari2003",
+  "type": "paper",
+  "authors": "Borsari, B., & Carey, K. B.",
+  "year": 2003,
+  "title": "Descriptive and injunctive norms in college drinking: A meta-analytic integration",
+  "venue": "Journal of Studies on Alcohol 64(3)",
+  "doi": "10.15288/jsa.2003.64.331",
+  "url": "https://doi.org/10.15288/jsa.2003.64.331",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w7-l2"
+  ]
+ },
+ {
+  "id": "verma2014",
+  "type": "web",
+  "authors": "Verma, I. M.",
+  "year": 2014,
+  "title": "Editorial expression of concern: Experimental evidence of massive-scale emotional contagion through social networks",
+  "venue": "Proceedings of the National Academy of Sciences 111(29), 10779",
+  "doi": "10.1073/pnas.1412583111",
+  "url": "https://doi.org/10.1073/pnas.1412583111",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w7-l2"
+  ]
+ },
+ {
+  "id": "noba-attraction-beauty",
+  "type": "web",
+  "authors": "Franklin, R. G., & Zebrowitz, L.",
+  "year": null,
+  "title": "Attraction and Beauty (Noba module)",
+  "venue": "Noba Project",
+  "doi": null,
+  "url": "https://nobaproject.com/modules/attraction-and-beauty",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "yale-psyc110-l9",
+  "type": "lecture",
+  "authors": "Salovey, P.",
+  "year": null,
+  "title": "PSYC 110 Lecture 9: Evolution, Emotion, and Reason: Love (Open Yale Courses)",
+  "venue": "Yale University",
+  "doi": null,
+  "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-9",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w5-l1",
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "noba-attachment",
+  "type": "web",
+  "authors": "Fraley, R. C.",
+  "year": null,
+  "title": "Attachment Through the Life Course (Noba module)",
+  "venue": "Noba Project",
+  "doi": null,
+  "url": "https://nobaproject.com/modules/attachment-through-the-life-course",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "noba-love-friendship",
+  "type": "web",
+  "authors": "Brannan, D., & Mohr, C. D.",
+  "year": null,
+  "title": "Love, Friendship, and Social Support (Noba module)",
+  "venue": "Noba Project",
+  "doi": null,
+  "url": "https://nobaproject.com/modules/love-friendship-and-social-support",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "noba-helping",
+  "type": "web",
+  "authors": "Poepsel, D. L., & Schroeder, D. A.",
+  "year": null,
+  "title": "Helping and Prosocial Behavior (Noba module)",
+  "venue": "Noba Project",
+  "doi": null,
+  "url": "https://nobaproject.com/modules/helping-and-prosocial-behavior",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w6-l1",
+   "w6-l2"
+  ]
+ },
+ {
+  "id": "noba-aggression",
+  "type": "web",
+  "authors": "Bushman, B. J.",
+  "year": null,
+  "title": "Aggression and Violence (Noba module)",
+  "venue": "Noba Project",
+  "doi": null,
+  "url": "https://nobaproject.com/modules/aggression-and-violence",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w6-l3"
+  ]
+ },
+ {
+  "id": "noba-replication",
+  "type": "web",
+  "authors": "Diener, E., & Biswas-Diener, R.",
+  "year": null,
+  "title": "The Replication Crisis in Psychology (Noba module)",
+  "venue": "Noba Project",
+  "doi": null,
+  "url": "https://nobaproject.com/modules/the-replication-crisis-in-psychology",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w7-l3"
+  ]
+ },
+ {
+  "id": "mit900sc-l23",
+  "type": "lecture",
+  "authors": "Gabrieli, J. D. E.",
+  "year": 2011,
+  "title": "9.00SC Lecture 23: Social Psychology II (MIT OpenCourseWare)",
+  "venue": "MIT OpenCourseWare",
+  "doi": null,
+  "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/social-psychology-ii/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w7-l3"
+  ]
+ }
+]

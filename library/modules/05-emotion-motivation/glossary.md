@@ -1,0 +1,57 @@
+# Glossary: module 5, emotion and motivation
+
+Each entry gives a plain definition and the lesson that introduces it.
+
+- **Adversarial collaboration** (w3-l3): a study designed jointly by researchers who disagree, so the result is accepted by both sides.
+- **Affect labeling** (w3-l2): putting a feeling into words, which can reduce emotional reactivity.
+- **Amygdala** (w2-l1): a cluster of nuclei in the temporal lobe involved in threat detection and emotional learning.
+- **Amotivation** (w4-l2): having no intention to act.
+- **Appraisal** (w1-l3): evaluating an event's meaning for your goals and ability to cope.
+- **Arousal** (w1-l1): the degree of bodily and mental activation, from calm to excited.
+- **Attentional deployment** (w3-l1): regulating emotion by choosing what to look at or think about.
+- **Autonomy** (w4-l2): feeling that you choose and endorse your actions (not the same as independence).
+- **Basic emotions** (w1-l2): the claim that a small set of emotions are built in, universal and have their own signals.
+- **Cognitive change** (w3-l1): changing the meaning of a situation to change its emotional impact; reappraisal is the main example.
+- **Competence** (w4-l2): feeling effective and capable.
+- **Conditioned stimulus** (w2-l1): a neutral cue that comes to predict something important after pairing.
+- **Core affect** (w1-l3): the basic feeling of pleasantness and activation that many theories treat as the raw material of emotion.
+- **Dopamine** (w2-l2): a neurotransmitter involved in learning from reward, motivation, effort and movement.
+- **Drive** (w4-l1): in Hull's theory, an internal tension from a bodily need that energises behaviour.
+- **Effect size (d)** (w2-l2): how large a difference is, in standard deviation units; used throughout the module.
+- **Ego depletion** (w5-l2): the claimed temporary drop in self-control after earlier self-control effort.
+- **Emotional granularity** (w1-l3): how finely a person distinguishes among similar feelings.
+- **Emotion regulation** (w3-l1): the processes that influence which emotions we have, when, and how we feel and express them.
+- **Extrinsic motivation** (w4-l2): doing something for an outcome separate from the activity.
+- **Facial feedback hypothesis** (w3-l3): the idea that facial muscle positions influence felt emotion.
+- **Goal setting** (w4-l3): making specific, challenging goals, which tends to improve performance when feedback and commitment are present.
+- **Habit** (w5-l1): a learned link between a context and a response that runs without a deliberate decision.
+- **Homeostasis** (w4-l1): the body's keeping of internal conditions near a set point.
+- **Identified regulation** (w4-l2): acting because you personally value the goal.
+- **Implementation intention** (w5-l3): an if-then plan linking a cue to a response.
+- **Incentive salience** (w2-l2): the motivational pull of a cue or reward, often called wanting.
+- **Interoception** (w1-l1): sensing the internal state of the body.
+- **Intrinsic motivation** (w4-l2): doing something for its own interest and satisfaction.
+- **Introjected regulation** (w4-l2): acting from guilt, pride or ego pressure.
+- **Liking** (w2-l2): the actual pleasure of a reward, separate from wanting it.
+- **Locationism** (w1-l3): the view that each emotion has a dedicated place or circuit in the brain.
+- **Low road** (w2-l1): a proposed fast thalamus-to-amygdala path for rough threat detection.
+- **Meta-analysis** (w2-l2): a study that statistically combines the results of many studies.
+- **Misattribution of arousal** (w1-l1): crediting your arousal to a nearby cause instead of its real cause.
+- **Overjustification effect** (w4-l3): intrinsic interest falling when a prominent external reward is added to an enjoyed activity.
+- **Preregistered replication** (w3-l3): a replication whose method and analysis are fixed publicly before data are collected.
+- **Prediction error** (w2-l2): the difference between what happened and what was expected; dopamine neurons seem to signal it for reward.
+- **Process model of emotion regulation** (w3-l1): Gross's map of five strategy families arranged by when they act in an emotion.
+- **Psychological constructionism** (w1-l3): the view that emotions are built from general psychological ingredients rather than dedicated circuits.
+- **Reappraisal** (w3-l2): reinterpreting a situation so that it feels different.
+- **Regulatory flexibility** (w3-l3): matching and changing strategies to fit the context.
+- **Relatedness** (w4-l2): feeling connected to and cared for by others.
+- **Response modulation** (w3-l1): changing an emotional response once it has begun (for example, hiding expression).
+- **Self-determination theory** (w4-l2): a theory that motivation quality depends on satisfying autonomy, competence and relatedness.
+- **Self-efficacy** (w4-l3): belief in your ability to carry out a specific action.
+- **Strength model** (w5-l2): the view that self-control draws on a limited shared resource.
+- **Suppression** (w3-l2): holding back the outward expression of an emotion.
+- **Survival circuits** (w2-l1): brain systems that control defensive behaviour and body responses to threat.
+- **Theory of constructed emotion** (w1-l3): Barrett's theory that the brain builds emotions by predicting and categorising bodily signals using context.
+- **Two-factor theory** (w1-l1): Schachter and Singer's claim that emotion needs both arousal and a cognitive label.
+- **Valence** (w1-l3): how pleasant or unpleasant something feels.
+- **Wanting** (w2-l2): motivational drive toward a reward (incentive salience), separate from liking.

@@ -1,0 +1,1290 @@
+[
+ {
+  "id": "hodgkin1952",
+  "type": "paper",
+  "authors": "Hodgkin AL, Huxley AF",
+  "year": 1952,
+  "title": "A quantitative description of membrane current and its application to conduction and excitation in nerve",
+  "venue": "Journal of Physiology",
+  "doi": "10.1113/jphysiol.1952.sp004764",
+  "url": "https://doi.org/10.1113/jphysiol.1952.sp004764",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l2",
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "hodgkin1949",
+  "type": "paper",
+  "authors": "Hodgkin AL, Katz B",
+  "year": 1949,
+  "title": "The effect of sodium ions on the electrical activity of the giant axon of the squid",
+  "venue": "Journal of Physiology",
+  "doi": "10.1113/jphysiol.1949.sp004310",
+  "url": "https://doi.org/10.1113/jphysiol.1949.sp004310",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "herculano2009",
+  "type": "paper",
+  "authors": "Herculano-Houzel S",
+  "year": 2009,
+  "title": "The human brain in numbers: a linearly scaled-up primate brain",
+  "venue": "Frontiers in Human Neuroscience",
+  "doi": "10.3389/neuro.09.031.2009",
+  "url": "https://doi.org/10.3389/neuro.09.031.2009",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1",
+   "w3-l1"
+  ]
+ },
+ {
+  "id": "azevedo2009",
+  "type": "paper",
+  "authors": "Azevedo FAC et al.",
+  "year": 2009,
+  "title": "Equal numbers of neuronal and nonneuronal cells make the human brain an isometrically scaled-up primate brain",
+  "venue": "Journal of Comparative Neurology",
+  "doi": "10.1002/cne.21974",
+  "url": "https://doi.org/10.1002/cne.21974",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ],
+  "note": "Abstract and methods (four male brains aged 50, 51, 54, 71) read."
+ },
+ {
+  "id": "herculano2012",
+  "type": "paper",
+  "authors": "Herculano-Houzel S",
+  "year": 2012,
+  "title": "The remarkable, yet not extraordinary, human brain as a scaled-up primate brain and its associated cost",
+  "venue": "PNAS",
+  "doi": "10.1073/pnas.1201895109",
+  "url": "https://doi.org/10.1073/pnas.1201895109",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "bliss1973",
+  "type": "paper",
+  "authors": "Bliss TVP, Lomo T",
+  "year": 1973,
+  "title": "Long-lasting potentiation of synaptic transmission in the dentate area of the anaesthetized rabbit following stimulation of the perforant path",
+  "venue": "Journal of Physiology",
+  "doi": "10.1113/jphysiol.1973.sp010273",
+  "url": "https://doi.org/10.1113/jphysiol.1973.sp010273",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "maguire2000",
+  "type": "paper",
+  "authors": "Maguire EA et al.",
+  "year": 2000,
+  "title": "Navigation-related structural change in the hippocampi of taxi drivers",
+  "venue": "PNAS",
+  "doi": "10.1073/pnas.070039597",
+  "url": "https://doi.org/10.1073/pnas.070039597",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "woollett2011",
+  "type": "paper",
+  "authors": "Woollett K, Maguire EA",
+  "year": 2011,
+  "title": "Acquiring 'the Knowledge' of London's layout drives structural brain changes",
+  "venue": "Current Biology",
+  "doi": "10.1016/j.cub.2011.11.018",
+  "url": "https://doi.org/10.1016/j.cub.2011.11.018",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "draganski2004",
+  "type": "paper",
+  "authors": "Draganski B et al.",
+  "year": 2004,
+  "title": "Changes in grey matter induced by training",
+  "venue": "Nature",
+  "doi": "10.1038/427311a",
+  "url": "https://doi.org/10.1038/427311a",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "simons2016",
+  "type": "paper",
+  "authors": "Simons DJ et al.",
+  "year": 2016,
+  "title": "Do 'brain-training' programs work?",
+  "venue": "Psychological Science in the Public Interest",
+  "doi": "10.1177/1529100616661983",
+  "url": "https://doi.org/10.1177/1529100616661983",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w4-l2",
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "scoville1957",
+  "type": "paper",
+  "authors": "Scoville WB, Milner B",
+  "year": 1957,
+  "title": "Loss of recent memory after bilateral hippocampal lesions",
+  "venue": "Journal of Neurology, Neurosurgery and Psychiatry",
+  "doi": "10.1136/jnnp.20.1.11",
+  "url": "https://doi.org/10.1136/jnnp.20.1.11",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "damasio1994",
+  "type": "paper",
+  "authors": "Damasio H et al.",
+  "year": 1994,
+  "title": "The return of Phineas Gage: clues about the brain from the skull of a famous patient",
+  "venue": "Science",
+  "doi": "10.1126/science.8178168",
+  "url": "https://doi.org/10.1126/science.8178168",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "macmillan2010",
+  "type": "paper",
+  "authors": "Macmillan M, Lena ML",
+  "year": 2010,
+  "title": "Rehabilitating Phineas Gage",
+  "venue": "Neuropsychological Rehabilitation 20(5), 641-658",
+  "doi": "10.1080/09602011003760527",
+  "url": "https://doi.org/10.1080/09602011003760527",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "dronkers2007",
+  "type": "paper",
+  "authors": "Dronkers NF et al.",
+  "year": 2007,
+  "title": "Paul Broca's historic cases: high resolution MR imaging of the brains of Leborgne and Lelong",
+  "venue": "Brain",
+  "doi": "10.1093/brain/awm042",
+  "url": "https://doi.org/10.1093/brain/awm042",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "penfield1937",
+  "type": "paper",
+  "authors": "Penfield W, Boldrey E",
+  "year": 1937,
+  "title": "Somatic motor and sensory representation in the cerebral cortex of man as studied by electrical stimulation",
+  "venue": "Brain",
+  "doi": "10.1093/brain/60.4.389",
+  "url": "https://doi.org/10.1093/brain/60.4.389",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w3-l2",
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "gazzaniga1962",
+  "type": "paper",
+  "authors": "Gazzaniga MS, Bogen JE, Sperry RW",
+  "year": 1962,
+  "title": "Some functional effects of sectioning the cerebral commissures in man",
+  "venue": "PNAS",
+  "doi": "10.1073/pnas.48.10.1765",
+  "url": "https://doi.org/10.1073/pnas.48.10.1765",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "sperry1968",
+  "type": "paper",
+  "authors": "Sperry RW",
+  "year": 1968,
+  "title": "Hemisphere deconnection and unity in conscious awareness",
+  "venue": "American Psychologist 23(10), 723-733",
+  "doi": "10.1037/h0026839",
+  "url": "https://doi.org/10.1037/h0026839",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "nielsen2013",
+  "type": "paper",
+  "authors": "Nielsen JA et al.",
+  "year": 2013,
+  "title": "An evaluation of the left-brain vs. right-brain hypothesis with resting state functional connectivity magnetic resonance imaging",
+  "venue": "PLoS ONE",
+  "doi": "10.1371/journal.pone.0071275",
+  "url": "https://doi.org/10.1371/journal.pone.0071275",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "cesario2020",
+  "type": "paper",
+  "authors": "Cesario J, Johnson DJ, Eisthen HL",
+  "year": 2020,
+  "title": "Your brain is not an onion with a tiny reptile inside",
+  "venue": "Current Directions in Psychological Science",
+  "doi": "10.1177/0963721420917687",
+  "url": "https://doi.org/10.1177/0963721420917687",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w3-l1",
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "raichle2001",
+  "type": "paper",
+  "authors": "Raichle ME et al.",
+  "year": 2001,
+  "title": "A default mode of brain function",
+  "venue": "PNAS",
+  "doi": "10.1073/pnas.98.2.676",
+  "url": "https://doi.org/10.1073/pnas.98.2.676",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "fox2005",
+  "type": "paper",
+  "authors": "Fox MD et al.",
+  "year": 2005,
+  "title": "The human brain is intrinsically organized into dynamic, anticorrelated functional networks",
+  "venue": "PNAS",
+  "doi": "10.1073/pnas.0504136102",
+  "url": "https://doi.org/10.1073/pnas.0504136102",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "yeo2011",
+  "type": "paper",
+  "authors": "Yeo BTT et al.",
+  "year": 2011,
+  "title": "The organization of the human cerebral cortex estimated by intrinsic functional connectivity",
+  "venue": "Journal of Neurophysiology",
+  "doi": "10.1152/jn.00338.2011",
+  "url": "https://doi.org/10.1152/jn.00338.2011",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l1",
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "seeley2007",
+  "type": "paper",
+  "authors": "Seeley WW et al.",
+  "year": 2007,
+  "title": "Dissociable intrinsic connectivity networks for salience processing and executive control",
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/JNEUROSCI.5587-06.2007",
+  "url": "https://doi.org/10.1523/JNEUROSCI.5587-06.2007",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "menon2011",
+  "type": "paper",
+  "authors": "Menon V",
+  "year": 2011,
+  "title": "Large-scale brain networks and psychopathology: a unifying triple network model",
+  "venue": "Trends in Cognitive Sciences",
+  "doi": "10.1016/j.tics.2011.08.003",
+  "url": "https://doi.org/10.1016/j.tics.2011.08.003",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "sporns2005",
+  "type": "paper",
+  "authors": "Sporns O, Tononi G, Kotter R",
+  "year": 2005,
+  "title": "The human connectome: a structural description of the human brain",
+  "venue": "PLoS Computational Biology",
+  "doi": "10.1371/journal.pcbi.0010042",
+  "url": "https://doi.org/10.1371/journal.pcbi.0010042",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "bassett2017",
+  "type": "paper",
+  "authors": "Bassett DS, Sporns O",
+  "year": 2017,
+  "title": "Network neuroscience",
+  "venue": "Nature Neuroscience",
+  "doi": "10.1038/nn.4502",
+  "url": "https://doi.org/10.1038/nn.4502",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "buckner2008",
+  "type": "paper",
+  "authors": "Buckner RL, Andrews-Hanna JR, Schacter DL",
+  "year": 2008,
+  "title": "The brain's default network",
+  "venue": "Annals of the New York Academy of Sciences",
+  "doi": "10.1196/annals.1440.011",
+  "url": "https://doi.org/10.1196/annals.1440.011",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "eriksson1998",
+  "type": "paper",
+  "authors": "Eriksson PS et al.",
+  "year": 1998,
+  "title": "Neurogenesis in the adult human hippocampus",
+  "venue": "Nature Medicine",
+  "doi": "10.1038/3305",
+  "url": "https://doi.org/10.1038/3305",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "spalding2013",
+  "type": "paper",
+  "authors": "Spalding KL et al.",
+  "year": 2013,
+  "title": "Dynamics of hippocampal neurogenesis in adult humans",
+  "venue": "Cell",
+  "doi": "10.1016/j.cell.2013.05.002",
+  "url": "https://doi.org/10.1016/j.cell.2013.05.002",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "sorrells2018",
+  "type": "paper",
+  "authors": "Sorrells SF et al.",
+  "year": 2018,
+  "title": "Human hippocampal neurogenesis drops sharply in children to undetectable levels in adults",
+  "venue": "Nature",
+  "doi": "10.1038/nature25975",
+  "url": "https://doi.org/10.1038/nature25975",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "boldrini2018",
+  "type": "paper",
+  "authors": "Boldrini M et al.",
+  "year": 2018,
+  "title": "Human hippocampal neurogenesis persists throughout aging",
+  "venue": "Cell Stem Cell",
+  "doi": "10.1016/j.stem.2018.03.015",
+  "url": "https://doi.org/10.1016/j.stem.2018.03.015",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "morenojimenez2019",
+  "type": "paper",
+  "authors": "Moreno-Jimenez EP et al.",
+  "year": 2019,
+  "title": "Adult hippocampal neurogenesis is abundant in neurologically healthy subjects and drops sharply in patients with Alzheimer's disease",
+  "venue": "Nature Medicine",
+  "doi": "10.1038/s41591-019-0375-9",
+  "url": "https://doi.org/10.1038/s41591-019-0375-9",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "kempermann2018",
+  "type": "paper",
+  "authors": "Kempermann G et al.",
+  "year": 2018,
+  "title": "Human adult neurogenesis: evidence and remaining questions",
+  "venue": "Cell Stem Cell",
+  "doi": "10.1016/j.stem.2018.04.004",
+  "url": "https://doi.org/10.1016/j.stem.2018.04.004",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "ernst2014",
+  "type": "paper",
+  "authors": "Ernst A et al.",
+  "year": 2014,
+  "title": "Neurogenesis in the striatum of the adult human brain",
+  "venue": "Cell",
+  "doi": "10.1016/j.cell.2014.01.044",
+  "url": "https://doi.org/10.1016/j.cell.2014.01.044",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "wiesel1963",
+  "type": "paper",
+  "authors": "Wiesel TN, Hubel DH",
+  "year": 1963,
+  "title": "Single-cell responses in striate cortex of kittens deprived of vision in one eye",
+  "venue": "Journal of Neurophysiology 26, 1003-1017",
+  "doi": "10.1152/jn.1963.26.6.1003",
+  "url": "https://doi.org/10.1152/jn.1963.26.6.1003",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "hubel1962",
+  "type": "paper",
+  "authors": "Hubel DH, Wiesel TN",
+  "year": 1962,
+  "title": "Receptive fields, binocular interaction and functional architecture in the cat's visual cortex",
+  "venue": "Journal of Physiology",
+  "doi": "10.1113/jphysiol.1962.sp006837",
+  "url": "https://doi.org/10.1113/jphysiol.1962.sp006837",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "hensch2005",
+  "type": "paper",
+  "authors": "Hensch TK",
+  "year": 2005,
+  "title": "Critical period plasticity in local cortical circuits",
+  "venue": "Nature Reviews Neuroscience",
+  "doi": "10.1038/nrn1787",
+  "url": "https://doi.org/10.1038/nrn1787",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "luscher2012",
+  "type": "paper",
+  "authors": "Luscher C, Malenka RC",
+  "year": 2012,
+  "title": "NMDA receptor-dependent long-term potentiation and long-term depression (LTP/LTD)",
+  "venue": "Cold Spring Harbor Perspectives in Biology",
+  "doi": "10.1101/cshperspect.a005710",
+  "url": "https://doi.org/10.1101/cshperspect.a005710",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l1",
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "schultz1997",
+  "type": "paper",
+  "authors": "Schultz W, Dayan P, Montague PR",
+  "year": 1997,
+  "title": "A neural substrate of prediction and reward",
+  "venue": "Science",
+  "doi": "10.1126/science.275.5306.1593",
+  "url": "https://doi.org/10.1126/science.275.5306.1593",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "berridge1998",
+  "type": "paper",
+  "authors": "Berridge KC, Robinson TE",
+  "year": 1998,
+  "title": "What is the role of dopamine in reward: hedonic impact, reward learning, or incentive salience?",
+  "venue": "Brain Research Reviews",
+  "doi": "10.1016/S0165-0173(98)00019-8",
+  "url": "https://doi.org/10.1016/S0165-0173(98)00019-8",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l2",
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "moncrieff2023",
+  "type": "paper",
+  "authors": "Moncrieff J et al.",
+  "year": 2023,
+  "title": "The serotonin theory of depression: a systematic umbrella review of the evidence",
+  "venue": "Molecular Psychiatry",
+  "doi": "10.1038/s41380-022-01661-0",
+  "url": "https://doi.org/10.1038/s41380-022-01661-0",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "cipriani2018",
+  "type": "paper",
+  "authors": "Cipriani A et al.",
+  "year": 2018,
+  "title": "Comparative efficacy and acceptability of 21 antidepressant drugs for the acute treatment of adults with major depressive disorder",
+  "venue": "The Lancet",
+  "doi": "10.1016/S0140-6736(17)32802-7",
+  "url": "https://doi.org/10.1016/S0140-6736(17)32802-7",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "kirsch2008",
+  "type": "paper",
+  "authors": "Kirsch I et al.",
+  "year": 2008,
+  "title": "Initial severity and antidepressant benefits: a meta-analysis of data submitted to the Food and Drug Administration",
+  "venue": "PLoS Medicine",
+  "doi": "10.1371/journal.pmed.0050045",
+  "url": "https://doi.org/10.1371/journal.pmed.0050045",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "nutt2010",
+  "type": "paper",
+  "authors": "Nutt DJ, King LA, Phillips LD",
+  "year": 2010,
+  "title": "Drug harms in the UK: a multicriteria decision analysis",
+  "venue": "The Lancet",
+  "doi": "10.1016/S0140-6736(10)61462-6",
+  "url": "https://doi.org/10.1016/S0140-6736(10)61462-6",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l2",
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "rorden2004",
+  "type": "paper",
+  "authors": "Rorden C, Karnath HO",
+  "year": 2004,
+  "title": "Using human brain lesions to infer function: a relic from a past era in the fMRI age?",
+  "venue": "Nature Reviews Neuroscience",
+  "doi": "10.1038/nrn1521",
+  "url": "https://doi.org/10.1038/nrn1521",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w3-l2",
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "hallett2007",
+  "type": "paper",
+  "authors": "Hallett M",
+  "year": 2007,
+  "title": "Transcranial magnetic stimulation: a primer",
+  "venue": "Neuron",
+  "doi": "10.1016/j.neuron.2007.06.026",
+  "url": "https://doi.org/10.1016/j.neuron.2007.06.026",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "berger1929",
+  "type": "paper",
+  "authors": "Berger H",
+  "year": 1929,
+  "title": "Uber das Elektrenkephalogramm des Menschen",
+  "venue": "Archiv fur Psychiatrie und Nervenkrankheiten",
+  "doi": "10.1007/BF01797193",
+  "url": "https://doi.org/10.1007/BF01797193",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "buzsaki2012",
+  "type": "paper",
+  "authors": "Buzsaki G, Anastassiou CA, Koch C",
+  "year": 2012,
+  "title": "The origin of extracellular fields and currents - EEG, ECoG, LFP and spikes",
+  "venue": "Nature Reviews Neuroscience",
+  "doi": "10.1038/nrn3241",
+  "url": "https://doi.org/10.1038/nrn3241",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "kutas1980",
+  "type": "paper",
+  "authors": "Kutas M, Hillyard SA",
+  "year": 1980,
+  "title": "Reading senseless sentences: brain potentials reflect semantic incongruity",
+  "venue": "Science 207(4427), 203-205",
+  "doi": "10.1126/science.7350657",
+  "url": "https://doi.org/10.1126/science.7350657",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "ogawa1990",
+  "type": "paper",
+  "authors": "Ogawa S et al.",
+  "year": 1990,
+  "title": "Brain magnetic resonance imaging with contrast dependent on blood oxygenation",
+  "venue": "PNAS",
+  "doi": "10.1073/pnas.87.24.9868",
+  "url": "https://doi.org/10.1073/pnas.87.24.9868",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "logothetis2001",
+  "type": "paper",
+  "authors": "Logothetis NK et al.",
+  "year": 2001,
+  "title": "Neurophysiological investigation of the basis of the fMRI signal",
+  "venue": "Nature",
+  "doi": "10.1038/35084005",
+  "url": "https://doi.org/10.1038/35084005",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "vul2009",
+  "type": "paper",
+  "authors": "Vul E et al.",
+  "year": 2009,
+  "title": "Puzzlingly high correlations in fMRI studies of emotion, personality, and social cognition",
+  "venue": "Perspectives on Psychological Science",
+  "doi": "10.1111/j.1745-6924.2009.01125.x",
+  "url": "https://doi.org/10.1111/j.1745-6924.2009.01125.x",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "eklund2016",
+  "type": "paper",
+  "authors": "Eklund A, Nichols TE, Knutsson H",
+  "year": 2016,
+  "title": "Cluster failure: why fMRI inferences for spatial extent have inflated false-positive rates",
+  "venue": "PNAS",
+  "doi": "10.1073/pnas.1602413113",
+  "url": "https://doi.org/10.1073/pnas.1602413113",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "button2013",
+  "type": "paper",
+  "authors": "Button KS et al.",
+  "year": 2013,
+  "title": "Power failure: why small sample size undermines the reliability of neuroscience",
+  "venue": "Nature Reviews Neuroscience",
+  "doi": "10.1038/nrn3475",
+  "url": "https://doi.org/10.1038/nrn3475",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "szucs2020",
+  "type": "paper",
+  "authors": "Szucs D, Ioannidis JPA",
+  "year": 2020,
+  "title": "Sample size evolution in neuroimaging research",
+  "venue": "NeuroImage",
+  "doi": "10.1016/j.neuroimage.2020.117164",
+  "url": "https://doi.org/10.1016/j.neuroimage.2020.117164",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "poldrack2006",
+  "type": "paper",
+  "authors": "Poldrack RA",
+  "year": 2006,
+  "title": "Can cognitive processes be inferred from neuroimaging data?",
+  "venue": "Trends in Cognitive Sciences",
+  "doi": "10.1016/j.tics.2005.12.004",
+  "url": "https://doi.org/10.1016/j.tics.2005.12.004",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "marek2022",
+  "type": "paper",
+  "authors": "Marek S et al.",
+  "year": 2022,
+  "title": "Reproducible brain-wide association studies require thousands of individuals",
+  "venue": "Nature",
+  "doi": "10.1038/s41586-022-04492-9",
+  "url": "https://doi.org/10.1038/s41586-022-04492-9",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "bennett2009",
+  "type": "paper",
+  "authors": "Bennett CM, Miller MB, Wolford GL",
+  "year": 2010,
+  "title": "Neural correlates of interspecies perspective taking in the post-mortem Atlantic salmon: an argument for multiple comparisons correction",
+  "venue": "Journal of Serendipitous and Unexpected Results (poster at Human Brain Mapping, 2009); no DOI found",
+  "doi": null,
+  "url": "https://www.scientificamerican.com/blog/scicurious-brain/ignobel-prize-in-neuroscience-the-dead-salmon-study/",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ],
+  "note": "Existence, subject and design confirmed through secondary coverage (Scientific American blog); the paper itself was not read and no DOI was found."
+ },
+ {
+  "id": "loewi1921",
+  "type": "paper",
+  "authors": "Loewi O",
+  "year": 1921,
+  "title": "Uber humorale Uebertragbarkeit der Herznervenwirkung",
+  "venue": "Pflugers Archiv 189",
+  "doi": "10.1007/BF01738910",
+  "url": "https://doi.org/10.1007/BF01738910",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "katz_nobel",
+  "type": "web",
+  "authors": "Nobel Prize Outreach",
+  "year": 1970,
+  "title": "The Nobel Prize in Physiology or Medicine 1970 (Katz, von Euler, Axelrod)",
+  "venue": "nobelprize.org",
+  "doi": null,
+  "url": "https://www.nobelprize.org/prizes/medicine/1970/summary/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "hebb1949",
+  "type": "book",
+  "authors": "Hebb DO",
+  "year": 1949,
+  "title": "The Organization of Behavior",
+  "venue": "Wiley",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ],
+  "note": "Edition listed in Open Library with first publication 1949; borrowable scan only, not freely readable."
+ },
+ {
+  "id": "kandel2021",
+  "type": "book",
+  "authors": "Kandel ER et al.",
+  "year": 2021,
+  "title": "Principles of Neural Science, 6th edition",
+  "venue": "McGraw-Hill; ISBN 9781259642234",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l1",
+   "w1-l2",
+   "w1-l3",
+   "w2-l1",
+   "w2-l2",
+   "w3-l1"
+  ],
+  "note": "Sixth edition, editors Kandel, Koester, Mack, Siegelbaum; ISBN confirmed on Open Library and publisher listings. Commercial textbook."
+ },
+ {
+  "id": "cajal_doctrine",
+  "type": "web",
+  "authors": "Nobel Prize Outreach",
+  "year": 1906,
+  "title": "The Nobel Prize in Physiology or Medicine 1906 (Camillo Golgi and Santiago Ramon y Cajal)",
+  "venue": "nobelprize.org",
+  "doi": null,
+  "url": "https://www.nobelprize.org/nobel_prizes/medicine/laureates/1906/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "openstax3",
+  "type": "chapter",
+  "authors": "OpenStax",
+  "year": 2020,
+  "title": "Psychology 2e, chapter 3: Psychology and the brain",
+  "venue": "OpenStax",
+  "doi": null,
+  "url": "https://openstax.org/books/psychology-2e/pages/3-introduction",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1",
+   "w1-l3",
+   "w2-l1",
+   "w2-l2",
+   "w2-l3",
+   "w3-l1",
+   "w3-l2",
+   "w3-l3",
+   "w5-l1",
+   "w5-l2",
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "noba_brain",
+  "type": "web",
+  "authors": "Noba Project",
+  "year": null,
+  "title": "The brain (module)",
+  "venue": "Noba",
+  "doi": null,
+  "url": "https://nobaproject.com/modules/the-brain",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l1"
+  ]
+ },
+ {
+  "id": "noba_neurons",
+  "type": "web",
+  "authors": "Noba Project",
+  "year": null,
+  "title": "Neurons (module)",
+  "venue": "Noba",
+  "doi": null,
+  "url": "https://nobaproject.com/modules/neurons",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "sapolsky_hbb",
+  "type": "lecture",
+  "authors": "Sapolsky R",
+  "year": 2010,
+  "title": "Human Behavioral Biology (Stanford lecture series)",
+  "venue": "YouTube",
+  "doi": null,
+  "url": "https://www.youtube.com/playlist?list=PL848F2368C90DDC3D",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1",
+   "w1-l2",
+   "w1-l3",
+   "w2-l1",
+   "w2-l2",
+   "w2-l3",
+   "w3-l2",
+   "w3-l3"
+  ],
+  "note": "Lectures 10, 11, 13 and 14 titles confirmed through YouTube oEmbed (https://www.youtube.com/watch?v=5031rWXgdYo, uqU9lmFztOU, kAfz0yAcOyQ, CAOnSbDSaOw); not watched."
+ },
+ {
+  "id": "vonbartheld2016",
+  "type": "paper",
+  "authors": "von Bartheld CS, Bahney J, Herculano-Houzel S",
+  "year": 2016,
+  "title": "The search for true numbers of neurons and glial cells in the human brain: a review of 150 years of cell counting",
+  "venue": "Journal of Comparative Neurology 524, 3865-3895",
+  "doi": "10.1002/cne.24040",
+  "url": "https://doi.org/10.1002/cne.24040",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "raichle2002",
+  "type": "paper",
+  "authors": "Raichle ME, Gusnard DA",
+  "year": 2002,
+  "title": "Appraising the brain's energy budget",
+  "venue": "PNAS 99(16), 10237-10239",
+  "doi": "10.1073/pnas.172399499",
+  "url": "https://doi.org/10.1073/pnas.172399499",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1",
+   "w3-l1"
+  ]
+ },
+ {
+  "id": "glasser2016",
+  "type": "paper",
+  "authors": "Glasser MF et al.",
+  "year": 2016,
+  "title": "A multi-modal parcellation of human cerebral cortex",
+  "venue": "Nature 536, 171-178",
+  "doi": "10.1038/nature18933",
+  "url": "https://doi.org/10.1038/nature18933",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l1",
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "murphy2009",
+  "type": "paper",
+  "authors": "Murphy K, Birn RM, Handwerker DA, Jones TB, Bandettini PA",
+  "year": 2009,
+  "title": "The impact of global signal regression on resting state correlations: are anti-correlated networks introduced?",
+  "venue": "NeuroImage 44(3), 893-905",
+  "doi": "10.1016/j.neuroimage.2008.09.036",
+  "url": "https://doi.org/10.1016/j.neuroimage.2008.09.036",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "thomas2013",
+  "type": "paper",
+  "authors": "Thomas C, Baker CI",
+  "year": 2013,
+  "title": "Teaching an adult brain new tricks: a critical review of evidence for training-dependent structural plasticity in humans",
+  "venue": "NeuroImage 73, 225-236",
+  "doi": "10.1016/j.neuroimage.2012.03.069",
+  "url": "https://doi.org/10.1016/j.neuroimage.2012.03.069",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "hubel1970",
+  "type": "paper",
+  "authors": "Hubel DH, Wiesel TN",
+  "year": 1970,
+  "title": "The period of susceptibility to the physiological effects of unilateral eye closure in kittens",
+  "venue": "Journal of Physiology 206, 419-436",
+  "doi": "10.1113/jphysiol.1970.sp009022",
+  "url": "https://doi.org/10.1113/jphysiol.1970.sp009022",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "fatt1952",
+  "type": "paper",
+  "authors": "Fatt P, Katz B",
+  "year": 1952,
+  "title": "Spontaneous subthreshold activity at motor nerve endings",
+  "venue": "Journal of Physiology 117, 109-128",
+  "doi": "10.1113/jphysiol.1952.sp004735",
+  "url": "https://doi.org/10.1113/jphysiol.1952.sp004735",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "delcastillo1954",
+  "type": "paper",
+  "authors": "del Castillo J, Katz B",
+  "year": 1954,
+  "title": "Quantal components of the end-plate potential",
+  "venue": "Journal of Physiology 124, 560-573",
+  "doi": "10.1113/jphysiol.1954.sp005129",
+  "url": "https://doi.org/10.1113/jphysiol.1954.sp005129",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "nave2015",
+  "type": "paper",
+  "authors": "Nave G, Camerer C, McCullough M",
+  "year": 2015,
+  "title": "Does oxytocin increase trust in humans? A critical review of research",
+  "venue": "Perspectives on Psychological Science 10(6), 772-789",
+  "doi": "10.1177/1745691615600138",
+  "url": "https://doi.org/10.1177/1745691615600138",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "cortese2016",
+  "type": "paper",
+  "authors": "Cortese S et al.",
+  "year": 2016,
+  "title": "Neurofeedback for attention-deficit/hyperactivity disorder: meta-analysis of clinical and neuropsychological outcomes from randomized controlled trials",
+  "venue": "JAACAP 55(6), 444-455",
+  "doi": "10.1016/j.jaac.2016.03.007",
+  "url": "https://doi.org/10.1016/j.jaac.2016.03.007",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "horvath2015",
+  "type": "paper",
+  "authors": "Horvath JC, Forte JD, Carter O",
+  "year": 2015,
+  "title": "Quantitative review finds no evidence of cognitive effects in healthy populations from single-session transcranial direct current stimulation (tDCS)",
+  "venue": "Brain Stimulation 8(3), 535-550",
+  "doi": "10.1016/j.brs.2015.01.400",
+  "url": "https://doi.org/10.1016/j.brs.2015.01.400",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "boyden2005",
+  "type": "paper",
+  "authors": "Boyden ES, Zhang F, Bamberg E, Nagel G, Deisseroth K",
+  "year": 2005,
+  "title": "Millisecond-timescale, genetically targeted optical control of neural activity",
+  "venue": "Nature Neuroscience 8, 1263-1268",
+  "doi": "10.1038/nn1525",
+  "url": "https://doi.org/10.1038/nn1525",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "quiroga2005",
+  "type": "paper",
+  "authors": "Quiroga RQ, Reddy L, Kreiman G, Koch C, Fried I",
+  "year": 2005,
+  "title": "Invariant visual representation by single neurons in the human brain",
+  "venue": "Nature 435, 1102-1107",
+  "doi": "10.1038/nature03687",
+  "url": "https://doi.org/10.1038/nature03687",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "sutton1965",
+  "type": "paper",
+  "authors": "Sutton S, Braren M, Zubin J, John ER",
+  "year": 1965,
+  "title": "Evoked-potential correlates of stimulus uncertainty",
+  "venue": "Science 150(3700), 1187-1188",
+  "doi": "10.1126/science.150.3700.1187",
+  "url": "https://doi.org/10.1126/science.150.3700.1187",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "ocw913",
+  "type": "lecture",
+  "authors": "Kanwisher N",
+  "year": 2019,
+  "title": "MIT OCW 9.13 The Human Brain (Spring 2019), lecture videos",
+  "venue": "MIT OpenCourseWare",
+  "url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/",
+  "open_access": true,
+  "verified": false,
+  "note": "Lecture URLs taken from the course library (/library/courses), which lists them as confirmed; I did not re-open them.",
+  "lessons": [
+   "w3-l1",
+   "w4-l1",
+   "w5-l1",
+   "w5-l2",
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "ocw900sc",
+  "type": "lecture",
+  "authors": "Gabrieli J",
+  "year": 2011,
+  "title": "MIT OCW 9.00SC Introduction to Psychology, Lecture 3: Brain I",
+  "venue": "MIT OpenCourseWare",
+  "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/brain-i/",
+  "open_access": true,
+  "verified": true,
+  "note": "Page fetched; chapters include Brain overview (neurons, gross anatomy), Localization of Mental Functions, Hemispheric Specialization.",
+  "lessons": [
+   "w3-l3"
+  ]
+ }
+]

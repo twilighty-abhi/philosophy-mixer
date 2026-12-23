@@ -1,0 +1,1658 @@
+[
+ {
+  "id": "sep-stoicism",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Stoicism",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/stoicism/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w5-l1",
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "sep-epicurus",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Epicurus",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/epicurus/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w5-l3",
+   "w8-l2"
+  ]
+ },
+ {
+  "id": "sep-lucretius",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Lucretius",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/lucretius/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w5-l3",
+   "w8-l2"
+  ]
+ },
+ {
+  "id": "sep-existentialism",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Existentialism",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/existentialism/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w6-l1",
+   "w6-l2"
+  ]
+ },
+ {
+  "id": "sep-kierkegaard",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Kierkegaard",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/kierkegaard/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w6-l1"
+  ]
+ },
+ {
+  "id": "sep-nietzsche",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Friedrich Nietzsche",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/nietzsche/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w6-l1"
+  ]
+ },
+ {
+  "id": "sep-sartre",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Jean-Paul Sartre",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/sartre/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w6-l2"
+  ]
+ },
+ {
+  "id": "sep-beauvoir",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Simone de Beauvoir",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/beauvoir/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w6-l2"
+  ]
+ },
+ {
+  "id": "sep-camus",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Albert Camus",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/camus/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w6-l3"
+  ]
+ },
+ {
+  "id": "sep-buddha",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Buddha",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/buddha/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w7-l1"
+  ]
+ },
+ {
+  "id": "sep-abhidharma",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Abhidharma",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/abhidharma/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w7-l1"
+  ]
+ },
+ {
+  "id": "sep-hume",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "David Hume",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/hume/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w7-l1"
+  ]
+ },
+ {
+  "id": "sep-mind-indian-buddhism",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Mind in Indian Buddhist Philosophy",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/mind-indian-buddhism/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w7-l1"
+  ]
+ },
+ {
+  "id": "sep-shankara",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Adi Shankara",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/shankara/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w7-l3"
+  ]
+ },
+ {
+  "id": "sep-confucius",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Confucius",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/confucius/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w7-l3"
+  ]
+ },
+ {
+  "id": "sep-mencius",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Mencius",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/mencius/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w7-l3"
+  ]
+ },
+ {
+  "id": "sep-xunzi",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Xunzi",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/xunzi/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w7-l3"
+  ]
+ },
+ {
+  "id": "sep-zhuangzi",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Zhuangzi",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/zhuangzi/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w7-l3"
+  ]
+ },
+ {
+  "id": "sep-daoism",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Daoism",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/daoism/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w7-l3"
+  ]
+ },
+ {
+  "id": "sep-death",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Death",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/death/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w8-l2"
+  ]
+ },
+ {
+  "id": "sep-life-meaning",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "The Meaning of Life",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/life-meaning/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w8-l1"
+  ]
+ },
+ {
+  "id": "sep-hedonism",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Hedonism",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/hedonism/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w8-l1"
+  ]
+ },
+ {
+  "id": "sep-well-being",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Well-Being",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/well-being/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w8-l3"
+  ]
+ },
+ {
+  "id": "sep-aristotle-ethics",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Aristotle's Ethics",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/aristotle-ethics/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w8-l3"
+  ]
+ },
+ {
+  "id": "iep-stoicism",
+  "type": "web",
+  "authors": "Internet Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Stoicism",
+  "venue": "Internet Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://iep.utm.edu/stoicism/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "iep-advaita",
+  "type": "web",
+  "authors": "Internet Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Advaita Vedanta",
+  "venue": "Internet Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://iep.utm.edu/advaita-vedanta/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w7-l3"
+  ]
+ },
+ {
+  "id": "iep-camus",
+  "type": "web",
+  "authors": "Internet Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Albert Camus",
+  "venue": "Internet Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://iep.utm.edu/camus/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w6-l3"
+  ]
+ },
+ {
+  "id": "iep-kierkegaard",
+  "type": "web",
+  "authors": "Internet Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Soren Kierkegaard",
+  "venue": "Internet Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://iep.utm.edu/kierkega/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w6-l1"
+  ]
+ },
+ {
+  "id": "iep-sartre",
+  "type": "web",
+  "authors": "Internet Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Sartre: existentialism",
+  "venue": "Internet Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://iep.utm.edu/sartre-ex/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w6-l2"
+  ]
+ },
+ {
+  "id": "epictetus-enchiridion",
+  "type": "book",
+  "authors": "Epictetus",
+  "year": 125,
+  "title": "Enchiridion (The Handbook)",
+  "venue": "Project Gutenberg edition",
+  "doi": null,
+  "url": "https://www.gutenberg.org/ebooks/45109",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "marcus-meditations",
+  "type": "book",
+  "authors": "Marcus Aurelius",
+  "year": 175,
+  "title": "Meditations",
+  "venue": "Project Gutenberg edition",
+  "doi": null,
+  "url": "https://www.gutenberg.org/ebooks/2680",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "nietzsche-genealogy",
+  "type": "book",
+  "authors": "Friedrich Nietzsche",
+  "year": 1887,
+  "title": "On the Genealogy of Morals",
+  "venue": "Project Gutenberg edition",
+  "doi": null,
+  "url": "https://www.gutenberg.org/ebooks/52319",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w6-l1"
+  ]
+ },
+ {
+  "id": "ctext-mengzi",
+  "type": "web",
+  "authors": "Mencius (Mengzi)",
+  "year": null,
+  "title": "Mengzi, Chinese Text Project",
+  "venue": "Chinese Text Project",
+  "doi": null,
+  "url": "https://ctext.org/mengzi",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w7-l3"
+  ]
+ },
+ {
+  "id": "modernstoicism",
+  "type": "web",
+  "authors": "Modern Stoicism",
+  "year": null,
+  "title": "Modern Stoicism and Stoic Week",
+  "venue": "modernstoicism.com",
+  "doi": null,
+  "url": "https://modernstoicism.com/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w5-l1",
+   "w5-l2"
+  ],
+  "note": "Site confirmed (HTTP 200). Stoic Week figures were read from modernstoicism.com report pages and a Royal Holloway news release (2020)."
+ },
+ {
+  "id": "oyc-phil176",
+  "type": "lecture",
+  "authors": "Shelly Kagan",
+  "year": null,
+  "title": "PHIL 176 Death",
+  "venue": "Open Yale Courses",
+  "doi": null,
+  "url": "https://oyc.yale.edu/philosophy/phil-176",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w5-l3",
+   "w8-l2"
+  ]
+ },
+ {
+  "id": "seneca-letters",
+  "type": "book",
+  "authors": "Seneca",
+  "year": 65,
+  "title": "Letters to Lucilius; On Anger",
+  "venue": "Ancient text",
+  "doi": null,
+  "url": "https://openlibrary.org/works/OL21133541W",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ],
+  "note": "Existence of the work confirmed in Open Library (title, author, publication record). Passage-level wording not checked."
+ },
+ {
+  "id": "hadot1995",
+  "type": "book",
+  "authors": "Pierre Hadot",
+  "year": 1995,
+  "title": "Philosophy as a Way of Life",
+  "venue": "Blackwell",
+  "doi": null,
+  "url": "https://openlibrary.org/works/OL2743948W",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ],
+  "note": "Existence of the work confirmed in Open Library (title, author, publication record). Passage-level wording not checked. Used for the claim that Stoicism was practised as a way of life (not checked against the text)."
+ },
+ {
+  "id": "ellis1962",
+  "type": "book",
+  "authors": "Albert Ellis",
+  "year": 1962,
+  "title": "Reason and Emotion in Psychotherapy",
+  "venue": "Lyle Stuart",
+  "doi": null,
+  "url": "https://openlibrary.org/works/OL73275W",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ],
+  "note": "Existence of the work confirmed in Open Library (title, author, publication record). Passage-level wording not checked."
+ },
+ {
+  "id": "beck1976",
+  "type": "book",
+  "authors": "Aaron T. Beck",
+  "year": 1976,
+  "title": "Cognitive Therapy and the Emotional Disorders",
+  "venue": "International Universities Press",
+  "doi": null,
+  "url": "https://openlibrary.org/works/OL2903423W",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ],
+  "note": "Existence of the work confirmed in Open Library (title, author, publication record). Passage-level wording not checked."
+ },
+ {
+  "id": "epicurus-menoeceus",
+  "type": "book",
+  "authors": "Epicurus",
+  "year": -300,
+  "title": "Letter to Menoeceus",
+  "venue": "Ancient text (via Diogenes Laertius)",
+  "doi": null,
+  "url": "https://openlibrary.org/works/OL2149962W",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l3",
+   "w8-l2"
+  ],
+  "note": "Existence of the work confirmed in Open Library (title, author, publication record). Passage-level wording not checked."
+ },
+ {
+  "id": "lucretius-dnr",
+  "type": "book",
+  "authors": "Lucretius",
+  "year": -55,
+  "title": "De Rerum Natura (On the Nature of Things)",
+  "venue": "Ancient poem",
+  "doi": null,
+  "url": "https://openlibrary.org/works/OL1548597W",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l3",
+   "w8-l2"
+  ],
+  "note": "Existence of the work confirmed in Open Library (title, author, publication record). Passage-level wording not checked."
+ },
+ {
+  "id": "nietzsche-gay-science",
+  "type": "book",
+  "authors": "Friedrich Nietzsche",
+  "year": 1882,
+  "title": "The Gay Science",
+  "venue": "Book",
+  "doi": null,
+  "url": "https://openlibrary.org/works/OL46909649W",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l1"
+  ],
+  "note": "Existence of the work confirmed in Open Library (title, author, publication record). Passage-level wording not checked."
+ },
+ {
+  "id": "kierkegaard-sickness",
+  "type": "book",
+  "authors": "Soren Kierkegaard",
+  "year": 1849,
+  "title": "The Sickness unto Death",
+  "venue": "Book",
+  "doi": null,
+  "url": "https://openlibrary.org/works/OL43091763W",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l1"
+  ],
+  "note": "Existence of the work confirmed in Open Library (title, author, publication record). Passage-level wording not checked."
+ },
+ {
+  "id": "sartre1946",
+  "type": "book",
+  "authors": "Jean-Paul Sartre",
+  "year": 1946,
+  "title": "Existentialism Is a Humanism",
+  "venue": "Book (lecture)",
+  "doi": null,
+  "url": "https://openlibrary.org/works/OL1161181W",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l2"
+  ],
+  "note": "Existence of the work confirmed in Open Library (title, author, publication record). Passage-level wording not checked."
+ },
+ {
+  "id": "beauvoir1947",
+  "type": "book",
+  "authors": "Simone de Beauvoir",
+  "year": 1947,
+  "title": "The Ethics of Ambiguity",
+  "venue": "Book",
+  "doi": null,
+  "url": "https://openlibrary.org/works/OL35304143W",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l2"
+  ],
+  "note": "Existence of the work confirmed in Open Library (title, author, publication record). Passage-level wording not checked."
+ },
+ {
+  "id": "camus1942",
+  "type": "book",
+  "authors": "Albert Camus",
+  "year": 1942,
+  "title": "The Myth of Sisyphus",
+  "venue": "Book",
+  "doi": null,
+  "url": "https://openlibrary.org/works/OL1230690W",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l3"
+  ],
+  "note": "Existence of the work confirmed in Open Library (title, author, publication record). Passage-level wording not checked."
+ },
+ {
+  "id": "yalom1980",
+  "type": "book",
+  "authors": "Irvin D. Yalom",
+  "year": 1980,
+  "title": "Existential Psychotherapy",
+  "venue": "Basic Books",
+  "doi": null,
+  "url": "https://openlibrary.org/works/OL2680413W",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l3"
+  ],
+  "note": "Existence of the work confirmed in Open Library (title, author, publication record). Passage-level wording not checked."
+ },
+ {
+  "id": "frankl1946",
+  "type": "book",
+  "authors": "Viktor E. Frankl",
+  "year": 1946,
+  "title": "Man's Search for Meaning",
+  "venue": "Book",
+  "doi": null,
+  "url": "https://openlibrary.org/works/OL24557376W",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l3",
+   "w8-l1"
+  ],
+  "note": "Existence of the work confirmed in Open Library (title, author, publication record). Passage-level wording not checked. The Open Library record found was the young-adults edition; the German original date 1946 was not checked."
+ },
+ {
+  "id": "hume1739",
+  "type": "book",
+  "authors": "David Hume",
+  "year": 1739,
+  "title": "A Treatise of Human Nature",
+  "venue": "Book",
+  "doi": null,
+  "url": "https://openlibrary.org/works/OL93569W",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w7-l1"
+  ],
+  "note": "Existence of the work confirmed in Open Library (title, author, publication record). Passage-level wording not checked."
+ },
+ {
+  "id": "parfit1984",
+  "type": "book",
+  "authors": "Derek Parfit",
+  "year": 1984,
+  "title": "Reasons and Persons",
+  "venue": "Oxford University Press",
+  "doi": null,
+  "url": "https://openlibrary.org/works/OL3153829W",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w7-l1"
+  ],
+  "note": "Existence of the work confirmed in Open Library (title, author, publication record). Passage-level wording not checked."
+ },
+ {
+  "id": "segal2002",
+  "type": "book",
+  "authors": "Z. V. Segal, J. M. G. Williams, J. D. Teasdale",
+  "year": 2002,
+  "title": "Mindfulness-Based Cognitive Therapy for Depression",
+  "venue": "Guilford Press",
+  "doi": null,
+  "url": "https://openlibrary.org/works/OL18592263W",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w7-l2"
+  ],
+  "note": "Existence of the work confirmed in Open Library (title, author, publication record). Passage-level wording not checked. Open Library lists 2001 for the first record; 2002 is the usual Guilford copyright year."
+ },
+ {
+  "id": "slingerland2003",
+  "type": "book",
+  "authors": "Edward Slingerland",
+  "year": 2003,
+  "title": "Effortless Action",
+  "venue": "Oxford University Press",
+  "doi": null,
+  "url": "https://openlibrary.org/works/OL8003873W",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w7-l3"
+  ],
+  "note": "Existence of the work confirmed in Open Library (title, author, publication record). Passage-level wording not checked."
+ },
+ {
+  "id": "nozick1974",
+  "type": "book",
+  "authors": "Robert Nozick",
+  "year": 1974,
+  "title": "Anarchy, State, and Utopia",
+  "venue": "Basic Books",
+  "doi": null,
+  "url": "https://openlibrary.org/works/OL3336954W",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w8-l1"
+  ],
+  "note": "Existence of the work confirmed in Open Library (title, author, publication record). Passage-level wording not checked."
+ },
+ {
+  "id": "wolf2010",
+  "type": "book",
+  "authors": "Susan Wolf",
+  "year": 2010,
+  "title": "Meaning in Life and Why It Matters",
+  "venue": "Princeton University Press",
+  "doi": null,
+  "url": "https://openlibrary.org/works/OL15596616W",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w8-l1"
+  ],
+  "note": "Existence of the work confirmed in Open Library (title, author, publication record). Passage-level wording not checked."
+ },
+ {
+  "id": "becker1973",
+  "type": "book",
+  "authors": "Ernest Becker",
+  "year": 1973,
+  "title": "The Denial of Death",
+  "venue": "Free Press",
+  "doi": null,
+  "url": "https://openlibrary.org/works/OL154572W",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w8-l2"
+  ],
+  "note": "Existence of the work confirmed in Open Library (title, author, publication record). Passage-level wording not checked."
+ },
+ {
+  "id": "williams1973",
+  "type": "book",
+  "authors": "Bernard Williams",
+  "year": 1973,
+  "title": "The Makropulos case: reflections on the tedium of immortality (in Problems of the Self)",
+  "venue": "Cambridge University Press",
+  "doi": null,
+  "url": "https://openlibrary.org/works/OL19559607W",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w8-l2"
+  ],
+  "note": "Existence of the work confirmed in Open Library (title, author, publication record). Passage-level wording not checked. Open Library lists a 1976 date for the collection; 1973 is retained as the usual date of Problems of the Self but is not independently confirmed."
+ },
+ {
+  "id": "aristotle-ne",
+  "type": "book",
+  "authors": "Aristotle",
+  "year": -340,
+  "title": "Nicomachean Ethics",
+  "venue": "Ancient text",
+  "doi": null,
+  "url": "https://openlibrary.org/works/OL8273964W",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w8-l3"
+  ],
+  "note": "Existence of the work confirmed in Open Library (title, author, publication record). Passage-level wording not checked."
+ },
+ {
+  "id": "waldinger2023",
+  "type": "book",
+  "authors": "R. Waldinger, M. Schulz",
+  "year": 2023,
+  "title": "The Good Life",
+  "venue": "Simon & Schuster",
+  "doi": null,
+  "url": "https://openlibrary.org/works/OL43137740W",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w8-l3"
+  ],
+  "note": "Existence of the work confirmed in Open Library (title, author, publication record). Passage-level wording not checked."
+ },
+ {
+  "id": "hofmann2012",
+  "type": "paper",
+  "authors": "S. G. Hofmann et al.",
+  "year": 2012,
+  "title": "The efficacy of cognitive behavioral therapy: a review of meta-analyses",
+  "venue": "Cognitive Therapy and Research",
+  "doi": "10.1007/s10608-012-9476-1",
+  "url": "https://doi.org/10.1007/s10608-012-9476-1",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "karl2022",
+  "type": "paper",
+  "authors": "J. A. Karl et al.",
+  "year": 2022,
+  "title": "Misunderstood Stoicism: the negative association between Stoic ideology and well-being",
+  "venue": "Journal of Happiness Studies",
+  "doi": "10.1007/s10902-022-00563-w",
+  "url": "https://doi.org/10.1007/s10902-022-00563-w",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "brickman1978",
+  "type": "paper",
+  "authors": "P. Brickman, D. Coates, R. Janoff-Bulman",
+  "year": 1978,
+  "title": "Lottery winners and accident victims: is happiness relative?",
+  "venue": "Journal of Personality and Social Psychology",
+  "doi": "10.1037/0022-3514.36.8.917",
+  "url": "https://doi.org/10.1037/0022-3514.36.8.917",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "kahneman2010",
+  "type": "paper",
+  "authors": "D. Kahneman, A. Deaton",
+  "year": 2010,
+  "title": "High income improves evaluation of life but not emotional well-being",
+  "venue": "PNAS",
+  "doi": "10.1073/pnas.1011492107",
+  "url": "https://doi.org/10.1073/pnas.1011492107",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l3",
+   "w8-l3"
+  ]
+ },
+ {
+  "id": "killingsworth2023",
+  "type": "paper",
+  "authors": "M. A. Killingsworth, D. Kahneman, B. Mellers",
+  "year": 2023,
+  "title": "Income and emotional well-being: a conflict resolved",
+  "venue": "PNAS",
+  "doi": "10.1073/pnas.2208661120",
+  "url": "https://doi.org/10.1073/pnas.2208661120",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l3",
+   "w8-l3"
+  ]
+ },
+ {
+  "id": "holtlunstad2010",
+  "type": "paper",
+  "authors": "J. Holt-Lunstad, T. B. Smith, J. B. Layton",
+  "year": 2010,
+  "title": "Social relationships and mortality risk: a meta-analytic review",
+  "venue": "PLoS Medicine",
+  "doi": "10.1371/journal.pmed.1000316",
+  "url": "https://doi.org/10.1371/journal.pmed.1000316",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l3",
+   "w8-l3"
+  ]
+ },
+ {
+  "id": "seery2010",
+  "type": "paper",
+  "authors": "M. D. Seery, E. A. Holman, R. C. Silver",
+  "year": 2010,
+  "title": "Whatever does not kill us: cumulative lifetime adversity, vulnerability, and resilience",
+  "venue": "Journal of Personality and Social Psychology",
+  "doi": "10.1037/a0021344",
+  "url": "https://doi.org/10.1037/a0021344",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l1"
+  ]
+ },
+ {
+  "id": "tedeschi1996",
+  "type": "paper",
+  "authors": "R. G. Tedeschi, L. G. Calhoun",
+  "year": 1996,
+  "title": "The Posttraumatic Growth Inventory: measuring the positive legacy of trauma",
+  "venue": "Journal of Traumatic Stress",
+  "doi": "10.1002/jts.2490090305",
+  "url": "https://doi.org/10.1002/jts.2490090305",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l1"
+  ]
+ },
+ {
+  "id": "iyengar2000",
+  "type": "paper",
+  "authors": "S. S. Iyengar, M. R. Lepper",
+  "year": 2000,
+  "title": "When choice is demotivating: can one desire too much of a good thing?",
+  "venue": "Journal of Personality and Social Psychology",
+  "doi": "10.1037/0022-3514.79.6.995",
+  "url": "https://doi.org/10.1037/0022-3514.79.6.995",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l2"
+  ]
+ },
+ {
+  "id": "scheibehenne2010",
+  "type": "paper",
+  "authors": "B. Scheibehenne, R. Greifeneder, P. M. Todd",
+  "year": 2010,
+  "title": "Can there ever be too many options? A meta-analytic review of choice overload",
+  "venue": "Journal of Consumer Research",
+  "doi": "10.1086/651235",
+  "url": "https://doi.org/10.1086/651235",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l2"
+  ]
+ },
+ {
+  "id": "chernev2015",
+  "type": "paper",
+  "authors": "A. Chernev, U. Bockenholt, J. Goodman",
+  "year": 2015,
+  "title": "Choice overload: a conceptual review and meta-analysis",
+  "venue": "Journal of Consumer Psychology",
+  "doi": "10.1016/j.jcps.2014.08.002",
+  "url": "https://doi.org/10.1016/j.jcps.2014.08.002",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l2"
+  ]
+ },
+ {
+  "id": "vos2015",
+  "type": "paper",
+  "authors": "J. Vos, M. Craig, M. Cooper",
+  "year": 2015,
+  "title": "Existential therapies: a meta-analysis of their effects on psychological outcomes",
+  "venue": "Journal of Consulting and Clinical Psychology",
+  "doi": "10.1037/a0037167",
+  "url": "https://doi.org/10.1037/a0037167",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l3"
+  ]
+ },
+ {
+  "id": "killingsworth2010",
+  "type": "paper",
+  "authors": "M. A. Killingsworth, D. T. Gilbert",
+  "year": 2010,
+  "title": "A wandering mind is an unhappy mind",
+  "venue": "Science",
+  "doi": "10.1126/science.1192439",
+  "url": "https://doi.org/10.1126/science.1192439",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w7-l1"
+  ]
+ },
+ {
+  "id": "dahl2015",
+  "type": "paper",
+  "authors": "C. J. Dahl, A. Lutz, R. J. Davidson",
+  "year": 2015,
+  "title": "Reconstructing and deconstructing the self: cognitive mechanisms in meditation practice",
+  "venue": "Trends in Cognitive Sciences",
+  "doi": "10.1016/j.tics.2015.07.001",
+  "url": "https://doi.org/10.1016/j.tics.2015.07.001",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w7-l1"
+  ]
+ },
+ {
+  "id": "kabatzinn1982",
+  "type": "paper",
+  "authors": "J. Kabat-Zinn",
+  "year": 1982,
+  "title": "An outpatient program in behavioral medicine for chronic pain patients based on the practice of mindfulness meditation",
+  "venue": "General Hospital Psychiatry",
+  "doi": "10.1016/0163-8343(82)90026-3",
+  "url": "https://doi.org/10.1016/0163-8343(82)90026-3",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w7-l2"
+  ]
+ },
+ {
+  "id": "goyal2014",
+  "type": "paper",
+  "authors": "M. Goyal et al.",
+  "year": 2014,
+  "title": "Meditation programs for psychological stress and well-being: a systematic review and meta-analysis",
+  "venue": "JAMA Internal Medicine",
+  "doi": "10.1001/jamainternmed.2013.13018",
+  "url": "https://doi.org/10.1001/jamainternmed.2013.13018",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w7-l2"
+  ]
+ },
+ {
+  "id": "kuyken2016",
+  "type": "paper",
+  "authors": "W. Kuyken et al.",
+  "year": 2016,
+  "title": "Efficacy of mindfulness-based cognitive therapy in prevention of depressive relapse: an individual patient data meta-analysis",
+  "venue": "JAMA Psychiatry",
+  "doi": "10.1001/jamapsychiatry.2016.0076",
+  "url": "https://doi.org/10.1001/jamapsychiatry.2016.0076",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w7-l2"
+  ]
+ },
+ {
+  "id": "kuyken2015",
+  "type": "paper",
+  "authors": "W. Kuyken et al.",
+  "year": 2015,
+  "title": "Effectiveness and cost-effectiveness of mindfulness-based cognitive therapy compared with maintenance antidepressant treatment in the prevention of depressive relapse (PREVENT)",
+  "venue": "The Lancet",
+  "doi": "10.1016/S0140-6736(14)62222-4",
+  "url": "https://doi.org/10.1016/S0140-6736(14)62222-4",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w7-l2"
+  ]
+ },
+ {
+  "id": "galante2021",
+  "type": "paper",
+  "authors": "J. Galante et al.",
+  "year": 2021,
+  "title": "Mindfulness-based programmes for mental health promotion in adults in non-clinical settings: a systematic review and meta-analysis of randomised controlled trials",
+  "venue": "PLOS Medicine",
+  "doi": "10.1371/journal.pmed.1003481",
+  "url": "https://doi.org/10.1371/journal.pmed.1003481",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w7-l2"
+  ]
+ },
+ {
+  "id": "vandam2018",
+  "type": "paper",
+  "authors": "N. T. Van Dam et al.",
+  "year": 2018,
+  "title": "Mind the hype: a critical evaluation and prescriptive agenda for research on mindfulness and meditation",
+  "venue": "Perspectives on Psychological Science",
+  "doi": "10.1177/1745691617709589",
+  "url": "https://doi.org/10.1177/1745691617709589",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w7-l2"
+  ]
+ },
+ {
+  "id": "montero2022",
+  "type": "paper",
+  "authors": "J. Montero-Marin et al.",
+  "year": 2022,
+  "title": "School-based mindfulness training in early adolescence: what works, for whom and how in the MYRIAD trial?",
+  "venue": "Evidence-Based Mental Health",
+  "doi": "10.1136/ebmental-2022-300439",
+  "url": "https://doi.org/10.1136/ebmental-2022-300439",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w7-l2"
+  ]
+ },
+ {
+  "id": "kral2022",
+  "type": "paper",
+  "authors": "T. R. A. Kral et al.",
+  "year": 2022,
+  "title": "Absence of structural brain changes from mindfulness-based stress reduction: two combined randomized controlled trials",
+  "venue": "Science Advances",
+  "doi": "10.1126/sciadv.abk3316",
+  "url": "https://doi.org/10.1126/sciadv.abk3316",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w7-l2"
+  ]
+ },
+ {
+  "id": "holzel2011",
+  "type": "paper",
+  "authors": "B. K. Holzel et al.",
+  "year": 2011,
+  "title": "Mindfulness practice leads to increases in regional brain gray matter density",
+  "venue": "Psychiatry Research: Neuroimaging",
+  "doi": "10.1016/j.pscychresns.2010.08.006",
+  "url": "https://doi.org/10.1016/j.pscychresns.2010.08.006",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w7-l2"
+  ]
+ },
+ {
+  "id": "schlosser2019",
+  "type": "paper",
+  "authors": "M. Schlosser et al.",
+  "year": 2019,
+  "title": "Unpleasant meditation-related experiences in regular meditators: prevalence, predictors, and conceptual considerations",
+  "venue": "PLOS ONE",
+  "doi": "10.1371/journal.pone.0216643",
+  "url": "https://doi.org/10.1371/journal.pone.0216643",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w7-l2"
+  ]
+ },
+ {
+  "id": "linehan1991",
+  "type": "paper",
+  "authors": "M. M. Linehan et al.",
+  "year": 1991,
+  "title": "Cognitive-behavioral treatment of chronically parasuicidal borderline patients",
+  "venue": "Archives of General Psychiatry",
+  "doi": "10.1001/archpsyc.1991.01810360024003",
+  "url": "https://doi.org/10.1001/archpsyc.1991.01810360024003",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w7-l2"
+  ]
+ },
+ {
+  "id": "hamlin2007",
+  "type": "paper",
+  "authors": "J. K. Hamlin, K. Wynn, P. Bloom",
+  "year": 2007,
+  "title": "Social evaluation by preverbal infants",
+  "venue": "Nature",
+  "doi": "10.1038/nature06288",
+  "url": "https://doi.org/10.1038/nature06288",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w7-l3"
+  ]
+ },
+ {
+  "id": "margoni2018",
+  "type": "paper",
+  "authors": "F. Margoni, L. Surian",
+  "year": 2018,
+  "title": "Infants' evaluation of prosocial and antisocial agents: a meta-analysis",
+  "venue": "Developmental Psychology",
+  "doi": "10.1037/dev0000538",
+  "url": "https://doi.org/10.1037/dev0000538",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w7-l3"
+  ]
+ },
+ {
+  "id": "markus1991",
+  "type": "paper",
+  "authors": "H. R. Markus, S. Kitayama",
+  "year": 1991,
+  "title": "Culture and the self: implications for cognition, emotion, and motivation",
+  "venue": "Psychological Review",
+  "doi": "10.1037/0033-295X.98.2.224",
+  "url": "https://doi.org/10.1037/0033-295X.98.2.224",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w7-l3"
+  ]
+ },
+ {
+  "id": "nisbett2001",
+  "type": "paper",
+  "authors": "R. E. Nisbett, K. Peng, I. Choi, A. Norenzayan",
+  "year": 2001,
+  "title": "Culture and systems of thought: holistic versus analytic cognition",
+  "venue": "Psychological Review",
+  "doi": "10.1037/0033-295X.108.2.291",
+  "url": "https://doi.org/10.1037/0033-295X.108.2.291",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w7-l3"
+  ]
+ },
+ {
+  "id": "henrich2010",
+  "type": "paper",
+  "authors": "J. Henrich, S. J. Heine, A. Norenzayan",
+  "year": 2010,
+  "title": "The weirdest people in the world?",
+  "venue": "Behavioral and Brain Sciences",
+  "doi": "10.1017/S0140525X0999152X",
+  "url": "https://doi.org/10.1017/S0140525X0999152X",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w7-l3"
+  ]
+ },
+ {
+  "id": "vignoles2016",
+  "type": "paper",
+  "authors": "V. L. Vignoles et al.",
+  "year": 2016,
+  "title": "Beyond the 'east-west' dichotomy: global variation in cultural models of selfhood",
+  "venue": "Journal of Experimental Psychology: General",
+  "doi": "10.1037/xge0000175",
+  "url": "https://doi.org/10.1037/xge0000175",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w7-l3"
+  ]
+ },
+ {
+  "id": "steger2006",
+  "type": "paper",
+  "authors": "M. F. Steger et al.",
+  "year": 2006,
+  "title": "The Meaning in Life Questionnaire: assessing the presence of and search for meaning in life",
+  "venue": "Journal of Counseling Psychology",
+  "doi": "10.1037/0022-0167.53.1.80",
+  "url": "https://doi.org/10.1037/0022-0167.53.1.80",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w8-l1"
+  ]
+ },
+ {
+  "id": "baumeister2013",
+  "type": "paper",
+  "authors": "R. F. Baumeister, K. D. Vohs, J. L. Aaker, E. N. Garbinsky",
+  "year": 2013,
+  "title": "Some key differences between a happy life and a meaningful life",
+  "venue": "Journal of Positive Psychology",
+  "doi": "10.1080/17439760.2013.830764",
+  "url": "https://doi.org/10.1080/17439760.2013.830764",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w8-l1"
+  ]
+ },
+ {
+  "id": "king2006",
+  "type": "paper",
+  "authors": "L. A. King, J. A. Hicks, J. L. Krull, A. K. Del Gaiso",
+  "year": 2006,
+  "title": "Positive affect and the experience of meaning in life",
+  "venue": "Journal of Personality and Social Psychology",
+  "doi": "10.1037/0022-3514.90.1.179",
+  "url": "https://doi.org/10.1037/0022-3514.90.1.179",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w8-l1"
+  ]
+ },
+ {
+  "id": "heintzelman2014",
+  "type": "paper",
+  "authors": "S. J. Heintzelman, L. A. King",
+  "year": 2014,
+  "title": "Life is pretty meaningful",
+  "venue": "American Psychologist",
+  "doi": "10.1037/a0035049",
+  "url": "https://doi.org/10.1037/a0035049",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w8-l1"
+  ]
+ },
+ {
+  "id": "debrigard2010",
+  "type": "paper",
+  "authors": "F. De Brigard",
+  "year": 2010,
+  "title": "If you like it, does it matter if it's real?",
+  "venue": "Philosophical Psychology",
+  "doi": "10.1080/09515080903532290",
+  "url": "https://doi.org/10.1080/09515080903532290",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w8-l1"
+  ]
+ },
+ {
+  "id": "nagel1970",
+  "type": "paper",
+  "authors": "T. Nagel",
+  "year": 1970,
+  "title": "Death",
+  "venue": "Nous",
+  "doi": "10.2307/2214297",
+  "url": "https://doi.org/10.2307/2214297",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w8-l2"
+  ]
+ },
+ {
+  "id": "greenberg1990",
+  "type": "paper",
+  "authors": "J. Greenberg et al.",
+  "year": 1990,
+  "title": "Evidence for terror management theory II: the effects of mortality salience on reactions to those who threaten or bolster the cultural worldview",
+  "venue": "Journal of Personality and Social Psychology",
+  "doi": "10.1037/0022-3514.58.2.308",
+  "url": "https://doi.org/10.1037/0022-3514.58.2.308",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w8-l2"
+  ],
+  "note": "TMT II (1990); Crossref confirmed. The judges experiment is in Rosenblatt et al. 1989 (rosenblatt1989), not here."
+ },
+ {
+  "id": "burke2010",
+  "type": "paper",
+  "authors": "B. L. Burke, A. Martens, E. H. Faucher",
+  "year": 2010,
+  "title": "Two decades of terror management theory: a meta-analysis of mortality salience research",
+  "venue": "Personality and Social Psychology Review",
+  "doi": "10.1177/1088868309352321",
+  "url": "https://doi.org/10.1177/1088868309352321",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w8-l2"
+  ]
+ },
+ {
+  "id": "klein2022ml4",
+  "type": "paper",
+  "authors": "R. A. Klein et al.",
+  "year": 2022,
+  "title": "Many Labs 4: failure to replicate mortality salience effect with and without original author involvement",
+  "venue": "Collabra: Psychology",
+  "doi": "10.1525/collabra.35271",
+  "url": "https://doi.org/10.1525/collabra.35271",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w8-l2"
+  ],
+  "note": "Abstract confirmed: 21 labs, 2,220 participants, replicating Greenberg et al. 1994."
+ },
+ {
+  "id": "ryan2001",
+  "type": "paper",
+  "authors": "R. M. Ryan, E. L. Deci",
+  "year": 2001,
+  "title": "On happiness and human potentials: a review of research on hedonic and eudaimonic well-being",
+  "venue": "Annual Review of Psychology",
+  "doi": "10.1146/annurev.psych.52.1.141",
+  "url": "https://doi.org/10.1146/annurev.psych.52.1.141",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w8-l3"
+  ]
+ },
+ {
+  "id": "robertson2018",
+  "type": "chapter",
+  "authors": "D. Robertson",
+  "year": 2018,
+  "title": "Stoicism and Ellis's rational therapy (REBT)",
+  "venue": "The Philosophy of Cognitive-Behavioural Therapy (CBT), Routledge",
+  "doi": "10.4324/9780429482748-6",
+  "url": "https://doi.org/10.4324/9780429482748-6",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ],
+  "note": "Crossref record confirmed (book chapter, Robertson, 2018). Chapter text not read."
+ },
+ {
+  "id": "rosenblatt1989",
+  "type": "paper",
+  "authors": "A. Rosenblatt, J. Greenberg, S. Solomon, T. Pyszczynski, D. Lyon",
+  "year": 1989,
+  "title": "Evidence for terror management theory: I. The effects of mortality salience on reactions to those who violate or uphold cultural values",
+  "venue": "Journal of Personality and Social Psychology 57(4), 681-690",
+  "doi": "10.1037/0022-3514.57.4.681",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2795438/",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w8-l2"
+  ],
+  "note": "Abstract confirmed on PubMed. Contains the municipal-judges experiment (Experiment 1)."
+ },
+ {
+  "id": "oyc-phil181-l8",
+  "type": "lecture",
+  "authors": "Tamar Gendler",
+  "year": null,
+  "title": "PHIL 181 Lecture 8: Flourishing and Detachment",
+  "venue": "Open Yale Courses",
+  "doi": null,
+  "url": "https://oyc.yale.edu/philosophy/phil-181/lecture-8",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w5-l1",
+   "w5-l2"
+  ],
+  "note": "Page confirmed; covers Epictetus's Handbook, Boethius, Stockdale."
+ },
+ {
+  "id": "oyc-phil176-l17",
+  "type": "lecture",
+  "authors": "Shelly Kagan",
+  "year": null,
+  "title": "PHIL 176 Lecture 17: The Badness of Death, Part II: The Deprivation Account",
+  "venue": "Open Yale Courses",
+  "doi": null,
+  "url": "https://oyc.yale.edu/philosophy/phil-176/lecture-17",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w5-l3",
+   "w8-l2"
+  ],
+  "note": "Page confirmed; covers the deprivation account and Epicurus's argument; Nagel only on the reading list."
+ },
+ {
+  "id": "oyc-psyc110-l20",
+  "type": "lecture",
+  "authors": "Paul Bloom",
+  "year": null,
+  "title": "PSYC 110 Lecture 20: The Good Life: Happiness",
+  "venue": "Open Yale Courses",
+  "doi": null,
+  "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-20",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w8-l3"
+  ],
+  "note": "Page title confirmed (HTTP 200); content not read."
+ },
+ {
+  "id": "crashcourse-16",
+  "type": "lecture",
+  "authors": "Crash Course Philosophy",
+  "year": null,
+  "title": "Existentialism: Crash Course Philosophy #16",
+  "venue": "Crash Course",
+  "doi": null,
+  "url": "https://thecrashcourse.com/courses/existentialism-crash-course-philosophy-16/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w6-l2"
+  ],
+  "note": "Page confirmed; description names Sartre only."
+ },
+ {
+  "id": "crashcourse-17",
+  "type": "lecture",
+  "authors": "Crash Course Philosophy",
+  "year": null,
+  "title": "Perspectives on Death: Crash Course Philosophy #17",
+  "venue": "Crash Course",
+  "doi": null,
+  "url": "https://thecrashcourse.com/courses/perspectives-on-death-crash-course-philosophy-17/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w8-l2",
+   "w7-l3"
+  ],
+  "note": "Page confirmed; description names Socrates, Epicurus, Zhuangzi and Nagel."
+ },
+ {
+  "id": "crashcourse-46",
+  "type": "lecture",
+  "authors": "Crash Course Philosophy",
+  "year": null,
+  "title": "What Is A Good Life?: Crash Course Philosophy #46",
+  "venue": "Crash Course",
+  "doi": null,
+  "url": "https://thecrashcourse.com/courses/what-is-a-good-life-crash-course-philosophy-46/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w6-l3",
+   "w8-l1",
+   "w8-l3"
+  ],
+  "note": "Page confirmed; covers Sisyphus, Nozick's experience machine, Aristotle."
+ }
+]

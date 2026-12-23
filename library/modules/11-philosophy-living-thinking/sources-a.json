@@ -1,0 +1,1773 @@
+[
+ {
+  "id": "toulmin1958",
+  "type": "book",
+  "authors": "Toulmin, S.",
+  "year": 1958,
+  "title": "The Uses of Argument",
+  "venue": "Cambridge University Press",
+  "doi": null,
+  "url": "https://openlibrary.org/works/OL18421383W",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ],
+  "verification_note": "Book exists: Open Library lists Cambridge University Press 1958; six-part model confirmed on Wikipedia (Toulmin model of argument). Book not read."
+ },
+ {
+  "id": "evans1983",
+  "type": "paper",
+  "authors": "Evans, J. St. B. T.; Barston, J. L.; Pollard, P.",
+  "year": 1983,
+  "title": "On the conflict between logic and belief in syllogistic reasoning",
+  "venue": "Memory & Cognition 11:295-306",
+  "doi": "10.3758/BF03196976",
+  "url": "https://doi.org/10.3758/BF03196976",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l1",
+   "w1-l2"
+  ],
+  "verification_note": "Citation and title confirmed; paper text not opened; figures from secondary sources."
+ },
+ {
+  "id": "wason1968",
+  "type": "paper",
+  "authors": "Wason, P. C.",
+  "year": 1968,
+  "title": "Reasoning about a rule",
+  "venue": "Quarterly Journal of Experimental Psychology 20(3):273-281",
+  "doi": "10.1080/14640746808400161",
+  "url": "https://doi.org/10.1080/14640746808400161",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ],
+  "verification_note": "Citation only; paper not opened; sample size unconfirmed."
+ },
+ {
+  "id": "griggs1982",
+  "type": "paper",
+  "authors": "Griggs, R. A.; Cox, J. R.",
+  "year": 1982,
+  "title": "The elusive thematic-materials effect in Wason's selection task",
+  "venue": "British Journal of Psychology 73:407-420",
+  "doi": "10.1111/j.2044-8295.1982.tb01823.x",
+  "url": "https://doi.org/10.1111/j.2044-8295.1982.tb01823.x",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "cosmides1989",
+  "type": "paper",
+  "authors": "Cosmides, L.",
+  "year": 1989,
+  "title": "The logic of social exchange: has natural selection shaped how humans reason?",
+  "venue": "Cognition 31:187-276",
+  "doi": "10.1016/0010-0277(89)90023-1",
+  "url": "https://doi.org/10.1016/0010-0277(89)90023-1",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "hahn2007",
+  "type": "paper",
+  "authors": "Hahn, U.; Oaksford, M.",
+  "year": 2007,
+  "title": "The rationality of informal argumentation: a Bayesian approach to reasoning fallacies",
+  "venue": "Psychological Review 114:704-732",
+  "doi": "10.1037/0033-295X.114.3.704",
+  "url": "https://doi.org/10.1037/0033-295X.114.3.704",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "tversky1983",
+  "type": "paper",
+  "authors": "Tversky, A.; Kahneman, D.",
+  "year": 1983,
+  "title": "Extensional versus intuitive reasoning: the conjunction fallacy in probability judgment",
+  "venue": "Psychological Review 90:293-315",
+  "doi": "10.1037/0033-295X.90.4.293",
+  "url": "https://doi.org/10.1037/0033-295X.90.4.293",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "walton1995",
+  "type": "book",
+  "authors": "Walton, D.",
+  "year": 1995,
+  "title": "A Pragmatic Theory of Fallacy",
+  "venue": "University of Alabama Press",
+  "doi": null,
+  "url": "https://openlibrary.org/works/OL14852710W",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ],
+  "verification_note": "Open Library lists University of Alabama Press 1995. Book not read; dialogue approach described in SEP Informal logic and Fallacies."
+ },
+ {
+  "id": "hamblin1970",
+  "type": "book",
+  "authors": "Hamblin, C. L.",
+  "year": 1970,
+  "title": "Fallacies",
+  "venue": "Methuen",
+  "doi": null,
+  "url": "https://openlibrary.org/works/OL3643674W",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ],
+  "verification_note": "Open Library lists Methuen 1970; SEP Fallacies quotes his critique of the standard treatment."
+ },
+ {
+  "id": "nisbett1987",
+  "type": "paper",
+  "authors": "Nisbett, R. E.; Fong, G. T.; Lehman, D. R.; Cheng, P. W.",
+  "year": 1987,
+  "title": "Teaching reasoning",
+  "venue": "Science 238:625-631",
+  "doi": "10.1126/science.3672116",
+  "url": "https://doi.org/10.1126/science.3672116",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "abrami2015",
+  "type": "paper",
+  "authors": "Abrami, P. C. et al.",
+  "year": 2015,
+  "title": "Strategies for teaching students to think critically: a meta-analysis",
+  "venue": "Review of Educational Research 85(2):275-314",
+  "doi": "10.3102/0034654314551063",
+  "url": "https://doi.org/10.3102/0034654314551063",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "vangelder2005",
+  "type": "paper",
+  "authors": "van Gelder, T.",
+  "year": 2005,
+  "title": "Teaching critical thinking: some lessons from cognitive science",
+  "venue": "College Teaching 53(1):41-48",
+  "doi": "10.3200/CTCH.53.1.41-48",
+  "url": "https://doi.org/10.3200/CTCH.53.1.41-48",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "mercier2011",
+  "type": "paper",
+  "authors": "Mercier, H.; Sperber, D.",
+  "year": 2011,
+  "title": "Why do humans reason? Arguments for an argumentative theory",
+  "venue": "Behavioral and Brain Sciences 34(2):57-74",
+  "doi": "10.1017/S0140525X10000968",
+  "url": "https://doi.org/10.1017/S0140525X10000968",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "willingham2007",
+  "type": "paper",
+  "authors": "Willingham, D. T.",
+  "year": 2007,
+  "title": "Critical thinking: why is it so hard to teach?",
+  "venue": "American Educator, Summer 2007 (31(2)); PDF https://www.aft.org/sites/default/files/media/2014/Crit_Thinking.pdf",
+  "doi": null,
+  "url": "https://www.aft.org/ae/summer2007/willingham",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ],
+  "verification_note": "Issue confirmed on aft.org; PDF text read (domain knowledge, transfer, metacognitive strategies). Page range 8-19 not confirmed from the PDF text."
+ },
+ {
+  "id": "gettier1963",
+  "type": "paper",
+  "authors": "Gettier, E. L.",
+  "year": 1963,
+  "title": "Is justified true belief knowledge?",
+  "venue": "Analysis 23(6):121-123",
+  "doi": "10.1093/analys/23.6.121",
+  "url": "https://doi.org/10.1093/analys/23.6.121",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "goldman1967",
+  "type": "paper",
+  "authors": "Goldman, A. I.",
+  "year": 1967,
+  "title": "A causal theory of knowing",
+  "venue": "Journal of Philosophy 64:357-372",
+  "doi": "10.2307/2024268",
+  "url": "https://doi.org/10.2307/2024268",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "goldman1976",
+  "type": "paper",
+  "authors": "Goldman, A. I.",
+  "year": 1976,
+  "title": "Discrimination and perceptual knowledge",
+  "venue": "Journal of Philosophy 73:771-791",
+  "doi": "10.2307/2025679",
+  "url": "https://doi.org/10.2307/2025679",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "zagzebski1994",
+  "type": "paper",
+  "authors": "Zagzebski, L.",
+  "year": 1994,
+  "title": "The inescapability of Gettier problems",
+  "venue": "Philosophical Quarterly 44:65-73",
+  "doi": "10.2307/2220147",
+  "url": "https://doi.org/10.2307/2220147",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "williamson2000",
+  "type": "book",
+  "authors": "Williamson, T.",
+  "year": 2000,
+  "title": "Knowledge and Its Limits",
+  "venue": "Oxford University Press",
+  "doi": null,
+  "url": "https://openlibrary.org/works/OL2981213W",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ],
+  "verification_note": "Open Library lists Oxford University Press 2000; SEP Analysis of knowledge credits it for knowledge-first."
+ },
+ {
+  "id": "weinberg2001",
+  "type": "paper",
+  "authors": "Weinberg, J. M.; Nichols, S.; Stich, S.",
+  "year": 2001,
+  "title": "Normativity and epistemic intuitions",
+  "venue": "Philosophical Topics 29:429-460",
+  "doi": "10.5840/philtopics2001291/217",
+  "url": "https://doi.org/10.5840/philtopics2001291/217",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "nagel2013",
+  "type": "paper",
+  "authors": "Nagel, J.; San Juan, V.; Mar, R. A.",
+  "year": 2013,
+  "title": "Lay denial of knowledge for justified true beliefs",
+  "venue": "Cognition 129(3):652-661",
+  "doi": "10.1016/j.cognition.2013.02.008",
+  "url": "https://doi.org/10.1016/j.cognition.2013.02.008",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "seyedsayamdost2015",
+  "type": "paper",
+  "authors": "Seyedsayamdost, H.",
+  "year": 2015,
+  "title": "On normativity and epistemic intuitions: failure of replication",
+  "venue": "Episteme 12(1):95-116",
+  "doi": "10.1017/epi.2014.27",
+  "url": "https://doi.org/10.1017/epi.2014.27",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ],
+  "verification_note": "Title and journal confirmed (Semantic Scholar); described in secondary summaries as a replication failure."
+ },
+ {
+  "id": "machery2017",
+  "type": "paper",
+  "authors": "Machery, E. et al.",
+  "year": 2017,
+  "title": "Gettier across cultures",
+  "venue": "Noûs 51(3):645-664 (online 2015)",
+  "doi": "10.1111/nous.12110",
+  "url": "https://doi.org/10.1111/nous.12110",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ],
+  "verification_note": "Published Noûs 51(3), 2017 (online 2015); 521 participants in Brazil, India, Japan, USA per search summary; abstract not opened."
+ },
+ {
+  "id": "turri2015",
+  "type": "paper",
+  "authors": "Turri, J.; Buckwalter, W.; Blouw, P.",
+  "year": 2015,
+  "title": "Knowledge and luck",
+  "venue": "Psychonomic Bulletin & Review 22:378-390 (online 2014)",
+  "doi": "10.3758/s13423-014-0683-5",
+  "url": "https://doi.org/10.3758/s13423-014-0683-5",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ],
+  "verification_note": "Abstract read: finding differs from earlier lesson text, now corrected."
+ },
+ {
+  "id": "bourget2013",
+  "type": "paper",
+  "authors": "Bourget, D.; Chalmers, D. J.",
+  "year": 2014,
+  "title": "What do philosophers believe?",
+  "venue": "Philosophical Studies 170:465-500 (online 2013)",
+  "doi": "10.1007/s11098-013-0259-7",
+  "url": "https://doi.org/10.1007/s11098-013-0259-7",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2",
+   "w2-l3",
+   "w4-l1",
+   "w4-l2"
+  ],
+  "verification_note": "Reports the 2009 PhilPapers survey (931 of 1,972 target-faculty respondents); full text read."
+ },
+ {
+  "id": "descartes1641",
+  "type": "book",
+  "authors": "Descartes, R.",
+  "year": 1641,
+  "title": "Meditations on First Philosophy",
+  "venue": "Paris",
+  "doi": null,
+  "url": "https://www.gutenberg.org/ebooks/23306",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ],
+  "verification_note": "Project Gutenberg has the Latin Meditationes (23306) and Wynne 1692 English Six Metaphysical Meditations (70091). SEP Descartes epistemology read for the doubts and cogito."
+ },
+ {
+  "id": "moore1939",
+  "type": "paper",
+  "authors": "Moore, G. E.",
+  "year": 1939,
+  "title": "Proof of an external world",
+  "venue": "Proceedings of the British Academy 25:273-300",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/moore/",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ],
+  "verification_note": "Citation Proceedings of the British Academy 25 (1939) 273-300 confirmed in SEP G. E. Moore; paper itself not read."
+ },
+ {
+  "id": "derose1995",
+  "type": "paper",
+  "authors": "DeRose, K.",
+  "year": 1995,
+  "title": "Solving the skeptical problem",
+  "venue": "Philosophical Review 104(1):1-52",
+  "doi": "10.2307/2186011",
+  "url": "https://doi.org/10.2307/2186011",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "putnam1981",
+  "type": "book",
+  "authors": "Putnam, H.",
+  "year": 1981,
+  "title": "Reason, Truth and History",
+  "venue": "Cambridge University Press",
+  "doi": null,
+  "url": "https://openlibrary.org/works/OL3487601W",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ],
+  "verification_note": "Open Library lists Cambridge University Press 1981; argument as reported in SEP Skepticism and content externalism (cites p. 12)."
+ },
+ {
+  "id": "nozick1981",
+  "type": "book",
+  "authors": "Nozick, R.",
+  "year": 1981,
+  "title": "Philosophical Explanations",
+  "venue": "Harvard University Press",
+  "doi": null,
+  "url": "https://openlibrary.org/works/OL3336953W",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ],
+  "verification_note": "Open Library lists Harvard/Belknap 1981; SEP Skepticism describes his tracking account."
+ },
+ {
+  "id": "hume1748",
+  "type": "book",
+  "authors": "Hume, D.",
+  "year": 1748,
+  "title": "An Enquiry Concerning Human Understanding",
+  "venue": "London",
+  "doi": null,
+  "url": "https://www.gutenberg.org/ebooks/9662",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l1",
+   "w3-l2"
+  ],
+  "verification_note": "Project Gutenberg text read: Section X passage on testimony and veracity confirmed."
+ },
+ {
+  "id": "coady1992",
+  "type": "book",
+  "authors": "Coady, C. A. J.",
+  "year": 1992,
+  "title": "Testimony: A Philosophical Study",
+  "venue": "Oxford University Press",
+  "doi": null,
+  "url": "https://openlibrary.org/search?q=Testimony+Coady",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l1"
+  ],
+  "verification_note": "Open Library lists Testimony (Clarendon/Oxford 1992); argument as described in SEP Epistemological problems of testimony."
+ },
+ {
+  "id": "fricker2007",
+  "type": "book",
+  "authors": "Fricker, M.",
+  "year": 2007,
+  "title": "Epistemic Injustice: Power and the Ethics of Knowing",
+  "venue": "Oxford University Press",
+  "doi": null,
+  "url": "https://openlibrary.org/works/OL9331207W",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l1"
+  ],
+  "verification_note": "Open Library lists Oxford University Press 2007; definitions confirmed in IEP Epistemic Injustice."
+ },
+ {
+  "id": "lackey2008",
+  "type": "book",
+  "authors": "Lackey, J.",
+  "year": 2008,
+  "title": "Learning from Words: Testimony as a Source of Knowledge",
+  "venue": "Oxford University Press",
+  "doi": null,
+  "url": "https://openlibrary.org/works/OL8536204W",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l1"
+  ],
+  "verification_note": "Open Library lists Oxford University Press 2008; view as described by SEP Epistemological problems of testimony."
+ },
+ {
+  "id": "harris2006",
+  "type": "paper",
+  "authors": "Harris, P. L.; Koenig, M. A.",
+  "year": 2006,
+  "title": "Trust in testimony: how children learn about science and religion",
+  "venue": "Child Development 77(3):505-524",
+  "doi": "10.1111/j.1467-8624.2006.00886.x",
+  "url": "https://doi.org/10.1111/j.1467-8624.2006.00886.x",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l1"
+  ]
+ },
+ {
+  "id": "sperber2010",
+  "type": "paper",
+  "authors": "Sperber, D. et al.",
+  "year": 2010,
+  "title": "Epistemic vigilance",
+  "venue": "Mind & Language 25(4):359-393",
+  "doi": "10.1111/j.1468-0017.2010.01394.x",
+  "url": "https://doi.org/10.1111/j.1468-0017.2010.01394.x",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l1"
+  ]
+ },
+ {
+  "id": "popper1959",
+  "type": "book",
+  "authors": "Popper, K.",
+  "year": 1959,
+  "title": "The Logic of Scientific Discovery (German original 1934)",
+  "venue": "Hutchinson",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/popper/",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ],
+  "verification_note": "SEP gives German original 1935 and English translation 1959; Open Library lists Logik der Forschung (1935) but the Hutchinson 1959 edition was not found there. Book not read."
+ },
+ {
+  "id": "quine1951",
+  "type": "paper",
+  "authors": "Quine, W. V. O.",
+  "year": 1951,
+  "title": "Main trends in recent philosophy: two dogmas of empiricism",
+  "venue": "Philosophical Review 60(1):20-43",
+  "doi": "10.2307/2181906",
+  "url": "https://doi.org/10.2307/2181906",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "wason1960",
+  "type": "paper",
+  "authors": "Wason, P. C.",
+  "year": 1960,
+  "title": "On the failure to eliminate hypotheses in a conceptual task",
+  "venue": "Quarterly Journal of Experimental Psychology 12(3):129-140",
+  "doi": "10.1080/17470216008416717",
+  "url": "https://bear.warrington.ufl.edu/brenner/mar7588/Papers/wason-qjep1960.pdf",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ],
+  "verification_note": "DOI and title confirmed (Semantic Scholar); full text read: 29 undergraduates, 6 correct at first announcement."
+ },
+ {
+  "id": "mynatt1977",
+  "type": "paper",
+  "authors": "Mynatt, C. R.; Doherty, M. E.; Tweney, R. D.",
+  "year": 1977,
+  "title": "Confirmation bias in a simulated research environment: an experimental study of scientific inference",
+  "venue": "Quarterly Journal of Experimental Psychology 29:85-95",
+  "doi": "10.1080/00335557743000053",
+  "url": "https://doi.org/10.1080/00335557743000053",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "klayman1987",
+  "type": "paper",
+  "authors": "Klayman, J.; Ha, Y.-W.",
+  "year": 1987,
+  "title": "Confirmation, disconfirmation, and information in hypothesis testing",
+  "venue": "Psychological Review 94(2):211-228",
+  "doi": "10.1037/0033-295X.94.2.211",
+  "url": "https://doi.org/10.1037/0033-295X.94.2.211",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "osc2015",
+  "type": "paper",
+  "authors": "Open Science Collaboration",
+  "year": 2015,
+  "title": "Estimating the reproducibility of psychological science",
+  "venue": "Science 349(6251):aac4716",
+  "doi": "10.1126/science.aac4716",
+  "url": "https://doi.org/10.1126/science.aac4716",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l2",
+   "w3-l3"
+  ],
+  "verification_note": "Abstract read via Europe PMC."
+ },
+ {
+  "id": "kuhn1962",
+  "type": "book",
+  "authors": "Kuhn, T. S.",
+  "year": 1962,
+  "title": "The Structure of Scientific Revolutions",
+  "venue": "University of Chicago Press",
+  "doi": null,
+  "url": "https://openlibrary.org/works/OL45904278W",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ],
+  "verification_note": "Open Library lists the 1962 University of Chicago Press book; stages and values confirmed in SEP Thomas Kuhn."
+ },
+ {
+  "id": "lakatos1970",
+  "type": "chapter",
+  "authors": "Lakatos, I.",
+  "year": 1970,
+  "title": "Falsification and the methodology of scientific research programmes",
+  "venue": "In Lakatos & Musgrave (eds.), Criticism and the Growth of Knowledge, Cambridge University Press, pp. 91-196",
+  "doi": null,
+  "url": "https://openlibrary.org/works/OL19606273W",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ],
+  "verification_note": "Volume confirmed (Cambridge University Press 1970); page range 91-196 not confirmed; content confirmed in SEP Lakatos."
+ },
+ {
+  "id": "feyerabend1975",
+  "type": "book",
+  "authors": "Feyerabend, P.",
+  "year": 1975,
+  "title": "Against Method",
+  "venue": "New Left Books",
+  "doi": null,
+  "url": "https://openlibrary.org/works/OL455919W",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ],
+  "verification_note": "Open Library lists the 1975 edition; publisher New Left Books per Wikipedia and dealer listings (web search); SEP Feyerabend read."
+ },
+ {
+  "id": "ioannidis2005",
+  "type": "paper",
+  "authors": "Ioannidis, J. P. A.",
+  "year": 2005,
+  "title": "Why most published research findings are false",
+  "venue": "PLoS Medicine 2(8):e124",
+  "doi": "10.1371/journal.pmed.0020124",
+  "url": "https://doi.org/10.1371/journal.pmed.0020124",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "meehl1978",
+  "type": "paper",
+  "authors": "Meehl, P. E.",
+  "year": 1978,
+  "title": "Theoretical risks and tabular asterisks: Sir Karl, Sir Ronald, and the slow progress of soft psychology",
+  "venue": "Journal of Consulting and Clinical Psychology 46:806-834",
+  "doi": "10.1037/0022-006X.46.4.806",
+  "url": "https://doi.org/10.1037/0022-006X.46.4.806",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ],
+  "verification_note": "DOI and title confirmed (Semantic Scholar); argument from secondary summaries."
+ },
+ {
+  "id": "mill1863",
+  "type": "book",
+  "authors": "Mill, J. S.",
+  "year": 1863,
+  "title": "Utilitarianism",
+  "venue": "London",
+  "doi": null,
+  "url": "https://www.gutenberg.org/ebooks/11224",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ],
+  "verification_note": "Project Gutenberg ebook 11224; Open Library lists first publication 1863."
+ },
+ {
+  "id": "kant1785",
+  "type": "book",
+  "authors": "Kant, I.",
+  "year": 1785,
+  "title": "Groundwork of the Metaphysics of Morals",
+  "venue": "Riga",
+  "doi": null,
+  "url": "https://www.gutenberg.org/ebooks/5682",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ],
+  "verification_note": "Project Gutenberg ebook 5682 (Fundamental Principles of the Metaphysic of Morals); Open Library lists Groundwork editions."
+ },
+ {
+  "id": "foot1967",
+  "type": "paper",
+  "authors": "Foot, P.",
+  "year": 1967,
+  "title": "The problem of abortion and the doctrine of the double effect",
+  "venue": "Oxford Review 5:5-15",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ],
+  "verification_note": "Citation as given in SEP Doctrine of double effect and Wikipedia Trolley problem (tram-driver case); paper not read; no DOI."
+ },
+ {
+  "id": "thomson1976",
+  "type": "paper",
+  "authors": "Thomson, J. J.",
+  "year": 1976,
+  "title": "Killing, letting die, and the trolley problem",
+  "venue": "The Monist 59(2):204-217",
+  "doi": "10.5840/monist197659224",
+  "url": "https://doi.org/10.5840/monist197659224",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "thomson1985",
+  "type": "paper",
+  "authors": "Thomson, J. J.",
+  "year": 1985,
+  "title": "The trolley problem",
+  "venue": "Yale Law Journal 94(6):1395-1415",
+  "doi": "10.2307/796133",
+  "url": "https://doi.org/10.2307/796133",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "williams1973",
+  "type": "chapter",
+  "authors": "Williams, B.",
+  "year": 1973,
+  "title": "A critique of utilitarianism",
+  "venue": "In Smart & Williams, Utilitarianism: For and Against, Cambridge University Press",
+  "doi": null,
+  "url": "https://openlibrary.org/works/OL15840782W",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ],
+  "verification_note": "Volume Utilitarianism: For and Against (Smart and Williams, 1973) in Open Library; Jim case from secondary accounts."
+ },
+ {
+  "id": "singer1972",
+  "type": "paper",
+  "authors": "Singer, P.",
+  "year": 1972,
+  "title": "Famine, affluence, and morality",
+  "venue": "Philosophy & Public Affairs 1(3):229-243",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ],
+  "verification_note": "Philosophy & Public Affairs 1(3) 229-243 confirmed in web search (JSTOR 2265052 listing, Wikipedia); essay not read in full."
+ },
+ {
+  "id": "hauser2007",
+  "type": "paper",
+  "authors": "Hauser, M. et al.",
+  "year": 2007,
+  "title": "A dissociation between moral judgments and justifications",
+  "venue": "Mind & Language 22(1):1-21",
+  "doi": "10.1111/j.1468-0017.2006.00297.x",
+  "url": "https://doi.org/10.1111/j.1468-0017.2006.00297.x",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l1",
+   "w4-l3"
+  ],
+  "verification_note": "Full text read: about 5,000 subjects, 120 countries; N=2,646 for switch vs shove."
+ },
+ {
+  "id": "aristotle-ne",
+  "type": "book",
+  "authors": "Aristotle",
+  "year": -340,
+  "title": "Nicomachean Ethics",
+  "venue": "(4th century BCE)",
+  "doi": null,
+  "url": "https://www.gutenberg.org/ebooks/8438",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ],
+  "verification_note": "Project Gutenberg ebook 8438 searched: happiness/well-being, mean state, habits, practical wisdom; not read in full."
+ },
+ {
+  "id": "anscombe1958",
+  "type": "paper",
+  "authors": "Anscombe, G. E. M.",
+  "year": 1958,
+  "title": "Modern moral philosophy",
+  "venue": "Philosophy 33(124):1-19",
+  "doi": "10.1017/S0031819100037943",
+  "url": "https://doi.org/10.1017/S0031819100037943",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "hursthouse1999",
+  "type": "book",
+  "authors": "Hursthouse, R.",
+  "year": 1999,
+  "title": "On Virtue Ethics",
+  "venue": "Oxford University Press",
+  "doi": null,
+  "url": "https://openlibrary.org/works/OL4964825W",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ],
+  "verification_note": "Open Library lists Oxford University Press 1999; SEP Virtue ethics credits her with the v-rule reply."
+ },
+ {
+  "id": "darley1973",
+  "type": "paper",
+  "authors": "Darley, J. M.; Batson, C. D.",
+  "year": 1973,
+  "title": "From Jerusalem to Jericho: a study of situational and dispositional variables in helping behavior",
+  "venue": "Journal of Personality and Social Psychology 27(1):100-108",
+  "doi": "10.1037/h0034449",
+  "url": "https://doi.org/10.1037/h0034449",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ],
+  "verification_note": "Full text read (free PDF copy): 40 analysed subjects, 63/45/10 percent by hurry."
+ },
+ {
+  "id": "harman1999",
+  "type": "paper",
+  "authors": "Harman, G.",
+  "year": 1999,
+  "title": "Moral philosophy meets social psychology: virtue ethics and the fundamental attribution error",
+  "venue": "Proceedings of the Aristotelian Society 99:315-331",
+  "doi": "10.1111/1467-9264.00062",
+  "url": "https://doi.org/10.1111/1467-9264.00062",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "doris2002",
+  "type": "book",
+  "authors": "Doris, J. M.",
+  "year": 2002,
+  "title": "Lack of Character: Personality and Moral Behavior",
+  "venue": "Cambridge University Press",
+  "doi": null,
+  "url": "https://openlibrary.org/works/OL8325196W",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ],
+  "verification_note": "Open Library lists Cambridge University Press 2002; SEP cites his 1998 paper on situationism."
+ },
+ {
+  "id": "haidt2001",
+  "type": "paper",
+  "authors": "Haidt, J.",
+  "year": 2001,
+  "title": "The emotional dog and its rational tail: a social intuitionist approach to moral judgment",
+  "venue": "Psychological Review 108(4):814-834",
+  "doi": "10.1037/0033-295X.108.4.814",
+  "url": "https://doi.org/10.1037/0033-295X.108.4.814",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "greene2001",
+  "type": "paper",
+  "authors": "Greene, J. D. et al.",
+  "year": 2001,
+  "title": "An fMRI investigation of emotional engagement in moral judgment",
+  "venue": "Science 293:2105-2108",
+  "doi": "10.1126/science.1062872",
+  "url": "https://doi.org/10.1126/science.1062872",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "kahane2012",
+  "type": "paper",
+  "authors": "Kahane, G. et al.",
+  "year": 2012,
+  "title": "The neural basis of intuitive and counterintuitive moral judgment",
+  "venue": "Social Cognitive and Affective Neuroscience 7(4):393-402 (online 2011)",
+  "doi": "10.1093/scan/nsr005",
+  "url": "https://doi.org/10.1093/scan/nsr005",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "bartels2011",
+  "type": "paper",
+  "authors": "Bartels, D. M.; Pizarro, D. A.",
+  "year": 2011,
+  "title": "The mismeasure of morals: antisocial personality traits predict utilitarian responses to moral dilemmas",
+  "venue": "Cognition 121:154-161",
+  "doi": "10.1016/j.cognition.2011.05.010",
+  "url": "https://doi.org/10.1016/j.cognition.2011.05.010",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "kahane2015",
+  "type": "paper",
+  "authors": "Kahane, G. et al.",
+  "year": 2015,
+  "title": "'Utilitarian' judgments in sacrificial moral dilemmas do not reflect impartial concern for the greater good",
+  "venue": "Cognition 134:193-209",
+  "doi": "10.1016/j.cognition.2014.10.005",
+  "url": "https://doi.org/10.1016/j.cognition.2014.10.005",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "awad2018",
+  "type": "paper",
+  "authors": "Awad, E. et al.",
+  "year": 2018,
+  "title": "The Moral Machine experiment",
+  "venue": "Nature 563:59-64",
+  "doi": "10.1038/s41586-018-0637-6",
+  "url": "https://doi.org/10.1038/s41586-018-0637-6",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "wheatley2005",
+  "type": "paper",
+  "authors": "Wheatley, T.; Haidt, J.",
+  "year": 2005,
+  "title": "Hypnotic disgust makes moral judgments more severe",
+  "venue": "Psychological Science 16(10):780-784",
+  "doi": "10.1111/j.1467-9280.2005.01614.x",
+  "url": "https://doi.org/10.1111/j.1467-9280.2005.01614.x",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "johnson2014",
+  "type": "paper",
+  "authors": "Johnson, D. J.; Cheung, F.; Donnellan, M. B.",
+  "year": 2014,
+  "title": "Does cleanliness influence moral judgments?",
+  "venue": "Social Psychology 45:209-215",
+  "doi": "10.1027/1864-9335/a000186",
+  "url": "https://doi.org/10.1027/1864-9335/a000186",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "landy2015",
+  "type": "paper",
+  "authors": "Landy, J. F.; Goodwin, G. P.",
+  "year": 2015,
+  "title": "Does incidental disgust amplify moral judgment? A meta-analytic review of experimental evidence",
+  "venue": "Perspectives on Psychological Science 10(4):518-536",
+  "doi": "10.1177/1745691615583128",
+  "url": "https://doi.org/10.1177/1745691615583128",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "graham2011",
+  "type": "paper",
+  "authors": "Graham, J. et al.",
+  "year": 2011,
+  "title": "Mapping the moral domain",
+  "venue": "Journal of Personality and Social Psychology 101(2):366-385",
+  "doi": "10.1037/a0021847",
+  "url": "https://doi.org/10.1037/a0021847",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "cushman2006",
+  "type": "paper",
+  "authors": "Cushman, F.; Young, L.; Hauser, M.",
+  "year": 2006,
+  "title": "The role of conscious reasoning and intuition in moral judgment",
+  "venue": "Psychological Science 17(12):1082-1089",
+  "doi": "10.1111/j.1467-9280.2006.01834.x",
+  "url": "https://doi.org/10.1111/j.1467-9280.2006.01834.x",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "henrich2010",
+  "type": "paper",
+  "authors": "Henrich, J.; Heine, S. J.; Norenzayan, A.",
+  "year": 2010,
+  "title": "The weirdest people in the world?",
+  "venue": "Behavioral and Brain Sciences 33(2-3):61-83",
+  "doi": "10.1017/S0140525X0999152X",
+  "url": "https://doi.org/10.1017/S0140525X0999152X",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "sep-logic-classical",
+  "type": "web",
+  "authors": "SEP authors",
+  "year": null,
+  "title": "Classical logic",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/logic-classical/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "sep-abduction",
+  "type": "web",
+  "authors": "SEP authors",
+  "year": null,
+  "title": "Abduction",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/abduction/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "sep-defeasible",
+  "type": "web",
+  "authors": "SEP authors",
+  "year": null,
+  "title": "Defeasible reasoning",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/reasoning-defeasible/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "sep-fallacies",
+  "type": "web",
+  "authors": "SEP authors",
+  "year": null,
+  "title": "Fallacies",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/fallacies/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "sep-logic-informal",
+  "type": "web",
+  "authors": "SEP authors",
+  "year": null,
+  "title": "Informal logic",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/logic-informal/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l3",
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "sep-knowledge-analysis",
+  "type": "web",
+  "authors": "SEP authors",
+  "year": null,
+  "title": "The analysis of knowledge",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/knowledge-analysis/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "sep-reliabilism",
+  "type": "web",
+  "authors": "SEP authors",
+  "year": null,
+  "title": "Reliabilist epistemology",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/reliabilism/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "sep-experimental-philosophy",
+  "type": "web",
+  "authors": "SEP authors",
+  "year": null,
+  "title": "Experimental philosophy",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/experimental-philosophy/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "sep-skepticism",
+  "type": "web",
+  "authors": "SEP authors",
+  "year": null,
+  "title": "Skepticism",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/skepticism/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "sep-contextualism",
+  "type": "web",
+  "authors": "SEP authors",
+  "year": null,
+  "title": "Epistemic contextualism",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/contextualism-epistemology/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "sep-epistemic-injustice",
+  "type": "web",
+  "authors": "SEP authors",
+  "year": null,
+  "title": "Epistemic injustice",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/epistemic-injustice/",
+  "open_access": true,
+  "verified": false,
+  "lessons": [
+   "w3-l1"
+  ],
+  "verification_note": "URL returns a 315-byte \"Not Yet Available\" stub; do not use. Replaced by iep-epistemic-injustice."
+ },
+ {
+  "id": "sep-popper",
+  "type": "web",
+  "authors": "SEP authors",
+  "year": null,
+  "title": "Karl Popper",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/popper/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "sep-induction-problem",
+  "type": "web",
+  "authors": "SEP authors",
+  "year": null,
+  "title": "The problem of induction",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/induction-problem/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "sep-scientific-method",
+  "type": "web",
+  "authors": "SEP authors",
+  "year": null,
+  "title": "Scientific method",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/scientific-method/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "sep-thomas-kuhn",
+  "type": "web",
+  "authors": "SEP authors",
+  "year": null,
+  "title": "Thomas Kuhn",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/thomas-kuhn/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "sep-lakatos",
+  "type": "web",
+  "authors": "SEP authors",
+  "year": null,
+  "title": "Imre Lakatos",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/lakatos/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "sep-feyerabend",
+  "type": "web",
+  "authors": "SEP authors",
+  "year": null,
+  "title": "Paul Feyerabend",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/feyerabend/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "sep-consequentialism",
+  "type": "web",
+  "authors": "SEP authors",
+  "year": null,
+  "title": "Consequentialism",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/consequentialism/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "sep-deontological",
+  "type": "web",
+  "authors": "SEP authors",
+  "year": null,
+  "title": "Deontological ethics",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/ethics-deontological/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "sep-double-effect",
+  "type": "web",
+  "authors": "SEP authors",
+  "year": null,
+  "title": "The doctrine of double effect",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/double-effect/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "sep-ethics-virtue",
+  "type": "web",
+  "authors": "SEP authors",
+  "year": null,
+  "title": "Virtue ethics",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/ethics-virtue/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "sep-contractualism",
+  "type": "web",
+  "authors": "SEP authors",
+  "year": null,
+  "title": "Contractualism",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/contractualism/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "sep-moral-psych-emp",
+  "type": "web",
+  "authors": "SEP authors",
+  "year": null,
+  "title": "Empirical approaches to moral psychology",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/moral-psych-emp/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "iep-fallacy",
+  "type": "web",
+  "authors": "",
+  "year": null,
+  "title": "Fallacies",
+  "venue": "Internet Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://iep.utm.edu/fallacy/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "forallx",
+  "type": "web",
+  "authors": "",
+  "year": null,
+  "title": "forall x (open logic textbook)",
+  "venue": "Open Logic Project",
+  "doi": null,
+  "url": "https://forallx.openlogicproject.org/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1",
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "crashcourse",
+  "type": "web",
+  "authors": "",
+  "year": null,
+  "title": "Crash Course Philosophy playlist",
+  "venue": "YouTube",
+  "doi": null,
+  "url": "https://www.youtube.com/playlist?list=PL8dPuuaLjXtNgK6MZucdYldNkMybYIHKR",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1",
+   "w1-l2",
+   "w1-l3",
+   "w2-l1",
+   "w2-l2",
+   "w2-l3",
+   "w3-l1",
+   "w3-l2",
+   "w3-l3",
+   "w4-l2"
+  ],
+  "verification_note": "Playlist URL loads; individual episode pages used in the lessons were confirmed to load with titles read (see lessons)."
+ },
+ {
+  "id": "philosophybites",
+  "type": "web",
+  "authors": "",
+  "year": null,
+  "title": "Philosophy Bites",
+  "venue": "Podcast",
+  "doi": null,
+  "url": "https://philosophybites.com",
+  "open_access": true,
+  "verified": true,
+  "lessons": [],
+  "verification_note": "No longer cited in lessons; no specific episode confirmed."
+ },
+ {
+  "id": "justiceharvard",
+  "type": "web",
+  "authors": "",
+  "year": null,
+  "title": "Justice with Michael Sandel",
+  "venue": "Harvard",
+  "doi": null,
+  "url": "https://justiceharvard.org/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "iep-epistemic-injustice",
+  "type": "web",
+  "authors": "Sinclair, R.",
+  "year": null,
+  "title": "Epistemic Injustice",
+  "venue": "Internet Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://iep.utm.edu/epistemic-injustice/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l1"
+  ]
+ },
+ {
+  "id": "sep-testimony",
+  "type": "web",
+  "authors": "Leonard, N.",
+  "year": null,
+  "title": "Epistemological Problems of Testimony",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/testimony-episprob/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l1"
+  ]
+ },
+ {
+  "id": "tong2020",
+  "type": "paper",
+  "authors": "Tong, Y., Wang, F. and Danovitch, J.",
+  "year": 2020,
+  "title": "The role of epistemic and social characteristics in children's selective trust: Three meta-analyses",
+  "venue": "Developmental Science 23(2):e12895",
+  "doi": "10.1111/desc.12895",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/31433880",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l1"
+  ],
+  "verification_note": "PubMed record and search summary read (51 studies, 88 experiments); full text not read."
+ },
+ {
+  "id": "kim2015",
+  "type": "paper",
+  "authors": "Kim, M. and Yuan, Y.",
+  "year": 2015,
+  "title": "No cross-cultural differences in the Gettier car case intuition: a replication study of Weinberg et al. 2001",
+  "venue": "Episteme 12(3):355-361",
+  "doi": "10.1017/epi.2015.17",
+  "url": "https://philarchive.org/archive/KIMNCD",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ],
+  "verification_note": "Citation and finding confirmed via web search summaries; sample details not read."
+ },
+ {
+  "id": "yale-phil-181",
+  "type": "lecture",
+  "authors": "Gendler, T.",
+  "year": null,
+  "title": "Philosophy and the Science of Human Nature (PHIL 181), lectures 9, 12, 13, 14, 15",
+  "venue": "Open Yale Courses",
+  "doi": null,
+  "url": "https://oyc.yale.edu/philosophy/phil-181",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l1",
+   "w4-l2",
+   "w4-l3"
+  ],
+  "verification_note": "Lecture pages load (HTTP 200) and titles read; content not watched."
+ },
+ {
+  "id": "sep-aristotle-logic",
+  "type": "web",
+  "authors": "",
+  "year": null,
+  "title": "Aristotle's Logic",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/aristotle-logic/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "sep-frege",
+  "type": "web",
+  "authors": "",
+  "year": null,
+  "title": "Gottlob Frege",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/frege/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "sep-descartes-epistemology",
+  "type": "web",
+  "authors": "",
+  "year": null,
+  "title": "Descartes' Epistemology",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/descartes-epistemology/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "sep-moore",
+  "type": "web",
+  "authors": "",
+  "year": null,
+  "title": "George Edward Moore",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/moore/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "sep-skepticism-content-externalism",
+  "type": "web",
+  "authors": "",
+  "year": null,
+  "title": "Skepticism and Content Externalism",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/skepticism-content-externalism/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "sep-critical-thinking",
+  "type": "web",
+  "authors": "",
+  "year": null,
+  "title": "Critical Thinking",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/critical-thinking/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "sep-critical-thinking-methods",
+  "type": "web",
+  "authors": "",
+  "year": null,
+  "title": "Critical Thinking: Educational Methods",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/critical-thinking/methods.html",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "royzman2015",
+  "type": "paper",
+  "authors": "Royzman, E. B., Kim, K. and Leeman, R. F.",
+  "year": 2015,
+  "title": "The curious tale of Julie and Mark: Unraveling the moral dumbfounding effect",
+  "venue": "Judgment and Decision Making 10(4):296-313",
+  "doi": null,
+  "url": "https://dlab.sauder.ubc.ca/sjdm/journal/15/15405/jdm15405.html",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ],
+  "verification_note": "Existence and abstract fragments confirmed via web search (SJDM, Cambridge, DOAJ listings); full text not read."
+ }
+]

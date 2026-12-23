@@ -1,0 +1,1528 @@
+[
+ {
+  "id": "watson1913",
+  "type": "paper",
+  "authors": "Watson, J. B.",
+  "year": 1913,
+  "title": "Psychology as the behaviorist views it",
+  "venue": "Psychological Review",
+  "doi": "10.1037/h0074428",
+  "url": "https://psychclassics.yorku.ca/Watson/views.htm",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "watsonrayner1920",
+  "type": "paper",
+  "authors": "Watson, J. B., & Rayner, R.",
+  "year": 1920,
+  "title": "Conditioned emotional reactions",
+  "venue": "Journal of Experimental Psychology",
+  "doi": "10.1037/h0069608",
+  "url": "https://doi.org/10.1037/h0069608",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l1",
+   "w6-l1"
+  ]
+ },
+ {
+  "id": "miller1956",
+  "type": "paper",
+  "authors": "Miller, G. A.",
+  "year": 1956,
+  "title": "The magical number seven, plus or minus two: Some limits on our capacity for processing information",
+  "venue": "Psychological Review",
+  "doi": "10.1037/h0043158",
+  "url": "https://psychclassics.yorku.ca/Miller/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "chomsky1959",
+  "type": "paper",
+  "authors": "Chomsky, N.",
+  "year": 1959,
+  "title": "Review of Verbal Behavior by B. F. Skinner",
+  "venue": "Language",
+  "doi": "10.2307/411334",
+  "url": "https://doi.org/10.2307/411334",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l1",
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "skinner1950",
+  "type": "paper",
+  "authors": "Skinner, B. F.",
+  "year": 1950,
+  "title": "Are theories of learning necessary?",
+  "venue": "Psychological Review",
+  "doi": "10.1037/h0054367",
+  "url": "https://doi.org/10.1037/h0054367",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "tolman1948",
+  "type": "paper",
+  "authors": "Tolman, E. C.",
+  "year": 1948,
+  "title": "Cognitive maps in rats and men",
+  "venue": "Psychological Review",
+  "doi": "10.1037/h0061626",
+  "url": "https://doi.org/10.1037/h0061626",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l1",
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "henrich2010",
+  "type": "paper",
+  "authors": "Henrich, J., Heine, S. J., & Norenzayan, A.",
+  "year": 2010,
+  "title": "The weirdest people in the world?",
+  "venue": "Behavioral and Brain Sciences",
+  "doi": "10.1017/S0140525X0999152X",
+  "url": "https://doi.org/10.1017/S0140525X0999152X",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l3"
+  ]
+ },
+ {
+  "id": "henrich2001",
+  "type": "paper",
+  "authors": "Henrich, J., et al.",
+  "year": 2001,
+  "title": "In search of Homo economicus: Behavioral experiments in 15 small-scale societies",
+  "venue": "American Economic Review",
+  "doi": "10.1257/aer.91.2.73",
+  "url": "https://doi.org/10.1257/aer.91.2.73",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l3"
+  ]
+ },
+ {
+  "id": "arnett2008",
+  "type": "paper",
+  "authors": "Arnett, J. J.",
+  "year": 2008,
+  "title": "The neglected 95%: Why American psychology needs to become less American",
+  "venue": "American Psychologist",
+  "doi": "10.1037/0003-066X.63.7.602",
+  "url": "https://doi.org/10.1037/0003-066X.63.7.602",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l3"
+  ]
+ },
+ {
+  "id": "thalmayer2021",
+  "type": "paper",
+  "authors": "Thalmayer, A. G., Toscanelli, C., & Arnett, J. J.",
+  "year": 2021,
+  "title": "The neglected 95% revisited: Is American psychology becoming less American?",
+  "venue": "American Psychologist",
+  "doi": "10.1037/amp0000622",
+  "url": "https://doi.org/10.1037/amp0000622",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l3"
+  ]
+ },
+ {
+  "id": "rad2018",
+  "type": "paper",
+  "authors": "Rad, M. S., Martingano, A. J., & Ginges, J.",
+  "year": 2018,
+  "title": "Toward a psychology of Homo sapiens: Making psychological science more representative of the human population",
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.1721165115",
+  "url": "https://doi.org/10.1073/pnas.1721165115",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l3"
+  ]
+ },
+ {
+  "id": "muthukrishna2020",
+  "type": "paper",
+  "authors": "Muthukrishna, M., et al.",
+  "year": 2020,
+  "title": "Beyond Western, Educated, Industrial, Rich, and Democratic (WEIRD) psychology: Measuring and mapping scales of cultural and psychological distance",
+  "venue": "Psychological Science",
+  "doi": "10.1177/0956797620916782",
+  "url": "https://doi.org/10.1177/0956797620916782",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l3"
+  ]
+ },
+ {
+  "id": "simons2017",
+  "type": "paper",
+  "authors": "Simons, D. J., Shoda, Y., & Lindsay, D. S.",
+  "year": 2017,
+  "title": "Constraints on generality (COG): A proposed addition to all empirical papers",
+  "venue": "Perspectives on Psychological Science",
+  "doi": "10.1177/1745691617708630",
+  "url": "https://doi.org/10.1177/1745691617708630",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l3"
+  ]
+ },
+ {
+  "id": "klein2018",
+  "type": "paper",
+  "authors": "Klein, R. A., et al.",
+  "year": 2018,
+  "title": "Many Labs 2: Investigating variation in replicability across samples and settings",
+  "venue": "Advances in Methods and Practices in Psychological Science",
+  "doi": "10.1177/2515245918810225",
+  "url": "https://doi.org/10.1177/2515245918810225",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w3-l3",
+   "w6-l3"
+  ]
+ },
+ {
+  "id": "loftuspalmer1974",
+  "type": "paper",
+  "authors": "Loftus, E. F., & Palmer, J. C.",
+  "year": 1974,
+  "title": "Reconstruction of automobile destruction: An example of the interaction between language and memory",
+  "venue": "Journal of Verbal Learning and Verbal Behavior",
+  "doi": "10.1016/S0022-5371(74)80011-3",
+  "url": "https://doi.org/10.1016/S0022-5371(74)80011-3",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "cronbachmeehl1955",
+  "type": "paper",
+  "authors": "Cronbach, L. J., & Meehl, P. E.",
+  "year": 1955,
+  "title": "Construct validity in psychological tests",
+  "venue": "Psychological Bulletin",
+  "doi": "10.1037/h0040957",
+  "url": "https://doi.org/10.1037/h0040957",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "campbellfiske1959",
+  "type": "paper",
+  "authors": "Campbell, D. T., & Fiske, D. W.",
+  "year": 1959,
+  "title": "Convergent and discriminant validation by the multitrait-multimethod matrix",
+  "venue": "Psychological Bulletin",
+  "doi": "10.1037/h0046016",
+  "url": "https://doi.org/10.1037/h0046016",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "campbell1957",
+  "type": "paper",
+  "authors": "Campbell, D. T.",
+  "year": 1957,
+  "title": "Factors relevant to the validity of experiments in social settings",
+  "venue": "Psychological Bulletin",
+  "doi": "10.1037/h0040950",
+  "url": "https://doi.org/10.1037/h0040950",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "rosenthalfode1963",
+  "type": "paper",
+  "authors": "Rosenthal, R., & Fode, K. L.",
+  "year": 1963,
+  "title": "The effect of experimenter bias on the performance of the albino rat",
+  "venue": "Behavioral Science",
+  "doi": "10.1002/bs.3830080302",
+  "url": "https://doi.org/10.1002/bs.3830080302",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "orne1962",
+  "type": "paper",
+  "authors": "Orne, M. T.",
+  "year": 1962,
+  "title": "On the social psychology of the psychological experiment: With particular reference to demand characteristics and their implications",
+  "venue": "American Psychologist",
+  "doi": "10.1037/h0043424",
+  "url": "https://doi.org/10.1037/h0043424",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "levittlist2011",
+  "type": "paper",
+  "authors": "Levitt, S. D., & List, J. A.",
+  "year": 2011,
+  "title": "Was there really a Hawthorne effect at the Hawthorne plant? An analysis of the original illumination experiments",
+  "venue": "American Economic Journal: Applied Economics",
+  "doi": "10.1257/app.3.1.224",
+  "url": "https://doi.org/10.1257/app.3.1.224",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "jussimharber2005",
+  "type": "paper",
+  "authors": "Jussim, L., & Harber, K. D.",
+  "year": 2005,
+  "title": "Teacher expectations and self-fulfilling prophecies: Knowns and unknowns, resolved and unresolved controversies",
+  "venue": "Personality and Social Psychology Review",
+  "doi": "10.1207/s15327957pspr0902_3",
+  "url": "https://doi.org/10.1207/s15327957pspr0902_3",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "milgram1963",
+  "type": "paper",
+  "authors": "Milgram, S.",
+  "year": 1963,
+  "title": "Behavioral study of obedience",
+  "venue": "Journal of Abnormal and Social Psychology",
+  "doi": "10.1037/h0040525",
+  "url": "https://doi.org/10.1037/h0040525",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l1"
+  ]
+ },
+ {
+  "id": "burger2009",
+  "type": "paper",
+  "authors": "Burger, J. M.",
+  "year": 2009,
+  "title": "Replicating Milgram: Would people still obey today?",
+  "venue": "American Psychologist",
+  "doi": "10.1037/a0010932",
+  "url": "https://doi.org/10.1037/a0010932",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l1"
+  ]
+ },
+ {
+  "id": "baumrind1964",
+  "type": "paper",
+  "authors": "Baumrind, D.",
+  "year": 1964,
+  "title": "Some thoughts on ethics of research: After reading Milgram's 'Behavioral Study of Obedience'",
+  "venue": "American Psychologist",
+  "doi": "10.1037/h0040128",
+  "url": "https://doi.org/10.1037/h0040128",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l1"
+  ]
+ },
+ {
+  "id": "beecher1966",
+  "type": "paper",
+  "authors": "Beecher, H. K.",
+  "year": 1966,
+  "title": "Ethics and clinical research",
+  "venue": "New England Journal of Medicine",
+  "doi": "10.1056/NEJM196606162742405",
+  "url": "https://doi.org/10.1056/NEJM196606162742405",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l1"
+  ]
+ },
+ {
+  "id": "westen1998",
+  "type": "paper",
+  "authors": "Westen, D.",
+  "year": 1998,
+  "title": "The scientific legacy of Sigmund Freud: Toward a psychodynamically informed psychological science",
+  "venue": "Psychological Bulletin",
+  "doi": "10.1037/0033-2909.124.3.333",
+  "url": "https://doi.org/10.1037/0033-2909.124.3.333",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "shedler2010",
+  "type": "paper",
+  "authors": "Shedler, J.",
+  "year": 2010,
+  "title": "The efficacy of psychodynamic psychotherapy",
+  "venue": "American Psychologist",
+  "doi": "10.1037/a0018378",
+  "url": "https://doi.org/10.1037/a0018378",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "kihlstrom1987",
+  "type": "paper",
+  "authors": "Kihlstrom, J. F.",
+  "year": 1987,
+  "title": "The cognitive unconscious",
+  "venue": "Science",
+  "doi": "10.1126/science.3629249",
+  "url": "https://doi.org/10.1126/science.3629249",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "maslow1943",
+  "type": "paper",
+  "authors": "Maslow, A. H.",
+  "year": 1943,
+  "title": "A theory of human motivation",
+  "venue": "Psychological Review",
+  "doi": "10.1037/h0054346",
+  "url": "https://doi.org/10.1037/h0054346",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "tayDiener2011",
+  "type": "paper",
+  "authors": "Tay, L., & Diener, E.",
+  "year": 2011,
+  "title": "Needs and subjective well-being around the world",
+  "venue": "Journal of Personality and Social Psychology",
+  "doi": "10.1037/a0023779",
+  "url": "https://doi.org/10.1037/a0023779",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "bridgman2018",
+  "type": "paper",
+  "authors": "Bridgman, T., Cummings, S., & Ballard, J.",
+  "year": 2018,
+  "title": "Who built Maslow's pyramid? A history of the creation of management studies' most famous symbol and its implications for management education",
+  "venue": "Academy of Management Learning & Education",
+  "doi": "10.5465/amle.2017.0351",
+  "url": "https://doi.org/10.5465/amle.2017.0351",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "rogers1957",
+  "type": "paper",
+  "authors": "Rogers, C. R.",
+  "year": 1957,
+  "title": "The necessary and sufficient conditions of therapeutic personality change",
+  "venue": "Journal of Consulting Psychology",
+  "doi": "10.1037/h0045357",
+  "url": "https://doi.org/10.1037/h0045357",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "engel1977",
+  "type": "paper",
+  "authors": "Engel, G. L.",
+  "year": 1977,
+  "title": "The need for a new medical model: A challenge for biomedicine",
+  "venue": "Science",
+  "doi": "10.1126/science.847460",
+  "url": "https://doi.org/10.1126/science.847460",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w3-l1"
+  ]
+ },
+ {
+  "id": "kandel1998",
+  "type": "paper",
+  "authors": "Kandel, E. R.",
+  "year": 1998,
+  "title": "A new intellectual framework for psychiatry",
+  "venue": "American Journal of Psychiatry",
+  "doi": "10.1176/ajp.155.4.457",
+  "url": "https://doi.org/10.1176/ajp.155.4.457",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w3-l1"
+  ]
+ },
+ {
+  "id": "meehl1967",
+  "type": "paper",
+  "authors": "Meehl, P. E.",
+  "year": 1967,
+  "title": "Theory-testing in psychology and physics: A methodological paradox",
+  "venue": "Philosophy of Science",
+  "doi": "10.1086/288135",
+  "url": "https://doi.org/10.1086/288135",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "platt1964",
+  "type": "paper",
+  "authors": "Platt, J. R.",
+  "year": 1964,
+  "title": "Strong inference",
+  "venue": "Science",
+  "doi": "10.1126/science.146.3642.347",
+  "url": "https://doi.org/10.1126/science.146.3642.347",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "nosek2018",
+  "type": "paper",
+  "authors": "Nosek, B. A., et al.",
+  "year": 2018,
+  "title": "The preregistration revolution",
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.1708274114",
+  "url": "https://doi.org/10.1073/pnas.1708274114",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "scoville1957",
+  "type": "paper",
+  "authors": "Scoville, W. B., & Milner, B.",
+  "year": 1957,
+  "title": "Loss of recent memory after bilateral hippocampal lesions",
+  "venue": "Journal of Neurology, Neurosurgery & Psychiatry",
+  "doi": "10.1136/jnnp.20.1.11",
+  "url": "https://doi.org/10.1136/jnnp.20.1.11",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "rosenhan1973",
+  "type": "paper",
+  "authors": "Rosenhan, D. L.",
+  "year": 1973,
+  "title": "On being sane in insane places",
+  "venue": "Science",
+  "doi": "10.1126/science.179.4070.250",
+  "url": "https://doi.org/10.1126/science.179.4070.250",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "anscombe1973",
+  "type": "paper",
+  "authors": "Anscombe, F. J.",
+  "year": 1973,
+  "title": "Graphs in statistical analysis",
+  "venue": "The American Statistician",
+  "doi": "10.1080/00031305.1973.10478966",
+  "url": "https://doi.org/10.1080/00031305.1973.10478966",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ],
+  "note": "Earlier DOI 10.2307/2682899 does not resolve in Crossref; this DOI confirmed (Am Stat 27(1) 17-21)."
+ },
+ {
+  "id": "bickel1975",
+  "type": "paper",
+  "authors": "Bickel, P. J., Hammel, E. A., & O'Connell, J. W.",
+  "year": 1975,
+  "title": "Sex bias in graduate admissions: Data from Berkeley",
+  "venue": "Science",
+  "doi": "10.1126/science.187.4175.398",
+  "url": "https://doi.org/10.1126/science.187.4175.398",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "hill1965",
+  "type": "paper",
+  "authors": "Hill, A. B.",
+  "year": 1965,
+  "title": "The environment and disease: Association or causation?",
+  "venue": "Proceedings of the Royal Society of Medicine",
+  "doi": "10.1177/003591576505800503",
+  "url": "https://doi.org/10.1177/003591576505800503",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "rohrer2018",
+  "type": "paper",
+  "authors": "Rohrer, J. M.",
+  "year": 2018,
+  "title": "Thinking clearly about correlations and causation: Graphical causal models for observational data",
+  "venue": "Advances in Methods and Practices in Psychological Science",
+  "doi": "10.1177/2515245917745629",
+  "url": "https://doi.org/10.1177/2515245917745629",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "stevens1946",
+  "type": "paper",
+  "authors": "Stevens, S. S.",
+  "year": 1946,
+  "title": "On the theory of scales of measurement",
+  "venue": "Science",
+  "doi": "10.1126/science.103.2684.677",
+  "url": "https://doi.org/10.1126/science.103.2684.677",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "cronbach1951",
+  "type": "paper",
+  "authors": "Cronbach, L. J.",
+  "year": 1951,
+  "title": "Coefficient alpha and the internal structure of tests",
+  "venue": "Psychometrika",
+  "doi": "10.1007/BF02310555",
+  "url": "https://doi.org/10.1007/BF02310555",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "messick1995",
+  "type": "paper",
+  "authors": "Messick, S.",
+  "year": 1995,
+  "title": "Validity of psychological assessment: Validation of inferences from persons' responses and performances as scientific inquiry into score meaning",
+  "venue": "American Psychologist",
+  "doi": "10.1037/0003-066X.50.9.741",
+  "url": "https://doi.org/10.1037/0003-066X.50.9.741",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "borsboom2004",
+  "type": "paper",
+  "authors": "Borsboom, D., Mellenbergh, G. J., & van Heerden, J.",
+  "year": 2004,
+  "title": "The concept of validity",
+  "venue": "Psychological Review",
+  "doi": "10.1037/0033-295X.111.4.1061",
+  "url": "https://doi.org/10.1037/0033-295X.111.4.1061",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "flakefried2020",
+  "type": "paper",
+  "authors": "Flake, J. K., & Fried, E. I.",
+  "year": 2020,
+  "title": "Measurement schmeasurement: Questionable measurement practices and how to avoid them",
+  "venue": "Advances in Methods and Practices in Psychological Science",
+  "doi": "10.1177/2515245920952393",
+  "url": "https://doi.org/10.1177/2515245920952393",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "schwarz1999",
+  "type": "paper",
+  "authors": "Schwarz, N.",
+  "year": 1999,
+  "title": "Self-reports: How the questions shape the answers",
+  "venue": "American Psychologist",
+  "doi": "10.1037/0003-066X.54.2.93",
+  "url": "https://doi.org/10.1037/0003-066X.54.2.93",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "nisbettwilson1977",
+  "type": "paper",
+  "authors": "Nisbett, R. E., & Wilson, T. D.",
+  "year": 1977,
+  "title": "Telling more than we can know: Verbal reports on mental processes",
+  "venue": "Psychological Review",
+  "doi": "10.1037/0033-295X.84.3.231",
+  "url": "https://doi.org/10.1037/0033-295X.84.3.231",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "nisbett2001",
+  "type": "paper",
+  "authors": "Nisbett, R. E., Peng, K., Choi, I., & Norenzayan, A.",
+  "year": 2001,
+  "title": "Culture and systems of thought: Holistic versus analytic cognition",
+  "venue": "Psychological Review",
+  "doi": "10.1037/0033-295X.108.2.291",
+  "url": "https://doi.org/10.1037/0033-295X.108.2.291",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w3-l1",
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "kramer2014",
+  "type": "paper",
+  "authors": "Kramer, A. D. I., Guillory, J. E., & Hancock, J. T.",
+  "year": 2014,
+  "title": "Experimental evidence of massive-scale emotional contagion through social networks",
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.1320040111",
+  "url": "https://doi.org/10.1073/pnas.1320040111",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l2"
+  ]
+ },
+ {
+  "id": "kramer2014eoc",
+  "type": "paper",
+  "authors": "Verma, I. M.",
+  "year": 2014,
+  "title": "Editorial expression of concern: Experimental evidence of massive-scale emotional contagion through social networks",
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.1412469111",
+  "url": "https://doi.org/10.1073/pnas.1412469111",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l2"
+  ]
+ },
+ {
+  "id": "lewis2011",
+  "type": "paper",
+  "authors": "Lewis, J. E., et al.",
+  "year": 2011,
+  "title": "The mismeasure of science: Stephen Jay Gould versus Samuel George Morton on skulls and bias",
+  "venue": "PLoS Biology",
+  "doi": "10.1371/journal.pbio.1001071",
+  "url": "https://doi.org/10.1371/journal.pbio.1001071",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "wagemans2012",
+  "type": "paper",
+  "authors": "Wagemans, J., et al.",
+  "year": 2012,
+  "title": "A century of Gestalt psychology in visual perception: I. Perceptual grouping and figure-ground organization",
+  "venue": "Psychological Bulletin",
+  "doi": "10.1037/a0029333",
+  "url": "https://doi.org/10.1037/a0029333",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "breland1961",
+  "type": "paper",
+  "authors": "Breland, K., & Breland, M.",
+  "year": 1961,
+  "title": "The misbehavior of organisms",
+  "venue": "American Psychologist",
+  "doi": "10.1037/h0040090",
+  "url": "https://doi.org/10.1037/h0040090",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "garcia1966",
+  "type": "paper",
+  "authors": "Garcia, J., & Koelling, R. A.",
+  "year": 1966,
+  "title": "Relation of cue to consequence in avoidance learning",
+  "venue": "Psychonomic Science",
+  "doi": "10.3758/BF03342209",
+  "url": "https://doi.org/10.3758/BF03342209",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "powell2014",
+  "type": "paper",
+  "authors": "Powell, R. A., Digdon, N., Harris, B., & Smithson, C.",
+  "year": 2014,
+  "title": "Correcting the record on Watson, Rayner, and Little Albert: Albert Barger as 'psychology's lost boy'",
+  "venue": "American Psychologist",
+  "doi": "10.1037/a0036854",
+  "url": "https://doi.org/10.1037/a0036854",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "harris1979",
+  "type": "paper",
+  "authors": "Harris, B.",
+  "year": 1979,
+  "title": "Whatever happened to Little Albert?",
+  "venue": "American Psychologist",
+  "doi": "10.1037/0003-066X.34.2.151",
+  "url": "https://doi.org/10.1037/0003-066X.34.2.151",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "miller2003",
+  "type": "paper",
+  "authors": "Miller, G. A.",
+  "year": 2003,
+  "title": "The cognitive revolution: A historical perspective",
+  "venue": "Trends in Cognitive Sciences",
+  "doi": "10.1016/S1364-6613(03)00029-9",
+  "url": "https://doi.org/10.1016/S1364-6613(03)00029-9",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "cowan2001",
+  "type": "paper",
+  "authors": "Cowan, N.",
+  "year": 2001,
+  "title": "The magical number 4 in short-term memory: A reconsideration of mental storage capacity",
+  "venue": "Behavioral and Brain Sciences",
+  "doi": "10.1017/S0140525X01003922",
+  "url": "https://doi.org/10.1017/S0140525X01003922",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "leahey1992",
+  "type": "paper",
+  "authors": "Leahey, T. H.",
+  "year": 1992,
+  "title": "The mythical revolutions of American psychology",
+  "venue": "American Psychologist",
+  "doi": "10.1037/0003-066X.47.2.308",
+  "url": "https://doi.org/10.1037/0003-066X.47.2.308",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l1",
+   "w2-l1",
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "danziger1980",
+  "type": "paper",
+  "authors": "Danziger, K.",
+  "year": 1980,
+  "title": "The history of introspection reconsidered",
+  "venue": "Journal of the History of the Behavioral Sciences",
+  "doi": "10.1002/1520-6696(198007)16:3<241::AID-JHBS2300160306>3.0.CO;2-O",
+  "url": "https://doi.org/10.1002/1520-6696(198007)16:3<241::AID-JHBS2300160306>3.0.CO;2-O",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "james1884",
+  "type": "paper",
+  "authors": "James, W.",
+  "year": 1884,
+  "title": "What is an emotion?",
+  "venue": "Mind",
+  "doi": "10.1093/mind/os-IX.34.188",
+  "url": "https://psychclassics.yorku.ca/James/emotion.htm",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "stroop1935",
+  "type": "paper",
+  "authors": "Stroop, J. R.",
+  "year": 1935,
+  "title": "Studies of interference in serial verbal reactions",
+  "venue": "Journal of Experimental Psychology",
+  "doi": "10.1037/h0054651",
+  "url": "https://doi.org/10.1037/h0054651",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "woods2015",
+  "type": "paper",
+  "authors": "Woods, D. L., et al.",
+  "year": 2015,
+  "title": "Factors influencing the latency of simple reaction time",
+  "venue": "Frontiers in Human Neuroscience",
+  "doi": "10.3389/fnhum.2015.00131",
+  "url": "https://doi.org/10.3389/fnhum.2015.00131",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "clark1939",
+  "type": "paper",
+  "authors": "Clark, K. B., & Clark, M. K.",
+  "year": 1939,
+  "title": "The development of consciousness of self and the emergence of racial identification in Negro preschool children",
+  "venue": "Journal of Social Psychology",
+  "doi": "10.1080/00224545.1939.9713394",
+  "url": "https://doi.org/10.1080/00224545.1939.9713394",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "gergen1973",
+  "type": "paper",
+  "authors": "Gergen, K. J.",
+  "year": 1973,
+  "title": "Social psychology as history",
+  "venue": "Journal of Personality and Social Psychology",
+  "doi": "10.1037/h0034436",
+  "url": "https://doi.org/10.1037/h0034436",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "james1890",
+  "type": "book",
+  "authors": "James, W.",
+  "year": 1890,
+  "title": "The Principles of Psychology",
+  "venue": "Henry Holt",
+  "doi": null,
+  "url": "https://psychclassics.yorku.ca/James/Principles/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "pavlov1927",
+  "type": "book",
+  "authors": "Pavlov, I. P.",
+  "year": 1927,
+  "title": "Conditioned Reflexes (trans. G. V. Anrep)",
+  "venue": "Oxford University Press",
+  "doi": null,
+  "url": "https://psychclassics.yorku.ca/Pavlov/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "neisser1967",
+  "type": "book",
+  "authors": "Neisser, U.",
+  "year": 1967,
+  "title": "Cognitive Psychology",
+  "venue": "Appleton-Century-Crofts",
+  "doi": null,
+  "url": null,
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ],
+  "note": "Existence and year confirmed through Open Library search; contents not read."
+ },
+ {
+  "id": "tooby1992",
+  "type": "chapter",
+  "authors": "Tooby, J., & Cosmides, L.",
+  "year": 1992,
+  "title": "The psychological foundations of culture (in The Adapted Mind, eds. Barkow, Cosmides, Tooby)",
+  "venue": "Oxford University Press",
+  "doi": "10.1093/oso/9780195060232.003.0002",
+  "url": null,
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w3-l1"
+  ],
+  "note": "The Adapted Mind, OUP 1992, pp 19-136; confirmed through Crossref."
+ },
+ {
+  "id": "guthrie1976",
+  "type": "book",
+  "authors": "Guthrie, R. V.",
+  "year": 1976,
+  "title": "Even the Rat Was White: A Historical View of Psychology",
+  "venue": "Harper & Row",
+  "doi": null,
+  "url": null,
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ],
+  "note": "Existence and year confirmed through Open Library search; contents not read."
+ },
+ {
+  "id": "cahalan2019",
+  "type": "book",
+  "authors": "Cahalan, S.",
+  "year": 2019,
+  "title": "The Great Pretender",
+  "venue": "Grand Central Publishing",
+  "doi": null,
+  "url": null,
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ],
+  "note": "Existence and year confirmed through Open Library search; contents not read."
+ },
+ {
+  "id": "henrich2020",
+  "type": "book",
+  "authors": "Henrich, J.",
+  "year": 2020,
+  "title": "The WEIRDest People in the World",
+  "venue": "Farrar, Straus and Giroux",
+  "doi": null,
+  "url": null,
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l3"
+  ],
+  "note": "Existence and year confirmed through Open Library search; contents not read."
+ },
+ {
+  "id": "russellburch1959",
+  "type": "book",
+  "authors": "Russell, W. M. S., & Burch, R. L.",
+  "year": 1959,
+  "title": "The Principles of Humane Experimental Technique",
+  "venue": "Methuen",
+  "doi": null,
+  "url": null,
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l2"
+  ],
+  "note": "Existence and year confirmed through Open Library search; contents not read."
+ },
+ {
+  "id": "macmillan2008",
+  "type": "web",
+  "authors": "Macmillan, M.",
+  "year": 2008,
+  "title": "Phineas Gage: Unravelling the myth",
+  "venue": "The Psychologist (British Psychological Society)",
+  "doi": null,
+  "url": "https://bps.org.uk/psychologist/phineas-gage-unravelling-myth",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ],
+  "note": "Old thepsychologist.org.uk URL redirects to BPS home; full text read at new URL."
+ },
+ {
+  "id": "openstax2e",
+  "type": "book",
+  "authors": "Spielman, R. M., et al. (OpenStax)",
+  "year": 2020,
+  "title": "Psychology 2e",
+  "venue": "OpenStax",
+  "doi": null,
+  "url": "https://openstax.org/details/books/psychology-2e",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1",
+   "w1-l2",
+   "w2-l2",
+   "w2-l3",
+   "w3-l1",
+   "w3-l2",
+   "w3-l3",
+   "w4-l1",
+   "w4-l2",
+   "w4-l3",
+   "w5-l1",
+   "w5-l2",
+   "w6-l1",
+   "w6-l2"
+  ]
+ },
+ {
+  "id": "nobaresearch",
+  "type": "web",
+  "authors": "Noba Project",
+  "year": null,
+  "title": "Research designs",
+  "venue": "Noba",
+  "doi": null,
+  "url": "https://nobaproject.com/modules/research-designs",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l3",
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "nobareplication",
+  "type": "web",
+  "authors": "Noba Project",
+  "year": null,
+  "title": "The replication crisis in psychology",
+  "venue": "Noba",
+  "doi": null,
+  "url": "https://nobaproject.com/modules/the-replication-crisis-in-psychology",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w6-l3"
+  ]
+ },
+ {
+  "id": "oycpsyc110",
+  "type": "lecture",
+  "authors": "Bloom, P.",
+  "year": 2007,
+  "title": "PSYC 110 Introduction to Psychology (Open Yale Courses, lectures 1-19)",
+  "venue": "Open Yale Courses",
+  "doi": null,
+  "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-1",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1",
+   "w1-l2",
+   "w1-l3",
+   "w2-l1",
+   "w2-l2",
+   "w2-l3",
+   "w3-l1",
+   "w3-l2",
+   "w3-l3",
+   "w4-l2",
+   "w5-l2",
+   "w6-l1",
+   "w6-l3"
+  ]
+ },
+ {
+  "id": "mitocw900",
+  "type": "lecture",
+  "authors": "MIT OpenCourseWare",
+  "year": 2011,
+  "title": "9.00SC Introduction to Psychology, Fall 2011",
+  "venue": "MIT OpenCourseWare",
+  "doi": null,
+  "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l1",
+   "w5-l1",
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "sepPopper",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Karl Popper",
+  "venue": "SEP",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/popper/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l3",
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "iepFreud",
+  "type": "web",
+  "authors": "Thornton, S. P.",
+  "year": null,
+  "title": "Freud, Sigmund",
+  "venue": "Internet Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://iep.utm.edu/freud/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ],
+  "note": "Replaces the Stanford Encyclopedia Freud URL, which returns \"Not Yet Available\". Page read."
+ },
+ {
+  "id": "sepScientificMethod",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Scientific method",
+  "venue": "SEP",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/scientific-method/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "helsinki",
+  "type": "web",
+  "authors": "World Medical Association",
+  "year": null,
+  "title": "WMA Declaration of Helsinki",
+  "venue": "WMA",
+  "doi": null,
+  "url": "https://www.wma.net/policies-post/wma-declaration-of-helsinki/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w6-l1"
+  ]
+ },
+ {
+  "id": "apaethics",
+  "type": "web",
+  "authors": "American Psychological Association",
+  "year": null,
+  "title": "Ethical Principles of Psychologists and Code of Conduct",
+  "venue": "APA",
+  "doi": null,
+  "url": "https://www.apa.org/ethics/code",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w6-l1",
+   "w6-l2"
+  ]
+ },
+ {
+  "id": "belmont1979",
+  "type": "web",
+  "authors": "National Commission for the Protection of Human Subjects",
+  "year": 1979,
+  "title": "The Belmont Report",
+  "venue": "HHS OHRP",
+  "doi": null,
+  "url": "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w6-l1"
+  ],
+  "note": "Automated fetches get 403; contents (dated 18 April 1979; three principles) confirmed via search results."
+ },
+ {
+  "id": "cdctuskegee",
+  "type": "web",
+  "authors": "US Centers for Disease Control and Prevention",
+  "year": null,
+  "title": "The Untreated Syphilis Study at Tuskegee: timeline",
+  "venue": "CDC",
+  "doi": null,
+  "url": "https://www.cdc.gov/tuskegee/timeline.htm",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w6-l1"
+  ],
+  "note": "Automated fetches get 403; contents confirmed via search results."
+ },
+ {
+  "id": "cfr45",
+  "type": "web",
+  "authors": "US Department of Health and Human Services",
+  "year": null,
+  "title": "45 CFR 46 (the Common Rule)",
+  "venue": "HHS OHRP",
+  "doi": null,
+  "url": "https://www.hhs.gov/ohrp/regulations-and-policy/regulations/45-cfr-46/index.html",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w6-l2"
+  ],
+  "note": "Automated fetches get 403; page confirmed via search results."
+ },
+ {
+  "id": "milgram1964reply",
+  "type": "paper",
+  "authors": "Milgram, S.",
+  "year": 1964,
+  "title": "Issues in the study of obedience: A reply to Baumrind",
+  "venue": "American Psychologist 19(11), 848-852",
+  "doi": "10.1037/h0044954",
+  "url": "http://psyc604.stasson.org/Milgram3.pdf",
+  "open_access": null,
+  "verified": true,
+  "note": "Located via Crossref and Semantic Scholar; PDF could not be downloaded, text not read.",
+  "lessons": [
+   "w6-l1"
+  ]
+ },
+ {
+  "id": "spitzer1975",
+  "type": "paper",
+  "authors": "Spitzer, R. L.",
+  "year": 1975,
+  "title": "On pseudoscience in science, logic in remission, and psychiatric diagnosis: A critique of Rosenhan's \"On being sane in insane places\"",
+  "venue": "Journal of Abnormal Psychology 84(5), 442-452",
+  "doi": "10.1037/h0077124",
+  "url": "https://doi.org/10.1037/h0077124",
+  "open_access": false,
+  "verified": true,
+  "note": "Located and confirmed via Crossref and Semantic Scholar; text not read.",
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "weisberg2014",
+  "type": "paper",
+  "authors": "Weisberg, M.",
+  "year": 2014,
+  "title": "Remeasuring man",
+  "venue": "Evolution & Development 16(3), 166-178",
+  "doi": "10.1111/ede.12077",
+  "url": "https://doi.org/10.1111/ede.12077",
+  "open_access": false,
+  "verified": true,
+  "note": "Located via Semantic Scholar (abstract hidden by publisher); content summarised from search results.",
+  "lessons": [
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "donders1868",
+  "type": "paper",
+  "authors": "Donders, F. C.",
+  "year": 1868,
+  "title": "Die Schnelligkeit psychischer Processe",
+  "venue": "Archiv fuer Anatomie, Physiologie und wissenschaftliche Medicin, 657-681",
+  "doi": "10.23668/psycharchives.11284",
+  "url": "https://psycharchives.org/handle/20.500.11780/1038",
+  "open_access": null,
+  "verified": true,
+  "note": "PsychArchives record (file listed as empty); alternative copy at https://vlp.mpiwg-berlin.mpg.de/library/data/lit21223. English translation: Acta Psychologica 30 (1969), 412-431, doi 10.1016/0001-6918(69)90065-1. Original text not read.",
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "wundt1874",
+  "type": "book",
+  "authors": "Wundt, W.",
+  "year": 1874,
+  "title": "Grundzuege der physiologischen Psychologie",
+  "venue": "Leipzig: Engelmann",
+  "doi": null,
+  "url": "https://archive.org/details/grundzgederphy00wund",
+  "open_access": true,
+  "verified": true,
+  "note": "Free scan on archive.org confirmed; text not read.",
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "schmidgen2002",
+  "type": "paper",
+  "authors": "Schmidgen, H.",
+  "year": 2002,
+  "title": "Of frogs and men: the origins of psychophysiological time experiments, 1850-1865",
+  "venue": "Endeavour 26(4), 142-148",
+  "doi": "10.1016/s0160-9327(02)01466-7",
+  "url": "https://epub.uni-regensburg.de/27126/1/schmidgen.pdf",
+  "open_access": true,
+  "verified": true,
+  "note": "Read; title, volume, pages confirmed through Crossref.",
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "scull2023",
+  "type": "paper",
+  "authors": "Scull, A.",
+  "year": 2023,
+  "title": "Rosenhan revisited: successful scientific fraud",
+  "venue": "History of Psychiatry",
+  "doi": "10.1177/0957154x221150878",
+  "url": "https://doi.org/10.1177/0957154x221150878",
+  "open_access": null,
+  "verified": true,
+  "note": "Taken from library/replication/replication-status.json (abstract read there); not opened separately.",
+  "lessons": [
+   "w4-l2"
+  ]
+ }
+]

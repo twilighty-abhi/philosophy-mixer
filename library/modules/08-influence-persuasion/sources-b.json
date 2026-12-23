@@ -1,0 +1,1549 @@
+[
+ {
+  "id": "hasher1977",
+  "type": "paper",
+  "authors": "Hasher, Goldstein & Toppino",
+  "year": 1977,
+  "title": "Frequency and the conference of referential validity",
+  "venue": "Journal of Verbal Learning and Verbal Behavior",
+  "doi": "10.1016/S0022-5371(77)80012-1",
+  "url": "https://doi.org/10.1016/S0022-5371(77)80012-1",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "fazio2015",
+  "type": "paper",
+  "authors": "Fazio, Brashier, Payne & Marsh",
+  "year": 2015,
+  "title": "Knowledge does not protect against illusory truth",
+  "venue": "Journal of Experimental Psychology: General",
+  "doi": "10.1037/xge0000098",
+  "url": "https://doi.org/10.1037/xge0000098",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "pennycook2018",
+  "type": "paper",
+  "authors": "Pennycook, Cannon & Rand",
+  "year": 2018,
+  "title": "Prior exposure increases perceived accuracy of fake news",
+  "venue": "Journal of Experimental Psychology: General",
+  "doi": "10.1037/xge0000465",
+  "url": "https://doi.org/10.1037/xge0000465",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "vosoughi2018",
+  "type": "paper",
+  "authors": "Vosoughi, Roy & Aral",
+  "year": 2018,
+  "title": "The spread of true and false news online",
+  "venue": "Science",
+  "doi": "10.1126/science.aap9559",
+  "url": "https://doi.org/10.1126/science.aap9559",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "grinberg2019",
+  "type": "paper",
+  "authors": "Grinberg, Joseph, Friedland, Swire-Thompson & Lazer",
+  "year": 2019,
+  "title": "Fake news on Twitter during the 2016 U.S. presidential election",
+  "venue": "Science",
+  "doi": "10.1126/science.aau2706",
+  "url": "https://doi.org/10.1126/science.aau2706",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "guess2019",
+  "type": "paper",
+  "authors": "Guess, Nagler & Tucker",
+  "year": 2019,
+  "title": "Less than you think: Prevalence and predictors of fake news dissemination on Facebook",
+  "venue": "Science Advances",
+  "doi": "10.1126/sciadv.aau4586",
+  "url": "https://doi.org/10.1126/sciadv.aau4586",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "allen2020",
+  "type": "paper",
+  "authors": "Allen, Howland, Mobius, Rothschild & Watts",
+  "year": 2020,
+  "title": "Evaluating the fake news problem at the scale of the information ecosystem",
+  "venue": "Science Advances",
+  "doi": "10.1126/sciadv.aay3539",
+  "url": "https://doi.org/10.1126/sciadv.aay3539",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "pennycook2019",
+  "type": "paper",
+  "authors": "Pennycook & Rand",
+  "year": 2019,
+  "title": "Lazy, not biased: Susceptibility to partisan fake news is better explained by lack of reasoning than by motivated reasoning",
+  "venue": "Cognition",
+  "doi": "10.1016/j.cognition.2018.06.011",
+  "url": "https://doi.org/10.1016/j.cognition.2018.06.011",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "lewandowsky2012",
+  "type": "paper",
+  "authors": "Lewandowsky, Ecker, Seifert, Schwarz & Cook",
+  "year": 2012,
+  "title": "Misinformation and its correction: Continued influence and successful debiasing",
+  "venue": "Psychological Science in the Public Interest",
+  "doi": "10.1177/1529100612451018",
+  "url": "https://doi.org/10.1177/1529100612451018",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l2",
+   "w5-l3",
+   "w8-l2"
+  ]
+ },
+ {
+  "id": "johnson1994",
+  "type": "paper",
+  "authors": "Johnson & Seifert",
+  "year": 1994,
+  "title": "Sources of the continued influence effect: When misinformation in memory affects later inferences",
+  "venue": "Journal of Experimental Psychology: Learning, Memory, and Cognition",
+  "doi": "10.1037/0278-7393.20.6.1420",
+  "url": "https://doi.org/10.1037/0278-7393.20.6.1420",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "swirethompson2020",
+  "type": "paper",
+  "authors": "Swire-Thompson, DeGutis & Lazer",
+  "year": 2020,
+  "title": "Searching for the backfire effect: Measurement and design considerations",
+  "venue": "Journal of Applied Research in Memory and Cognition",
+  "doi": "10.1016/j.jarmac.2020.06.006",
+  "url": "https://doi.org/10.1016/j.jarmac.2020.06.006",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "wood2019",
+  "type": "paper",
+  "authors": "Wood & Porter",
+  "year": 2019,
+  "title": "The elusive backfire effect: Mass attitudes' steadfast factual adherence",
+  "venue": "Political Behavior",
+  "doi": "10.1007/s11109-018-9443-y",
+  "url": "https://doi.org/10.1007/s11109-018-9443-y",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "nyhan2010",
+  "type": "paper",
+  "authors": "Nyhan & Reifler",
+  "year": 2010,
+  "title": "When corrections fail: The persistence of political misperceptions",
+  "venue": "Political Behavior",
+  "doi": "10.1007/s11109-010-9112-2",
+  "url": "https://doi.org/10.1007/s11109-010-9112-2",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "walter2020",
+  "type": "paper",
+  "authors": "Walter, Cohen, Holbert & Morag",
+  "year": 2020,
+  "title": "Fact-checking: A meta-analysis of what works and for whom",
+  "venue": "Political Communication",
+  "doi": "10.1080/10584609.2019.1668894",
+  "url": "https://doi.org/10.1080/10584609.2019.1668894",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "chan2017",
+  "type": "paper",
+  "authors": "Chan, Jones, Hall Jamieson & Albarracin",
+  "year": 2017,
+  "title": "Debunking: A meta-analysis of the psychological efficacy of messages countering misinformation",
+  "venue": "Psychological Science",
+  "doi": "10.1177/0956797617714579",
+  "url": "https://doi.org/10.1177/0956797617714579",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "ecker2022",
+  "type": "paper",
+  "authors": "Ecker, Lewandowsky, Cook, Schmid, Fazio, Brashier, Kendeou, Vraga & Amazeen",
+  "year": 2022,
+  "title": "The psychological drivers of misinformation belief and its resistance to correction",
+  "venue": "Nature Reviews Psychology",
+  "doi": "10.1038/s44159-021-00006-y",
+  "url": "https://doi.org/10.1038/s44159-021-00006-y",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l2",
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "vanderlinden2017",
+  "type": "paper",
+  "authors": "van der Linden, Leiserowitz, Rosenthal & Maibach",
+  "year": 2017,
+  "title": "Inoculating the public against misinformation about climate change",
+  "venue": "Global Challenges",
+  "doi": "10.1002/gch2.201600008",
+  "url": "https://doi.org/10.1002/gch2.201600008",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w8-l2"
+  ]
+ },
+ {
+  "id": "yanagizawa2014",
+  "type": "paper",
+  "authors": "Yanagizawa-Drott",
+  "year": 2014,
+  "title": "Propaganda and conflict: Evidence from the Rwandan genocide",
+  "venue": "Quarterly Journal of Economics",
+  "doi": "10.1093/qje/qju020",
+  "url": "https://doi.org/10.1093/qje/qju020",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "adena2015",
+  "type": "paper",
+  "authors": "Adena, Enikolopov, Petrova, Santarosa & Zhuravskaya",
+  "year": 2015,
+  "title": "Radio and the rise of the Nazis in prewar Germany",
+  "venue": "Quarterly Journal of Economics",
+  "doi": "10.1093/qje/qjv030",
+  "url": "https://doi.org/10.1093/qje/qjv030",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "dellavigna2007",
+  "type": "paper",
+  "authors": "DellaVigna & Kaplan",
+  "year": 2007,
+  "title": "The Fox News effect: Media bias and voting",
+  "venue": "Quarterly Journal of Economics",
+  "doi": "10.1162/qjec.122.3.1187",
+  "url": "https://doi.org/10.1162/qjec.122.3.1187",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "king2017",
+  "type": "paper",
+  "authors": "King, Pan & Roberts",
+  "year": 2017,
+  "title": "How the Chinese government fabricates social media posts for strategic distraction, not engaged argument",
+  "venue": "American Political Science Review",
+  "doi": "10.1017/S0003055417000144",
+  "url": "https://doi.org/10.1017/S0003055417000144",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "bail2020",
+  "type": "paper",
+  "authors": "Bail, Guay, Maloney, Combs, Hillygus, Merhout, Freelon & Volfovsky",
+  "year": 2020,
+  "title": "Assessing the Russian Internet Research Agency's impact on the political attitudes and behaviors of American Twitter users in late 2017",
+  "venue": "PNAS",
+  "doi": "10.1073/pnas.1906420116",
+  "url": "https://doi.org/10.1073/pnas.1906420116",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "budak2024",
+  "type": "paper",
+  "authors": "Budak, Nyhan, Rothschild, Thorson & Watts",
+  "year": 2024,
+  "title": "Misunderstanding the harms of online misinformation",
+  "venue": "Nature",
+  "doi": "10.1038/s41586-024-07417-w",
+  "url": "https://doi.org/10.1038/s41586-024-07417-w",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "altay2023",
+  "type": "paper",
+  "authors": "Altay, Berriche & Acerbi",
+  "year": 2023,
+  "title": "Misinformation on misinformation: Conceptual and methodological challenges",
+  "venue": "Social Media + Society",
+  "doi": "10.1177/20563051221150412",
+  "url": "https://doi.org/10.1177/20563051221150412",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "stark2007",
+  "type": "book",
+  "authors": "Stark",
+  "year": 2007,
+  "title": "Coercive Control: How Men Entrap Women in Personal Life",
+  "venue": "Oxford University Press",
+  "doi": null,
+  "url": null,
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l1"
+  ],
+  "note": "Existence confirmed earlier via Open Library."
+ },
+ {
+  "id": "johnson1995",
+  "type": "paper",
+  "authors": "Johnson",
+  "year": 1995,
+  "title": "Patriarchal terrorism and common couple violence: Two forms of violence against women",
+  "venue": "Journal of Marriage and the Family",
+  "doi": "10.2307/353683",
+  "url": "https://doi.org/10.2307/353683",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l1"
+  ]
+ },
+ {
+  "id": "hamberger2017",
+  "type": "paper",
+  "authors": "Hamberger, Larsen & Lehrner",
+  "year": 2017,
+  "title": "Coercive control in intimate partner violence",
+  "venue": "Aggression and Violent Behavior",
+  "doi": "10.1016/j.avb.2017.08.003",
+  "url": "https://doi.org/10.1016/j.avb.2017.08.003",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l1"
+  ],
+  "note": "Title, authors, year and DOI confirmed (Semantic Scholar); abstract not retrievable from any API."
+ },
+ {
+  "id": "rusbult1995",
+  "type": "paper",
+  "authors": "Rusbult & Martz",
+  "year": 1995,
+  "title": "Remaining in an abusive relationship: An investment model analysis of nonvoluntary dependence",
+  "venue": "Personality and Social Psychology Bulletin",
+  "doi": "10.1177/0146167295216002",
+  "url": "https://doi.org/10.1177/0146167295216002",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l1"
+  ]
+ },
+ {
+  "id": "anderson2003",
+  "type": "paper",
+  "authors": "Anderson & Saunders",
+  "year": 2003,
+  "title": "Leaving an abusive partner: An empirical review of predictors, the process of leaving, and psychological well-being",
+  "venue": "Trauma, Violence, & Abuse",
+  "doi": "10.1177/1524838002250769",
+  "url": "https://doi.org/10.1177/1524838002250769",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l1"
+  ]
+ },
+ {
+  "id": "namnyak2008",
+  "type": "paper",
+  "authors": "Namnyak, Tufton, Szekely, Toal, Worboys & Sampson",
+  "year": 2008,
+  "title": "Stockholm syndrome: Psychiatric diagnosis or urban myth?",
+  "venue": "Acta Psychiatrica Scandinavica",
+  "doi": "10.1111/j.1600-0447.2007.01112.x",
+  "url": "https://doi.org/10.1111/j.1600-0447.2007.01112.x",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l1"
+  ]
+ },
+ {
+  "id": "herman1992",
+  "type": "book",
+  "authors": "Herman",
+  "year": 1992,
+  "title": "Trauma and Recovery",
+  "venue": "Basic Books",
+  "doi": null,
+  "url": null,
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l2"
+  ]
+ },
+ {
+  "id": "lifton1961",
+  "type": "book",
+  "authors": "Lifton",
+  "year": 1961,
+  "title": "Thought Reform and the Psychology of Totalism: A Study of \"Brainwashing\" in China",
+  "venue": "W. W. Norton",
+  "doi": null,
+  "url": null,
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l2"
+  ]
+ },
+ {
+  "id": "schein1961",
+  "type": "book",
+  "authors": "Schein, Schneier & Barker",
+  "year": 1961,
+  "title": "Coercive Persuasion",
+  "venue": "W. W. Norton",
+  "doi": null,
+  "url": null,
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l2"
+  ]
+ },
+ {
+  "id": "zablocki1997",
+  "type": "paper",
+  "authors": "Zablocki",
+  "year": 1997,
+  "title": "The blacklisting of a concept: The strange history of the brainwashing conjecture in the sociology of religion",
+  "venue": "Nova Religio",
+  "doi": "10.1525/nr.1997.1.1.96",
+  "url": "https://doi.org/10.1525/nr.1997.1.1.96",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l2"
+  ]
+ },
+ {
+  "id": "lalich2004",
+  "type": "book",
+  "authors": "Lalich",
+  "year": 2004,
+  "title": "Bounded Choice: True Believers and Charismatic Cults",
+  "venue": "University of California Press",
+  "doi": null,
+  "url": null,
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l2"
+  ]
+ },
+ {
+  "id": "rousselet2017",
+  "type": "paper",
+  "authors": "Rousselet, Duretete, Hardouin & Grall-Bronnec",
+  "year": 2017,
+  "title": "Cult membership: What factors contribute to joining or leaving?",
+  "venue": "Psychiatry Research",
+  "doi": "10.1016/j.psychres.2017.07.018",
+  "url": "https://doi.org/10.1016/j.psychres.2017.07.018",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l2"
+  ]
+ },
+ {
+  "id": "sweet2019",
+  "type": "paper",
+  "authors": "Sweet",
+  "year": 2019,
+  "title": "The sociology of gaslighting",
+  "venue": "American Sociological Review",
+  "doi": "10.1177/0003122419874843",
+  "url": "https://doi.org/10.1177/0003122419874843",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l3"
+  ]
+ },
+ {
+  "id": "abramson2014",
+  "type": "paper",
+  "authors": "Abramson",
+  "year": 2014,
+  "title": "Turning up the lights on gaslighting",
+  "venue": "Philosophical Perspectives",
+  "doi": "10.1111/phpe.12046",
+  "url": "https://doi.org/10.1111/phpe.12046",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l3"
+  ]
+ },
+ {
+  "id": "kassin1996",
+  "type": "paper",
+  "authors": "Kassin & Kiechel",
+  "year": 1996,
+  "title": "The social psychology of false confessions: Compliance, internalization, and confabulation",
+  "venue": "Psychological Science",
+  "doi": "10.1111/j.1467-9280.1996.tb00344.x",
+  "url": "https://doi.org/10.1111/j.1467-9280.1996.tb00344.x",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w7-l1"
+  ]
+ },
+ {
+  "id": "kassin2010",
+  "type": "paper",
+  "authors": "Kassin, Drizin, Grisso, Gudjonsson, Leo & Redlich",
+  "year": 2010,
+  "title": "Police-induced confessions: Risk factors and recommendations",
+  "venue": "Law and Human Behavior",
+  "doi": "10.1007/s10979-009-9188-6",
+  "url": "https://doi.org/10.1007/s10979-009-9188-6",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w7-l1"
+  ]
+ },
+ {
+  "id": "russano2005",
+  "type": "paper",
+  "authors": "Russano, Meissner, Narchet & Kassin",
+  "year": 2005,
+  "title": "Investigating true and false confessions within a novel experimental paradigm",
+  "venue": "Psychological Science",
+  "doi": "10.1111/j.0956-7976.2005.01560.x",
+  "url": "https://doi.org/10.1111/j.0956-7976.2005.01560.x",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w7-l1"
+  ]
+ },
+ {
+  "id": "meissner2014",
+  "type": "paper",
+  "authors": "Meissner, Redlich, Michael, Evans, Camilletti, Bhatt & Brandon",
+  "year": 2014,
+  "title": "Accusatorial and information-gathering interrogation methods and their effects on true and false confessions: A meta-analytic review",
+  "venue": "Journal of Experimental Criminology",
+  "doi": "10.1007/s11292-014-9207-6",
+  "url": "https://doi.org/10.1007/s11292-014-9207-6",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w7-l1"
+  ]
+ },
+ {
+  "id": "kassin2005",
+  "type": "paper",
+  "authors": "Kassin",
+  "year": 2005,
+  "title": "On the psychology of confessions: Does innocence put innocents at risk?",
+  "venue": "American Psychologist",
+  "doi": "10.1037/0003-066X.60.3.215",
+  "url": "https://doi.org/10.1037/0003-066X.60.3.215",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w7-l1"
+  ]
+ },
+ {
+  "id": "shaw2015",
+  "type": "paper",
+  "authors": "Shaw & Porter",
+  "year": 2015,
+  "title": "Constructing rich false memories of committing crime",
+  "venue": "Psychological Science",
+  "doi": "10.1177/0956797614562862",
+  "url": "https://doi.org/10.1177/0956797614562862",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w7-l1"
+  ]
+ },
+ {
+  "id": "garrett2011",
+  "type": "book",
+  "authors": "Garrett",
+  "year": 2011,
+  "title": "Convicting the Innocent: Where Criminal Prosecutions Go Wrong",
+  "venue": "Harvard University Press",
+  "doi": null,
+  "url": null,
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w7-l1"
+  ]
+ },
+ {
+  "id": "bond2006",
+  "type": "paper",
+  "authors": "Bond & DePaulo",
+  "year": 2006,
+  "title": "Accuracy of deception judgments",
+  "venue": "Personality and Social Psychology Review",
+  "doi": "10.1207/s15327957pspr1003_2",
+  "url": "https://doi.org/10.1207/s15327957pspr1003_2",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w7-l2"
+  ]
+ },
+ {
+  "id": "depaulo2003",
+  "type": "paper",
+  "authors": "DePaulo, Lindsay, Malone, Muhlenbruck, Charlton & Cooper",
+  "year": 2003,
+  "title": "Cues to deception",
+  "venue": "Psychological Bulletin",
+  "doi": "10.1037/0033-2909.129.1.74",
+  "url": "https://doi.org/10.1037/0033-2909.129.1.74",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w7-l2"
+  ]
+ },
+ {
+  "id": "gdrt2006",
+  "type": "paper",
+  "authors": "The Global Deception Research Team",
+  "year": 2006,
+  "title": "A world of lies",
+  "venue": "Journal of Cross-Cultural Psychology",
+  "doi": "10.1177/0022022105282295",
+  "url": "https://doi.org/10.1177/0022022105282295",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w7-l2"
+  ]
+ },
+ {
+  "id": "hartwig2011",
+  "type": "paper",
+  "authors": "Hartwig & Bond",
+  "year": 2011,
+  "title": "Why do lie-catchers fail? A lens model meta-analysis of human lie judgments",
+  "venue": "Psychological Bulletin",
+  "doi": "10.1037/a0023589",
+  "url": "https://doi.org/10.1037/a0023589",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w7-l2"
+  ]
+ },
+ {
+  "id": "vrij2019",
+  "type": "paper",
+  "authors": "Vrij, Hartwig & Granhag",
+  "year": 2019,
+  "title": "Reading lies: Nonverbal communication and deception",
+  "venue": "Annual Review of Psychology",
+  "doi": "10.1146/annurev-psych-010418-103135",
+  "url": "https://doi.org/10.1146/annurev-psych-010418-103135",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w7-l2"
+  ]
+ },
+ {
+  "id": "levine2014",
+  "type": "paper",
+  "authors": "Levine",
+  "year": 2014,
+  "title": "Truth-default theory (TDT): A theory of human deception and deception detection",
+  "venue": "Journal of Language and Social Psychology",
+  "doi": "10.1177/0261927X14535916",
+  "url": "https://doi.org/10.1177/0261927X14535916",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w7-l2"
+  ]
+ },
+ {
+  "id": "ekman1991",
+  "type": "paper",
+  "authors": "Ekman & O'Sullivan",
+  "year": 1991,
+  "title": "Who can catch a liar?",
+  "venue": "American Psychologist",
+  "doi": "10.1037/0003-066X.46.9.913",
+  "url": "https://doi.org/10.1037/0003-066X.46.9.913",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w7-l2"
+  ]
+ },
+ {
+  "id": "porter2008",
+  "type": "paper",
+  "authors": "Porter & ten Brinke",
+  "year": 2008,
+  "title": "Reading between the lies: Identifying concealed and falsified emotions in universal facial expressions",
+  "venue": "Psychological Science",
+  "doi": "10.1111/j.1467-9280.2008.02116.x",
+  "url": "https://doi.org/10.1111/j.1467-9280.2008.02116.x",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w7-l3"
+  ]
+ },
+ {
+  "id": "vrij2008",
+  "type": "paper",
+  "authors": "Vrij, Fisher, Mann & Leal",
+  "year": 2008,
+  "title": "A cognitive load approach to lie detection",
+  "venue": "Journal of Investigative Psychology and Offender Profiling",
+  "doi": "10.1002/jip.82",
+  "url": "https://doi.org/10.1002/jip.82",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w7-l3"
+  ]
+ },
+ {
+  "id": "nrc2003",
+  "type": "book",
+  "authors": "National Research Council",
+  "year": 2003,
+  "title": "The Polygraph and Lie Detection",
+  "venue": "National Academies Press",
+  "doi": null,
+  "url": "https://www.nationalacademies.org/read/10420",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w7-l3"
+  ],
+  "note": "Report is listed as free to read at https://www.nationalacademies.org/read/10420 (site blocks automated access)."
+ },
+ {
+  "id": "iacono2019",
+  "type": "paper",
+  "authors": "Iacono & Ben-Shakhar",
+  "year": 2019,
+  "title": "Current status of forensic lie detection with the comparison question technique: An update of the 2003 National Academy of Sciences report on polygraph testing",
+  "venue": "Law and Human Behavior",
+  "doi": "10.1037/lhb0000307",
+  "url": "https://doi.org/10.1037/lhb0000307",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w7-l3"
+  ]
+ },
+ {
+  "id": "farah2014",
+  "type": "paper",
+  "authors": "Farah, Hutchinson, Phelps & Wagner",
+  "year": 2014,
+  "title": "Functional MRI-based lie detection: Scientific and societal challenges",
+  "venue": "Nature Reviews Neuroscience",
+  "doi": "10.1038/nrn3665",
+  "url": "https://doi.org/10.1038/nrn3665",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w7-l3"
+  ]
+ },
+ {
+  "id": "brehm1966",
+  "type": "book",
+  "authors": "Brehm",
+  "year": 1966,
+  "title": "A Theory of Psychological Reactance",
+  "venue": "Academic Press",
+  "doi": null,
+  "url": null,
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w8-l1"
+  ]
+ },
+ {
+  "id": "steindl2015",
+  "type": "paper",
+  "authors": "Steindl, Jonas, Sittenthaler, Traut-Mattausch & Greenberg",
+  "year": 2015,
+  "title": "Understanding psychological reactance: New developments and findings",
+  "venue": "Zeitschrift für Psychologie",
+  "doi": "10.1027/2151-2604/a000222",
+  "url": "https://doi.org/10.1027/2151-2604/a000222",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w8-l1"
+  ]
+ },
+ {
+  "id": "rains2013",
+  "type": "paper",
+  "authors": "Rains",
+  "year": 2013,
+  "title": "The nature of psychological reactance revisited: A meta-analytic review",
+  "venue": "Human Communication Research",
+  "doi": "10.1111/j.1468-2958.2012.01443.x",
+  "url": "https://doi.org/10.1111/j.1468-2958.2012.01443.x",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w8-l1"
+  ]
+ },
+ {
+  "id": "friestad1994",
+  "type": "paper",
+  "authors": "Friestad & Wright",
+  "year": 1994,
+  "title": "The persuasion knowledge model: How people cope with persuasion attempts",
+  "venue": "Journal of Consumer Research",
+  "doi": "10.1086/209380",
+  "url": "https://doi.org/10.1086/209380",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w8-l1"
+  ]
+ },
+ {
+  "id": "wood2003",
+  "type": "paper",
+  "authors": "Wood & Quinn",
+  "year": 2003,
+  "title": "Forewarned and forearmed? Two meta-analytic syntheses of forewarnings of influence appeals",
+  "venue": "Psychological Bulletin",
+  "doi": "10.1037/0033-2909.129.1.119",
+  "url": "https://doi.org/10.1037/0033-2909.129.1.119",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w8-l1"
+  ]
+ },
+ {
+  "id": "fransen2015",
+  "type": "paper",
+  "authors": "Fransen, Smit & Verlegh",
+  "year": 2015,
+  "title": "Strategies and motives for resistance to persuasion: An integrative framework",
+  "venue": "Frontiers in Psychology",
+  "doi": "10.3389/fpsyg.2015.01201",
+  "url": "https://doi.org/10.3389/fpsyg.2015.01201",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w8-l1"
+  ]
+ },
+ {
+  "id": "mcguire1961",
+  "type": "paper",
+  "authors": "McGuire & Papageorgis",
+  "year": 1961,
+  "title": "The relative efficacy of various types of prior belief-defense in producing immunity against persuasion",
+  "venue": "Journal of Abnormal and Social Psychology",
+  "doi": "10.1037/h0042026",
+  "url": "https://doi.org/10.1037/h0042026",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w8-l2"
+  ]
+ },
+ {
+  "id": "banas2010",
+  "type": "paper",
+  "authors": "Banas & Rains",
+  "year": 2010,
+  "title": "A meta-analysis of research on inoculation theory",
+  "venue": "Communication Monographs",
+  "doi": "10.1080/03637751003758193",
+  "url": "https://doi.org/10.1080/03637751003758193",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w8-l2"
+  ]
+ },
+ {
+  "id": "roozenbeek2019",
+  "type": "paper",
+  "authors": "Roozenbeek & van der Linden",
+  "year": 2019,
+  "title": "Fake news game confers psychological resistance against online misinformation",
+  "venue": "Palgrave Communications",
+  "doi": "10.1057/s41599-019-0279-9",
+  "url": "https://doi.org/10.1057/s41599-019-0279-9",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w8-l2"
+  ]
+ },
+ {
+  "id": "roozenbeek2022",
+  "type": "paper",
+  "authors": "Roozenbeek, van der Linden, Goldberg, Rathje & Lewandowsky",
+  "year": 2022,
+  "title": "Psychological inoculation improves resilience against misinformation on social media",
+  "venue": "Science Advances",
+  "doi": "10.1126/sciadv.abo6254",
+  "url": "https://doi.org/10.1126/sciadv.abo6254",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w8-l2"
+  ]
+ },
+ {
+  "id": "maertens2021",
+  "type": "paper",
+  "authors": "Maertens, Roozenbeek, Basol & van der Linden",
+  "year": 2021,
+  "title": "Long-term effectiveness of inoculation against misinformation: Three longitudinal experiments",
+  "venue": "Journal of Experimental Psychology: Applied",
+  "doi": "10.1037/xap0000315",
+  "url": "https://doi.org/10.1037/xap0000315",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w8-l2"
+  ]
+ },
+ {
+  "id": "cook2017",
+  "type": "paper",
+  "authors": "Cook, Lewandowsky & Ecker",
+  "year": 2017,
+  "title": "Neutralizing misinformation through inoculation: Exposing misleading argumentation techniques reduces their influence",
+  "venue": "PLOS ONE",
+  "doi": "10.1371/journal.pone.0175799",
+  "url": "https://doi.org/10.1371/journal.pone.0175799",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w8-l2"
+  ]
+ },
+ {
+  "id": "modirrousta2023",
+  "type": "paper",
+  "authors": "Modirrousta-Galian & Higham",
+  "year": 2023,
+  "title": "Gamified inoculation interventions do not improve discrimination between true and fake news: Reanalyzing existing research with receiver operating characteristic analysis",
+  "venue": "Journal of Experimental Psychology: General",
+  "doi": "10.1037/xge0001395",
+  "url": "https://doi.org/10.1037/xge0001395",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w8-l2"
+  ]
+ },
+ {
+  "id": "traberg2022",
+  "type": "paper",
+  "authors": "Traberg, Roozenbeek & van der Linden",
+  "year": 2022,
+  "title": "Psychological inoculation against misinformation: Current evidence and future directions",
+  "venue": "The ANNALS of the American Academy of Political and Social Science",
+  "doi": "10.1177/00027162221087936",
+  "url": "https://doi.org/10.1177/00027162221087936",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w8-l2"
+  ]
+ },
+ {
+  "id": "wineburg2019",
+  "type": "paper",
+  "authors": "Wineburg & McGrew",
+  "year": 2019,
+  "title": "Lateral reading and the nature of expertise: Reading less and learning more when evaluating digital information",
+  "venue": "Teachers College Record",
+  "doi": "10.1177/016146811912101102",
+  "url": "https://doi.org/10.1177/016146811912101102",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w8-l3"
+  ]
+ },
+ {
+  "id": "wineburg2022",
+  "type": "paper",
+  "authors": "Wineburg, Breakstone, McGrew, Smith & Ortega",
+  "year": 2022,
+  "title": "Lateral reading on the open Internet: A district-wide field study in high school government classes",
+  "venue": "Journal of Educational Psychology",
+  "doi": "10.1037/edu0000740",
+  "url": "https://doi.org/10.1037/edu0000740",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w8-l3"
+  ]
+ },
+ {
+  "id": "guess2020",
+  "type": "paper",
+  "authors": "Guess, Lerner, Lyons, Montgomery, Nyhan, Reifler & Sircar",
+  "year": 2020,
+  "title": "A digital media literacy intervention increases discernment between mainstream and false news in the United States and India",
+  "venue": "PNAS",
+  "doi": "10.1073/pnas.1920498117",
+  "url": "https://doi.org/10.1073/pnas.1920498117",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w8-l3"
+  ]
+ },
+ {
+  "id": "pennycook2021",
+  "type": "paper",
+  "authors": "Pennycook, Epstein, Mosleh, Arechar, Eckles & Rand",
+  "year": 2021,
+  "title": "Shifting attention to accuracy can reduce misinformation online",
+  "venue": "Nature",
+  "doi": "10.1038/s41586-021-03344-2",
+  "url": "https://doi.org/10.1038/s41586-021-03344-2",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l2",
+   "w8-l3"
+  ]
+ },
+ {
+  "id": "jeong2012",
+  "type": "paper",
+  "authors": "Jeong, Cho & Hwang",
+  "year": 2012,
+  "title": "Media literacy interventions: A meta-analytic review",
+  "venue": "Journal of Communication",
+  "doi": "10.1111/j.1460-2466.2012.01643.x",
+  "url": "https://doi.org/10.1111/j.1460-2466.2012.01643.x",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w8-l3"
+  ]
+ },
+ {
+  "id": "susser2019",
+  "type": "paper",
+  "authors": "Susser, Roessler & Nissenbaum",
+  "year": 2019,
+  "title": "Technology, autonomy, and manipulation",
+  "venue": "Internet Policy Review",
+  "doi": "10.14763/2019.2.1410",
+  "url": "https://doi.org/10.14763/2019.2.1410",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w8-l3"
+  ]
+ },
+ {
+  "id": "sunstein2016",
+  "type": "paper",
+  "authors": "Sunstein",
+  "year": 2016,
+  "title": "Fifty shades of manipulation",
+  "venue": "Journal of Marketing Behavior",
+  "doi": "10.1561/107.00000014",
+  "url": "https://doi.org/10.1561/107.00000014",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w8-l3"
+  ]
+ },
+ {
+  "id": "thaler2008",
+  "type": "book",
+  "authors": "Thaler & Sunstein",
+  "year": 2008,
+  "title": "Nudge: Improving Decisions About Health, Wealth, and Happiness",
+  "venue": "Yale University Press",
+  "doi": null,
+  "url": null,
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w8-l3"
+  ]
+ },
+ {
+  "id": "stanley2015",
+  "type": "book",
+  "authors": "Stanley",
+  "year": 2015,
+  "title": "How Propaganda Works",
+  "venue": "Princeton University Press",
+  "doi": null,
+  "url": null,
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "ellul1965",
+  "type": "book",
+  "authors": "Ellul",
+  "year": 1965,
+  "title": "Propaganda: The Formation of Men's Attitudes",
+  "venue": "Knopf",
+  "doi": null,
+  "url": null,
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ],
+  "note": "Open Library lists the work (first published in French, 1962; English edition by Knopf/Vintage). English translation year 1965 not independently confirmed from Open Library data."
+ },
+ {
+  "id": "lasswell1927",
+  "type": "book",
+  "authors": "Lasswell",
+  "year": 1927,
+  "title": "Propaganda Technique in the World War",
+  "venue": "Knopf",
+  "doi": null,
+  "url": null,
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "paul2016",
+  "type": "web",
+  "authors": "Paul & Matthews",
+  "year": 2016,
+  "title": "The Russian \"firehose of falsehood\" propaganda model",
+  "venue": "RAND Corporation",
+  "doi": null,
+  "url": "https://www.rand.org/pubs/perspectives/PE198.html",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ],
+  "note": "RAND page checked: Paul and Matthews, published 11 July 2016, web-only PDF download offered."
+ },
+ {
+  "id": "wardle2017",
+  "type": "web",
+  "authors": "Wardle & Derakhshan",
+  "year": 2017,
+  "title": "Information disorder: Toward an interdisciplinary framework for research and policy making",
+  "venue": "Council of Europe",
+  "doi": null,
+  "url": "https://rm.coe.int/information-disorder-toward-an-interdisciplinary-framework-for-researc/168076277c",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "belmont1979",
+  "type": "web",
+  "authors": "National Commission for the Protection of Human Subjects",
+  "year": 1979,
+  "title": "The Belmont Report",
+  "venue": "US Department of Health and Human Services",
+  "doi": null,
+  "url": "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w8-l3"
+  ],
+  "note": "Confirmed through search results listing the HHS page and describing the 18 April 1979 report and its three principles; the HHS site returns 403 to automated fetches."
+ },
+ {
+  "id": "mercier2020",
+  "type": "book",
+  "authors": "Mercier",
+  "year": 2020,
+  "title": "Not Born Yesterday: The Science of Who We Trust and What We Believe",
+  "venue": "Princeton University Press",
+  "doi": null,
+  "url": null,
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "levine2020",
+  "type": "book",
+  "authors": "Levine",
+  "year": 2020,
+  "title": "Duped: Truth-Default Theory and the Social Science of Lying and Deception",
+  "venue": "University of Alabama Press",
+  "doi": null,
+  "url": null,
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w7-l2"
+  ]
+ },
+ {
+  "id": "dechene2010",
+  "type": "paper",
+  "authors": "Dechêne, Stahl, Hansen & Wänke",
+  "year": 2010,
+  "title": "The truth about the truth: A meta-analytic review of the truth effect",
+  "venue": "Personality and Social Psychology Review",
+  "doi": "10.1177/1088868309352251",
+  "url": "https://doi.org/10.1177/1088868309352251",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "henderson2021",
+  "type": "paper",
+  "authors": "Henderson, Westwood & Simons",
+  "year": 2021,
+  "title": "A reproducible systematic map of research on the illusory truth effect",
+  "venue": "Psychonomic Bulletin & Review",
+  "doi": "10.3758/s13423-021-01995-w",
+  "url": "https://doi.org/10.3758/s13423-021-01995-w",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ],
+  "note": "Published online 2021; print year 2022 (Psychonomic Bulletin & Review)."
+ },
+ {
+  "id": "walter2019cie",
+  "type": "paper",
+  "authors": "Walter & Tukachinsky",
+  "year": 2020,
+  "title": "A meta-analytic examination of the continued influence of misinformation in the face of correction: How powerful is it, why does it happen, and how to stop it?",
+  "venue": "Communication Research",
+  "doi": "10.1177/0093650219854600",
+  "url": "https://doi.org/10.1177/0093650219854600",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "campbell2003",
+  "type": "paper",
+  "authors": "Campbell, Webster, Koziol-McLain, Block, Campbell, Curry, Gary, Glass, McFarlane, Sachs, Sharps, Ulrich, Wilt, Manganello, Xu, Schollenberger, Frye & Laughon",
+  "year": 2003,
+  "title": "Risk factors for femicide in abusive relationships: Results from a multisite case control study",
+  "venue": "American Journal of Public Health",
+  "doi": "10.2105/ajph.93.7.1089",
+  "url": "https://doi.org/10.2105/ajph.93.7.1089",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l1"
+  ]
+ },
+ {
+  "id": "vrij2017",
+  "type": "paper",
+  "authors": "Vrij, Fisher & Blank",
+  "year": 2017,
+  "title": "A cognitive approach to lie detection: A meta-analysis",
+  "venue": "Legal and Criminological Psychology",
+  "doi": "10.1111/lcrp.12088",
+  "url": "https://doi.org/10.1111/lcrp.12088",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w7-l3"
+  ]
+ },
+ {
+  "id": "kukreja2023",
+  "type": "paper",
+  "authors": "Kukreja & Pandey",
+  "year": 2023,
+  "title": "Workplace gaslighting: Conceptualization, development, and validation of a scale",
+  "venue": "Frontiers in Psychology",
+  "doi": "10.3389/fpsyg.2023.1099485",
+  "url": "https://doi.org/10.3389/fpsyg.2023.1099485",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l3"
+  ]
+ },
+ {
+  "id": "hailes2025",
+  "type": "paper",
+  "authors": "Hailes, Goodman, Zhang & Gutowski",
+  "year": 2025,
+  "title": "Development and validation of the Gaslighting in Relationships Scale (GRS)",
+  "venue": "Journal of Family Violence",
+  "doi": "10.1007/s10896-025-01004-x",
+  "url": "https://doi.org/10.1007/s10896-025-01004-x",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l3"
+  ],
+  "note": "Title, authors and DOI confirmed (Semantic Scholar); abstract and sample not retrievable."
+ },
+ {
+  "id": "stern2007",
+  "type": "book",
+  "authors": "Stern",
+  "year": 2007,
+  "title": "The Gaslight Effect: How to Spot and Survive the Hidden Manipulation Others Use to Control Your Life",
+  "venue": "Morgan Road Books",
+  "doi": null,
+  "url": null,
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l3"
+  ]
+ },
+ {
+  "id": "barker1984",
+  "type": "book",
+  "authors": "Barker",
+  "year": 1984,
+  "title": "The Making of a Moonie: Choice or Brainwashing?",
+  "venue": "Blackwell",
+  "doi": null,
+  "url": null,
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l2"
+  ]
+ },
+ {
+  "id": "legislation_s76",
+  "type": "web",
+  "authors": "UK Parliament",
+  "year": 2015,
+  "title": "Serious Crime Act 2015, section 76: Controlling or coercive behaviour in an intimate or family relationship",
+  "venue": "legislation.gov.uk",
+  "doi": null,
+  "url": "https://www.legislation.gov.uk/ukpga/2015/9/section/76",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l1"
+  ]
+ },
+ {
+  "id": "duluth_hotline",
+  "type": "web",
+  "authors": "National Domestic Violence Hotline",
+  "year": "n.d.",
+  "title": "Power and control wheel (identify abuse)",
+  "venue": "thehotline.org",
+  "doi": null,
+  "url": "https://www.thehotline.org/identify-abuse/power-and-control/",
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w6-l1"
+  ]
+ },
+ {
+  "id": "arechar2023",
+  "type": "paper",
+  "authors": "Arechar, A. A., et al.",
+  "year": 2023,
+  "title": "Understanding and combatting misinformation across 16 countries on six continents",
+  "venue": "Nature Human Behaviour",
+  "doi": "10.1038/s41562-023-01641-6",
+  "url": null,
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l2",
+   "w8-l3"
+  ],
+  "note": "Abstract checked on Europe PMC: N = 34,286; accuracy prompts and digital literacy tips generally improved sharing quality."
+ },
+ {
+  "id": "wade2018",
+  "type": "paper",
+  "authors": "Wade, K. A., Garry, M., & Pezdek, K.",
+  "year": 2018,
+  "title": "Deconstructing rich false memories of committing crime: Commentary on Shaw and Porter (2015)",
+  "venue": "Psychological Science",
+  "doi": "10.1177/0956797617703667",
+  "url": null,
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w7-l1"
+  ],
+  "note": "Title and authors confirmed (Europe PMC, Crossref); abstract not read."
+ },
+ {
+  "id": "levine2018",
+  "type": "paper",
+  "authors": "Levine, T. R., Blair, J. P., & Carpenter, C. J.",
+  "year": 2017,
+  "title": "A critical look at meta-analytic evidence for the cognitive approach to lie detection: A re-examination of Vrij, Fisher, and Blank (2017)",
+  "venue": "Legal and Criminological Psychology",
+  "doi": "10.1111/lcrp.12115",
+  "url": null,
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w7-l3"
+  ],
+  "note": "Title, authors and date confirmed via Crossref; abstract not read."
+ },
+ {
+  "id": "martin2017",
+  "type": "paper",
+  "authors": "Martin, G. J., & Yurukoglu, A.",
+  "year": 2017,
+  "title": "Bias in cable news: Persuasion and polarization",
+  "venue": "American Economic Review",
+  "doi": "10.1257/aer.20160812",
+  "url": null,
+  "open_access": null,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ],
+  "note": "Abstract checked via Crossref: Fox News raises Republican vote share by 0.3 points among induced viewers."
+ }
+]

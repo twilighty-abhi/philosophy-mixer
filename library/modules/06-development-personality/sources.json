@@ -1,0 +1,1646 @@
+[
+ {
+  "id": "decasper1980",
+  "type": "paper",
+  "authors": "DeCasper, A. J. & Fifer, W. P.",
+  "year": 1980,
+  "title": "Of human bonding: newborns prefer their mothers' voices",
+  "venue": "Science",
+  "doi": "10.1126/science.7375928",
+  "url": "https://doi.org/10.1126/science.7375928",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "moon2013",
+  "type": "paper",
+  "authors": "Moon, C., Lagercrantz, H. & Kuhl, P. K.",
+  "year": 2013,
+  "title": "Language experienced in utero affects vocal perception after birth: a two-country study",
+  "venue": "Acta Paediatrica",
+  "doi": "10.1111/apa.12098",
+  "url": "https://doi.org/10.1111/apa.12098",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "meltzoff1977",
+  "type": "paper",
+  "authors": "Meltzoff, A. N. & Moore, M. K.",
+  "year": 1977,
+  "title": "Imitation of facial and manual gestures by human neonates",
+  "venue": "Science",
+  "doi": "10.1126/science.198.4312.75",
+  "url": "https://doi.org/10.1126/science.198.4312.75",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "oostenbroek2016",
+  "type": "paper",
+  "authors": "Oostenbroek, J., Suddendorf, T., Nielsen, M. et al.",
+  "year": 2016,
+  "title": "Comprehensive longitudinal study challenges the existence of neonatal imitation in humans",
+  "venue": "Current Biology",
+  "doi": "10.1016/j.cub.2016.03.047",
+  "url": "https://doi.org/10.1016/j.cub.2016.03.047",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "barker1990",
+  "type": "paper",
+  "authors": "Barker, D. J. P.",
+  "year": 1990,
+  "title": "The fetal and infant origins of adult disease",
+  "venue": "BMJ",
+  "doi": "10.1136/bmj.301.6761.1111",
+  "url": "https://doi.org/10.1136/bmj.301.6761.1111",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "roseboom2006",
+  "type": "paper",
+  "authors": "Roseboom, T., de Rooij, S. & Painter, R.",
+  "year": 2006,
+  "title": "The Dutch famine and its long-term consequences for adult health",
+  "venue": "Early Human Development",
+  "doi": "10.1016/j.earlhumdev.2006.07.001",
+  "url": "https://doi.org/10.1016/j.earlhumdev.2006.07.001",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "werker1984",
+  "type": "paper",
+  "authors": "Werker, J. F. & Tees, R. C.",
+  "year": 1984,
+  "title": "Cross-language speech perception: evidence for perceptual reorganization during the first year of life",
+  "venue": "Infant Behavior and Development",
+  "doi": "10.1016/s0163-6383(84)80022-3",
+  "url": "https://doi.org/10.1016/s0163-6383(84)80022-3",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "openstax2e",
+  "type": "book",
+  "authors": "OpenStax",
+  "year": 2020,
+  "title": "Psychology 2e",
+  "venue": "OpenStax",
+  "doi": null,
+  "url": "https://openstax.org/details/books/psychology-2e",
+  "open_access": true,
+  "verified": false,
+  "lessons": [
+   "w1-l1",
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "baillargeon1985",
+  "type": "paper",
+  "authors": "Baillargeon, R., Spelke, E. S. & Wasserman, S.",
+  "year": 1985,
+  "title": "Object permanence in five-month-old infants",
+  "venue": "Cognition",
+  "doi": "10.1016/0010-0277(85)90008-3",
+  "url": "https://doi.org/10.1016/0010-0277(85)90008-3",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "baillargeon1987",
+  "type": "paper",
+  "authors": "Baillargeon, R.",
+  "year": 1987,
+  "title": "Object permanence in 3.5- and 4.5-month-old infants",
+  "venue": "Developmental Psychology",
+  "doi": "10.1037/0012-1649.23.5.655",
+  "url": "https://doi.org/10.1037/0012-1649.23.5.655",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "spelke2007",
+  "type": "paper",
+  "authors": "Spelke, E. S. & Kinzler, K. D.",
+  "year": 2007,
+  "title": "Core knowledge",
+  "venue": "Developmental Science",
+  "doi": "10.1111/j.1467-7687.2007.00569.x",
+  "url": "https://doi.org/10.1111/j.1467-7687.2007.00569.x",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "donaldson1978",
+  "type": "book",
+  "authors": "Donaldson, M.",
+  "year": 1978,
+  "title": "Children's Minds",
+  "venue": "Fontana/Collins",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": false,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "piaget1954",
+  "type": "book",
+  "authors": "Piaget, J.",
+  "year": 1954,
+  "title": "The Construction of Reality in the Child",
+  "venue": "Basic Books",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": false,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "piaget1932",
+  "type": "book",
+  "authors": "Piaget, J.",
+  "year": 1932,
+  "title": "The Moral Judgment of the Child",
+  "venue": "Kegan Paul",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": false,
+  "lessons": [
+   "w3-l1"
+  ]
+ },
+ {
+  "id": "vygotsky1978",
+  "type": "book",
+  "authors": "Vygotsky, L. S.",
+  "year": 1978,
+  "title": "Mind in Society: The Development of Higher Psychological Processes",
+  "venue": "Harvard University Press",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": false,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "wood1976",
+  "type": "paper",
+  "authors": "Wood, D., Bruner, J. S. & Ross, G.",
+  "year": 1976,
+  "title": "The role of tutoring in problem solving",
+  "venue": "Journal of Child Psychology and Psychiatry",
+  "doi": "10.1111/j.1469-7610.1976.tb00381.x",
+  "url": "https://doi.org/10.1111/j.1469-7610.1976.tb00381.x",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "wimmer1983",
+  "type": "paper",
+  "authors": "Wimmer, H. & Perner, J.",
+  "year": 1983,
+  "title": "Beliefs about beliefs: representation and constraining function of wrong beliefs in young children's understanding of deception",
+  "venue": "Cognition",
+  "doi": "10.1016/0010-0277(83)90004-5",
+  "url": "https://doi.org/10.1016/0010-0277(83)90004-5",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "wellman2001",
+  "type": "paper",
+  "authors": "Wellman, H. M., Cross, D. & Watson, J.",
+  "year": 2001,
+  "title": "Meta-analysis of theory-of-mind development: the truth about false belief",
+  "venue": "Child Development",
+  "doi": "10.1111/1467-8624.00304",
+  "url": "https://doi.org/10.1111/1467-8624.00304",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "onishi2005",
+  "type": "paper",
+  "authors": "Onishi, K. H. & Baillargeon, R.",
+  "year": 2005,
+  "title": "Do 15-month-old infants understand false beliefs?",
+  "venue": "Science",
+  "doi": "10.1126/science.1107621",
+  "url": "https://doi.org/10.1126/science.1107621",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "kovacs2010",
+  "type": "paper",
+  "authors": "Kovács, Á. M., Téglás, E. & Endress, A. D.",
+  "year": 2010,
+  "title": "The social sense: susceptibility to others' beliefs in human infants and adults",
+  "venue": "Science",
+  "doi": "10.1126/science.1190792",
+  "url": "https://doi.org/10.1126/science.1190792",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "kulke2018",
+  "type": "paper",
+  "authors": "Kulke, L., von Duhn, B., Schneider, D. & Rakoczy, H.",
+  "year": 2018,
+  "title": "Is implicit theory of mind a real and robust phenomenon? Results from a systematic replication study",
+  "venue": "Psychological Science",
+  "doi": "10.1177/0956797617747090",
+  "url": "https://doi.org/10.1177/0956797617747090",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "poulindubois2018",
+  "type": "paper",
+  "authors": "Poulin-Dubois, D. et al.",
+  "year": 2018,
+  "title": "Do infants understand false beliefs? We don't know yet",
+  "venue": "Cognitive Development",
+  "doi": "10.1016/j.cogdev.2018.09.005",
+  "url": "https://doi.org/10.1016/j.cogdev.2018.09.005",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "heyes2014",
+  "type": "paper",
+  "authors": "Heyes, C.",
+  "year": 2014,
+  "title": "False belief in infancy: a fresh look",
+  "venue": "Developmental Science",
+  "doi": "10.1111/desc.12148",
+  "url": "https://doi.org/10.1111/desc.12148",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "harlow1958",
+  "type": "paper",
+  "authors": "Harlow, H. F.",
+  "year": 1958,
+  "title": "The nature of love",
+  "venue": "American Psychologist",
+  "doi": "10.1037/h0047884",
+  "url": "https://doi.org/10.1037/h0047884",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "ainsworth1978",
+  "type": "book",
+  "authors": "Ainsworth, M. D. S., Blehar, M. C., Waters, E. & Wall, S.",
+  "year": 1978,
+  "title": "Patterns of Attachment: A Psychological Study of the Strange Situation",
+  "venue": "Lawrence Erlbaum",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": false,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "bowlby1969",
+  "type": "book",
+  "authors": "Bowlby, J.",
+  "year": 1969,
+  "title": "Attachment and Loss, Vol. 1: Attachment",
+  "venue": "Basic Books",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": false,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "mainsolomon1990",
+  "type": "chapter",
+  "authors": "Main, M. & Solomon, J.",
+  "year": 1990,
+  "title": "Procedures for identifying infants as disorganized/disoriented during the Ainsworth Strange Situation",
+  "venue": "In Attachment in the Preschool Years, University of Chicago Press",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": false,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "vanijzendoorn1988",
+  "type": "paper",
+  "authors": "van IJzendoorn, M. H. & Kroonenberg, P. M.",
+  "year": 1988,
+  "title": "Cross-cultural patterns of attachment: a meta-analysis of the Strange Situation",
+  "venue": "Child Development",
+  "doi": "10.2307/1130396",
+  "url": "https://doi.org/10.2307/1130396",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "sroufe2005",
+  "type": "paper",
+  "authors": "Sroufe, L. A.",
+  "year": 2005,
+  "title": "Attachment and development: a prospective, longitudinal study from birth to adulthood",
+  "venue": "Attachment & Human Development",
+  "doi": "10.1080/14616730500365928",
+  "url": "https://doi.org/10.1080/14616730500365928",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "pinquart2013",
+  "type": "paper",
+  "authors": "Pinquart, M., Feussner, C. & Ahnert, L.",
+  "year": 2013,
+  "title": "Meta-analytic evidence for stability in attachments from infancy to early adulthood",
+  "venue": "Attachment & Human Development",
+  "doi": "10.1080/14616734.2013.746257",
+  "url": "https://doi.org/10.1080/14616734.2013.746257",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "fraley2002",
+  "type": "paper",
+  "authors": "Fraley, R. C.",
+  "year": 2002,
+  "title": "Attachment stability from infancy to adulthood: meta-analysis and dynamic modeling of developmental mechanisms",
+  "venue": "Personality and Social Psychology Review",
+  "doi": "10.1207/s15327957pspr0602_03",
+  "url": "https://doi.org/10.1207/s15327957pspr0602_03",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "fearon2010",
+  "type": "paper",
+  "authors": "Fearon, R. P., Bakermans-Kranenburg, M. J., van IJzendoorn, M. H., Lapsley, A.-M. & Roisman, G. I.",
+  "year": 2010,
+  "title": "The significance of insecure attachment and disorganization in the development of children's externalizing behavior: a meta-analytic study",
+  "venue": "Child Development",
+  "doi": "10.1111/j.1467-8624.2009.01405.x",
+  "url": "https://doi.org/10.1111/j.1467-8624.2009.01405.x",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "groh2014",
+  "type": "paper",
+  "authors": "Groh, A. M., Fearon, R. M. P., Bakermans-Kranenburg, M. J. et al.",
+  "year": 2014,
+  "title": "The significance of attachment security for children's social competence with peers: a meta-analytic study",
+  "venue": "Attachment & Human Development",
+  "doi": "10.1080/14616734.2014.883636",
+  "url": "https://doi.org/10.1080/14616734.2014.883636",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "verhage2016",
+  "type": "paper",
+  "authors": "Verhage, M. L., Schuengel, C., Madigan, S. et al.",
+  "year": 2016,
+  "title": "Narrowing the transmission gap: a synthesis of three decades of research on intergenerational transmission of attachment",
+  "venue": "Psychological Bulletin",
+  "doi": "10.1037/bul0000038",
+  "url": "https://doi.org/10.1037/bul0000038",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "bakermanskranenburg2003",
+  "type": "paper",
+  "authors": "Bakermans-Kranenburg, M. J., van IJzendoorn, M. H. & Juffer, F.",
+  "year": 2003,
+  "title": "Less is more: meta-analyses of sensitivity and attachment interventions in early childhood",
+  "venue": "Psychological Bulletin",
+  "doi": "10.1037/0033-2909.129.2.195",
+  "url": "https://doi.org/10.1037/0033-2909.129.2.195",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2",
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "mesman2016",
+  "type": "chapter",
+  "authors": "Mesman, J., van IJzendoorn, M. H. & Sagi-Schwartz, A.",
+  "year": 2016,
+  "title": "Cross-cultural patterns of attachment: universal and contextual dimensions",
+  "venue": "In Cassidy & Shaver (eds.), Handbook of Attachment, 3rd ed., Guilford",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": false,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "kagan1984",
+  "type": "book",
+  "authors": "Kagan, J.",
+  "year": 1984,
+  "title": "The Nature of the Child",
+  "venue": "Basic Books",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": false,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "sonugabarke2017",
+  "type": "paper",
+  "authors": "Sonuga-Barke, E. J. S., Kennedy, M., Kumsta, R. et al.",
+  "year": 2017,
+  "title": "Child-to-adult neurodevelopmental and mental health trajectories after early life deprivation: the young adult follow-up of the longitudinal English and Romanian Adoptees study",
+  "venue": "The Lancet",
+  "doi": "10.1016/s0140-6736(17)30045-4",
+  "url": "https://doi.org/10.1016/s0140-6736(17)30045-4",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "nelson2007",
+  "type": "paper",
+  "authors": "Nelson, C. A., Zeanah, C. H., Fox, N. A., Marshall, P. J., Smyke, A. T. & Guthrie, D.",
+  "year": 2007,
+  "title": "Cognitive recovery in socially deprived young children: the Bucharest Early Intervention Project",
+  "venue": "Science",
+  "doi": "10.1126/science.1143921",
+  "url": "https://doi.org/10.1126/science.1143921",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "jaffee2000",
+  "type": "paper",
+  "authors": "Jaffee, S. & Hyde, J. S.",
+  "year": 2000,
+  "title": "Gender differences in moral orientation: a meta-analysis",
+  "venue": "Psychological Bulletin",
+  "doi": "10.1037/0033-2909.126.5.703",
+  "url": "https://doi.org/10.1037/0033-2909.126.5.703",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l1",
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "colby1983",
+  "type": "paper",
+  "authors": "Colby, A., Kohlberg, L., Gibbs, J. & Lieberman, M.",
+  "year": 1983,
+  "title": "A longitudinal study of moral judgment",
+  "venue": "Monographs of the Society for Research in Child Development, 48(1-2)",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": false,
+  "lessons": [
+   "w3-l1"
+  ]
+ },
+ {
+  "id": "blasi1980",
+  "type": "paper",
+  "authors": "Blasi, A.",
+  "year": 1980,
+  "title": "Bridging moral cognition and moral action: a critical review of the literature",
+  "venue": "Psychological Bulletin",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": false,
+  "lessons": [
+   "w3-l1"
+  ]
+ },
+ {
+  "id": "kohlberg1969",
+  "type": "chapter",
+  "authors": "Kohlberg, L.",
+  "year": 1969,
+  "title": "Stage and sequence: the cognitive-developmental approach to socialization",
+  "venue": "In Goslin (ed.), Handbook of Socialization Theory and Research, Rand McNally",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": false,
+  "lessons": [
+   "w3-l1"
+  ]
+ },
+ {
+  "id": "haidt2001",
+  "type": "paper",
+  "authors": "Haidt, J.",
+  "year": 2001,
+  "title": "The emotional dog and its rational tail: a social intuitionist approach to moral judgment",
+  "venue": "Psychological Review",
+  "doi": "10.1037/0033-295x.108.4.814",
+  "url": "https://doi.org/10.1037/0033-295x.108.4.814",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "greene2001",
+  "type": "paper",
+  "authors": "Greene, J. D., Sommerville, R. B., Nystrom, L. E., Darley, J. M. & Cohen, J. D.",
+  "year": 2001,
+  "title": "An fMRI investigation of emotional engagement in moral judgment",
+  "venue": "Science",
+  "doi": "10.1126/science.1062872",
+  "url": "https://doi.org/10.1126/science.1062872",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "graham2011",
+  "type": "paper",
+  "authors": "Graham, J., Nosek, B. A., Haidt, J., Iyer, R., Koleva, S. & Ditto, P. H.",
+  "year": 2011,
+  "title": "Mapping the moral domain",
+  "venue": "Journal of Personality and Social Psychology",
+  "doi": "10.1037/a0021847",
+  "url": "https://doi.org/10.1037/a0021847",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "henrich2010",
+  "type": "paper",
+  "authors": "Henrich, J., Heine, S. J. & Norenzayan, A.",
+  "year": 2010,
+  "title": "The weirdest people in the world?",
+  "venue": "Behavioral and Brain Sciences",
+  "doi": "10.1017/s0140525x0999152x",
+  "url": "https://doi.org/10.1017/s0140525x0999152x",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l2",
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "gilligan1982",
+  "type": "book",
+  "authors": "Gilligan, C.",
+  "year": 1982,
+  "title": "In a Different Voice",
+  "venue": "Harvard University Press",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": false,
+  "lessons": [
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "hamlin2007",
+  "type": "paper",
+  "authors": "Hamlin, J. K., Wynn, K. & Bloom, P.",
+  "year": 2007,
+  "title": "Social evaluation by preverbal infants",
+  "venue": "Nature",
+  "doi": "10.1038/nature06288",
+  "url": "https://doi.org/10.1038/nature06288",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "salvadori2015",
+  "type": "paper",
+  "authors": "Salvadori, E. et al.",
+  "year": 2015,
+  "title": "Probing the strength of infants' preference for helpers over hinderers: two replication attempts of Hamlin and Wynn (2011)",
+  "venue": "PLOS ONE",
+  "doi": "10.1371/journal.pone.0140570",
+  "url": "https://doi.org/10.1371/journal.pone.0140570",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "margoni2018",
+  "type": "paper",
+  "authors": "Margoni, F. & Surian, L.",
+  "year": 2018,
+  "title": "Infants' evaluation of prosocial and antisocial agents: a meta-analysis",
+  "venue": "Developmental Psychology",
+  "doi": "10.1037/dev0000538",
+  "url": "https://doi.org/10.1037/dev0000538",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "warneken2006",
+  "type": "paper",
+  "authors": "Warneken, F. & Tomasello, M.",
+  "year": 2006,
+  "title": "Altruistic helping in human infants and young chimpanzees",
+  "venue": "Science",
+  "doi": "10.1126/science.1121448",
+  "url": "https://doi.org/10.1126/science.1121448",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "blake2015",
+  "type": "paper",
+  "authors": "Blake, P. R., McAuliffe, K., Corbit, J. et al.",
+  "year": 2015,
+  "title": "The ontogeny of fairness in seven societies",
+  "venue": "Nature",
+  "doi": "10.1038/nature15703",
+  "url": "https://doi.org/10.1038/nature15703",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "bloom2013",
+  "type": "book",
+  "authors": "Bloom, P.",
+  "year": 2013,
+  "title": "Just Babies: The Origins of Good and Evil",
+  "venue": "Crown",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": false,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "steinberg2008",
+  "type": "paper",
+  "authors": "Steinberg, L.",
+  "year": 2008,
+  "title": "A social neuroscience perspective on adolescent risk-taking",
+  "venue": "Developmental Review",
+  "doi": "10.1016/j.dr.2007.08.002",
+  "url": "https://doi.org/10.1016/j.dr.2007.08.002",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "gardner2005",
+  "type": "paper",
+  "authors": "Gardner, M. & Steinberg, L.",
+  "year": 2005,
+  "title": "Peer influence on risk taking, risk preference, and risky decision making in adolescence and adulthood: an experimental study",
+  "venue": "Developmental Psychology",
+  "doi": "10.1037/0012-1649.41.4.625",
+  "url": "https://doi.org/10.1037/0012-1649.41.4.625",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "arnett1999",
+  "type": "paper",
+  "authors": "Arnett, J. J.",
+  "year": 1999,
+  "title": "Adolescent storm and stress, reconsidered",
+  "venue": "American Psychologist",
+  "doi": "10.1037/0003-066x.54.5.317",
+  "url": "https://doi.org/10.1037/0003-066x.54.5.317",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "sawyer2018",
+  "type": "paper",
+  "authors": "Sawyer, S. M., Azzopardi, P. S., Wickremarathne, D. & Patton, G. C.",
+  "year": 2018,
+  "title": "The age of adolescence",
+  "venue": "The Lancet Child & Adolescent Health",
+  "doi": "10.1016/s2352-4642(18)30022-1",
+  "url": "https://doi.org/10.1016/s2352-4642(18)30022-1",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "bethlehem2022",
+  "type": "paper",
+  "authors": "Bethlehem, R. A. I., Seidlitz, J., White, S. R. et al.",
+  "year": 2022,
+  "title": "Brain charts for the human lifespan",
+  "venue": "Nature",
+  "doi": "10.1038/s41586-022-04554-y",
+  "url": "https://doi.org/10.1038/s41586-022-04554-y",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "orben2019",
+  "type": "paper",
+  "authors": "Orben, A. & Przybylski, A. K.",
+  "year": 2019,
+  "title": "The association between adolescent well-being and digital technology use",
+  "venue": "Nature Human Behaviour",
+  "doi": "10.1038/s41562-018-0506-1",
+  "url": "https://doi.org/10.1038/s41562-018-0506-1",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "orben2022",
+  "type": "paper",
+  "authors": "Orben, A., Przybylski, A. K., Blakemore, S.-J. & Kievit, R. A.",
+  "year": 2022,
+  "title": "Windows of developmental sensitivity to social media",
+  "venue": "Nature Communications",
+  "doi": "10.1038/s41467-022-29296-3",
+  "url": "https://doi.org/10.1038/s41467-022-29296-3",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "marcia1966",
+  "type": "paper",
+  "authors": "Marcia, J. E.",
+  "year": 1966,
+  "title": "Development and validation of ego-identity status",
+  "venue": "Journal of Personality and Social Psychology",
+  "doi": "10.1037/h0023281",
+  "url": "https://doi.org/10.1037/h0023281",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "arnett2000",
+  "type": "paper",
+  "authors": "Arnett, J. J.",
+  "year": 2000,
+  "title": "Emerging adulthood: a theory of development from the late teens through the twenties",
+  "venue": "American Psychologist",
+  "doi": "10.1037/0003-066x.55.5.469",
+  "url": "https://doi.org/10.1037/0003-066x.55.5.469",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "kagan1988",
+  "type": "paper",
+  "authors": "Kagan, J., Reznick, J. S. & Snidman, N.",
+  "year": 1988,
+  "title": "Biological bases of childhood shyness",
+  "venue": "Science",
+  "doi": "10.1126/science.3353713",
+  "url": "https://doi.org/10.1126/science.3353713",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "caspi2003",
+  "type": "paper",
+  "authors": "Caspi, A., Harrington, H., Milne, B., Amell, J. W., Theodore, R. F. & Moffitt, T. E.",
+  "year": 2003,
+  "title": "Children's behavioral styles at age 3 are linked to their adult personality traits at age 26",
+  "venue": "Journal of Personality",
+  "doi": "10.1111/1467-6494.7104001",
+  "url": "https://doi.org/10.1111/1467-6494.7104001",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "moffitt2011",
+  "type": "paper",
+  "authors": "Moffitt, T. E., Arseneault, L., Belsky, D. et al.",
+  "year": 2011,
+  "title": "A gradient of childhood self-control predicts health, wealth, and public safety",
+  "venue": "PNAS",
+  "doi": "10.1073/pnas.1010076108",
+  "url": "https://doi.org/10.1073/pnas.1010076108",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "thomaschess1977",
+  "type": "book",
+  "authors": "Thomas, A. & Chess, S.",
+  "year": 1977,
+  "title": "Temperament and Development",
+  "venue": "Brunner/Mazel",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": false,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "hartshorne2015",
+  "type": "paper",
+  "authors": "Hartshorne, J. K. & Germine, L. T.",
+  "year": 2015,
+  "title": "When does cognitive functioning peak? The asynchronous rise and fall of different cognitive abilities across the life span",
+  "venue": "Psychological Science",
+  "doi": "10.1177/0956797614567339",
+  "url": "https://doi.org/10.1177/0956797614567339",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "salthouse2009",
+  "type": "paper",
+  "authors": "Salthouse, T. A.",
+  "year": 2009,
+  "title": "When does age-related cognitive decline begin?",
+  "venue": "Neurobiology of Aging",
+  "doi": "10.1016/j.neurobiolaging.2008.09.023",
+  "url": "https://doi.org/10.1016/j.neurobiolaging.2008.09.023",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "carstensen1999",
+  "type": "paper",
+  "authors": "Carstensen, L. L., Isaacowitz, D. M. & Charles, S. T.",
+  "year": 1999,
+  "title": "Taking time seriously: a theory of socioemotional selectivity",
+  "venue": "American Psychologist",
+  "doi": "10.1037/0003-066x.54.3.165",
+  "url": "https://doi.org/10.1037/0003-066x.54.3.165",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "charles2010",
+  "type": "paper",
+  "authors": "Charles, S. T. & Carstensen, L. L.",
+  "year": 2010,
+  "title": "Social and emotional aging",
+  "venue": "Annual Review of Psychology",
+  "doi": "10.1146/annurev.psych.093008.100448",
+  "url": "https://doi.org/10.1146/annurev.psych.093008.100448",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "stone2010",
+  "type": "paper",
+  "authors": "Stone, A. A., Schwartz, J. E., Broderick, J. E. & Deaton, A.",
+  "year": 2010,
+  "title": "A snapshot of the age distribution of psychological well-being in the United States",
+  "venue": "PNAS",
+  "doi": "10.1073/pnas.1003744107",
+  "url": "https://doi.org/10.1073/pnas.1003744107",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "galambos2020",
+  "type": "paper",
+  "authors": "Galambos, N. L., Krahn, H. J., Johnson, M. D. & Lachman, M. E.",
+  "year": 2020,
+  "title": "The U shape of happiness across the life course: expanding the discussion",
+  "venue": "Perspectives on Psychological Science",
+  "doi": "10.1177/1745691620902428",
+  "url": "https://doi.org/10.1177/1745691620902428",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "blanchflower2021",
+  "type": "paper",
+  "authors": "Blanchflower, D. G.",
+  "year": 2021,
+  "title": "Is happiness U-shaped everywhere? Age and subjective well-being in 145 countries",
+  "venue": "Journal of Population Economics",
+  "doi": "10.1007/s00148-020-00797-z",
+  "url": "https://doi.org/10.1007/s00148-020-00797-z",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "livingston2020",
+  "type": "paper",
+  "authors": "Livingston, G., Huntley, J., Sommerlad, A. et al.",
+  "year": 2020,
+  "title": "Dementia prevention, intervention, and care: 2020 report of the Lancet Commission",
+  "venue": "The Lancet",
+  "doi": "10.1016/s0140-6736(20)30367-6",
+  "url": "https://doi.org/10.1016/s0140-6736(20)30367-6",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "waldinger2023",
+  "type": "book",
+  "authors": "Waldinger, R. & Schulz, M.",
+  "year": 2023,
+  "title": "The Good Life: Lessons from the World's Longest Scientific Study of Happiness",
+  "venue": "Simon & Schuster",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": false,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "goldberg1990",
+  "type": "paper",
+  "authors": "Goldberg, L. R.",
+  "year": 1990,
+  "title": "An alternative 'description of personality': the Big-Five factor structure",
+  "venue": "Journal of Personality and Social Psychology",
+  "doi": "10.1037/0022-3514.59.6.1216",
+  "url": "https://doi.org/10.1037/0022-3514.59.6.1216",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l1",
+   "w6-l3"
+  ]
+ },
+ {
+  "id": "ashton2007",
+  "type": "paper",
+  "authors": "Ashton, M. C. & Lee, K.",
+  "year": 2007,
+  "title": "Empirical, theoretical, and practical advantages of the HEXACO model of personality structure",
+  "venue": "Personality and Social Psychology Review",
+  "doi": "10.1177/1088868306294907",
+  "url": "https://doi.org/10.1177/1088868306294907",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "schmitt2007",
+  "type": "paper",
+  "authors": "Schmitt, D. P., Allik, J., McCrae, R. R. & Benet-Martínez, V.",
+  "year": 2007,
+  "title": "The geographic distribution of Big Five personality traits: patterns and profiles of human self-description across 56 nations",
+  "venue": "Journal of Cross-Cultural Psychology",
+  "doi": "10.1177/0022022106297299",
+  "url": "https://doi.org/10.1177/0022022106297299",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "mccrae2005",
+  "type": "paper",
+  "authors": "McCrae, R. R., Terracciano, A. et al. (Personality Profiles of Cultures Project)",
+  "year": 2005,
+  "title": "Universal features of personality traits from the observer's perspective: data from 50 cultures",
+  "venue": "Journal of Personality and Social Psychology",
+  "doi": "10.1037/0022-3514.88.3.547",
+  "url": "https://doi.org/10.1037/0022-3514.88.3.547",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "roberts2007",
+  "type": "paper",
+  "authors": "Roberts, B. W., Kuncel, N. R., Shiner, R., Caspi, A. & Goldberg, L. R.",
+  "year": 2007,
+  "title": "The power of personality: the comparative validity of personality traits, socioeconomic status, and cognitive ability for predicting important life outcomes",
+  "venue": "Perspectives on Psychological Science",
+  "doi": "10.1111/j.1745-6916.2007.00047.x",
+  "url": "https://doi.org/10.1111/j.1745-6916.2007.00047.x",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "soto2019",
+  "type": "paper",
+  "authors": "Soto, C. J.",
+  "year": 2019,
+  "title": "How replicable are links between personality traits and consequential life outcomes? The Life Outcomes of Personality Replication Project",
+  "venue": "Psychological Science",
+  "doi": "10.1177/0956797619831612",
+  "url": "https://doi.org/10.1177/0956797619831612",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l1",
+   "w6-l3"
+  ]
+ },
+ {
+  "id": "mcadams2006",
+  "type": "paper",
+  "authors": "McAdams, D. P. & Pals, J. L.",
+  "year": 2006,
+  "title": "A new Big Five: fundamental principles for an integrative science of personality",
+  "venue": "American Psychologist",
+  "doi": "10.1037/0003-066x.61.3.204",
+  "url": "https://doi.org/10.1037/0003-066x.61.3.204",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "richard2003",
+  "type": "paper",
+  "authors": "Richard, F. D., Bond, C. F. & Stokes-Zoota, J. J.",
+  "year": 2003,
+  "title": "One hundred years of social psychology quantitatively described",
+  "venue": "Review of General Psychology",
+  "doi": "10.1037/1089-2680.7.4.331",
+  "url": "https://doi.org/10.1037/1089-2680.7.4.331",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l1",
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "mischel1968",
+  "type": "book",
+  "authors": "Mischel, W.",
+  "year": 1968,
+  "title": "Personality and Assessment",
+  "venue": "Wiley",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": false,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "funder1983",
+  "type": "paper",
+  "authors": "Funder, D. C. & Ozer, D. J.",
+  "year": 1983,
+  "title": "Behavior as a function of the situation",
+  "venue": "Journal of Personality and Social Psychology",
+  "doi": "10.1037/0022-3514.44.1.107",
+  "url": "https://doi.org/10.1037/0022-3514.44.1.107",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "fleeson2001",
+  "type": "paper",
+  "authors": "Fleeson, W.",
+  "year": 2001,
+  "title": "Toward a structure- and process-integrated view of personality: traits as density distributions of states",
+  "venue": "Journal of Personality and Social Psychology",
+  "doi": "10.1037/0022-3514.80.6.1011",
+  "url": "https://doi.org/10.1037/0022-3514.80.6.1011",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "mischel1995",
+  "type": "paper",
+  "authors": "Mischel, W. & Shoda, Y.",
+  "year": 1995,
+  "title": "A cognitive-affective system theory of personality: reconceptualizing situations, dispositions, dynamics, and invariance in personality structure",
+  "venue": "Psychological Review",
+  "doi": "10.1037/0033-295x.102.2.246",
+  "url": "https://doi.org/10.1037/0033-295x.102.2.246",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "funder2006",
+  "type": "paper",
+  "authors": "Funder, D. C.",
+  "year": 2006,
+  "title": "Towards a resolution of the personality triad: persons, situations, and behaviors",
+  "venue": "Journal of Research in Personality",
+  "doi": "10.1016/j.jrp.2005.08.003",
+  "url": "https://doi.org/10.1016/j.jrp.2005.08.003",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "polderman2015",
+  "type": "paper",
+  "authors": "Polderman, T. J. C., Benyamin, B., de Leeuw, C. A. et al.",
+  "year": 2015,
+  "title": "Meta-analysis of the heritability of human traits based on fifty years of twin studies",
+  "venue": "Nature Genetics",
+  "doi": "10.1038/ng.3285",
+  "url": "https://doi.org/10.1038/ng.3285",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "vukasovic2015",
+  "type": "paper",
+  "authors": "Vukasović, T. & Bratko, D.",
+  "year": 2015,
+  "title": "Heritability of personality: a meta-analysis of behavior genetic studies",
+  "venue": "Psychological Bulletin",
+  "doi": "10.1037/bul0000017",
+  "url": "https://doi.org/10.1037/bul0000017",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "bouchard1990",
+  "type": "paper",
+  "authors": "Bouchard, T. J., Lykken, D. T., McGue, M., Segal, N. L. & Tellegen, A.",
+  "year": 1990,
+  "title": "Sources of human psychological differences: the Minnesota Study of Twins Reared Apart",
+  "venue": "Science",
+  "doi": "10.1126/science.2218526",
+  "url": "https://doi.org/10.1126/science.2218526",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "turkheimer2000",
+  "type": "paper",
+  "authors": "Turkheimer, E.",
+  "year": 2000,
+  "title": "Three laws of behavior genetics and what they mean",
+  "venue": "Current Directions in Psychological Science",
+  "doi": "10.1111/1467-8721.00084",
+  "url": "https://doi.org/10.1111/1467-8721.00084",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "plomin2016",
+  "type": "paper",
+  "authors": "Plomin, R., DeFries, J. C., Knopik, V. S. & Neiderhiser, J. M.",
+  "year": 2016,
+  "title": "Top 10 replicated findings from behavioral genetics",
+  "venue": "Perspectives on Psychological Science",
+  "doi": "10.1177/1745691615617439",
+  "url": "https://doi.org/10.1177/1745691615617439",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "lo2017",
+  "type": "paper",
+  "authors": "Lo, M.-T., Hinds, D. A., Tung, J. Y. et al.",
+  "year": 2017,
+  "title": "Genome-wide analyses for personality traits identify six genomic loci and show correlations with psychiatric disorders",
+  "venue": "Nature Genetics",
+  "doi": "10.1038/ng.3736",
+  "url": "https://doi.org/10.1038/ng.3736",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "plomin1987",
+  "type": "paper",
+  "authors": "Plomin, R. & Daniels, D.",
+  "year": 1987,
+  "title": "Why are children in the same family so different from one another?",
+  "venue": "Behavioral and Brain Sciences",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": false,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "roberts2000",
+  "type": "paper",
+  "authors": "Roberts, B. W. & DelVecchio, W. F.",
+  "year": 2000,
+  "title": "The rank-order consistency of personality traits from childhood to old age: a quantitative review of longitudinal studies",
+  "venue": "Psychological Bulletin",
+  "doi": "10.1037/0033-2909.126.1.3",
+  "url": "https://doi.org/10.1037/0033-2909.126.1.3",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l1"
+  ]
+ },
+ {
+  "id": "roberts2006",
+  "type": "paper",
+  "authors": "Roberts, B. W., Walton, K. E. & Viechtbauer, W.",
+  "year": 2006,
+  "title": "Patterns of mean-level change in personality traits across the life course: a meta-analysis of longitudinal studies",
+  "venue": "Psychological Bulletin",
+  "doi": "10.1037/0033-2909.132.1.1",
+  "url": "https://doi.org/10.1037/0033-2909.132.1.1",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l1"
+  ]
+ },
+ {
+  "id": "specht2011",
+  "type": "paper",
+  "authors": "Specht, J., Egloff, B. & Schmukle, S. C.",
+  "year": 2011,
+  "title": "Stability and change of personality across the life course: the impact of age and major life events on mean-level and rank-order stability of the Big Five",
+  "venue": "Journal of Personality and Social Psychology",
+  "doi": "10.1037/a0024950",
+  "url": "https://doi.org/10.1037/a0024950",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l1",
+   "w6-l2"
+  ]
+ },
+ {
+  "id": "damian2019",
+  "type": "paper",
+  "authors": "Damian, R. I., Spengler, M., Sutu, A. & Roberts, B. W.",
+  "year": 2019,
+  "title": "Sixteen going on sixty-six: a longitudinal study of personality stability and change across 50 years",
+  "venue": "Journal of Personality and Social Psychology",
+  "doi": "10.1037/pspp0000210",
+  "url": "https://doi.org/10.1037/pspp0000210",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l1"
+  ]
+ },
+ {
+  "id": "bleidorn2013",
+  "type": "paper",
+  "authors": "Bleidorn, W., Klimstra, T. A., Denissen, J. J. A. et al.",
+  "year": 2013,
+  "title": "Personality maturation around the world: a cross-cultural examination of social-investment theory",
+  "venue": "Psychological Science",
+  "doi": "10.1177/0956797613498396",
+  "url": "https://doi.org/10.1177/0956797613498396",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l1"
+  ]
+ },
+ {
+  "id": "roberts2008",
+  "type": "paper",
+  "authors": "Roberts, B. W. & Mroczek, D.",
+  "year": 2008,
+  "title": "Personality trait change in adulthood",
+  "venue": "Current Directions in Psychological Science",
+  "doi": "10.1111/j.1467-8721.2008.00543.x",
+  "url": "https://doi.org/10.1111/j.1467-8721.2008.00543.x",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l1",
+   "w6-l2"
+  ]
+ },
+ {
+  "id": "roberts2017",
+  "type": "paper",
+  "authors": "Roberts, B. W., Luo, J., Briley, D. A., Chow, P. I., Su, R. & Hill, P. L.",
+  "year": 2017,
+  "title": "A systematic review of personality trait change through intervention",
+  "venue": "Psychological Bulletin",
+  "doi": "10.1037/bul0000088",
+  "url": "https://doi.org/10.1037/bul0000088",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l2"
+  ]
+ },
+ {
+  "id": "hudson2015",
+  "type": "paper",
+  "authors": "Hudson, N. W. & Fraley, R. C.",
+  "year": 2015,
+  "title": "Volitional personality trait change: can people choose to change their personality traits?",
+  "venue": "Journal of Personality and Social Psychology",
+  "doi": "10.1037/pspp0000021",
+  "url": "https://doi.org/10.1037/pspp0000021",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l2"
+  ]
+ },
+ {
+  "id": "stieger2021",
+  "type": "paper",
+  "authors": "Stieger, M., Flückiger, C., Rüegger, D., Kowatsch, T., Roberts, B. W. & Allemand, M.",
+  "year": 2021,
+  "title": "Changing personality traits with the help of a digital personality change intervention",
+  "venue": "PNAS",
+  "doi": "10.1073/pnas.2017548118",
+  "url": "https://doi.org/10.1073/pnas.2017548118",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w6-l2"
+  ]
+ },
+ {
+  "id": "pittenger1993",
+  "type": "paper",
+  "authors": "Pittenger, D. J.",
+  "year": 1993,
+  "title": "The utility of the Myers-Briggs Type Indicator",
+  "venue": "Review of Educational Research",
+  "doi": "10.3102/00346543063004467",
+  "url": "https://doi.org/10.3102/00346543063004467",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l3"
+  ]
+ },
+ {
+  "id": "fraley2019",
+  "type": "paper",
+  "authors": "Fraley, R. C. & Roisman, G. I.",
+  "year": 2019,
+  "title": "The development of adult attachment styles: four lessons",
+  "venue": "Current Opinion in Psychology",
+  "doi": "10.1016/j.copsyc.2018.02.008",
+  "url": "https://doi.org/10.1016/j.copsyc.2018.02.008",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l3"
+  ]
+ },
+ {
+  "id": "roberts2009",
+  "type": "paper",
+  "authors": "Roberts, B. W.",
+  "year": 2009,
+  "title": "Back to the future: personality and assessment and personality development",
+  "venue": "Journal of Research in Personality",
+  "doi": "10.1016/j.jrp.2008.12.015",
+  "url": "https://doi.org/10.1016/j.jrp.2008.12.015",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l3"
+  ]
+ },
+ {
+  "id": "forer1949",
+  "type": "paper",
+  "authors": "Forer, B. R.",
+  "year": 1949,
+  "title": "The fallacy of personal validation: a classroom demonstration of gullibility",
+  "venue": "Journal of Abnormal and Social Psychology",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": false,
+  "lessons": [
+   "w6-l3"
+  ]
+ }
+]

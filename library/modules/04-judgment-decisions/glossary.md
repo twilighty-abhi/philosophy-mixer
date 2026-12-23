@@ -1,0 +1,82 @@
+# Module 4 glossary: judgment and decisions
+
+Format: term - plain definition (lesson that introduces it).
+
+- **Action (active inference)** - Acting to make the world match your predictions instead of revising them (w4-l2).
+- **Adaptive toolbox** - A set of simple decision rules, each suited to certain environments (w3-l2).
+- **Affect heuristic** - Using your feelings about something as a guide to its risks and benefits (w5-l2).
+- **Anchoring** - Estimates being pulled toward a starting number, even an irrelevant one (w1-l1).
+- **Aspiration level** - The standard an option must meet to count as good enough (w3-l1).
+- **Availability heuristic** - Judging how common something is by how easily examples come to mind (w1-l1).
+- **Base rate** - How common something is in the relevant population before looking at the specific case (w1-l2).
+- **Base-rate neglect** - Ignoring the background frequency because the case details feel vivid (w1-l2).
+- **Bayes' rule** - The rule for updating a belief: posterior is prior times likelihood, rescaled (w4-l1).
+- **Bayesian fundamentalism** - Treating Bayesian modelling as the whole answer while ignoring mechanisms and rival models (w4-l3).
+- **Bias (statistical sense)** - A systematic average miss in one direction (w3-l3).
+- **Bias blind spot** - Seeing others' biases more than your own (w6-l2).
+- **Bias-variance trade-off** - Simple models risk bias, flexible ones risk variance; the best lies between (w3-l3).
+- **Boost** - An intervention that builds a person's own skill for deciding better (w6-l2).
+- **Bounded rationality** - Reasoning and deciding well enough given limits on information, time and computing power (w3-l1).
+- **Brier score** - Mean squared error of probability forecasts; lower is better (w6-l3).
+- **Calibration** - Stated probabilities matching long-run frequencies (w6-l3).
+- **Choice architecture** - The way options are laid out, including order, defaults and wording (w6-l1).
+- **Choice overload** - The idea that too many options reduce choice or satisfaction; average evidence is weak (w3-l1).
+- **Cognitive Reflection Test (CRT)** - Three puzzles with a tempting wrong answer, used to measure checking of intuitions (w2-l1).
+- **Conjunction fallacy** - Judging "A and B" more probable than A alone (w1-l2).
+- **Debiasing** - Efforts to reduce a bias by changing the person, the task or the process (w6-l2).
+- **Decision hygiene** - Process habits, such as independent judgments, that reduce noise (w6-l2).
+- **Default effect** - The tendency to stay with the pre-set option (w6-l1).
+- **Default-interventionist model** - Fast intuition supplies a default answer that slow reasoning may override (w2-l1).
+- **Diminishing sensitivity** - Each extra unit of gain or loss matters less as the amount grows (w2-l2).
+- **Dread risk** - Hazards that feel uncontrollable, catastrophic and fatal (w5-l2).
+- **Dual-process theory** - The view that thinking has fast automatic and slow deliberate kinds of operation (w2-l1).
+- **Ecological rationality** - How well a strategy fits the structure of the environment where it is used (w3-l1).
+- **Endowment effect** - Valuing something more once you own it (w2-l3).
+- **Fast-and-frugal heuristic** - A simple rule that uses little information and computation (w3-l2).
+- **Fox versus hedgehog** - Flexible many-idea thinker versus one-big-idea thinker, in Tetlock's work (w6-l3).
+- **Framing effect** - A change in choice caused by redescribing the same options (w2-l3).
+- **Free-energy principle** - A broad proposal that living systems act to minimise surprise; hard to test directly (w4-l2).
+- **Gambler's fallacy** - Believing a reversal is due after a streak of independent events (w5-l3).
+- **Heuristic** - A mental shortcut that swaps a hard question for an easier one (w1-l1).
+- **Hindsight bias** - Feeling you knew the outcome all along after learning it (w1-l2).
+- **Hot hand** - The belief, or the real effect, that success raises the chance of the next success (w5-l3).
+- **Ideal observer** - A model of the best possible performance given the available information (w4-l3).
+- **Invariance** - The principle that equivalent descriptions should lead to the same choice (w2-l3).
+- **Law of small numbers** - The mistaken belief that small samples resemble the population (w5-l3).
+- **Less-is-more effect** - Knowing less can yield higher accuracy under specific conditions (w3-l2).
+- **Likelihood** - How probable the evidence is if a hypothesis is true (w4-l1).
+- **Loss aversion** - Losses weighing more than equal gains; its generality is debated (w2-l3).
+- **Natural frequencies** - Counts from a sample that keep the base rate, such as "9 of 98" (w5-l1).
+- **Noise** - Unwanted variability in judgments that should be identical (w3-l3).
+- **Noise audit** - Having several people judge the same cases to measure how much they differ (w3-l3).
+- **Non-compensatory** - A rule where one cue cannot be outweighed by other cues (w3-l2).
+- **Norm (in judgment research)** - The standard, such as probability theory, used to call an answer right or wrong (w1-l3).
+- **Nudge** - A design change that steers choices without forbidding options (w6-l1).
+- **Overconfidence (three types)** - Overestimation of your performance, overplacement relative to others, overprecision of your ranges (w1-l2).
+- **Posterior** - The updated belief after seeing evidence (w4-l1).
+- **Precision** - The estimated reliability of a signal, the inverse of its variance (w4-l1).
+- **Prediction error** - The mismatch between predicted and actual input (w4-l2).
+- **Predictive processing** - The idea that the brain predicts sensory input and updates from errors (w4-l2).
+- **Prior** - The belief before seeing new evidence (w4-l1).
+- **Probability weighting** - Decision weights that differ from true probabilities (w2-l2).
+- **Prospect theory** - A descriptive theory of choice under risk based on reference points, loss aversion and probability weighting (w2-l2).
+- **Publication bias** - Published results overstating effects because null results go unpublished (w6-l1).
+- **Recognition heuristic** - Preferring the option you recognise over the one you do not (w3-l2).
+- **Reference point** - The baseline from which gains and losses are judged (w2-l2).
+- **Reflection effect** - Risk-averse choices for gains and risk-seeking for losses (w2-l2).
+- **Relative versus absolute risk** - Proportional change versus change in actual numbers (w5-l1).
+- **Representativeness heuristic** - Judging probability by similarity to a typical example (w1-l1).
+- **Resolution** - Ability to separate events that happen from those that do not (w6-l3).
+- **Satisficing** - Searching until an option meets your aspiration level, then stopping (w3-l1).
+- **Superforecaster** - A top performer (about the top 2%) in the Good Judgment Project (w6-l3).
+- **Take-the-best** - Check cues in order of validity and decide on the first that discriminates (w3-l2).
+- **Tallying** - Counting positive cues with equal weights (w3-l2).
+- **Type 1 / Type 2 processes** - Evans and Stanovich's terms: Type 1 does not need working memory, Type 2 does (w2-l1).
+- **Value function** - The S-shaped curve linking gains and losses to felt value (w2-l2).
+- **Variance** - How much predictions change with different training data (w3-l3).
+- **False-positive rate** - Share of healthy people a test wrongly flags (w5-l1).
+- **Marr's three levels** - Computational, algorithmic and implementational levels of explaining a mind (w4-l3).
+- **Positive predictive value (PPV)** - Share of positive results that are true cases (w5-l1).
+- **Prevalence** - How common a condition is in the group tested (w5-l1).
+- **Psychometric paradigm** - Rating many hazards on qualitative scales to find the main dimensions of perceived risk (w5-l2).
+- **Sensitivity** - Share of sick people a test detects (w5-l1).

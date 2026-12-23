@@ -1,0 +1,1676 @@
+[
+ {
+  "id": "cherry1953",
+  "type": "paper",
+  "authors": "Cherry",
+  "year": 1953,
+  "title": "Some Experiments on the Recognition of Speech, with One and with Two Ears",
+  "venue": "The Journal of the Acoustical Society of America",
+  "doi": "10.1121/1.1907229",
+  "url": "https://doi.org/10.1121/1.1907229",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "conway2001",
+  "type": "paper",
+  "authors": "Conway, Cowan, Bunting et al.",
+  "year": 2001,
+  "title": "The cocktail party phenomenon revisited: The importance of working memory capacity",
+  "venue": "Psychonomic Bulletin & Review",
+  "doi": "10.3758/BF03196169",
+  "url": "https://doi.org/10.3758/BF03196169",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l1",
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "lavie1995",
+  "type": "paper",
+  "authors": "Lavie",
+  "year": 1995,
+  "title": "Perceptual load as a necessary condition for selective attention",
+  "venue": "Journal of Experimental Psychology: Human Perception and Performance",
+  "doi": "10.1037/0096-1523.21.3.451",
+  "url": "https://doi.org/10.1037/0096-1523.21.3.451",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "simons1999",
+  "type": "paper",
+  "authors": "Simons, Chabris",
+  "year": 1999,
+  "title": "Gorillas in Our Midst: Sustained Inattentional Blindness for Dynamic Events",
+  "venue": "Perception",
+  "doi": "10.1068/p281059",
+  "url": "https://doi.org/10.1068/p281059",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "rensink1997",
+  "type": "paper",
+  "authors": "Rensink, O'Regan, Clark et al.",
+  "year": 1997,
+  "title": "To See or not to See: The Need for Attention to Perceive Changes in Scenes",
+  "venue": "Psychological Science",
+  "doi": "10.1111/j.1467-9280.1997.tb00427.x",
+  "url": "https://doi.org/10.1111/j.1467-9280.1997.tb00427.x",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "simons1998",
+  "type": "paper",
+  "authors": "Simons, Levin",
+  "year": 1998,
+  "title": "Failure to detect changes to people during a real-world interaction",
+  "venue": "Psychonomic Bulletin & Review",
+  "doi": "10.3758/BF03208840",
+  "url": "https://doi.org/10.3758/BF03208840",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "drew2013",
+  "type": "paper",
+  "authors": "Drew, Võ, Wolfe et al.",
+  "year": 2013,
+  "title": "The Invisible Gorilla Strikes Again",
+  "venue": "Psychological Science",
+  "doi": "10.1177/0956797613479386",
+  "url": "https://doi.org/10.1177/0956797613479386",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ],
+  "pmcid": "PMC3964612",
+  "url_oa": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3964612/"
+ },
+ {
+  "id": "posner1980",
+  "type": "paper",
+  "authors": "Posner",
+  "year": 1980,
+  "title": "Orienting of Attention",
+  "venue": "Quarterly Journal of Experimental Psychology",
+  "doi": "10.1080/00335558008248231",
+  "url": "https://doi.org/10.1080/00335558008248231",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "petersen2012",
+  "type": "paper",
+  "authors": "Petersen, Posner",
+  "year": 2012,
+  "title": "The Attention System of the Human Brain: 20 Years After",
+  "venue": "Annual Review of Neuroscience",
+  "doi": "10.1146/annurev-neuro-062111-150525",
+  "url": "https://doi.org/10.1146/annurev-neuro-062111-150525",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ],
+  "pmcid": "PMC3413263",
+  "url_oa": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3413263/"
+ },
+ {
+  "id": "fan2002",
+  "type": "paper",
+  "authors": "Fan, McCandliss, Sommer et al.",
+  "year": 2002,
+  "title": "Testing the Efficiency and Independence of Attentional Networks",
+  "venue": "Journal of Cognitive Neuroscience",
+  "doi": "10.1162/089892902317361886",
+  "url": "https://doi.org/10.1162/089892902317361886",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "ophir2009",
+  "type": "paper",
+  "authors": "Ophir, Nass, Wagner et al.",
+  "year": 2009,
+  "title": "Cognitive control in media multitaskers",
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.0903620106",
+  "url": "https://doi.org/10.1073/pnas.0903620106",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ],
+  "pmcid": "PMC2747164",
+  "url_oa": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2747164/"
+ },
+ {
+  "id": "watson2010",
+  "type": "paper",
+  "authors": "Watson, Strayer",
+  "year": 2010,
+  "title": "Supertaskers: Profiles in extraordinary multitasking ability",
+  "venue": "Psychonomic Bulletin & Review",
+  "doi": "10.3758/PBR.17.4.479",
+  "url": "https://doi.org/10.3758/PBR.17.4.479",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "strayer2001",
+  "type": "paper",
+  "authors": "Strayer, Johnston",
+  "year": 2001,
+  "title": "Driven to Distraction: Dual-Task Studies of Simulated Driving and Conversing on a Cellular Telephone",
+  "venue": "Psychological Science",
+  "doi": "10.1111/1467-9280.00386",
+  "url": "https://doi.org/10.1111/1467-9280.00386",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "uncapher2018",
+  "type": "paper",
+  "authors": "Uncapher, Wagner",
+  "year": 2018,
+  "title": "Minds and brains of media multitaskers: Current findings and future directions",
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.1611612115",
+  "url": "https://doi.org/10.1073/pnas.1611612115",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ],
+  "pmcid": "PMC6176627",
+  "url_oa": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6176627/"
+ },
+ {
+  "id": "miller1956",
+  "type": "paper",
+  "authors": "Miller",
+  "year": 1956,
+  "title": "The magical number seven, plus or minus two: Some limits on our capacity for processing information",
+  "venue": "Psychological Review",
+  "doi": "10.1037/h0043158",
+  "url": "https://doi.org/10.1037/h0043158",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "cowan2001",
+  "type": "paper",
+  "authors": "Cowan",
+  "year": 2001,
+  "title": "The magical number 4 in short-term memory: A reconsideration of mental storage capacity",
+  "venue": "Behavioral and Brain Sciences",
+  "doi": "10.1017/S0140525X01003922",
+  "url": "https://doi.org/10.1017/S0140525X01003922",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "atkinson1968",
+  "type": "paper",
+  "authors": "Atkinson, Shiffrin",
+  "year": 1968,
+  "title": "Human Memory: A Proposed System and its Control Processes",
+  "venue": "Psychology of Learning and Motivation",
+  "doi": "10.1016/S0079-7421(08)60422-3",
+  "url": "https://doi.org/10.1016/S0079-7421(08)60422-3",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "baddeley1974",
+  "type": "paper",
+  "authors": "Baddeley, Hitch",
+  "year": 1974,
+  "title": "Working Memory",
+  "venue": "Psychology of Learning and Motivation",
+  "doi": "10.1016/S0079-7421(08)60452-1",
+  "url": "https://doi.org/10.1016/S0079-7421(08)60452-1",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "baddeley2000",
+  "type": "paper",
+  "authors": "Baddeley",
+  "year": 2000,
+  "title": "The episodic buffer: a new component of working memory?",
+  "venue": "Trends in Cognitive Sciences",
+  "doi": "10.1016/S1364-6613(00)01538-2",
+  "url": "https://doi.org/10.1016/S1364-6613(00)01538-2",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "baddeley2012",
+  "type": "paper",
+  "authors": "Baddeley",
+  "year": 2012,
+  "title": "Working Memory: Theories, Models, and Controversies",
+  "venue": "Annual Review of Psychology",
+  "doi": "10.1146/annurev-psych-120710-100422",
+  "url": "https://doi.org/10.1146/annurev-psych-120710-100422",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "peterson1959",
+  "type": "paper",
+  "authors": "Peterson, Peterson",
+  "year": 1959,
+  "title": "Short-term retention of individual verbal items",
+  "venue": "Journal of Experimental Psychology",
+  "doi": "10.1037/h0049234",
+  "url": "https://doi.org/10.1037/h0049234",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "engle2002",
+  "type": "paper",
+  "authors": "Engle",
+  "year": 2002,
+  "title": "Working Memory Capacity as Executive Attention",
+  "venue": "Current Directions in Psychological Science",
+  "doi": "10.1111/1467-8721.00160",
+  "url": "https://doi.org/10.1111/1467-8721.00160",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "melbylervag2013",
+  "type": "paper",
+  "authors": "Melby-Lervåg, Hulme",
+  "year": 2013,
+  "title": "Is working memory training effective? A meta-analytic review",
+  "venue": "Developmental Psychology",
+  "doi": "10.1037/a0028228",
+  "url": "https://doi.org/10.1037/a0028228",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "melbylervag2016",
+  "type": "paper",
+  "authors": "Melby-Lervåg, Redick, Hulme et al.",
+  "year": 2016,
+  "title": "Working Memory Training Does Not Improve Performance on Measures of Intelligence or Other Measures of “Far Transfer”",
+  "venue": "Perspectives on Psychological Science",
+  "doi": "10.1177/1745691616635612",
+  "url": "https://doi.org/10.1177/1745691616635612",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ],
+  "pmcid": "PMC4968033",
+  "url_oa": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4968033/"
+ },
+ {
+  "id": "jaeggi2008",
+  "type": "paper",
+  "authors": "Jaeggi, Buschkuehl, Jonides et al.",
+  "year": 2008,
+  "title": "Improving fluid intelligence with training on working memory",
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.0801268105",
+  "url": "https://doi.org/10.1073/pnas.0801268105",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ],
+  "pmcid": "PMC2383929",
+  "url_oa": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2383929/"
+ },
+ {
+  "id": "redick2013",
+  "type": "paper",
+  "authors": "Redick, Shipstead, Harrison et al.",
+  "year": 2013,
+  "title": "No evidence of intelligence improvement after working memory training: A randomized, placebo-controlled study",
+  "venue": "Journal of Experimental Psychology: General",
+  "doi": "10.1037/a0029082",
+  "url": "https://doi.org/10.1037/a0029082",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "sweller1988",
+  "type": "paper",
+  "authors": "Sweller",
+  "year": 1988,
+  "title": "Cognitive Load During Problem Solving: Effects on Learning",
+  "venue": "Cognitive Science",
+  "doi": "10.1207/s15516709cog1202_4",
+  "url": "https://doi.org/10.1207/s15516709cog1202_4",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "ma2014",
+  "type": "paper",
+  "authors": "Ma, Husain, Bays et al.",
+  "year": 2014,
+  "title": "Changing concepts of working memory",
+  "venue": "Nature Neuroscience",
+  "doi": "10.1038/nn.3655",
+  "url": "https://doi.org/10.1038/nn.3655",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ],
+  "pmcid": "PMC4159388",
+  "url_oa": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4159388/"
+ },
+ {
+  "id": "scoville1957",
+  "type": "paper",
+  "authors": "Scoville, Milner",
+  "year": 1957,
+  "title": "LOSS OF RECENT MEMORY AFTER BILATERAL HIPPOCAMPAL LESIONS",
+  "venue": "Journal of Neurology, Neurosurgery & Psychiatry",
+  "doi": "10.1136/jnnp.20.1.11",
+  "url": "https://doi.org/10.1136/jnnp.20.1.11",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l1"
+  ],
+  "pmcid": "PMC497229",
+  "url_oa": "https://pmc.ncbi.nlm.nih.gov/articles/PMC497229/"
+ },
+ {
+  "id": "corkin2002",
+  "type": "paper",
+  "authors": "Corkin",
+  "year": 2002,
+  "title": "What's new with the amnesic patient H.M.?",
+  "venue": "Nature Reviews Neuroscience",
+  "doi": "10.1038/nrn726",
+  "url": "https://doi.org/10.1038/nrn726",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l1",
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "squire2004",
+  "type": "paper",
+  "authors": "Squire",
+  "year": 2004,
+  "title": "Memory systems of the brain: A brief history and current perspective",
+  "venue": "Neurobiology of Learning and Memory",
+  "doi": "10.1016/j.nlm.2004.06.005",
+  "url": "https://doi.org/10.1016/j.nlm.2004.06.005",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l1",
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "tulving2002",
+  "type": "paper",
+  "authors": "Tulving",
+  "year": 2002,
+  "title": "Episodic Memory: From Mind to Brain",
+  "venue": "Annual Review of Psychology",
+  "doi": "10.1146/annurev.psych.53.100901.135114",
+  "url": "https://doi.org/10.1146/annurev.psych.53.100901.135114",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "craik1972",
+  "type": "paper",
+  "authors": "Craik, Lockhart",
+  "year": 1972,
+  "title": "Levels of processing: A framework for memory research",
+  "venue": "Journal of Verbal Learning and Verbal Behavior",
+  "doi": "10.1016/S0022-5371(72)80001-X",
+  "url": "https://doi.org/10.1016/S0022-5371(72)80001-X",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "godden1975",
+  "type": "paper",
+  "authors": "GODDEN, BADDELEY",
+  "year": 1975,
+  "title": "CONTEXT‐DEPENDENT MEMORY IN TWO NATURAL ENVIRONMENTS: ON LAND AND UNDERWATER",
+  "venue": "British Journal of Psychology",
+  "doi": "10.1111/j.2044-8295.1975.tb01468.x",
+  "url": "https://doi.org/10.1111/j.2044-8295.1975.tb01468.x",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "roediger2006",
+  "type": "paper",
+  "authors": "Roediger, Karpicke",
+  "year": 2006,
+  "title": "Test-Enhanced Learning",
+  "venue": "Psychological Science",
+  "doi": "10.1111/j.1467-9280.2006.01693.x",
+  "url": "https://doi.org/10.1111/j.1467-9280.2006.01693.x",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "karpicke2011",
+  "type": "paper",
+  "authors": "Karpicke, Blunt",
+  "year": 2011,
+  "title": "Retrieval Practice Produces More Learning than Elaborative Studying with Concept Mapping",
+  "venue": "Science",
+  "doi": "10.1126/science.1199327",
+  "url": "https://doi.org/10.1126/science.1199327",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "cepeda2006",
+  "type": "paper",
+  "authors": "Cepeda, Pashler, Vul et al.",
+  "year": 2006,
+  "title": "Distributed practice in verbal recall tasks: A review and quantitative synthesis",
+  "venue": "Psychological Bulletin",
+  "doi": "10.1037/0033-2909.132.3.354",
+  "url": "https://doi.org/10.1037/0033-2909.132.3.354",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "dunlosky2013",
+  "type": "paper",
+  "authors": "Dunlosky, Rawson, Marsh et al.",
+  "year": 2013,
+  "title": "Improving Students’ Learning With Effective Learning Techniques",
+  "venue": "Psychological Science in the Public Interest",
+  "doi": "10.1177/1529100612453266",
+  "url": "https://doi.org/10.1177/1529100612453266",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "yang2021",
+  "type": "paper",
+  "authors": "Yang, Luo, Vadillo et al.",
+  "year": 2021,
+  "title": "Testing (quizzing) boosts classroom learning: A systematic and meta-analytic review",
+  "venue": "Psychological Bulletin",
+  "doi": "10.1037/bul0000309",
+  "url": "https://doi.org/10.1037/bul0000309",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "murre2015",
+  "type": "paper",
+  "authors": "Murre, Dros",
+  "year": 2015,
+  "title": "Replication and Analysis of Ebbinghaus’ Forgetting Curve",
+  "venue": "PLOS ONE",
+  "doi": "10.1371/journal.pone.0120644",
+  "url": "https://doi.org/10.1371/journal.pone.0120644",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ],
+  "pmcid": "PMC4492928",
+  "url_oa": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4492928/"
+ },
+ {
+  "id": "anderson1994",
+  "type": "paper",
+  "authors": "Anderson, Bjork, Bjork et al.",
+  "year": 1994,
+  "title": "Remembering can cause forgetting: Retrieval dynamics in long-term memory",
+  "venue": "Journal of Experimental Psychology: Learning, Memory, and Cognition",
+  "doi": "10.1037/0278-7393.20.5.1063",
+  "url": "https://doi.org/10.1037/0278-7393.20.5.1063",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "wixted2004",
+  "type": "paper",
+  "authors": "Wixted",
+  "year": 2004,
+  "title": "The Psychology and Neuroscience of Forgetting",
+  "venue": "Annual Review of Psychology",
+  "doi": "10.1146/annurev.psych.55.090902.141555",
+  "url": "https://doi.org/10.1146/annurev.psych.55.090902.141555",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "loftus1974",
+  "type": "paper",
+  "authors": "Loftus, Palmer",
+  "year": 1974,
+  "title": "Reconstruction of automobile destruction: An example of the interaction between language and memory",
+  "venue": "Journal of Verbal Learning and Verbal Behavior",
+  "doi": "10.1016/S0022-5371(74)80011-3",
+  "url": "https://doi.org/10.1016/S0022-5371(74)80011-3",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "roediger1995",
+  "type": "paper",
+  "authors": "Roediger, McDermott",
+  "year": 1995,
+  "title": "Creating false memories: Remembering words not presented in lists",
+  "venue": "Journal of Experimental Psychology: Learning, Memory, and Cognition",
+  "doi": "10.1037/0278-7393.21.4.803",
+  "url": "https://doi.org/10.1037/0278-7393.21.4.803",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "loftus1995",
+  "type": "paper",
+  "authors": "Loftus, Pickrell",
+  "year": 1995,
+  "title": "The Formation of False Memories",
+  "venue": "Psychiatric Annals",
+  "doi": "10.3928/0048-5713-19951201-07",
+  "url": "https://doi.org/10.3928/0048-5713-19951201-07",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "loftus2005",
+  "type": "paper",
+  "authors": "Loftus",
+  "year": 2005,
+  "title": "Planting misinformation in the human mind: A 30-year investigation of the malleability of memory: \n      \n        Figure 1",
+  "venue": "Learning & Memory",
+  "doi": "10.1101/lm.94705",
+  "url": "https://doi.org/10.1101/lm.94705",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "wade2002",
+  "type": "paper",
+  "authors": "Wade, Garry, Don Read et al.",
+  "year": 2002,
+  "title": "A picture is worth a thousand lies: Using false photographs to create false childhood memories",
+  "venue": "Psychonomic Bulletin & Review",
+  "doi": "10.3758/BF03196318",
+  "url": "https://doi.org/10.3758/BF03196318",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "scoboria2017",
+  "type": "paper",
+  "authors": "Scoboria, Wade, Lindsay et al.",
+  "year": 2017,
+  "title": "A mega-analysis of memory reports from eight peer-reviewed false memory implantation studies",
+  "venue": "Memory",
+  "doi": "10.1080/09658211.2016.1260747",
+  "url": "https://doi.org/10.1080/09658211.2016.1260747",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "brewin2017",
+  "type": "paper",
+  "authors": "Brewin, Andrews",
+  "year": 2017,
+  "title": "Creating Memories for False Autobiographical Events in Childhood: A Systematic Review",
+  "venue": "Applied Cognitive Psychology",
+  "doi": "10.1002/acp.3220",
+  "url": "https://doi.org/10.1002/acp.3220",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ],
+  "pmcid": "PMC5248593",
+  "url_oa": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5248593/"
+ },
+ {
+  "id": "talarico2003",
+  "type": "paper",
+  "authors": "Talarico, Rubin",
+  "year": 2003,
+  "title": "Confidence, Not Consistency, Characterizes Flashbulb Memories",
+  "venue": "Psychological Science",
+  "doi": "10.1111/1467-9280.02453",
+  "url": "https://doi.org/10.1111/1467-9280.02453",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "wixted2017",
+  "type": "paper",
+  "authors": "Wixted, Wells",
+  "year": 2017,
+  "title": "The Relationship Between Eyewitness Confidence and Identification Accuracy: A New Synthesis",
+  "venue": "Psychological Science in the Public Interest",
+  "doi": "10.1177/1529100616686966",
+  "url": "https://doi.org/10.1177/1529100616686966",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "rescorla1968",
+  "type": "paper",
+  "authors": "Rescorla",
+  "year": 1968,
+  "title": "Probability of shock in the presence and absence of cs in fear conditioning",
+  "venue": "Journal of Comparative and Physiological Psychology",
+  "doi": "10.1037/h0025984",
+  "url": "https://doi.org/10.1037/h0025984",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "watson1920",
+  "type": "paper",
+  "authors": "Watson, Rayner",
+  "year": 1920,
+  "title": "Conditioned emotional reactions",
+  "venue": "Journal of Experimental Psychology",
+  "doi": "10.1037/h0069608",
+  "url": "https://doi.org/10.1037/h0069608",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "beck2009",
+  "type": "paper",
+  "authors": "Beck, Levinson, Irons et al.",
+  "year": 2009,
+  "title": "Finding little Albert: A journey to John B. Watson’s infant laboratory",
+  "venue": "American Psychologist",
+  "doi": "10.1037/a0017234",
+  "url": "https://doi.org/10.1037/a0017234",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "powell2014",
+  "type": "paper",
+  "authors": "Powell, Digdon, Harris et al.",
+  "year": 2014,
+  "title": "Correcting the record on Watson, Rayner, and Little Albert: Albert Barger as “Psychology’s lost boy”",
+  "venue": "American Psychologist",
+  "doi": "10.1037/a0036854",
+  "url": "https://doi.org/10.1037/a0036854",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "garcia1966",
+  "type": "paper",
+  "authors": "Garcia, Koelling",
+  "year": 1966,
+  "title": "Relation of cue to consequence in avoidance learning",
+  "venue": "Psychonomic Science",
+  "doi": "10.3758/BF03342209",
+  "url": "https://doi.org/10.3758/BF03342209",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l1",
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "schultz1997",
+  "type": "paper",
+  "authors": "Schultz, Dayan, Montague et al.",
+  "year": 1997,
+  "title": "A Neural Substrate of Prediction and Reward",
+  "venue": "Science",
+  "doi": "10.1126/science.275.5306.1593",
+  "url": "https://doi.org/10.1126/science.275.5306.1593",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "bandura1961",
+  "type": "paper",
+  "authors": "Bandura, Ross, Ross et al.",
+  "year": 1961,
+  "title": "Transmission of aggression through imitation of aggressive models",
+  "venue": "The Journal of Abnormal and Social Psychology",
+  "doi": "10.1037/h0045925",
+  "url": "https://doi.org/10.1037/h0045925",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "bandura1963",
+  "type": "paper",
+  "authors": "Bandura, Ross, Ross et al.",
+  "year": 1963,
+  "title": "Imitation of film-mediated aggressive models",
+  "venue": "The Journal of Abnormal and Social Psychology",
+  "doi": "10.1037/h0048687",
+  "url": "https://doi.org/10.1037/h0048687",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "meltzoff1977",
+  "type": "paper",
+  "authors": "Meltzoff, Moore",
+  "year": 1977,
+  "title": "Imitation of Facial and Manual Gestures by Human Neonates",
+  "venue": "Science",
+  "doi": "10.1126/science.198.4312.75",
+  "url": "https://doi.org/10.1126/science.198.4312.75",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "oostenbroek2016",
+  "type": "paper",
+  "authors": "Oostenbroek, Suddendorf, Nielsen et al.",
+  "year": 2016,
+  "title": "Comprehensive Longitudinal Study Challenges the Existence of Neonatal Imitation in Humans",
+  "venue": "Current Biology",
+  "doi": "10.1016/j.cub.2016.03.047",
+  "url": "https://doi.org/10.1016/j.cub.2016.03.047",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "hickok2009",
+  "type": "paper",
+  "authors": "Hickok",
+  "year": 2009,
+  "title": "Eight Problems for the Mirror Neuron Theory of Action Understanding in Monkeys and Humans",
+  "venue": "Journal of Cognitive Neuroscience",
+  "doi": "10.1162/jocn.2009.21189",
+  "url": "https://doi.org/10.1162/jocn.2009.21189",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ],
+  "pmcid": "PMC2773693",
+  "url_oa": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2773693/"
+ },
+ {
+  "id": "treisman1960",
+  "type": "paper",
+  "authors": "Treisman",
+  "year": 1960,
+  "title": "Contextual Cues in Selective Listening",
+  "venue": "Quarterly Journal of Experimental Psychology",
+  "doi": "10.1080/17470216008416732",
+  "url": "https://doi.org/10.1080/17470216008416732",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "moray1959",
+  "type": "paper",
+  "authors": "Moray",
+  "year": 1959,
+  "title": "Attention in Dichotic Listening: Affective Cues and the Influence of Instructions",
+  "venue": "Quarterly Journal of Experimental Psychology",
+  "doi": "10.1080/17470215908416289",
+  "url": "https://doi.org/10.1080/17470215908416289",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "hirst2015",
+  "type": "paper",
+  "authors": "Hirst, Phelps, Meksin et al.",
+  "year": 2015,
+  "title": "A ten-year follow-up of a study of memory for the attack of September 11, 2001: Flashbulb memories and memories for flashbulb events",
+  "venue": "Journal of Experimental Psychology: General",
+  "doi": "10.1037/xge0000055",
+  "url": "https://doi.org/10.1037/xge0000055",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "murayama2014",
+  "type": "paper",
+  "authors": "Murayama, Miyatsu, Buchli et al.",
+  "year": 2014,
+  "title": "Forgetting as a consequence of retrieval: A meta-analytic review of retrieval-induced forgetting",
+  "venue": "Psychological Bulletin",
+  "doi": "10.1037/a0037505",
+  "url": "https://doi.org/10.1037/a0037505",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "wiradhany2017",
+  "type": "paper",
+  "authors": "Wiradhany, Nieuwenstein",
+  "year": 2017,
+  "title": "Cognitive control in media multitaskers: Two replication studies and a meta-Analysis",
+  "venue": "Attention, Perception, & Psychophysics",
+  "doi": "10.3758/s13414-017-1408-4",
+  "url": "https://doi.org/10.3758/s13414-017-1408-4",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ],
+  "pmcid": "PMC5662702",
+  "url_oa": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5662702/"
+ },
+ {
+  "id": "smith2001",
+  "type": "paper",
+  "authors": "Smith, Vela",
+  "year": 2001,
+  "title": "Environmental context-dependent memory: A review and meta-analysis",
+  "venue": "Psychonomic Bulletin & Review",
+  "doi": "10.3758/BF03196157",
+  "url": "https://doi.org/10.3758/BF03196157",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "ebbinghaus1885",
+  "type": "book",
+  "authors": "Ebbinghaus, H.",
+  "year": 1885,
+  "title": "Über das Gedächtnis (English trans. 1913: Memory: A Contribution to Experimental Psychology)",
+  "venue": "Duncker and Humblot",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "bartlett1932",
+  "type": "book",
+  "authors": "Bartlett, F. C.",
+  "year": 1932,
+  "title": "Remembering: A Study in Experimental and Social Psychology",
+  "venue": "Cambridge University Press",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "pavlov1927",
+  "type": "book",
+  "authors": "Pavlov, I. P.",
+  "year": 1927,
+  "title": "Conditioned Reflexes",
+  "venue": "Oxford University Press",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "thorndike1898",
+  "type": "paper",
+  "authors": "Thorndike, E. L.",
+  "year": 1898,
+  "title": "Animal intelligence: an experimental study of the associative processes in animals",
+  "venue": "Psychological Review Monograph Supplements 2(4), i-109",
+  "doi": "10.1037/h0092987",
+  "url": "https://doi.org/10.1037/h0092987",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ],
+  "note": "Bibliographic details confirmed through doi.org (Crossref record)."
+ },
+ {
+  "id": "skinner1938",
+  "type": "book",
+  "authors": "Skinner, B. F.",
+  "year": 1938,
+  "title": "The Behavior of Organisms",
+  "venue": "Appleton-Century",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "ferster1957",
+  "type": "book",
+  "authors": "Ferster, C. B., and Skinner, B. F.",
+  "year": 1957,
+  "title": "Schedules of Reinforcement",
+  "venue": "Appleton-Century-Crofts",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "openstax-psych-ch5",
+  "type": "chapter",
+  "authors": "OpenStax",
+  "year": 2020,
+  "title": "Psychology 2e, chapter 5: Sensation and perception (introduction)",
+  "venue": "OpenStax",
+  "doi": null,
+  "url": "https://openstax.org/books/psychology-2e/pages/5-introduction",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1",
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "openstax-psych-ch6",
+  "type": "chapter",
+  "authors": "OpenStax",
+  "year": 2020,
+  "title": "Psychology 2e, chapter 6: Learning (introduction)",
+  "venue": "OpenStax",
+  "doi": null,
+  "url": "https://openstax.org/books/psychology-2e/pages/6-introduction",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w5-l1",
+   "w5-l2",
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "openstax-psych-ch8",
+  "type": "chapter",
+  "authors": "OpenStax",
+  "year": 2020,
+  "title": "Psychology 2e, chapter 8: Memory (introduction)",
+  "venue": "OpenStax",
+  "doi": null,
+  "url": "https://openstax.org/books/psychology-2e/pages/8-introduction",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l1",
+   "w2-l2",
+   "w2-l3",
+   "w3-l1",
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "noba-attention",
+  "type": "web",
+  "authors": "Noba Project",
+  "year": null,
+  "title": "Attention (module)",
+  "venue": "Noba",
+  "doi": null,
+  "url": "https://nobaproject.com/modules/attention",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1",
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "noba-memory",
+  "type": "web",
+  "authors": "Noba Project",
+  "year": null,
+  "title": "Memory: encoding, storage, retrieval (module)",
+  "venue": "Noba",
+  "doi": null,
+  "url": "https://nobaproject.com/modules/memory-encoding-storage-retrieval",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "noba-forgetting",
+  "type": "web",
+  "authors": "Noba Project",
+  "year": null,
+  "title": "Forgetting and amnesia (module)",
+  "venue": "Noba",
+  "doi": null,
+  "url": "https://nobaproject.com/modules/forgetting-and-amnesia",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "noba-eyewitness",
+  "type": "web",
+  "authors": "Noba Project",
+  "year": null,
+  "title": "Eyewitness testimony and memory biases (module)",
+  "venue": "Noba",
+  "doi": null,
+  "url": "https://nobaproject.com/modules/eyewitness-testimony-and-memory-biases",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l2",
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "mitocw-attention",
+  "type": "lecture",
+  "authors": "MIT OpenCourseWare",
+  "year": 2011,
+  "title": "9.00SC Introduction to Psychology, Attention",
+  "venue": "MIT OCW",
+  "doi": null,
+  "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/attention/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1",
+   "w1-l2",
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "mitocw-memory1",
+  "type": "lecture",
+  "authors": "MIT OpenCourseWare",
+  "year": 2011,
+  "title": "9.00SC Introduction to Psychology, Memory I",
+  "venue": "MIT OCW",
+  "doi": null,
+  "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/memory-i/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l1",
+   "w2-l2",
+   "w2-l3",
+   "w3-l3",
+   "w4-l1",
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "mitocw-memory2",
+  "type": "lecture",
+  "authors": "MIT OpenCourseWare",
+  "year": 2011,
+  "title": "9.00SC Introduction to Psychology, Memory II: Amnesia and memory systems",
+  "venue": "MIT OCW",
+  "doi": null,
+  "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/memory-ii/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l1",
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "mitocw-learning",
+  "type": "lecture",
+  "authors": "MIT OpenCourseWare",
+  "year": 2011,
+  "title": "9.00SC Introduction to Psychology, Learning",
+  "venue": "MIT OCW",
+  "doi": null,
+  "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/learning/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w5-l1",
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "oyc-psyc110-l4",
+  "type": "lecture",
+  "authors": "Bloom, P.",
+  "year": null,
+  "title": "PSYC 110 Introduction to Psychology, Lecture 4: Foundations: Skinner",
+  "venue": "Open Yale Courses",
+  "doi": null,
+  "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-4",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w5-l1",
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "ted-loftus",
+  "type": "lecture",
+  "authors": "Loftus, E.",
+  "year": null,
+  "title": "The fiction of memory (TED talk)",
+  "venue": "TED",
+  "doi": null,
+  "url": "https://www.ted.com/talks/elizabeth_loftus_the_fiction_of_memory",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l2",
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "wikipedia-baddeley",
+  "type": "web",
+  "authors": "Wikipedia",
+  "year": null,
+  "title": "Baddeley's model of working memory",
+  "venue": "Wikipedia",
+  "doi": null,
+  "url": "https://en.wikipedia.org/wiki/Baddeley%27s_model_of_working_memory",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "lavie2004",
+  "type": "paper",
+  "authors": "Lavie, Hirst, de Fockert, Viding",
+  "year": 2004,
+  "title": "Load theory of selective attention and cognitive control",
+  "venue": "Journal of Experimental Psychology: General 133(3)",
+  "doi": "10.1037/0096-3445.133.3.339",
+  "url": "https://doi.org/10.1037/0096-3445.133.3.339",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ],
+  "note": "Abstract read via Europe PMC."
+ },
+ {
+  "id": "wood1995",
+  "type": "paper",
+  "authors": "Wood, Cowan",
+  "year": 1995,
+  "title": "The cocktail party phenomenon revisited: attention and memory in the classic selective listening procedure of Cherry (1953)",
+  "venue": "Journal of Experimental Psychology: General 124(3)",
+  "doi": "10.1037/0096-3445.124.3.243",
+  "url": "https://doi.org/10.1037/0096-3445.124.3.243",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ],
+  "note": "Metadata confirmed via doi.org; its 33% name finding is quoted in the Conway et al. (2001) abstract."
+ },
+ {
+  "id": "deutsch1963",
+  "type": "paper",
+  "authors": "Deutsch, Deutsch",
+  "year": 1963,
+  "title": "Attention: some theoretical considerations",
+  "venue": "Psychological Review 70(1)",
+  "doi": "10.1037/h0039515",
+  "url": "https://doi.org/10.1037/h0039515",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ],
+  "note": "Metadata confirmed via doi.org; content not read."
+ },
+ {
+  "id": "macleod2010",
+  "type": "paper",
+  "authors": "MacLeod, Lawrence, McConnell, Eskes, Klein",
+  "year": 2010,
+  "title": "Appraising the ANT: psychometric and theoretical considerations of the Attention Network Test",
+  "venue": "Neuropsychology 24(5)",
+  "doi": "10.1037/a0019803",
+  "url": "https://doi.org/10.1037/a0019803",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ],
+  "note": "Abstract read: 15 studies, N = 1,129; split-half reliability low for alerting (.20) and orienting (.32), moderate-high for executive control (.65)."
+ },
+ {
+  "id": "simons2005",
+  "type": "paper",
+  "authors": "Simons, Rensink",
+  "year": 2005,
+  "title": "Change blindness: past, present, and future",
+  "venue": "Trends in Cognitive Sciences 9(1)",
+  "doi": "10.1016/j.tics.2004.11.006",
+  "url": "https://doi.org/10.1016/j.tics.2004.11.006",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ],
+  "note": "Abstract read; review, not a replication."
+ },
+ {
+  "id": "simon1973",
+  "type": "paper",
+  "authors": "Simon, Chase",
+  "year": 1973,
+  "title": "Skill in chess",
+  "venue": "American Scientist 61(4)",
+  "doi": null,
+  "url": "https://www.gwern.net/doc/psychology/chess/1973-simon.pdf",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ],
+  "note": "Full text read via an author-hosted copy. Reports de Groot recall results (masters about 93% of ~25 pieces; random positions about 3-4 pieces for all players). No DOI."
+ },
+ {
+  "id": "gobet1996",
+  "type": "paper",
+  "authors": "Gobet, Simon",
+  "year": 1996,
+  "title": "Recall of random and distorted chess positions: implications for the theory of expertise",
+  "venue": "Memory & Cognition 24(4)",
+  "doi": "10.3758/BF03200937",
+  "url": "https://doi.org/10.3758/BF03200937",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ],
+  "note": "Abstract read: about 50,000 chunks estimate for masters."
+ },
+ {
+  "id": "kalyuga2003",
+  "type": "paper",
+  "authors": "Kalyuga, Ayres, Chandler, Sweller",
+  "year": 2003,
+  "title": "The expertise reversal effect",
+  "venue": "Educational Psychologist 38(1)",
+  "doi": "10.1207/S15326985EP3801_4",
+  "url": "https://doi.org/10.1207/S15326985EP3801_4",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ],
+  "note": "Metadata confirmed via doi.org; abstract content seen only in a web summary."
+ },
+ {
+  "id": "milner1962",
+  "type": "paper",
+  "authors": "Milner",
+  "year": 1962,
+  "title": "Mirror-tracing result for H.M. (Milner, 1962), cited from secondary review text",
+  "venue": "Cited in secondary review literature",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": false,
+  "lessons": [
+   "w3-l1"
+  ],
+  "note": "Original not found or read; the 1962 mirror-tracing result is described in a secondary review (error scores fell over three days while H.M. did not recall the task). Bibliographic details unconfirmed."
+ },
+ {
+  "id": "clayton1998",
+  "type": "paper",
+  "authors": "Clayton, Dickinson",
+  "year": 1998,
+  "title": "Episodic-like memory during cache recovery by scrub jays",
+  "venue": "Nature 395",
+  "doi": "10.1038/26216",
+  "url": "https://doi.org/10.1038/26216",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ],
+  "note": "Abstract read."
+ },
+ {
+  "id": "tulving1985",
+  "type": "paper",
+  "authors": "Tulving",
+  "year": 1985,
+  "title": "Memory and consciousness",
+  "venue": "Canadian Psychology 26(1)",
+  "doi": "10.1037/h0080017",
+  "url": "https://doi.org/10.1037/h0080017",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ],
+  "note": "Metadata confirmed via doi.org; content not read."
+ },
+ {
+  "id": "murre2021",
+  "type": "paper",
+  "authors": "Murre",
+  "year": 2021,
+  "title": "The Godden and Baddeley (1975) experiment on context-dependent memory on land and underwater: a replication",
+  "venue": "Royal Society Open Science 8(11)",
+  "doi": "10.1098/rsos.200724",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8568063/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ],
+  "pmcid": "PMC8568063",
+  "note": "Abstract and full text read. 16 divers; did not find same-context advantage; describes original as 16 divers, F = 22.0."
+ },
+ {
+  "id": "bergman1999",
+  "type": "paper",
+  "authors": "Bergman, Roediger",
+  "year": 1999,
+  "title": "Can Bartlett's repeated reproduction experiments be replicated?",
+  "venue": "Memory & Cognition 27(6), 937-947",
+  "doi": null,
+  "url": "https://profiles.wustl.edu/en/publications/can-bartletts-repeated-reproduction-experiments-be-replicated/",
+  "open_access": false,
+  "verified": false,
+  "lessons": [
+   "w4-l2"
+  ],
+  "note": "Existence and abstract-level summary seen only through repository and search snippets; DOI not confirmed; paper not read."
+ },
+ {
+  "id": "misremembering2002",
+  "type": "paper",
+  "authors": "Ost, Costall",
+  "year": 2002,
+  "title": "Misremembering Bartlett: a study in serial reproduction",
+  "venue": "British Journal of Psychology 93(2)",
+  "doi": "10.1348/000712602162562",
+  "url": "https://doi.org/10.1348/000712602162562",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ],
+  "note": "Abstract read."
+ },
+ {
+  "id": "murphy2023",
+  "type": "paper",
+  "authors": "Murphy, Dawson, Huston, Ballantyne, Barrett, Cowman, Fitzsimons, Maher, Ryan, Greene",
+  "year": 2023,
+  "title": "Lost in the mall again: a preregistered replication and extension of Loftus and Pickrell (1995)",
+  "venue": "Memory 31(6)",
+  "doi": "10.1080/09658211.2023.2198327",
+  "url": "https://hdl.handle.net/10468/14378",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ],
+  "note": "Accepted manuscript read (open access at University College Cork). N = 123; 35% coded false memory versus 25% in the original, which it describes as 24 participants."
+ },
+ {
+  "id": "bouton2004",
+  "type": "paper",
+  "authors": "Bouton",
+  "year": 2004,
+  "title": "Context and behavioral processes in extinction",
+  "venue": "Learning & Memory 11(5)",
+  "doi": "10.1101/lm.78804",
+  "url": "https://doi.org/10.1101/lm.78804",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ],
+  "note": "Abstract read: extinction generates new, context-dependent learning and does not destroy the original learning."
+ },
+ {
+  "id": "gershoff2002",
+  "type": "paper",
+  "authors": "Gershoff",
+  "year": 2002,
+  "title": "Corporal punishment by parents and associated child behaviors and experiences: a meta-analytic and theoretical review",
+  "venue": "Psychological Bulletin 128(4)",
+  "doi": "10.1037/0033-2909.128.4.539",
+  "url": "https://doi.org/10.1037/0033-2909.128.4.539",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ],
+  "note": "Abstract read; associational evidence about parental corporal punishment."
+ },
+ {
+  "id": "crashcourse-bobo",
+  "type": "lecture",
+  "authors": "Crash Course (Hank Green)",
+  "year": null,
+  "title": "Crash Course Psychology #12: The Bobo Beatdown",
+  "venue": "Crash Course / PBS Digital Studios",
+  "doi": null,
+  "url": "https://thecrashcourse.com/courses/the-bobo-beatdown-crash-course-psychology-12/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ],
+  "note": "Page read: describes learning through observation with a clown doll called Bobo; whether Bandura is named was not confirmed."
+ },
+ {
+  "id": "pashler2008",
+  "type": "paper",
+  "authors": "Pashler, McDaniel, Rohrer, Bjork",
+  "year": 2008,
+  "title": "Learning styles: concepts and evidence",
+  "venue": "Psychological Science in the Public Interest 9(3)",
+  "doi": "10.1111/j.1539-6053.2009.01038.x",
+  "url": "https://doi.org/10.1111/j.1539-6053.2009.01038.x",
+  "open_access": false,
+  "verified": true,
+  "note": "Abstract read via Europe PMC (authors and volume from background knowledge, not shown in the abstract record).",
+  "lessons": [
+   "w3-l3"
+  ]
+ }
+]

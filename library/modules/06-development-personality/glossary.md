@@ -1,0 +1,72 @@
+# Glossary: module 6, development and personality
+
+Terms are listed alphabetically with the lesson that introduces each.
+
+- **Accommodation** (w1-l2): changing an existing mental pattern (schema) because new experience does not fit it.
+- **Aggregation** (w5-l2): averaging behaviour over many occasions to reduce noise and reveal stable differences.
+- **A-not-B error** (w1-l2): a young infant searching where an object was previously found rather than where it was just hidden.
+- **Assimilation** (w1-l2): fitting new experience into an existing schema.
+- **Attachment** (w2-l1): an emotional bond with a specific caregiver used for protection and comfort.
+- **Barnum effect** (w6-l3): accepting vague, general statements as accurately describing you.
+- **Behavioural inhibition** (w4-l2): a temperament pattern of restraint and distress in response to unfamiliar situations (Kagan).
+- **Big Five (OCEAN)** (w5-l1): five broad trait dimensions: openness, conscientiousness, extraversion, agreeableness, neuroticism.
+- **Care orientation** (w3-l2): reasoning about morality in terms of relationships and responsibilities (Gilligan).
+- **Cohen's d** (w2-l2): the difference between two group averages in standard-deviation units; about 0.2 small, 0.5 medium, 0.8 large by rough convention.
+- **Cohort effect** (w4-l3): differences between age groups caused by the era they grew up in rather than ageing itself.
+- **Conservation** (w1-l2): understanding that quantity stays the same when appearance changes, such as liquid poured into a taller glass.
+- **Core knowledge** (w1-l2): proposed early cognitive systems for objects, actions, number, space and social partners.
+- **Critical period** (w2-l3): a strict window of development after which a capacity cannot develop normally.
+- **Crystallised and fluid abilities** (w4-l3): stored knowledge and vocabulary versus novel reasoning and speed.
+- **Density distribution of states** (w5-l2): the view that a trait is how often a person shows each level of a behaviour across time (Fleeson).
+- **Deprivation** (w2-l3): the absence of expected experiences such as a responsive caregiver or stimulation.
+- **Disorganised attachment** (w2-l1): contradictory, odd or frozen behaviour toward the caregiver (Main and Solomon).
+- **Dual-process moral judgement** (w3-l2): the view that fast emotional responses and slower reasoning both shape moral verdicts.
+- **Dual-systems model** (w4-l1): the account that adolescent risk-taking reflects a remodelled reward system and slower-maturing cognitive control.
+- **Emerging adulthood** (w4-l2): a phase (about 18-25) of identity exploration found where adult roles are delayed (Arnett).
+- **Equilibration** (w1-l2): Piaget's process of resolving mismatch between a child's understanding and experience.
+- **Experience sampling** (w5-l2): collecting reports of behaviour and feelings repeatedly during daily life.
+- **Factor analysis** (w5-l1): a statistical method that groups items that vary together into underlying dimensions.
+- **False belief** (w1-l3): a belief that does not match reality.
+- **Gene-environment correlation** (w5-l3): genes influencing the environments a person encounters, selects or evokes.
+- **Goodness of fit** (w4-l2): how well a child's temperament matches environmental demands (Thomas and Chess).
+- **Habituation** (w1-l1): reduced response to a repeated stimulus; renewed attention to a new one shows discrimination.
+- **HEXACO** (w5-l1): a six-factor personality model adding honesty-humility to five other factors.
+- **Heritability** (w5-l3): the share of variation in a trait, in a given population, associated with genetic differences; not the share of any person's trait caused by genes.
+- **Heteronomous and autonomous morality** (w3-l1): Piaget's contrast between rules as fixed authority and rules as agreements where intentions matter.
+- **Identity statuses** (w4-l2): Marcia's four positions (achievement, moratorium, foreclosure, diffusion) based on exploration and commitment.
+- **If-then signature** (w5-l2): a stable pattern of behaviour in particular kinds of situations.
+- **Implementation intention** (w6-l2): an if-then plan linking a situation to a specific action.
+- **Internal working model** (w2-l1): a child's expectations about caregivers and the self, built from experience.
+- **Lexical hypothesis** (w5-l1): the idea that important individual differences are encoded in natural language.
+- **Maturity principle** (w6-l1): the tendency for adults to become more conscientious, agreeable and emotionally stable with age.
+- **Mean-level change** (w6-l1): change in a group's average on a trait.
+- **Moral dumbfounding** (w3-l2): holding a moral verdict while being unable to give reasons for it.
+- **Moral Foundations Theory** (w3-l2): the proposal that morality rests on several intuitive foundations such as care, fairness, loyalty, authority and sanctity.
+- **Neural tube** (w1-l1): the embryonic structure that becomes the brain and spinal cord.
+- **Non-shared environment** (w5-l3): experiences that make siblings differ, including chance and measurement error.
+- **Norms** (w6-l3): the comparison group used to interpret a test score.
+- **Object permanence** (w1-l2): understanding that objects continue to exist when out of sight.
+- **Perceptual narrowing** (w1-l1): loss of sensitivity to distinctions the environment does not use, such as non-native speech sounds.
+- **Personality coefficient** (w5-l2): Mischel's term for the roughly .30 ceiling on trait-behaviour correlations in single situations.
+- **Publication bias** (w3-l3): the tendency for significant results to be published more often, inflating apparent effects.
+- **Rank-order stability** (w6-l1): whether people keep their relative standing on a trait over time.
+- **Regression to the mean** (w6-l2): the tendency for extreme scores to move closer to average on retest.
+- **Reliability** (w6-l3): consistency of a measurement across time and items.
+- **Resilience** (w2-l3): positive adaptation despite significant adversity.
+- **Safe haven and secure base** (w2-l1): the caregiver as a place of comfort and as a platform for exploration.
+- **Scaffolding** (w1-l3): temporary, adjustable support from a helper that is withdrawn as skill grows.
+- **Schema** (w1-l2): an organised mental pattern for understanding experience.
+- **Secure, avoidant, ambivalent/resistant attachment** (w2-l1): patterns of infant reunion behaviour in the Strange Situation.
+- **Sensitive period** (w2-l3): a time of heightened responsiveness to certain experiences; graded rather than a strict cut-off.
+- **Social intuitionist model** (w3-l2): Haidt's proposal that moral judgements arise from intuition and reasoning mostly justifies them.
+- **Socioemotional selectivity theory** (w4-l3): the theory that limited perceived time shifts goals toward emotional meaning.
+- **Strange Situation** (w2-l1): Ainsworth's lab procedure of separations and reunions used to classify infant attachment.
+- **Temperament** (w4-l2): early-appearing, biologically influenced differences in emotional reactivity and self-regulation.
+- **Teratogen** (w1-l1): an environmental agent that can cause birth defects.
+- **Theory of mind** (w1-l3): understanding that others have beliefs, desires and intentions that may differ from reality and from your own.
+- **Trait** (w5-l1): a relatively stable pattern of thinking, feeling and behaving that differs between people.
+- **Type versus trait** (w6-l3): categories versus continuous dimensions.
+- **Validity** (w6-l3): whether a test measures what it claims and predicts something useful.
+- **Violation of expectation (VoE)** (w1-l2): a method in which longer looking at an impossible event is read as surprise.
+- **WEIRD** (w3-l3): Western, Educated, Industrialised, Rich, Democratic, the societies that supply most research samples.
+- **Zone of proximal development** (w1-l3): the range of tasks a child can do with help but not yet alone (Vygotsky).

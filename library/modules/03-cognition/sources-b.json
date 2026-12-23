@@ -1,0 +1,3072 @@
+[
+  {
+    "id": "frazier1982",
+    "type": "paper",
+    "authors": "Lyn Frazier, Keith Rayner",
+    "year": 1982,
+    "title": "Making and correcting errors during sentence comprehension: Eye movements in the analysis of structurally ambiguous sentences",
+    "venue": "Cognitive Psychology",
+    "doi": "10.1016/0010-0285(82)90008-1",
+    "url": "https://doi.org/10.1016/0010-0285(82)90008-1",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w6-l1"
+    ]
+  },
+  {
+    "id": "tanenhaus1995",
+    "type": "paper",
+    "authors": "Michael K. Tanenhaus, Michael J. Spivey-Knowlton, Kathleen M. Eberhard et al.",
+    "year": 1995,
+    "title": "Integration of Visual and Linguistic Information in Spoken Language Comprehension",
+    "venue": "Science",
+    "doi": "10.1126/science.7777863",
+    "url": "https://doi.org/10.1126/science.7777863",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w6-l1"
+    ]
+  },
+  {
+    "id": "mcgurk1976",
+    "type": "paper",
+    "authors": "Harry McGurk, John B. Macdonald",
+    "year": 1976,
+    "title": "Hearing lips and seeing voices",
+    "venue": "Nature",
+    "doi": "10.1038/264746a0",
+    "url": "https://doi.org/10.1038/264746a0",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w6-l1"
+    ]
+  },
+  {
+    "id": "marslenwilson1987",
+    "type": "paper",
+    "authors": "William D. Marslen‐Wilson",
+    "year": 1987,
+    "title": "Functional parallelism in spoken word-recognition",
+    "venue": "Cognition",
+    "doi": "10.1016/0010-0277(87)90005-9",
+    "url": "https://doi.org/10.1016/0010-0277(87)90005-9",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w6-l1"
+    ]
+  },
+  {
+    "id": "hickok2007",
+    "type": "paper",
+    "authors": "Gregory S. Hickok, David Poeppel",
+    "year": 2007,
+    "title": "The cortical organization of speech processing",
+    "venue": "Nature reviews. Neuroscience",
+    "doi": "10.1038/nrn2113",
+    "url": "https://doi.org/10.1038/nrn2113",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w6-l1"
+    ]
+  },
+  {
+    "id": "friederici2011",
+    "type": "paper",
+    "authors": "Angela Dorkas Friederici",
+    "year": 2011,
+    "title": "The Brain Basis of Language Processing: From Structure to Function",
+    "venue": "Physiological Reviews",
+    "doi": "10.1152/physrev.00006.2011",
+    "url": "https://doi.org/10.1152/physrev.00006.2011",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w6-l1"
+    ]
+  },
+  {
+    "id": "saffran1996",
+    "type": "paper",
+    "authors": "Jenny R. Saffran, Richard Ν. Aslin, Elissa L. Newport",
+    "year": 1996,
+    "title": "Statistical Learning by 8-Month-Old Infants",
+    "venue": "Science",
+    "doi": "10.1126/science.274.5294.1926",
+    "url": "https://doi.org/10.1126/science.274.5294.1926",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w6-l2"
+    ]
+  },
+  {
+    "id": "werker1984",
+    "type": "paper",
+    "authors": "Janet F. Werker, Richard C. Tees",
+    "year": 1984,
+    "title": "Cross-language speech perception: Evidence for perceptual reorganization during the first year of life",
+    "venue": "Infant Behavior and Development",
+    "doi": "10.1016/S0163-6383(84)80022-3",
+    "url": "https://doi.org/10.1016/S0163-6383(84)80022-3",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w6-l2"
+    ]
+  },
+  {
+    "id": "kuhl2003",
+    "type": "paper",
+    "authors": "Patricia K. Kuhl, Feng‐Ming Tsao, Huei‐Mei Liu",
+    "year": 2003,
+    "title": "Foreign-language experience in infancy: Effects of short-term exposure and social interaction on phonetic learning",
+    "venue": "Proceedings of the National Academy of Sciences",
+    "doi": "10.1073/pnas.1532872100",
+    "url": "https://doi.org/10.1073/pnas.1532872100",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w6-l2"
+    ]
+  },
+  {
+    "id": "kuhl2004",
+    "type": "paper",
+    "authors": "Patricia K. Kuhl",
+    "year": 2004,
+    "title": "Early language acquisition: cracking the speech code",
+    "venue": "Nature reviews. Neuroscience",
+    "doi": "10.1038/nrn1533",
+    "url": "https://doi.org/10.1038/nrn1533",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w6-l2"
+    ]
+  },
+  {
+    "id": "johnson1989",
+    "type": "paper",
+    "authors": "Jacqueline S. Johnson, Elissa L. Newport",
+    "year": 1989,
+    "title": "Critical period effects in second language learning: The influence of maturational state on the acquisition of English as a second language",
+    "venue": "Cognitive Psychology",
+    "doi": "10.1016/0010-0285(89)90003-0",
+    "url": "https://doi.org/10.1016/0010-0285(89)90003-0",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w6-l2"
+    ]
+  },
+  {
+    "id": "hartshorne2018",
+    "type": "paper",
+    "authors": "Joshua K. Hartshorne, Joshua B. Tenenbaum, Steven A. Pinker",
+    "year": 2018,
+    "title": "A critical period for second language acquisition: Evidence from 2/3 million English speakers",
+    "venue": "Cognition",
+    "doi": "10.1016/j.cognition.2018.04.007",
+    "url": "https://doi.org/10.1016/j.cognition.2018.04.007",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w6-l2"
+    ]
+  },
+  {
+    "id": "terrace1979",
+    "type": "paper",
+    "authors": "Herbert S. Terrace, Laura‐Ann Petitto, Richard J. Sanders et al.",
+    "year": 1979,
+    "title": "Can an Ape Create a Sentence?",
+    "venue": "Science",
+    "doi": "10.1126/science.504995",
+    "url": "https://doi.org/10.1126/science.504995",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w6-l2"
+    ]
+  },
+  {
+    "id": "chomsky1959",
+    "type": "paper",
+    "authors": "Noam Chomsky",
+    "year": 1959,
+    "title": "Verbal behavior. By B. F. Skinner. (The Century Psychology Series.) Pp. viii, 478. New York: Appleton-Century-Crofts, Inc., 1957.",
+    "venue": "Language",
+    "doi": "10.2307/411334",
+    "url": "https://doi.org/10.2307/411334",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w6-l2"
+    ]
+  },
+  {
+    "id": "hauser2002",
+    "type": "paper",
+    "authors": "Marc David Hauser, Noam Chomsky, W. Tecumseh Fitch",
+    "year": 2002,
+    "title": "The Faculty of Language: What Is It, Who Has It, and How Did It Evolve?",
+    "venue": "Science",
+    "doi": "10.1126/science.298.5598.1569",
+    "url": "https://doi.org/10.1126/science.298.5598.1569",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w6-l2"
+    ]
+  },
+  {
+    "id": "evans2009",
+    "type": "paper",
+    "authors": "Nicholas Evans, Stephen C. Levinson",
+    "year": 2009,
+    "title": "The myth of language universals: Language diversity and its importance for cognitive science",
+    "venue": "Behavioral and Brain Sciences",
+    "doi": "10.1017/S0140525X0999094X",
+    "url": "https://doi.org/10.1017/S0140525X0999094X",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w6-l2"
+    ]
+  },
+  {
+    "id": "brown1954",
+    "type": "paper",
+    "authors": "Roger W. Brown, Eric H. Lenneberg",
+    "year": 1954,
+    "title": "A study in language and cognition.",
+    "venue": "Journal of Abnormal & Social Psychology",
+    "doi": "10.1037/h0057814",
+    "url": "https://doi.org/10.1037/h0057814",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w6-l3"
+    ]
+  },
+  {
+    "id": "winawer2007",
+    "type": "paper",
+    "authors": "Jonathan A. Winawer, Nathan Witthoft, Michael C. Frank et al.",
+    "year": 2007,
+    "title": "Russian blues reveal effects of language on color discrimination",
+    "venue": "Proceedings of the National Academy of Sciences",
+    "doi": "10.1073/pnas.0701644104",
+    "url": "https://doi.org/10.1073/pnas.0701644104",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w6-l3"
+    ]
+  },
+  {
+    "id": "roberson2000",
+    "type": "paper",
+    "authors": "Debi D. Roberson, Ian R. L. Davies, Jules B. Davidoff",
+    "year": 2000,
+    "title": "Color categories are not universal: Replications and new evidence from a stone-age culture.",
+    "venue": "Journal of Experimental Psychology: General",
+    "doi": "10.1037/0096-3445.129.3.369",
+    "url": "https://doi.org/10.1037/0096-3445.129.3.369",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w6-l3"
+    ]
+  },
+  {
+    "id": "regier2009",
+    "type": "paper",
+    "authors": "Terry Regier, Paul Kay",
+    "year": 2009,
+    "title": "Language, thought, and color: Whorf was half right",
+    "venue": "Trends in Cognitive Sciences",
+    "doi": "10.1016/j.tics.2009.07.001",
+    "url": "https://doi.org/10.1016/j.tics.2009.07.001",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w6-l3"
+    ]
+  },
+  {
+    "id": "thierry2009",
+    "type": "paper",
+    "authors": "Guillaume Thierry, Panos Athanasopoulos, Alison J. Wiggett et al.",
+    "year": 2009,
+    "title": "Unconscious effects of language-specific terminology on preattentive color perception",
+    "venue": "Proceedings of the National Academy of Sciences",
+    "doi": "10.1073/pnas.0811155106",
+    "url": "https://doi.org/10.1073/pnas.0811155106",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w6-l3"
+    ]
+  },
+  {
+    "id": "gilbert2006",
+    "type": "paper",
+    "authors": "Aubrey L. Gilbert, Terry Regier, Paul Kay et al.",
+    "year": 2005,
+    "title": "Whorf hypothesis is supported in the right visual field but not the left",
+    "venue": "Proceedings of the National Academy of Sciences",
+    "doi": "10.1073/pnas.0509868103",
+    "url": "https://doi.org/10.1073/pnas.0509868103",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w6-l3"
+    ]
+  },
+  {
+    "id": "boroditsky2001",
+    "type": "paper",
+    "authors": "Lera Boroditsky",
+    "year": 2001,
+    "title": "Does Language Shape Thought?: Mandarin and English Speakers' Conceptions of Time",
+    "venue": "Cognitive Psychology",
+    "doi": "10.1006/cogp.2001.0748",
+    "url": "https://doi.org/10.1006/cogp.2001.0748",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w6-l3"
+    ]
+  },
+  {
+    "id": "chen2007",
+    "type": "paper",
+    "authors": "Jenn-Yeu Chen",
+    "year": 2006,
+    "title": "Do Chinese and English speakers think about time differently? Failure of replicating Boroditsky (2001)",
+    "venue": "Cognition",
+    "doi": "10.1016/j.cognition.2006.09.012",
+    "url": "https://doi.org/10.1016/j.cognition.2006.09.012",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w6-l3"
+    ]
+  },
+  {
+    "id": "gordon2004",
+    "type": "paper",
+    "authors": "Peter C. Gordon",
+    "year": 2004,
+    "title": "Numerical Cognition Without Words: Evidence from Amazonia",
+    "venue": "Science",
+    "doi": "10.1126/science.1094492",
+    "url": "https://doi.org/10.1126/science.1094492",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w6-l3"
+    ]
+  },
+  {
+    "id": "frank2008",
+    "type": "paper",
+    "authors": "Michael C. Frank, Daniel Leonard Everett, Evelina G. Fedorenko et al.",
+    "year": 2008,
+    "title": "Number as a cognitive technology: Evidence from Pirahã language and cognition",
+    "venue": "Cognition",
+    "doi": "10.1016/j.cognition.2008.04.007",
+    "url": "https://doi.org/10.1016/j.cognition.2008.04.007",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w6-l3"
+    ]
+  },
+  {
+    "id": "everett2005",
+    "type": "paper",
+    "authors": "Daniel Leonard Everett",
+    "year": 2005,
+    "title": "Cultural Constraints on Grammar and Cognition in Pirahã: Another Look at the Design Features of Human Language",
+    "venue": "Current Anthropology",
+    "doi": "10.1086/431525",
+    "url": "https://doi.org/10.1086/431525",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w6-l3"
+    ]
+  },
+  {
+    "id": "lupyan2020",
+    "type": "paper",
+    "authors": "Gary Lupyan, Rasha Abdel Rahman, Lera Boroditsky et al.",
+    "year": 2020,
+    "title": "Effects of Language on Visual Perception",
+    "venue": "Trends in Cognitive Sciences",
+    "doi": "10.1016/j.tics.2020.08.005",
+    "url": "https://doi.org/10.1016/j.tics.2020.08.005",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w6-l3"
+    ]
+  },
+  {
+    "id": "rosch1975",
+    "type": "paper",
+    "authors": "Eleanor H. Rosch",
+    "year": 1975,
+    "title": "Cognitive representations of semantic categories.",
+    "venue": "Journal of Experimental Psychology: General",
+    "doi": "10.1037/0096-3445.104.3.192",
+    "url": "https://doi.org/10.1037/0096-3445.104.3.192",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w7-l1"
+    ]
+  },
+  {
+    "id": "rosch1975b",
+    "type": "paper",
+    "authors": "Eleanor H. Rosch, Carolyn Β. Mervis",
+    "year": 1975,
+    "title": "Family resemblances: Studies in the internal structure of categories",
+    "venue": "Cognitive Psychology",
+    "doi": "10.1016/0010-0285(75)90024-9",
+    "url": "https://doi.org/10.1016/0010-0285(75)90024-9",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w7-l1"
+    ]
+  },
+  {
+    "id": "rosch1976",
+    "type": "paper",
+    "authors": "Eleanor H. Rosch, Carolyn Β. Mervis, Wayne Douglas Gray et al.",
+    "year": 1976,
+    "title": "Basic objects in natural categories",
+    "venue": "Cognitive Psychology",
+    "doi": "10.1016/0010-0285(76)90013-X",
+    "url": "https://doi.org/10.1016/0010-0285(76)90013-X",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w7-l1"
+    ]
+  },
+  {
+    "id": "mccloskey1978",
+    "type": "paper",
+    "authors": "Michael E. McCloskey, Sam Glucksberg",
+    "year": 1978,
+    "title": "Natural categories: Well defined or fuzzy sets?",
+    "venue": "Memory & Cognition",
+    "doi": "10.3758/BF03197480",
+    "url": "https://doi.org/10.3758/BF03197480",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w7-l1"
+    ]
+  },
+  {
+    "id": "armstrong1983",
+    "type": "paper",
+    "authors": "Sharon Lee Armstrong, Lila R. Gleitman, Henry Gleitman",
+    "year": 1983,
+    "title": "What some concepts might not be",
+    "venue": "Cognition",
+    "doi": "10.1016/0010-0277(83)90012-4",
+    "url": "https://doi.org/10.1016/0010-0277(83)90012-4",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w7-l1"
+    ]
+  },
+  {
+    "id": "medin1978",
+    "type": "paper",
+    "authors": "Douglas L. Medin, Marguerite M. Schaffer",
+    "year": 1978,
+    "title": "Context theory of classification learning.",
+    "venue": "Psychological Review",
+    "doi": "10.1037/0033-295X.85.3.207",
+    "url": "https://doi.org/10.1037/0033-295X.85.3.207",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w7-l1"
+    ]
+  },
+  {
+    "id": "nosofsky1986",
+    "type": "paper",
+    "authors": "Robert M. Nosofsky",
+    "year": 1986,
+    "title": "Attention, similarity, and the identification-categorization relationship.",
+    "venue": "Journal of Experimental Psychology: General",
+    "doi": "10.1037/0096-3445.115.1.39",
+    "url": "https://doi.org/10.1037/0096-3445.115.1.39",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w7-l1"
+    ]
+  },
+  {
+    "id": "murphy1985",
+    "type": "paper",
+    "authors": "Gregory L. Murphy, Douglas L. Medin",
+    "year": 1985,
+    "title": "The role of theories in conceptual coherence.",
+    "venue": "Psychological Review",
+    "doi": "10.1037/0033-295X.92.3.289",
+    "url": "https://doi.org/10.1037/0033-295X.92.3.289",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w7-l1"
+    ]
+  },
+  {
+    "id": "barsalou1983",
+    "type": "paper",
+    "authors": "Lawrence W. Barsalou",
+    "year": 1983,
+    "title": "Ad hoc categories",
+    "venue": "Memory & Cognition",
+    "doi": "10.3758/BF03196968",
+    "url": "https://doi.org/10.3758/BF03196968",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w7-l1"
+    ]
+  },
+  {
+    "id": "barsalou1999",
+    "type": "paper",
+    "authors": "Lawrence W. Barsalou",
+    "year": 1999,
+    "title": "Perceptual symbol systems",
+    "venue": "Behavioral and Brain Sciences",
+    "doi": "10.1017/S0140525X99002149",
+    "url": "https://doi.org/10.1017/S0140525X99002149",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w7-l1"
+    ]
+  },
+  {
+    "id": "kornell2008",
+    "type": "paper",
+    "authors": "Nate Kornell, Robert A. Bjork",
+    "year": 2008,
+    "title": "Learning Concepts and Categories: Is Spacing the “Enemy of Induction”?",
+    "venue": "Psychological Science",
+    "doi": "10.1111/j.1467-9280.2008.02127.x",
+    "url": "https://doi.org/10.1111/j.1467-9280.2008.02127.x",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w7-l1"
+    ]
+  },
+  {
+    "id": "ashby2005",
+    "type": "paper",
+    "authors": "F. Gregory Ashby, W. Todd Maddox",
+    "year": 2004,
+    "title": "Human Category Learning",
+    "venue": "Annual Review of Psychology",
+    "doi": "10.1146/annurev.psych.56.091103.070217",
+    "url": "https://doi.org/10.1146/annurev.psych.56.091103.070217",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w7-l1"
+    ]
+  },
+  {
+    "id": "wason1968",
+    "type": "paper",
+    "authors": "Peter Cathcart Wason",
+    "year": 1968,
+    "title": "Reasoning about a Rule",
+    "venue": "Quarterly Journal of Experimental Psychology",
+    "doi": "10.1080/14640746808400161",
+    "url": "https://doi.org/10.1080/14640746808400161",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w7-l2"
+    ]
+  },
+  {
+    "id": "griggs1982",
+    "type": "paper",
+    "authors": "Richard A. Griggs, James R. Cox",
+    "year": 1982,
+    "title": "The elusive thematic‐materials effect in Wason's selection task",
+    "venue": "British Journal of Psychology",
+    "doi": "10.1111/j.2044-8295.1982.tb01823.x",
+    "url": "https://doi.org/10.1111/j.2044-8295.1982.tb01823.x",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w7-l2"
+    ]
+  },
+  {
+    "id": "cosmides1989",
+    "type": "paper",
+    "authors": "Leda Cosmides",
+    "year": 1989,
+    "title": "The logic of social exchange: Has natural selection shaped how humans reason? Studies with the Wason selection task",
+    "venue": "Cognition",
+    "doi": "10.1016/0010-0277(89)90023-1",
+    "url": "https://doi.org/10.1016/0010-0277(89)90023-1",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w7-l2"
+    ]
+  },
+  {
+    "id": "evans1983",
+    "type": "paper",
+    "authors": "Jonathan St. B. T. Evans, Julie Linda Barston, Paul Pollard",
+    "year": 1983,
+    "title": "On the conflict between logic and belief in syllogistic reasoning",
+    "venue": "Memory & Cognition",
+    "doi": "10.3758/BF03196976",
+    "url": "https://doi.org/10.3758/BF03196976",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w7-l2"
+    ]
+  },
+  {
+    "id": "oaksford1994",
+    "type": "paper",
+    "authors": "Mike Oaksford, Nick Chater",
+    "year": 1994,
+    "title": "A rational analysis of the selection task as optimal data selection.",
+    "venue": "Psychological Review",
+    "doi": "10.1037/0033-295X.101.4.608",
+    "url": "https://doi.org/10.1037/0033-295X.101.4.608",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w7-l2"
+    ]
+  },
+  {
+    "id": "johnsonlaird2010",
+    "type": "paper",
+    "authors": "Philip Nicholas Johnson-Laird",
+    "year": 2010,
+    "title": "Mental models and human reasoning",
+    "venue": "Proceedings of the National Academy of Sciences",
+    "doi": "10.1073/pnas.1012933107",
+    "url": "https://doi.org/10.1073/pnas.1012933107",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w7-l2"
+    ]
+  },
+  {
+    "id": "mercier2011",
+    "type": "paper",
+    "authors": "Hugo Mercier, Dan Sperber",
+    "year": 2011,
+    "title": "Why do humans reason? Arguments for an argumentative theory",
+    "venue": "Behavioral and Brain Sciences",
+    "doi": "10.1017/S0140525X10000968",
+    "url": "https://doi.org/10.1017/S0140525X10000968",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w7-l2"
+    ]
+  },
+  {
+    "id": "evans2008",
+    "type": "paper",
+    "authors": "Jonathan St. B. T. Evans",
+    "year": 2007,
+    "title": "Dual-Processing Accounts of Reasoning, Judgment, and Social Cognition",
+    "venue": "Annual Review of Psychology",
+    "doi": "10.1146/annurev.psych.59.103006.093629",
+    "url": "https://doi.org/10.1146/annurev.psych.59.103006.093629",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w7-l2"
+    ]
+  },
+  {
+    "id": "maier1931",
+    "type": "paper",
+    "authors": "Norman R. F. Maier",
+    "year": 1931,
+    "title": "Reasoning in humans. II. The solution of a problem and its appearance in consciousness.",
+    "venue": "Journal of comparative psychology",
+    "doi": "10.1037/h0071361",
+    "url": "https://doi.org/10.1037/h0071361",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w7-l3"
+    ]
+  },
+  {
+    "id": "germandefeyter2000",
+    "type": "paper",
+    "authors": "Tim P. German, Margaret Anne Defeyter",
+    "year": 2000,
+    "title": "Immunity to functional fixedness in young children",
+    "venue": "Psychonomic Bulletin & Review",
+    "doi": "10.3758/bf03213010",
+    "url": "https://doi.org/10.3758/bf03213010",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w7-l3"
+    ]
+  },
+  {
+    "id": "kotovsky1985",
+    "type": "paper",
+    "authors": "Kenneth Kotovsky, John R. Hayes, Herbert Alexander Simon",
+    "year": 1985,
+    "title": "Why are some problems hard? Evidence from Tower of Hanoi",
+    "venue": "Cognitive Psychology",
+    "doi": "10.1016/0010-0285(85)90009-X",
+    "url": "https://doi.org/10.1016/0010-0285(85)90009-X",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w7-l3"
+    ]
+  },
+  {
+    "id": "metcalfe1987",
+    "type": "paper",
+    "authors": "Janet Metcalfe, David Wiebe",
+    "year": 1987,
+    "title": "Intuition in insight and noninsight problem solving",
+    "venue": "Memory & Cognition",
+    "doi": "10.3758/BF03197722",
+    "url": "https://doi.org/10.3758/BF03197722",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w7-l3"
+    ]
+  },
+  {
+    "id": "jungbeeman2004",
+    "type": "paper",
+    "authors": "Mark Jung Beeman, Edward M. Bowden, Jason M. Haberman et al.",
+    "year": 2004,
+    "title": "Neural Activity When People Solve Verbal Problems with Insight",
+    "venue": "PLoS Biology",
+    "doi": "10.1371/journal.pbio.0020097",
+    "url": "https://doi.org/10.1371/journal.pbio.0020097",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w7-l3"
+    ]
+  },
+  {
+    "id": "kounios2014",
+    "type": "paper",
+    "authors": "John Kounios, Mark Jung Beeman",
+    "year": 2014,
+    "title": "The Cognitive Neuroscience of Insight",
+    "venue": "Annual Review of Psychology",
+    "doi": "10.1146/annurev-psych-010213-115154",
+    "url": "https://doi.org/10.1146/annurev-psych-010213-115154",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w7-l3"
+    ]
+  },
+  {
+    "id": "chase1973",
+    "type": "paper",
+    "authors": "William G. Chase, Herbert Alexander Simon",
+    "year": 1973,
+    "title": "Perception in chess",
+    "venue": "Cognitive Psychology",
+    "doi": "10.1016/0010-0285(73)90004-2",
+    "url": "https://doi.org/10.1016/0010-0285(73)90004-2",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w8-l1"
+    ]
+  },
+  {
+    "id": "chi1981",
+    "type": "paper",
+    "authors": "T. H. Michelene, Paul J. Feltovich, Robert A. Glaser",
+    "year": 1981,
+    "title": "Categorization and Representation of Physics Problems by Experts and Novices",
+    "venue": "Cognitive Science",
+    "doi": "10.1207/s15516709cog0502_2",
+    "url": "https://doi.org/10.1207/s15516709cog0502_2",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w8-l1"
+    ]
+  },
+  {
+    "id": "ericsson1993",
+    "type": "paper",
+    "authors": "Karl Anders Ericsson, Ralf Thomas Krampe, Clemens Tesch‐Römer",
+    "year": 1993,
+    "title": "The role of deliberate practice in the acquisition of expert performance.",
+    "venue": "Psychological Review",
+    "doi": "10.1037/0033-295X.100.3.363",
+    "url": "https://doi.org/10.1037/0033-295X.100.3.363",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w8-l1"
+    ]
+  },
+  {
+    "id": "macnamara2014",
+    "type": "paper",
+    "authors": "Brooke Noel Macnamara, David Zachary Hambrick, Frederick Louis Oswald",
+    "year": 2014,
+    "title": "Deliberate Practice and Performance in Music, Games, Sports, Education, and Professions: A Meta-Analysis",
+    "venue": "Psychological Science",
+    "doi": "10.1177/0956797614535810",
+    "url": "https://doi.org/10.1177/0956797614535810",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w8-l1"
+    ]
+  },
+  {
+    "id": "macnamara2019",
+    "type": "paper",
+    "authors": "Brooke Noel Macnamara, Megha Maitra",
+    "year": 2019,
+    "title": "The role of deliberate practice in expert performance: revisiting Ericsson, Krampe & Tesch-Römer (1993)",
+    "venue": "Royal Society Open Science",
+    "doi": "10.1098/rsos.190327",
+    "url": "https://doi.org/10.1098/rsos.190327",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w8-l1"
+    ]
+  },
+  {
+    "id": "hambrick2014",
+    "type": "paper",
+    "authors": "David Zachary Hambrick, Frederick Louis Oswald, Erik M. Altmann et al.",
+    "year": 2013,
+    "title": "Deliberate practice: Is that all it takes to become an expert?",
+    "venue": "Intelligence",
+    "doi": "10.1016/j.intell.2013.04.001",
+    "url": "https://doi.org/10.1016/j.intell.2013.04.001",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w8-l1"
+    ]
+  },
+  {
+    "id": "campitelli2011",
+    "type": "paper",
+    "authors": "Guillermo Campitelli, Fernand R. Gobet",
+    "year": 2011,
+    "title": "Deliberate Practice: Necessary But Not Sufficient",
+    "venue": "Current Directions in Psychological Science",
+    "doi": "10.1177/0963721411421922",
+    "url": "https://doi.org/10.1177/0963721411421922",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w8-l1"
+    ]
+  },
+  {
+    "id": "kahneman2009",
+    "type": "paper",
+    "authors": "Daniel J. Kahneman, Gary A. Klein",
+    "year": 2009,
+    "title": "Conditions for intuitive expertise: A failure to disagree.",
+    "venue": "American Psychologist",
+    "doi": "10.1037/a0016755",
+    "url": "https://doi.org/10.1037/a0016755",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w8-l1"
+    ]
+  },
+  {
+    "id": "bilalic2008",
+    "type": "paper",
+    "authors": "Merim Bilalić, Peter McLeod, Fernand R. Gobet",
+    "year": 2008,
+    "title": "Why good thoughts block better ones: The mechanism of the pernicious Einstellung (set) effect",
+    "venue": "Cognition",
+    "doi": "10.1016/j.cognition.2008.05.005",
+    "url": "https://doi.org/10.1016/j.cognition.2008.05.005",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w8-l1"
+    ]
+  },
+  {
+    "id": "spearman1904",
+    "type": "paper",
+    "authors": "Charles Edward Spearman",
+    "year": 1904,
+    "title": "\"General Intelligence,\" Objectively Determined and Measured",
+    "venue": "The American Journal of Psychology",
+    "doi": "10.2307/1412107",
+    "url": "https://doi.org/10.2307/1412107",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w8-l2"
+    ]
+  },
+  {
+    "id": "mcgrew2009",
+    "type": "paper",
+    "authors": "Kevin S. McGrew",
+    "year": 2008,
+    "title": "CHC theory and the human cognitive abilities project: Standing on the shoulders of the giants of psychometric intelligence research",
+    "venue": "Intelligence",
+    "doi": "10.1016/j.intell.2008.08.004",
+    "url": "https://doi.org/10.1016/j.intell.2008.08.004",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w8-l2"
+    ]
+  },
+  {
+    "id": "neisser1996",
+    "type": "paper",
+    "authors": "Ulric Neisser, Gwyneth M. Boodoo, Jr. Bouchard Thomas J. et al.",
+    "year": 1996,
+    "title": "Intelligence: Knowns and unknowns.",
+    "venue": "American Psychologist",
+    "doi": "10.1037/0003-066X.51.2.77",
+    "url": "https://doi.org/10.1037/0003-066X.51.2.77",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w8-l2",
+      "w8-l3"
+    ]
+  },
+  {
+    "id": "deary2007",
+    "type": "paper",
+    "authors": "Ian J. Deary, Steve Strand, Pauline Smith et al.",
+    "year": 2006,
+    "title": "Intelligence and educational achievement",
+    "venue": "Intelligence",
+    "doi": "10.1016/j.intell.2006.02.001",
+    "url": "https://doi.org/10.1016/j.intell.2006.02.001",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w8-l2"
+    ]
+  },
+  {
+    "id": "strenze2007",
+    "type": "paper",
+    "authors": "Tarmo Strenze",
+    "year": 2006,
+    "title": "Intelligence and socioeconomic success: A meta-analytic review of longitudinal research",
+    "venue": "Intelligence",
+    "doi": "10.1016/j.intell.2006.09.004",
+    "url": "https://doi.org/10.1016/j.intell.2006.09.004",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w8-l2"
+    ]
+  },
+  {
+    "id": "schmidt1998",
+    "type": "paper",
+    "authors": "Frank L. Schmidt, John E. Hunter",
+    "year": 1998,
+    "title": "The validity and utility of selection methods in personnel psychology: Practical and theoretical implications of 85 years of research findings.",
+    "venue": "Psychological Bulletin",
+    "doi": "10.1037/0033-2909.124.2.262",
+    "url": "https://doi.org/10.1037/0033-2909.124.2.262",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w8-l2"
+    ]
+  },
+  {
+    "id": "sackett2022",
+    "type": "paper",
+    "authors": "Paul R. Sackett, Charlene Zhang, Christopher M. Berry et al.",
+    "year": 2022,
+    "title": "Revisiting meta-analytic estimates of validity in personnel selection: Addressing systematic overcorrection for restriction of range.",
+    "venue": "Journal of Applied Psychology",
+    "doi": "10.1037/apl0000994",
+    "url": "https://doi.org/10.1037/apl0000994",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w8-l2"
+    ]
+  },
+  {
+    "id": "ritchie2018",
+    "type": "paper",
+    "authors": "Stuart James Ritchie, Elliot M. Tucker–Drob",
+    "year": 2018,
+    "title": "How Much Does Education Improve Intelligence? A Meta-Analysis",
+    "venue": "Psychological Science",
+    "doi": "10.1177/0956797618774253",
+    "url": "https://doi.org/10.1177/0956797618774253",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w8-l2"
+    ]
+  },
+  {
+    "id": "nisbett2012",
+    "type": "paper",
+    "authors": "Richard E. Nisbett, Joshua M. Aronson, Clancy B. Blair et al.",
+    "year": 2012,
+    "title": "Intelligence: New findings and theoretical developments.",
+    "venue": "American Psychologist",
+    "doi": "10.1037/a0026699",
+    "url": "https://doi.org/10.1037/a0026699",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w8-l2",
+      "w8-l3"
+    ]
+  },
+  {
+    "id": "waterhouse2006",
+    "type": "paper",
+    "authors": "Lynn H. Waterhouse",
+    "year": 2006,
+    "title": "Multiple Intelligences, the Mozart Effect, and Emotional Intelligence: A Critical Review",
+    "venue": "Educational Psychologist",
+    "doi": "10.1207/s15326985ep4104_1",
+    "url": "https://doi.org/10.1207/s15326985ep4104_1",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w8-l3"
+    ]
+  },
+  {
+    "id": "flynn1987",
+    "type": "paper",
+    "authors": "James Robert Flynn",
+    "year": 1987,
+    "title": "Massive IQ gains in 14 nations: What IQ tests really measure.",
+    "venue": "Psychological Bulletin",
+    "doi": "10.1037/0033-2909.101.2.171",
+    "url": "https://doi.org/10.1037/0033-2909.101.2.171",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w8-l3"
+    ]
+  },
+  {
+    "id": "pietschnig2015",
+    "type": "paper",
+    "authors": "Jakob Pietschnig, Martin Voracek",
+    "year": 2015,
+    "title": "One Century of Global IQ Gains: A Formal Meta-Analysis of the Flynn Effect (1909–2013)",
+    "venue": "Perspectives on Psychological Science",
+    "doi": "10.1177/1745691615577701",
+    "url": "https://doi.org/10.1177/1745691615577701",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w8-l3"
+    ]
+  },
+  {
+    "id": "bratsberg2018",
+    "type": "paper",
+    "authors": "Bernt Magne Bratsberg, Ole Jørgen Røgeberg",
+    "year": 2018,
+    "title": "Flynn effect and its reversal are both environmentally caused",
+    "venue": "Proceedings of the National Academy of Sciences",
+    "doi": "10.1073/pnas.1718793115",
+    "url": "https://doi.org/10.1073/pnas.1718793115",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w8-l3"
+    ]
+  },
+  {
+    "id": "plomin2015",
+    "type": "paper",
+    "authors": "Robert J. Plomin, Ian J. Deary",
+    "year": 2014,
+    "title": "Genetics and intelligence differences: five special findings",
+    "venue": "Molecular Psychiatry",
+    "doi": "10.1038/mp.2014.105",
+    "url": "https://doi.org/10.1038/mp.2014.105",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w8-l3"
+    ]
+  },
+  {
+    "id": "savage2018",
+    "type": "paper",
+    "authors": "Jeanne E. Savage, Philip R. Jansen, Sven Stringer et al.",
+    "year": 2018,
+    "title": "Genome-wide association meta-analysis in 269,867 individuals identifies new genetic and functional links to intelligence",
+    "venue": "Nature Genetics",
+    "doi": "10.1038/s41588-018-0152-6",
+    "url": "https://doi.org/10.1038/s41588-018-0152-6",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w8-l3"
+    ]
+  },
+  {
+    "id": "turkheimer2003",
+    "type": "paper",
+    "authors": "Eric N. Turkheimer, Andreana P. Haley, Mary Waldron et al.",
+    "year": 2003,
+    "title": "Socioeconomic Status Modifies Heritability of IQ in Young Children",
+    "venue": "Psychological Science",
+    "doi": "10.1046/j.0956-7976.2003.psci_1475.x",
+    "url": "https://doi.org/10.1046/j.0956-7976.2003.psci_1475.x",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w8-l3"
+    ]
+  },
+  {
+    "id": "tuckerdrob2016",
+    "type": "paper",
+    "authors": "Elliot M. Tucker–Drob, Timothy Charles Bates",
+    "year": 2015,
+    "title": "Large Cross-National Differences in Gene × Socioeconomic Status Interaction on Intelligence",
+    "venue": "Psychological Science",
+    "doi": "10.1177/0956797615612727",
+    "url": "https://doi.org/10.1177/0956797615612727",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w8-l3"
+    ]
+  },
+  {
+    "id": "steele1995",
+    "type": "paper",
+    "authors": "Claude M. Steele, Joshua Aronson",
+    "year": 1995,
+    "title": "Stereotype threat and the intellectual test performance of African Americans.",
+    "venue": "Journal of Personality and Social Psychology",
+    "doi": "10.1037/0022-3514.69.5.797",
+    "url": "https://doi.org/10.1037/0022-3514.69.5.797",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w8-l3"
+    ]
+  },
+  {
+    "id": "flore2015",
+    "type": "paper",
+    "authors": "Paulette Flore, Jelte M. Wicherts",
+    "year": 2014,
+    "title": "Does stereotype threat influence performance of girls in stereotyped domains? A meta-analysis",
+    "venue": "Journal of School Psychology",
+    "doi": "10.1016/j.jsp.2014.10.002",
+    "url": "https://doi.org/10.1016/j.jsp.2014.10.002",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w8-l3"
+    ]
+  },
+  {
+    "id": "simons2016",
+    "type": "paper",
+    "authors": "Daniel J. Simons, Walter R. Boot, Neil H. Charness et al.",
+    "year": 2016,
+    "title": "Do “Brain-Training” Programs Work?",
+    "venue": "Psychological Science in the Public Interest",
+    "doi": "10.1177/1529100616661983",
+    "url": "https://doi.org/10.1177/1529100616661983",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w8-l3"
+    ]
+  },
+  {
+    "id": "melbylervag2016",
+    "type": "paper",
+    "authors": "Monica Melby‐Lervåg, Thomas S. Redick, Charles Hulme",
+    "year": 2016,
+    "title": "Working Memory Training Does Not Improve Performance on Measures of Intelligence or Other Measures of “Far Transfer”: Evidence From a Meta-Analytic Review",
+    "venue": "Perspectives on Psychological Science",
+    "doi": "10.1177/1745691616635612",
+    "url": "https://doi.org/10.1177/1745691616635612",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w8-l3"
+    ]
+  },
+  {
+    "id": "guilford1950",
+    "type": "paper",
+    "authors": "Joy Paul Guilford",
+    "year": 1950,
+    "title": "Creativity.",
+    "venue": "American Psychologist",
+    "doi": "10.1037/h0063487",
+    "url": "https://doi.org/10.1037/h0063487",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w9-l1"
+    ]
+  },
+  {
+    "id": "mednick1962",
+    "type": "paper",
+    "authors": "Sarnoff A. Mednick",
+    "year": 1962,
+    "title": "The associative basis of the creative process.",
+    "venue": "Psychological Review",
+    "doi": "10.1037/h0048850",
+    "url": "https://doi.org/10.1037/h0048850",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w9-l1"
+    ]
+  },
+  {
+    "id": "runco2012",
+    "type": "paper",
+    "authors": "Mark A. Runco, Garrett J. Jaeger",
+    "year": 2012,
+    "title": "The Standard Definition of Creativity",
+    "venue": "Creativity Research Journal",
+    "doi": "10.1080/10400419.2012.650092",
+    "url": "https://doi.org/10.1080/10400419.2012.650092",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w9-l1"
+    ]
+  },
+  {
+    "id": "silvia2008",
+    "type": "paper",
+    "authors": "Paul Joseph Silvia, Beate P. Winterstein, John T. Willse et al.",
+    "year": 2008,
+    "title": "Assessing creativity with divergent thinking tasks: Exploring the reliability and validity of new subjective scoring methods.",
+    "venue": "Psychology of Aesthetics, Creativity, and the Arts",
+    "doi": "10.1037/1931-3896.2.2.68",
+    "url": "https://doi.org/10.1037/1931-3896.2.2.68",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w9-l1"
+    ]
+  },
+  {
+    "id": "kaufman2009",
+    "type": "paper",
+    "authors": "James C. Kaufman, Ronald A. Beghetto",
+    "year": 2009,
+    "title": "Beyond Big and Little: The Four C Model of Creativity",
+    "venue": "Review of General Psychology",
+    "doi": "10.1037/a0013688",
+    "url": "https://doi.org/10.1037/a0013688",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w9-l1"
+    ]
+  },
+  {
+    "id": "sio2009",
+    "type": "paper",
+    "authors": "Ut Na Sio, Thomas Caton Ormerod",
+    "year": 2009,
+    "title": "Does incubation enhance problem solving? A meta-analytic review.",
+    "venue": "Psychological Bulletin",
+    "doi": "10.1037/a0014212",
+    "url": "https://doi.org/10.1037/a0014212",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w9-l1"
+    ]
+  },
+  {
+    "id": "baird2012",
+    "type": "paper",
+    "authors": "Benjamin Baird, Jonathan Smallwood, Michael D. Mrazek et al.",
+    "year": 2012,
+    "title": "Inspired by Distraction: Mind Wandering Facilitates Creative Incubation",
+    "venue": "Psychological Science",
+    "doi": "10.1177/0956797612446024",
+    "url": "https://doi.org/10.1177/0956797612446024",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w9-l1"
+    ]
+  },
+  {
+    "id": "beaty2018",
+    "type": "paper",
+    "authors": "Roger E. Beaty, Yoed Nissan Kenett, Alexander P. Christensen et al.",
+    "year": 2018,
+    "title": "Robust prediction of individual creative ability from brain functional connectivity",
+    "venue": "Proceedings of the National Academy of Sciences",
+    "doi": "10.1073/pnas.1713532115",
+    "url": "https://doi.org/10.1073/pnas.1713532115",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w9-l1"
+    ]
+  },
+  {
+    "id": "beaty2016",
+    "type": "paper",
+    "authors": "Roger E. Beaty, Mathias Benedek, Paul Joseph Silvia et al.",
+    "year": 2015,
+    "title": "Creative Cognition and Brain Network Dynamics",
+    "venue": "Trends in Cognitive Sciences",
+    "doi": "10.1016/j.tics.2015.10.004",
+    "url": "https://doi.org/10.1016/j.tics.2015.10.004",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w9-l1"
+    ]
+  },
+  {
+    "id": "jauk2013",
+    "type": "paper",
+    "authors": "Emanuel Jauk, Mathias Benedek, Beate Dunst et al.",
+    "year": 2013,
+    "title": "The relationship between intelligence and creativity: New support for the threshold hypothesis by means of empirical breakpoint detection",
+    "venue": "Intelligence",
+    "doi": "10.1016/j.intell.2013.03.003",
+    "url": "https://doi.org/10.1016/j.intell.2013.03.003",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w9-l1"
+    ]
+  },
+  {
+    "id": "diehl1987",
+    "type": "paper",
+    "authors": "Michael Diehl, Wolfgang Stroebe",
+    "year": 1987,
+    "title": "Productivity loss in brainstorming groups: Toward the solution of a riddle.",
+    "venue": "Journal of Personality and Social Psychology",
+    "doi": "10.1037/0022-3514.53.3.497",
+    "url": "https://doi.org/10.1037/0022-3514.53.3.497",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w9-l1"
+    ]
+  },
+  {
+    "id": "mullen1991",
+    "type": "paper",
+    "authors": "Brian R. Mullen, Craig Johnson, Eduardo Salas",
+    "year": 1991,
+    "title": "Productivity Loss in Brainstorming Groups: A Meta-Analytic Integration",
+    "venue": "Basic and Applied Social Psychology",
+    "doi": "10.1207/s15324834basp1201_1",
+    "url": "https://doi.org/10.1207/s15324834basp1201_1",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w9-l1"
+    ]
+  },
+  {
+    "id": "kim2011",
+    "type": "paper",
+    "authors": "Kyung Hee Kim",
+    "year": 2011,
+    "title": "The Creativity Crisis: The Decrease in Creative Thinking Scores on the Torrance Tests of Creative Thinking",
+    "venue": "Creativity Research Journal",
+    "doi": "10.1080/10400419.2011.627805",
+    "url": "https://doi.org/10.1080/10400419.2011.627805",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w9-l1"
+    ]
+  },
+  {
+    "id": "amabile1985",
+    "type": "paper",
+    "authors": "Teresa M. Amabile",
+    "year": 1985,
+    "title": "Motivation and creativity: Effects of motivational orientation on creative writers.",
+    "venue": "Journal of Personality and Social Psychology",
+    "doi": "10.1037/0022-3514.48.2.393",
+    "url": "https://doi.org/10.1037/0022-3514.48.2.393",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w9-l1"
+    ]
+  },
+  {
+    "id": "hennessey2010",
+    "type": "paper",
+    "authors": "Beth A. Hennessey, Teresa M. Amabile",
+    "year": 2009,
+    "title": "Creativity",
+    "venue": "Annual Review of Psychology",
+    "doi": "10.1146/annurev.psych.093008.100416",
+    "url": "https://doi.org/10.1146/annurev.psych.093008.100416",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w9-l1"
+    ]
+  },
+  {
+    "id": "kihlstrom1987",
+    "type": "paper",
+    "authors": "John F. Kihlstrom",
+    "year": 1987,
+    "title": "The Cognitive Unconscious",
+    "venue": "Science",
+    "doi": "10.1126/science.3629249",
+    "url": "https://doi.org/10.1126/science.3629249",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w9-l2"
+    ]
+  },
+  {
+    "id": "weiskrantz1974",
+    "type": "paper",
+    "authors": "Lawrence Weiskrantz, Elizabeth K. Warrington, Michael D. Sanders et al.",
+    "year": 1974,
+    "title": "VISUAL CAPACITY IN THE HEMIANOPIC FIELD FOLLOWING A RESTRICTED OCCIPITAL ABLATION",
+    "venue": "Brain",
+    "doi": "10.1093/brain/97.1.709",
+    "url": "https://doi.org/10.1093/brain/97.1.709",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w9-l2"
+    ]
+  },
+  {
+    "id": "kouider2007",
+    "type": "paper",
+    "authors": "Sid Kouider, Stanislas Dehaene",
+    "year": 2007,
+    "title": "Levels of processing during non-conscious perception: a critical review of visual masking",
+    "venue": "Philosophical Transactions of the Royal Society B: Biological Sciences",
+    "doi": "10.1098/rstb.2007.2093",
+    "url": "https://doi.org/10.1098/rstb.2007.2093",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w9-l2"
+    ]
+  },
+  {
+    "id": "reber1967",
+    "type": "paper",
+    "authors": "Arthur S. Reber",
+    "year": 1967,
+    "title": "Implicit learning of artificial grammars",
+    "venue": "Journal of Verbal Learning and Verbal Behavior",
+    "doi": "10.1016/S0022-5371(67)80149-X",
+    "url": "https://doi.org/10.1016/S0022-5371(67)80149-X",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w9-l2"
+    ]
+  },
+  {
+    "id": "dijksterhuis2006",
+    "type": "paper",
+    "authors": "Ap Dijksterhuis, Loran F. Nordgren",
+    "year": 2006,
+    "title": "A Theory of Unconscious Thought",
+    "venue": "Perspectives on Psychological Science",
+    "doi": "10.1111/j.1745-6916.2006.00007.x",
+    "url": "https://doi.org/10.1111/j.1745-6916.2006.00007.x",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w9-l2"
+    ]
+  },
+  {
+    "id": "hassin2013",
+    "type": "paper",
+    "authors": "Ran R. Hassin",
+    "year": 2013,
+    "title": "Yes It Can: On the Functional Abilities of the Human Unconscious",
+    "venue": "Perspectives on Psychological Science",
+    "doi": "10.1177/1745691612460684",
+    "url": "https://doi.org/10.1177/1745691612460684",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w9-l2"
+    ]
+  },
+  {
+    "id": "newell2014",
+    "type": "paper",
+    "authors": "Ben Rhodri Newell, David R. Shanks",
+    "year": 2014,
+    "title": "Unconscious influences on decision making: A critical review",
+    "venue": "Behavioral and Brain Sciences",
+    "doi": "10.1017/S0140525X12003214",
+    "url": "https://doi.org/10.1017/S0140525X12003214",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w9-l2"
+    ]
+  },
+  {
+    "id": "doyen2012",
+    "type": "paper",
+    "authors": "Stéphane Doyen, Olivier Klein, Cora-Lise Pichon et al.",
+    "year": 2012,
+    "title": "Behavioral Priming: It's All in the Mind, but Whose Mind?",
+    "venue": "PLoS ONE",
+    "doi": "10.1371/journal.pone.0029081",
+    "url": "https://doi.org/10.1371/journal.pone.0029081",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w9-l2"
+    ]
+  },
+  {
+    "id": "nisbett1977",
+    "type": "paper",
+    "authors": "Richard E. Nisbett, Timothy DeCamp Wilson",
+    "year": 1977,
+    "title": "Telling more than we can know: Verbal reports on mental processes.",
+    "venue": "Psychological Review",
+    "doi": "10.1037/0033-295X.84.3.231",
+    "url": "https://doi.org/10.1037/0033-295X.84.3.231",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w9-l3"
+    ]
+  },
+  {
+    "id": "johansson2005",
+    "type": "paper",
+    "authors": "Petter Johansson, Lars Hall, Sverker Sikström et al.",
+    "year": 2005,
+    "title": "Failure to Detect Mismatches Between Intention and Outcome in a Simple Decision Task",
+    "venue": "Science",
+    "doi": "10.1126/science.1111709",
+    "url": "https://doi.org/10.1126/science.1111709",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w9-l3"
+    ]
+  },
+  {
+    "id": "simons1999",
+    "type": "paper",
+    "authors": "Daniel J. Simons, Christopher F. Chabris",
+    "year": 1999,
+    "title": "Gorillas in Our Midst: Sustained Inattentional Blindness for Dynamic Events",
+    "venue": "Perception",
+    "doi": "10.1068/p281059",
+    "url": "https://doi.org/10.1068/p281059",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w9-l3"
+    ]
+  },
+  {
+    "id": "drew2013",
+    "type": "paper",
+    "authors": "Trafton W. Drew, Melissa L.‐H. Võ, Jeremy M. Wolfe",
+    "year": 2013,
+    "title": "The Invisible Gorilla Strikes Again: Sustained Inattentional Blindness in Expert Observers",
+    "venue": "Psychological Science",
+    "doi": "10.1177/0956797613479386",
+    "url": "https://doi.org/10.1177/0956797613479386",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w9-l3"
+    ]
+  },
+  {
+    "id": "rensink1997",
+    "type": "paper",
+    "authors": "Ronald A. Rensink, John Kevin O'Regan, James J. Clark",
+    "year": 1997,
+    "title": "To See or not to See: The Need for Attention to Perceive Changes in Scenes",
+    "venue": "Psychological Science",
+    "doi": "10.1111/j.1467-9280.1997.tb00427.x",
+    "url": "https://doi.org/10.1111/j.1467-9280.1997.tb00427.x",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w9-l3"
+    ]
+  },
+  {
+    "id": "dehaene2011",
+    "type": "paper",
+    "authors": "Stanislas Dehaene, Jean‐Pierre Changeux",
+    "year": 2011,
+    "title": "Experimental and Theoretical Approaches to Conscious Processing",
+    "venue": "Neuron",
+    "doi": "10.1016/j.neuron.2011.03.018",
+    "url": "https://doi.org/10.1016/j.neuron.2011.03.018",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w10-l1"
+    ]
+  },
+  {
+    "id": "koch2016",
+    "type": "paper",
+    "authors": "Christof Koch, Marcello Massimini, Mélanie Boly et al.",
+    "year": 2016,
+    "title": "Neural correlates of consciousness: progress and problems",
+    "venue": "Nature reviews. Neuroscience",
+    "doi": "10.1038/nrn.2016.22",
+    "url": "https://doi.org/10.1038/nrn.2016.22",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w10-l1"
+    ]
+  },
+  {
+    "id": "tononi2016",
+    "type": "paper",
+    "authors": "Giulio Tononi, Mélanie Boly, Marcello Massimini et al.",
+    "year": 2016,
+    "title": "Integrated information theory: from consciousness to its physical substrate",
+    "venue": "Nature reviews. Neuroscience",
+    "doi": "10.1038/nrn.2016.44",
+    "url": "https://doi.org/10.1038/nrn.2016.44",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w10-l1"
+    ]
+  },
+  {
+    "id": "cogitate2025",
+    "type": "paper",
+    "authors": "Oscar Ferrante, Urszula Górska, Simon E. Henin et al.",
+    "year": 2025,
+    "title": "Adversarial testing of global neuronal workspace and integrated information theories of consciousness",
+    "venue": "Nature",
+    "doi": "10.1038/s41586-025-08888-1",
+    "url": "https://doi.org/10.1038/s41586-025-08888-1",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w10-l1"
+    ]
+  },
+  {
+    "id": "melloni2021",
+    "type": "paper",
+    "authors": "Lucía Melloni, Liad Mudrik, Michael A. Pitts et al.",
+    "year": 2021,
+    "title": "Making the hard problem of consciousness easier",
+    "venue": "Science",
+    "doi": "10.1126/science.abj3259",
+    "url": "https://doi.org/10.1126/science.abj3259",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w10-l1"
+    ]
+  },
+  {
+    "id": "sergent2004",
+    "type": "paper",
+    "authors": "Claire Sergent, Stanislas Dehaene",
+    "year": 2004,
+    "title": "Is Consciousness a Gradual Phenomenon? Evidence for an All-or-None Bifurcation During the Attentional Blink",
+    "venue": "Psychological Science",
+    "doi": "10.1111/j.0956-7976.2004.00748.x",
+    "url": "https://doi.org/10.1111/j.0956-7976.2004.00748.x",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w10-l1"
+    ]
+  },
+  {
+    "id": "owen2006",
+    "type": "paper",
+    "authors": "Adrian Mark Owen, Martin R. Coleman, Mélanie Boly et al.",
+    "year": 2006,
+    "title": "Detecting Awareness in the Vegetative State",
+    "venue": "Science",
+    "doi": "10.1126/science.1130197",
+    "url": "https://doi.org/10.1126/science.1130197",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w10-l1"
+    ]
+  },
+  {
+    "id": "monti2010",
+    "type": "paper",
+    "authors": "Martin Max Monti, Audrey Vanhaudenhuyse, Martin R. Coleman et al.",
+    "year": 2010,
+    "title": "Willful Modulation of Brain Activity in Disorders of Consciousness",
+    "venue": "New England Journal of Medicine",
+    "doi": "10.1056/NEJMoa0905370",
+    "url": "https://doi.org/10.1056/NEJMoa0905370",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w10-l1"
+    ]
+  },
+  {
+    "id": "casali2013",
+    "type": "paper",
+    "authors": "Adenauer Girardi Casali, Olivia Gosseries, Mario Rosanova et al.",
+    "year": 2013,
+    "title": "A Theoretically Based Index of Consciousness Independent of Sensory Processing and Behavior",
+    "venue": "Science Translational Medicine",
+    "doi": "10.1126/scitranslmed.3006294",
+    "url": "https://doi.org/10.1126/scitranslmed.3006294",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w10-l1"
+    ]
+  },
+  {
+    "id": "lamme2006",
+    "type": "paper",
+    "authors": "Victor A. F. Lamme",
+    "year": 2006,
+    "title": "Towards a true neural stance on consciousness",
+    "venue": "Trends in Cognitive Sciences",
+    "doi": "10.1016/j.tics.2006.09.001",
+    "url": "https://doi.org/10.1016/j.tics.2006.09.001",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w10-l1"
+    ]
+  },
+  {
+    "id": "flavell1979",
+    "type": "paper",
+    "authors": "John H. Flavell",
+    "year": 1979,
+    "title": "Metacognition and cognitive monitoring: A new area of cognitive-developmental inquiry.",
+    "venue": "American Psychologist",
+    "doi": "10.1037/0003-066X.34.10.906",
+    "url": "https://doi.org/10.1037/0003-066X.34.10.906",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w10-l2"
+    ]
+  },
+  {
+    "id": "nelson1990",
+    "type": "paper",
+    "authors": "Thomas O. Nelson",
+    "year": 1990,
+    "title": "Metamemory: A Theoretical Framework and New Findings",
+    "venue": "The Psychology of learning and motivation",
+    "doi": "10.1016/S0079-7421(08)60053-5",
+    "url": "https://doi.org/10.1016/S0079-7421(08)60053-5",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w10-l2"
+    ]
+  },
+  {
+    "id": "brown1966",
+    "type": "paper",
+    "authors": "Roger W. Brown, David McNeill",
+    "year": 1966,
+    "title": "The “tip of the tongue” phenomenon",
+    "venue": "Journal of Verbal Learning and Verbal Behavior",
+    "doi": "10.1016/S0022-5371(66)80040-3",
+    "url": "https://doi.org/10.1016/S0022-5371(66)80040-3",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w10-l2"
+    ]
+  },
+  {
+    "id": "koriat1997",
+    "type": "paper",
+    "authors": "Asher Koriat",
+    "year": 1997,
+    "title": "Monitoring one's own knowledge during study: A cue-utilization approach to judgments of learning.",
+    "venue": "Journal of Experimental Psychology: General",
+    "doi": "10.1037/0096-3445.126.4.349",
+    "url": "https://doi.org/10.1037/0096-3445.126.4.349",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w10-l2"
+    ]
+  },
+  {
+    "id": "koriat2005",
+    "type": "paper",
+    "authors": "Asher Koriat, Robert A. Bjork",
+    "year": 2005,
+    "title": "Illusions of Competence in Monitoring One's Knowledge During Study.",
+    "venue": "Journal of Experimental Psychology: Learning, Memory, and Cognition",
+    "doi": "10.1037/0278-7393.31.2.187",
+    "url": "https://doi.org/10.1037/0278-7393.31.2.187",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w10-l2"
+    ]
+  },
+  {
+    "id": "fleming2010",
+    "type": "paper",
+    "authors": "Stephen M. Fleming, Rimona Sharon Weil, Zoltán Nagy et al.",
+    "year": 2010,
+    "title": "Relating Introspective Accuracy to Individual Differences in Brain Structure",
+    "venue": "Science",
+    "doi": "10.1126/science.1191883",
+    "url": "https://doi.org/10.1126/science.1191883",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w10-l2"
+    ]
+  },
+  {
+    "id": "fleming2014",
+    "type": "paper",
+    "authors": "Stephen M. Fleming, Hakwan C. Lau",
+    "year": 2014,
+    "title": "How to measure metacognition",
+    "venue": "Frontiers in Human Neuroscience",
+    "doi": "10.3389/fnhum.2014.00443",
+    "url": "https://doi.org/10.3389/fnhum.2014.00443",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w10-l2"
+    ]
+  },
+  {
+    "id": "maniscalco2012",
+    "type": "paper",
+    "authors": "Brian Maniscalco, Hakwan C. Lau",
+    "year": 2011,
+    "title": "A signal detection theoretic approach for estimating metacognitive sensitivity from confidence ratings",
+    "venue": "Consciousness and Cognition",
+    "doi": "10.1016/j.concog.2011.09.021",
+    "url": "https://doi.org/10.1016/j.concog.2011.09.021",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w10-l2"
+    ]
+  },
+  {
+    "id": "rahnev2020",
+    "type": "paper",
+    "authors": "Dobromir Rahnev, Kobe Desender, Alan Lee et al.",
+    "year": 2020,
+    "title": "The Confidence Database",
+    "venue": "Nature Human Behaviour",
+    "doi": "10.1038/s41562-019-0813-1",
+    "url": "https://doi.org/10.1038/s41562-019-0813-1",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w10-l2"
+    ]
+  },
+  {
+    "id": "bjork2013",
+    "type": "paper",
+    "authors": "Robert A. Bjork, John T. Dunlosky, Nate Kornell",
+    "year": 2012,
+    "title": "Self-Regulated Learning: Beliefs, Techniques, and Illusions",
+    "venue": "Annual Review of Psychology",
+    "doi": "10.1146/annurev-psych-113011-143823",
+    "url": "https://doi.org/10.1146/annurev-psych-113011-143823",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w10-l2"
+    ]
+  },
+  {
+    "id": "dignath2008",
+    "type": "paper",
+    "authors": "Charlotte Dignath, Gerhard Büttner",
+    "year": 2008,
+    "title": "Components of fostering self-regulated learning among students. A meta-analysis on intervention studies at primary and secondary school level",
+    "venue": "Metacognition and Learning",
+    "doi": "10.1007/s11409-008-9029-x",
+    "url": "https://doi.org/10.1007/s11409-008-9029-x",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w10-l2"
+    ]
+  },
+  {
+    "id": "kruger1999",
+    "type": "paper",
+    "authors": "Justin Kruger, David Alan Dunning",
+    "year": 1999,
+    "title": "Unskilled and unaware of it: How difficulties in recognizing one's own incompetence lead to inflated self-assessments.",
+    "venue": "Journal of Personality and Social Psychology",
+    "doi": "10.1037/0022-3514.77.6.1121",
+    "url": "https://doi.org/10.1037/0022-3514.77.6.1121",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w10-l3"
+    ]
+  },
+  {
+    "id": "gignac2020",
+    "type": "paper",
+    "authors": "Gilles E. Gignac, Marcin Zajenkowski",
+    "year": 2020,
+    "title": "The Dunning-Kruger effect is (mostly) a statistical artefact: Valid approaches to testing the hypothesis with individual differences data",
+    "venue": "Intelligence",
+    "doi": "10.1016/j.intell.2020.101449",
+    "url": "https://doi.org/10.1016/j.intell.2020.101449",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w10-l3"
+    ]
+  },
+  {
+    "id": "jansen2021",
+    "type": "paper",
+    "authors": "Rachel A. Jansen, Anna N. Rafferty, Thomas L. Griffiths",
+    "year": 2021,
+    "title": "A rational model of the Dunning–Kruger effect supports insensitivity to evidence in low performers",
+    "venue": "Nature Human Behaviour",
+    "doi": "10.1038/s41562-021-01057-0",
+    "url": "https://doi.org/10.1038/s41562-021-01057-0",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w10-l3"
+    ]
+  },
+  {
+    "id": "rozenblit2002",
+    "type": "paper",
+    "authors": "Leon Rozenblit, Frank C. Keil",
+    "year": 2002,
+    "title": "The misunderstood limits of folk science: an illusion of explanatory depth",
+    "venue": "Cognitive Science",
+    "doi": "10.1207/s15516709cog2605_1",
+    "url": "https://doi.org/10.1207/s15516709cog2605_1",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w10-l3"
+    ]
+  },
+  {
+    "id": "fernbach2013",
+    "type": "paper",
+    "authors": "Philip M. Fernbach, Todd Rogers, Craig R. Fox et al.",
+    "year": 2013,
+    "title": "Political Extremism Is Supported by an Illusion of Understanding",
+    "venue": "Psychological Science",
+    "doi": "10.1177/0956797612464058",
+    "url": "https://doi.org/10.1177/0956797612464058",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w10-l3"
+    ]
+  },
+  {
+    "id": "moore2008",
+    "type": "paper",
+    "authors": "Don A. Moore, Paul J. Healy",
+    "year": 2008,
+    "title": "The trouble with overconfidence.",
+    "venue": "Psychological Review",
+    "doi": "10.1037/0033-295X.115.2.502",
+    "url": "https://doi.org/10.1037/0033-295X.115.2.502",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w10-l3"
+    ]
+  },
+  {
+    "id": "fischhoff1977",
+    "type": "paper",
+    "authors": "Baruch Fischhoff, Paul Slovic, Sarah Lichtenstein",
+    "year": 1977,
+    "title": "Knowing with certainty: The appropriateness of extreme confidence.",
+    "venue": "Journal of Experimental Psychology Human Perception & Performance",
+    "doi": "10.1037/0096-1523.3.4.552",
+    "url": "https://doi.org/10.1037/0096-1523.3.4.552",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w10-l3"
+    ]
+  },
+  {
+    "id": "dunlosky2013",
+    "type": "paper",
+    "authors": "John T. Dunlosky, Katherine A. Rawson, Elizabeth J. Marsh et al.",
+    "year": 2013,
+    "title": "Improving Students’ Learning With Effective Learning Techniques: Promising Directions From Cognitive and Educational Psychology",
+    "venue": "Gothic.net",
+    "doi": "10.1177/1529100612453266",
+    "url": "https://doi.org/10.1177/1529100612453266",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w10-l3"
+    ]
+  },
+  {
+    "id": "dunlosky2012",
+    "type": "paper",
+    "authors": "John T. Dunlosky, Katherine A. Rawson",
+    "year": 2011,
+    "title": "Overconfidence produces underachievement: Inaccurate self evaluations undermine students’ learning and retention",
+    "venue": "Learning and Instruction",
+    "doi": "10.1016/j.learninstruc.2011.08.003",
+    "url": "https://doi.org/10.1016/j.learninstruc.2011.08.003",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w10-l3"
+    ]
+  },
+  {
+    "id": "nieuwland2018",
+    "type": "paper",
+    "authors": "Mante S. Nieuwland, Stephen Politzer‐Ahles, Evelien Heyselaar et al.",
+    "year": 2018,
+    "title": "Large-scale replication study reveals a limit on probabilistic prediction in language comprehension",
+    "venue": "eLife",
+    "doi": "10.7554/eLife.33468",
+    "url": "https://doi.org/10.7554/eLife.33468",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w6-l1"
+    ]
+  },
+  {
+    "id": "nieuwenstein2015",
+    "type": "paper",
+    "authors": "Mark R. Nieuwenstein, Tjardie Wierenga, Richard Donald Morey et al.",
+    "year": 2015,
+    "title": "On making the right choice: A meta-analysis and large-scale replication attempt of the unconscious thought advantage",
+    "venue": "Judgment and Decision Making",
+    "doi": "10.1017/S1930297500003144",
+    "url": "https://doi.org/10.1017/S1930297500003144",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w9-l2"
+    ]
+  },
+  {
+    "id": "brunmair2019",
+    "type": "paper",
+    "authors": "Matthias Brunmair, Tobias Richter",
+    "year": 2019,
+    "title": "Similarity matters: A meta-analysis of interleaved learning and its moderators.",
+    "venue": "Psychological Bulletin",
+    "doi": "10.1037/bul0000209",
+    "url": "https://doi.org/10.1037/bul0000209",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w7-l1"
+    ]
+  },
+  {
+    "id": "weiss2020",
+    "type": "paper",
+    "authors": "Selina Weiss, Diana Steger, Ulrich Schroeders et al.",
+    "year": 2020,
+    "title": "A Reappraisal of the Threshold Hypothesis of Creativity and Intelligence",
+    "venue": "Journal of Intelligence",
+    "doi": "10.3390/jintelligence8040038",
+    "url": "https://doi.org/10.3390/jintelligence8040038",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w9-l1"
+    ]
+  },
+  {
+    "id": "baars1988",
+    "type": "book",
+    "authors": "Baars, B. J.",
+    "year": 1988,
+    "title": "A Cognitive Theory of Consciousness",
+    "venue": "Cambridge University Press",
+    "doi": null,
+    "url": "https://openlibrary.org/works/OL3254300W",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w10-l1"
+    ]
+  },
+  {
+    "id": "berlinkay1969",
+    "type": "book",
+    "authors": "Berlin, B., & Kay, P.",
+    "year": 1969,
+    "title": "Basic Color Terms: Their Universality and Evolution",
+    "venue": "University of California Press",
+    "doi": null,
+    "url": "https://openlibrary.org/works/OL64565W",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w6-l3"
+    ]
+  },
+  {
+    "id": "carroll1993",
+    "type": "book",
+    "authors": "Carroll, J. B.",
+    "year": 1993,
+    "title": "Human Cognitive Abilities: A Survey of Factor-Analytic Studies",
+    "venue": "Cambridge University Press",
+    "doi": null,
+    "url": "https://openlibrary.org/works/OL4285072W",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w8-l2"
+    ]
+  },
+  {
+    "id": "degroot1965",
+    "type": "book",
+    "authors": "de Groot, A. D.",
+    "year": 1965,
+    "title": "Thought and Choice in Chess",
+    "venue": "Mouton (Dutch original 1946)",
+    "doi": null,
+    "url": "https://openlibrary.org/works/OL10575213W",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w8-l1"
+    ]
+  },
+  {
+    "id": "dehaene2014",
+    "type": "book",
+    "authors": "Dehaene, S.",
+    "year": 2014,
+    "title": "Consciousness and the Brain: Deciphering How the Brain Codes Our Thoughts",
+    "venue": "Viking",
+    "doi": null,
+    "url": "https://openlibrary.org/works/OL19363118W",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w9-l2",
+      "w10-l1"
+    ]
+  },
+  {
+    "id": "dunlosky2009",
+    "type": "book",
+    "authors": "Dunlosky, J., & Metcalfe, J.",
+    "year": 2009,
+    "title": "Metacognition",
+    "venue": "Sage",
+    "doi": null,
+    "url": "https://openlibrary.org/works/OL9585606W",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w10-l2"
+    ]
+  },
+  {
+    "id": "ericssonpool2016",
+    "type": "book",
+    "authors": "Ericsson, A., & Pool, R.",
+    "year": 2016,
+    "title": "Peak: Secrets from the New Science of Expertise",
+    "venue": "Houghton Mifflin Harcourt",
+    "doi": null,
+    "url": "https://openlibrary.org/works/OL21817078W",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w8-l1"
+    ]
+  },
+  {
+    "id": "gardner1983",
+    "type": "book",
+    "authors": "Gardner, H.",
+    "year": 1983,
+    "title": "Frames of Mind: The Theory of Multiple Intelligences",
+    "venue": "Basic Books",
+    "doi": null,
+    "url": "https://openlibrary.org/works/OL116391W",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w8-l3"
+    ]
+  },
+  {
+    "id": "gobet2016",
+    "type": "book",
+    "authors": "Gobet, F.",
+    "year": 2016,
+    "title": "Understanding Expertise: A Multi-Disciplinary Approach",
+    "venue": "Palgrave",
+    "doi": null,
+    "url": "https://openlibrary.org/works/OL21163139W",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w8-l1"
+    ]
+  },
+  {
+    "id": "hartrisley1995",
+    "type": "book",
+    "authors": "Hart, B., & Risley, T. R.",
+    "year": 1995,
+    "title": "Meaningful Differences in the Everyday Experience of Young American Children",
+    "venue": "Paul H. Brookes",
+    "doi": null,
+    "url": "https://openlibrary.org/works/OL14850622W",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w6-l2"
+    ]
+  },
+  {
+    "id": "newellsimon1972",
+    "type": "book",
+    "authors": "Newell, A., & Simon, H. A.",
+    "year": 1972,
+    "title": "Human Problem Solving",
+    "venue": "Prentice-Hall",
+    "doi": null,
+    "url": "https://openlibrary.org/works/OL4465098W",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w7-l3"
+    ]
+  },
+  {
+    "id": "pinker1994",
+    "type": "book",
+    "authors": "Pinker, S.",
+    "year": 1994,
+    "title": "The Language Instinct",
+    "venue": "William Morrow",
+    "doi": null,
+    "url": "https://openlibrary.org/works/OL477832W",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w6-l2"
+    ]
+  },
+  {
+    "id": "ritchie2015",
+    "type": "book",
+    "authors": "Ritchie, S.",
+    "year": 2015,
+    "title": "Intelligence: All That Matters",
+    "venue": "Hodder & Stoughton",
+    "doi": null,
+    "url": "https://openlibrary.org/works/OL21657126W",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w8-l2",
+      "w8-l3"
+    ]
+  },
+  {
+    "id": "seth2021",
+    "type": "book",
+    "authors": "Seth, A.",
+    "year": 2021,
+    "title": "Being You: A New Science of Consciousness",
+    "venue": "Faber / Dutton",
+    "doi": null,
+    "url": "https://openlibrary.org/works/OL25224018W",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w10-l1"
+    ]
+  },
+  {
+    "id": "tomasello2003",
+    "type": "book",
+    "authors": "Tomasello, M.",
+    "year": 2003,
+    "title": "Constructing a Language: A Usage-Based Theory of Language Acquisition",
+    "venue": "Harvard University Press",
+    "doi": null,
+    "url": "https://openlibrary.org/works/OL32146W",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w6-l2"
+    ]
+  },
+  {
+    "id": "wallas1926",
+    "type": "book",
+    "authors": "Wallas, G.",
+    "year": 1926,
+    "title": "The Art of Thought",
+    "venue": "Jonathan Cape",
+    "doi": null,
+    "url": "https://openlibrary.org/works/OL1117716W",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w9-l1"
+    ]
+  },
+  {
+    "id": "machery2009",
+    "type": "book",
+    "authors": "Machery, E.",
+    "year": 2009,
+    "title": "Doing Without Concepts",
+    "venue": "Oxford University Press",
+    "doi": null,
+    "url": null,
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w7-l1"
+    ],
+    "note": "Existence (Oxford University Press, 2009, 283 pp.) and central argument confirmed through reviews (Notre Dame Philosophical Reviews) and the author precis; the book was not read."
+  },
+  {
+    "id": "mit900",
+    "type": "lecture",
+    "authors": "MIT OpenCourseWare",
+    "year": null,
+    "title": "9.00SC Introduction to Psychology (Fall 2011), course home",
+    "venue": "MIT OpenCourseWare",
+    "doi": null,
+    "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/",
+    "open_access": true,
+    "verified": true,
+    "lessons": []
+  },
+  {
+    "id": "mit900_consciousness",
+    "type": "lecture",
+    "authors": "MIT OpenCourseWare",
+    "year": null,
+    "title": "9.00SC Introduction to Psychology: Consciousness session",
+    "venue": "MIT OpenCourseWare",
+    "doi": null,
+    "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/consciousness/",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w10-l1"
+    ]
+  },
+  {
+    "id": "mit900_intelligence",
+    "type": "lecture",
+    "authors": "MIT OpenCourseWare",
+    "year": null,
+    "title": "9.00SC Introduction to Psychology: Intelligence session",
+    "venue": "MIT OpenCourseWare",
+    "doi": null,
+    "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/intelligence/",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w8-l2"
+    ]
+  },
+  {
+    "id": "mit900_language",
+    "type": "lecture",
+    "authors": "MIT OpenCourseWare",
+    "year": null,
+    "title": "9.00SC Introduction to Psychology: Language session",
+    "venue": "MIT OpenCourseWare",
+    "doi": null,
+    "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/language-1/",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w6-l2",
+      "w6-l3"
+    ]
+  },
+  {
+    "id": "mit900_thinking_traps",
+    "type": "lecture",
+    "authors": "MIT OpenCourseWare",
+    "year": null,
+    "title": "9.00SC: Thinking traps: functional fixedness, problem solving, and creativity",
+    "venue": "MIT OpenCourseWare",
+    "doi": null,
+    "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/resources/thinking-traps-functional-fixedness-problem-solving-and-creativity",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w7-l3",
+      "w9-l1"
+    ]
+  },
+  {
+    "id": "openstax5",
+    "type": "chapter",
+    "authors": "OpenStax",
+    "year": null,
+    "title": "Psychology 2e, Chapter 5 Sensation and perception, introduction",
+    "venue": "OpenStax",
+    "doi": null,
+    "url": "https://openstax.org/books/psychology-2e/pages/5-introduction",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w9-l3"
+    ]
+  },
+  {
+    "id": "openstax7_intro",
+    "type": "chapter",
+    "authors": "OpenStax",
+    "year": null,
+    "title": "Psychology 2e, Chapter 7 Thinking and intelligence, introduction",
+    "venue": "OpenStax",
+    "doi": null,
+    "url": "https://openstax.org/books/psychology-2e/pages/7-introduction",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w10-l3"
+    ]
+  },
+  {
+    "id": "openstax7_1",
+    "type": "chapter",
+    "authors": "OpenStax",
+    "year": null,
+    "title": "Psychology 2e, 7.1 What is cognition?",
+    "venue": "OpenStax",
+    "doi": null,
+    "url": "https://openstax.org/books/psychology-2e/pages/7-1-what-is-cognition",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w7-l1",
+      "w7-l2",
+      "w7-l3"
+    ]
+  },
+  {
+    "id": "openstax7_2",
+    "type": "chapter",
+    "authors": "OpenStax",
+    "year": null,
+    "title": "Psychology 2e, 7.2 Language",
+    "venue": "OpenStax",
+    "doi": null,
+    "url": "https://openstax.org/books/psychology-2e/pages/7-2-language",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w6-l1",
+      "w6-l3"
+    ]
+  },
+  {
+    "id": "openstax7_4",
+    "type": "chapter",
+    "authors": "OpenStax",
+    "year": null,
+    "title": "Psychology 2e, 7.4 What are intelligence and creativity?",
+    "venue": "OpenStax",
+    "doi": null,
+    "url": "https://openstax.org/books/psychology-2e/pages/7-4-what-are-intelligence-and-creativity",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w8-l1",
+      "w8-l2",
+      "w9-l1"
+    ]
+  },
+  {
+    "id": "oyc110_l6",
+    "type": "lecture",
+    "authors": "Open Yale Courses (Bloom, P.)",
+    "year": null,
+    "title": "PSYC 110 Lecture 6: How Do We Communicate? Language in the Brain, Mouth and the Hands",
+    "venue": "Open Yale Courses (Bloom, P.)",
+    "doi": null,
+    "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-6",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w6-l1",
+      "w6-l2",
+      "w6-l3"
+    ]
+  },
+  {
+    "id": "oyc110_l7",
+    "type": "lecture",
+    "authors": "Open Yale Courses (Bloom, P.)",
+    "year": null,
+    "title": "PSYC 110 Lecture 7: Conscious of the Present; Conscious of the Past: Language (cont.); Vision and Memory",
+    "venue": "Open Yale Courses (Bloom, P.)",
+    "doi": null,
+    "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-7",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w9-l2"
+    ]
+  },
+  {
+    "id": "oyc110_l8",
+    "type": "lecture",
+    "authors": "Open Yale Courses (Bloom, P.)",
+    "year": null,
+    "title": "PSYC 110 Lecture 8: Conscious of the Present; Conscious of the Past: Vision and Memory (cont.)",
+    "venue": "Open Yale Courses (Bloom, P.)",
+    "doi": null,
+    "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-8",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w9-l3"
+    ]
+  },
+  {
+    "id": "oyc110_l10",
+    "type": "lecture",
+    "authors": "Open Yale Courses (Bloom, P.)",
+    "year": null,
+    "title": "PSYC 110 Lecture 10: Evolution, Emotion, and Reason: Evolution and Rationality",
+    "venue": "Open Yale Courses (Bloom, P.)",
+    "doi": null,
+    "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-10",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w7-l2"
+    ]
+  },
+  {
+    "id": "oyc110_l13",
+    "type": "lecture",
+    "authors": "Open Yale Courses (Bloom, P.)",
+    "year": null,
+    "title": "PSYC 110 Lecture 13: Why Are People Different? Differences",
+    "venue": "Open Yale Courses (Bloom, P.)",
+    "doi": null,
+    "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-13",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w8-l3"
+    ]
+  },
+  {
+    "id": "sep_concepts",
+    "type": "web",
+    "authors": "Stanford Encyclopedia of Philosophy",
+    "year": null,
+    "title": "Concepts",
+    "venue": "Stanford Encyclopedia of Philosophy",
+    "doi": null,
+    "url": "https://plato.stanford.edu/entries/concepts/",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w7-l1"
+    ]
+  },
+  {
+    "id": "sep_consciousness_neuro",
+    "type": "web",
+    "authors": "Stanford Encyclopedia of Philosophy",
+    "year": null,
+    "title": "Consciousness and neuroscience",
+    "venue": "Stanford Encyclopedia of Philosophy",
+    "doi": null,
+    "url": "https://plato.stanford.edu/entries/consciousness-neuroscience/",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w9-l2",
+      "w10-l1"
+    ]
+  },
+  {
+    "id": "sep_creativity",
+    "type": "web",
+    "authors": "Stanford Encyclopedia of Philosophy",
+    "year": null,
+    "title": "Creativity",
+    "venue": "Stanford Encyclopedia of Philosophy",
+    "doi": null,
+    "url": "https://plato.stanford.edu/entries/creativity/",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w9-l1"
+    ]
+  },
+  {
+    "type": "paper",
+    "venue": "Child Development",
+    "doi": "10.1111/cdev.13072",
+    "url": "https://doi.org/10.1111/cdev.13072",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w6-l2"
+    ],
+    "id": "sperry2019",
+    "authors": "Douglas E. Sperry, Linda L. Sperry, Peggy J. Miller",
+    "year": 2019,
+    "title": "Reexamining the verbal environments of children from different socioeconomic backgrounds"
+  },
+  {
+    "type": "paper",
+    "venue": "Child Development",
+    "doi": "10.1111/cdev.13128",
+    "url": "https://doi.org/10.1111/cdev.13128",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w6-l2"
+    ],
+    "id": "golinkoff2019",
+    "authors": "Roberta M. Golinkoff, Erika Hoff, Meredith L. Rowe, Catherine S. Tamis-LeMonda, Kathy Hirsh-Pasek",
+    "year": 2019,
+    "title": "Language matters: Denying the existence of the 30-million-word gap has serious consequences"
+  },
+  {
+    "type": "paper",
+    "venue": "PNAS",
+    "doi": "10.1073/pnas.1611621115",
+    "url": "https://doi.org/10.1073/pnas.1611621115",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w6-l2"
+    ],
+    "id": "lytle2018",
+    "authors": "Sarah R. Lytle, Adrian Garcia-Sierra, Patricia K. Kuhl",
+    "year": 2018,
+    "title": "Two are better than one: Infant language learning from video improves in the presence of peers"
+  },
+  {
+    "type": "paper",
+    "venue": "Cognition",
+    "doi": "10.1016/j.cognition.2020.104281",
+    "url": "https://doi.org/10.1016/j.cognition.2020.104281",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w6-l3"
+    ],
+    "id": "martinovic2020",
+    "authors": "Jasna Martinovic, Galina V. Paramei, W. Joseph MacInnes",
+    "year": 2020,
+    "title": "Russian blues reveal the limits of language influencing colour discrimination"
+  },
+  {
+    "type": "paper",
+    "venue": "American Anthropologist 88(2)",
+    "doi": null,
+    "url": null,
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w6-l3"
+    ],
+    "id": "martin1986",
+    "authors": "Laura Martin",
+    "year": 1986,
+    "title": "\"Eskimo words for snow\": A case study in the genesis and decay of an anthropological example",
+    "note": "Existence and argument confirmed through secondary web sources (e.g. an Oxford University Press blog); the article was not read."
+  },
+  {
+    "type": "book",
+    "venue": "University of Chicago Press",
+    "doi": null,
+    "url": null,
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w6-l3"
+    ],
+    "id": "pullum1991",
+    "authors": "Geoffrey K. Pullum",
+    "year": 1991,
+    "title": "The Great Eskimo Vocabulary Hoax and Other Irreverent Essays on the Study of Language",
+    "note": "Existence and argument confirmed through secondary web sources; the book was not read."
+  },
+  {
+    "type": "paper",
+    "venue": "Psychological Review",
+    "doi": "10.1037/a0019634",
+    "url": "https://doi.org/10.1037/a0019634",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w7-l2"
+    ],
+    "id": "dube2010",
+    "authors": "Chad Dube, Caren M. Rotello, Evan Heit",
+    "year": 2010,
+    "title": "Assessing the belief bias effect with ROCs: It's a response bias effect"
+  },
+  {
+    "type": "paper",
+    "venue": "Psychological Review",
+    "doi": "10.1037/a0020698",
+    "url": "https://doi.org/10.1037/a0020698",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w7-l2"
+    ],
+    "id": "klauer2011",
+    "authors": "Karl Christoph Klauer, David Kellen",
+    "year": 2011,
+    "title": "Assessing the belief bias effect with ROCs: Reply to Dube, Rotello, and Heit (2010)"
+  },
+  {
+    "type": "paper",
+    "venue": "Journal of Applied Psychology",
+    "doi": "10.1037/apl0001159",
+    "url": "https://doi.org/10.1037/apl0001159",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w8-l2"
+    ],
+    "id": "sackett2023",
+    "authors": "Paul R. Sackett, Saron Demeke, Isaac M. Bazian, Anne Marie Griebie, Reed Priest, Nathan R. Kuncel",
+    "year": 2023,
+    "title": "A contemporary look at the relationship between general cognitive ability and job performance",
+    "note": "Read via a PDF copy; it restates the .51 (Schmidt and Hunter 1998) and .31 (Sackett et al. 2022) figures."
+  },
+  {
+    "type": "paper",
+    "venue": "Division 10 debate on the Torrance Tests (venue and year from search results; not confirmed)",
+    "doi": null,
+    "url": null,
+    "open_access": false,
+    "verified": false,
+    "lessons": [
+      "w9-l1"
+    ],
+    "id": "baer2011",
+    "authors": "John Baer",
+    "year": 2011,
+    "title": "Four (more) arguments against the Torrance Tests",
+    "note": "Short reply read as a PDF; bibliographic details unconfirmed."
+  },
+  {
+    "type": "paper",
+    "venue": "Psychological Science",
+    "doi": "10.1177/0956797620972367",
+    "url": "https://doi.org/10.1177/0956797620972367",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w10-l3"
+    ],
+    "id": "crawford2021",
+    "authors": "Jarret T. Crawford, John Ruscio",
+    "year": 2021,
+    "title": "Asking people to explain complex policies does not increase political moderation: Three preregistered failures to closely replicate Fernbach, Rogers, Fox, and Sloman's (2013) findings"
+  },
+  {
+    "type": "paper",
+    "venue": "Brain Sciences",
+    "doi": "10.3390/brainsci10120917",
+    "url": "https://doi.org/10.3390/brainsci10120917",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w10-l1"
+    ],
+    "id": "sinitsyn2020",
+    "authors": "Dmitry O. Sinitsyn et al.",
+    "year": 2020,
+    "title": "Detecting the potential for consciousness in unresponsive patients using the perturbational complexity index"
+  },
+  {
+    "type": "paper",
+    "venue": "Frontiers in Psychology",
+    "doi": "10.3389/fpsyg.2017.02300",
+    "url": "https://doi.org/10.3389/fpsyg.2017.02300",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w9-l3"
+    ],
+    "id": "wang2017",
+    "authors": "Yan Wang, Song Zhao, Zhijie Zhang, Wenfeng Feng",
+    "year": 2017,
+    "title": "Sad facial expressions increase choice blindness"
+  },
+  {
+    "type": "paper",
+    "venue": "Consciousness and Cognition",
+    "doi": "10.1016/j.concog.2016.01.003",
+    "url": "https://doi.org/10.1016/j.concog.2016.01.003",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w9-l3"
+    ],
+    "id": "sauerland2016",
+    "authors": "Melanie Sauerland, Anna Sagana, Kimberley Siegmann, Dorien Heiligers, Harald Merckelbach et al.",
+    "year": 2016,
+    "title": "These two are different. Yes, they're the same: Choice blindness for facial identity"
+  },
+  {
+    "type": "paper",
+    "venue": "Consciousness and Cognition",
+    "doi": "10.1016/j.concog.2006.04.002",
+    "url": "https://doi.org/10.1016/j.concog.2006.04.002",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w10-l1"
+    ],
+    "id": "overgaard2006",
+    "authors": "Morten Overgaard, Jakob Rote, Kim Mouridsen, Thomas Z. Ramsøy",
+    "year": 2006,
+    "title": "Is conscious perception gradual or dichotomous? A comparison of report methodologies during a visual task"
+  },
+  {
+    "type": "lecture",
+    "venue": "MIT OpenCourseWare (Kanwisher, N.)",
+    "doi": null,
+    "url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/resources/lecture-18-language-i/",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w6-l1"
+    ],
+    "id": "mit913_l18",
+    "authors": "MIT OpenCourseWare (Kanwisher, N.)",
+    "year": null,
+    "title": "9.13 The Human Brain (Spring 2019), Lecture 18: Language I",
+    "note": "URL loads (HTTP 200); listed as confirmed in library/courses; video not watched."
+  },
+  {
+    "type": "lecture",
+    "venue": "MIT OpenCourseWare (Schulz, L.)",
+    "doi": null,
+    "url": "https://ocw.mit.edu/courses/9-85-infant-and-early-childhood-cognition-fall-2012/pages/lecture-notes/",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w7-l1"
+    ],
+    "id": "mit985_notes",
+    "authors": "MIT OpenCourseWare (Schulz, L.)",
+    "year": null,
+    "title": "9.85 Infant and Early Childhood Cognition (Fall 2012), lecture notes (Lecture 9: Concepts)",
+    "note": "Lecture notes page loads; a video was not confirmed in library/courses."
+  },
+  {
+    "type": "lecture",
+    "venue": "MIT OpenCourseWare",
+    "doi": null,
+    "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/attention/",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w9-l3"
+    ],
+    "id": "mit900_attention",
+    "authors": "MIT OpenCourseWare",
+    "year": null,
+    "title": "9.00SC Introduction to Psychology: Attention session",
+    "note": "URL loads (HTTP 200); not watched."
+  },
+  {
+    "type": "lecture",
+    "venue": "MIT OpenCourseWare",
+    "doi": null,
+    "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/memory-i/",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w10-l2"
+    ],
+    "id": "mit900_memory1",
+    "authors": "MIT OpenCourseWare",
+    "year": null,
+    "title": "9.00SC Introduction to Psychology: Memory I session",
+    "note": "URL loads (HTTP 200); not watched."
+  },
+  {
+    "type": "lecture",
+    "venue": "Crash Course (Green, H.)",
+    "doi": null,
+    "url": "https://thecrashcourse.com/courses/controversy-of-intelligence-crash-course-psychology-23/",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w8-l2",
+      "w8-l3"
+    ],
+    "id": "crashcourse23",
+    "authors": "Crash Course (Green, H.)",
+    "year": null,
+    "title": "Crash Course Psychology 23: Controversy of Intelligence",
+    "note": "URL loads (HTTP 200); not watched."
+  },
+  {
+    "type": "lecture",
+    "venue": "Crash Course (Green, H.)",
+    "doi": null,
+    "url": "https://thecrashcourse.com/courses/consciousness-crash-course-psychology-8/",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w10-l1"
+    ],
+    "id": "crashcourse8",
+    "authors": "Crash Course (Green, H.)",
+    "year": null,
+    "title": "Crash Course Psychology 8: Consciousness",
+    "note": "URL loads (HTTP 200); not watched."
+  },
+  {
+    "type": "lecture",
+    "venue": "Coursera (Sejnowski, T. and Oakley, B.)",
+    "doi": null,
+    "url": "https://www.coursera.org/learn/learning-how-to-learn",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w10-l2"
+    ],
+    "id": "coursera_l2l",
+    "authors": "Coursera (Sejnowski, T. and Oakley, B.)",
+    "year": null,
+    "title": "Coursera: Learning How to Learn",
+    "note": "Page loads; free audit not confirmed in library/courses."
+  }
+]

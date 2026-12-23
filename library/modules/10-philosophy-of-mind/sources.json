@@ -1,0 +1,1656 @@
+[
+ {
+  "id": "sep_dualism",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Dualism",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/dualism/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "sep_mental_causation",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Mental Causation",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/mental-causation/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1",
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "sep_physicalism",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Physicalism",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/physicalism/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "sep_behaviorism",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Behaviorism",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/behaviorism/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "sep_mind_identity",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "The Mind/Brain Identity Theory",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/mind-identity/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "sep_functionalism",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Functionalism",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/functionalism/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "sep_multiple_realizability",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Multiple Realizability",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/multiple-realizability/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "sep_consciousness",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Consciousness",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/consciousness/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l1",
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "sep_qualia",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Qualia",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/qualia/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "sep_zombies",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Zombies",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/zombies/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "sep_qualia_knowledge",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Qualia: The Knowledge Argument",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/qualia-knowledge/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "sep_panpsychism",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Panpsychism",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/panpsychism/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "sep_russellian_monism",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Russellian Monism",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/russellian-monism/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "sep_consciousness_neuroscience",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Consciousness and Neuroscience",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/consciousness-neuroscience/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l1",
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "sep_consciousness_higher",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Higher-Order Theories of Consciousness",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/consciousness-higher/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "sep_freewill",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Free Will",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/freewill/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l1",
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "sep_compatibilism",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Compatibilism",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/compatibilism/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "sep_incompatibilism",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Arguments for Incompatibilism",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/incompatibilism-arguments/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "sep_moral_responsibility",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Moral Responsibility",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/moral-responsibility/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "sep_personal_identity",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Personal Identity",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/identity-personal/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w5-l1",
+   "w5-l2",
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "sep_hume",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "David Hume",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/hume/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "sep_other_minds",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Other Minds",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/other-minds/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w6-l1"
+  ]
+ },
+ {
+  "id": "sep_folkpsych",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Folk Psychology as a Theory",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/folkpsych-theory/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w6-l1"
+  ]
+ },
+ {
+  "id": "sep_consciousness_animal",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Animal Consciousness",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/consciousness-animal/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w6-l2",
+   "w6-l3"
+  ]
+ },
+ {
+  "id": "sep_turing_test",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "The Turing Test",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/turing-test/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w7-l1"
+  ]
+ },
+ {
+  "id": "sep_chinese_room",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "The Chinese Room Argument",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/chinese-room/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w7-l2"
+  ]
+ },
+ {
+  "id": "sep_ethics_ai",
+  "type": "web",
+  "authors": "Stanford Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Ethics of Artificial Intelligence and Robotics",
+  "venue": "Stanford Encyclopedia of Philosophy",
+  "doi": null,
+  "url": "https://plato.stanford.edu/entries/ethics-ai/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w7-l3"
+  ]
+ },
+ {
+  "id": "iep_freewill",
+  "type": "web",
+  "authors": "Internet Encyclopedia of Philosophy",
+  "year": null,
+  "title": "Free Will",
+  "venue": "IEP",
+  "doi": null,
+  "url": "https://iep.utm.edu/freewill/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "iep_chinese_room",
+  "type": "web",
+  "authors": "Internet Encyclopedia of Philosophy",
+  "year": null,
+  "title": "The Chinese Room Argument",
+  "venue": "IEP",
+  "doi": null,
+  "url": "https://iep.utm.edu/chinese-room-argument/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w7-l2"
+  ]
+ },
+ {
+  "id": "iep_hard_problem",
+  "type": "web",
+  "authors": "Internet Encyclopedia of Philosophy",
+  "year": null,
+  "title": "The Hard Problem of Consciousness",
+  "venue": "IEP",
+  "doi": null,
+  "url": "https://iep.utm.edu/hard-problem-of-conciousness/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "oyc_death",
+  "type": "lecture",
+  "authors": "Kagan, S.",
+  "year": null,
+  "title": "Death (Open Yale Courses)",
+  "venue": "Open Yale Courses",
+  "doi": null,
+  "url": "https://oyc.yale.edu/philosophy/phil-176",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1",
+   "w1-l2",
+   "w1-l3",
+   "w2-l2",
+   "w3-l3",
+   "w5-l1",
+   "w5-l2",
+   "w5-l3",
+   "w7-l2"
+  ]
+ },
+ {
+  "id": "oyc_gendler",
+  "type": "lecture",
+  "authors": "Gendler, T. S.",
+  "year": null,
+  "title": "Philosophy and the Science of Human Nature (Open Yale Courses)",
+  "venue": "Open Yale Courses",
+  "doi": null,
+  "url": "https://oyc.yale.edu/philosophy/phil-181",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l1",
+   "w4-l2",
+   "w4-l3",
+   "w6-l1",
+   "w6-l2"
+  ]
+ },
+ {
+  "id": "chalmers_ted",
+  "type": "lecture",
+  "authors": "Chalmers, D.",
+  "year": null,
+  "title": "How do you explain consciousness? (TED talk)",
+  "venue": "TED",
+  "doi": null,
+  "url": "https://www.ted.com/talks/david_chalmers_how_do_you_explain_consciousness",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "seth_ted",
+  "type": "lecture",
+  "authors": "Seth, A.",
+  "year": null,
+  "title": "Your brain hallucinates your conscious reality (TED talk)",
+  "venue": "TED",
+  "doi": null,
+  "url": "https://www.ted.com/talks/anil_seth_your_brain_hallucinates_your_conscious_reality",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3",
+   "w3-l1",
+   "w3-l2",
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "quanta_nydecl",
+  "type": "web",
+  "authors": "Quanta Magazine",
+  "year": 2024,
+  "title": "Insects and other animals have consciousness, experts declare",
+  "venue": "Quanta Magazine",
+  "doi": null,
+  "url": "https://www.quantamagazine.org/insects-and-other-animals-have-consciousness-experts-declare-20240419/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w6-l3"
+  ]
+ },
+ {
+  "id": "descartes1641_gutenberg",
+  "type": "book",
+  "authors": "Descartes, R.",
+  "year": 1637,
+  "title": "Discourse on Method (free text; the Meditations, 1641, is the main source for the argument)",
+  "venue": "Project Gutenberg",
+  "doi": null,
+  "url": "https://www.gutenberg.org/ebooks/59",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "locke1690",
+  "type": "book",
+  "authors": "Locke, J.",
+  "year": 1690,
+  "title": "An Essay Concerning Human Understanding, Book II ch. 27",
+  "venue": "Project Gutenberg (vol. 1)",
+  "doi": null,
+  "url": "https://www.gutenberg.org/ebooks/10615",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "place1956",
+  "type": "paper",
+  "authors": "Place, U. T.",
+  "year": 1956,
+  "title": "Is consciousness a brain process?",
+  "venue": "British Journal of Psychology",
+  "doi": "10.1111/j.2044-8295.1956.tb00560.x",
+  "url": "https://doi.org/10.1111/j.2044-8295.1956.tb00560.x",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "smart1959",
+  "type": "paper",
+  "authors": "Smart, J. J. C.",
+  "year": 1959,
+  "title": "Sensations and brain processes",
+  "venue": "The Philosophical Review 68(2), 141-156",
+  "doi": "10.2307/2182164",
+  "url": "https://doi.org/10.2307/2182164",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "ryle1949",
+  "type": "book",
+  "authors": "Ryle, G.",
+  "year": 1949,
+  "title": "The Concept of Mind",
+  "venue": "Hutchinson",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "putnam1967",
+  "type": "chapter",
+  "authors": "Putnam, H.",
+  "year": 1967,
+  "title": "Psychological predicates",
+  "venue": "In Capitan & Merrill (eds), Art, Mind and Religion",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": false,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "block1978",
+  "type": "chapter",
+  "authors": "Block, N.",
+  "year": 1978,
+  "title": "Troubles with functionalism",
+  "venue": "Minnesota Studies in the Philosophy of Science 9",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "chalmers1995",
+  "type": "paper",
+  "authors": "Chalmers, D. J.",
+  "year": 1995,
+  "title": "Facing up to the problem of consciousness",
+  "venue": "Journal of Consciousness Studies 2(3)",
+  "doi": null,
+  "url": "https://consc.net/papers/facing.html",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "block1995",
+  "type": "paper",
+  "authors": "Block, N.",
+  "year": 1995,
+  "title": "On a confusion about a function of consciousness",
+  "venue": "Behavioral and Brain Sciences 18(2), 227-247",
+  "doi": "10.1017/S0140525X00038188",
+  "url": "https://doi.org/10.1017/S0140525X00038188",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "nagel1974",
+  "type": "paper",
+  "authors": "Nagel, T.",
+  "year": 1974,
+  "title": "What is it like to be a bat?",
+  "venue": "The Philosophical Review 83(4)",
+  "doi": "10.2307/2183914",
+  "url": "https://doi.org/10.2307/2183914",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1",
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "jackson1982",
+  "type": "paper",
+  "authors": "Jackson, F.",
+  "year": 1982,
+  "title": "Epiphenomenal qualia",
+  "venue": "The Philosophical Quarterly 32(127)",
+  "doi": "10.2307/2960077",
+  "url": "https://doi.org/10.2307/2960077",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "chalmers1996",
+  "type": "book",
+  "authors": "Chalmers, D. J.",
+  "year": 1996,
+  "title": "The Conscious Mind",
+  "venue": "Oxford University Press",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "dennett1991",
+  "type": "book",
+  "authors": "Dennett, D. C.",
+  "year": 1991,
+  "title": "Consciousness Explained",
+  "venue": "Little, Brown",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2",
+   "w7-l2"
+  ]
+ },
+ {
+  "id": "levine1983",
+  "type": "paper",
+  "authors": "Levine, J.",
+  "year": 1983,
+  "title": "Materialism and qualia: the explanatory gap",
+  "venue": "Pacific Philosophical Quarterly 64(4), 354-361",
+  "doi": "10.1111/j.1468-0114.1983.tb00207.x",
+  "url": "https://doi.org/10.1111/j.1468-0114.1983.tb00207.x",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "baars1988",
+  "type": "book",
+  "authors": "Baars, B. J.",
+  "year": 1988,
+  "title": "A Cognitive Theory of Consciousness",
+  "venue": "Cambridge University Press",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l1"
+  ]
+ },
+ {
+  "id": "dehaene2001",
+  "type": "paper",
+  "authors": "Dehaene, S., & Naccache, L.",
+  "year": 2001,
+  "title": "Towards a cognitive neuroscience of consciousness: basic evidence and a workspace framework",
+  "venue": "Cognition 79(1-2)",
+  "doi": "10.1016/S0010-0277(00)00123-2",
+  "url": "https://doi.org/10.1016/S0010-0277(00)00123-2",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l1"
+  ]
+ },
+ {
+  "id": "mashour2020",
+  "type": "paper",
+  "authors": "Mashour, G. A., Roelfsema, P., Changeux, J.-P., & Dehaene, S.",
+  "year": 2020,
+  "title": "Conscious processing and the global neuronal workspace hypothesis",
+  "venue": "Neuron 105(5)",
+  "doi": "10.1016/j.neuron.2020.01.026",
+  "url": "https://doi.org/10.1016/j.neuron.2020.01.026",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l1"
+  ]
+ },
+ {
+  "id": "cogitate2025",
+  "type": "paper",
+  "authors": "Cogitate Consortium",
+  "year": 2025,
+  "title": "Adversarial testing of global neuronal workspace and integrated information theories of consciousness",
+  "venue": "Nature 642",
+  "doi": "10.1038/s41586-025-08888-1",
+  "url": "https://www.nature.com/articles/s41586-025-08888-1",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l1",
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "tononi2004",
+  "type": "paper",
+  "authors": "Tononi, G.",
+  "year": 2004,
+  "title": "An information integration theory of consciousness",
+  "venue": "BMC Neuroscience 5:42",
+  "doi": "10.1186/1471-2202-5-42",
+  "url": "https://doi.org/10.1186/1471-2202-5-42",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "fleming2023",
+  "type": "paper",
+  "authors": "Fleming, S. et al.",
+  "year": 2023,
+  "title": "The Integrated Information Theory of Consciousness as Pseudoscience (preprint; title from memory)",
+  "venue": "PsyArXiv",
+  "doi": "10.31234/osf.io/zsr78",
+  "url": "https://doi.org/10.31234/osf.io/zsr78",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "klincewicz2025",
+  "type": "paper",
+  "authors": "Klincewicz, M., Cheng, T., Schmitz, M., Sebastian, M. A., Snyder, J. S., and the IIT-Concerned group (long signatory list)",
+  "year": 2025,
+  "title": "What makes a theory of consciousness unscientific?",
+  "venue": "Nature Neuroscience 28, 689-693",
+  "doi": "10.1038/s41593-025-01881-x",
+  "url": "https://doi.org/10.1038/s41593-025-01881-x",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l2"
+  ]
+ },
+ {
+  "id": "sethbayne2022",
+  "type": "paper",
+  "authors": "Seth, A. K., & Bayne, T.",
+  "year": 2022,
+  "title": "Theories of consciousness",
+  "venue": "Nature Reviews Neuroscience 23",
+  "doi": "10.1038/s41583-022-00587-4",
+  "url": "https://doi.org/10.1038/s41583-022-00587-4",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l1",
+   "w3-l2",
+   "w3-l3",
+   "w7-l3"
+  ]
+ },
+ {
+  "id": "rosenthal2005",
+  "type": "book",
+  "authors": "Rosenthal, D. M.",
+  "year": 2005,
+  "title": "Consciousness and Mind",
+  "venue": "Oxford University Press",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "frankish2016",
+  "type": "paper",
+  "authors": "Frankish, K.",
+  "year": 2016,
+  "title": "Illusionism as a theory of consciousness",
+  "venue": "Journal of Consciousness Studies 23(11-12)",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "dennett1988",
+  "type": "chapter",
+  "authors": "Dennett, D. C.",
+  "year": 1988,
+  "title": "Quining qualia",
+  "venue": "In Marcel & Bisiach (eds), Consciousness in Contemporary Science",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": false,
+  "lessons": [
+   "w3-l3"
+  ]
+ },
+ {
+  "id": "frankfurt1969",
+  "type": "paper",
+  "authors": "Frankfurt, H. G.",
+  "year": 1969,
+  "title": "Alternate possibilities and moral responsibility",
+  "venue": "The Journal of Philosophy 66(23)",
+  "doi": "10.2307/2023833",
+  "url": "https://doi.org/10.2307/2023833",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "vaninwagen1983",
+  "type": "book",
+  "authors": "van Inwagen, P.",
+  "year": 1983,
+  "title": "An Essay on Free Will",
+  "venue": "Oxford University Press",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "kane1996",
+  "type": "book",
+  "authors": "Kane, R.",
+  "year": 1996,
+  "title": "The Significance of Free Will",
+  "venue": "Oxford University Press",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l1"
+  ]
+ },
+ {
+  "id": "libet1983",
+  "type": "paper",
+  "authors": "Libet, B., Gleason, C. A., Wright, E. W., & Pearl, D. K.",
+  "year": 1983,
+  "title": "Time of conscious intention to act in relation to onset of cerebral activity (readiness-potential)",
+  "venue": "Brain 106(3)",
+  "doi": "10.1093/brain/106.3.623",
+  "url": "https://doi.org/10.1093/brain/106.3.623",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "soon2008",
+  "type": "paper",
+  "authors": "Soon, C. S., Brass, M., Heinze, H.-J., & Haynes, J.-D.",
+  "year": 2008,
+  "title": "Unconscious determinants of free decisions in the human brain",
+  "venue": "Nature Neuroscience 11(5)",
+  "doi": "10.1038/nn.2112",
+  "url": "https://doi.org/10.1038/nn.2112",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "schurger2012",
+  "type": "paper",
+  "authors": "Schurger, A., Sitt, J. D., & Dehaene, S.",
+  "year": 2012,
+  "title": "An accumulator model for spontaneous neural activity prior to self-initiated movement",
+  "venue": "PNAS 109(42)",
+  "doi": "10.1073/pnas.1210467109",
+  "url": "https://doi.org/10.1073/pnas.1210467109",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "maoz2019",
+  "type": "paper",
+  "authors": "Maoz, U., Yaffe, G., Koch, C., & Mudrik, L.",
+  "year": 2019,
+  "title": "Neural precursors of decisions that matter: an ERP study of deliberate and arbitrary choice",
+  "venue": "eLife 8:e39787",
+  "doi": "10.7554/eLife.39787",
+  "url": "https://elifesciences.org/articles/39787",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "nicholsknobe2007",
+  "type": "paper",
+  "authors": "Nichols, S., & Knobe, J.",
+  "year": 2007,
+  "title": "Moral responsibility and determinism: the cognitive science of folk intuitions",
+  "venue": "Noûs 41(4)",
+  "doi": "10.1111/j.1468-0068.2007.00666.x",
+  "url": "https://doi.org/10.1111/j.1468-0068.2007.00666.x",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "vohs2008",
+  "type": "paper",
+  "authors": "Vohs, K. D., & Schooler, J. W.",
+  "year": 2008,
+  "title": "The value of believing in free will: encouraging a belief in determinism increases cheating",
+  "venue": "Psychological Science 19(1)",
+  "doi": "10.1111/j.1467-9280.2008.02045.x",
+  "url": "https://doi.org/10.1111/j.1467-9280.2008.02045.x",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "buttrick2020",
+  "type": "paper",
+  "authors": "Buttrick, N. R. et al.",
+  "year": 2020,
+  "title": "Many Labs 5: Registered replication of Vohs and Schooler (2008), Experiment 1",
+  "venue": "Advances in Methods and Practices in Psychological Science 3(3)",
+  "doi": "10.1177/2515245920917931",
+  "url": "https://doi.org/10.1177/2515245920917931",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "nadelhoffer2020",
+  "type": "paper",
+  "authors": "Nadelhoffer, T., Shepard, J., Crone, D. L., Everett, J. A. C., Earp, B. D., & Levy, N.",
+  "year": 2020,
+  "title": "Does encouraging a belief in determinism increase cheating? Reconsidering the value of believing in free will",
+  "venue": "Cognition 203, 104342",
+  "doi": "10.1016/j.cognition.2020.104342",
+  "url": "https://doi.org/10.1016/j.cognition.2020.104342",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "reid1785",
+  "type": "book",
+  "authors": "Reid, T.",
+  "year": 1785,
+  "title": "Essays on the Intellectual Powers of Man",
+  "venue": "",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "parfit1971",
+  "type": "paper",
+  "authors": "Parfit, D.",
+  "year": 1971,
+  "title": "Personal identity",
+  "venue": "The Philosophical Review 80(1)",
+  "doi": "10.2307/2184309",
+  "url": "https://doi.org/10.2307/2184309",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l1",
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "parfit1984",
+  "type": "book",
+  "authors": "Parfit, D.",
+  "year": 1984,
+  "title": "Reasons and Persons",
+  "venue": "Oxford University Press",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "williams1970",
+  "type": "paper",
+  "authors": "Williams, B.",
+  "year": 1970,
+  "title": "The self and the future",
+  "venue": "The Philosophical Review 79(2)",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": false,
+  "lessons": [
+   "w5-l1"
+  ]
+ },
+ {
+  "id": "nicholsbruno2010",
+  "type": "paper",
+  "authors": "Nichols, S., & Bruno, M.",
+  "year": 2010,
+  "title": "Intuitions about personal identity: an empirical study",
+  "venue": "Philosophical Psychology 23(3)",
+  "doi": null,
+  "url": "https://experts.arizona.edu/en/publications/intuitions-about-personal-identity-an-empirical-study/",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l1",
+   "w5-l2"
+  ]
+ },
+ {
+  "id": "hume1739",
+  "type": "book",
+  "authors": "Hume, D.",
+  "year": 1739,
+  "title": "A Treatise of Human Nature, I.iv.6",
+  "venue": "",
+  "doi": null,
+  "url": null,
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "dennett1992",
+  "type": "chapter",
+  "authors": "Dennett, D. C.",
+  "year": 1992,
+  "title": "The self as a center of narrative gravity",
+  "venue": "In Kessel et al. (eds), Self and Consciousness",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": false,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "strohminger2014",
+  "type": "paper",
+  "authors": "Strohminger, N., & Nichols, S.",
+  "year": 2014,
+  "title": "The essential moral self",
+  "venue": "Cognition 131(1)",
+  "doi": "10.1016/j.cognition.2013.12.005",
+  "url": "https://doi.org/10.1016/j.cognition.2013.12.005",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "strawson2004",
+  "type": "paper",
+  "authors": "Strawson, G.",
+  "year": 2004,
+  "title": "Against narrativity",
+  "venue": "Ratio 17(4), 428-452",
+  "doi": "10.1111/j.1467-9329.2004.00264.x",
+  "url": "https://doi.org/10.1111/j.1467-9329.2004.00264.x",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "wimmer1983",
+  "type": "paper",
+  "authors": "Wimmer, H., & Perner, J.",
+  "year": 1983,
+  "title": "Beliefs about beliefs: representation and constraining function of wrong beliefs in young children's understanding of deception",
+  "venue": "Cognition 13(1)",
+  "doi": "10.1016/0010-0277(83)90004-5",
+  "url": "https://doi.org/10.1016/0010-0277(83)90004-5",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l1"
+  ]
+ },
+ {
+  "id": "onishi2005",
+  "type": "paper",
+  "authors": "Onishi, K. H., & Baillargeon, R.",
+  "year": 2005,
+  "title": "Do 15-month-old infants understand false beliefs?",
+  "venue": "Science 308(5719)",
+  "doi": "10.1126/science.1107621",
+  "url": "https://doi.org/10.1126/science.1107621",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l1"
+  ]
+ },
+ {
+  "id": "premack1978",
+  "type": "paper",
+  "authors": "Premack, D., & Woodruff, G.",
+  "year": 1978,
+  "title": "Does the chimpanzee have a theory of mind?",
+  "venue": "Behavioral and Brain Sciences 1(4)",
+  "doi": "10.1017/S0140525X00076512",
+  "url": "https://doi.org/10.1017/S0140525X00076512",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l1",
+   "w6-l2"
+  ]
+ },
+ {
+  "id": "gallup1970",
+  "type": "paper",
+  "authors": "Gallup, G. G.",
+  "year": 1970,
+  "title": "Chimpanzees: self-recognition",
+  "venue": "Science 167(3914)",
+  "doi": "10.1126/science.167.3914.86",
+  "url": "https://doi.org/10.1126/science.167.3914.86",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l2"
+  ]
+ },
+ {
+  "id": "kohda2019",
+  "type": "paper",
+  "authors": "Kohda, M. et al.",
+  "year": 2019,
+  "title": "If a fish can pass the mark test, what are the implications for consciousness and self-awareness testing in animals?",
+  "venue": "PLOS Biology 17(2)",
+  "doi": "10.1371/journal.pbio.3000021",
+  "url": "https://doi.org/10.1371/journal.pbio.3000021",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w6-l2"
+  ]
+ },
+ {
+  "id": "cambridge2012",
+  "type": "web",
+  "authors": "Low, P. et al.",
+  "year": 2012,
+  "title": "The Cambridge Declaration on Consciousness",
+  "venue": "Francis Crick Memorial Conference, Cambridge",
+  "doi": null,
+  "url": "https://fcmconference.org/img/CambridgeDeclarationOnConsciousness.pdf",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w6-l3"
+  ]
+ },
+ {
+  "id": "nydeclaration2024",
+  "type": "web",
+  "authors": "Andrews, K., Birch, J., Sebo, J. et al.",
+  "year": 2024,
+  "title": "New York Declaration on Animal Consciousness",
+  "venue": "NYU conference, 19 April 2024",
+  "doi": null,
+  "url": "https://sites.google.com/nyu.edu/nydeclaration/declaration",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w6-l3"
+  ]
+ },
+ {
+  "id": "birch2024",
+  "type": "book",
+  "authors": "Birch, J.",
+  "year": 2024,
+  "title": "The Edge of Sentience: Risk and Precaution in Humans, Other Animals, and AI",
+  "venue": "Oxford University Press",
+  "doi": "10.1093/9780191966729.001.0001",
+  "url": "https://doi.org/10.1093/9780191966729.001.0001",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w6-l3",
+   "w7-l3"
+  ]
+ },
+ {
+  "id": "turing1950",
+  "type": "paper",
+  "authors": "Turing, A. M.",
+  "year": 1950,
+  "title": "Computing machinery and intelligence",
+  "venue": "Mind 59(236)",
+  "doi": "10.1093/mind/LIX.236.433",
+  "url": "https://doi.org/10.1093/mind/LIX.236.433",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w7-l1"
+  ]
+ },
+ {
+  "id": "jonesbergen2025",
+  "type": "paper",
+  "authors": "Jones, C. R., & Bergen, B. K.",
+  "year": 2025,
+  "title": "Large language models pass the Turing test",
+  "venue": "arXiv:2503.23674",
+  "doi": "10.48550/arXiv.2503.23674",
+  "url": "https://arxiv.org/abs/2503.23674",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w7-l1",
+   "w7-l3"
+  ]
+ },
+ {
+  "id": "weizenbaum1966",
+  "type": "paper",
+  "authors": "Weizenbaum, J.",
+  "year": 1966,
+  "title": "ELIZA: a computer program for the study of natural language communication between man and machine",
+  "venue": "Communications of the ACM 9(1), 36-45",
+  "doi": "10.1145/365153.365168",
+  "url": "https://doi.org/10.1145/365153.365168",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w7-l1"
+  ]
+ },
+ {
+  "id": "searle1980",
+  "type": "paper",
+  "authors": "Searle, J. R.",
+  "year": 1980,
+  "title": "Minds, brains, and programs",
+  "venue": "Behavioral and Brain Sciences 3(3)",
+  "doi": "10.1017/S0140525X00005756",
+  "url": "https://doi.org/10.1017/S0140525X00005756",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w7-l2"
+  ]
+ },
+ {
+  "id": "butlin2023",
+  "type": "paper",
+  "authors": "Butlin, P. et al.",
+  "year": 2023,
+  "title": "Consciousness in artificial intelligence: insights from the science of consciousness",
+  "venue": "arXiv:2308.08708",
+  "doi": null,
+  "url": "https://arxiv.org/abs/2308.08708",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w7-l3"
+  ]
+ },
+ {
+  "id": "bender2021",
+  "type": "paper",
+  "authors": "Bender, E. M., Gebru, T., McMillan-Major, A., & Shmitchell, S.",
+  "year": 2021,
+  "title": "On the dangers of stochastic parrots: can language models be too big?",
+  "venue": "Proceedings of FAccT 2021",
+  "doi": "10.1145/3442188.3445922",
+  "url": "https://doi.org/10.1145/3442188.3445922",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w7-l3"
+  ]
+ },
+ {
+  "id": "chalmers2023",
+  "type": "paper",
+  "authors": "Chalmers, D. J.",
+  "year": 2023,
+  "title": "Could a large language model be conscious?",
+  "venue": "arXiv:2303.07103",
+  "doi": null,
+  "url": "https://arxiv.org/abs/2303.07103",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w7-l3"
+  ]
+ },
+ {
+  "id": "gregory2022",
+  "type": "paper",
+  "authors": "Gregory, D., Hendrickx, M., & Turner, C.",
+  "year": 2022,
+  "title": "Who knows what Mary knew? An experimental study",
+  "venue": "Philosophical Psychology 35(4), 522-545",
+  "doi": "10.1080/09515089.2021.2001448",
+  "url": "https://doi.org/10.1080/09515089.2021.2001448",
+  "open_access": false,
+  "verified": false,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "thaler2011",
+  "type": "paper",
+  "authors": "Thaler, L., Arnott, S. R., & Goodale, M. A.",
+  "year": 2011,
+  "title": "Neural correlates of natural human echolocation in early and late blind echolocation experts",
+  "venue": "PLoS ONE 6(5), e20162",
+  "doi": "10.1371/journal.pone.0020162",
+  "url": "https://doi.org/10.1371/journal.pone.0020162",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "bode2011",
+  "type": "paper",
+  "authors": "Bode, S., He, A. H., Soon, C. S., Trampel, R., Turner, R., & Haynes, J.-D.",
+  "year": 2011,
+  "title": "Tracking the unconscious generation of free decisions using ultra-high field fMRI",
+  "venue": "PLoS ONE 6, e21612",
+  "doi": "10.1371/journal.pone.0021612",
+  "url": "https://doi.org/10.1371/journal.pone.0021612",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "schurger2021",
+  "type": "paper",
+  "authors": "Schurger, A., Hu, P., Pak, J., & Roskies, A. L.",
+  "year": 2021,
+  "title": "What is the readiness potential?",
+  "venue": "Trends in Cognitive Sciences 25, 558-570",
+  "doi": "10.1016/j.tics.2021.04.001",
+  "url": "https://doi.org/10.1016/j.tics.2021.04.001",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w4-l2"
+  ]
+ },
+ {
+  "id": "genschow2023",
+  "type": "paper",
+  "authors": "Genschow, O., Cracco, E., Schneider, J., Protzko, J., Wisniewski, D., Brass, M., & Schooler, J. W.",
+  "year": 2023,
+  "title": "Manipulating belief in free will and its downstream consequences: a meta-analysis",
+  "venue": "Personality and Social Psychology Review",
+  "doi": null,
+  "url": null,
+  "open_access": false,
+  "verified": false,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "sarkissian2010",
+  "type": "paper",
+  "authors": "Sarkissian, H. et al.",
+  "year": 2010,
+  "title": "Is belief in free will a cultural universal?",
+  "venue": "Mind & Language 25(3), 346-358",
+  "doi": "10.1111/j.1468-0017.2010.01393.x",
+  "url": "https://doi.org/10.1111/j.1468-0017.2010.01393.x",
+  "open_access": false,
+  "verified": false,
+  "lessons": [
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "strohminger2015",
+  "type": "paper",
+  "authors": "Strohminger, N., & Nichols, S.",
+  "year": 2015,
+  "title": "Neurodegeneration and identity",
+  "venue": "Psychological Science 26(9), 1469-1479",
+  "doi": "10.1177/0956797615592381",
+  "url": "https://doi.org/10.1177/0956797615592381",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w5-l3"
+  ]
+ },
+ {
+  "id": "wellman2001",
+  "type": "paper",
+  "authors": "Wellman, H. M., Cross, D., & Watson, J.",
+  "year": 2001,
+  "title": "Meta-analysis of theory-of-mind development: the truth about false belief",
+  "venue": "Child Development 72, 655-684",
+  "doi": "10.1111/1467-8624.00304",
+  "url": "https://doi.org/10.1111/1467-8624.00304",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l1"
+  ]
+ },
+ {
+  "id": "krupenye2016",
+  "type": "paper",
+  "authors": "Krupenye, C., Kano, F., Hirata, S., Call, J., & Tomasello, M.",
+  "year": 2016,
+  "title": "Great apes anticipate that other individuals will act according to false beliefs",
+  "venue": "Science 354, 110-114",
+  "doi": "10.1126/science.aaf8110",
+  "url": "https://doi.org/10.1126/science.aaf8110",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l2"
+  ]
+ },
+ {
+  "id": "bateson2011",
+  "type": "paper",
+  "authors": "Bateson, M., Desire, S., Gartside, S. E., & Wright, G. A.",
+  "year": 2011,
+  "title": "Agitated honeybees exhibit pessimistic cognitive biases",
+  "venue": "Current Biology 21, 1070-1073",
+  "doi": "10.1016/j.cub.2011.05.017",
+  "url": "https://doi.org/10.1016/j.cub.2011.05.017",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w6-l3"
+  ]
+ },
+ {
+  "id": "block1981",
+  "type": "paper",
+  "authors": "Block, N.",
+  "year": 1981,
+  "title": "Psychologism and behaviorism",
+  "venue": "The Philosophical Review 90(1), 5-43",
+  "doi": "10.2307/2184371",
+  "url": "https://doi.org/10.2307/2184371",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w7-l1"
+  ]
+ },
+ {
+  "id": "cova2021",
+  "type": "paper",
+  "authors": "Cova, F. et al.",
+  "year": 2021,
+  "title": "Estimating the reproducibility of experimental philosophy",
+  "venue": "Review of Philosophy and Psychology",
+  "doi": "10.1007/s13164-018-0400-9",
+  "url": "https://doi.org/10.1007/s13164-018-0400-9",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l2",
+   "w4-l3"
+  ]
+ },
+ {
+  "id": "nichols_knobe_reprint",
+  "type": "web",
+  "authors": "Nichols, S., & Knobe, J.",
+  "year": 2007,
+  "title": "Moral responsibility and determinism (reprint in Philosophers Annual 27)",
+  "venue": "Philosophers Annual",
+  "doi": null,
+  "url": "https://philosophersannual.org/pa27articles/nicholsknobe.pdf",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w4-l3"
+  ]
+ }
+]

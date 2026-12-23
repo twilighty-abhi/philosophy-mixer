@@ -1,0 +1,1122 @@
+[
+ {
+  "id": "roediger2006",
+  "type": "paper",
+  "authors": "Roediger, H. L., & Karpicke, J. D.",
+  "year": 2006,
+  "title": "Test-enhanced learning: Taking memory tests improves long-term retention",
+  "venue": "Psychological Science 17(3)",
+  "doi": "10.1111/j.1467-9280.2006.01693.x",
+  "url": "https://doi.org/10.1111/j.1467-9280.2006.01693.x",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "karpicke2008",
+  "type": "paper",
+  "authors": "Karpicke, J. D., & Roediger, H. L.",
+  "year": 2008,
+  "title": "The critical importance of retrieval for learning",
+  "venue": "Science 319",
+  "doi": "10.1126/science.1152408",
+  "url": "https://doi.org/10.1126/science.1152408",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "karpicke2011",
+  "type": "paper",
+  "authors": "Karpicke, J. D., & Blunt, J. R.",
+  "year": 2011,
+  "title": "Retrieval practice produces more learning than elaborative studying with concept mapping",
+  "venue": "Science 331",
+  "doi": "10.1126/science.1199327",
+  "url": "https://doi.org/10.1126/science.1199327",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "cepeda2006",
+  "type": "paper",
+  "authors": "Cepeda, N. J., Pashler, H., Vul, E., Wixted, J. T., & Rohrer, D.",
+  "year": 2006,
+  "title": "Distributed practice in verbal recall tasks: A review and quantitative synthesis",
+  "venue": "Psychological Bulletin 132(3)",
+  "doi": "10.1037/0033-2909.132.3.354",
+  "url": "https://escholarship.org/content/qt3rr6q10c/qt3rr6q10c.pdf",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "cepeda2008",
+  "type": "paper",
+  "authors": "Cepeda, N. J., Vul, E., Rohrer, D., Wixted, J. T., & Pashler, H.",
+  "year": 2008,
+  "title": "Spacing effects in learning: A temporal ridgeline of optimal retention",
+  "venue": "Psychological Science 19(11)",
+  "doi": "10.1111/j.1467-9280.2008.02209.x",
+  "url": "https://doi.org/10.1111/j.1467-9280.2008.02209.x",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "rowland2014",
+  "type": "paper",
+  "authors": "Rowland, C. A.",
+  "year": 2014,
+  "title": "The effect of testing versus restudy on retention: A meta-analytic review of the testing effect",
+  "venue": "Psychological Bulletin 140(6)",
+  "doi": "10.1037/a0037559",
+  "url": "https://doi.org/10.1037/a0037559",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "adesope2017",
+  "type": "paper",
+  "authors": "Adesope, O. O., Trevisan, D. A., & Sundararajan, N.",
+  "year": 2017,
+  "title": "Rethinking the use of tests: A meta-analysis of practice testing",
+  "venue": "Review of Educational Research 87(3)",
+  "doi": "10.3102/0034654316689306",
+  "url": "https://doi.org/10.3102/0034654316689306",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "dunlosky2013",
+  "type": "paper",
+  "authors": "Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J., & Willingham, D. T.",
+  "year": 2013,
+  "title": "Improving students' learning with effective learning techniques",
+  "venue": "Psychological Science in the Public Interest 14(1)",
+  "doi": "10.1177/1529100612453266",
+  "url": "https://doi.org/10.1177/1529100612453266",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l1",
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "bjork2011",
+  "type": "chapter",
+  "authors": "Bjork, E. L., & Bjork, R. A.",
+  "year": 2011,
+  "title": "Making things hard on yourself, but in a good way: Creating desirable difficulties to enhance learning",
+  "venue": "In Psychology and the Real World (Worth Publishers)",
+  "url": "https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/04/EBjork_RBjork_2011.pdf",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1",
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "murre2015",
+  "type": "paper",
+  "authors": "Murre, J. M. J., & Dros, J.",
+  "year": 2015,
+  "title": "Replication and analysis of Ebbinghaus' forgetting curve",
+  "venue": "PLOS ONE",
+  "doi": "10.1371/journal.pone.0120644",
+  "url": "https://doi.org/10.1371/journal.pone.0120644",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "ebbinghaus1885",
+  "type": "book",
+  "authors": "Ebbinghaus, H.",
+  "year": 1885,
+  "title": "Uber das Gedachtnis (English translation: Memory: A Contribution to Experimental Psychology, 1913)",
+  "venue": "Duncker and Humblot",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ],
+  "url": "https://archive.org/details/berdasgedcht00ebbi"
+ },
+ {
+  "id": "learninghowtolearn",
+  "type": "web",
+  "authors": "Oakley, B., & Sejnowski, T.",
+  "year": null,
+  "title": "Learning How to Learn (Coursera course)",
+  "venue": "Coursera (Deep Teaching Solutions)",
+  "url": "https://www.coursera.org/learn/learning-how-to-learn",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l1"
+  ]
+ },
+ {
+  "id": "kornell2008",
+  "type": "paper",
+  "authors": "Kornell, N., & Bjork, R. A.",
+  "year": 2008,
+  "title": "Learning concepts and categories: Is spacing the 'enemy of induction'?",
+  "venue": "Psychological Science 19(6)",
+  "doi": "10.1111/j.1467-9280.2008.02127.x",
+  "url": "https://doi.org/10.1111/j.1467-9280.2008.02127.x",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "rohrer2007",
+  "type": "paper",
+  "authors": "Rohrer, D., & Taylor, K.",
+  "year": 2007,
+  "title": "The shuffling of mathematics problems improves learning",
+  "venue": "Instructional Science 35",
+  "doi": "10.1007/s11251-007-9015-8",
+  "url": "https://doi.org/10.1007/s11251-007-9015-8",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "rohrer2015",
+  "type": "paper",
+  "authors": "Rohrer, D., Dedrick, R. F., & Stershic, S.",
+  "year": 2015,
+  "title": "Interleaved practice improves mathematics learning",
+  "venue": "Journal of Educational Psychology 107(3)",
+  "doi": "10.1037/edu0000001",
+  "url": "https://doi.org/10.1037/edu0000001",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "brunmair2019",
+  "type": "paper",
+  "authors": "Brunmair, M., & Richter, T.",
+  "year": 2019,
+  "title": "Similarity matters: A meta-analysis of interleaved learning and its moderators",
+  "venue": "Psychological Bulletin 145(11)",
+  "doi": "10.1037/bul0000209",
+  "url": "https://doi.org/10.1037/bul0000209",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "pashler2008",
+  "type": "paper",
+  "authors": "Pashler, H., McDaniel, M., Rohrer, D., & Bjork, R.",
+  "year": 2008,
+  "title": "Learning styles: Concepts and evidence",
+  "venue": "Psychological Science in the Public Interest 9(3)",
+  "doi": "10.1111/j.1539-6053.2009.01038.x",
+  "url": "https://doi.org/10.1111/j.1539-6053.2009.01038.x",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "rogowsky2015",
+  "type": "paper",
+  "authors": "Rogowsky, B. A., Calhoun, B. M., & Tallal, P.",
+  "year": 2015,
+  "title": "Matching learning style to instructional method: Effects on comprehension",
+  "venue": "Journal of Educational Psychology 107(1)",
+  "doi": "10.1037/a0037478",
+  "url": "https://zenodo.org/records/977853",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "deslauriers2019",
+  "type": "paper",
+  "authors": "Deslauriers, L., McCarty, L. S., Miller, K., Callaghan, K., & Kestin, G.",
+  "year": 2019,
+  "title": "Measuring actual learning versus feeling of learning in response to being actively engaged in the classroom",
+  "venue": "PNAS 116(39)",
+  "doi": "10.1073/pnas.1821936116",
+  "url": "https://doi.org/10.1073/pnas.1821936116",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "yan2016",
+  "type": "paper",
+  "authors": "Yan, V. X., Bjork, E. L., & Bjork, R. A.",
+  "year": 2016,
+  "title": "On the difficulty of mending metacognitive illusions",
+  "venue": "Journal of Experimental Psychology: General 145(7)",
+  "doi": "10.1037/xge0000177",
+  "url": "https://doi.org/10.1037/xge0000177",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "keshav2007",
+  "type": "paper",
+  "authors": "Keshav, S.",
+  "year": 2007,
+  "title": "How to read a paper",
+  "venue": "ACM SIGCOMM Computer Communication Review 37(3)",
+  "doi": "10.1145/1273445.1273458",
+  "url": "https://doi.org/10.1145/1273445.1273458",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w1-l3"
+  ]
+ },
+ {
+  "id": "ioannidis2005",
+  "type": "paper",
+  "authors": "Ioannidis, J. P. A.",
+  "year": 2005,
+  "title": "Why most published research findings are false",
+  "venue": "PLoS Medicine 2(8)",
+  "doi": "10.1371/journal.pmed.0020124",
+  "url": "https://doi.org/10.1371/journal.pmed.0020124",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l3",
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "scheel2021",
+  "type": "paper",
+  "authors": "Scheel, A. M., Schijen, M. R. M. J., & Lakens, D.",
+  "year": 2021,
+  "title": "An excess of positive results: Comparing the standard psychology literature with Registered Reports",
+  "venue": "Advances in Methods and Practices in Psychological Science 4(2)",
+  "doi": "10.1177/25152459211007467",
+  "url": "https://journals.sagepub.com/doi/pdf/10.1177/25152459211007467",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l3",
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "openstax_psych2e",
+  "type": "book",
+  "authors": "Spielman, R. M., et al.",
+  "year": 2020,
+  "title": "Psychology 2e (OpenStax), chapter 2: Psychological research",
+  "venue": "OpenStax",
+  "url": "https://openstax.org/books/psychology-2e/pages/2-introduction",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l3",
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "lakens2022",
+  "type": "book",
+  "authors": "Lakens, D.",
+  "year": 2022,
+  "title": "Improving your statistical inferences",
+  "venue": "Online book (Zenodo)",
+  "doi": "10.5281/zenodo.6409077",
+  "url": "https://lakens.github.io/statistical_inferences/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l3",
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "wasserstein2016",
+  "type": "paper",
+  "authors": "Wasserstein, R. L., & Lazar, N. A.",
+  "year": 2016,
+  "title": "The ASA statement on p-values: Context, process, and purpose",
+  "venue": "The American Statistician 70(2)",
+  "doi": "10.1080/00031305.2016.1154108",
+  "url": "https://doi.org/10.1080/00031305.2016.1154108",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "cohen1992",
+  "type": "paper",
+  "authors": "Cohen, J.",
+  "year": 1992,
+  "title": "A power primer",
+  "venue": "Psychological Bulletin 112(1)",
+  "doi": "10.1037/0033-2909.112.1.155",
+  "url": "https://doi.org/10.1037/0033-2909.112.1.155",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "cohen1994",
+  "type": "paper",
+  "authors": "Cohen, J.",
+  "year": 1994,
+  "title": "The earth is round (p < .05)",
+  "venue": "American Psychologist 49(12)",
+  "doi": "10.1037/0003-066X.49.12.997",
+  "url": "https://doi.org/10.1037/0003-066X.49.12.997",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "cumming2014",
+  "type": "paper",
+  "authors": "Cumming, G.",
+  "year": 2014,
+  "title": "The new statistics: Why and how",
+  "venue": "Psychological Science 25(1)",
+  "doi": "10.1177/0956797613504966",
+  "url": "https://doi.org/10.1177/0956797613504966",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "hoekstra2014",
+  "type": "paper",
+  "authors": "Hoekstra, R., Morey, R. D., Rouder, J. N., & Wagenmakers, E.-J.",
+  "year": 2014,
+  "title": "Robust misinterpretation of confidence intervals",
+  "venue": "Psychonomic Bulletin & Review 21",
+  "doi": "10.3758/s13423-013-0572-3",
+  "url": "https://doi.org/10.3758/s13423-013-0572-3",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "morey2016",
+  "type": "paper",
+  "authors": "Morey, R. D., Hoekstra, R., Rouder, J. N., Lee, M. D., & Wagenmakers, E.-J.",
+  "year": 2016,
+  "title": "The fallacy of placing confidence in confidence intervals",
+  "venue": "Psychonomic Bulletin & Review 23",
+  "doi": "10.3758/s13423-015-0947-8",
+  "url": "https://doi.org/10.3758/s13423-015-0947-8",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "button2013",
+  "type": "paper",
+  "authors": "Button, K. S., Ioannidis, J. P. A., Mokrysz, C., et al.",
+  "year": 2013,
+  "title": "Power failure: Why small sample size undermines the reliability of neuroscience",
+  "venue": "Nature Reviews Neuroscience 14",
+  "doi": "10.1038/nrn3475",
+  "url": "https://doi.org/10.1038/nrn3475",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "gelman2006",
+  "type": "paper",
+  "authors": "Gelman, A., & Stern, H.",
+  "year": 2006,
+  "title": "The difference between 'significant' and 'not significant' is not itself statistically significant",
+  "venue": "The American Statistician 60(4)",
+  "doi": "10.1198/000313006X152649",
+  "url": "https://doi.org/10.1198/000313006X152649",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "nieuwenhuis2011",
+  "type": "paper",
+  "authors": "Nieuwenhuis, S., Forstmann, B. U., & Wagenmakers, E.-J.",
+  "year": 2011,
+  "title": "Erroneous analyses of interactions in neuroscience: A problem of significance",
+  "venue": "Nature Neuroscience 14",
+  "doi": "10.1038/nn.2886",
+  "url": "https://doi.org/10.1038/nn.2886",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "funder2019",
+  "type": "paper",
+  "authors": "Funder, D. C., & Ozer, D. J.",
+  "year": 2019,
+  "title": "Evaluating effect size in psychological research: Sense and nonsense",
+  "venue": "Advances in Methods and Practices in Psychological Science 2(2)",
+  "doi": "10.1177/2515245919847202",
+  "url": "https://doi.org/10.1177/2515245919847202",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "gignac2016",
+  "type": "paper",
+  "authors": "Gignac, G. E., & Szodorai, E. T.",
+  "year": 2016,
+  "title": "Effect size guidelines for individual differences researchers",
+  "venue": "Personality and Individual Differences 102",
+  "doi": "10.1016/j.paid.2016.06.069",
+  "url": "https://doi.org/10.1016/j.paid.2016.06.069",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "amrhein2019",
+  "type": "paper",
+  "authors": "Amrhein, V., Greenland, S., & McShane, B.",
+  "year": 2019,
+  "title": "Scientists rise up against statistical significance",
+  "venue": "Nature 567",
+  "doi": "10.1038/d41586-019-00857-9",
+  "url": "https://doi.org/10.1038/d41586-019-00857-9",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "gigerenzer2004",
+  "type": "paper",
+  "authors": "Gigerenzer, G.",
+  "year": 2004,
+  "title": "Mindless statistics",
+  "venue": "The Journal of Socio-Economics 33",
+  "doi": "10.1016/j.socec.2004.09.033",
+  "url": "https://doi.org/10.1016/j.socec.2004.09.033",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "altman1995",
+  "type": "paper",
+  "authors": "Altman, D. G., & Bland, J. M.",
+  "year": 1995,
+  "title": "Statistics notes: Absence of evidence is not evidence of absence",
+  "venue": "BMJ 311",
+  "doi": "10.1136/bmj.311.7003.485",
+  "url": "https://doi.org/10.1136/bmj.311.7003.485",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "hill1965",
+  "type": "paper",
+  "authors": "Hill, A. B.",
+  "year": 1965,
+  "title": "The environment and disease: Association or causation?",
+  "venue": "Proceedings of the Royal Society of Medicine 58(5)",
+  "doi": "10.1177/003591576505800503",
+  "url": "https://doi.org/10.1177/003591576505800503",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "bickel1975",
+  "type": "paper",
+  "authors": "Bickel, P. J., Hammel, E. A., & O'Connell, J. W.",
+  "year": 1975,
+  "title": "Sex bias in graduate admissions: Data from Berkeley",
+  "venue": "Science 187(4175)",
+  "doi": "10.1126/science.187.4175.398",
+  "url": "https://doi.org/10.1126/science.187.4175.398",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "messerli2012",
+  "type": "paper",
+  "authors": "Messerli, F. H.",
+  "year": 2012,
+  "title": "Chocolate consumption, cognitive function, and Nobel laureates",
+  "venue": "New England Journal of Medicine 367",
+  "doi": "10.1056/NEJMon1211064",
+  "url": "https://doi.org/10.1056/NEJMon1211064",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "rohrer2018",
+  "type": "paper",
+  "authors": "Rohrer, J. M.",
+  "year": 2018,
+  "title": "Thinking clearly about correlations and causation: Graphical causal models for observational data",
+  "venue": "Advances in Methods and Practices in Psychological Science 1(1)",
+  "doi": "10.1177/2515245917745629",
+  "url": "https://doi.org/10.1177/2515245917745629",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "hernan2018",
+  "type": "paper",
+  "authors": "Hernan, M. A.",
+  "year": 2018,
+  "title": "The C-word: Scientific euphemisms do not improve causal inference from observational data",
+  "venue": "American Journal of Public Health 108(5)",
+  "doi": "10.2105/AJPH.2018.304337",
+  "url": "https://doi.org/10.2105/AJPH.2018.304337",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "ranehill2015",
+  "type": "paper",
+  "authors": "Ranehill, E., Dreber, A., Johannesson, M., et al.",
+  "year": 2015,
+  "title": "Assessing the robustness of power posing: No effect on hormones and risk tolerance in a large sample of men and women",
+  "venue": "Psychological Science 26(5)",
+  "doi": "10.1177/0956797614553946",
+  "url": "https://doi.org/10.1177/0956797614553946",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "carney2010",
+  "type": "paper",
+  "authors": "Carney, D. R., Cuddy, A. J. C., & Yap, A. J.",
+  "year": 2010,
+  "title": "Power posing: Brief nonverbal displays affect neuroendocrine levels and risk tolerance",
+  "venue": "Psychological Science 21(10)",
+  "doi": "10.1177/0956797610383437",
+  "url": "https://doi.org/10.1177/0956797610383437",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "openscience2015",
+  "type": "paper",
+  "authors": "Open Science Collaboration",
+  "year": 2015,
+  "title": "Estimating the reproducibility of psychological science",
+  "venue": "Science 349(6251)",
+  "doi": "10.1126/science.aac4716",
+  "url": "https://discovery.dundee.ac.uk/ws/files/7385883/RPP_SCIENCE_2015.pdf",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "gilbert2016",
+  "type": "paper",
+  "authors": "Gilbert, D. T., King, G., Pettigrew, S., & Wilson, T. D.",
+  "year": 2016,
+  "title": "Comment on 'Estimating the reproducibility of psychological science'",
+  "venue": "Science 351(6277)",
+  "doi": "10.1126/science.aad7243",
+  "url": "https://doi.org/10.1126/science.aad7243",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "klein2014",
+  "type": "paper",
+  "authors": "Klein, R. A., Ratliff, K. A., Vianello, M., et al.",
+  "year": 2014,
+  "title": "Investigating variation in replicability: A 'Many Labs' replication project",
+  "venue": "Social Psychology 45(3)",
+  "doi": "10.1027/1864-9335/a000178",
+  "url": "https://doi.org/10.1027/1864-9335/a000178",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "klein2018",
+  "type": "paper",
+  "authors": "Klein, R. A., Vianello, M., Hasselman, F., et al.",
+  "year": 2018,
+  "title": "Many Labs 2: Investigating variation in replicability across samples and settings",
+  "venue": "Advances in Methods and Practices in Psychological Science 1(4)",
+  "doi": "10.1177/2515245918810225",
+  "url": "https://journals.sagepub.com/doi/pdf/10.1177/2515245918810225",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "camerer2018",
+  "type": "paper",
+  "authors": "Camerer, C. F., Dreber, A., Holzmeister, F., et al.",
+  "year": 2018,
+  "title": "Evaluating the replicability of social science experiments in Nature and Science between 2010 and 2015",
+  "venue": "Nature Human Behaviour 2",
+  "doi": "10.1038/s41562-018-0399-z",
+  "url": "https://doi.org/10.1038/s41562-018-0399-z",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "simmons2011",
+  "type": "paper",
+  "authors": "Simmons, J. P., Nelson, L. D., & Simonsohn, U.",
+  "year": 2011,
+  "title": "False-positive psychology: Undisclosed flexibility in data collection and analysis allows presenting anything as significant",
+  "venue": "Psychological Science 22(11)",
+  "doi": "10.1177/0956797611417632",
+  "url": "https://doi.org/10.1177/0956797611417632",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "bem2011",
+  "type": "paper",
+  "authors": "Bem, D. J.",
+  "year": 2011,
+  "title": "Feeling the future: Experimental evidence for anomalous retroactive influences on cognition and affect",
+  "venue": "Journal of Personality and Social Psychology 100(3)",
+  "doi": "10.1037/a0021524",
+  "url": "https://doi.org/10.1037/a0021524",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "wagenmakers2011",
+  "type": "paper",
+  "authors": "Wagenmakers, E.-J., Wetzels, R., Borsboom, D., & van der Maas, H. L. J.",
+  "year": 2011,
+  "title": "Why psychologists must change the way they analyze their data: The case of psi",
+  "venue": "Journal of Personality and Social Psychology 100(3)",
+  "doi": "10.1037/a0022790",
+  "url": "https://doi.org/10.1037/a0022790",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "doyen2012",
+  "type": "paper",
+  "authors": "Doyen, S., Klein, O., Pichon, C.-L., & Cleeremans, A.",
+  "year": 2012,
+  "title": "Behavioral priming: It's all in the mind, but whose mind?",
+  "venue": "PLoS ONE 7(1)",
+  "doi": "10.1371/journal.pone.0029081",
+  "url": "https://doi.org/10.1371/journal.pone.0029081",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "bargh1996",
+  "type": "paper",
+  "authors": "Bargh, J. A., Chen, M., & Burrows, L.",
+  "year": 1996,
+  "title": "Automaticity of social behavior: Direct effects of trait construct and stereotype activation on action",
+  "venue": "Journal of Personality and Social Psychology 71(2)",
+  "doi": "10.1037/0022-3514.71.2.230",
+  "url": "https://doi.org/10.1037/0022-3514.71.2.230",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "hagger2016",
+  "type": "paper",
+  "authors": "Hagger, M. S., Chatzisarantis, N. L. D., Alberts, H., et al.",
+  "year": 2016,
+  "title": "A multilab preregistered replication of the ego-depletion effect",
+  "venue": "Perspectives on Psychological Science 11(4)",
+  "doi": "10.1177/1745691616652873",
+  "url": "https://journals.sagepub.com/doi/pdf/10.1177/1745691616652873",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "nosek2018",
+  "type": "paper",
+  "authors": "Nosek, B. A., Ebersole, C. R., DeHaven, A. C., & Mellor, D. T.",
+  "year": 2018,
+  "title": "The preregistration revolution",
+  "venue": "PNAS 115(11)",
+  "doi": "10.1073/pnas.1708274114",
+  "url": "https://doi.org/10.1073/pnas.1708274114",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "kidwell2016",
+  "type": "paper",
+  "authors": "Kidwell, M. C., Lazarevic, L. B., Baranski, E., et al.",
+  "year": 2016,
+  "title": "Badges to acknowledge open practices: A simple, low-cost, effective method for increasing transparency",
+  "venue": "PLOS Biology 14(5)",
+  "doi": "10.1371/journal.pbio.1002456",
+  "url": "https://doi.org/10.1371/journal.pbio.1002456",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "baker2016",
+  "type": "paper",
+  "authors": "Baker, M.",
+  "year": 2016,
+  "title": "1,500 scientists lift the lid on reproducibility",
+  "venue": "Nature 533",
+  "doi": "10.1038/533452a",
+  "url": "https://doi.org/10.1038/533452a",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "kerr1998",
+  "type": "paper",
+  "authors": "Kerr, N. L.",
+  "year": 1998,
+  "title": "HARKing: Hypothesizing after the results are known",
+  "venue": "Personality and Social Psychology Review 2(3)",
+  "doi": "10.1207/s15327957pspr0203_4",
+  "url": "https://doi.org/10.1207/s15327957pspr0203_4",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "rosenthal1979",
+  "type": "paper",
+  "authors": "Rosenthal, R.",
+  "year": 1979,
+  "title": "The file drawer problem and tolerance for null results",
+  "venue": "Psychological Bulletin 86(3)",
+  "doi": "10.1037/0033-2909.86.3.638",
+  "url": "https://doi.org/10.1037/0033-2909.86.3.638",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "smaldino2016",
+  "type": "paper",
+  "authors": "Smaldino, P. E., & McElreath, R.",
+  "year": 2016,
+  "title": "The natural selection of bad science",
+  "venue": "Royal Society Open Science 3",
+  "doi": "10.1098/rsos.160384",
+  "url": "https://doi.org/10.1098/rsos.160384",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "munafo2017",
+  "type": "paper",
+  "authors": "Munafo, M. R., Nosek, B. A., Bishop, D. V. M., et al.",
+  "year": 2017,
+  "title": "A manifesto for reproducible science",
+  "venue": "Nature Human Behaviour 1",
+  "doi": "10.1038/s41562-016-0021",
+  "url": "https://doi.org/10.1038/s41562-016-0021",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "nosek2022",
+  "type": "paper",
+  "authors": "Nosek, B. A., Hardwicke, T. E., Moshontz, H., et al.",
+  "year": 2022,
+  "title": "Replicability, robustness, and reproducibility in psychological science",
+  "venue": "Annual Review of Psychology 73",
+  "doi": "10.1146/annurev-psych-020821-114157",
+  "url": "https://doi.org/10.1146/annurev-psych-020821-114157",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "veritasium2016",
+  "type": "web",
+  "authors": "Muller, D. (Veritasium)",
+  "year": null,
+  "title": "Is most published research wrong?",
+  "venue": "YouTube (video, 2016)",
+  "url": "https://www.youtube.com/watch?v=42QuXLucH3Q",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "nosek_prereg_webinar",
+  "type": "web",
+  "authors": "Nosek, B. A.",
+  "year": null,
+  "title": "Preregistration webinar (Health Research Alliance)",
+  "venue": "YouTube",
+  "url": "https://www.youtube.com/watch?v=PboPpcg6ik4",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "bjorklab_videos",
+  "type": "web",
+  "authors": "Bjork Learning and Forgetting Lab, UCLA",
+  "year": null,
+  "title": "Videos page",
+  "venue": "UCLA",
+  "url": "https://bjorklab.psych.ucla.edu/videos",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w1-l2"
+  ]
+ },
+ {
+  "id": "rpsychologist_cohend",
+  "type": "web",
+  "authors": "Magnusson, K.",
+  "year": null,
+  "title": "Interpreting Cohen's d (interactive visualisation)",
+  "venue": "rpsychologist.com",
+  "url": "https://rpsychologist.com/cohend/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l1"
+  ]
+ },
+ {
+  "id": "dagitty",
+  "type": "web",
+  "authors": "Textor, J., et al.",
+  "year": null,
+  "title": "DAGitty: causal diagram tool",
+  "venue": "dagitty.net",
+  "url": "https://www.dagitty.net/",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "vigen_spurious",
+  "type": "web",
+  "authors": "Vigen, T.",
+  "year": null,
+  "title": "Spurious correlations",
+  "venue": "tylervigen.com",
+  "url": "https://tylervigen.com/spurious-correlations",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ },
+ {
+  "id": "galak2012",
+  "type": "paper",
+  "authors": "Galak, J., LeBoeuf, R. A., Nelson, L. D., & Simmons, J. P.",
+  "year": 2012,
+  "title": "Correcting the past: Failures to replicate psi",
+  "venue": "Journal of Personality and Social Psychology 103(6)",
+  "doi": "10.1037/a0029709",
+  "url": "https://doi.org/10.1037/a0029709",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "vohs2021",
+  "type": "paper",
+  "authors": "Vohs, K. D., et al.",
+  "year": 2021,
+  "title": "A multisite preregistered paradigmatic test of the ego-depletion effect",
+  "venue": "Psychological Science 32(10)",
+  "doi": "10.1177/0956797621989733",
+  "url": "https://doi.org/10.1177/0956797621989733",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "protzko2023_retraction",
+  "type": "paper",
+  "authors": "Protzko, J., et al.",
+  "year": 2023,
+  "title": "High replicability of newly discovered social-behavioural findings is achievable (retracted September 2024)",
+  "venue": "Nature Human Behaviour",
+  "doi": "10.1038/s41562-023-01749-9",
+  "url": "https://doi.org/10.1038/s41562-024-01997-3",
+  "open_access": false,
+  "verified": true,
+  "lessons": [
+   "w2-l3"
+  ]
+ },
+ {
+  "id": "carney_position",
+  "type": "web",
+  "authors": "Carney, D. R.",
+  "year": null,
+  "title": "My position on power poses",
+  "venue": "Author-hosted statement (UC Berkeley)",
+  "url": "https://faculty.haas.berkeley.edu/dana_carney/pdf_my%20position%20on%20power%20poses.pdf",
+  "open_access": true,
+  "verified": true,
+  "lessons": [
+   "w2-l2"
+  ]
+ }
+]

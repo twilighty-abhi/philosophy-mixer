@@ -1,0 +1,66 @@
+# Module 0 glossary
+
+Format: **term**: definition. (lesson)
+
+## Learning science
+- **Retrieval practice**: actively pulling information out of memory (practice questions, blank-page recall, flashcards) instead of rereading. (w1-l1)
+- **Testing effect**: the boost to later memory from retrieving information compared with restudying it. (w1-l1)
+- **Spacing effect / distributed practice**: studying the same material over several sessions gives longer-lasting memory than one crammed session. (w1-l1)
+- **Massed practice**: all study done in one block, the opposite of spaced. (w1-l1)
+- **Forgetting curve**: the pattern, first described by Ebbinghaus, in which memory falls quickly after learning and then more slowly. (w1-l1)
+- **Retention interval**: the time between study and the test. (w1-l1)
+- **Metacognition**: thinking about your own thinking and learning. (w1-l1)
+- **Metacognitive illusion / fluency illusion**: a mistaken feeling about your own learning, such as believing smooth, easy rereading means you have learned. (w1-l1, w1-l2)
+- **Blocked practice**: finishing one topic or problem type before the next. (w1-l2)
+- **Interleaved practice**: mixing topics or problem types within one session. (w1-l2)
+- **Desirable difficulty**: an obstacle during study that slows practice but improves long-term retention and transfer. (w1-l2)
+- **Learning styles / meshing hypothesis**: the belief that teaching matched to a learner's preferred style improves learning; the evidence does not support it. (w1-l2)
+- **Transfer**: using what you learned in a new situation. (w1-l2)
+
+## Reading research
+- **Primary study**: a paper reporting new data. (w1-l3)
+- **Review / systematic review**: a summary of a literature; a systematic one uses an explicit, repeatable search. (w1-l3)
+- **Meta-analysis**: a statistical pooling of results from many studies. (w1-l3)
+- **Peer review**: checking of a paper by a few experts before publication; not a guarantee of truth. (w1-l3)
+- **Preprint**: a paper shared before peer review. (w1-l3)
+- **Three-pass method**: reading a paper in a quick scan, a careful read, then a deep rebuild. (w1-l3)
+- **Open access**: research that is free to read. (w1-l3)
+
+## Statistics
+- **Null hypothesis**: the default claim of no effect or no difference. (w2-l1)
+- **p-value**: how surprising the data would be if the null hypothesis (and the test's assumptions) were true; not the chance the result is a fluke. (w2-l1)
+- **Statistical significance**: a result with p below a chosen threshold, usually .05. (w2-l1)
+- **Effect size**: how big an effect is, independent of sample size. (w2-l1)
+- **Standard deviation**: a measure of how spread out scores are around the average. (w2-l1)
+- **Cohen's d**: a difference between group averages in standard deviation units. (w2-l1)
+- **Correlation coefficient (r)**: a number from -1 to 1 showing how strongly two measures move together. (w2-l1, w2-l2)
+- **Confidence interval (CI)**: a range from a method that captures the true value in a stated share (for example 95%) of repetitions; a plausible range that also shows precision. (w2-l1)
+- **Statistical power**: the chance a study detects a real effect of a given size. (w2-l1)
+- **Winner's curse**: significant results from underpowered studies tend to overstate the true effect. (w2-l1)
+- **False positive (Type I error)**: finding an effect that is not there. (w2-l1, w2-l3)
+- **False negative (Type II error)**: missing an effect that is there. (w2-l1)
+
+## Cause and correlation
+- **Confounding / confounder**: a third variable that influences both A and B. (w2-l2)
+- **Reverse causation**: B causes A rather than A causing B. (w2-l2)
+- **Selection bias / collider bias**: bias created by how people get into a sample, or by adjusting for a variable caused by two others. (w2-l2)
+- **Random assignment**: using chance to decide who gets which condition, so groups are alike on average. (w2-l2)
+- **Observational study**: a study that measures without assigning conditions. (w2-l2)
+- **Simpson's paradox**: a trend in subgroups that disappears or reverses when groups are combined. (w2-l2)
+- **Directed acyclic graph (DAG)**: a diagram with arrows from causes to effects, used to decide what to adjust for. (w2-l2)
+- **Mediator**: a variable on the path from cause to effect. (w2-l2)
+- **Hill's considerations**: criteria for judging whether an association is causal (strength, consistency, temporality, dose-response and others). (w2-l2)
+
+## Replication and open science
+- **Replication**: repeating a study to see if the result holds; direct (same methods) or conceptual (same idea, different methods). (w2-l3)
+- **Reproducibility vs replicability**: re-running the analysis on the same data versus getting the same result with new data. (w2-l3)
+- **Questionable research practices (QRPs)**: analysis or reporting choices that inflate false positives. (w2-l3)
+- **p-hacking**: trying analyses until p falls below .05 and reporting only that. (w2-l3)
+- **HARKing**: hypothesising after the results are known. (w2-l3)
+- **Publication bias / file-drawer problem**: null results go unpublished, making the literature look stronger. (w2-l3)
+- **Garden of forking paths**: many small analysis choices that, made after seeing the data, inflate false positives even without bad intent. (w2-l3)
+- **Preregistration**: time-stamping hypotheses and analysis plans before collecting data. (w2-l3)
+- **Registered Report**: a paper accepted for publication before results are known. (w2-l3)
+- **Open data / open materials / open code**: sharing data, study materials and analysis code. (w2-l3)
+- **Many Labs**: multi-site replication projects. (w2-l3)
+- **Evidence badges**: this course's labels (replicated, mixed, failed, disputed, not-tested) for how well a finding has held up. (w2-l3)

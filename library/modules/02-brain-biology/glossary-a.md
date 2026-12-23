@@ -1,0 +1,139 @@
+# Glossary, module 2 unit 2a (weeks 1-5)
+
+Format: **term**: plain definition (lesson that introduces it).
+
+## Week 1: neurons and signalling
+- **Neuron**: a nerve cell that receives, integrates and passes on signals (w1-l1).
+- **Neuron doctrine**: the idea that the nervous system is made of separate cells, not a continuous web (w1-l1).
+- **Soma**: the cell body of a neuron, holding the nucleus (w1-l1).
+- **Dendrite**: a branching extension that receives input (w1-l1).
+- **Dendritic spine**: a tiny bump on a dendrite where many synapses land (w1-l1).
+- **Axon**: the long output fibre of a neuron (w1-l1).
+- **Axon initial segment**: the start of the axon, where the neuron decides whether to fire (w1-l1).
+- **Axon terminal**: the end of an axon, where transmitter is released (w1-l1).
+- **Sensory neuron, motor neuron, interneuron**: neurons that carry information in, carry commands out, or link other neurons (w1-l1).
+- **Glia**: support cells of the nervous system, including astrocytes, oligodendrocytes and microglia (w1-l1).
+- **Astrocyte**: a glial cell that regulates the chemical environment and blood supply around neurons (w1-l1).
+- **Microglia**: immune cells of the brain that also prune synapses (w1-l1).
+- **Isotropic fractionator**: a method that counts cells by dissolving tissue into a suspension of nuclei (w1-l1).
+- **Ion**: an electrically charged atom, such as sodium (Na+) or potassium (K+) (w1-l2).
+- **Ion channel**: a membrane protein that lets particular ions through (w1-l2).
+- **Voltage-gated channel**: a channel that opens or closes depending on membrane voltage (w1-l2).
+- **Resting potential**: the steady voltage across a neuron's membrane when idle, about -70 mV (w1-l2).
+- **Sodium-potassium pump**: a protein that uses energy to move 3 Na+ out and 2 K+ in (w1-l2).
+- **Depolarisation / hyperpolarisation**: the membrane voltage becoming less or more negative (w1-l2).
+- **Graded potential**: a small local voltage change that fades with distance (w1-l2).
+- **Threshold**: the voltage at which a spike is triggered, about -55 mV (w1-l2).
+- **Action potential (spike)**: a brief, all-or-none wave of voltage change that travels along an axon (w1-l2).
+- **All-or-none rule**: a spike has fixed size; it either happens or does not (w1-l2).
+- **Refractory period**: a short time after a spike when a new spike is impossible or harder (w1-l2).
+- **Voltage clamp**: a technique holding membrane voltage steady to measure ion currents (w1-l2).
+- **Myelin**: fatty insulation wrapped around axons that speeds conduction (w1-l3).
+- **Oligodendrocyte / Schwann cell**: cells that make myelin in the central and peripheral nervous systems (w1-l3).
+- **Node of Ranvier**: a gap between myelin segments where spikes are regenerated (w1-l3).
+- **Saltatory conduction**: spikes jumping from node to node along a myelinated axon (w1-l3).
+- **Multiple sclerosis (MS)**: an autoimmune disease that damages central myelin (w1-l3).
+- **Rate coding**: representing stimulus strength by firing rate (w1-l3).
+- **Temporal coding**: representing information by precise spike timing (w1-l3).
+- **Population coding**: representing information by the pattern across many neurons (w1-l3).
+
+## Week 2: synapses and chemistry
+- **Synapse**: the junction where one neuron signals to another cell (w2-l1).
+- **Presynaptic / postsynaptic**: the sending and receiving side of a synapse (w2-l1).
+- **Synaptic cleft**: the tiny gap between the two cells (w2-l1).
+- **Vesicle**: a membrane packet that stores neurotransmitter (w2-l1).
+- **Neurotransmitter**: a chemical released by a neuron that acts on another cell through receptors (w2-l1).
+- **Receptor**: a protein that binds a transmitter and triggers a response (w2-l1).
+- **Reuptake**: removal of transmitter from the cleft back into the terminal or nearby cells (w2-l1).
+- **Quantal release**: transmitter release in packets, one vesicle at a time (w2-l1).
+- **Electrical synapse (gap junction)**: a direct physical link between two cells (w2-l1).
+- **EPSP / IPSP**: small voltage changes that push a neuron toward or away from firing (w2-l1).
+- **Spatial / temporal summation**: adding inputs from different places or from different moments (w2-l1).
+- **Co-transmission**: one neuron releasing more than one messenger (w2-l1).
+- **Glutamate**: the main excitatory transmitter (w2-l2).
+- **GABA**: the main inhibitory transmitter in the adult brain (w2-l2).
+- **Acetylcholine**: a transmitter at muscles and in attention and memory systems (w2-l2).
+- **Dopamine**: a transmitter for movement, reward learning and motivation (w2-l2).
+- **Serotonin (5-HT)**: a transmitter involved in mood, sleep, appetite and gut function (w2-l2).
+- **Noradrenaline**: a transmitter for arousal and alertness, from the locus coeruleus (w2-l2).
+- **Neuropeptide**: a transmitter made of a short chain of amino acids, such as endorphins (w2-l2).
+- **Neuromodulator**: a transmitter that changes how circuits respond over wide areas (w2-l2).
+- **Ionotropic receptor**: a receptor that is itself an ion channel; fast (w2-l2).
+- **Metabotropic receptor**: a receptor acting through internal chemical messengers; slower (w2-l2).
+- **Excitotoxicity**: nerve cell damage from too much glutamate activity (w2-l2).
+- **Agonist / antagonist**: a drug that activates or blocks a receptor (w2-l3).
+- **Reuptake inhibitor**: a drug that stops transmitter being cleared, such as an SSRI (w2-l3).
+- **Tolerance / withdrawal**: reduced effect with repeated use, and opposite effects on stopping (w2-l3).
+- **Reward prediction error**: the difference between expected and actual reward, signalled by dopamine neurons (w2-l3).
+- **Incentive salience ("wanting")**: the motivational pull of reward cues (w2-l3).
+- **Umbrella review**: a review of reviews (w2-l3).
+
+## Week 3: anatomy
+- **Brainstem**: medulla, pons and midbrain, controlling basic life functions (w3-l1).
+- **Cerebellum**: the "little brain" at the back, holding most neurons, key for movement coordination (w3-l1).
+- **Thalamus**: a relay station for sensory information to the cortex (w3-l1).
+- **Hypothalamus**: regulates body temperature, hunger, thirst and hormones (w3-l1).
+- **Basal ganglia**: deep structures involved in action selection and habits (w3-l1).
+- **Cerebral cortex**: the folded outer sheet of the brain (w3-l1).
+- **Gyrus / sulcus**: a ridge and a groove of the cortical folds (w3-l1).
+- **Grey matter / white matter**: cell-body-rich tissue versus myelinated axon tracts (w3-l1).
+- **Corpus callosum**: the main fibre bundle linking the two hemispheres (w3-l1).
+- **Frontal, parietal, temporal, occipital lobes**: the four main cortical lobes (w3-l1).
+- **Association cortex**: cortex that combines information from many sources (w3-l1).
+- **Triune brain**: a discredited model of the brain as reptilian, mammalian and human layers (w3-l1).
+- **Lesion**: damage to brain tissue, or its deliberate creation (w3-l2).
+- **Double dissociation**: two lesions each impairing a different task, suggesting separate mechanisms (w3-l2).
+- **Anterograde amnesia**: inability to form new long-term explicit memories (w3-l2).
+- **Aphasia**: a language impairment after brain damage (w3-l2).
+- **Homunculus**: the distorted body map on motor and sensory cortex (w3-l2).
+- **Split-brain**: a patient whose corpus callosum has been cut (w3-l3).
+- **Lateralisation**: differences between the left and right hemispheres in function (w3-l3).
+- **Interpreter**: Gazzaniga's term for a left-hemisphere tendency to build explanations (w3-l3).
+- **Amygdala**: a temporal lobe structure involved in emotionally significant events (w3-l3).
+- **Hippocampus**: a structure needed for new explicit memories and navigation (w3-l3).
+- **Limbic system**: a contested grouping of structures linked to emotion and memory (w3-l3).
+
+## Week 4: networks and plasticity
+- **Network / node / edge**: a graph of regions (nodes) and connections (edges) (w4-l1).
+- **Connectome**: a map of the brain's connections (w4-l1).
+- **Structural connectivity**: physical wiring between regions (w4-l1).
+- **Functional connectivity**: statistical correlation between regions' activity (w4-l1).
+- **Resting-state fMRI**: scanning people without a task (w4-l1).
+- **Default mode network (DMN)**: a set of regions that reduce activity during goal-directed tasks relative to rest, linked to memory, imagining the future and thinking about others (w4-l1).
+- **Salience network**: a network linked to detecting important events and switching networks (w4-l1).
+- **Frontoparietal control network**: a network supporting flexible goal-directed tasks (w4-l1).
+- **Hub**: a node with many or crucial connections (w4-l1).
+- **Neuroplasticity**: experience-driven change in brain structure and function (w4-l2).
+- **Hebbian learning**: strengthening of connections between cells that fire together (w4-l2).
+- **Long-term potentiation (LTP) / long-term depression (LTD)**: lasting strengthening or weakening of synapses (w4-l2).
+- **NMDA receptor**: a glutamate receptor that detects coincident activity (w4-l2).
+- **Structural / functional plasticity**: change in physical structure, or in a region's role (w4-l2).
+- **Voxel-based morphometry**: an MRI method comparing grey matter volume across people (w4-l2).
+- **Neurogenesis**: the birth of new neurons (w4-l3).
+- **Dentate gyrus**: the hippocampal region where adult neurogenesis is best studied (w4-l3).
+- **Critical period**: a window when experience shapes wiring especially strongly (w4-l3).
+- **Amblyopia**: reduced vision from abnormal early visual experience (w4-l3).
+- **Near / far transfer**: benefits that carry to similar tasks, or to different ones (w4-l3).
+
+## Week 5: methods
+- **Necessity / sufficiency**: whether a region is required for, or can produce, a function (w5-l1).
+- **Transcranial magnetic stimulation (TMS)**: brief magnetic pulses that induce currents in the cortex (w5-l1).
+- **tDCS**: weak electrical current applied through the scalp (w5-l1).
+- **Deep brain stimulation (DBS)**: implanted electrodes delivering continuous pulses to deep structures (w5-l1).
+- **Optogenetics**: using light to switch on or off neurons made light-sensitive (w5-l1).
+- **Single-neuron recording**: measuring spikes from individual cells with fine electrodes (w5-l1).
+- **Concept cell**: a human neuron responding selectively to a particular person or idea (w5-l1).
+- **EEG**: electroencephalography, recording voltage at the scalp (w5-l2).
+- **MEG**: magnetoencephalography, recording magnetic fields from neural currents (w5-l2).
+- **Inverse problem**: many different sources can produce the same scalp pattern (w5-l2).
+- **Alpha, beta, gamma, delta, theta**: names for EEG frequency bands (w5-l2).
+- **Event-related potential (ERP)**: an averaged brain response time-locked to an event (w5-l2).
+- **P300 / N400**: ERP components linked to surprising targets and to meaning expectation (w5-l2).
+- **fMRI**: functional magnetic resonance imaging, measuring blood-oxygen changes (w5-l3).
+- **BOLD signal**: the blood-oxygen-level-dependent signal used in fMRI (w5-l3).
+- **Voxel**: a 3D pixel of a brain scan (w5-l3).
+- **Multiple comparisons problem**: many tests produce many false positives unless corrected (w5-l3).
+- **Reverse inference**: inferring a mental state from the activity of a region (w5-l3).
+- **Circular analysis / double dipping**: selecting and testing on the same data (w5-l3).
+- **Statistical power**: the chance a study detects a real effect of a given size (w5-l3).
+- **Brain-wide association study (BWAS)**: a study linking brain measures to behaviour across the whole brain (w5-l3).

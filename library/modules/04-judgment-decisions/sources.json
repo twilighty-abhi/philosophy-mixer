@@ -1,0 +1,1938 @@
+[
+  {
+    "id": "tversky1974",
+    "type": "paper",
+    "authors": "Tversky, A.; Kahneman, D.",
+    "year": 1974,
+    "title": "Judgment under uncertainty: heuristics and biases",
+    "venue": "Science",
+    "doi": "10.1126/science.185.4157.1124",
+    "url": "https://doi.org/10.1126/science.185.4157.1124",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w1-l1"
+    ]
+  },
+  {
+    "id": "tk1973",
+    "type": "paper",
+    "authors": "Tversky, A.; Kahneman, D.",
+    "year": 1973,
+    "title": "Availability: a heuristic for judging frequency and probability",
+    "venue": "Cognitive Psychology",
+    "doi": "10.1016/0010-0285(73)90033-9",
+    "url": "https://doi.org/10.1016/0010-0285(73)90033-9",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w1-l1"
+    ]
+  },
+  {
+    "id": "jk1995",
+    "type": "paper",
+    "authors": "Jacowitz, K.E.; Kahneman, D.",
+    "year": 1995,
+    "title": "Measures of anchoring in estimation tasks",
+    "venue": "Personality and Social Psychology Bulletin",
+    "doi": "10.1177/01461672952111004",
+    "url": "https://doi.org/10.1177/01461672952111004",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w1-l1"
+    ]
+  },
+  {
+    "id": "klein2014",
+    "type": "paper",
+    "authors": "Klein, R.A. et al.",
+    "year": 2014,
+    "title": "Investigating variation in replicability: a 'Many Labs' replication project",
+    "venue": "Social Psychology",
+    "doi": "10.1027/1864-9335/a000178",
+    "url": "https://osf.io/wx7ck/",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w1-l1",
+      "w2-l3"
+    ]
+  },
+  {
+    "id": "klein2018",
+    "type": "paper",
+    "authors": "Klein, R.A. et al.",
+    "year": 2018,
+    "title": "Many Labs 2: investigating variation in replicability across samples and settings",
+    "venue": "Advances in Methods and Practices in Psychological Science",
+    "doi": "10.1177/2515245918810225",
+    "url": "https://doi.org/10.1177/2515245918810225",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w1-l1",
+      "w2-l1",
+      "w2-l2",
+      "w2-l3"
+    ],
+    "verification_note": "Preprint full text (OSF 9654g) read; 28 findings, 125 samples, 15,305 participants; 15 (54%) significant in the original direction at p < .05."
+  },
+  {
+    "id": "epley2006",
+    "type": "paper",
+    "authors": "Epley, N.; Gilovich, T.",
+    "year": 2006,
+    "title": "The anchoring-and-adjustment heuristic: why the adjustments are insufficient",
+    "venue": "Psychological Science",
+    "doi": "10.1111/j.1467-9280.2006.01704.x",
+    "url": "https://doi.org/10.1111/j.1467-9280.2006.01704.x",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w1-l1"
+    ]
+  },
+  {
+    "id": "wilson1996",
+    "type": "paper",
+    "authors": "Wilson, T.D. et al.",
+    "year": 1996,
+    "title": "A new look at anchoring effects: basic anchoring and its antecedents",
+    "venue": "Journal of Experimental Psychology: General",
+    "doi": "10.1037/0096-3445.125.4.387",
+    "url": "https://doi.org/10.1037/0096-3445.125.4.387",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w1-l1",
+      "w6-l2"
+    ]
+  },
+  {
+    "id": "furnham2011",
+    "type": "paper",
+    "authors": "Furnham, A.; Boo, H.C.",
+    "year": 2011,
+    "title": "A literature review of the anchoring effect",
+    "venue": "Journal of Socio-Economics",
+    "doi": "10.1016/j.socec.2010.10.008",
+    "url": "https://doi.org/10.1016/j.socec.2010.10.008",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w1-l1"
+    ]
+  },
+  {
+    "id": "schwarz1991",
+    "type": "paper",
+    "authors": "Schwarz, N. et al.",
+    "year": 1991,
+    "title": "Ease of retrieval as information: another look at the availability heuristic",
+    "venue": "Journal of Personality and Social Psychology",
+    "doi": "10.1037/0022-3514.61.2.195",
+    "url": "https://doi.org/10.1037/0022-3514.61.2.195",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w1-l1"
+    ]
+  },
+  {
+    "id": "gilovich2002",
+    "type": "chapter",
+    "authors": "Gilovich, T.; Griffin, D.; Kahneman, D.",
+    "year": 2002,
+    "title": "Introduction - Heuristics and biases: then and now",
+    "venue": "Heuristics and Biases: The Psychology of Intuitive Judgment (Cambridge University Press)",
+    "doi": "10.1017/CBO9780511808098.002",
+    "url": "https://doi.org/10.1017/CBO9780511808098.002",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w1-l1",
+      "w1-l3"
+    ]
+  },
+  {
+    "id": "tversky1983",
+    "type": "paper",
+    "authors": "Tversky, A.; Kahneman, D.",
+    "year": 1983,
+    "title": "Extensional versus intuitive reasoning: the conjunction fallacy in probability judgment",
+    "venue": "Psychological Review",
+    "doi": "10.1037/0033-295X.90.4.293",
+    "url": "https://doi.org/10.1037/0033-295X.90.4.293",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w1-l2"
+    ]
+  },
+  {
+    "id": "hertwig1999",
+    "type": "paper",
+    "authors": "Hertwig, R.; Gigerenzer, G.",
+    "year": 1999,
+    "title": "The 'conjunction fallacy' revisited: how intelligent inferences look like reasoning errors",
+    "venue": "Journal of Behavioral Decision Making",
+    "doi": "10.1002/(SICI)1099-0771(199912)12:4<275::AID-BDM323>3.0.CO;2-M",
+    "url": "https://doi.org/10.1002/(SICI)1099-0771(199912)12:4<275::AID-BDM323>3.0.CO;2-M",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w1-l2",
+      "w1-l3"
+    ]
+  },
+  {
+    "id": "barhillel1980",
+    "type": "paper",
+    "authors": "Bar-Hillel, M.",
+    "year": 1980,
+    "title": "The base-rate fallacy in probability judgments",
+    "venue": "Acta Psychologica",
+    "doi": "10.1016/0001-6918(80)90046-3",
+    "url": "https://doi.org/10.1016/0001-6918(80)90046-3",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w1-l2"
+    ]
+  },
+  {
+    "id": "kt1973pred",
+    "type": "paper",
+    "authors": "Kahneman, D.; Tversky, A.",
+    "year": 1973,
+    "title": "On the psychology of prediction",
+    "venue": "Psychological Review",
+    "doi": "10.1037/h0034747",
+    "url": "https://doi.org/10.1037/h0034747",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w1-l2"
+    ]
+  },
+  {
+    "id": "moore2008",
+    "type": "paper",
+    "authors": "Moore, D.A.; Healy, P.J.",
+    "year": 2008,
+    "title": "The trouble with overconfidence",
+    "venue": "Psychological Review",
+    "doi": "10.1037/0033-295X.115.2.502",
+    "url": "https://doi.org/10.1037/0033-295X.115.2.502",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w1-l2"
+    ]
+  },
+  {
+    "id": "fischhoff1975",
+    "type": "paper",
+    "authors": "Fischhoff, B.",
+    "year": 1975,
+    "title": "Hindsight is not equal to foresight: the effect of outcome knowledge on judgment under uncertainty",
+    "venue": "Journal of Experimental Psychology: Human Perception and Performance",
+    "doi": "10.1037/0096-1523.1.3.288",
+    "url": "https://doi.org/10.1037/0096-1523.1.3.288",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w1-l2"
+    ]
+  },
+  {
+    "id": "roese2012",
+    "type": "paper",
+    "authors": "Roese, N.J.; Vohs, K.D.",
+    "year": 2012,
+    "title": "Hindsight bias",
+    "venue": "Perspectives on Psychological Science",
+    "doi": "10.1177/1745691612454303",
+    "url": "https://doi.org/10.1177/1745691612454303",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w1-l2"
+    ]
+  },
+  {
+    "id": "barbey2007",
+    "type": "paper",
+    "authors": "Barbey, A.K.; Sloman, S.A.",
+    "year": 2007,
+    "title": "Base-rate respect: from ecological rationality to dual processes",
+    "venue": "Behavioral and Brain Sciences",
+    "doi": "10.1017/S0140525X07001653",
+    "url": "https://doi.org/10.1017/S0140525X07001653",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w1-l2"
+    ]
+  },
+  {
+    "id": "moore2017",
+    "type": "paper",
+    "authors": "Moore, D.A.; Schatz, D.",
+    "year": 2017,
+    "title": "The three faces of overconfidence",
+    "venue": "Social and Personality Psychology Compass",
+    "doi": "10.1111/spc3.12331",
+    "url": "https://doi.org/10.1111/spc3.12331",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w1-l2",
+      "w6-l2"
+    ]
+  },
+  {
+    "id": "kahneman1996",
+    "type": "paper",
+    "authors": "Kahneman, D.; Tversky, A.",
+    "year": 1996,
+    "title": "On the reality of cognitive illusions",
+    "venue": "Psychological Review",
+    "doi": "10.1037/0033-295X.103.3.582",
+    "url": "https://doi.org/10.1037/0033-295X.103.3.582",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w1-l3"
+    ]
+  },
+  {
+    "id": "gigerenzer1996",
+    "type": "paper",
+    "authors": "Gigerenzer, G.",
+    "year": 1996,
+    "title": "On narrow norms and vague heuristics: a reply to Kahneman and Tversky",
+    "venue": "Psychological Review",
+    "doi": "10.1037/0033-295X.103.3.592",
+    "url": "https://doi.org/10.1037/0033-295X.103.3.592",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w1-l3"
+    ]
+  },
+  {
+    "id": "gigerenzer1991",
+    "type": "paper",
+    "authors": "Gigerenzer, G.",
+    "year": 1991,
+    "title": "How to make cognitive illusions disappear: beyond 'heuristics and biases'",
+    "venue": "European Review of Social Psychology",
+    "doi": "10.1080/14792779143000033",
+    "url": "https://doi.org/10.1080/14792779143000033",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w1-l3"
+    ]
+  },
+  {
+    "id": "cosmides1996",
+    "type": "paper",
+    "authors": "Cosmides, L.; Tooby, J.",
+    "year": 1996,
+    "title": "Are humans good intuitive statisticians after all? Rethinking some conclusions from the literature on judgment under uncertainty",
+    "venue": "Cognition",
+    "doi": "10.1016/0010-0277(95)00664-8",
+    "url": "https://doi.org/10.1016/0010-0277(95)00664-8",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w1-l3"
+    ]
+  },
+  {
+    "id": "vranas2000",
+    "type": "paper",
+    "authors": "Vranas, P.B.M.",
+    "year": 2000,
+    "title": "Gigerenzer's normative critique of Kahneman and Tversky",
+    "venue": "Cognition",
+    "doi": "10.1016/S0010-0277(99)00084-0",
+    "url": "https://doi.org/10.1016/S0010-0277(99)00084-0",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w1-l3"
+    ]
+  },
+  {
+    "id": "mcdowell2017",
+    "type": "paper",
+    "authors": "McDowell, M.; Jacobs, P.",
+    "year": 2017,
+    "title": "Meta-analysis of the effect of natural frequencies on Bayesian reasoning",
+    "venue": "Psychological Bulletin",
+    "doi": "10.1037/bul0000126",
+    "url": "https://doi.org/10.1037/bul0000126",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w1-l3",
+      "w4-l1",
+      "w5-l1"
+    ]
+  },
+  {
+    "id": "stanovich2000",
+    "type": "paper",
+    "authors": "Stanovich, K.E.; West, R.F.",
+    "year": 2000,
+    "title": "Individual differences in reasoning: implications for the rationality debate?",
+    "venue": "Behavioral and Brain Sciences",
+    "doi": "10.1017/S0140525X00003435",
+    "url": "https://doi.org/10.1017/S0140525X00003435",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w2-l1"
+    ]
+  },
+  {
+    "id": "frederick2005",
+    "type": "paper",
+    "authors": "Frederick, S.",
+    "year": 2005,
+    "title": "Cognitive reflection and decision making",
+    "venue": "Journal of Economic Perspectives",
+    "doi": "10.1257/089533005775196732",
+    "url": "https://doi.org/10.1257/089533005775196732",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w2-l1"
+    ]
+  },
+  {
+    "id": "toplak2011",
+    "type": "paper",
+    "authors": "Toplak, M.E.; West, R.F.; Stanovich, K.E.",
+    "year": 2011,
+    "title": "The Cognitive Reflection Test as a predictor of performance on heuristics-and-biases tasks",
+    "venue": "Memory & Cognition",
+    "doi": "10.3758/s13421-011-0104-1",
+    "url": "https://doi.org/10.3758/s13421-011-0104-1",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w2-l1"
+    ]
+  },
+  {
+    "id": "evans2013",
+    "type": "paper",
+    "authors": "Evans, J.St.B.T.; Stanovich, K.E.",
+    "year": 2013,
+    "title": "Dual-process theories of higher cognition: advancing the debate",
+    "venue": "Perspectives on Psychological Science",
+    "doi": "10.1177/1745691612460685",
+    "url": "https://doi.org/10.1177/1745691612460685",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w2-l1"
+    ]
+  },
+  {
+    "id": "melnikoff2018",
+    "type": "paper",
+    "authors": "Melnikoff, D.E.; Bargh, J.A.",
+    "year": 2018,
+    "title": "The mythical number two",
+    "venue": "Trends in Cognitive Sciences",
+    "doi": "10.1016/j.tics.2018.02.001",
+    "url": "https://doi.org/10.1016/j.tics.2018.02.001",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w2-l1"
+    ]
+  },
+  {
+    "id": "deneys2012",
+    "type": "paper",
+    "authors": "De Neys, W.",
+    "year": 2012,
+    "title": "Bias and conflict: a case for logical intuitions",
+    "venue": "Perspectives on Psychological Science",
+    "doi": "10.1177/1745691611429354",
+    "url": "https://doi.org/10.1177/1745691611429354",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w2-l1"
+    ]
+  },
+  {
+    "id": "bago2017",
+    "type": "paper",
+    "authors": "Bago, B.; De Neys, W.",
+    "year": 2017,
+    "title": "Fast logic? Examining the time course assumption of dual process theory",
+    "venue": "Cognition",
+    "doi": "10.1016/j.cognition.2016.10.014",
+    "url": "https://doi.org/10.1016/j.cognition.2016.10.014",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w2-l1"
+    ]
+  },
+  {
+    "id": "pennycook2015",
+    "type": "paper",
+    "authors": "Pennycook, G.; Fugelsang, J.A.; Koehler, D.J.",
+    "year": 2015,
+    "title": "What makes us think? A three-stage dual-process model of analytic engagement",
+    "venue": "Cognitive Psychology",
+    "doi": "10.1016/j.cogpsych.2015.05.001",
+    "url": "https://doi.org/10.1016/j.cogpsych.2015.05.001",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w2-l1"
+    ]
+  },
+  {
+    "id": "kahneman2011",
+    "type": "book",
+    "authors": "Kahneman, D.",
+    "year": 2011,
+    "title": "Thinking, Fast and Slow",
+    "venue": "Farrar, Straus and Giroux",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w2-l1",
+      "w2-l2"
+    ],
+    "verification_note": "Found in Open Library (Daniel Kahneman, 2011); content not checked."
+  },
+  {
+    "id": "kk2009",
+    "type": "paper",
+    "authors": "Kahneman, D.; Klein, G.",
+    "year": 2009,
+    "title": "Conditions for intuitive expertise: a failure to disagree",
+    "venue": "American Psychologist",
+    "doi": "10.1037/a0016755",
+    "url": "https://doi.org/10.1037/a0016755",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w2-l1",
+      "w3-l3"
+    ]
+  },
+  {
+    "id": "kt1979",
+    "type": "paper",
+    "authors": "Kahneman, D.; Tversky, A.",
+    "year": 1979,
+    "title": "Prospect theory: an analysis of decision under risk",
+    "venue": "Econometrica",
+    "doi": "10.2307/1914185",
+    "url": "https://doi.org/10.2307/1914185",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w2-l2"
+    ]
+  },
+  {
+    "id": "kt1992",
+    "type": "paper",
+    "authors": "Tversky, A.; Kahneman, D.",
+    "year": 1992,
+    "title": "Advances in prospect theory: cumulative representation of uncertainty",
+    "venue": "Journal of Risk and Uncertainty",
+    "doi": "10.1007/BF00122574",
+    "url": "https://doi.org/10.1007/BF00122574",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w2-l2"
+    ]
+  },
+  {
+    "id": "ruggeri2020",
+    "type": "paper",
+    "authors": "Ruggeri, K. et al.",
+    "year": 2020,
+    "title": "Replicating patterns of prospect theory for decision under risk",
+    "venue": "Nature Human Behaviour",
+    "doi": "10.1038/s41562-020-0886-x",
+    "url": "https://doi.org/10.1038/s41562-020-0886-x",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w2-l2"
+    ]
+  },
+  {
+    "id": "hertwig2004",
+    "type": "paper",
+    "authors": "Hertwig, R.; Barron, G.; Weber, E.U.; Erev, I.",
+    "year": 2004,
+    "title": "Decisions from experience and the effect of rare events in risky choice",
+    "venue": "Psychological Science",
+    "doi": "10.1111/j.0956-7976.2004.00715.x",
+    "url": "https://doi.org/10.1111/j.0956-7976.2004.00715.x",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w2-l2"
+    ]
+  },
+  {
+    "id": "brandstatter2006",
+    "type": "paper",
+    "authors": "Brandstatter, E.; Gigerenzer, G.; Hertwig, R.",
+    "year": 2006,
+    "title": "The priority heuristic: making choices without trade-offs",
+    "venue": "Psychological Review",
+    "doi": "10.1037/0033-295X.113.2.409",
+    "url": "https://doi.org/10.1037/0033-295X.113.2.409",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w2-l2"
+    ]
+  },
+  {
+    "id": "gal2018",
+    "type": "paper",
+    "authors": "Gal, D.; Rucker, D.D.",
+    "year": 2018,
+    "title": "The loss of loss aversion: will it loom larger than its gain?",
+    "venue": "Journal of Consumer Psychology",
+    "doi": "10.1002/jcpy.1047",
+    "url": "https://doi.org/10.1002/jcpy.1047",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w2-l2",
+      "w2-l3"
+    ]
+  },
+  {
+    "id": "mrkva2020",
+    "type": "paper",
+    "authors": "Mrkva, K. et al.",
+    "year": 2020,
+    "title": "Moderating loss aversion: loss aversion has moderators, but reports of its death are greatly exaggerated",
+    "venue": "Journal of Consumer Psychology",
+    "doi": "10.1002/jcpy.1156",
+    "url": "https://doi.org/10.1002/jcpy.1156",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w2-l2",
+      "w2-l3"
+    ]
+  },
+  {
+    "id": "tversky1981",
+    "type": "paper",
+    "authors": "Tversky, A.; Kahneman, D.",
+    "year": 1981,
+    "title": "The framing of decisions and the psychology of choice",
+    "venue": "Science",
+    "doi": "10.1126/science.7455683",
+    "url": "https://doi.org/10.1126/science.7455683",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w2-l3"
+    ]
+  },
+  {
+    "id": "kuhberger1998",
+    "type": "paper",
+    "authors": "Kuhberger, A.",
+    "year": 1998,
+    "title": "The influence of framing on risky decisions: a meta-analysis",
+    "venue": "Organizational Behavior and Human Decision Processes",
+    "doi": "10.1006/obhd.1998.2781",
+    "url": "https://doi.org/10.1006/obhd.1998.2781",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w2-l3"
+    ]
+  },
+  {
+    "id": "levin1998",
+    "type": "paper",
+    "authors": "Levin, I.P.; Schneider, S.L.; Gaeth, G.J.",
+    "year": 1998,
+    "title": "All frames are not created equal: a typology and critical analysis of framing effects",
+    "venue": "Organizational Behavior and Human Decision Processes",
+    "doi": "10.1006/obhd.1998.2804",
+    "url": "https://doi.org/10.1006/obhd.1998.2804",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w2-l3"
+    ]
+  },
+  {
+    "id": "kkt1990",
+    "type": "paper",
+    "authors": "Kahneman, D.; Knetsch, J.L.; Thaler, R.H.",
+    "year": 1990,
+    "title": "Experimental tests of the endowment effect and the Coase theorem",
+    "venue": "Journal of Political Economy",
+    "doi": "10.1086/261737",
+    "url": "https://doi.org/10.1086/261737",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w2-l3"
+    ]
+  },
+  {
+    "id": "plott2005",
+    "type": "paper",
+    "authors": "Plott, C.R.; Zeiler, K.",
+    "year": 2005,
+    "title": "The willingness to pay-willingness to accept gap, the 'endowment effect', subject misconceptions, and experimental procedures for eliciting valuations",
+    "venue": "American Economic Review",
+    "doi": "10.1257/0002828054201387",
+    "url": "https://doi.org/10.1257/0002828054201387",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w2-l3"
+    ]
+  },
+  {
+    "id": "ef2014",
+    "type": "paper",
+    "authors": "Ericson, K.M.M.; Fuster, A.",
+    "year": 2014,
+    "title": "The endowment effect",
+    "venue": "Annual Review of Economics",
+    "doi": "10.1146/annurev-economics-080213-041320",
+    "url": "https://doi.org/10.1146/annurev-economics-080213-041320",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w2-l3"
+    ]
+  },
+  {
+    "id": "yechiam2019",
+    "type": "paper",
+    "authors": "Yechiam, E.",
+    "year": 2019,
+    "title": "Acceptable losses: the debatable origins of loss aversion",
+    "venue": "Psychological Research",
+    "doi": "10.1007/s00426-018-1013-8",
+    "url": "https://doi.org/10.1007/s00426-018-1013-8",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w2-l3"
+    ]
+  },
+  {
+    "id": "brown2024",
+    "type": "paper",
+    "authors": "Brown, A.L.; Imai, T.; Vieider, F.; Camerer, C.F.",
+    "year": 2024,
+    "title": "Meta-analysis of empirical estimates of loss aversion",
+    "venue": "Journal of Economic Literature",
+    "doi": "10.1257/jel.20221698",
+    "url": "https://doi.org/10.1257/jel.20221698",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w2-l3",
+      "w2-l2"
+    ],
+    "verification_note": "AEA abstract read: 607 estimates, 150 articles, mean 1.955 [1.820, 2.102]."
+  },
+  {
+    "id": "simon1955",
+    "type": "paper",
+    "authors": "Simon, H.A.",
+    "year": 1955,
+    "title": "A behavioral model of rational choice",
+    "venue": "Quarterly Journal of Economics",
+    "doi": "10.2307/1884852",
+    "url": "https://doi.org/10.2307/1884852",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w3-l1"
+    ]
+  },
+  {
+    "id": "simon1956",
+    "type": "paper",
+    "authors": "Simon, H.A.",
+    "year": 1956,
+    "title": "Rational choice and the structure of the environment",
+    "venue": "Psychological Review",
+    "doi": "10.1037/h0042769",
+    "url": "https://doi.org/10.1037/h0042769",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w3-l1"
+    ]
+  },
+  {
+    "id": "simon1990",
+    "type": "paper",
+    "authors": "Simon, H.A.",
+    "year": 1990,
+    "title": "Invariants of human behavior",
+    "venue": "Annual Review of Psychology",
+    "doi": "10.1146/annurev.ps.41.020190.000245",
+    "url": "https://doi.org/10.1146/annurev.ps.41.020190.000245",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w3-l1"
+    ]
+  },
+  {
+    "id": "gb2009",
+    "type": "paper",
+    "authors": "Gigerenzer, G.; Brighton, H.",
+    "year": 2009,
+    "title": "Homo heuristicus: why biased minds make better inferences",
+    "venue": "Topics in Cognitive Science",
+    "doi": "10.1111/j.1756-8765.2008.01006.x",
+    "url": "https://doi.org/10.1111/j.1756-8765.2008.01006.x",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w3-l1",
+      "w3-l3"
+    ]
+  },
+  {
+    "id": "iyengar2000",
+    "type": "paper",
+    "authors": "Iyengar, S.S.; Lepper, M.R.",
+    "year": 2000,
+    "title": "When choice is demotivating: can one desire too much of a good thing?",
+    "venue": "Journal of Personality and Social Psychology",
+    "doi": "10.1037/0022-3514.79.6.995",
+    "url": "https://doi.org/10.1037/0022-3514.79.6.995",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w3-l1"
+    ]
+  },
+  {
+    "id": "scheibehenne2010",
+    "type": "paper",
+    "authors": "Scheibehenne, B.; Greifeneder, R.; Todd, P.M.",
+    "year": 2010,
+    "title": "Can there ever be too many options? A meta-analytic review of choice overload",
+    "venue": "Journal of Consumer Research",
+    "doi": "10.1086/651235",
+    "url": "https://doi.org/10.1086/651235",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w3-l1"
+    ]
+  },
+  {
+    "id": "gg1996",
+    "type": "paper",
+    "authors": "Gigerenzer, G.; Goldstein, D.G.",
+    "year": 1996,
+    "title": "Reasoning the fast and frugal way: models of bounded rationality",
+    "venue": "Psychological Review",
+    "doi": "10.1037/0033-295X.103.4.650",
+    "url": "https://doi.org/10.1037/0033-295X.103.4.650",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w3-l2"
+    ]
+  },
+  {
+    "id": "goldstein2002",
+    "type": "paper",
+    "authors": "Goldstein, D.G.; Gigerenzer, G.",
+    "year": 2002,
+    "title": "Models of ecological rationality: the recognition heuristic",
+    "venue": "Psychological Review",
+    "doi": "10.1037/0033-295X.109.1.75",
+    "url": "https://doi.org/10.1037/0033-295X.109.1.75",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w3-l2"
+    ]
+  },
+  {
+    "id": "pachur2011",
+    "type": "paper",
+    "authors": "Pachur, T.; Todd, P.M.; Gigerenzer, G.; Schooler, L.J.; Goldstein, D.G.",
+    "year": 2011,
+    "title": "The recognition heuristic: a review of theory and tests",
+    "venue": "Frontiers in Psychology",
+    "doi": "10.3389/fpsyg.2011.00147",
+    "url": "https://doi.org/10.3389/fpsyg.2011.00147",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w3-l2"
+    ]
+  },
+  {
+    "id": "pohl2006",
+    "type": "paper",
+    "authors": "Pohl, R.F.",
+    "year": 2006,
+    "title": "Empirical tests of the recognition heuristic",
+    "venue": "Journal of Behavioral Decision Making",
+    "doi": "10.1002/bdm.522",
+    "url": "https://doi.org/10.1002/bdm.522",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w3-l2"
+    ]
+  },
+  {
+    "id": "newell2003",
+    "type": "paper",
+    "authors": "Newell, B.R.; Shanks, D.R.",
+    "year": 2003,
+    "title": "Take the best or look at the rest? Factors influencing 'one-reason' decision making",
+    "venue": "Journal of Experimental Psychology: Learning, Memory, and Cognition",
+    "doi": "10.1037/0278-7393.29.1.53",
+    "url": "https://doi.org/10.1037/0278-7393.29.1.53",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w3-l2"
+    ]
+  },
+  {
+    "id": "bergert2007",
+    "type": "paper",
+    "authors": "Bergert, F.B.; Nosofsky, R.M.",
+    "year": 2007,
+    "title": "A response-time approach to comparing generalized rational and take-the-best models of decision making",
+    "venue": "Journal of Experimental Psychology: Learning, Memory, and Cognition",
+    "doi": "10.1037/0278-7393.33.1.107",
+    "url": "https://doi.org/10.1037/0278-7393.33.1.107",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w3-l2"
+    ]
+  },
+  {
+    "id": "demiguel2009",
+    "type": "paper",
+    "authors": "DeMiguel, V.; Garlappi, L.; Uppal, R.",
+    "year": 2009,
+    "title": "Optimal versus naive diversification: how inefficient is the 1/N portfolio strategy?",
+    "venue": "Review of Financial Studies",
+    "doi": "10.1093/rfs/hhm075",
+    "url": "https://doi.org/10.1093/rfs/hhm075",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w3-l2"
+    ]
+  },
+  {
+    "id": "gigerenzer2011",
+    "type": "paper",
+    "authors": "Gigerenzer, G.; Gaissmaier, W.",
+    "year": 2011,
+    "title": "Heuristic decision making",
+    "venue": "Annual Review of Psychology",
+    "doi": "10.1146/annurev-psych-120709-145346",
+    "url": "https://doi.org/10.1146/annurev-psych-120709-145346",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w3-l2"
+    ]
+  },
+  {
+    "id": "czerlinski1999",
+    "type": "chapter",
+    "authors": "Czerlinski, J.; Gigerenzer, G.; Goldstein, D.G.",
+    "year": 1999,
+    "title": "How good are simple heuristics?",
+    "venue": "Simple Heuristics That Make Us Smart (Oxford University Press)",
+    "open_access": null,
+    "verified": false,
+    "lessons": [
+      "w3-l2"
+    ],
+    "verification_note": "Book Simple Heuristics That Make Us Smart found in Open Library (OUP 1999); the chapter and its 20 data sets were not opened, so the chapter stays unverified."
+  },
+  {
+    "id": "geman1992",
+    "type": "paper",
+    "authors": "Geman, S.; Bienenstock, E.; Doursat, R.",
+    "year": 1992,
+    "title": "Neural networks and the bias/variance dilemma",
+    "venue": "Neural Computation",
+    "doi": "10.1162/neco.1992.4.1.1",
+    "url": "https://doi.org/10.1162/neco.1992.4.1.1",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w3-l3"
+    ]
+  },
+  {
+    "id": "dana2004",
+    "type": "paper",
+    "authors": "Dana, J.; Dawes, R.M.",
+    "year": 2004,
+    "title": "The superiority of simple alternatives to regression for social science predictions",
+    "venue": "Journal of Educational and Behavioral Statistics",
+    "doi": "10.3102/10769986029003317",
+    "url": "https://doi.org/10.3102/10769986029003317",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w3-l3"
+    ]
+  },
+  {
+    "id": "kahneman2021noise",
+    "type": "book",
+    "authors": "Kahneman, D.; Sibony, O.; Sunstein, C.R.",
+    "year": 2021,
+    "title": "Noise: A Flaw in Human Judgment",
+    "venue": "Little, Brown Spark",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w3-l3",
+      "w6-l2"
+    ],
+    "verification_note": "Found in Open Library (Kahneman, Sibony, Sunstein, 2021, Little, Brown Spark); the 55% figure was read in the authors strategy+business article."
+  },
+  {
+    "id": "knill2004",
+    "type": "paper",
+    "authors": "Knill, D.C.; Pouget, A.",
+    "year": 2004,
+    "title": "The Bayesian brain: the role of uncertainty in neural coding and computation",
+    "venue": "Trends in Neurosciences",
+    "doi": "10.1016/j.tins.2004.10.007",
+    "url": "https://doi.org/10.1016/j.tins.2004.10.007",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w4-l1",
+      "w4-l3"
+    ]
+  },
+  {
+    "id": "gh1995",
+    "type": "paper",
+    "authors": "Gigerenzer, G.; Hoffrage, U.",
+    "year": 1995,
+    "title": "How to improve Bayesian reasoning without instruction: frequency formats",
+    "venue": "Psychological Review",
+    "doi": "10.1037/0033-295X.102.4.684",
+    "url": "https://doi.org/10.1037/0033-295X.102.4.684",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w4-l1",
+      "w5-l1"
+    ]
+  },
+  {
+    "id": "ernst2002",
+    "type": "paper",
+    "authors": "Ernst, M.O.; Banks, M.S.",
+    "year": 2002,
+    "title": "Humans integrate visual and haptic information in a statistically optimal fashion",
+    "venue": "Nature",
+    "doi": "10.1038/415429a",
+    "url": "https://doi.org/10.1038/415429a",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w4-l1",
+      "w4-l3"
+    ]
+  },
+  {
+    "id": "kording2004",
+    "type": "paper",
+    "authors": "Kording, K.P.; Wolpert, D.M.",
+    "year": 2004,
+    "title": "Bayesian integration in sensorimotor learning",
+    "venue": "Nature",
+    "doi": "10.1038/nature02169",
+    "url": "https://doi.org/10.1038/nature02169",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w4-l1",
+      "w4-l3"
+    ]
+  },
+  {
+    "id": "rahnev2018",
+    "type": "paper",
+    "authors": "Rahnev, D.; Denison, R.N.",
+    "year": 2018,
+    "title": "Suboptimality in perceptual decision making",
+    "venue": "Behavioral and Brain Sciences",
+    "doi": "10.1017/S0140525X18000936",
+    "url": "https://doi.org/10.1017/S0140525X18000936",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w4-l1",
+      "w4-l3"
+    ]
+  },
+  {
+    "id": "bayes_sep",
+    "type": "web",
+    "authors": "Joyce, J.",
+    "year": 2003,
+    "title": "Bayes' Theorem",
+    "venue": "Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/bayes-theorem/",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w4-l1"
+    ]
+  },
+  {
+    "id": "rao1999",
+    "type": "paper",
+    "authors": "Rao, R.P.N.; Ballard, D.H.",
+    "year": 1999,
+    "title": "Predictive coding in the visual cortex: a functional interpretation of some extra-classical receptive-field effects",
+    "venue": "Nature Neuroscience",
+    "doi": "10.1038/4580",
+    "url": "https://doi.org/10.1038/4580",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w4-l2"
+    ]
+  },
+  {
+    "id": "friston2010",
+    "type": "paper",
+    "authors": "Friston, K.",
+    "year": 2010,
+    "title": "The free-energy principle: a unified brain theory?",
+    "venue": "Nature Reviews Neuroscience",
+    "doi": "10.1038/nrn2787",
+    "url": "https://doi.org/10.1038/nrn2787",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w4-l2"
+    ]
+  },
+  {
+    "id": "clark2013",
+    "type": "paper",
+    "authors": "Clark, A.",
+    "year": 2013,
+    "title": "Whatever next? Predictive brains, situated agents, and the future of cognitive science",
+    "venue": "Behavioral and Brain Sciences",
+    "doi": "10.1017/S0140525X12000477",
+    "url": "https://doi.org/10.1017/S0140525X12000477",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w4-l2"
+    ]
+  },
+  {
+    "id": "hohwy2008",
+    "type": "paper",
+    "authors": "Hohwy, J.; Roepstorff, A.; Friston, K.",
+    "year": 2008,
+    "title": "Predictive coding explains binocular rivalry: an epistemological review",
+    "venue": "Cognition",
+    "doi": "10.1016/j.cognition.2008.05.010",
+    "url": "https://doi.org/10.1016/j.cognition.2008.05.010",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w4-l2"
+    ]
+  },
+  {
+    "id": "powers2017",
+    "type": "paper",
+    "authors": "Powers, A.R.; Mathys, C.; Corlett, P.R.",
+    "year": 2017,
+    "title": "Pavlovian conditioning-induced hallucinations result from overweighting of perceptual priors",
+    "venue": "Science",
+    "doi": "10.1126/science.aan3458",
+    "url": "https://doi.org/10.1126/science.aan3458",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w4-l2"
+    ]
+  },
+  {
+    "id": "sterzer2018",
+    "type": "paper",
+    "authors": "Sterzer, P. et al.",
+    "year": 2018,
+    "title": "The predictive coding account of psychosis",
+    "venue": "Biological Psychiatry",
+    "doi": "10.1016/j.biopsych.2018.05.015",
+    "url": "https://doi.org/10.1016/j.biopsych.2018.05.015",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w4-l2"
+    ]
+  },
+  {
+    "id": "walsh2020",
+    "type": "paper",
+    "authors": "Walsh, K.S.; McGovern, D.P.; Clark, A.; O'Connell, R.G.",
+    "year": 2020,
+    "title": "Evaluating the neurophysiological evidence for predictive processing as a model of perception",
+    "venue": "Annals of the New York Academy of Sciences",
+    "doi": "10.1111/nyas.14321",
+    "url": "https://doi.org/10.1111/nyas.14321",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w4-l2"
+    ]
+  },
+  {
+    "id": "corlett2019",
+    "type": "paper",
+    "authors": "Corlett, P.R.; Horga, G.; Fletcher, P.C.; Alderson-Day, B.; Schmack, K.; Powers, A.R.",
+    "year": 2019,
+    "title": "Hallucinations and strong priors",
+    "venue": "Trends in Cognitive Sciences",
+    "doi": "10.1016/j.tics.2018.12.001",
+    "url": "https://doi.org/10.1016/j.tics.2018.12.001",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w4-l2"
+    ]
+  },
+  {
+    "id": "weiss2002",
+    "type": "paper",
+    "authors": "Weiss, Y.; Simoncelli, E.P.; Adelson, E.H.",
+    "year": 2002,
+    "title": "Motion illusions as optimal percepts",
+    "venue": "Nature Neuroscience",
+    "doi": "10.1038/nn0602-858",
+    "url": "https://doi.org/10.1038/nn0602-858",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w4-l3"
+    ]
+  },
+  {
+    "id": "bowers2012",
+    "type": "paper",
+    "authors": "Bowers, J.S.; Davis, C.J.",
+    "year": 2012,
+    "title": "Bayesian just-so stories in psychology and neuroscience",
+    "venue": "Psychological Bulletin",
+    "doi": "10.1037/a0026450",
+    "url": "https://doi.org/10.1037/a0026450",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w4-l3"
+    ]
+  },
+  {
+    "id": "jones2011",
+    "type": "paper",
+    "authors": "Jones, M.; Love, B.C.",
+    "year": 2011,
+    "title": "Bayesian fundamentalism or enlightenment? On the explanatory status and theoretical contributions of Bayesian models of cognition",
+    "venue": "Behavioral and Brain Sciences",
+    "doi": "10.1017/S0140525X10003134",
+    "url": "https://doi.org/10.1017/S0140525X10003134",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w4-l3"
+    ]
+  },
+  {
+    "id": "colombo2012",
+    "type": "paper",
+    "authors": "Colombo, M.; Series, P.",
+    "year": 2012,
+    "title": "Bayes in the brain: on Bayesian modelling in neuroscience",
+    "venue": "British Journal for the Philosophy of Science",
+    "doi": "10.1093/bjps/axr043",
+    "url": "https://doi.org/10.1093/bjps/axr043",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w4-l3"
+    ]
+  },
+  {
+    "id": "hoffrage2000",
+    "type": "paper",
+    "authors": "Hoffrage, U.; Lindsey, S.; Hertwig, R.; Gigerenzer, G.",
+    "year": 2000,
+    "title": "Communicating statistical information",
+    "venue": "Science",
+    "doi": "10.1126/science.290.5500.2261",
+    "url": "https://doi.org/10.1126/science.290.5500.2261",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w5-l1"
+    ]
+  },
+  {
+    "id": "gigerenzer2007",
+    "type": "paper",
+    "authors": "Gigerenzer, G.; Gaissmaier, W.; Kurz-Milcke, E.; Schwartz, L.M.; Woloshin, S.",
+    "year": 2007,
+    "title": "Helping doctors and patients make sense of health statistics",
+    "venue": "Psychological Science in the Public Interest",
+    "doi": "10.1111/j.1539-6053.2008.00033.x",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/health_stats.pdf",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w5-l1"
+    ]
+  },
+  {
+    "id": "gigerenzer2003",
+    "type": "paper",
+    "authors": "Gigerenzer, G.; Edwards, A.",
+    "year": 2003,
+    "title": "Simple tools for understanding risks: from innumeracy to insight",
+    "venue": "BMJ",
+    "doi": "10.1136/bmj.327.7417.741",
+    "url": "https://doi.org/10.1136/bmj.327.7417.741",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w5-l1"
+    ]
+  },
+  {
+    "id": "gotzsche2013",
+    "type": "paper",
+    "authors": "Gotzsche, P.C.; Jorgensen, K.J.",
+    "year": 2013,
+    "title": "Screening for breast cancer with mammography",
+    "venue": "Cochrane Database of Systematic Reviews",
+    "doi": "10.1002/14651858.CD001877.pub5",
+    "url": "https://doi.org/10.1002/14651858.CD001877.pub5",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w5-l1"
+    ]
+  },
+  {
+    "id": "slovic1987",
+    "type": "paper",
+    "authors": "Slovic, P.",
+    "year": 1987,
+    "title": "Perception of risk",
+    "venue": "Science",
+    "doi": "10.1126/science.3563507",
+    "url": "https://doi.org/10.1126/science.3563507",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w5-l2"
+    ]
+  },
+  {
+    "id": "finucane2000",
+    "type": "paper",
+    "authors": "Finucane, M.L.; Alhakami, A.; Slovic, P.; Johnson, S.M.",
+    "year": 2000,
+    "title": "The affect heuristic in judgments of risks and benefits",
+    "venue": "Journal of Behavioral Decision Making",
+    "doi": "10.1002/(SICI)1099-0771(200001/03)13:1<1::AID-BDM333>3.0.CO;2-S",
+    "url": "https://doi.org/10.1002/(SICI)1099-0771(200001/03)13:1<1::AID-BDM333>3.0.CO;2-S",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w5-l2"
+    ]
+  },
+  {
+    "id": "slovic2007",
+    "type": "paper",
+    "authors": "Slovic, P.; Finucane, M.L.; Peters, E.; MacGregor, D.G.",
+    "year": 2007,
+    "title": "The affect heuristic",
+    "venue": "European Journal of Operational Research",
+    "doi": "10.1016/j.ejor.2005.04.006",
+    "url": "https://doi.org/10.1016/j.ejor.2005.04.006",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w5-l2"
+    ]
+  },
+  {
+    "id": "gigerenzer2004",
+    "type": "paper",
+    "authors": "Gigerenzer, G.",
+    "year": 2004,
+    "title": "Dread risk, September 11, and fatal traffic accidents",
+    "venue": "Psychological Science",
+    "doi": "10.1111/j.0956-7976.2004.00668.x",
+    "url": "https://doi.org/10.1111/j.0956-7976.2004.00668.x",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w5-l2"
+    ]
+  },
+  {
+    "id": "lichtenstein1978",
+    "type": "paper",
+    "authors": "Lichtenstein, S.; Slovic, P.; Fischhoff, B.; Layman, M.; Combs, B.",
+    "year": 1978,
+    "title": "Judged frequency of lethal events",
+    "venue": "Journal of Experimental Psychology: Human Learning and Memory",
+    "doi": "10.1037/0278-7393.4.6.551",
+    "url": "https://doi.org/10.1037/0278-7393.4.6.551",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w5-l2"
+    ],
+    "verification_note": "DOI matched by title and authors in Semantic Scholar; abstract read: 5 experiments, 660 adults."
+  },
+  {
+    "id": "tk1971",
+    "type": "paper",
+    "authors": "Tversky, A.; Kahneman, D.",
+    "year": 1971,
+    "title": "Belief in the law of small numbers",
+    "venue": "Psychological Bulletin",
+    "doi": "10.1037/h0031322",
+    "url": "https://doi.org/10.1037/h0031322",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w5-l3"
+    ]
+  },
+  {
+    "id": "gilovich1985",
+    "type": "paper",
+    "authors": "Gilovich, T.; Vallone, R.; Tversky, A.",
+    "year": 1985,
+    "title": "The hot hand in basketball: on the misperception of random sequences",
+    "venue": "Cognitive Psychology",
+    "doi": "10.1016/0010-0285(85)90010-6",
+    "url": "https://doi.org/10.1016/0010-0285(85)90010-6",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w5-l3"
+    ]
+  },
+  {
+    "id": "miller2018",
+    "type": "paper",
+    "authors": "Miller, J.B.; Sanjurjo, A.",
+    "year": 2018,
+    "title": "Surprised by the hot hand fallacy? A truth in the law of small numbers",
+    "venue": "Econometrica",
+    "doi": "10.3982/ECTA14943",
+    "url": "https://doi.org/10.3982/ECTA14943",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w5-l3"
+    ]
+  },
+  {
+    "id": "chen2016",
+    "type": "paper",
+    "authors": "Chen, D.L.; Moskowitz, T.J.; Shue, K.",
+    "year": 2016,
+    "title": "Decision making under the gambler's fallacy: evidence from asylum judges, loan officers, and baseball umpires",
+    "venue": "Quarterly Journal of Economics",
+    "doi": "10.1093/qje/qjw017",
+    "url": "https://doi.org/10.1093/qje/qjw017",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w5-l3"
+    ]
+  },
+  {
+    "id": "johnson2003",
+    "type": "paper",
+    "authors": "Johnson, E.J.; Goldstein, D.",
+    "year": 2003,
+    "title": "Do defaults save lives?",
+    "venue": "Science",
+    "doi": "10.1126/science.1091721",
+    "url": "https://doi.org/10.1126/science.1091721",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w6-l1"
+    ]
+  },
+  {
+    "id": "abadie2006",
+    "type": "paper",
+    "authors": "Abadie, A.; Gay, S.",
+    "year": 2006,
+    "title": "The impact of presumed consent legislation on cadaveric organ donation: a cross-country study",
+    "venue": "Journal of Health Economics",
+    "doi": "10.1016/j.jhealeco.2006.01.003",
+    "url": "https://doi.org/10.1016/j.jhealeco.2006.01.003",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w6-l1"
+    ]
+  },
+  {
+    "id": "madrian2001",
+    "type": "paper",
+    "authors": "Madrian, B.C.; Shea, D.F.",
+    "year": 2001,
+    "title": "The power of suggestion: inertia in 401(k) participation and savings behavior",
+    "venue": "Quarterly Journal of Economics",
+    "doi": "10.1162/003355301753265543",
+    "url": "https://doi.org/10.1162/003355301753265543",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w6-l1"
+    ]
+  },
+  {
+    "id": "mertens2022",
+    "type": "paper",
+    "authors": "Mertens, S.; Herberz, M.; Hahnel, U.J.J.; Brosch, T.",
+    "year": 2022,
+    "title": "The effectiveness of nudging: a meta-analysis of choice architecture interventions across behavioral domains",
+    "venue": "PNAS",
+    "doi": "10.1073/pnas.2107346118",
+    "url": "https://doi.org/10.1073/pnas.2107346118",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w6-l1"
+    ],
+    "verification_note": "Original abstract: d = 0.45; the published correction (mertens2022corr) gives d = 0.43."
+  },
+  {
+    "id": "maier2022",
+    "type": "paper",
+    "authors": "Maier, M.; Bartos, F.; Stanley, T.D.; Shanks, D.R.; Harris, A.J.L.; Wagenmakers, E.-J.",
+    "year": 2022,
+    "title": "No evidence for nudging after adjusting for publication bias",
+    "venue": "PNAS",
+    "doi": "10.1073/pnas.2200300119",
+    "url": "https://doi.org/10.1073/pnas.2200300119",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w6-l1"
+    ],
+    "verification_note": "Letter full text read via PMC: RoBMA pooled 0.04 [0.00, 0.14]."
+  },
+  {
+    "id": "szaszi2022",
+    "type": "paper",
+    "authors": "Szaszi, B. et al.",
+    "year": 2022,
+    "title": "No reason to expect large and consistent effects of nudge interventions",
+    "venue": "PNAS",
+    "doi": "10.1073/pnas.2200732119",
+    "url": "https://doi.org/10.1073/pnas.2200732119",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w6-l1"
+    ]
+  },
+  {
+    "id": "dellavigna2022",
+    "type": "paper",
+    "authors": "DellaVigna, S.; Linos, E.",
+    "year": 2022,
+    "title": "RCTs to scale: comprehensive evidence from two nudge units",
+    "venue": "Econometrica",
+    "doi": "10.3982/ECTA18709",
+    "url": "https://doi.org/10.3982/ECTA18709",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w6-l1"
+    ]
+  },
+  {
+    "id": "benartzi2017",
+    "type": "paper",
+    "authors": "Benartzi, S. et al.",
+    "year": 2017,
+    "title": "Should governments invest more in nudging?",
+    "venue": "Psychological Science",
+    "doi": "10.1177/0956797617702501",
+    "url": "https://doi.org/10.1177/0956797617702501",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w6-l1"
+    ]
+  },
+  {
+    "id": "thaler2008",
+    "type": "book",
+    "authors": "Thaler, R.H.; Sunstein, C.R.",
+    "year": 2008,
+    "title": "Nudge: Improving Decisions About Health, Wealth, and Happiness",
+    "venue": "Yale University Press",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w6-l1"
+    ],
+    "verification_note": "Found in Open Library (Thaler and Sunstein, 2008, Yale University Press); content not checked."
+  },
+  {
+    "id": "hertwig2017",
+    "type": "paper",
+    "authors": "Hertwig, R.; Grune-Yanoff, T.",
+    "year": 2017,
+    "title": "Nudging and boosting: steering or empowering good decisions",
+    "venue": "Perspectives on Psychological Science",
+    "doi": "10.1177/1745691617702496",
+    "url": "https://doi.org/10.1177/1745691617702496",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w6-l2"
+    ]
+  },
+  {
+    "id": "morewedge2015",
+    "type": "paper",
+    "authors": "Morewedge, C.K. et al.",
+    "year": 2015,
+    "title": "Debiasing decisions: improved decision making with a single training intervention",
+    "venue": "Policy Insights from the Behavioral and Brain Sciences",
+    "doi": "10.1177/2372732215600886",
+    "url": "https://doi.org/10.1177/2372732215600886",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w6-l2"
+    ]
+  },
+  {
+    "id": "mellers2014",
+    "type": "paper",
+    "authors": "Mellers, B. et al.",
+    "year": 2014,
+    "title": "Psychological strategies for winning a geopolitical forecasting tournament",
+    "venue": "Psychological Science",
+    "doi": "10.1177/0956797614524255",
+    "url": "https://doi.org/10.1177/0956797614524255",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w6-l2",
+      "w6-l3"
+    ]
+  },
+  {
+    "id": "mellers2015",
+    "type": "paper",
+    "authors": "Mellers, B. et al.",
+    "year": 2015,
+    "title": "Identifying and cultivating superforecasters as a method of improving probabilistic predictions",
+    "venue": "Perspectives on Psychological Science",
+    "doi": "10.1177/1745691615577794",
+    "url": "https://doi.org/10.1177/1745691615577794",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w6-l3"
+    ]
+  },
+  {
+    "id": "atanasov2017",
+    "type": "paper",
+    "authors": "Atanasov, P. et al.",
+    "year": 2017,
+    "title": "Distilling the wisdom of crowds: prediction markets vs. prediction polls",
+    "venue": "Management Science",
+    "doi": "10.1287/mnsc.2015.2374",
+    "url": "https://doi.org/10.1287/mnsc.2015.2374",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w6-l3"
+    ]
+  },
+  {
+    "id": "grove2000",
+    "type": "paper",
+    "authors": "Grove, W.M.; Zald, D.H.; Lebow, B.S.; Snitz, B.E.; Nelson, C.",
+    "year": 2000,
+    "title": "Clinical versus mechanical prediction: a meta-analysis",
+    "venue": "Psychological Assessment",
+    "doi": "10.1037/1040-3590.12.1.19",
+    "url": "https://doi.org/10.1037/1040-3590.12.1.19",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w6-l3"
+    ]
+  },
+  {
+    "id": "dawes1989",
+    "type": "paper",
+    "authors": "Dawes, R.M.; Faust, D.; Meehl, P.E.",
+    "year": 1989,
+    "title": "Clinical versus actuarial judgment",
+    "venue": "Science",
+    "doi": "10.1126/science.2648573",
+    "url": "https://doi.org/10.1126/science.2648573",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w6-l3"
+    ]
+  },
+  {
+    "id": "brier1950",
+    "type": "paper",
+    "authors": "Brier, G.W.",
+    "year": 1950,
+    "title": "Verification of forecasts expressed in terms of probability",
+    "venue": "Monthly Weather Review",
+    "doi": "10.1175/1520-0493(1950)078<0001:VOFEIT>2.0.CO;2",
+    "url": "https://doi.org/10.1175/1520-0493(1950)078<0001:VOFEIT>2.0.CO;2",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w6-l3"
+    ]
+  },
+  {
+    "id": "tetlock2005",
+    "type": "book",
+    "authors": "Tetlock, P.E.",
+    "year": 2005,
+    "title": "Expert Political Judgment: How Good Is It? How Can We Know?",
+    "venue": "Princeton University Press",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w6-l3"
+    ],
+    "verification_note": "Found in Open Library (Princeton University Press); sample numbers taken from Tetlock et al. 2014."
+  },
+  {
+    "id": "meehl1954",
+    "type": "book",
+    "authors": "Meehl, P.E.",
+    "year": 1954,
+    "title": "Clinical versus Statistical Prediction: A Theoretical Analysis and a Review of the Evidence",
+    "venue": "University of Minnesota Press",
+    "open_access": false,
+    "verified": true,
+    "lessons": [
+      "w6-l3"
+    ],
+    "verification_note": "Found in Open Library (University of Minnesota Press, 1954); content not checked."
+  },
+  {
+    "id": "kkt1991",
+    "type": "paper",
+    "authors": "Kahneman, D.; Knetsch, J.L.; Thaler, R.H.",
+    "year": 1991,
+    "title": "Anomalies: the endowment effect, loss aversion, and status quo bias",
+    "venue": "Journal of Economic Perspectives",
+    "doi": "10.1257/jep.5.1.193",
+    "url": "https://web.mit.edu/curhan/www/docs/Articles/biases/5_J_Economic_Perspectives_193_(Kahneman).pdf",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w2-l3"
+    ],
+    "verification_note": "Full text read; contains the mug-experiment medians."
+  },
+  {
+    "id": "mertens2022corr",
+    "type": "paper",
+    "authors": "Mertens, S.; Herberz, M.; Hahnel, U.J.J.; Brosch, T.",
+    "year": 2022,
+    "title": "Correction for Mertens et al., The effectiveness of nudging: a meta-analysis of choice architecture interventions across behavioral domains",
+    "venue": "Proceedings of the National Academy of Sciences",
+    "doi": "10.1073/pnas.2204059119",
+    "url": "https://doi.org/10.1073/pnas.2204059119",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w6-l1"
+    ],
+    "verification_note": "Full text read via Europe PMC (PMC9171817); corrected overall d = 0.43 [0.38, 0.48]."
+  },
+  {
+    "id": "mertens2022reply",
+    "type": "paper",
+    "authors": "Mertens, S.; Herberz, M.; Hahnel, U.J.J.; Brosch, T.",
+    "year": 2022,
+    "title": "Reply to Maier et al., Szaszi et al., and Bakdash and Marusich: the present and future of choice architecture research",
+    "venue": "Proceedings of the National Academy of Sciences",
+    "doi": "10.1073/pnas.2202928119",
+    "url": "https://doi.org/10.1073/pnas.2202928119",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w6-l1"
+    ],
+    "verification_note": "Full text read via Europe PMC (PMC9351449): d = 0.31 under moderate and 0.08 under severe publication bias."
+  },
+  {
+    "id": "tetlock2014",
+    "type": "paper",
+    "authors": "Tetlock, P.E.; Mellers, B.A.; Rohrbaugh, N.; Chen, E.",
+    "year": 2014,
+    "title": "Forecasting tournaments: tools for increasing transparency and improving the quality of debate",
+    "venue": "Current Directions in Psychological Science",
+    "doi": "10.1177/0963721414534257",
+    "url": "https://doi.org/10.1177/0963721414534257",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w6-l3"
+    ],
+    "verification_note": "DOI matched by authors in Semantic Scholar; text read from an author-hosted PDF: 284 experts, about 29,000 predictions."
+  },
+  {
+    "id": "pennycook2018",
+    "type": "paper",
+    "authors": "Pennycook, G.; De Neys, W.; Evans, J.St.B.T.; Stanovich, K.E.; Thompson, V.A.",
+    "year": 2018,
+    "title": "The mythical dual-process typology",
+    "venue": "Trends in Cognitive Sciences",
+    "doi": "10.1016/j.tics.2018.04.008",
+    "url": "https://doi.org/10.1016/j.tics.2018.04.008",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w2-l1"
+    ],
+    "verification_note": "Title and authors confirmed in Europe PMC; no abstract indexed."
+  },
+  {
+    "id": "bouwmeester2017",
+    "type": "paper",
+    "authors": "Bouwmeester, S. et al.",
+    "year": 2017,
+    "title": "Registered Replication Report: Rand, Greene, and Nowak (2012)",
+    "venue": "Perspectives on Psychological Science",
+    "doi": "10.1177/1745691617693624",
+    "url": "https://doi.org/10.1177/1745691617693624",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w2-l1"
+    ],
+    "verification_note": "Abstract read: 21 labs, -0.37 percentage points vs 8.6 original."
+  },
+  {
+    "id": "rottenstreich2001",
+    "type": "paper",
+    "authors": "Rottenstreich, Y.; Hsee, C.K.",
+    "year": 2001,
+    "title": "Money, kisses, and electric shocks: on the affective psychology of risk",
+    "venue": "Psychological Science",
+    "doi": "10.1111/1467-9280.00334",
+    "url": "https://doi.org/10.1111/1467-9280.00334",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w2-l2",
+      "w5-l2"
+    ],
+    "verification_note": "Citation confirmed in Europe PMC; the original and replication figures were read in Many Labs 2."
+  },
+  {
+    "id": "alter2007",
+    "type": "paper",
+    "authors": "Alter, A.L.; Oppenheimer, D.M.; Epley, N.; Eyre, R.N.",
+    "year": 2007,
+    "title": "Overcoming intuition: metacognitive difficulty activates analytic reasoning",
+    "venue": "Journal of Experimental Psychology: General",
+    "doi": "10.1037/0096-3445.136.4.569",
+    "url": "https://doi.org/10.1037/0096-3445.136.4.569",
+    "open_access": null,
+    "verified": true,
+    "lessons": [
+      "w2-l1"
+    ],
+    "verification_note": "Citation confirmed in Europe PMC and Semantic Scholar; the original and replication figures were read in Many Labs 2."
+  },
+  {
+    "id": "kss2016sb",
+    "type": "web",
+    "authors": "Kahneman, D.; Sibony, O.; Sunstein, C.R.",
+    "year": 2016,
+    "title": "How noisy is your company?",
+    "venue": "strategy+business",
+    "doi": null,
+    "url": "https://www.strategy-business.com/article/How-noisy-is-your-company",
+    "open_access": true,
+    "verified": true,
+    "lessons": [
+      "w3-l3"
+    ],
+    "verification_note": "Page opened: median 55 percent difference between underwriters; 828 executives expected 10 percent. Year not confirmed."
+  }
+]

@@ -80,3 +80,59 @@ These keep the status from the earlier file or a cautious label, with sample siz
 ## Sources used
 
 See `sources/` for one note per project: FORRT Replications and Reversals (forrt.org/reversals) and the FLoRA atlas, Many Labs 1 to 5, Registered Replication Reports, Open Science Collaboration 2015, Camerer 2016 and 2018, Psychological Science Accelerator and other large studies. Abstract-level evidence for individual entries is recorded in each entry's `evidence_url` and `evidence_note`.
+
+## 2026-12-23: reconciliation with the module verification reports
+
+Fact-checkers for each module recorded disagreements with this file. Each correction below was checked against an abstract, a Crossref or Europe PMC record or a retraction note before being applied. Collected notes, including those left unresolved, are in `reconciliation-notes.md`.
+
+### Corrections
+
+- terror-management: Many Labs 4 sample stated as 21 labs / 2,220 (preprint abstract) and 17 labs / 1,550 after exclusions (published abstract); replicates Greenberg 1994 paradigm; removed unsupported "publication bias" remark about Burke 2010. Reason: Module 11b checker; abstracts read.
+- protzko-high-replicability: Summary and note now say plainly the paper is RETRACTED (24 Sep 2024) and give the notice reasons; replication row now cites the retraction note DOI. Status kept disputed (no retracted value). Reason: Module 0 checker; notice read in PMC.
+- weird-samples: Status failed -> not-tested; finding, summary and note reworded as a review and a descriptive audit, not a replication target. Reason: Module 11b checker; Rad 2018 abstract read.
+- free-will-belief-cheating: Author list corrected to Nadelhoffer, Shepard, Crone, Everett, Earp, Levy. Reason: Module 10 checker; Europe PMC record confirms.
+- cleanliness-moral-judgment: Replication sizes 208 and 126 stated per experiment with effect sizes; original n corrected from 40/44 to 40/43. Reason: Module 11a checker; Johnson 2014 abstract read.
+- anchoring: Note keeps CI -0.01 to 0.09 and states the source (FORRT row quoting ML2 p. 16, symmetric about d=0.04). The file was right; the Module 4 verification report and w1-l1 lesson (0.01 to 0.09) are the ones that are wrong.
+- rat-park-addiction: Added missing original DOI 10.1007/BF00426903 and the Petrie 1996 failed attempt (DOI 10.2466/pr0.1996.78.2.391); summary updated. Status stays mixed. Reason: Module 9a checker; both abstracts read.
+- rosenhan-sane-insane: Summary and note reworded: "disputed", not "discredited". Reason: Module 9a checker; Scull abstract read, the checker's further detail on Scull and Cahalan not re-read.
+- loss-aversion: Interval corrected to published [1.820, 2.102]; DOI changed to the JEL 2024 version. Earlier [1.824, 2.104] matched neither abstract. Reason: Module 4 checker; Crossref and Europe PMC read.
+- power-posing: Removed "preregistered" from the summary; named Ranehill N = 200; original-author statement attributed to the Module 0 checker. Reason: Modules 0 and 2b checkers could not confirm preregistration.
+- trier-stress-cortisol: Summary now names Dickerson & Kemeny 2004 (208 studies) instead of saying no meta-analysis was found, and says it is not TSST-specific. Reason: Module 2b checker; abstract re-read.
+- positivity-ratio: Finding and summary now give the claimed ratio as 2.9013 (about 3:1). Reason: Module 9b checker; Brown 2013 abstract names 2.9013.
+- open-label-placebo: Added von Wernsdorff 2021 meta-analysis (SMD 0.72) and replaced "medium-sized effect" with both figures (0.72 clinical, 0.43 non-clinical). Reason: Module 9b checker; abstract read.
+- bridge-arousal-attraction: Summary and note now say the four 1979 failures tested other fear-producing settings, not the bridge; no direct replication found. Status stays failed. Reason: Module 5 checker; Kenrick abstract read.
+- testing-effect: Note now states the effect size 0.5 is unconfirmed in the abstract and only seen in a secondary source; value kept as approximate. Reason: Module 0 checker.
+- critical-period-language: Summary reworded to match Hartshorne 2018 abstract (sharply defined period ending near 17.4) instead of "gradual". Reason: Module 3b checker.
+- cross-cultural-mate-preferences: Removed "though smaller" from summary (not in the abstract). Reason: Module 2b checker.
+- oxytocin-trust: Removed "preregistered" from summary and added Nave 2015 context. Reason: Modules 2a and 2b checkers could not confirm preregistration.
+- fundamental-attribution-error: Summary reworded: Malle 2006 tests the actor-observer asymmetry, not Jones & Harris; mixed kept as cautious label. Reason: Module 7a checker.
+
+### Status changes
+
+- weird-samples: failed -> not-tested. Reason: the entry is a review and a descriptive sampling audit, not a replication target.
+- No other status changed. protzko-high-replicability stays disputed because the allowed statuses have no "retracted"; its summary now says RETRACTED.
+
+### Entries added (18)
+
+- helper-hinderer-infants (failed): Infants prefer a character who helped over one who hindered
+- infant-implicit-false-belief (mixed): Infants and young children track others' false beliefs implicitly (looking-time and anticipatory-looking tasks)
+- illusory-truth (replicated): Repeated statements are judged more true
+- continued-influence-misinformation (replicated): Misinformation keeps influencing reasoning after it has been corrected
+- backfire-effect (failed): Correcting a false belief can make people believe it more
+- inoculation-misinformation (mixed): Playing a game that exposes manipulation tactics makes people better at spotting fake news
+- accuracy-prompts (replicated): Prompting people to think about accuracy reduces sharing of false news
+- false-confessions-interrogation (replicated): Interrogation tactics and false evidence can lead innocent people to confess
+- wason-selection-task (replicated): Most people fail to pick the falsifying cards in Wason's selection task
+- moral-dumbfounding (disputed): People stubbornly condemn harmless taboo acts without reasons (moral dumbfounding)
+- incidental-disgust-moral-judgment (mixed): Feeling disgust makes moral judgments harsher
+- godden-baddeley-context-memory (mixed): Memory is better when recall context matches learning context (divers on land and underwater)
+- loftus-pickrell-lost-in-mall (replicated): Suggestion can implant a false childhood memory (lost in the mall)
+- disfluency-analytic-reasoning (failed): Hard-to-read fonts make people reason more analytically
+- rottenstreich-hsee-affect-risk (failed): Affectively attractive options are preferred more when outcomes are uncertain
+- dark-triad-overlap (replicated): Narcissism, Machiavellianism and psychopathy overlap strongly (the Dark Triad)
+- forer-barnum-effect (replicated): People rate vague personality descriptions as accurate for themselves
+- dodo-bird-verdict (disputed): All bona fide psychotherapies work about equally well (the dodo bird verdict)
+
+Reason for all additions: a module checker reported no entry for the finding and a source with a readable abstract exists. Polygraph accuracy, belief bias, Darley and Batson, and thin slices were requested but not added because no abstract or table could be read (see `reconciliation-notes.md`).
+
+Totals after this change: 210 entries; evidence_read true for 199 and false for 11. `replication-status.md` was rebuilt from the JSON.

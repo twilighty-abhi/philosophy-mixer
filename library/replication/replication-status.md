@@ -1,6 +1,6 @@
 # Replication status of famous psychology findings
 
-This file is generated from `replication-status.json` (192 entries). It was rebuilt after the first version, which was written from memory and checked only for whether the citations exist. Each entry now carries `evidence_read`, `evidence_url` and an `evidence_note`, and the numbers come from the sources listed in `sources/`.
+This file is generated from `replication-status.json` (210 entries). It was rebuilt after the first version, which was written from memory and checked only for whether the citations exist. Each entry now carries `evidence_read`, `evidence_url` and an `evidence_note`, and the numbers come from the sources listed in `sources/`.
 
 ## How to read this
 
@@ -10,7 +10,7 @@ This file is generated from `replication-status.json` (192 entries). It was rebu
 - **mixed**: some support, but the effect is much smaller, depends on conditions, or good tests disagree.
 - **failed**: the best-powered replications found effects near zero (or opposite). A small early literature may still exist.
 - **disputed**: the data exist on both sides, or the argument is about what the effect means (or whether the original was sound), not just whether it appears.
-- **not-tested**: no replication attempt or meta-analysis was found after searching. No entry currently has this status; the three that had it were found to have tests (see `CHANGES.md`).
+- **not-tested**: no replication attempt or meta-analysis was found after searching. One entry has this status (`weird-samples`), because it is a review and a sampling audit, not a replication target (see `CHANGES.md`, 2026-12-23). The three earlier ones were found to have tests.
 
 **evidence_read**
 
@@ -22,22 +22,22 @@ This file is generated from `replication-status.json` (192 entries). It was rebu
 
 ## Counts
 
-Total 192 entries; evidence_read true for 181, false for 11.
+Total 210 entries; evidence_read true for 199, false for 11.
 
 | Status | Entries |
 |---|---|
-| replicated | 60 |
-| mixed | 56 |
-| failed | 52 |
-| disputed | 24 |
-| not-tested | 0 |
+| replicated | 68 |
+| mixed | 60 |
+| failed | 55 |
+| disputed | 26 |
+| not-tested | 1 |
 
 | Area | Entries | evidence_read true |
 |---|---|---|
 | Foundations and methods | 12 | 11 |
 | Perception | 11 | 9 |
 | Attention | 1 | 1 |
-| Memory and learning | 10 | 9 |
+| Memory and learning | 12 | 11 |
 | Learning and conditioning | 1 | 1 |
 | Language | 9 | 9 |
 | Education and intelligence | 7 | 7 |
@@ -46,15 +46,15 @@ Total 192 entries; evidence_read true for 181, false for 11.
 | Stress and hormones | 2 | 2 |
 | Behavioural genetics | 9 | 9 |
 | Pain and placebo | 8 | 8 |
-| Judgment and decisions | 12 | 12 |
+| Judgment and decisions | 15 | 15 |
 | Forecasting and expertise | 9 | 8 |
 | Emotion and motivation | 13 | 11 |
-| Development and personality | 7 | 6 |
+| Development and personality | 11 | 10 |
 | Social psychology | 25 | 24 |
-| Influence and persuasion | 9 | 8 |
+| Influence and persuasion | 15 | 14 |
 | Evolutionary psychology | 2 | 2 |
-| Mental health and treatment | 11 | 11 |
-| Philosophy-adjacent (free will and moral psychology) | 14 | 13 |
+| Mental health and treatment | 12 | 12 |
+| Philosophy-adjacent (free will and moral psychology) | 16 | 15 |
 
 ## Foundations and methods
 
@@ -108,11 +108,11 @@ About six in ten lab economics experiments replicated, with effects about two th
 
 ### Newly discovered preregistered findings replicate at 86 percent (disputed, evidence read)
 
-A paper claiming 86 percent replicability using best practices was challenged and later retracted for unresolved methodological concerns.
+RETRACTED. This 2023 paper claimed an 86 percent replication rate for 16 new findings using preregistration and other rigour practices. Nature Human Behaviour retracted it in September 2024 because preregistration was misstated and analyses were chosen with knowledge of the data. Do not cite the 86 percent figure as evidence. The authors agreed to retraction over the preregistration statements but disputed the other concerns.
 
 - Original: Protzko et al. (2023). High replicability of newly discovered social-behavioural findings is achievable. Nature Human Behaviour. https://doi.org/10.1038/s41562-023-01749-9
-- Test: Crossref record for the same DOI is titled 'RETRACTED ARTICLE' (retraction confirmed in Crossref metadata). https://doi.org/10.1038/s41562-023-01749-9 (N: not applicable (retracted)). Protzko 2023 reported a 86% replication rate for 16 novel findings using rigour-enhancing practices; the Crossref record for this paper is titled RETRACTED ARTICLE. Treat the headline as withdrawn.
-- Evidence: https://doi.org/10.1038/s41562-023-01749-9. Abstract read; retraction status taken from the Crossref record titled RETRACTED ARTICLE already in the earlier file. Retraction notice itself not read.
+- Test: Retraction Note: High replicability of newly discovered social-behavioural findings is achievable. Nature Human Behaviour (2024). https://doi.org/10.1038/s41562-024-01997-3 (N: not applicable (retracted)). The Editors retracted the article on 24 September 2024 after concerns raised by Bak-Coleman and Devezer: lack of transparency and misstatement of the hypotheses the meta-study tested; lack of preregistration for the measures and analyses behind the headline claim, against statements in the paper asserting preregistration; selection of outcome measures and analyses with knowledge of the data; incomplete reporting. The Editors no longer have confidence in the findings. All authors agreed to retraction because of incorrect statements about preregistration but disagreed with the other concerns.
+- Evidence: https://doi.org/10.1038/s41562-023-01749-9. Original abstract read (Crossref/Semantic Scholar: 86% of attempts, effect size 97% of original). Retraction note read in full (PMC11493675, doi 10.1038/s41562-024-01997-3, 24 Sept 2024). Status kept as disputed because the allowed statuses have no 'retracted' value; the paper is retracted.
 
 ### Participants can sense future events (precognition) (failed, evidence read)
 
@@ -122,13 +122,14 @@ Seven large replications found no evidence of precognition. The paper became a c
 - Test: Galak, LeBoeuf, Nelson & Simmons (2012). Correcting the past: failures to replicate psi. JPSP 103(6). https://doi.org/10.1037/a0029709 (N: 3,289 across 7 experiments). Galak 2012 replicated Bem experiments 8 and 9 and failed; meta-analysis of all replication attempts d = 0.04, no different from zero. FLoRA lists 7 replications, all failed.
 - Evidence: https://doi.org/10.1037/a0029709. Galak abstract and FLoRA read.
 
-### Psychology findings from Western student samples generalize to humans (failed, evidence read)
+### Psychology samples are mostly Western, educated, industrialised, rich and democratic (WEIRD), and may not generalise to humans (not-tested, evidence read)
 
-Most participants come from rich Western societies and results often do not generalize.
+Henrich, Heine & Norenzayan (2010) is a review arguing that WEIRD samples are unusual; it is not a study that can be replicated. Rad et al. (2018) show that Psychological Science still relies almost entirely on Western samples. The concern is well documented, but no replication project has tested whether the claim itself holds, so it has no replication status.
 
 - Original: Henrich, Heine & Norenzayan (2010). The weirdest people in the world? Behavioral and Brain Sciences 33(2-3). https://doi.org/10.1017/S0140525X0999152X
-- Test: Rad, Martingano & Ginges (2018). Toward a psychology of Homo sapiens: making psychological science more representative of the human population. PNAS 115(45). https://doi.org/10.1073/pnas.1721165115 (N: not confirmed). Rad 2018 review: most work in leading journals relies on Western, educated, industrialised, rich, democratic samples; they call for samples and reporting that reflect Homo sapiens as a whole.
-- Evidence: https://doi.org/10.1073/pnas.1721165115. Abstract read.
+- Test: Rad, Martingano & Ginges (2018). Toward a psychology of Homo sapiens: making psychological science more representative of the human population. PNAS 115(45). https://doi.org/10.1073/pnas.1721165115 (N: not confirmed). Rad, Martingano & Ginges 2018 is a descriptive audit and call to action, not a replication: almost all research published in Psychological Science relies on Western samples and draws inferences about humans in general. Henrich et al. 2010 is itself a review.
+- Status changed from failed in this review.
+- Evidence: https://doi.org/10.1073/pnas.1721165115. Rad 2018 abstract read (Semantic Scholar, Crossref). Status changed from failed because a review and a sampling audit are not replication targets: failed does not describe them.
 
 ### Published psychology findings generally replicate (mixed, evidence read)
 
@@ -291,6 +292,14 @@ Misleading post-event information can change what people say they remember, and 
 - Status changed from replicated in this review.
 - Evidence: https://forrt.org/reversals/. FORRT row for Loftus & Palmer and Loftus 2005 abstract read.
 
+### Memory is better when recall context matches learning context (divers on land and underwater) (mixed, evidence read)
+
+The classic underwater study did not replicate in a small direct replication (16 divers). The broader idea that matching context helps memory is supported by the Module 3a checker's reading of a meta-analysis (Smith & Vela 2001) as reliable but modest, which I could not read. So: the famous experiment failed once, the general effect is weaker and uncertain.
+
+- Original: Godden & Baddeley (1975). Context-dependent memory in two natural environments: on land and underwater. British Journal of Psychology 66. https://doi.org/10.1111/j.2044-8295.1975.tb01468.x
+- Test: Murre (2021). The Godden and Baddeley (1975) experiment on context-dependent memory on land and underwater: a replication. Royal Society Open Science. https://doi.org/10.1098/rsos.200724 (N: 16 divers (all four conditions)). Contrary to the original study, recall in the same context was not better than in the other context. An addendum (doi 10.1098/rsos.211924) re-did the analysis with order as a covariate and reports the conclusion was reinforced: not a successful replication.
+- Evidence: https://doi.org/10.1098/rsos.200724. Murre 2021 abstract and addendum abstract read (Crossref/Europe PMC). Smith & Vela 2001 abstract not available to me; its description rests on the checker. Original sample not read. Added from the Module 3a checker's request.
+
 ### Memory loss is steepest right after learning (Ebbinghaus curve) (replicated, evidence read)
 
 A modern one-person replication reproduced Ebbinghaus's curve. The exact rate varies with material and learning method.
@@ -305,7 +314,7 @@ Testing yourself reliably beats rereading for later recall. It is among the best
 
 - Original: Roediger & Karpicke (2006). Test-enhanced learning. Psychological Science 17(3). https://doi.org/10.1111/j.1467-9280.2006.01693.x
 - Test: Rowland (2014). The effect of testing versus restudy on retention: a meta-analytic review of the testing effect. Psychological Bulletin 140(6). https://doi.org/10.1037/a0037559 (N: 61 articles). Rowland 2014 meta-analysis: testing beats restudy; initial recall tests produce bigger benefits than recognition tests. The effect size (g about 0.5) is quoted from the earlier file; the abstract read here gives direction only.
-- Evidence: https://doi.org/10.1037/a0037559. Rowland abstract read (direction, moderators). The g value was not visible in the abstract text retrieved.
+- Evidence: https://doi.org/10.1037/a0037559. Rowland abstract re-read: direction and moderators only, no effect size. The figure 0.5 is supported only by a secondary source (Donoghue & Hattie 2021 via search summary); Module 0 checker also could not confirm it. Left as approximate.
 
 ### Spaced practice beats massed practice (replicated, evidence read)
 
@@ -322,6 +331,14 @@ The DRM illusion is easy to reproduce and used worldwide. People often remember 
 - Original: Roediger & McDermott (1995). Creating false memories. J Experimental Psychology: Learning, Memory, and Cognition 21(4). https://doi.org/10.1037/0278-7393.21.4.803
 - Test: Stadler, Roediger & McDermott (1999). Norms for word lists that create false memories. Memory and Cognition 27. https://doi.org/10.3758/bf03211543 (N: 36 lists (Stadler 1999 norms)). Stadler 1999: lists built to cause false memory produced it in most cases; 60% or more of subjects falsely recalled 'window' and 'sleep' and false recognition exceeded 80%, but the list for 'king' gave only 10% false recall. A norming study, not a formal replication.
 - Evidence: https://doi.org/10.3758/bf03211543. Stadler abstract read. This is normative data across lists, not an independent direct replication; DRM is replicated widely but no multi-lab test was read.
+
+### Suggestion can implant a false childhood memory (lost in the mall) (replicated, evidence read)
+
+A preregistered replication with five times the sample (N = 123) got 35% false memories for a fabricated mall event, compared with 25% originally. Note that the false memory rates depend on how researchers code interview responses.
+
+- Original: Loftus & Pickrell (1995). The formation of false memories. Psychiatric Annals 25(12). https://doi.org/10.3928/0048-5713-19951201-07 (N: about one fifth the size of the replication (abstract: replication increased sample size fivefold))
+- Test: Murphy, Dawson, Huston et al. (2023). Lost in the mall again: a preregistered replication and extension of Loftus & Pickrell (1995). Memory. https://doi.org/10.1080/09658211.2023.2198327 (N: 123). Preregistered direct replication: 35% of participants coded as reporting a false memory of being lost in a mall, versus 25% in the original; in an extension participants self-reported high rates of memories and beliefs for the fabricated event, and mock jurors tended to believe it occurred.
+- Evidence: https://doi.org/10.1080/09658211.2023.2198327. Murphy 2023 abstract read (Europe PMC). The note on how memories were coded is general and is not from the abstract. Original paper not read. Added from the Module 3a checker's request.
 
 ### Vivid memories of shocking events are accurate and special (mixed, evidence read)
 
@@ -353,11 +370,11 @@ The study is a single-case demonstration with sloppy methods. Later conditioning
 
 ### A sharp critical period ends language learning in childhood (mixed, evidence read)
 
-Early learners do better, but the decline is gradual and later than first claimed.
+Early learners do better. Hartshorne et al. (2018, 669,498 speakers) estimated that grammar-learning ability stays intact until about 17.4 years and then declines steadily; the authors describe this as a sharply defined critical period that ends later than previously thought. Others would read the same data as a gradual decline.
 
 - Original: Johnson & Newport (1989). Critical period effects in second language learning. Cognitive Psychology 21(1). https://doi.org/10.1016/0010-0285(89)90003-0
 - Test: Hartshorne, Tenenbaum & Pinker (2018). A critical period for second language acquisition: evidence from 2/3 million English speakers. Cognition 177. https://doi.org/10.1016/j.cognition.2018.04.007 (N: 669,498 English speakers). Hartshorne 2018: grammar-learning ability stays intact until about 17.4 years then declines steadily rather than ending sharply in childhood. FLoRA lists Seol 2005 as a partial replication of Johnson & Newport 1989 (mixed).
-- Evidence: https://doi.org/10.1016/j.cognition.2018.04.007. Abstract plus FORRT/FLoRA rows read. FORRT lists the Hartshorne claim as not replicated; an independent replication was not found.
+- Evidence: https://doi.org/10.1016/j.cognition.2018.04.007. Abstract re-read in Europe PMC: authors say 'sharply-defined critical period' with offset at 17.4. Earlier summary said the decline is gradual, which did not match the paper's own wording (Module 3b checker). FORRT lists the claim as not replicated; an independent replication was not found.
 
 ### Bilingualism improves executive function (disputed, evidence read)
 
@@ -654,20 +671,20 @@ Simple associations such as tone-smell pairings can form during sleep, but there
 
 ### Intranasal oxytocin increases trust (failed, evidence read)
 
-Early work reported that sniffing oxytocin raises trust in a money game, but larger preregistered tests found nothing. Oxytocin research in humans is weaker than its popular reputation.
+Early work reported that sniffing oxytocin raises trust in a money game. Later and larger tests (Declerck 2020, N = 677; Lane 2015) found no support, and Nave et al. 2015 concluded the simplest version has not replicated well. Whether the larger tests were preregistered was not confirmed.
 
 - Original: Kosfeld, Heinrichs, Zak, Fischbacher & Fehr (2005). Oxytocin increases trust in humans. Nature 435. https://doi.org/10.1038/nature03701 (N: 128 (29 per arm in the trust-game result quoted))
 - Test: Walum, Waldman & Young (2016). Statistical and methodological considerations for the interpretation of intranasal oxytocin studies. Biological Psychiatry 79(3). https://doi.org/10.1016/j.biopsych.2015.06.016 (N: 677 (Declerck 2020); 95 and 61 (Lane 2015)). Declerck 2020: no support for the hypothesis that oxytocin raises trust under minimal social contact (beta = -0.136). Lane 2015 Study 1 and 2: no significant effects. Walum 2016 review lists statistical and methodological weaknesses of intranasal oxytocin studies.
 - Status changed from mixed in this review.
-- Evidence: https://forrt.org/reversals/. FORRT row and Walum abstract read; FLoRA lists 1 failed replication (2020).
+- Evidence: https://forrt.org/reversals/. FORRT row and Walum abstract read; FLoRA lists 1 failed replication (2020). 'Preregistered' removed because neither the Module 2a nor 2b checker could confirm it. Nave et al. conclusion seen via a checker's search summary.
 
 ### Social evaluative stress reliably raises cortisol (replicated, evidence read)
 
-The TSST is widely used and reliably produces cortisol responses; I could not confirm a specific meta-analysis here.
+Laboratory stressors raise cortisol, and tasks that are both uncontrollable and socially evaluated give the largest and longest responses (Dickerson & Kemeny 2004, a meta-analysis of 208 studies). That meta-analysis covers stressors in general, not the Trier Social Stress Test specifically, and cortisol does not respond to every stressor.
 
 - Original: Kirschbaum, Pirke & Hellhammer (1993). The Trier Social Stress Test. Neuropsychobiology 28(1-2). https://doi.org/10.1159/000119004
 - Test: Dickerson & Kemeny (2004). Acute stressors and cortisol responses: a theoretical integration and synthesis of laboratory research. Psychological Bulletin. https://doi.org/10.1037/0033-2909.130.3.355 (N: 208 laboratory studies). Psychological stressors raise cortisol; tasks that are uncontrollable and socially evaluated produce the largest cortisol and ACTH rises and longest recovery.
-- Evidence: https://doi.org/10.1037/0033-2909.130.3.355. Dickerson & Kemeny 2004 meta-analysis (208 laboratory studies) read: uncontrollable, socially evaluated tasks gave the largest cortisol responses and slowest recovery. This is a meta-analysis of stressors, not of the Trier test specifically.
+- Evidence: https://doi.org/10.1037/0033-2909.130.3.355. Dickerson & Kemeny 2004 abstract re-read in Europe PMC: 208 laboratory studies; uncontrollable plus social-evaluative tasks had the largest cortisol and ACTH changes; the abstract says cortisol is not responsive to all stressor types. A TSST-specific meta-analysis was not found.
 
 ## Behavioural genetics
 
@@ -798,11 +815,12 @@ Placebos can ease self-reported pain and nausea, but the large Cochrane review f
 
 ### Placebos work even when patients know they are placebos (mixed, evidence read)
 
-Placebo pills that people know are placebos can reduce self-reported symptoms in short experiments, with a medium-sized effect. Evidence for objective outcomes and long-term benefit is thin, and blinding is an issue.
+Placebo pills that people know are placebos can reduce symptoms in short trials. A 2021 clinical meta-analysis found SMD 0.72 (large, imprecise, with high heterogeneity, mostly self-reported outcomes), while a 2023 meta-analysis of non-clinical experiments found SMD 0.43 for self-reported outcomes. Evidence for objective outcomes and long-term benefit is thin, and blinding is an issue.
 
 - Original: Kaptchuk et al. (2010). Placebos without deception: a randomized controlled trial in irritable bowel syndrome. PLoS ONE 5(12). https://doi.org/10.1371/journal.pone.0015591
+- Test: von Wernsdorff, Loef, Tuschen-Caffier & Schmidt (2021). Effects of open-label placebos in clinical trials: a systematic review and meta-analysis. Scientific Reports. https://doi.org/10.1038/s41598-021-83148-6 (N: 11 trials in the meta-analysis (13 in the review)). Clinical trials of open-label placebo versus no treatment (back pain, cancer-related fatigue, ADHD, allergic rhinitis, depression, IBS, hot flushes): overall SMD = 0.72 [0.39, 1.05], I2 = 76%; moderate risk of bias; authors call the research 'in its infancy'.
 - Test: Spille et al. (2023). Open-label placebos: a systematic review and meta-analysis of experimental studies with non-clinical samples. Scientific Reports. https://doi.org/10.1038/s41598-023-30362-z (N: 1,201 participants in 20 studies). Self-reported outcomes SMD = 0.43 [0.28, 0.58]; objective outcomes not clearly improved (abstract truncated).
-- Evidence: https://doi.org/10.1038/s41598-023-30362-z. Spille 2023 meta-analysis abstract (20 studies, 1,201 participants) read in Europe PMC. Abstract cut off before the objective-outcome result.
+- Evidence: https://doi.org/10.1038/s41598-023-30362-z. Spille 2023 abstract (20 studies, 1,201 participants) and von Wernsdorff 2021 abstract (SMD 0.72, 11 trials) read via Europe PMC/Crossref. Spille's abstract was cut before the objective-outcome result. 'Mostly self-reported' for von Wernsdorff is from the Module 9b checker, not in the abstract.
 
 ### Swearing increases pain tolerance (mixed, evidence read)
 
@@ -822,6 +840,14 @@ The decoy effect works with some visual or vague attributes but largely disappea
 - Test: Frederick, Lee & Baskin (2014). The limits of attraction. J Marketing Research 51(4). https://doi.org/10.1509/jmr.12.0061 (N: 92 studies in the Heath & Chatterjee 1995 meta-analysis). Heath & Chatterjee: decoy effect found across studies but magnitude varies with option features. Frederick, Lee & Baskin 2014 (not read here) report it disappears with numerical attributes and clear value.
 - Evidence: https://forrt.org/reversals/. FORRT row read (status replicated for the effect with variability). Frederick 2014 abstract not indexed, so that claim is carried over unread; hence evidence is partial.
 
+### Affectively attractive options are preferred more when outcomes are uncertain (failed, evidence read)
+
+The predicted pattern did not replicate in Many Labs 2: the tiny effect that appeared went the opposite way (d = -0.08 versus 0.74 originally).
+
+- Original: Rottenstreich & Hsee (2001). Money, kisses, and electric shocks: on the affective psychology of risk. Psychological Science 12(3). https://doi.org/10.1111/1467-9280.00334
+- Test: Klein et al. (2018). Many Labs 2. Advances in Methods and Practices in Psychological Science 1(4). https://doi.org/10.1177/2515245918810225 (N: 7,218 (aggregate, from the earlier Many Labs 2 notes in sources/many-labs-2.md)). d = -0.08, 95% CI [-0.13, -0.03], p = .002, OR = 0.87: significant but in the direction opposite the hypothesis, and much smaller than the original d = 0.74 (FLoRA outcome read from p. 14).
+- Evidence: https://forrt.org/flora-replication-atlas/doi/10.1111/1467-9280.00334/. FLoRA atlas row read (1 failed replication) and ML2 notes in sources/many-labs-2.md. The ML2 paper was not read directly. Added from the Module 4 checker's request.
+
 ### After learning an outcome, people think they knew it all along (replicated, evidence read)
 
 Hindsight bias is a very robust finding across many methods. It does not seem to vanish with awareness or expertise.
@@ -837,7 +863,7 @@ Anchoring is one of the sturdiest findings in psychology, with large effects in 
 
 - Original: Tversky & Kahneman (1974). Judgment under uncertainty: heuristics and biases. Science 185(4157). https://doi.org/10.1126/science.185.4157.1124 (N: Jacowitz & Kahneman 1995 anchoring design, 15 questions)
 - Test: Klein et al. (2014). Investigating variation in replicability: Many Labs 1. Social Psychology 45(3). https://doi.org/10.1027/1864-9335/a000178 (N: 6,344 across 36 samples). Many Labs 1 Table 2: all four anchoring tasks replicated, weighted d = 2.42 (babies born), 2.23 (Mt Everest), 1.79 (Chicago), 1.17 (distance to NYC) versus 0.93 originally; 100% of samples significant.
-- Evidence: https://eprints.lse.ac.uk/65158/. Many Labs 1 Table 2 read from accepted-manuscript PDF. FORRT also lists incidental environmental anchoring (Critcher & Gilovich 2008) as not replicated: only the classic numeric anchoring is supported here. Incidental environmental anchors (Critcher & Gilovich 2008) did not replicate in Many Labs 2 (N = 6,826, d = 0.04 [-0.01, 0.09]).
+- Evidence: https://eprints.lse.ac.uk/65158/. Many Labs 1 Table 2 read from accepted-manuscript PDF. FORRT also lists incidental environmental anchoring (Critcher & Gilovich 2008) as not replicated: only the classic numeric anchoring is supported here. Incidental environmental anchors (Critcher & Gilovich 2008) did not replicate in Many Labs 2 (d = 0.04, 95% CI [-0.01, 0.09] vs original d = 0.30, read from p. 16 of the published paper via the FORRT atlas row; N = 6,826 from the earlier file and the Module 4 checker, not re-read by me). The interval is symmetric about 0.04, which a lower bound of 0.01 would not be.
 
 ### Gain versus loss framing changes risky choices (Asian disease problem) (replicated, evidence read)
 
@@ -847,6 +873,15 @@ Describing identical outcomes as lives saved or lives lost still shifts choices 
 - Test: Klein et al. (2014). Many Labs 1. Social Psychology 45(3). https://doi.org/10.1027/1864-9335/a000178 (N: 6,344 across 36 samples). Many Labs 1: weighted d = 0.60, 99% CI [0.53, 0.67], versus 1.13 originally; 86% of samples significant.
 - Test: Klein et al. (2018). Many Labs 2 (Tversky & Kahneman 1981 Study 10, cheap versus costly item). AMPPS. https://doi.org/10.1177/2515245918810225 (N: 7228). 49% vs 32% willing to travel, d = 0.40 [0.35, 0.45], OR 2.06 versus original OR 4.96: same direction, smaller.
 - Evidence: https://eprints.lse.ac.uk/65158/. Many Labs 1 Table 2 and FORRT row (Ruggeri n=4,098) read. Second replication entry added from FORRT row; the exact upper CI bound was truncated in my read so is not quoted. Many Labs 2 text read for the second replication (a different framing problem).
+
+### Hard-to-read fonts make people reason more analytically (failed, evidence read)
+
+Making text harder to read did not improve reasoning in Many Labs 2 (d = -0.03 versus 0.64 originally) or in an earlier attempt by Thompson and colleagues.
+
+- Original: Alter, Oppenheimer, Epley & Eyre (2007). Overcoming intuition: metacognitive difficulty activates analytic reasoning. J Experimental Psychology: General 136(4). https://doi.org/10.1037/0096-3445.136.4.569
+- Test: Klein et al. (2018). Many Labs 2. Advances in Methods and Practices in Psychological Science 1(4). https://doi.org/10.1177/2515245918810225 (N: not read (aggregate N for this effect not recorded here)). Syllogism performance was not higher with a hard-to-read font: d = -0.03, 95% CI [-0.08, 0.01], versus original d = 0.64; slightly opposite and indistinguishable from zero (FLoRA outcome read from p. 13).
+- Test: Thompson et al. (2013). The role of answer fluency and perceptual fluency as metacognitive cues for initiating analytic thinking. Cognition. (N: not read). Failed to replicate that perceptual disfluency prompts correct answers (FLoRA, from the Highlights).
+- Evidence: https://forrt.org/flora-replication-atlas/doi/10.1037/0096-3445.136.4.569/. FLoRA atlas row read (two failed replications, outcome text quoting ML2 p. 13). The ML2 paper was not read directly. Added from the Module 4 checker's request.
 
 ### Judges give harsher rulings before meal breaks (disputed, evidence read)
 
@@ -861,8 +896,8 @@ Critics argue the apparent drop in favorable rulings is explained by how cases a
 Losses weigh more than gains in many settings, but the size is context-dependent. The idea that people have a universal fixed multiplier is oversimplified.
 
 - Original: Kahneman & Tversky (1979). Prospect theory: an analysis of decision under risk. Econometrica 47(2). https://doi.org/10.2307/1914185 (N: n between 66 and 95)
-- Test: Brown, Imai, Vieider & Camerer (2021 preprint; later published in J Economic Literature 2024). Meta-analysis of empirical estimates of loss aversion. https://doi.org/10.31222/osf.io/hnefr (N: 607 estimates from 150 articles). Brown et al. meta-analysis: mean loss-aversion coefficient 1.955, 95% CI [1.824, 2.104]; Walasek 2018 (19 studies) lambda 1.31 [1.10, 1.53]; original lambda about 2.25. Varies by context; some designs show little or none.
-- Evidence: https://forrt.org/reversals/. Brown abstract (Europe PMC) and FORRT row read.
+- Test: Brown, Imai, Vieider & Camerer (2024). Meta-analysis of empirical estimates of loss aversion. Journal of Economic Literature 62(2). (Preprint 2020: doi 10.31222/osf.io/hnefr.) https://doi.org/10.1257/jel.20221698 (N: 607 estimates from 150 articles). Brown et al. meta-analysis of 607 estimates: mean loss-aversion coefficient 1.955, 95% interval [1.820, 2.102] (published version; the preprint abstract says [1.820, 2.105]); Walasek 2018 (19 studies) lambda 1.31 [1.10, 1.53]; original lambda about 2.25. Varies by context; some designs show little or none.
+- Evidence: https://forrt.org/reversals/. Published JEL abstract (Crossref, doi 10.1257/jel.20221698) and preprint abstract (Europe PMC) read; FORRT row read. The earlier interval [1.824, 2.104] matched neither abstract and was replaced.
 
 ### Low performers overestimate ability, high performers underestimate (disputed, evidence read)
 
@@ -879,6 +914,14 @@ The jam-jar result is not reliable overall. Choice overload occurs under specifi
 - Original: Iyengar & Lepper (2000). When choice is demotivating. JPSP 79(6). https://doi.org/10.1037/0022-3514.79.6.995 (N: Study 1 n=502, Study 2 n=197, Study 3 n=134)
 - Test: Scheibehenne, Greifeneder & Todd (2010). Can there ever be too many options? A meta-analytic review of choice overload. J Consumer Research 37(3). https://doi.org/10.1086/651235 (N: 63 conditions from 50 experiments, N=5,036). Scheibehenne 2010: mean effect size virtually zero (d about .02) with large variation. Chernev 2015 meta-analysis (99 observations, N=7,202) found a reliable effect under specific moderators; Simonsohn 2014 p-curve found choice-overload studies lack evidential value. The original jam study failed direct replication (Scheibehenne 2008, n=850).
 - Evidence: https://forrt.org/reversals/. FORRT row (duelling meta-analyses) read; Scheibehenne 2010 abstract not indexed, numbers from the FORRT row.
+
+### Most people fail to pick the falsifying cards in Wason's selection task (replicated, evidence read)
+
+The basic pattern, that people often pick confirming cards instead of the ones that could falsify the rule, shows up across hundreds of experiments. What it means is contested, and content and framing change performance a lot.
+
+- Original: Wason (1968). Reasoning about a rule. Quarterly Journal of Experimental Psychology 20. https://doi.org/10.1080/14640746808400161
+- Test: Ragni, Kola & Johnson-Laird (2018). On selecting evidence to test hypotheses: a theory of selection tasks. Psychological Bulletin. https://doi.org/10.1037/bul0000146 (N: meta-analysis of 228 experiments). Across 228 experiments, participants tended to select cards matching instances of the hypothesis, or its counterexamples, or both; certain contents, instructions or framings made selection of potential counterexamples more likely; feedback in a repeated task led people to switch to counterexamples. The abstract gives no overall proportion correct.
+- Evidence: https://doi.org/10.1037/bul0000146. Ragni 2018 abstract read (Semantic Scholar). 'Replicated' refers to the general pattern of choices and its dependence on content, not to any one explanation; Kellen & Klauer dispute the model comparison (abstract of reply read). Original sample not read. Added from the Module 11a checker's request.
 
 ### People ignore base rates when given case information (disputed, evidence read)
 
@@ -989,13 +1032,13 @@ Training, teaming and selection raise forecasting accuracy in repeated tournamen
 
 ## Emotion and motivation
 
-### A 3:1 positive-to-negative ratio divides flourishing from languishing (failed, evidence read)
+### A critical positive-to-negative emotion ratio of about 3:1 (2.9013) divides flourishing from languishing (failed, evidence read)
 
-The mathematics behind the ratio was shown to be invalid and the claim was partially withdrawn. Positive emotion matters but no magic ratio exists.
+Fredrickson and Losada (2005) claimed a critical ratio of 2.9013, roughly 3:1. Brown, Sokal & Friedman (2013) showed the fluid-dynamics mathematics behind it had no justification and contained conceptual and mathematical errors, and the claim was partly withdrawn. Positive emotion matters but no magic ratio exists.
 
 - Original: Fredrickson & Losada (2005). Positive affect and the complex dynamics of human flourishing. American Psychologist 60(7). https://doi.org/10.1037/0003-066X.60.7.678
 - Test: Brown, Sokal & Friedman (2013). The complex dynamics of wishful thinking: the critical positivity ratio. American Psychologist 68(9). https://doi.org/10.1037/a0032850 (N: reanalysis). Brown, Sokal & Friedman 2013: no theoretical or empirical basis for the fluid-dynamics equations used to derive the 2.9013 ratio; they contain basic conceptual and mathematical errors.
-- Evidence: https://doi.org/10.1037/a0032850. Abstract read. This is a re-analysis of published data, not a new sample; the Fredrickson-Losada claim was formally partly withdrawn (not re-read).
+- Evidence: https://doi.org/10.1037/a0032850. Brown 2013 abstract re-read in Europe PMC: names the claimed critical ratio of 2.9013 as entirely unfounded. Re-analysis of published work, not a new sample. The partial withdrawal is from the earlier file and was not re-read.
 
 ### Arousal plus a cognitive label creates emotion (mixed, evidence NOT read)
 
@@ -1132,6 +1175,22 @@ The core finding is widely accepted, though the study is ethically contentious.
 - Test: Nelson et al. (2007). Cognitive recovery in socially deprived young children: the Bucharest Early Intervention Project. Science. https://doi.org/10.1126/science.1143921 (N: not confirmed). Children randomised to foster care did much better cognitively than those kept in institutions; benefit largest for the youngest. Conceptual support, not a replication of Harlow.
 - Evidence: https://doi.org/10.1126/science.1143921. No direct modern replication of Harlow 1958 (ethics). Nelson 2007 BEIP randomised trial in humans read as conceptual support that early deprivation harms development; it does not test contact comfort versus food.
 
+### Infants and young children track others' false beliefs implicitly (looking-time and anticipatory-looking tasks) (mixed, evidence read)
+
+Early work suggested infants understand false beliefs long before age four. Replication attempts of implicit looking tasks have often failed. The best-powered test found here (185 children, ages 2 to 4) did not reproduce the combined above-chance pattern and gave mixed results by condition. Whether infants have an implicit grasp of false belief is an open question.
+
+- Original: Onishi & Baillargeon (2005). Do 15-month-old infants understand false beliefs? Science 308. https://doi.org/10.1126/science.1107621
+- Test: Kaltefleiter, Schuwerk & Grosse Wiesmann (2022). Evidence for goal- and mixed evidence for false belief-based action prediction in 2- to 4-year-old children: a large-scale longitudinal replication study. Developmental Science. https://doi.org/10.1111/desc.13224 (N: 185 children tested at ages 2, 3 and 4). A large-scale replication of an anticipatory-looking false-belief paradigm (Grosse Wiesmann et al. 2017): the combined score of two false-belief conditions was not above chance at any age; children were above chance in one condition and below chance in the other, giving mixed evidence. The authors add that the work questions the reliability of anticipatory-looking false-belief tasks as a measure of implicit belief tracking.
+- Evidence: https://doi.org/10.1111/desc.13224. Kaltefleiter 2022 abstract read. This tests a related paradigm in children aged 2 to 4, not the Onishi and Baillargeon 15-month design, and not infants. Other non-replications (Kulke 2018, Burnside 2018, Crivello & Poulin-Dubois 2018) were located by title only and not read. Added from the Module 6 and 10 checkers' requests.
+
+### Infants prefer a character who helped over one who hindered (failed, evidence read)
+
+The famous finding that babies reach for the helper over the hinderer did not show up in ManyBabies 4, a preregistered study across 37 labs. Infants chose at chance. The effect may be weaker than thought, absent in this paradigm, or appear later in development; earlier smaller replications had given mixed results.
+
+- Original: Hamlin, Wynn & Bloom (2007). Social evaluation by preverbal infants. Nature 450. https://doi.org/10.1038/nature06288
+- Test: Lucca et al. (ManyBabies 4, 2025). Infants' social evaluation of helpers and hinderers: a large-scale, multi-lab, coordinated replication study. Developmental Science. https://doi.org/10.1111/desc.13581 (N: 1,018 infants tested, 567 included (5.5 to 10.5 months), 37 labs on five continents). Preregistered multi-lab replication: 49.34% of infants preferred the Helper in the social condition and 55.85% preferred the character that pushed up in the nonsocial condition; neither differed from chance or from each other. The authors say this is evidence against prosocial preferences in the hill paradigm, suggesting the effect is weaker, absent or develops later.
+- Evidence: https://doi.org/10.1111/desc.13581. ManyBabies 4 abstract read (Europe PMC). A correction notice exists (doi 10.1111/desc.70029) and was not read. Original Hamlin 2007 sample not read. Added from the Module 6 checker's request.
+
 ### Infants understand object permanence by 3.5 months (disputed, evidence NOT read)
 
 Looking-time findings replicate but their interpretation as innate knowledge is contested.
@@ -1147,6 +1206,22 @@ Meta-analyses support most similarities but larger differences exist in interest
 - Original: Hyde (2005). The gender similarities hypothesis. American Psychologist 60(6). https://doi.org/10.1037/0003-066X.60.6.581
 - Test: Zell, Krizan & Teeter (2015). Evaluating gender similarities and differences using metasynthesis. American Psychologist. https://doi.org/10.1037/a0038208 (N: 106 meta-analyses, 386 effects). Average absolute male-female difference d = 0.21 (SD 0.14); 46% of effects small, 39% very small; varies by domain. A commentary argues the similarities hypothesis is untestable as formulated.
 - Evidence: https://doi.org/10.1037/a0038208. Zell 2015 metasynthesis read.
+
+### Narcissism, Machiavellianism and psychopathy overlap strongly (the Dark Triad) (replicated, evidence read)
+
+Meta-analysis confirms the three traits are substantially correlated, with the overlap largely explained by low agreeableness and honesty-humility. Whether they are three traits or one is debated, and most evidence is self-report and cross-sectional.
+
+- Original: Paulhus & Williams (2002). The Dark Triad of personality: narcissism, Machiavellianism, and psychopathy. J Research in Personality 36. https://doi.org/10.1016/S0092-6566(02)00505-6
+- Test: Muris, Merckelbach, Otgaar & Meijer (2017). The malevolent side of human nature: a meta-analysis and critical review of the literature on the Dark Triad. Perspectives on Psychological Science. https://doi.org/10.1177/1745691616666070 (N: meta-analysis (number of studies not in the abstract)). Dark triad traits are substantially intercorrelated, somewhat more prevalent among men, mainly related to low agreeableness and low honesty-humility, and associated with negative psychosocial outcomes. The authors question whether the three traits are sufficiently distinct and whether current measures are too simple.
+- Evidence: https://doi.org/10.1177/1745691616666070. Muris 2017 abstract read (Crossref/Europe PMC); original abstract not read. Added from the Module 9b checker's request.
+
+### People rate vague personality descriptions as accurate for themselves (replicated, evidence read)
+
+Many studies since 1949 show people accept vague, flattering personality statements as personal. Evidence here is a narrative review, not a replication project, so the size of the effect is not given. Acceptance depends on how favourable and relevant the statements seem.
+
+- Original: Forer (1949). The fallacy of personal validation: a classroom demonstration of gullibility. J Abnormal and Social Psychology 44(1). https://doi.org/10.1037/h0059240
+- Test: Dickson & Kelly (1985). The 'Barnum effect' in personality assessment: a review of the literature. Psychological Reports 57. https://doi.org/10.2466/pr0.1985.57.2.367 (N: narrative review (no sample)). The review summarises the research on the tendency to accept vague, general statements as uniquely descriptive; acceptance depends on the profile's relevance and favourability and, to some extent, on the type of assessment used.
+- Evidence: https://doi.org/10.2466/pr0.1985.57.2.367. Dickson & Kelly 1985 abstract read (Crossref). Forer 1949 mean rating not read (secondary sources differ, per the Module 12 checker). Added from the Module 12 checker's request.
 
 ### Personality becomes more stable with age (replicated, evidence read)
 
@@ -1208,12 +1283,12 @@ Meta-analyses find no robust effect of watching-eyes images on generosity.
 
 ### Fear arousal on a high bridge increases attraction (failed, evidence read)
 
-The idea that fear on a swaying bridge gets misread as attraction was tested again in four studies in 1979, and none reproduced it. Evidence for the original claim is thin.
+Four 1979 studies in other fear-producing settings (not the bridge itself) failed to reproduce the claim that fear is misread as attraction, so the evidence is thin and no direct modern replication of the bridge was found. Treat the famous bridge study as unconfirmed.
 
 - Original: Dutton & Aron (1974). Some evidence for heightened sexual attraction under conditions of high anxiety. JPSP 30(4). https://doi.org/10.1037/h0037031
-- Test: Kenrick et al. (1979). Misattribution under fear-producing circumstances: four failures to replicate. Personality and Social Psychology Bulletin. https://doi.org/10.1177/014616727900500312 (N: not confirmed). Four studies; none reproduced the original attraction finding (aversive circumstances did not increase attraction to a confederate).
+- Test: Kenrick et al. (1979). Misattribution under fear-producing circumstances: four failures to replicate. Personality and Social Psychology Bulletin. https://doi.org/10.1177/014616727900500312 (N: not confirmed). Kenrick, Cialdini & Linder 1979: four studies of the misattribution explanation, each with an aversive or fear-producing circumstance; none reproduced the original attraction finding and subjects correctly attributed their arousal to the situation. These studies tested other fear-producing settings, not the suspension bridge.
 - Status changed from not-tested in this review.
-- Evidence: https://doi.org/10.1177/014616727900500312. Kenrick 1979 abstract (via FLoRA) read: four studies, none reproduced attraction after aversive or fear-producing circumstances. No large modern replication found.
+- Evidence: https://doi.org/10.1177/014616727900500312. Kenrick 1979 abstract read (Crossref): four studies, aversive stimulus settings, none reproduced the attraction finding. The abstract names no bridge. No direct replication of the bridge found. Wording changed after the Module 5 checker noted the evidence tested other settings.
 
 ### Holding a warm drink makes people see others as warmer (failed, evidence read)
 
@@ -1275,7 +1350,7 @@ The basic conformity effect shows up across decades and countries, though the ra
 
 ### People overweight personality and underweight situation (mixed, evidence read)
 
-Dispositional bias appears in some conditions, but cross-cultural and meta-analytic work shows it is less universal than textbooks say.
+The classic Jones & Harris (1967) finding has not been tested in a replication project that I found. The related actor-observer asymmetry shows tiny average effects in a meta-analysis of 173 studies (Malle 2006), so the textbook account of dispositional bias is weaker than usually told. Status mixed is a cautious label, not a direct test.
 
 - Original: Jones & Harris (1967). The attribution of attitudes. J Experimental Social Psychology 3(1). https://doi.org/10.1016/0022-1031(67)90034-0
 - Test: Malle (2006). The actor-observer asymmetry in attribution: a (surprising) meta-analysis. Psychological Bulletin 132(6). https://doi.org/10.1037/0033-2909.132.6.895 (N: not confirmed). Malle 2006 meta-analysis of 173 studies: the actor-observer asymmetry, a close cousin of the fundamental attribution error, shows average effects of only d = -0.016 to 0.095. This tests the asymmetry, not the FAE itself.
@@ -1291,21 +1366,21 @@ One of the clearest Many Labs 2 successes: people overestimate how many others a
 
 ### Power posing changes hormones and risk-taking (failed, evidence read)
 
-Standing in an expansive pose does not change hormones or risk-taking in larger preregistered tests. The original authors themselves no longer endorse the hormone claims; some self-reported feeling-of-power effects are contested.
+Standing in an expansive pose did not change hormones or risk-taking in a larger sample (Ranehill 2015, N = 200) or in later attempts. The first author of the original paper has said she no longer believes the effects are real (statement reported by the Module 0 checker); some self-reported feeling-of-power effects are contested.
 
 - Original: Carney, Cuddy & Yap (2010). Power posing: brief nonverbal displays affect neuroendocrine levels and risk tolerance. Psychological Science 21(10). https://doi.org/10.1177/0956797610383437 (N: n=42)
 - Test: Ranehill et al. (2015). Assessing the robustness of power posing: no effect on hormones and risk tolerance. Psychological Science 26(5). https://doi.org/10.1177/0956797614553946 (N: 200 (Ranehill 2015); also Garrison 2016 n=305, Metzler & Grezes 2019 n=82, Ronay 2017 n=108). Ranehill: no effect on cortisol (d = -0.157) or risk-taking. Garrison 2016: no effect on gambling, and an expansive pose did not raise felt power. Original effects: d about 0.35 testosterone, -0.30 cortisol, 0.79 felt power.
-- Evidence: https://forrt.org/reversals/. FORRT row (sample sizes and effect sizes) and FLoRA (3 replications: 2 failed, 1 mixed). The original author statement is not read here, so removed from summary as a claim; the summary wording is cautious.
+- Evidence: https://forrt.org/reversals/. FORRT row (sample sizes and effect sizes) and FLoRA (3 replications: 2 failed, 1 mixed). The word 'preregistered' was removed: the Ranehill abstract is not indexed (no text read) and two checkers could not confirm preregistration. Carney's statement was read by the Module 0 checker (N = 42, no longer believes the effects are real); I did not re-read it.
 
 ### Reminders of death increase worldview defence (failed, evidence read)
 
-Early studies and a large meta-analysis said reminders of death increase defence of one's worldview, but the best preregistered multi-lab test found no effect. The idea remains debated, but the main lab effect is currently unsupported.
+Early studies and a large meta-analysis (r = .35) said reminders of death increase defence of one's worldview, but Many Labs 4 (21 labs, 2,220 participants in the preprint abstract) could not reproduce the Greenberg 1994 finding under any condition. The theory remains debated, but the main lab effect is currently unsupported.
 
 - Original: Greenberg et al. (1990). Evidence for terror management theory II. JPSP 58(2). https://doi.org/10.1037/0022-3514.58.2.308 (N: Greenberg 1994 Experiment 1 n=58)
-- Test: Burke, Martens & Faucher (2010). Two decades of terror management theory: a meta-analysis of mortality salience research. Personality and Social Psychology Review 14(2). https://doi.org/10.1177/1088868309352321 (N: 164 articles, 277 experiments). Burke 2010 meta-analysis: moderate effects of mortality salience on worldview and self-esteem defence, r = .35 (likely inflated by publication bias).
-- Test: Klein et al. (2022). Many Labs 4: failure to replicate mortality salience effect with and without original author involvement. Collabra: Psychology 8(1). https://doi.org/10.1525/collabra.35271 (N: 2,220 to 2,281 across 21 labs). Many Labs 4: Hedges g = 0.03 [-0.06, 0.12], 0.06, 0.04 across three exclusion sets; no effect with or without original author involvement. Bayesian multiverse reanalysis (Haaf) found evidence against an effect in most analyses.
+- Test: Burke, Martens & Faucher (2010). Two decades of terror management theory: a meta-analysis of mortality salience research. Personality and Social Psychology Review 14(2). https://doi.org/10.1177/1088868309352321 (N: 164 articles, 277 experiments). Burke 2010 meta-analysis: moderate effects of mortality salience on worldview and self-esteem defence, r = .35 across 164 articles and 277 experiments. The abstract does not mention publication bias.
+- Test: Klein et al. (2022). Many Labs 4: failure to replicate mortality salience effect with and without original author involvement. Collabra: Psychology 8(1). https://doi.org/10.1525/collabra.35271 (N: Preprint abstract: 21 labs, 2,220 participants; published Collabra abstract: 17 labs, 1,550 participants after exclusions). Many Labs 4 replicated the Greenberg et al. (1994) mortality-salience paradigm and could not reproduce the finding under any condition (with or without original-author involvement); Hedges g = 0.03 [-0.06, 0.12], 0.06, 0.04 across three exclusion sets. Authors conclude the original was either a false positive or depends on conditions not yet understood. A Bayesian multiverse reanalysis (Haaf) found evidence against an effect in most analyses.
 - Status changed from mixed in this review.
-- Evidence: https://forrt.org/reversals/. FORRT row, Burke abstract, ML4 summary via search of the published abstract. Some terror management researchers dispute ML4 analysis choices (Chatard 2020).
+- Evidence: https://forrt.org/reversals/. FORRT row; Burke 2010 abstract (Europe PMC, no publication-bias statement); Many Labs 4 abstract read in Semantic Scholar (preprint version: 21 labs, 2,220) and Crossref (published version: 17 labs, 1,550 after exclusions). Some terror management researchers dispute ML4 analysis choices (Chatard 2020; not re-read). Earlier wording 'likely inflated by publication bias' removed: not in the abstract.
 
 ### Seeing money images makes people more system-justifying (failed, evidence read)
 
@@ -1393,6 +1468,31 @@ Strong arguments persuaded people more than weak ones, but the claim that this d
 - Status changed from replicated in this review.
 - Evidence: https://forrt.org/flora-replication-atlas/doi/10.1037/0022-3514.45.4.805/. FLoRA outcome row quoting Ebersole 2016 p. 76. The full ML3 effect table was not accessible; ML3 pooled counts come from a secondary review.
 
+### Correcting a false belief can make people believe it more (failed, evidence read)
+
+The claim that correcting a false belief often makes believers dig in deeper has not held up as a general rule. A review by the researchers who ran the large tests says such backfire is exceedingly rare and may be an artifact of design. Corrections mostly do move beliefs toward the facts.
+
+- Original: Nyhan & Reifler (2010). When corrections fail: the persistence of political misperceptions. Political Behavior 32. https://doi.org/10.1007/s11109-010-9112-2
+- Test: Wood & Porter (online 2018). The elusive backfire effect: mass attitudes' steadfast factual adherence. Political Behavior. https://doi.org/10.1007/s11109-018-9443-y (N: not read (abstract not retrievable)). Abstract not retrieved here; the Module 8b checker reports that it found backfire as a general rule not supported.
+- Test: Porter & Wood (2023). Factual corrections: concerns and current evidence. PsyArXiv preprint. https://doi.org/10.31234/osf.io/svbru (N: review (no sample)). Review: factual corrections improve belief accuracy across many countries and groups; instances of backfire are exceedingly rare and may be an artifact of research design; corrections' effects are not permanent but not ephemeral either.
+- Evidence: https://doi.org/10.31234/osf.io/svbru. Evidence is a review preprint abstract by the same authors as the large tests (Porter & Wood 2023); the Wood & Porter paper's own abstract was not retrievable, so its status label rests on the review. Nyhan & Reifler 2010 sample sizes not read. Added from the Module 8b checker's request.
+
+### Interrogation tactics and false evidence can lead innocent people to confess (replicated, evidence read)
+
+Laboratory studies in different designs show that pressure tactics and false evidence raise the rate of false confessions along with true ones. This is conceptual support, not an exact repeat of the computer-crash study; a direct replication of Kassin and Kiechel was not read. Real-world rates cannot be read from lab rates.
+
+- Original: Kassin & Kiechel (1996). The social psychology of false confessions: compliance, internalization, and confabulation. Psychological Science 7. https://doi.org/10.1111/j.1467-9280.1996.tb00344.x
+- Test: Russano, Meissner, Narchet & Kassin (2005). Investigating true and false confessions within a novel experimental paradigm. Psychological Science 16. https://doi.org/10.1111/j.0956-7976.2005.01560.x (N: not in abstract). A different paradigm (accusation of cheating): guilty people confessed more than innocent people, and minimization and an offer of a deal increased both true and false confessions.
+- Evidence: https://doi.org/10.1111/j.0956-7976.2005.01560.x. Kassin & Kiechel 1996 and Russano 2005 abstracts read. Horselenberg 2003 (conceptual replication of Kassin & Kiechel) found by title only. Samples and effect sizes not read. Added from the Module 8b checker's request; polygraph accuracy not added (no abstract read).
+
+### Misinformation keeps influencing reasoning after it has been corrected (replicated, evidence read)
+
+Corrections reduce but do not fully remove the effect of a false claim on later reasoning. A meta-analysis of 32 studies found the leftover influence is small (r = -.05) but present, and corrections work less well when the falsehood was repeated or the correction came late.
+
+- Original: Johnson & Seifert (1994). Sources of the continued influence effect: when misinformation in memory affects later inferences. J Experimental Psychology: Learning, Memory, and Cognition 20(6). https://doi.org/10.1037/0278-7393.20.6.1420
+- Test: Walter & Tukachinsky (online 2019). A meta-analytic examination of the continued influence of misinformation in the face of correction. Communication Research. https://doi.org/10.1177/0093650219854600 (N: 32 studies, N = 6,527). Correction does not entirely eliminate the effect of misinformation (r = -.05, p = .045). Corrections work better when coherent, consistent with the audience's worldview, or delivered by the source of the misinformation; worse when the source is credible, the misinformation was repeated, or there was a time lag.
+- Evidence: https://doi.org/10.1177/0093650219854600. Meta-analysis abstract read (Crossref). Johnson & Seifert 1994 sample not read. Added from the Module 8b checker's request.
+
 ### Nudges deliver large effects at scale (mixed, evidence read)
 
 Real-world nudge trials find effects about one-sixth the size of published academic studies.
@@ -1418,6 +1518,23 @@ Humans are poor lie detectors, with about 54 percent accuracy. Training and expe
 - Test: Bond & DePaulo (2006), meta-analysis of 206 documents. https://doi.org/10.1207/s15327957pspr1003_2 (N: 206 documents, 24,483 judges). Bond & DePaulo 2006: people judging lies and truths in real time average 54% correct (47% of lies, 61% of truths). Observers are barely above chance.
 - Evidence: https://doi.org/10.1207/s15327957pspr1003_2. Abstract read.
 
+### Playing a game that exposes manipulation tactics makes people better at spotting fake news (mixed, evidence read)
+
+Game-based inoculation lowers belief in fake headlines, with some decay over weeks. But a reanalysis separating discrimination from response bias found no improvement in telling true from false, only more general suspicion. The effect depends on how it is measured.
+
+- Original: Roozenbeek & van der Linden (2019). Fake news game confers psychological resistance against online misinformation. Palgrave Communications. https://doi.org/10.1057/s41599-019-0279-9
+- Test: Maertens, Roozenbeek, Basol & van der Linden (2021). Long-term effectiveness of inoculation against misinformation: three longitudinal experiments. J Experimental Psychology: Applied. https://doi.org/10.1037/xap0000315 (N: 151, 194 and 170 (three experiments, two preregistered)). Participants rated fake news as less reliable after playing Bad News versus Tetris; the effect stayed stable for at least 3 months in Experiment 1 but showed significant decay over 2 months in Experiment 2 (abstract truncated before the rest).
+- Test: Modirrousta-Galian & Higham (2023). Gamified inoculation interventions do not improve discrimination between true and fake news: reanalyzing existing research with ROC analysis. J Experimental Psychology: General. https://doi.org/10.1037/xge0001395 (N: reanalysis of 5 prior studies). With signal-detection (ROC) analysis, Bad News and Go Viral! did not improve discrimination between true and fake news when comparable items were used; they made people respond 'false' more often to all items, so the interventions may be less effective than thought.
+- Evidence: https://doi.org/10.1037/xap0000315. Maertens 2021 and Modirrousta-Galian & Higham 2023 abstracts read (Europe PMC); original 2019 paper not read. Added from the Module 8b checker's request.
+
+### Prompting people to think about accuracy reduces sharing of false news (replicated, evidence read)
+
+A cross-country extension (16 countries, 34,286 people) found that a light accuracy nudge generally improved the quality of news people said they would share. The abstract gives no effect size, and the studies measure sharing intentions rather than real sharing.
+
+- Original: Pennycook, Epstein, Mosleh et al. (2021). Shifting attention to accuracy can reduce misinformation online. Nature. https://doi.org/10.1038/s41586-021-03344-2
+- Test: Arechar, Allen, Berinsky et al. (2023). Understanding and combatting misinformation across 16 countries on six continents. Nature Human Behaviour. https://doi.org/10.1038/s41562-023-01641-6 (N: 34,286 participants in 16 countries (676,605 observations)). Subtly prompting people to think about accuracy had a generally positive effect on the veracity of news that people were willing to share across countries, as did minimal digital literacy tips. Effect size not in the abstract.
+- Evidence: https://doi.org/10.1038/s41562-023-01641-6. Arechar 2023 abstract read (Semantic Scholar). 'Replicated' means the direction held across countries; the size was not read. Original Pennycook 2021 not read. Added from the Module 8b checker's request.
+
 ### Repeated exposure increases liking (replicated, evidence read)
 
 Familiarity reliably increases liking in many settings. Too much repetition can backfire.
@@ -1425,6 +1542,15 @@ Familiarity reliably increases liking in many settings. Too much repetition can 
 - Original: Zajonc (1968). Attitudinal effects of mere exposure. JPSP 9(2, Pt.2). https://doi.org/10.1037/h0025848
 - Test: Bornstein (1989). Exposure and affect: overview and meta-analysis of research, 1968-1987. Psychological Bulletin 106(2). https://doi.org/10.1037/0033-2909.106.2.265 (N: 208 experiments). Bornstein 1989 meta-analysis: 208 experiments (per the earlier file) show repeated exposure raises liking. FORRT lists the mere exposure effect as replicated; abstract not retrievable.
 - Evidence: https://forrt.org/reversals/. FORRT row read (status replicated); Bornstein abstract not accessible.
+
+### Repeated statements are judged more true (replicated, evidence read)
+
+Hearing a statement again makes it feel truer. A 2026 meta-analysis of 182 studies finds a small but reliable effect even after correcting for publication-type bias (g = 0.37). The effect is clearest for factual statements and was not reliably found for opinion statements.
+
+- Original: Hasher, Goldstein & Toppino (1977). Frequency and the conference of referential validity. J Verbal Learning and Verbal Behavior 16. https://doi.org/10.1016/S0022-5371(77)80012-1
+- Test: Ye, Attali, Ghazi, Cachia, Cassotti & Borst (2026). Systematic review and meta-analysis of the evidence for an illusory truth effect and its determinants. Nature Communications. https://doi.org/10.1038/s41467-026-70041-x (N: 182 studies, 366 effect sizes, N = 31,184 participants (1977 to 2025)). After correcting for small-study effects, a small illusory truth effect remains: g = 0.37, 95% CI [0.30, 0.44], with substantial heterogeneity (item type, first-exposure instructions, veracity cues, presentation duration).
+- Test: Riesthuis & Woods (2026). Limits of the illusory truth effect for social-political opinions: two experiments and a mini meta-analysis. Consciousness and Cognition. https://doi.org/10.1016/j.concog.2026.104119 (N: 457 across two preregistered experiments). For social-political opinion statements, repetition did not reliably increase subjective truth judgments.
+- Evidence: https://doi.org/10.1038/s41467-026-70041-x. Meta-analysis abstract (Europe PMC) and Riesthuis abstract read. Hasher 1977 sample not read. Added from the Module 8b checker's request; the original 1977 DOI confirmed in Crossref.
 
 ### Social norm messages raise hotel towel reuse (mixed, evidence read)
 
@@ -1448,11 +1574,11 @@ The famous popcorn study was a hoax. Lab effects are small and only on already-m
 
 ### Men and women show universal differences in mate preferences (replicated, evidence read)
 
-A 45-country replication confirmed the main sex differences, though smaller.
+A 45-country replication (N = 14,399) found that the main sex differences in mate preferences remain robust; pathogen prevalence and gender equality did not robustly predict the size of differences. Whether the differences were smaller than in the original is not stated in the abstract.
 
 - Original: Buss (1989). Sex differences in human mate preferences. Behavioral and Brain Sciences 12(1). https://doi.org/10.1017/S0140525X00023992
 - Test: Walter et al. (2020). Sex differences in mate preferences across 45 countries: a large-scale replication. Psychological Science 31(4). https://doi.org/10.1177/0956797620904154 (N: 14,399 across 45 countries). Walter 2020: universal sex differences in preferences remain robust (men prefer attractive, young mates; women prefer older mates with financial prospects); pathogen prevalence and gender equality did not robustly predict the size of differences.
-- Evidence: no source read. Abstract read; FORRT also lists the 45-country replication as replicated.
+- Evidence: no source read. Walter 2020 abstract re-read: 'remain robust', no statement that effects were smaller. The earlier 'though smaller' removed (Module 2b checker).
 
 ### Women prefer masculine faces at peak fertility (failed, evidence read)
 
@@ -1471,6 +1597,14 @@ Single-session debriefing after trauma has no evidence of preventing PTSD, and t
 - Original: Mitchell (1983) critical-incident stress debriefing model (no DOI in sources read).
 - Test: Rose, Bisson, Churchill & Wessely. Cochrane review: Brief psychological interventions ("debriefing") for trauma-related symptoms and the prevention of post traumatic stress disorder. https://doi.org/10.1002/14651858.CD000560 (N: not confirmed). No evidence that debriefing prevents PTSD or reduces general psychological morbidity, depression or anxiety; two trials with follow-up had odds ratio 2.0 (95% CI 0.9 to 4.5); the reviewers conclude compulsory debriefing of trauma victims should cease.
 - Evidence: https://doi.org/10.1002/14651858.CD000560. Abstract read (Cochrane). Which version/year of the review is not shown in the text retrieved.
+
+### All bona fide psychotherapies work about equally well (the dodo bird verdict) (disputed, evidence read)
+
+Meta-analyses have found little difference between bona fide therapies, but the head-to-head trials are too small to rule out clinically relevant differences. The question is open, not settled in either direction.
+
+- Original: Wampold, Mondin, Moody, Stich, Benson & Ahn (1997). A meta-analysis of outcome studies comparing bona fide psychotherapies: empirically, 'all must have prizes'. Psychological Bulletin 122(3). https://doi.org/10.1037/0033-2909.122.3.203
+- Test: Cuijpers (2016). Are all psychotherapies equally effective in the treatment of adult depression? The lack of statistical power of comparative studies. Evidence-Based Mental Health. https://doi.org/10.1136/eb-2016-102341 (N: 3 meta-analyses of psychotherapies for adult depression). Individual head-to-head trials are heavily underpowered: the largest CBT comparison (178 patients) could detect only d = 0.42, versus a clinically relevant d = 0.24 needing 548 patients; it is still unclear whether there are clinically relevant differences between therapies.
+- Evidence: https://doi.org/10.1136/eb-2016-102341. Cuijpers 2016 abstract read (Europe PMC). Wampold 1997 abstract not available to me (its claim is as named in its title). Added from the Module 9b checker's request.
 
 ### Antidepressants work better than placebo (mixed, evidence read)
 
@@ -1499,11 +1633,11 @@ CBT shows consistent benefits across many disorders, though effects shrink in hi
 
 ### Healthy pseudopatients were admitted to psychiatric hospitals and not detected (disputed, evidence read)
 
-Later archival reporting raised serious doubts about the study's data and honesty. The paper's critique of diagnostic reliability stands on other evidence, not this study.
+Later archival reporting raised serious doubts about the study's data and honesty: Scull (2023), drawing on Cahalan's investigation, calls it scientific fraud. Whether the other pseudopatients existed cannot be proved either way, so the claim is disputed rather than settled. The paper's critique of diagnostic reliability stands on other evidence.
 
 - Original: Rosenhan (1973). On being sane in insane places. Science 179(4070). https://doi.org/10.1126/science.179.4070.250
 - Test: Scull (2023). Rosenhan revisited: successful scientific fraud. History of Psychiatry (draws on Cahalan 2019, The Great Pretender). https://doi.org/10.1177/0957154x221150878 (N: archival investigation (Cahalan 2019 book; Scull 2023 article)). Scull 2023, drawing on Cahalan's investigation and records she shared, concludes Rosenhan's study was a case of scientific fraud. No independent replication exists.
-- Evidence: https://doi.org/10.1177/0957154x221150878. Abstract of Scull 2023 read (Europe PMC). Cahalan book not accessed. Status disputed because the claim of undetected pseudopatients is discredited rather than empirically replicated.
+- Evidence: https://doi.org/10.1177/0957154x221150878. Abstract of Scull 2023 read (Europe PMC, Semantic Scholar, Crossref): concludes fraud on the basis of Cahalan's records. The Module 9a checker reports that Scull says the non-existence of the other pseudopatients is unprovable and that Cahalan identified only about two and a half of eight (not re-read by me). Status disputed; 'discredited' removed as stronger than the evidence.
 
 ### Low serotonin causes depression (disputed, evidence read)
 
@@ -1513,14 +1647,6 @@ The simple low-serotonin explanation lacks support in umbrella reviews. Antidepr
 - Test: Moncrieff et al. (2023). The serotonin theory of depression: a systematic umbrella review of the evidence. Molecular Psychiatry 28. https://doi.org/10.1038/s41380-022-01661-0 (N: umbrella review incl. SERT gene study n=115,257 and collaborative meta-analysis n=43,165). Moncrieff 2023: the main areas of serotonin research show no consistent evidence linking serotonin to depression and no support for lowered serotonin activity as the cause; possible lowering of serotonin with long-term antidepressant use. Critics argue the review does not test modern serotonin accounts.
 - Evidence: https://doi.org/10.1038/s41380-022-01661-0. Abstract read. The final critics sentence is carried from the earlier file, not from the abstract.
 
-### MMR vaccine causes autism (failed, evidence read)
-
-The original paper was retracted for ethical violations and data problems. Large studies find no link.
-
-- Original: Wakefield et al. (1998). Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children. Lancet 351 (retracted). https://doi.org/10.1016/S0140-6736(97)11096-0
-- Test: Taylor, Swerdfeger & Eslick (2014). Vaccines are not associated with autism: an evidence-based meta-analysis of case-control and cohort studies. Vaccine 32(29). https://doi.org/10.1016/j.vaccine.2014.04.085 (N: 1,256,407 children in 5 cohort studies; 9,920 in 5 case-control studies). Taylor 2014 meta-analysis: no link between vaccination and autism (OR 0.99, 95% CI 0.92 to 1.06); MMR OR 0.84 (0.70 to 1.01); thimerosal and mercury no link.
-- Evidence: https://doi.org/10.1016/j.vaccine.2014.04.085. Abstract read.
-
 ### Microdosing psychedelics improves mood and cognition (failed, evidence read)
 
 A self-blinded placebo-controlled study found benefits match placebo expectations.
@@ -1528,6 +1654,14 @@ A self-blinded placebo-controlled study found benefits match placebo expectation
 - Original: Anderson et al. (2019). Psychedelic microdosing benefits and challenges: an empirical codebook. Harm Reduction Journal 16. https://doi.org/10.1186/s12954-019-0308-4
 - Test: Szigeti et al. (2021). Self-blinding citizen science to explore psychedelic microdosing. eLife 10. https://doi.org/10.7554/eLife.62878 (N: 191 completers). Szigeti 2021: largest placebo-controlled microdosing trial to date, self-blinded; improvements occurred but were similar on placebo, so expectation explains them. (Rest of abstract not read.)
 - Evidence: no source read. Abstract (first half) read.
+
+### MMR vaccine causes autism (failed, evidence read)
+
+The original paper was retracted for ethical violations and data problems. Large studies find no link.
+
+- Original: Wakefield et al. (1998). Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children. Lancet 351 (retracted). https://doi.org/10.1016/S0140-6736(97)11096-0
+- Test: Taylor, Swerdfeger & Eslick (2014). Vaccines are not associated with autism: an evidence-based meta-analysis of case-control and cohort studies. Vaccine 32(29). https://doi.org/10.1016/j.vaccine.2014.04.085 (N: 1,256,407 children in 5 cohort studies; 9,920 in 5 case-control studies). Taylor 2014 meta-analysis: no link between vaccination and autism (OR 0.99, 95% CI 0.92 to 1.06); MMR OR 0.84 (0.70 to 1.01); thimerosal and mercury no link.
+- Evidence: https://doi.org/10.1016/j.vaccine.2014.04.085. Abstract read.
 
 ### Psilocybin with psychological support treats treatment-resistant depression (mixed, evidence read)
 
@@ -1539,12 +1673,13 @@ An open-label pilot looked very promising, and a randomised single-dose trial fo
 
 ### Rats in enriched housing avoid morphine (mixed, evidence read)
 
-Rats in rich, social housing drank less morphine in the 1970s-80s experiments, but the study was never directly replicated. Related work on enrichment partly supports it, with some null results.
+Rats in rich, social housing drank less morphine in the 1970s-80s experiments. Petrie (1996) tried the design in Wistar rats in two studies and could not reproduce the housing difference, and a 2020 review found no successful direct replication, only partial conceptual support from enrichment studies with some null results.
 
-- Original: Alexander, Coambs & Hadaway (1978). The effect of housing and gender on morphine self-administration in rats. Psychopharmacology 58(2).
+- Original: Alexander, Coambs & Hadaway (1978). The effect of housing and gender on morphine self-administration in rats. Psychopharmacology 58(2), 175-179. https://doi.org/10.1007/BF00426903 (N: not stated in abstract (isolated vs socially housed rats, 57 days forced consumption then choice days))
+- Test: Petrie (1996). Environment is not the most important variable in determining oral morphine consumption in Wistar rats. Psychological Reports 78(2), 391-400. https://doi.org/10.2466/pr0.1996.78.2.391 (N: two studies (sample size not in abstract)). Outbred Wistar rats in two studies: the earlier finding that colony-housed rats drank less sucrose-morphine than isolated rats could not be replicated, because the isolated animals drank less than expected. The author suggests strain differences in the supplied rats.
 - Test: Khoo et al. (2020). Have we reproduced Rat Park? Conceptual but not direct replication of the protective effects of social and environmental enrichment on addiction-like behaviour in rodents. Journal for Reproducibility in Neuroscience. https://doi.org/10.31885/jrn.1.2020.1318 (N: not confirmed). No successful direct replication; conceptual support from enrichment studies, with some negative results and genetic caveats.
 - Status changed from not-tested in this review.
-- Evidence: https://doi.org/10.31885/jrn.1.2020.1318. Khoo 2020 review abstract read (Journal for Reproducibility in Neuroscience). Original Alexander 1981 papers not read.
+- Evidence: https://doi.org/10.31885/jrn.1.2020.1318. Alexander 1978 abstract (DOI 10.1007/BF00426903) and Petrie 1996 abstract read in Europe PMC; Khoo 2020 review abstract read. The Alexander 1981 papers were not read. Petrie's explanation (strain differences) is the author's suggestion only.
 
 ### Uncontrollable shocks produce passive helplessness (mixed, evidence read)
 
@@ -1568,9 +1703,9 @@ The data replicate, but the interpretation is contested. A prominent alternative
 
 A direct replication found no reduction in moral harshness after cleanliness priming. The original and replicators still dispute the details.
 
-- Original: Schnall, Benton & Harvey (2008). With a clean conscience: cleanliness reduces the severity of moral judgments. Psychological Science 19(12). https://doi.org/10.1111/j.1467-9280.2008.02227.x (N: n=40 and n=44)
-- Test: Johnson, Cheung & Donnellan (2014). Does cleanliness influence moral judgments? A direct replication of Schnall, Benton & Harvey (2008). Social Psychology 45(3). https://doi.org/10.1027/1864-9335/a000186 (N: 334 (208 + 126, Johnson 2014)). Johnson 2014: no effect of cleanliness on moral severity with over .99 power for the original effect. FLoRA lists 8 replications overall (4 failed, 2 mixed, 2 successful).
-- Evidence: https://forrt.org/reversals/. FORRT row (Johnson n=208 and 126) and FLoRA read. Old file said about 200 across two studies, corrected.
+- Original: Schnall, Benton & Harvey (2008). With a clean conscience: cleanliness reduces the severity of moral judgments. Psychological Science 19(12). https://doi.org/10.1111/j.1467-9280.2008.02227.x (N: n=40 (Experiment 1) and n=43 (Experiment 2) per the replication abstract)
+- Test: Johnson, Cheung & Donnellan (2014). Does cleanliness influence moral judgments? A direct replication of Schnall, Benton & Harvey (2008). Social Psychology 45(3). https://doi.org/10.1027/1864-9335/a000186 (N: 334 (Experiment 1: 208; Experiment 2: 126)). Johnson, Cheung & Donnellan 2014: Experiment 1 replication d = -0.01 [-0.28, 0.26], N = 208 (original d = -0.60, N = 40); Experiment 2 replication d = 0.01 [-0.34, 0.36], N = 126 (original d = -0.85, N = 43). No effect of cleanliness on moral severity, with over .99 power for the original effect sizes. FLoRA lists 8 replications overall (4 failed, 2 mixed, 2 successful).
+- Evidence: https://forrt.org/reversals/. Johnson 2014 abstract read (Semantic Scholar and Crossref): N = 208 and 126; original N = 40 and 43. FLoRA read. Earlier original n of 40 and 44 corrected to 40 and 43. The 'about 200' wording had already been replaced by 208 and 126.
 
 ### Doing good makes people more likely to behave badly later (mixed, evidence read)
 
@@ -1595,6 +1730,14 @@ A 21-lab report found no support for the idea that intuition makes people more c
 - Original: Rand, Greene & Nowak (2012). Spontaneous giving and calculated greed. Nature 489. https://doi.org/10.1038/nature11467
 - Test: Bouwmeester et al. (2017). Registered Replication Report: Rand, Greene & Nowak (2012). Perspectives on Psychological Science 12(3). https://doi.org/10.1177/1745691617693624 (N: 15,850 across 21 labs). RRR across 21 labs: intention-to-treat difference in contributions -0.37 points (original 8.6). Compliers-only analysis, as in the original: +10.37 points (original 15.31), which the authors interpret as selection bias, not a time-pressure effect.
 - Evidence: https://doi.org/10.1177/1745691617693624. RRR abstract and FLoRA (3 replications all failed, including Camerer 2018 and Verkoeijen & Bouwmeester 2014) read. Total N not seen in the abstract, so the earlier 15,850 figure is unconfirmed.
+
+### Feeling disgust makes moral judgments harsher (mixed, evidence read)
+
+A meta-analysis of 50 studies found only a tiny average effect of incidental disgust on moral severity (d = 0.11), which vanishes after adjusting for publication bias. The idea is not dead but the strong version is unsupported.
+
+- Original: Wheatley & Haidt (2005). Hypnotic disgust makes moral judgments more severe. Psychological Science 16; Schnall, Haidt, Clore & Jordan (2008). Disgust as embodied moral judgment. PSPB 34. https://doi.org/10.1111/j.1467-9280.2005.01614.x
+- Test: Landy & Goodwin (2015). Does incidental disgust amplify moral judgment? A meta-analytic review of experimental evidence. Perspectives on Psychological Science. https://doi.org/10.1177/1745691615583128 (N: k = 50 studies, published and unpublished). Small amplification effect of disgust, d = 0.11, strongest for gustatory/olfactory induction; some sign of publication bias, and when it is accounted for the effect disappears entirely.
+- Evidence: https://doi.org/10.1177/1745691615583128. Landy & Goodwin abstract read (Crossref). Original sample sizes not read. Related failure for hand-washing is in cleanliness-moral-judgment. Added from the Module 11a checker's request.
 
 ### Gettier-case intuitions differ across cultures and social classes (failed, evidence NOT read)
 
@@ -1637,13 +1780,21 @@ People consistently judge harming as a side effect more permissible than harming
 - Test: Klein et al. (2018). Many Labs 2, trolley dilemma 2 (scenarios 3+4). AMPPS. https://doi.org/10.1177/2515245918810225 (N: 7,923). 64% vs 53% permissible, d = 0.25 [0.20, 0.30], OR 1.58; original d = 0.34.
 - Evidence: https://psyarxiv.com/9654g/. Many Labs 2 finding reports #11 and #17 read; Moral Machine abstract (Nature 2018) read for the 40 million decisions figure.
 
+### People stubbornly condemn harmless taboo acts without reasons (moral dumbfounding) (disputed, evidence read)
+
+Many people do stick to a moral judgment about a harmless taboo story while failing to give reasons. Critics argue this is partly because they do not accept that the act is truly harmless. No large replication project was found.
+
+- Original: Haidt (2001). The emotional dog and its rational tail: a social intuitionist approach to moral judgment. Psychological Review 108. https://doi.org/10.1037/0033-295X.108.4.814
+- Test: Royzman, Kim & Leeman (2015). The curious tale of Julie and Mark: unraveling the moral dumbfounding effect. Judgment and Decision Making 10. https://doi.org/10.1017/s193029750000512x (N: 3 studies (sizes not in abstract)). Critical re-examination of the Julie and Mark vignette: subjects tended not to believe the siblings' act was harmless; yet they could be maneuvered into showing the signs of being dumbfounded, which they later recanted.
+- Evidence: https://doi.org/10.1017/s193029750000512x. Royzman 2015 abstract read (Semantic Scholar). Haidt 2001 abstract not read here. A book chapter by Fedyk (2017) also questions the evidence. Added from the Module 11a checker's request.
+
 ### Reading anti-free-will passages makes people cheat more (failed, evidence read)
 
 Larger replications found no cheating boost after reading deterministic passages.
 
 - Original: Vohs & Schooler (2008). The value of believing in free will. Psychological Science 19(1). https://doi.org/10.1111/j.1467-9280.2008.02045.x
-- Test: Nadelhoffer, Shepard, Nahmias, Sripada & Ross (2020). Does encouraging a belief in determinism increase cheating? Reconsidering the value of believing in free will. Cognition 203. https://doi.org/10.1016/j.cognition.2020.104342 (N: 162, 283, 268, 804, 982 (five studies, four preregistered)). Nadelhoffer 2020: several attempts to replicate Vohs & Schooler 2008 did not find that anti-free-will prompts increase cheating. FLoRA lists 3 replications, all failed (including Many Labs 5, whose 95% CI included zero).
-- Evidence: https://forrt.org/reversals/. Nadelhoffer abstract and FLoRA read.
+- Test: Nadelhoffer, Shepard, Crone, Everett, Earp & Levy (2020). Does encouraging a belief in determinism increase cheating? Reconsidering the value of believing in free will. Cognition 203. https://doi.org/10.1016/j.cognition.2020.104342 (N: 162, 283, 268, 804, 982 (five studies, four preregistered)). Nadelhoffer 2020: five studies (N = 162, 283, 268, 804, 982; four preregistered) closely tried to replicate Vohs & Schooler 2008 and were 'largely unsuccessful'; several attempts to replicate Vohs & Schooler 2008 did not find that anti-free-will prompts increase cheating. FLoRA lists 3 replications, all failed (including Many Labs 5, whose 95% CI included zero).
+- Evidence: https://forrt.org/reversals/. Nadelhoffer abstract (Europe PMC) and FLoRA read. Author list corrected from Europe PMC (earlier file had Shepard, Nahmias, Sripada, Ross).
 
 ### Recalling immoral acts makes people want to clean themselves (failed, evidence read)
 

@@ -8,6 +8,8 @@ import { Segments } from "@/components/lesson/blocks";
 import { LessonQuiz, StudyTimer, TextEntry } from "@/components/lesson/interactive";
 import { TutorPanel } from "@/components/tutor";
 import { ReadingProgress } from "@/components/site-header";
+import { ArtScope } from "@/components/art/kit";
+import { getLessonArt } from "@/components/art/lessons";
 
 export function generateStaticParams() {
   return getAllLessons().map((l) => ({ module: l.moduleSlug, lesson: l.id }));
@@ -94,6 +96,7 @@ export default async function LessonPage({ params }: PageProps<"/modules/[module
 
   if (finished) {
     const { data } = finished;
+    const LessonBanner = getLessonArt(slug, id);
     return (
       <article className="mx-auto max-w-3xl">
         <StudyTimer />
@@ -101,7 +104,12 @@ export default async function LessonPage({ params }: PageProps<"/modules/[module
         <Link href={`/modules/${slug}`} className="text-sm text-muted hover:text-foreground">
           ← {meta.title}
         </Link>
-        <p className="mt-4 text-sm font-medium" style={{ color: `oklch(0.55 0.13 ${meta.hue})` }}>
+        {LessonBanner && (
+          <ArtScope hue={meta.hue} className="mt-5 overflow-hidden rounded-2xl border border-line">
+            <LessonBanner className="block h-auto w-full" />
+          </ArtScope>
+        )}
+        <p className="mt-5 text-sm font-medium" style={{ color: `oklch(0.55 0.13 ${meta.hue})` }}>
           Module {meta.number} · week {finished.week} · lesson {finished.lesson} · about {finished.minutes} minutes
         </p>
         <h1 className="text-3xl font-semibold tracking-tight">{finished.title}</h1>

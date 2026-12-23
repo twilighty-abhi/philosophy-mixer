@@ -4898,5 +4898,486 @@
   "evidence_url": "https://forrt.org/reversals/",
   "evidence_note": "FORRT row and original abstract read.",
   "added_in_review": true
+ },
+ {
+  "id": "helper-hinderer-infants",
+  "finding": "Infants prefer a character who helped over one who hindered",
+  "subfield": "Development: infant social evaluation",
+  "original": {
+   "citation": "Hamlin, Wynn & Bloom (2007). Social evaluation by preverbal infants. Nature 450.",
+   "doi": "10.1038/nature06288"
+  },
+  "replications": [
+   {
+    "citation": "Lucca et al. (ManyBabies 4, 2025). Infants' social evaluation of helpers and hinderers: a large-scale, multi-lab, coordinated replication study. Developmental Science.",
+    "doi": "10.1111/desc.13581",
+    "n": "1,018 infants tested, 567 included (5.5 to 10.5 months), 37 labs on five continents",
+    "result": "Preregistered multi-lab replication: 49.34% of infants preferred the Helper in the social condition and 55.85% preferred the character that pushed up in the nonsocial condition; neither differed from chance or from each other. The authors say this is evidence against prosocial preferences in the hill paradigm, suggesting the effect is weaker, absent or develops later."
+   }
+  ],
+  "status": "failed",
+  "summary": "The famous finding that babies reach for the helper over the hinderer did not show up in ManyBabies 4, a preregistered study across 37 labs. Infants chose at chance. The effect may be weaker than thought, absent in this paradigm, or appear later in development; earlier smaller replications had given mixed results.",
+  "verified": true,
+  "evidence_read": true,
+  "evidence_url": "https://doi.org/10.1111/desc.13581",
+  "evidence_note": "ManyBabies 4 abstract read (Europe PMC). A correction notice exists (doi 10.1111/desc.70029) and was not read. Original Hamlin 2007 sample not read. Added from the Module 6 checker's request.",
+  "area": "Development and personality",
+  "added_in_review": true
+ },
+ {
+  "id": "infant-implicit-false-belief",
+  "finding": "Infants and young children track others' false beliefs implicitly (looking-time and anticipatory-looking tasks)",
+  "subfield": "Development: theory of mind",
+  "original": {
+   "citation": "Onishi & Baillargeon (2005). Do 15-month-old infants understand false beliefs? Science 308.",
+   "doi": "10.1126/science.1107621"
+  },
+  "replications": [
+   {
+    "citation": "Kaltefleiter, Schuwerk & Grosse Wiesmann (2022). Evidence for goal- and mixed evidence for false belief-based action prediction in 2- to 4-year-old children: a large-scale longitudinal replication study. Developmental Science.",
+    "doi": "10.1111/desc.13224",
+    "n": "185 children tested at ages 2, 3 and 4",
+    "result": "A large-scale replication of an anticipatory-looking false-belief paradigm (Grosse Wiesmann et al. 2017): the combined score of two false-belief conditions was not above chance at any age; children were above chance in one condition and below chance in the other, giving mixed evidence. The authors add that the work questions the reliability of anticipatory-looking false-belief tasks as a measure of implicit belief tracking."
+   }
+  ],
+  "status": "mixed",
+  "summary": "Early work suggested infants understand false beliefs long before age four. Replication attempts of implicit looking tasks have often failed. The best-powered test found here (185 children, ages 2 to 4) did not reproduce the combined above-chance pattern and gave mixed results by condition. Whether infants have an implicit grasp of false belief is an open question.",
+  "verified": true,
+  "evidence_read": true,
+  "evidence_url": "https://doi.org/10.1111/desc.13224",
+  "evidence_note": "Kaltefleiter 2022 abstract read. This tests a related paradigm in children aged 2 to 4, not the Onishi and Baillargeon 15-month design, and not infants. Other non-replications (Kulke 2018, Burnside 2018, Crivello & Poulin-Dubois 2018) were located by title only and not read. Added from the Module 6 and 10 checkers' requests.",
+  "area": "Development and personality",
+  "added_in_review": true
+ },
+ {
+  "id": "illusory-truth",
+  "finding": "Repeated statements are judged more true",
+  "subfield": "Cognition and persuasion: misinformation",
+  "original": {
+   "citation": "Hasher, Goldstein & Toppino (1977). Frequency and the conference of referential validity. J Verbal Learning and Verbal Behavior 16.",
+   "doi": "10.1016/S0022-5371(77)80012-1"
+  },
+  "replications": [
+   {
+    "citation": "Ye, Attali, Ghazi, Cachia, Cassotti & Borst (2026). Systematic review and meta-analysis of the evidence for an illusory truth effect and its determinants. Nature Communications.",
+    "doi": "10.1038/s41467-026-70041-x",
+    "n": "182 studies, 366 effect sizes, N = 31,184 participants (1977 to 2025)",
+    "result": "After correcting for small-study effects, a small illusory truth effect remains: g = 0.37, 95% CI [0.30, 0.44], with substantial heterogeneity (item type, first-exposure instructions, veracity cues, presentation duration)."
+   },
+   {
+    "citation": "Riesthuis & Woods (2026). Limits of the illusory truth effect for social-political opinions: two experiments and a mini meta-analysis. Consciousness and Cognition.",
+    "doi": "10.1016/j.concog.2026.104119",
+    "n": "457 across two preregistered experiments",
+    "result": "For social-political opinion statements, repetition did not reliably increase subjective truth judgments."
+   }
+  ],
+  "status": "replicated",
+  "summary": "Hearing a statement again makes it feel truer. A 2026 meta-analysis of 182 studies finds a small but reliable effect even after correcting for publication-type bias (g = 0.37). The effect is clearest for factual statements and was not reliably found for opinion statements.",
+  "verified": true,
+  "evidence_read": true,
+  "evidence_url": "https://doi.org/10.1038/s41467-026-70041-x",
+  "evidence_note": "Meta-analysis abstract (Europe PMC) and Riesthuis abstract read. Hasher 1977 sample not read. Added from the Module 8b checker's request; the original 1977 DOI confirmed in Crossref.",
+  "area": "Influence and persuasion",
+  "added_in_review": true
+ },
+ {
+  "id": "continued-influence-misinformation",
+  "finding": "Misinformation keeps influencing reasoning after it has been corrected",
+  "subfield": "Cognition and persuasion: misinformation",
+  "original": {
+   "citation": "Johnson & Seifert (1994). Sources of the continued influence effect: when misinformation in memory affects later inferences. J Experimental Psychology: Learning, Memory, and Cognition 20(6).",
+   "doi": "10.1037/0278-7393.20.6.1420"
+  },
+  "replications": [
+   {
+    "citation": "Walter & Tukachinsky (online 2019). A meta-analytic examination of the continued influence of misinformation in the face of correction. Communication Research.",
+    "doi": "10.1177/0093650219854600",
+    "n": "32 studies, N = 6,527",
+    "result": "Correction does not entirely eliminate the effect of misinformation (r = -.05, p = .045). Corrections work better when coherent, consistent with the audience's worldview, or delivered by the source of the misinformation; worse when the source is credible, the misinformation was repeated, or there was a time lag."
+   }
+  ],
+  "status": "replicated",
+  "summary": "Corrections reduce but do not fully remove the effect of a false claim on later reasoning. A meta-analysis of 32 studies found the leftover influence is small (r = -.05) but present, and corrections work less well when the falsehood was repeated or the correction came late.",
+  "verified": true,
+  "evidence_read": true,
+  "evidence_url": "https://doi.org/10.1177/0093650219854600",
+  "evidence_note": "Meta-analysis abstract read (Crossref). Johnson & Seifert 1994 sample not read. Added from the Module 8b checker's request.",
+  "area": "Influence and persuasion",
+  "added_in_review": true
+ },
+ {
+  "id": "backfire-effect",
+  "finding": "Correcting a false belief can make people believe it more",
+  "subfield": "Cognition and persuasion: misinformation",
+  "original": {
+   "citation": "Nyhan & Reifler (2010). When corrections fail: the persistence of political misperceptions. Political Behavior 32.",
+   "doi": "10.1007/s11109-010-9112-2"
+  },
+  "replications": [
+   {
+    "citation": "Wood & Porter (online 2018). The elusive backfire effect: mass attitudes' steadfast factual adherence. Political Behavior.",
+    "doi": "10.1007/s11109-018-9443-y",
+    "n": "not read (abstract not retrievable)",
+    "n_note": "abstract not retrievable",
+    "result": "Abstract not retrieved here; the Module 8b checker reports that it found backfire as a general rule not supported."
+   },
+   {
+    "citation": "Porter & Wood (2023). Factual corrections: concerns and current evidence. PsyArXiv preprint.",
+    "doi": "10.31234/osf.io/svbru",
+    "n": "review (no sample)",
+    "result": "Review: factual corrections improve belief accuracy across many countries and groups; instances of backfire are exceedingly rare and may be an artifact of research design; corrections' effects are not permanent but not ephemeral either."
+   }
+  ],
+  "status": "failed",
+  "summary": "The claim that correcting a false belief often makes believers dig in deeper has not held up as a general rule. A review by the researchers who ran the large tests says such backfire is exceedingly rare and may be an artifact of design. Corrections mostly do move beliefs toward the facts.",
+  "verified": true,
+  "evidence_read": true,
+  "evidence_url": "https://doi.org/10.31234/osf.io/svbru",
+  "evidence_note": "Evidence is a review preprint abstract by the same authors as the large tests (Porter & Wood 2023); the Wood & Porter paper's own abstract was not retrievable, so its status label rests on the review. Nyhan & Reifler 2010 sample sizes not read. Added from the Module 8b checker's request.",
+  "area": "Influence and persuasion",
+  "added_in_review": true
+ },
+ {
+  "id": "inoculation-misinformation",
+  "finding": "Playing a game that exposes manipulation tactics makes people better at spotting fake news",
+  "subfield": "Cognition and persuasion: misinformation",
+  "original": {
+   "citation": "Roozenbeek & van der Linden (2019). Fake news game confers psychological resistance against online misinformation. Palgrave Communications.",
+   "doi": "10.1057/s41599-019-0279-9"
+  },
+  "replications": [
+   {
+    "citation": "Maertens, Roozenbeek, Basol & van der Linden (2021). Long-term effectiveness of inoculation against misinformation: three longitudinal experiments. J Experimental Psychology: Applied.",
+    "doi": "10.1037/xap0000315",
+    "n": "151, 194 and 170 (three experiments, two preregistered)",
+    "result": "Participants rated fake news as less reliable after playing Bad News versus Tetris; the effect stayed stable for at least 3 months in Experiment 1 but showed significant decay over 2 months in Experiment 2 (abstract truncated before the rest)."
+   },
+   {
+    "citation": "Modirrousta-Galian & Higham (2023). Gamified inoculation interventions do not improve discrimination between true and fake news: reanalyzing existing research with ROC analysis. J Experimental Psychology: General.",
+    "doi": "10.1037/xge0001395",
+    "n": "reanalysis of 5 prior studies",
+    "result": "With signal-detection (ROC) analysis, Bad News and Go Viral! did not improve discrimination between true and fake news when comparable items were used; they made people respond 'false' more often to all items, so the interventions may be less effective than thought."
+   }
+  ],
+  "status": "mixed",
+  "summary": "Game-based inoculation lowers belief in fake headlines, with some decay over weeks. But a reanalysis separating discrimination from response bias found no improvement in telling true from false, only more general suspicion. The effect depends on how it is measured.",
+  "verified": true,
+  "evidence_read": true,
+  "evidence_url": "https://doi.org/10.1037/xap0000315",
+  "evidence_note": "Maertens 2021 and Modirrousta-Galian & Higham 2023 abstracts read (Europe PMC); original 2019 paper not read. Added from the Module 8b checker's request.",
+  "area": "Influence and persuasion",
+  "added_in_review": true
+ },
+ {
+  "id": "accuracy-prompts",
+  "finding": "Prompting people to think about accuracy reduces sharing of false news",
+  "subfield": "Cognition and persuasion: misinformation",
+  "original": {
+   "citation": "Pennycook, Epstein, Mosleh et al. (2021). Shifting attention to accuracy can reduce misinformation online. Nature.",
+   "doi": "10.1038/s41586-021-03344-2"
+  },
+  "replications": [
+   {
+    "citation": "Arechar, Allen, Berinsky et al. (2023). Understanding and combatting misinformation across 16 countries on six continents. Nature Human Behaviour.",
+    "doi": "10.1038/s41562-023-01641-6",
+    "n": "34,286 participants in 16 countries (676,605 observations)",
+    "result": "Subtly prompting people to think about accuracy had a generally positive effect on the veracity of news that people were willing to share across countries, as did minimal digital literacy tips. Effect size not in the abstract."
+   }
+  ],
+  "status": "replicated",
+  "summary": "A cross-country extension (16 countries, 34,286 people) found that a light accuracy nudge generally improved the quality of news people said they would share. The abstract gives no effect size, and the studies measure sharing intentions rather than real sharing.",
+  "verified": true,
+  "evidence_read": true,
+  "evidence_url": "https://doi.org/10.1038/s41562-023-01641-6",
+  "evidence_note": "Arechar 2023 abstract read (Semantic Scholar). 'Replicated' means the direction held across countries; the size was not read. Original Pennycook 2021 not read. Added from the Module 8b checker's request.",
+  "area": "Influence and persuasion",
+  "added_in_review": true
+ },
+ {
+  "id": "false-confessions-interrogation",
+  "finding": "Interrogation tactics and false evidence can lead innocent people to confess",
+  "subfield": "Law and persuasion: interrogation",
+  "original": {
+   "citation": "Kassin & Kiechel (1996). The social psychology of false confessions: compliance, internalization, and confabulation. Psychological Science 7.",
+   "doi": "10.1111/j.1467-9280.1996.tb00344.x"
+  },
+  "replications": [
+   {
+    "citation": "Russano, Meissner, Narchet & Kassin (2005). Investigating true and false confessions within a novel experimental paradigm. Psychological Science 16.",
+    "doi": "10.1111/j.0956-7976.2005.01560.x",
+    "n": "not in abstract",
+    "n_note": "not stated in abstract read",
+    "result": "A different paradigm (accusation of cheating): guilty people confessed more than innocent people, and minimization and an offer of a deal increased both true and false confessions."
+   }
+  ],
+  "status": "replicated",
+  "summary": "Laboratory studies in different designs show that pressure tactics and false evidence raise the rate of false confessions along with true ones. This is conceptual support, not an exact repeat of the computer-crash study; a direct replication of Kassin and Kiechel was not read. Real-world rates cannot be read from lab rates.",
+  "verified": true,
+  "evidence_read": true,
+  "evidence_url": "https://doi.org/10.1111/j.0956-7976.2005.01560.x",
+  "evidence_note": "Kassin & Kiechel 1996 and Russano 2005 abstracts read. Horselenberg 2003 (conceptual replication of Kassin & Kiechel) found by title only. Samples and effect sizes not read. Added from the Module 8b checker's request; polygraph accuracy not added (no abstract read).",
+  "area": "Influence and persuasion",
+  "added_in_review": true
+ },
+ {
+  "id": "wason-selection-task",
+  "finding": "Most people fail to pick the falsifying cards in Wason's selection task",
+  "subfield": "Cognition: reasoning",
+  "original": {
+   "citation": "Wason (1968). Reasoning about a rule. Quarterly Journal of Experimental Psychology 20.",
+   "doi": "10.1080/14640746808400161"
+  },
+  "replications": [
+   {
+    "citation": "Ragni, Kola & Johnson-Laird (2018). On selecting evidence to test hypotheses: a theory of selection tasks. Psychological Bulletin.",
+    "doi": "10.1037/bul0000146",
+    "n": "meta-analysis of 228 experiments",
+    "result": "Across 228 experiments, participants tended to select cards matching instances of the hypothesis, or its counterexamples, or both; certain contents, instructions or framings made selection of potential counterexamples more likely; feedback in a repeated task led people to switch to counterexamples. The abstract gives no overall proportion correct."
+   }
+  ],
+  "status": "replicated",
+  "summary": "The basic pattern, that people often pick confirming cards instead of the ones that could falsify the rule, shows up across hundreds of experiments. What it means is contested, and content and framing change performance a lot.",
+  "verified": true,
+  "evidence_read": true,
+  "evidence_url": "https://doi.org/10.1037/bul0000146",
+  "evidence_note": "Ragni 2018 abstract read (Semantic Scholar). 'Replicated' refers to the general pattern of choices and its dependence on content, not to any one explanation; Kellen & Klauer dispute the model comparison (abstract of reply read). Original sample not read. Added from the Module 11a checker's request.",
+  "area": "Judgment and decisions",
+  "added_in_review": true
+ },
+ {
+  "id": "moral-dumbfounding",
+  "finding": "People stubbornly condemn harmless taboo acts without reasons (moral dumbfounding)",
+  "subfield": "Philosophy-adjacent: moral psychology",
+  "original": {
+   "citation": "Haidt (2001). The emotional dog and its rational tail: a social intuitionist approach to moral judgment. Psychological Review 108.",
+   "doi": "10.1037/0033-295X.108.4.814"
+  },
+  "replications": [
+   {
+    "citation": "Royzman, Kim & Leeman (2015). The curious tale of Julie and Mark: unraveling the moral dumbfounding effect. Judgment and Decision Making 10.",
+    "doi": "10.1017/s193029750000512x",
+    "n": "3 studies (sizes not in abstract)",
+    "n_note": "not stated in abstract read",
+    "result": "Critical re-examination of the Julie and Mark vignette: subjects tended not to believe the siblings' act was harmless; yet they could be maneuvered into showing the signs of being dumbfounded, which they later recanted."
+   }
+  ],
+  "status": "disputed",
+  "summary": "Many people do stick to a moral judgment about a harmless taboo story while failing to give reasons. Critics argue this is partly because they do not accept that the act is truly harmless. No large replication project was found.",
+  "verified": true,
+  "evidence_read": true,
+  "evidence_url": "https://doi.org/10.1017/s193029750000512x",
+  "evidence_note": "Royzman 2015 abstract read (Semantic Scholar). Haidt 2001 abstract not read here. A book chapter by Fedyk (2017) also questions the evidence. Added from the Module 11a checker's request.",
+  "area": "Philosophy-adjacent (free will and moral psychology)",
+  "added_in_review": true
+ },
+ {
+  "id": "incidental-disgust-moral-judgment",
+  "finding": "Feeling disgust makes moral judgments harsher",
+  "subfield": "Philosophy-adjacent: moral psychology",
+  "original": {
+   "citation": "Wheatley & Haidt (2005). Hypnotic disgust makes moral judgments more severe. Psychological Science 16; Schnall, Haidt, Clore & Jordan (2008). Disgust as embodied moral judgment. PSPB 34.",
+   "doi": "10.1111/j.1467-9280.2005.01614.x"
+  },
+  "replications": [
+   {
+    "citation": "Landy & Goodwin (2015). Does incidental disgust amplify moral judgment? A meta-analytic review of experimental evidence. Perspectives on Psychological Science.",
+    "doi": "10.1177/1745691615583128",
+    "n": "k = 50 studies, published and unpublished",
+    "result": "Small amplification effect of disgust, d = 0.11, strongest for gustatory/olfactory induction; some sign of publication bias, and when it is accounted for the effect disappears entirely."
+   }
+  ],
+  "status": "mixed",
+  "summary": "A meta-analysis of 50 studies found only a tiny average effect of incidental disgust on moral severity (d = 0.11), which vanishes after adjusting for publication bias. The idea is not dead but the strong version is unsupported.",
+  "verified": true,
+  "evidence_read": true,
+  "evidence_url": "https://doi.org/10.1177/1745691615583128",
+  "evidence_note": "Landy & Goodwin abstract read (Crossref). Original sample sizes not read. Related failure for hand-washing is in cleanliness-moral-judgment. Added from the Module 11a checker's request.",
+  "area": "Philosophy-adjacent (free will and moral psychology)",
+  "added_in_review": true
+ },
+ {
+  "id": "godden-baddeley-context-memory",
+  "finding": "Memory is better when recall context matches learning context (divers on land and underwater)",
+  "subfield": "Memory and learning: context",
+  "original": {
+   "citation": "Godden & Baddeley (1975). Context-dependent memory in two natural environments: on land and underwater. British Journal of Psychology 66.",
+   "doi": "10.1111/j.2044-8295.1975.tb01468.x"
+  },
+  "replications": [
+   {
+    "citation": "Murre (2021). The Godden and Baddeley (1975) experiment on context-dependent memory on land and underwater: a replication. Royal Society Open Science.",
+    "doi": "10.1098/rsos.200724",
+    "n": "16 divers (all four conditions)",
+    "result": "Contrary to the original study, recall in the same context was not better than in the other context. An addendum (doi 10.1098/rsos.211924) re-did the analysis with order as a covariate and reports the conclusion was reinforced: not a successful replication."
+   }
+  ],
+  "status": "mixed",
+  "summary": "The classic underwater study did not replicate in a small direct replication (16 divers). The broader idea that matching context helps memory is supported by the Module 3a checker's reading of a meta-analysis (Smith & Vela 2001) as reliable but modest, which I could not read. So: the famous experiment failed once, the general effect is weaker and uncertain.",
+  "verified": true,
+  "evidence_read": true,
+  "evidence_url": "https://doi.org/10.1098/rsos.200724",
+  "evidence_note": "Murre 2021 abstract and addendum abstract read (Crossref/Europe PMC). Smith & Vela 2001 abstract not available to me; its description rests on the checker. Original sample not read. Added from the Module 3a checker's request.",
+  "area": "Memory and learning",
+  "added_in_review": true
+ },
+ {
+  "id": "loftus-pickrell-lost-in-mall",
+  "finding": "Suggestion can implant a false childhood memory (lost in the mall)",
+  "subfield": "Memory and learning: false memory",
+  "original": {
+   "citation": "Loftus & Pickrell (1995). The formation of false memories. Psychiatric Annals 25(12).",
+   "doi": "10.3928/0048-5713-19951201-07",
+   "n": "about one fifth the size of the replication (abstract: replication increased sample size fivefold)"
+  },
+  "replications": [
+   {
+    "citation": "Murphy, Dawson, Huston et al. (2023). Lost in the mall again: a preregistered replication and extension of Loftus & Pickrell (1995). Memory.",
+    "doi": "10.1080/09658211.2023.2198327",
+    "n": "123",
+    "result": "Preregistered direct replication: 35% of participants coded as reporting a false memory of being lost in a mall, versus 25% in the original; in an extension participants self-reported high rates of memories and beliefs for the fabricated event, and mock jurors tended to believe it occurred."
+   }
+  ],
+  "status": "replicated",
+  "summary": "A preregistered replication with five times the sample (N = 123) got 35% false memories for a fabricated mall event, compared with 25% originally. Note that the false memory rates depend on how researchers code interview responses.",
+  "verified": true,
+  "evidence_read": true,
+  "evidence_url": "https://doi.org/10.1080/09658211.2023.2198327",
+  "evidence_note": "Murphy 2023 abstract read (Europe PMC). The note on how memories were coded is general and is not from the abstract. Original paper not read. Added from the Module 3a checker's request.",
+  "area": "Memory and learning",
+  "added_in_review": true
+ },
+ {
+  "id": "disfluency-analytic-reasoning",
+  "finding": "Hard-to-read fonts make people reason more analytically",
+  "subfield": "Judgment and decisions: metacognition",
+  "original": {
+   "citation": "Alter, Oppenheimer, Epley & Eyre (2007). Overcoming intuition: metacognitive difficulty activates analytic reasoning. J Experimental Psychology: General 136(4).",
+   "doi": "10.1037/0096-3445.136.4.569"
+  },
+  "replications": [
+   {
+    "citation": "Klein et al. (2018). Many Labs 2. Advances in Methods and Practices in Psychological Science 1(4).",
+    "doi": "10.1177/2515245918810225",
+    "n": "not read (aggregate N for this effect not recorded here)",
+    "n_note": "not read",
+    "result": "Syllogism performance was not higher with a hard-to-read font: d = -0.03, 95% CI [-0.08, 0.01], versus original d = 0.64; slightly opposite and indistinguishable from zero (FLoRA outcome read from p. 13)."
+   },
+   {
+    "citation": "Thompson et al. (2013). The role of answer fluency and perceptual fluency as metacognitive cues for initiating analytic thinking. Cognition.",
+    "doi": "",
+    "n": "not read",
+    "n_note": "FLoRA records outcome from the paper's Highlights only",
+    "result": "Failed to replicate that perceptual disfluency prompts correct answers (FLoRA, from the Highlights)."
+   }
+  ],
+  "status": "failed",
+  "summary": "Making text harder to read did not improve reasoning in Many Labs 2 (d = -0.03 versus 0.64 originally) or in an earlier attempt by Thompson and colleagues.",
+  "verified": true,
+  "evidence_read": true,
+  "evidence_url": "https://forrt.org/flora-replication-atlas/doi/10.1037/0096-3445.136.4.569/",
+  "evidence_note": "FLoRA atlas row read (two failed replications, outcome text quoting ML2 p. 13). The ML2 paper was not read directly. Added from the Module 4 checker's request.",
+  "area": "Judgment and decisions",
+  "added_in_review": true
+ },
+ {
+  "id": "rottenstreich-hsee-affect-risk",
+  "finding": "Affectively attractive options are preferred more when outcomes are uncertain",
+  "subfield": "Judgment and decisions: affect and risk",
+  "original": {
+   "citation": "Rottenstreich & Hsee (2001). Money, kisses, and electric shocks: on the affective psychology of risk. Psychological Science 12(3).",
+   "doi": "10.1111/1467-9280.00334"
+  },
+  "replications": [
+   {
+    "citation": "Klein et al. (2018). Many Labs 2. Advances in Methods and Practices in Psychological Science 1(4).",
+    "doi": "10.1177/2515245918810225",
+    "n": "7,218 (aggregate, from the earlier Many Labs 2 notes in sources/many-labs-2.md)",
+    "result": "d = -0.08, 95% CI [-0.13, -0.03], p = .002, OR = 0.87: significant but in the direction opposite the hypothesis, and much smaller than the original d = 0.74 (FLoRA outcome read from p. 14)."
+   }
+  ],
+  "status": "failed",
+  "summary": "The predicted pattern did not replicate in Many Labs 2: the tiny effect that appeared went the opposite way (d = -0.08 versus 0.74 originally).",
+  "verified": true,
+  "evidence_read": true,
+  "evidence_url": "https://forrt.org/flora-replication-atlas/doi/10.1111/1467-9280.00334/",
+  "evidence_note": "FLoRA atlas row read (1 failed replication) and ML2 notes in sources/many-labs-2.md. The ML2 paper was not read directly. Added from the Module 4 checker's request.",
+  "area": "Judgment and decisions",
+  "added_in_review": true
+ },
+ {
+  "id": "dark-triad-overlap",
+  "finding": "Narcissism, Machiavellianism and psychopathy overlap strongly (the Dark Triad)",
+  "subfield": "Development and personality: personality structure",
+  "original": {
+   "citation": "Paulhus & Williams (2002). The Dark Triad of personality: narcissism, Machiavellianism, and psychopathy. J Research in Personality 36.",
+   "doi": "10.1016/S0092-6566(02)00505-6"
+  },
+  "replications": [
+   {
+    "citation": "Muris, Merckelbach, Otgaar & Meijer (2017). The malevolent side of human nature: a meta-analysis and critical review of the literature on the Dark Triad. Perspectives on Psychological Science.",
+    "doi": "10.1177/1745691616666070",
+    "n": "meta-analysis (number of studies not in the abstract)",
+    "n_note": "not stated in abstract read",
+    "result": "Dark triad traits are substantially intercorrelated, somewhat more prevalent among men, mainly related to low agreeableness and low honesty-humility, and associated with negative psychosocial outcomes. The authors question whether the three traits are sufficiently distinct and whether current measures are too simple."
+   }
+  ],
+  "status": "replicated",
+  "summary": "Meta-analysis confirms the three traits are substantially correlated, with the overlap largely explained by low agreeableness and honesty-humility. Whether they are three traits or one is debated, and most evidence is self-report and cross-sectional.",
+  "verified": true,
+  "evidence_read": true,
+  "evidence_url": "https://doi.org/10.1177/1745691616666070",
+  "evidence_note": "Muris 2017 abstract read (Crossref/Europe PMC); original abstract not read. Added from the Module 9b checker's request.",
+  "area": "Development and personality",
+  "added_in_review": true
+ },
+ {
+  "id": "forer-barnum-effect",
+  "finding": "People rate vague personality descriptions as accurate for themselves",
+  "subfield": "Personality and persuasion: acceptance of vague feedback",
+  "original": {
+   "citation": "Forer (1949). The fallacy of personal validation: a classroom demonstration of gullibility. J Abnormal and Social Psychology 44(1).",
+   "doi": "10.1037/h0059240"
+  },
+  "replications": [
+   {
+    "citation": "Dickson & Kelly (1985). The 'Barnum effect' in personality assessment: a review of the literature. Psychological Reports 57.",
+    "doi": "10.2466/pr0.1985.57.2.367",
+    "n": "narrative review (no sample)",
+    "result": "The review summarises the research on the tendency to accept vague, general statements as uniquely descriptive; acceptance depends on the profile's relevance and favourability and, to some extent, on the type of assessment used."
+   }
+  ],
+  "status": "replicated",
+  "summary": "Many studies since 1949 show people accept vague, flattering personality statements as personal. Evidence here is a narrative review, not a replication project, so the size of the effect is not given. Acceptance depends on how favourable and relevant the statements seem.",
+  "verified": true,
+  "evidence_read": true,
+  "evidence_url": "https://doi.org/10.2466/pr0.1985.57.2.367",
+  "evidence_note": "Dickson & Kelly 1985 abstract read (Crossref). Forer 1949 mean rating not read (secondary sources differ, per the Module 12 checker). Added from the Module 12 checker's request.",
+  "area": "Development and personality",
+  "added_in_review": true
+ },
+ {
+  "id": "dodo-bird-verdict",
+  "finding": "All bona fide psychotherapies work about equally well (the dodo bird verdict)",
+  "subfield": "Mental health: psychotherapy",
+  "original": {
+   "citation": "Wampold, Mondin, Moody, Stich, Benson & Ahn (1997). A meta-analysis of outcome studies comparing bona fide psychotherapies: empirically, 'all must have prizes'. Psychological Bulletin 122(3).",
+   "doi": "10.1037/0033-2909.122.3.203"
+  },
+  "replications": [
+   {
+    "citation": "Cuijpers (2016). Are all psychotherapies equally effective in the treatment of adult depression? The lack of statistical power of comparative studies. Evidence-Based Mental Health.",
+    "doi": "10.1136/eb-2016-102341",
+    "n": "3 meta-analyses of psychotherapies for adult depression",
+    "result": "Individual head-to-head trials are heavily underpowered: the largest CBT comparison (178 patients) could detect only d = 0.42, versus a clinically relevant d = 0.24 needing 548 patients; it is still unclear whether there are clinically relevant differences between therapies."
+   }
+  ],
+  "status": "disputed",
+  "summary": "Meta-analyses have found little difference between bona fide therapies, but the head-to-head trials are too small to rule out clinically relevant differences. The question is open, not settled in either direction.",
+  "verified": true,
+  "evidence_read": true,
+  "evidence_url": "https://doi.org/10.1136/eb-2016-102341",
+  "evidence_note": "Cuijpers 2016 abstract read (Europe PMC). Wampold 1997 abstract not available to me (its claim is as named in its title). Added from the Module 9b checker's request.",
+  "area": "Mental health and treatment",
+  "added_in_review": true
  }
 ]

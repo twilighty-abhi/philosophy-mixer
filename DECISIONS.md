@@ -26,9 +26,11 @@ The first research pass confirmed that citations exist but wrote many figures fr
 
 The first version was written from memory. It was rebuilt from the FORRT replications list, the Many Labs papers and the Registered Replication Reports, and each entry now has an `evidence_read` flag. Twelve statuses changed, including Milgram (replicated to mixed) and terror management (mixed to failed).
 
-## 6. OpenStax is cited, not adapted
+## 6. OpenStax is cited and linked only
 
-The OpenStax Psychology page was reported to restrict use of its text with AI models. Until the exact wording is confirmed, OpenStax is used as a reference to cite and link, not as text to adapt. (The plan originally had it as the spine of the early modules.)
+OpenStax Psychology 2e carries this notice on its introduction page: "This book may not be used in the training of large language models or otherwise be ingested into large language models or generative AI offerings without OpenStax's prior written permission." The licence is CC BY-NC-SA 4.0. So OpenStax is cited and linked as further reading, and no lesson adapts its text. Do not have agents fetch OpenStax pages. (The plan originally had it as the spine of the early modules. During the first research pass, before the wording was confirmed, some research agents did open OpenStax pages as a reference.)
+
+Noba's licence is CC BY-NC-SA 4.0 with no AI wording, but its terms of service say users may not "use any automated process to access or use the Site". Treat Noba the same way: cite and link, do not fetch with agents.
 
 ## 7. Stack
 

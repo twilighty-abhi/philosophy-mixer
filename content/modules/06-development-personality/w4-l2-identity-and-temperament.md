@@ -121,7 +121,7 @@ In 2018, Watts and colleagues asked the same question with new data, focusing on
 Here is the shrinkage, shown relative to the original studies.
 
 ```viz bars
-{"title": "How big is the marshmallow link? (Watts and colleagues 2018)", "series": ["Size of the link, as a share of the original studies' correlation"], "groups": [{"label": "Original studies", "values": [100]}, {"label": "2018 replication", "values": [50]}, {"label": "After background controls", "values": [17]}], "caption": "Relative sizes worked out from the paper's summary: the new correlation was half the original, then fell by two thirds with controls (one third of 50% is about 17%). These are not the raw correlations, which the summary does not give."}
+{"title": "How big is the marshmallow link? (Watts and colleagues 2018)", "series": ["Size of the link, as % of the original studies"], "groups": [{"label": "Original studies", "values": [100]}, {"label": "2018 replication", "values": [50]}, {"label": "After background controls", "values": [17]}], "caption": "Relative sizes worked out from the paper's summary: the new correlation was half the original, then fell by two thirds with controls (one third of 50% is about 17%). These are not the raw correlations, which the summary does not give."}
 ```
 
 ```myth

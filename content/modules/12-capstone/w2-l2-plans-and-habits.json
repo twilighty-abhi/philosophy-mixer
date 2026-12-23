@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which of these is an implementation intention?",
+      "options": [
+        "\"I really want to read more this year.\"",
+        "\"I will try to read whenever I get the chance.\"",
+        "\"When I get into bed, I will read five pages before I pick up my phone.\"",
+        "\"Reading is important for my career.\""
+      ],
+      "answer": 2,
+      "explain": "An implementation intention links a specific cue (getting into bed) to a specific response (five pages). The others are goals, vague plans or reasons."
+    },
+    {
+      "id": "q2",
+      "q": "According to the theory behind if-then plans, why do they help?",
+      "options": [
+        "They link a cue to an action, so the cue can trigger the action without a fresh decision",
+        "They refill a limited store of willpower",
+        "They make the goal more valuable to you",
+        "They remove all temptations from your environment"
+      ],
+      "answer": 0,
+      "explain": "The decision is made in advance and attached to a cue. When the cue arrives, the action comes to mind with less deliberation. They do not change how much you want the goal, which is why weak commitment limits them."
+    },
+    {
+      "id": "q3",
+      "q": "In Lally and colleagues' 2010 study, how long did it take for a new daily behaviour to become automatic?",
+      "options": [
+        "21 days for almost everyone",
+        "About 66 days on average, ranging from 18 to 254 days",
+        "Exactly 12 weeks",
+        "About a week, if done every day"
+      ],
+      "answer": 1,
+      "explain": "Roughly two months on average, with enormous variation. The 254 was extrapolated beyond the 84-day study, and secondary sources do not confirm whether 66 is a mean or a median."
+    },
+    {
+      "id": "q4",
+      "q": "Someone forming a new habit misses one day in week three. What does the evidence suggest?",
+      "options": [
+        "They must restart the count from day one",
+        "The habit is now impossible to form",
+        "They should double the behaviour the next day",
+        "A single missed day did not materially harm habit formation in the study"
+      ],
+      "answer": 3,
+      "explain": "In Lally and colleagues' study, missing one day did not materially harm the process. What matters is repetition in a stable context over weeks."
+    },
+    {
+      "id": "q5",
+      "q": "What best distinguishes a habit from goal-directed behaviour?",
+      "options": [
+        "A habit is triggered by its context with little thought, even when you no longer want the outcome",
+        "A habit always needs strong motivation",
+        "A habit is always unhealthy",
+        "A habit never lasts more than a few weeks"
+      ],
+      "answer": 0,
+      "explain": "Habits are context-response links learned through repetition. Goal-directed behaviour depends on what you currently want. That is why habits survive motivation dips, and why bad ones resist good intentions."
+    }
+  ],
+  "written": {
+    "prompt": "Write an if-then plan for a behaviour you want to start, plus a second if-then plan for the obstacle most likely to stop you. Explain why you chose each cue, and how you would expect the behaviour to become a habit over time.",
+    "guidance": "A good answer gives a cue that is specific and recognisable (a time, a place or an existing daily action) and a concrete response with a size. The obstacle plan names a realistic moment of giving up and a small fallback action. The explanation says that the cue links to the response so the action needs less deliberation (Gollwitzer), that this helps with forgetting, missed opportunities and in-the-moment temptation, and that the plan only works if the person is committed to the goal. On habit, it says that repetition in a stable context builds automaticity over weeks to months (about 66 days on average, with a range of 18 to 254 in Lally and colleagues' study), and that a missed day is not a reset."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is an implementation intention?", "back": "An if-then plan that links a specific cue to a specific action: \"If X happens, then I will do Y.\"" },
+    { "id": "c2", "front": "How big was the effect of if-then plans in Gollwitzer and Sheeran's 2006 meta-analysis?", "back": "d = .65 on goal attainment, across 94 independent tests: medium to large." },
+    { "id": "c3", "front": "What is the main limit of if-then plans?", "back": "They help carry out goals you already want; they cannot create commitment to a goal." },
+    { "id": "c4", "front": "What is a habit?", "back": "A behaviour triggered automatically by its context after repeated pairing with a reward, with little thought." },
+    { "id": "c5", "front": "How long did habit formation take in Lally and colleagues (2010)?", "back": "About 66 days on average, ranging from 18 to 254 days (the top end extrapolated beyond the 84-day study)." },
+    { "id": "c6", "front": "Where does the \"21 days to form a habit\" claim come from?", "back": "Apparently a 1960 self-help book (Maltz, Psycho-Cybernetics), not any experiment." },
+    { "id": "c7", "front": "Does missing one day ruin a habit in progress?", "back": "Not in Lally and colleagues' study: a single missed day did not materially harm formation." },
+    { "id": "c8", "front": "What is the best way to break a bad habit, given how habits work?", "back": "Change or remove its cue or context, rather than relying on intentions." },
+    { "id": "c9", "front": "What is an obstacle if-then plan?", "back": "A plan for the moment you are most likely to give up: \"If I feel too tired, then I will walk for five minutes.\"" }
+  ],
+  "reflection": "Pick one good habit you already have, such as brushing your teeth or making coffee. What is its cue? Could that existing habit serve as the cue for a new behaviour you want to add?",
+  "deeper": [
+    { "kind": "Paper", "title": "Lally and colleagues (2010), How are habits formed", "url": "https://doi.org/10.1002/ejsp.674", "why": "The real-world habit study behind the 66-day figure and the 18 to 254 day range." },
+    { "kind": "Chapter", "title": "Wood and Rünger (2016), Psychology of habit", "url": "https://doi.org/10.1146/annurev-psych-122414-033417", "why": "A chapter-length review of how habits form and persist. No free lecture on habit formation was found." }
+  ]
+}

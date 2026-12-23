@@ -13,7 +13,7 @@ npm install
 npm run dev
 ```
 
-Then open http://localhost:3000.
+Then open http://localhost:3000. The header has a light, dark and match-system theme switch.
 
 To turn on the AI tutor, copy `.env.example` to `.env.local`, add your Anthropic API key, and restart. Everything else works without it.
 
@@ -38,7 +38,8 @@ To turn on the AI tutor, copy `.env.example` to `.env.local`, add your Anthropic
 library/            The research library (the source of truth for facts)
   modules/<nn>/     Per module: syllabus, one research brief per lesson, glossary,
                     sources, and a verification report from the fact-check pass
-  replication/      How well ~190 famous findings have held up, with sources read
+  replication/      How well about 190 famous findings have held up, with sources read
+  trivia-verification.md  Source check for general-knowledge facts used in exercises
   books/            Summaries of core books
   courses/          Free university courses and lecture lists
 content/            What the learner sees

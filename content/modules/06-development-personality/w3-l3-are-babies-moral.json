@@ -1,0 +1,80 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "In a two-choice helper and hinderer task, what share of babies would you expect to pick the helper if they had no preference at all?",
+      "options": ["25%", "75%", "50%", "100%"],
+      "answer": 2,
+      "explain": "With two options and no preference, each is picked about half the time. That is why ManyBabies 4's 49.34% counts as chance."
+    },
+    {
+      "id": "q2",
+      "q": "What made ManyBabies 4 a stronger test than the original 2007 study?",
+      "options": [
+        "It used older children who could explain their choices",
+        "It was preregistered, ran in 37 labs, and included 567 babies, with a nonsocial control",
+        "It used real people instead of puppets or animations",
+        "It only included babies who had passed a pre-test"
+      ],
+      "answer": 1,
+      "explain": "Preregistration prevents adjusting the analysis after seeing the data, and 567 babies across many labs makes a chance result far less likely to look like a real effect."
+    },
+    {
+      "id": "q3",
+      "q": "A 2018 meta-analysis found about two in three babies chose the prosocial agent, but also found publication bias. What does publication bias do to a meta-analysis?",
+      "options": [
+        "It makes the published average look bigger than the true effect",
+        "It makes the published average look smaller than the true effect",
+        "It has no effect if there are enough studies",
+        "It only affects studies of adults"
+      ],
+      "answer": 0,
+      "explain": "If studies that find a preference are more likely to be published, the published record over-represents them and the average is inflated."
+    },
+    {
+      "id": "q4",
+      "q": "In Blake and colleagues' study of fairness in seven societies, which pattern appeared in all seven by middle childhood?",
+      "options": [
+        "Disliking getting more than a peer (advantageous inequity aversion)",
+        "No concern for fairness at all",
+        "Identical behaviour in every society at every age",
+        "Disliking getting less than a peer (disadvantageous inequity aversion)"
+      ],
+      "answer": 3,
+      "explain": "Disadvantageous inequity aversion appeared in all seven. Advantageous inequity aversion appeared in only three populations, and later."
+    },
+    {
+      "id": "q5",
+      "q": "Scarf and colleagues (2012) proposed a non-moral explanation for babies reaching for the helper. What was it?",
+      "options": [
+        "Babies prefer whichever puppet appears last",
+        "Babies were associating the helper with the climber's bouncing, which happened only after help",
+        "Babies cannot see colours",
+        "Parents were signalling the right answer"
+      ],
+      "answer": 1,
+      "explain": "In the original displays the climber bounced after being helped. A simple association with that event could produce the preference without any moral evaluation. Hamlin and colleagues disputed this."
+    }
+  ],
+  "written": {
+    "prompt": "Give two non-moral explanations for why babies in early studies might have reached for the helper, and explain what the ManyBabies 4 result does and does not tell us.",
+    "guidance": "A good answer offers two lean explanations, such as simple association with an event in the display (the bouncing climber), low-level perceptual features like movement patterns, chance in small samples combined with publication bias, or a simple social preference that is not moral. It says ManyBabies 4 (567 babies, 37 labs, 49.34%) shows the hill task does not reliably produce a helper preference at 5.5 to 10.5 months. It adds that this does not prove babies lack all social evaluation, and that other contrasts such as giving versus taking were not tested."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the helper and hinderer paradigm?", "back": "Babies watch a character being helped or hindered, then choose between the helper and the hinderer." },
+    { "id": "c2", "front": "What did ManyBabies 4 find?", "back": "Across 37 labs and 567 included babies (5.5-10.5 months), 49.34% chose the helper: no different from chance." },
+    { "id": "c3", "front": "What did Salvadori and colleagues (2015) find?", "back": "Two replication attempts with 9-month-olds found 62.5% and 50%, neither significantly different from chance (original: 75%)." },
+    { "id": "c4", "front": "What did the 2018 meta-analysis find?", "back": "About two in three babies chose the prosocial agent, with evidence of publication bias." },
+    { "id": "c5", "front": "What does preregistered mean?", "back": "Methods and analysis plan are published before data collection, so they cannot be adjusted afterwards." },
+    { "id": "c6", "front": "What did Warneken and Tomasello (2006) show?", "back": "Toddlers as young as 18 months helped an adult spontaneously, without being asked or rewarded." },
+    { "id": "c7", "front": "Disadvantageous versus advantageous inequity aversion?", "back": "Disliking getting less than a peer versus disliking getting more than a peer." },
+    { "id": "c8", "front": "Why are WEIRD samples a problem for claims about innate morality?", "back": "Western, Educated, Industrialised, Rich, Democratic populations are often outliers, so findings may not hold for humans in general." }
+  ],
+  "reflection": "Think of a striking finding about babies or children that you had heard before this module. How large was the study, and has it been repeated? How will you judge the next such headline you see?",
+  "deeper": [
+    { "kind": "Paper", "title": "Lucca and colleagues (2025, ManyBabies 4), Infants' social evaluation of helpers and hinderers", "url": "https://doi.org/10.1111/desc.13581", "why": "The large multi-lab replication that found chance-level choice." },
+    { "kind": "Paper", "title": "Margoni and Surian (2018), Infants' evaluation of prosocial and antisocial agents: a meta-analysis", "url": "https://doi.org/10.1037/dev0000538", "why": "The meta-analysis that found publication bias before ManyBabies 4." },
+    { "kind": "Book", "title": "Paul Bloom (2013), Just Babies", "why": "The case for early morality, written before the ManyBabies 4 null result. Read it alongside the 2025 paper." },
+    { "kind": "Lecture", "title": "MIT OCW 9.85 Infant and Early Childhood Cognition, lecture 16 notes: Moral reasoning", "url": "https://ocw.mit.edu/courses/9-85-infant-and-early-childhood-cognition-fall-2012/pages/lecture-notes/", "why": "Lecture notes from a 2012 course, so they predate ManyBabies 4." }
+  ]
+}

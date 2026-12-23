@@ -1,0 +1,83 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What makes a synthesis different from a summary?",
+      "options": [
+        "A synthesis is longer and cites more studies",
+        "A synthesis builds an argument that connects findings and says how they relate",
+        "A synthesis avoids mentioning disagreements",
+        "A synthesis uses only one source in depth"
+      ],
+      "answer": 1,
+      "explain": "A summary lists what each field says. A synthesis connects findings, explains whether they reinforce, conflict or work at different levels, and says what follows and what is unresolved."
+    },
+    {
+      "id": "q2",
+      "q": "In a claim-evidence-limits card, what belongs under \"limits\"?",
+      "options": [
+        "The word limit of the essay",
+        "The number of citations allowed",
+        "The sample, the setting and alternative explanations",
+        "How confident the author of the original study was"
+      ],
+      "answer": 2,
+      "explain": "Limits are what restrict the claim: who was studied, where and how, and what else could explain the result. If you cannot write them, you do not yet understand the claim."
+    },
+    {
+      "id": "q3",
+      "q": "Which is the clearest warning sign that a big unifying theory has outrun its evidence?",
+      "options": [
+        "It explains everything, and nothing could count against it",
+        "It names the situations it does not cover",
+        "It cites a replicated meta-analysis",
+        "It makes specific predictions that could fail"
+      ],
+      "answer": 0,
+      "explain": "A theory that fits every possible result predicts nothing. Good theories state their scope and make risky predictions."
+    },
+    {
+      "id": "q4",
+      "q": "What does it mean to steelman a view?",
+      "options": [
+        "To attack it as forcefully as possible",
+        "To state its strongest version before you answer it",
+        "To agree with it in order to be fair",
+        "To leave it out because it is weak"
+      ],
+      "answer": 1,
+      "explain": "Steelmanning is the opposite of a straw man. Answering the strongest version of a view is fairer and makes your own argument more convincing."
+    },
+    {
+      "id": "q5",
+      "q": "Two studies both measure \"self-control\", one by how long children wait for a treat and one by an adult questionnaire. What should you do before combining them in an essay?",
+      "options": [
+        "Assume they measure the same thing, because the word is the same",
+        "Pick whichever result supports your thesis",
+        "Average their effect sizes",
+        "Check whether the two measures actually track the same ability"
+      ],
+      "answer": 3,
+      "explain": "Findings can sound alike but be different things. Shared labels do not guarantee shared measures."
+    }
+  ],
+  "written": {
+    "prompt": "Choose two findings from different modules of the course. Write a claim-evidence-limits card for each, then explain whether they reinforce each other, work at different levels, conflict, or only sound alike, and why.",
+    "guidance": "A good answer names two specific findings from two different modules, each with a one-sentence claim, the type of evidence and its replication badge, and at least one real limit (sample, setting or alternative explanation). It then picks one of the four relations and justifies it: for example, that a neural and a social account answer different levels of question, or that two results conflict because they interpret the same data differently. Strong answers notice when the relation is arguable and say why."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is a synthesis?", "back": "An argument that connects findings, says how they relate, and states what follows and what is unresolved." },
+    { "id": "c2", "front": "What are the three parts of a claim-evidence-limits card?", "back": "The claim in one sentence; the best evidence with its type and replication status; the limits (sample, setting, alternatives)." },
+    { "id": "c3", "front": "What are the four ways two findings can relate?", "back": "They reinforce, work at different levels, conflict, or sound alike but are different things." },
+    { "id": "c4", "front": "What is reduction?", "back": "Explaining a higher-level pattern in terms of a lower-level one, such as a habit in terms of brain reward learning." },
+    { "id": "c5", "front": "What is steelmanning?", "back": "Stating the strongest version of an opposing view before answering it." },
+    { "id": "c6", "front": "What did Hagger and colleagues' 2016 replication find for ego depletion?", "back": "Close to zero: d = 0.04 across 23 labs and 2,141 participants. Status: failed." },
+    { "id": "c7", "front": "What is the warning sign of an overreaching grand theory?", "back": "Nothing could count against it, so it predicts nothing." },
+    { "id": "c8", "front": "Why show replication badges in a synthesis essay?", "back": "Studies differ in how well they have held up; the strength of a claim should match the strength of its evidence." }
+  ],
+  "reflection": "Think of a big explanation you find attractive, perhaps one you met in this course or one from everyday life (\"it's all about childhood\", \"it's all evolution\", \"it's all habit\"). What would count against it, and which findings in the course does it struggle with?",
+  "deeper": [
+    { "kind": "Paper", "title": "Hagger and colleagues (2016), A multilab preregistered replication of the ego-depletion effect", "url": "https://doi.org/10.1177/1745691616652873", "why": "A clear case of evidence changing a field, useful for practising how to weigh findings." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, Scientific Reduction", "url": "https://plato.stanford.edu/entries/scientific-reduction/", "why": "A free, thorough overview of what reduction is and whether higher-level sciences can be reduced to lower-level ones." }
+  ]
+}

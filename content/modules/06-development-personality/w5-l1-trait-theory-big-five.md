@@ -29,6 +29,8 @@ The **lexical hypothesis** is the idea that the most important differences betwe
 
 So researchers collected trait words, asked people to rate themselves or others on them, and used **factor analysis**. Factor analysis is a statistical method that finds groups of items that move together. If people who call themselves "talkative" also tend to call themselves "outgoing" and "energetic", those words load on the same factor.
 
+Think of it as sorting a huge pile of words without being told the categories in advance. You do not decide that "talkative" and "outgoing" belong together; the pattern of people's answers decides. The researcher's job is to count how many groups are needed and to name them afterwards. That is why the result was a discovery rather than a definition: nobody set out to find five.
+
 ```study
 {"who": "Goldberg", "year": "1990", "title": "An alternative \"description of personality\": the Big-Five factor structure. Journal of Personality and Social Psychology", "method": "Factor analyses of trait adjectives, using several different statistical methods, with people rating themselves and being rated by peers.", "sample": "Study 1: 1,431 trait adjectives grouped into 75 clusters. Study 2: 479 common trait terms in 133 clusters, in two self-rating and two peer-rating samples.", "result": "The 1,431 adjectives gave virtually identical five-factor structures in 10 replications with different methods. The 479 terms showed the same structure in all four samples. No factor beyond the fifth held up.", "status": "replicated", "statusNote": "Replicated within the paper. Support across languages and cultures comes from later studies such as Schmitt and colleagues (2007) and McCrae and colleagues (2005), not from one replication project.", "href": "https://doi.org/10.1037/0022-3514.59.6.1216"}
 ```
@@ -45,6 +47,10 @@ The five factors are known as the **Big Five**, often remembered as OCEAN:
 
 Each trait is a **dimension**, a line from low to high, not a box you belong in. Most people land somewhere near the middle of each line. In practice, scores are usually reported as **percentiles**, which compare you with a reference group: the 70th percentile means you scored higher than 70% of that group.
 
+The reference group matters. A score at the 70th percentile among university students tells you where you stand among university students, not among everyone. The comparison group behind a score is called its **norms**, and week 6 returns to why they matter when you judge a test.
+
+Notice too that each trait name describes only one end of a line. Low conscientiousness is not a separate trait called "spontaneity"; it is the other end of the same dimension. Calling one end good and the other bad is a judgement, not a finding, as the neuroticism example below shows.
+
 Try a quick version. It is a demonstration, not a real test.
 
 ```viz
@@ -55,7 +61,7 @@ Two things to notice. You get five positions, not one label. And you have no ide
 
 ```myth
 Myth: High neuroticism is simply bad.
-Fact: Neuroticism is a dimension with trade-offs. The tendency to notice threats brings distress, but also vigilance. Each end of each trait has costs and benefits depending on the situation.
+Fact: Neuroticism is a dimension with trade-offs. The tendency to notice threats brings distress, but also vigilance.
 ```
 
 ## Five or six?
@@ -78,6 +84,8 @@ Schmitt and colleagues (2007) studied 17,837 people in 56 nations and 28 languag
 {"who": "McCrae, Terracciano and 79 members of the Personality Profiles of Cultures Project", "year": "2005", "title": "Universal features of personality traits from the observer's perspective. Journal of Personality and Social Psychology", "method": "Students rated someone they knew well on a standard questionnaire (the NEO-PI-R), so the ratings came from observers rather than from people describing themselves.", "sample": "11,985 people rated, in 50 cultures.", "result": "The structure found in American self-reports was clearly replicated in most cultures and recognisable in all of them.", "status": "not-tested", "statusNote": "This study is itself a cross-cultural replication of the structure. The course found no separate replication of it, so its own status is marked not-tested.", "href": "https://doi.org/10.1037/0022-3514.88.3.547"}
 ```
 
+So the five dimensions look less like an accident of English and more like common human ways of describing each other, though most of the people studied so far live in literate, urban societies.
+
 Comparing average trait *levels* between nations, for example "people in country X are more agreeable", is a different and shakier question. It is often said that national differences partly reflect how people use rating scales, but the course did not check a source for that, so it is left as an open problem.
 
 ## What traits predict
@@ -95,7 +103,7 @@ Many fields have struggled with replication. So Soto (2019) ran a careful test o
 ```
 
 ```viz bars
-{"title": "How well did personality-outcome links replicate? (Soto 2019)", "series": ["Result"], "groups": [{"label": "Replications significant in the expected direction", "values": [87]}, {"label": "Typical replication effect, as % of the original", "values": [77]}], "caption": "Real figures from 78 preregistered replications. Most links held up, but typically at about three quarters of their originally reported strength."}
+{"title": "How well did personality-outcome links replicate? (Soto 2019)", "series": ["Result"], "groups": [{"label": "Significant, expected direction", "values": [87]}, {"label": "Effect size vs original", "values": [77]}], "caption": "Real figures from 78 preregistered replications. Left: the share of replications that were statistically significant in the expected direction. Right: the typical replication effect as a percentage of the original. Most links held up, but typically at about three quarters of their originally reported strength."}
 ```
 
 ### How big is "predicts"?

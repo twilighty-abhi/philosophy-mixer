@@ -1,0 +1,83 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "According to goal-setting theory, which goal usually leads to better performance?",
+      "options": [
+        "\"Do your best\"",
+        "An easy goal you are sure to hit",
+        "A specific, difficult but achievable goal, with commitment and feedback",
+        "No goal at all, to avoid pressure"
+      ],
+      "answer": 2,
+      "explain": "Locke and Latham's review found specific, challenging goals beat vague \"do your best\" goals, provided the person is committed, gets feedback and has the ability. The evidence is strongest for work and task performance."
+    },
+    {
+      "id": "q2",
+      "q": "In Harkin and colleagues' 2016 meta-analysis, when did monitoring help goal attainment most?",
+      "options": [
+        "When progress was physically recorded or reported to others",
+        "When progress was kept privately in your head",
+        "When it was done once a year",
+        "When a stranger did the monitoring without telling you"
+      ],
+      "answer": 0,
+      "explain": "Effects were larger when the record was physical (written down or logged) and when progress was made public. Overall, monitoring improved goal attainment by d = 0.40 across 138 studies."
+    },
+    {
+      "id": "q3",
+      "q": "What did Maier and colleagues (2022) argue about the nudge meta-analysis?",
+      "options": [
+        "That nudges are harmful and should be banned",
+        "That nudges triple the size of any effect",
+        "That food nudges are the only ones that work",
+        "That after adjusting for publication bias there is no clear evidence for an average nudge effect"
+      ],
+      "answer": 3,
+      "explain": "They argued that the published studies show severe publication bias, and that a robust correction leaves no clear evidence for an average effect. Mertens and colleagues had reported d = 0.45 before correction."
+    },
+    {
+      "id": "q4",
+      "q": "Which of these is a nudge?",
+      "options": [
+        "A tax on sugary drinks",
+        "A law banning smoking indoors",
+        "Making the healthier meal the default option on a canteen order form, while all options stay available",
+        "Paying people a large bonus to exercise"
+      ],
+      "answer": 2,
+      "explain": "A nudge changes how choices are presented without banning options or heavily changing incentives. Taxes, bans and large payments change the rules or the incentives instead."
+    },
+    {
+      "id": "q5",
+      "q": "Why does a good change plan include a lapse plan?",
+      "options": [
+        "Because a single lapse always ends the attempt",
+        "Because maintaining change is a separate problem from starting, and lapses are common",
+        "Because lapses prove the behaviour was the wrong one",
+        "Because monitoring does not work without one"
+      ],
+      "answer": 1,
+      "explain": "Keeping change going depends partly on different things from starting it (Kwasnicka and colleagues 2016). Planning for a lapse turns a slip into a step in the plan instead of a reason to quit."
+    }
+  ],
+  "written": {
+    "prompt": "Design a lapse plan for a habit you want to keep. Say what the lapse would most likely look like, write an if-then plan for it, and explain which ideas from this week make the plan more likely to work.",
+    "guidance": "A good answer names a realistic lapse (for example missing two days during a busy week) and writes a specific if-then response that is smaller than the full behaviour, such as a five-minute version. It explains that maintenance is a separate problem from starting (Kwasnicka and colleagues' five themes), that a missed day did not materially harm habit formation in Lally and colleagues' study, and that an if-then plan links the lapse moment to a response decided in advance. A strong answer adds a physical record of progress and someone to report to, since both strengthened monitoring in Harkin and colleagues' meta-analysis."
+  },
+  "cards": [
+    { "id": "c1", "front": "Goal-setting theory in one line?", "back": "Specific, difficult but achievable goals raise performance, given commitment, feedback and ability (Locke and Latham 2002)." },
+    { "id": "c2", "front": "How much did monitoring improve goal attainment in Harkin and colleagues (2016)?", "back": "d = 0.40 across 138 studies (19,951 participants), more when progress was physically recorded or made public." },
+    { "id": "c3", "front": "What is a nudge?", "back": "A change to how choices are presented that steers behaviour without banning options or heavily changing incentives." },
+    { "id": "c4", "front": "What overall nudge effect did Mertens and colleagues (2022) report?", "back": "d = 0.45 (95% interval 0.39 to 0.52), larger for food choices, with moderate publication bias noted by the authors." },
+    { "id": "c5", "front": "What did Maier and colleagues (2022) conclude about nudges?", "back": "After adjusting for publication bias, there was no clear evidence for an average nudge effect. The issue is disputed." },
+    { "id": "c6", "front": "What is publication bias?", "back": "The tendency for significant, positive results to be published more often than null results, which inflates published averages." },
+    { "id": "c7", "front": "What is environment design?", "back": "Changing cues, effort and defaults around you so a behaviour needs less motivation, such as laying out running shoes the night before." },
+    { "id": "c8", "front": "What is a lapse plan?", "back": "An if-then plan for the moment you slip: \"If I miss two days, then I restart with a five-minute version.\"" }
+  ],
+  "reflection": "Look at one place where you spend a lot of time, such as your desk, kitchen or phone home screen. What does its current layout make easy, and what does it make hard? Name one change that would make a behaviour you want slightly easier.",
+  "deeper": [
+    { "kind": "Paper", "title": "Harkin and colleagues (2016), Does monitoring goal progress promote goal attainment?", "url": "https://doi.org/10.1037/bul0000025", "why": "The meta-analysis behind the advice to write progress down and share it." },
+    { "kind": "Paper", "title": "Michie and colleagues (2013), The behavior change technique taxonomy (v1)", "url": "https://doi.org/10.1007/s12160-013-9486-6", "why": "The full list of 93 named techniques, for looking up what you use. No free lecture on goals, monitoring or nudges was found." }
+  ]
+}

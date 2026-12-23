@@ -64,10 +64,32 @@ The owner asked that research and data collection run on Sonnet agents, several 
 
 Added at the owner's request: one classified, searchable reference for every named effect, bias, heuristic, model, fallacy and thought experiment, each with its evidence status and links to the lessons that teach it. Entries are built from the research library, not from memory.
 
+## 15. Theme is chosen by the learner, not only by the system (2026-12-24)
+
+The header has a light, match-system and dark switch. The choice is stored in the browser and applied by a small inline script before first paint, which sets `data-theme` on the page. Tailwind's `dark:` variant is bound to that attribute, so every component follows the switch.
+
+## 16. Lesson prose is set in a serif
+
+Finished lessons are long-form reading, so their body text uses Source Serif 4 at a larger size, with headings, controls and visuals in the sans-serif interface font. Research briefs keep the interface font, which also makes the two kinds of page easy to tell apart.
+
+## 17. Lesson visuals may be models, and say so
+
+Where the research gives a direction but no usable numbers, a visual may be a labelled model or simulation. Its caption must say it is not data. Real figures are charted only when they are in the verified brief. One example is the type-test retest visual in Module 6: it uses the published retest correlations, but its share of people who keep all four letters comes from a simple model, because no confirmed figure exists.
+
+## 18. Trivia in exercises is checked separately
+
+General-knowledge questions inside exercises (the calibration game, the anchoring lab) were written by authoring agents, not taken from the library. They were verified against reference sources afterwards; the record is `library/trivia-verification.md`. New exercise facts need the same check.
+
+## 19. Handbook entries are built from the library and merged across modules
+
+The handbook was compiled unit by unit from the briefs, glossaries and replication file, then merged where the same idea appeared in several modules. When modules disagreed on a status, the replication file wins; otherwise a real status beats "not tested", and between two real statuses the more cautious one is kept. Entry examples are invented everyday illustrations, not findings.
+
 ## Open items
 
-- Verification is not finished for Module 6 and Module 12; their finished lessons wait on it.
-- Eight lessons on topics the gap review found missing (eating disorders, autism, ADHD, sex and gender, sexual orientation and gender identity, health psychology) are one-eighth written.
-- The 68 book summaries have not been fact-checked: chapter lists are mostly unconfirmed and criticisms are unsourced.
-- Lesson evidence labels have not yet been reconciled against the rebuilt replication database.
-- Topic gaps found: free lectures do not exist for many lessons, and those lessons say so.
+- Lesson evidence labels have not yet been reconciled against the corrected replication database. Known case: the infant helper study is "mixed" in a Module 11 lesson and failed in Module 6's check.
+- The 68 book summaries are being fact-checked; until that finishes, chapter lists are mostly unconfirmed and criticisms unsourced.
+- 51 findings in the replication database have no handbook entry, because no lesson teaches them.
+- The AI tutor has never made a real API call; its answer quality is untested.
+- Every page has been loaded in a headless browser without a crash, but visuals and labs have not been clicked through one by one, and phone-width layout is unverified.
+- Care ethics and two other ethical traditions were left out of the Module 11 ethics lesson because the brief had no checked source for them.
+- Free lectures do not exist for many lessons, and those lessons say so.

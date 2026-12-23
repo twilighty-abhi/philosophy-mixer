@@ -22,9 +22,9 @@ Same verdict, three very different kinds of reason. That observation is the hear
 
 In the 1930s Jean Piaget watched children play marbles and asked them about the rules and about fairness. He noticed a shift with age.
 
-Younger children showed what he called **heteronomous morality**. Rules come from authority and cannot be changed. How bad an act is depends on the damage done: breaking ten cups by accident is worse than breaking one on purpose.
+Younger children showed what he called **heteronomous morality**. Rules come from authority and cannot be changed. How bad an act is depends on the damage done. To a young child, someone who breaks many cups by accident may seem naughtier than someone who breaks one on purpose.
 
-Older children showed **autonomous morality**. Rules are agreements between people, and they can be changed if everyone agrees. Intentions matter: the child who broke one cup on purpose did worse.
+Older children showed **autonomous morality**. Rules are agreements between people, and they can be changed if everyone agrees. Intentions matter, so the child who broke one cup on purpose now seems to have done worse.
 
 ## Kohlberg's method
 
@@ -58,11 +58,13 @@ Notice that every stage can support either verdict. That is the point: the stage
 
 Kohlberg made strong claims. The stages form an **invariant sequence**: everyone passes through them in the same order, without skipping. Each stage is a more adequate way of reasoning than the one before. And moving up depends on cognitive growth and on chances to take other people's perspectives.
 
+One way to see why perspective-taking fits the ladder: at stage 1, only your own punishment counts. At stage 3, you see yourself through the eyes of the people close to you. At stage 4, through the eyes of society as a whole. At the post-conventional level, through the eyes of anyone at all. Each step takes in more points of view than the one before.
+
 Kohlberg's own long-term study, published by Colby and colleagues in 1983, is often cited as showing people moving through the stages in order, and stage 6 being very rare. The course's fact-checkers could not read the original monograph or an abstract, so those details are unconfirmed. One general summary says stage 6 was so rare that the scoring manual dropped it.
 
 ```myth
 Myth: People at stage 6 are the most moral people.
-Fact: Few people, if any, score at stage 6, and the stage itself is debated. And the stages measure a form of reasoning, not how good someone actually is.
+Fact: Few people score at stage 6, and the stage itself is debated. And the stages measure a form of reasoning, not how good someone actually is.
 ```
 
 ## Criticism 1: culture
@@ -92,6 +94,8 @@ Carol Gilligan argued that Kohlberg's model overlooked a moral orientation built
 
 What people say they would do in a story is only weakly connected to how they behave under real pressure. Someone can reason beautifully about the Heinz dilemma and still walk past a person who needs help.
 
+This matters because Kohlberg's stages are easy to misread as a score for how good a person is. They are not. They describe the form of someone's reasoning about stories. A person scored at stage 3 may behave better, day to day, than one scored at stage 5.
+
 Augusto Blasi offered one explanation, called **moral identity**. People act morally when morality is central to how they see themselves. On this view, reasoning tells you what is right, but identity decides whether you do it.
 
 ```myth
@@ -101,7 +105,7 @@ Fact: Reasoning and behaviour are only modestly linked. Identity, the situation 
 
 ## Criticism 4: not all rules are moral
 
-Elliot Turiel argued that children separate **moral rules**, about harm and fairness, from **social conventions**, such as manners, from an early age. A young child may say hitting is wrong even if a teacher allows it, but talking in class is fine if the teacher allows it. Kohlberg's single ladder blurs that distinction.
+Elliot Turiel argued that children separate **moral rules**, about harm and fairness, from **social conventions**, such as manners, from an early age. For example, a young child might say hitting is wrong even if a teacher allowed it, but talking in class is fine if the teacher allows it. Kohlberg's single ladder blurs that distinction. If even young children treat harm differently from etiquette, then part of moral understanding may be present early, rather than built up stage by stage.
 
 ## Why the theory still matters
 

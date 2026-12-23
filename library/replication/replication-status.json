@@ -78,11 +78,11 @@
    }
   ],
   "status": "failed",
-  "summary": "Standing in an expansive pose does not change hormones or risk-taking in larger preregistered tests. The original authors themselves no longer endorse the hormone claims; some self-reported feeling-of-power effects are contested.",
+  "summary": "Standing in an expansive pose did not change hormones or risk-taking in a larger sample (Ranehill 2015, N = 200) or in later attempts. The first author of the original paper has said she no longer believes the effects are real (statement reported by the Module 0 checker); some self-reported feeling-of-power effects are contested.",
   "verified": true,
   "evidence_read": true,
   "evidence_url": "https://forrt.org/reversals/",
-  "evidence_note": "FORRT row (sample sizes and effect sizes) and FLoRA (3 replications: 2 failed, 1 mixed). The original author statement is not read here, so removed from summary as a claim; the summary wording is cautious.",
+  "evidence_note": "FORRT row (sample sizes and effect sizes) and FLoRA (3 replications: 2 failed, 1 mixed). The word 'preregistered' was removed: the Ranehill abstract is not indexed (no text read) and two checkers could not confirm preregistration. Carney's statement was read by the Module 0 checker (N = 42, no longer believes the effects are real); I did not re-read it.",
   "area": "Social psychology"
  },
  {
@@ -263,7 +263,7 @@
   "verified": true,
   "evidence_read": true,
   "evidence_url": "https://eprints.lse.ac.uk/65158/",
-  "evidence_note": "Many Labs 1 Table 2 read from accepted-manuscript PDF. FORRT also lists incidental environmental anchoring (Critcher & Gilovich 2008) as not replicated: only the classic numeric anchoring is supported here. Incidental environmental anchors (Critcher & Gilovich 2008) did not replicate in Many Labs 2 (N = 6,826, d = 0.04 [-0.01, 0.09]).",
+  "evidence_note": "Many Labs 1 Table 2 read from accepted-manuscript PDF. FORRT also lists incidental environmental anchoring (Critcher & Gilovich 2008) as not replicated: only the classic numeric anchoring is supported here. Incidental environmental anchors (Critcher & Gilovich 2008) did not replicate in Many Labs 2 (d = 0.04, 95% CI [-0.01, 0.09] vs original d = 0.30, read from p. 16 of the published paper via the FORRT atlas row; N = 6,826 from the earlier file and the Module 4 checker, not re-read by me). The interval is symmetric about 0.04, which a lower bound of 0.01 would not be.",
   "area": "Judgment and decisions"
  },
  {
@@ -382,14 +382,14 @@
   "original": {
    "citation": "Schnall, Benton & Harvey (2008). With a clean conscience: cleanliness reduces the severity of moral judgments. Psychological Science 19(12).",
    "doi": "10.1111/j.1467-9280.2008.02227.x",
-   "n": "n=40 and n=44"
+   "n": "n=40 (Experiment 1) and n=43 (Experiment 2) per the replication abstract"
   },
   "replications": [
    {
     "citation": "Johnson, Cheung & Donnellan (2014). Does cleanliness influence moral judgments? A direct replication of Schnall, Benton & Harvey (2008). Social Psychology 45(3).",
     "doi": "10.1027/1864-9335/a000186",
-    "n": "334 (208 + 126, Johnson 2014)",
-    "result": "Johnson 2014: no effect of cleanliness on moral severity with over .99 power for the original effect. FLoRA lists 8 replications overall (4 failed, 2 mixed, 2 successful)."
+    "n": "334 (Experiment 1: 208; Experiment 2: 126)",
+    "result": "Johnson, Cheung & Donnellan 2014: Experiment 1 replication d = -0.01 [-0.28, 0.26], N = 208 (original d = -0.60, N = 40); Experiment 2 replication d = 0.01 [-0.34, 0.36], N = 126 (original d = -0.85, N = 43). No effect of cleanliness on moral severity, with over .99 power for the original effect sizes. FLoRA lists 8 replications overall (4 failed, 2 mixed, 2 successful)."
    }
   ],
   "status": "failed",
@@ -397,7 +397,7 @@
   "verified": true,
   "evidence_read": true,
   "evidence_url": "https://forrt.org/reversals/",
-  "evidence_note": "FORRT row (Johnson n=208 and 126) and FLoRA read. Old file said about 200 across two studies, corrected.",
+  "evidence_note": "Johnson 2014 abstract read (Semantic Scholar and Crossref): N = 208 and 126; original N = 40 and 43. FLoRA read. Earlier original n of 40 and 44 corrected to 40 and 43. The 'about 200' wording had already been replaced by 208 and 126.",
   "area": "Philosophy-adjacent (free will and moral psychology)"
  },
  {
@@ -539,22 +539,22 @@
     "citation": "Burke, Martens & Faucher (2010). Two decades of terror management theory: a meta-analysis of mortality salience research. Personality and Social Psychology Review 14(2).",
     "doi": "10.1177/1088868309352321",
     "n": "164 articles, 277 experiments",
-    "result": "Burke 2010 meta-analysis: moderate effects of mortality salience on worldview and self-esteem defence, r = .35 (likely inflated by publication bias)."
+    "result": "Burke 2010 meta-analysis: moderate effects of mortality salience on worldview and self-esteem defence, r = .35 across 164 articles and 277 experiments. The abstract does not mention publication bias."
    },
    {
     "citation": "Klein et al. (2022). Many Labs 4: failure to replicate mortality salience effect with and without original author involvement. Collabra: Psychology 8(1).",
     "doi": "10.1525/collabra.35271",
-    "n": "2,220 to 2,281 across 21 labs",
-    "result": "Many Labs 4: Hedges g = 0.03 [-0.06, 0.12], 0.06, 0.04 across three exclusion sets; no effect with or without original author involvement. Bayesian multiverse reanalysis (Haaf) found evidence against an effect in most analyses."
+    "n": "Preprint abstract: 21 labs, 2,220 participants; published Collabra abstract: 17 labs, 1,550 participants after exclusions",
+    "result": "Many Labs 4 replicated the Greenberg et al. (1994) mortality-salience paradigm and could not reproduce the finding under any condition (with or without original-author involvement); Hedges g = 0.03 [-0.06, 0.12], 0.06, 0.04 across three exclusion sets. Authors conclude the original was either a false positive or depends on conditions not yet understood. A Bayesian multiverse reanalysis (Haaf) found evidence against an effect in most analyses."
    }
   ],
   "status": "failed",
-  "summary": "Early studies and a large meta-analysis said reminders of death increase defence of one's worldview, but the best preregistered multi-lab test found no effect. The idea remains debated, but the main lab effect is currently unsupported.",
+  "summary": "Early studies and a large meta-analysis (r = .35) said reminders of death increase defence of one's worldview, but Many Labs 4 (21 labs, 2,220 participants in the preprint abstract) could not reproduce the Greenberg 1994 finding under any condition. The theory remains debated, but the main lab effect is currently unsupported.",
   "verified": true,
   "status_previous": "mixed",
   "evidence_read": true,
   "evidence_url": "https://forrt.org/reversals/",
-  "evidence_note": "FORRT row, Burke abstract, ML4 summary via search of the published abstract. Some terror management researchers dispute ML4 analysis choices (Chatard 2020).",
+  "evidence_note": "FORRT row; Burke 2010 abstract (Europe PMC, no publication-bias statement); Many Labs 4 abstract read in Semantic Scholar (preprint version: 21 labs, 2,220) and Crossref (published version: 17 labs, 1,550 after exclusions). Some terror management researchers dispute ML4 analysis choices (Chatard 2020; not re-read). Earlier wording 'likely inflated by publication bias' removed: not in the abstract.",
   "area": "Social psychology"
  },
  {
@@ -741,10 +741,10 @@
   },
   "replications": [
    {
-    "citation": "Brown, Imai, Vieider & Camerer (2021 preprint; later published in J Economic Literature 2024). Meta-analysis of empirical estimates of loss aversion.",
-    "doi": "10.31222/osf.io/hnefr",
+    "citation": "Brown, Imai, Vieider & Camerer (2024). Meta-analysis of empirical estimates of loss aversion. Journal of Economic Literature 62(2). (Preprint 2020: doi 10.31222/osf.io/hnefr.)",
+    "doi": "10.1257/jel.20221698",
     "n": "607 estimates from 150 articles",
-    "result": "Brown et al. meta-analysis: mean loss-aversion coefficient 1.955, 95% CI [1.824, 2.104]; Walasek 2018 (19 studies) lambda 1.31 [1.10, 1.53]; original lambda about 2.25. Varies by context; some designs show little or none."
+    "result": "Brown et al. meta-analysis of 607 estimates: mean loss-aversion coefficient 1.955, 95% interval [1.820, 2.102] (published version; the preprint abstract says [1.820, 2.105]); Walasek 2018 (19 studies) lambda 1.31 [1.10, 1.53]; original lambda about 2.25. Varies by context; some designs show little or none."
    }
   ],
   "status": "mixed",
@@ -752,7 +752,7 @@
   "verified": true,
   "evidence_read": true,
   "evidence_url": "https://forrt.org/reversals/",
-  "evidence_note": "Brown abstract (Europe PMC) and FORRT row read.",
+  "evidence_note": "Published JEL abstract (Crossref, doi 10.1257/jel.20221698) and preprint abstract (Europe PMC) read; FORRT row read. The earlier interval [1.824, 2.104] matched neither abstract and was replaced.",
   "area": "Judgment and decisions"
  },
  {
@@ -950,7 +950,7 @@
     "doi": "10.1037/a0037559",
     "n": "61 articles",
     "result": "Rowland 2014 meta-analysis: testing beats restudy; initial recall tests produce bigger benefits than recognition tests. The effect size (g about 0.5) is quoted from the earlier file; the abstract read here gives direction only.",
-    "n_note": "g about 0.5 carried from earlier file, not re-read"
+    "n_note": "g about 0.5 is not in the Rowland abstract. A secondary meta-analysis (Donoghue & Hattie 2021) reports d = 0.50 for Rowland 2014 and 61 studies, but its label d versus g is unconfirmed. Not read in Rowland's own text."
    }
   ],
   "status": "replicated",
@@ -958,7 +958,7 @@
   "verified": true,
   "evidence_read": true,
   "evidence_url": "https://doi.org/10.1037/a0037559",
-  "evidence_note": "Rowland abstract read (direction, moderators). The g value was not visible in the abstract text retrieved.",
+  "evidence_note": "Rowland abstract re-read: direction and moderators only, no effect size. The figure 0.5 is supported only by a secondary source (Donoghue & Hattie 2021 via search summary); Module 0 checker also could not confirm it. Left as approximate.",
   "area": "Memory and learning"
  },
  {
@@ -1602,7 +1602,7 @@
  },
  {
   "id": "positivity-ratio",
-  "finding": "A 3:1 positive-to-negative ratio divides flourishing from languishing",
+  "finding": "A critical positive-to-negative emotion ratio of about 3:1 (2.9013) divides flourishing from languishing",
   "subfield": "Emotion and motivation: positive psychology",
   "original": {
    "citation": "Fredrickson & Losada (2005). Positive affect and the complex dynamics of human flourishing. American Psychologist 60(7).",
@@ -1617,11 +1617,11 @@
    }
   ],
   "status": "failed",
-  "summary": "The mathematics behind the ratio was shown to be invalid and the claim was partially withdrawn. Positive emotion matters but no magic ratio exists.",
+  "summary": "Fredrickson and Losada (2005) claimed a critical ratio of 2.9013, roughly 3:1. Brown, Sokal & Friedman (2013) showed the fluid-dynamics mathematics behind it had no justification and contained conceptual and mathematical errors, and the claim was partly withdrawn. Positive emotion matters but no magic ratio exists.",
   "verified": true,
   "evidence_read": true,
   "evidence_url": "https://doi.org/10.1037/a0032850",
-  "evidence_note": "Abstract read. This is a re-analysis of published data, not a new sample; the Fredrickson-Losada claim was formally partly withdrawn (not re-read).",
+  "evidence_note": "Brown 2013 abstract re-read in Europe PMC: names the claimed critical ratio of 2.9013 as entirely unfounded. Re-analysis of published work, not a new sample. The partial withdrawal is from the earlier file and was not re-read.",
   "area": "Emotion and motivation"
  },
  {
@@ -1918,11 +1918,11 @@
    }
   ],
   "status": "disputed",
-  "summary": "Later archival reporting raised serious doubts about the study's data and honesty. The paper's critique of diagnostic reliability stands on other evidence, not this study.",
+  "summary": "Later archival reporting raised serious doubts about the study's data and honesty: Scull (2023), drawing on Cahalan's investigation, calls it scientific fraud. Whether the other pseudopatients existed cannot be proved either way, so the claim is disputed rather than settled. The paper's critique of diagnostic reliability stands on other evidence.",
   "verified": true,
   "evidence_read": true,
   "evidence_url": "https://doi.org/10.1177/0957154x221150878",
-  "evidence_note": "Abstract of Scull 2023 read (Europe PMC). Cahalan book not accessed. Status disputed because the claim of undetected pseudopatients is discredited rather than empirically replicated.",
+  "evidence_note": "Abstract of Scull 2023 read (Europe PMC, Semantic Scholar, Crossref): concludes fraud on the basis of Cahalan's records. The Module 9a checker reports that Scull says the non-existence of the other pseudopatients is unprovable and that Cahalan identified only about two and a half of eight (not re-read by me). Status disputed; 'discredited' removed as stronger than the evidence.",
   "area": "Mental health and treatment"
  },
  {
@@ -2069,12 +2069,12 @@
    }
   ],
   "status": "failed",
-  "summary": "Early work reported that sniffing oxytocin raises trust in a money game, but larger preregistered tests found nothing. Oxytocin research in humans is weaker than its popular reputation.",
+  "summary": "Early work reported that sniffing oxytocin raises trust in a money game. Later and larger tests (Declerck 2020, N = 677; Lane 2015) found no support, and Nave et al. 2015 concluded the simplest version has not replicated well. Whether the larger tests were preregistered was not confirmed.",
   "verified": true,
   "status_previous": "mixed",
   "evidence_read": true,
   "evidence_url": "https://forrt.org/reversals/",
-  "evidence_note": "FORRT row and Walum abstract read; FLoRA lists 1 failed replication (2020).",
+  "evidence_note": "FORRT row and Walum abstract read; FLoRA lists 1 failed replication (2020). 'Preregistered' removed because neither the Module 2a nor 2b checker could confirm it. Nave et al. conclusion seen via a checker's search summary.",
   "area": "Stress and hormones"
  },
  {
@@ -2567,18 +2567,18 @@
   },
   "replications": [
    {
-    "citation": "Crossref record for the same DOI is titled 'RETRACTED ARTICLE' (retraction confirmed in Crossref metadata).",
-    "doi": "10.1038/s41562-023-01749-9",
+    "citation": "Retraction Note: High replicability of newly discovered social-behavioural findings is achievable. Nature Human Behaviour (2024).",
+    "doi": "10.1038/s41562-024-01997-3",
     "n": "not applicable (retracted)",
-    "result": "Protzko 2023 reported a 86% replication rate for 16 novel findings using rigour-enhancing practices; the Crossref record for this paper is titled RETRACTED ARTICLE. Treat the headline as withdrawn."
+    "result": "The Editors retracted the article on 24 September 2024 after concerns raised by Bak-Coleman and Devezer: lack of transparency and misstatement of the hypotheses the meta-study tested; lack of preregistration for the measures and analyses behind the headline claim, against statements in the paper asserting preregistration; selection of outcome measures and analyses with knowledge of the data; incomplete reporting. The Editors no longer have confidence in the findings. All authors agreed to retraction because of incorrect statements about preregistration but disagreed with the other concerns."
    }
   ],
   "status": "disputed",
-  "summary": "A paper claiming 86 percent replicability using best practices was challenged and later retracted for unresolved methodological concerns.",
+  "summary": "RETRACTED. This 2023 paper claimed an 86 percent replication rate for 16 new findings using preregistration and other rigour practices. Nature Human Behaviour retracted it in September 2024 because preregistration was misstated and analyses were chosen with knowledge of the data. Do not cite the 86 percent figure as evidence. The authors agreed to retraction over the preregistration statements but disputed the other concerns.",
   "verified": true,
   "evidence_read": true,
   "evidence_url": "https://doi.org/10.1038/s41562-023-01749-9",
-  "evidence_note": "Abstract read; retraction status taken from the Crossref record titled RETRACTED ARTICLE already in the earlier file. Retraction notice itself not read.",
+  "evidence_note": "Original abstract read (Crossref/Semantic Scholar: 86% of attempts, effect size 97% of original). Retraction note read in full (PMC11493675, doi 10.1038/s41562-024-01997-3, 24 Sept 2024). Status kept as disputed because the allowed statuses have no 'retracted' value; the paper is retracted.",
   "area": "Foundations and methods"
  },
  {
@@ -2657,7 +2657,7 @@
  },
  {
   "id": "weird-samples",
-  "finding": "Psychology findings from Western student samples generalize to humans",
+  "finding": "Psychology samples are mostly Western, educated, industrialised, rich and democratic (WEIRD), and may not generalise to humans",
   "subfield": "Foundations and methods: sampling",
   "original": {
    "citation": "Henrich, Heine & Norenzayan (2010). The weirdest people in the world? Behavioral and Brain Sciences 33(2-3).",
@@ -2668,17 +2668,18 @@
     "citation": "Rad, Martingano & Ginges (2018). Toward a psychology of Homo sapiens: making psychological science more representative of the human population. PNAS 115(45).",
     "doi": "10.1073/pnas.1721165115",
     "n": null,
-    "result": "Rad 2018 review: most work in leading journals relies on Western, educated, industrialised, rich, democratic samples; they call for samples and reporting that reflect Homo sapiens as a whole.",
-    "n_note": "not confirmed in a source read"
+    "result": "Rad, Martingano & Ginges 2018 is a descriptive audit and call to action, not a replication: almost all research published in Psychological Science relies on Western samples and draws inferences about humans in general. Henrich et al. 2010 is itself a review.",
+    "n_note": "descriptive audit of journal samples; sample count not in the abstract"
    }
   ],
-  "status": "failed",
-  "summary": "Most participants come from rich Western societies and results often do not generalize.",
+  "status": "not-tested",
+  "summary": "Henrich, Heine & Norenzayan (2010) is a review arguing that WEIRD samples are unusual; it is not a study that can be replicated. Rad et al. (2018) show that Psychological Science still relies almost entirely on Western samples. The concern is well documented, but no replication project has tested whether the claim itself holds, so it has no replication status.",
   "verified": true,
   "evidence_read": true,
   "evidence_url": "https://doi.org/10.1073/pnas.1721165115",
-  "evidence_note": "Abstract read.",
-  "area": "Foundations and methods"
+  "evidence_note": "Rad 2018 abstract read (Semantic Scholar, Crossref). Status changed from failed because a review and a sampling audit are not replication targets: failed does not describe them.",
+  "area": "Foundations and methods",
+  "status_previous": "failed"
  },
  {
   "id": "little-albert",
@@ -2718,16 +2719,16 @@
     "doi": "10.1177/014616727900500312",
     "n": null,
     "n_note": "not stated in abstract read",
-    "result": "Four studies; none reproduced the original attraction finding (aversive circumstances did not increase attraction to a confederate)."
+    "result": "Kenrick, Cialdini & Linder 1979: four studies of the misattribution explanation, each with an aversive or fear-producing circumstance; none reproduced the original attraction finding and subjects correctly attributed their arousal to the situation. These studies tested other fear-producing settings, not the suspension bridge."
    }
   ],
   "status": "failed",
-  "summary": "The idea that fear on a swaying bridge gets misread as attraction was tested again in four studies in 1979, and none reproduced it. Evidence for the original claim is thin.",
+  "summary": "Four 1979 studies in other fear-producing settings (not the bridge itself) failed to reproduce the claim that fear is misread as attraction, so the evidence is thin and no direct modern replication of the bridge was found. Treat the famous bridge study as unconfirmed.",
   "verified": true,
   "status_previous": "not-tested",
   "evidence_read": true,
   "evidence_url": "https://doi.org/10.1177/014616727900500312",
-  "evidence_note": "Kenrick 1979 abstract (via FLoRA) read: four studies, none reproduced attraction after aversive or fear-producing circumstances. No large modern replication found.",
+  "evidence_note": "Kenrick 1979 abstract read (Crossref): four studies, aversive stimulus settings, none reproduced the attraction finding. The abstract names no bridge. No direct replication of the bridge found. Wording changed after the Module 5 checker noted the evidence tested other settings.",
   "area": "Social psychology"
  },
  {
@@ -2779,7 +2780,7 @@
    }
   ],
   "status": "mixed",
-  "summary": "Dispositional bias appears in some conditions, but cross-cultural and meta-analytic work shows it is less universal than textbooks say.",
+  "summary": "The classic Jones & Harris (1967) finding has not been tested in a replication project that I found. The related actor-observer asymmetry shows tiny average effects in a meta-analysis of 173 studies (Malle 2006), so the textbook account of dispositional bias is weaker than usually told. Status mixed is a cautious label, not a direct test.",
   "verified": true,
   "evidence_read": true,
   "evidence_url": null,
@@ -2877,11 +2878,11 @@
    }
   ],
   "status": "replicated",
-  "summary": "A 45-country replication confirmed the main sex differences, though smaller.",
+  "summary": "A 45-country replication (N = 14,399) found that the main sex differences in mate preferences remain robust; pathogen prevalence and gender equality did not robustly predict the size of differences. Whether the differences were smaller than in the original is not stated in the abstract.",
   "verified": true,
   "evidence_read": true,
   "evidence_url": null,
-  "evidence_note": "Abstract read; FORRT also lists the 45-country replication as replicated.",
+  "evidence_note": "Walter 2020 abstract re-read: 'remain robust', no statement that effects were smaller. The earlier 'though smaller' removed (Module 2b checker).",
   "area": "Evolutionary psychology"
  },
  {
@@ -3085,6 +3086,12 @@
   },
   "replications": [
    {
+    "citation": "von Wernsdorff, Loef, Tuschen-Caffier & Schmidt (2021). Effects of open-label placebos in clinical trials: a systematic review and meta-analysis. Scientific Reports.",
+    "doi": "10.1038/s41598-021-83148-6",
+    "n": "11 trials in the meta-analysis (13 in the review)",
+    "result": "Clinical trials of open-label placebo versus no treatment (back pain, cancer-related fatigue, ADHD, allergic rhinitis, depression, IBS, hot flushes): overall SMD = 0.72 [0.39, 1.05], I2 = 76%; moderate risk of bias; authors call the research 'in its infancy'."
+   },
+   {
     "citation": "Spille et al. (2023). Open-label placebos: a systematic review and meta-analysis of experimental studies with non-clinical samples. Scientific Reports.",
     "doi": "10.1038/s41598-023-30362-z",
     "n": "1,201 participants in 20 studies",
@@ -3092,12 +3099,12 @@
    }
   ],
   "status": "mixed",
-  "summary": "Placebo pills that people know are placebos can reduce self-reported symptoms in short experiments, with a medium-sized effect. Evidence for objective outcomes and long-term benefit is thin, and blinding is an issue.",
+  "summary": "Placebo pills that people know are placebos can reduce symptoms in short trials. A 2021 clinical meta-analysis found SMD 0.72 (large, imprecise, with high heterogeneity, mostly self-reported outcomes), while a 2023 meta-analysis of non-clinical experiments found SMD 0.43 for self-reported outcomes. Evidence for objective outcomes and long-term benefit is thin, and blinding is an issue.",
   "verified": true,
   "evidence_read": true,
   "evidence_url": "https://doi.org/10.1038/s41598-023-30362-z",
   "area": "Pain and placebo",
-  "evidence_note": "Spille 2023 meta-analysis abstract (20 studies, 1,201 participants) read in Europe PMC. Abstract cut off before the objective-outcome result."
+  "evidence_note": "Spille 2023 abstract (20 studies, 1,201 participants) and von Wernsdorff 2021 abstract (SMD 0.72, 11 trials) read via Europe PMC/Crossref. Spille's abstract was cut before the objective-outcome result. 'Mostly self-reported' for von Wernsdorff is from the Module 9b checker, not in the abstract."
  },
  {
   "id": "free-will-belief-cheating",
@@ -3109,10 +3116,10 @@
   },
   "replications": [
    {
-    "citation": "Nadelhoffer, Shepard, Nahmias, Sripada & Ross (2020). Does encouraging a belief in determinism increase cheating? Reconsidering the value of believing in free will. Cognition 203.",
+    "citation": "Nadelhoffer, Shepard, Crone, Everett, Earp & Levy (2020). Does encouraging a belief in determinism increase cheating? Reconsidering the value of believing in free will. Cognition 203.",
     "doi": "10.1016/j.cognition.2020.104342",
     "n": "162, 283, 268, 804, 982 (five studies, four preregistered)",
-    "result": "Nadelhoffer 2020: several attempts to replicate Vohs & Schooler 2008 did not find that anti-free-will prompts increase cheating. FLoRA lists 3 replications, all failed (including Many Labs 5, whose 95% CI included zero)."
+    "result": "Nadelhoffer 2020: five studies (N = 162, 283, 268, 804, 982; four preregistered) closely tried to replicate Vohs & Schooler 2008 and were 'largely unsuccessful'; several attempts to replicate Vohs & Schooler 2008 did not find that anti-free-will prompts increase cheating. FLoRA lists 3 replications, all failed (including Many Labs 5, whose 95% CI included zero)."
    }
   ],
   "status": "failed",
@@ -3120,7 +3127,7 @@
   "verified": true,
   "evidence_read": true,
   "evidence_url": "https://forrt.org/reversals/",
-  "evidence_note": "Nadelhoffer abstract and FLoRA read.",
+  "evidence_note": "Nadelhoffer abstract (Europe PMC) and FLoRA read. Author list corrected from Europe PMC (earlier file had Shepard, Nahmias, Sripada, Ross).",
   "area": "Philosophy-adjacent (free will and moral psychology)"
  },
  {
@@ -3157,11 +3164,11 @@
    }
   ],
   "status": "mixed",
-  "summary": "Early learners do better, but the decline is gradual and later than first claimed.",
+  "summary": "Early learners do better. Hartshorne et al. (2018, 669,498 speakers) estimated that grammar-learning ability stays intact until about 17.4 years and then declines steadily; the authors describe this as a sharply defined critical period that ends later than previously thought. Others would read the same data as a gradual decline.",
   "verified": true,
   "evidence_read": true,
   "evidence_url": "https://doi.org/10.1016/j.cognition.2018.04.007",
-  "evidence_note": "Abstract plus FORRT/FLoRA rows read. FORRT lists the Hartshorne claim as not replicated; an independent replication was not found.",
+  "evidence_note": "Abstract re-read in Europe PMC: authors say 'sharply-defined critical period' with offset at 17.4. Earlier summary said the decline is gradual, which did not match the paper's own wording (Module 3b checker). FORRT lists the claim as not replicated; an independent replication was not found.",
   "area": "Language"
  },
  {
@@ -3277,11 +3284,11 @@
    }
   ],
   "status": "replicated",
-  "summary": "The TSST is widely used and reliably produces cortisol responses; I could not confirm a specific meta-analysis here.",
+  "summary": "Laboratory stressors raise cortisol, and tasks that are both uncontrollable and socially evaluated give the largest and longest responses (Dickerson & Kemeny 2004, a meta-analysis of 208 studies). That meta-analysis covers stressors in general, not the Trier Social Stress Test specifically, and cortisol does not respond to every stressor.",
   "verified": true,
   "evidence_read": true,
   "evidence_url": "https://doi.org/10.1037/0033-2909.130.3.355",
-  "evidence_note": "Dickerson & Kemeny 2004 meta-analysis (208 laboratory studies) read: uncontrollable, socially evaluated tasks gave the largest cortisol responses and slowest recovery. This is a meta-analysis of stressors, not of the Trier test specifically.",
+  "evidence_note": "Dickerson & Kemeny 2004 abstract re-read in Europe PMC: 208 laboratory studies; uncontrollable plus social-evaluative tasks had the largest cortisol and ACTH changes; the abstract says cortisol is not responsive to all stressor types. A TSST-specific meta-analysis was not found.",
   "area": "Stress and hormones"
  },
  {
@@ -3289,10 +3296,18 @@
   "finding": "Rats in enriched housing avoid morphine",
   "subfield": "Mental health: addiction",
   "original": {
-   "citation": "Alexander, Coambs & Hadaway (1978). The effect of housing and gender on morphine self-administration in rats. Psychopharmacology 58(2).",
-   "doi": ""
+   "citation": "Alexander, Coambs & Hadaway (1978). The effect of housing and gender on morphine self-administration in rats. Psychopharmacology 58(2), 175-179.",
+   "doi": "10.1007/BF00426903",
+   "n": "not stated in abstract (isolated vs socially housed rats, 57 days forced consumption then choice days)"
   },
   "replications": [
+   {
+    "citation": "Petrie (1996). Environment is not the most important variable in determining oral morphine consumption in Wistar rats. Psychological Reports 78(2), 391-400.",
+    "doi": "10.2466/pr0.1996.78.2.391",
+    "n": "two studies (sample size not in abstract)",
+    "n_note": "not stated in abstract read",
+    "result": "Outbred Wistar rats in two studies: the earlier finding that colony-housed rats drank less sucrose-morphine than isolated rats could not be replicated, because the isolated animals drank less than expected. The author suggests strain differences in the supplied rats."
+   },
    {
     "citation": "Khoo et al. (2020). Have we reproduced Rat Park? Conceptual but not direct replication of the protective effects of social and environmental enrichment on addiction-like behaviour in rodents. Journal for Reproducibility in Neuroscience.",
     "doi": "10.31885/jrn.1.2020.1318",
@@ -3302,13 +3317,13 @@
    }
   ],
   "status": "mixed",
-  "summary": "Rats in rich, social housing drank less morphine in the 1970s-80s experiments, but the study was never directly replicated. Related work on enrichment partly supports it, with some null results.",
+  "summary": "Rats in rich, social housing drank less morphine in the 1970s-80s experiments. Petrie (1996) tried the design in Wistar rats in two studies and could not reproduce the housing difference, and a 2020 review found no successful direct replication, only partial conceptual support from enrichment studies with some null results.",
   "verified": true,
   "status_previous": "not-tested",
   "evidence_read": true,
   "evidence_url": "https://doi.org/10.31885/jrn.1.2020.1318",
   "area": "Mental health and treatment",
-  "evidence_note": "Khoo 2020 review abstract read (Journal for Reproducibility in Neuroscience). Original Alexander 1981 papers not read."
+  "evidence_note": "Alexander 1978 abstract (DOI 10.1007/BF00426903) and Petrie 1996 abstract read in Europe PMC; Khoo 2020 review abstract read. The Alexander 1981 papers were not read. Petrie's explanation (strain differences) is the author's suggestion only."
  },
  {
   "id": "dopamine-reward-prediction-error",

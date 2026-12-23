@@ -47,6 +47,8 @@ personality-twin-model-simulator
 
 When heritability is high and shared environment is low, the identical-twin cloud is much tighter than the fraternal one. When shared environment rises, *both* clouds tighten, and the gap between them, which is what reveals genes, stays the same.
 
+The rough rule of thumb in the simulation is called **Falconer's formula**: heritability is about twice the difference between the identical-twin and fraternal-twin correlations. It is only a shortcut, and real studies fit more careful models, but it captures the logic: genes show up in the *gap* between the two kinds of twins, while shared environment shows up in how similar *both* kinds are.
+
 Both twin and adoption designs rely on assumptions. The main one for twins is the **equal environments assumption**: that identical twins are not treated more alike than fraternal twins in ways that matter. Critics challenge it.
 
 ## What the big studies found
@@ -112,6 +114,8 @@ That gap between what twin studies estimate and what identified variants explain
 ## What heritability does not mean
 
 Heritable does not mean unchangeable. Poor eyesight is heritable, and glasses correct it. And a heritability figure within a population says nothing about the causes of average differences between groups.
+
+Nor does a low shared-environment figure mean parents are powerless. It means that, across ordinary families in the populations studied, the differences between homes do not line up with differences in adult personality as much as folklore suggests. Extreme environments, and outcomes other than personality, are a separate question.
 
 What the evidence does say is this: in the populations studied, genes account for a substantial share of personality differences, the shared family home accounts for little, and much of the rest comes from experiences that are unique to each person and still hard to pin down.
 

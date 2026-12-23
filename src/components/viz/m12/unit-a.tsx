@@ -2,11 +2,15 @@
 
 import type { ComponentType } from "react";
 import { BarnumDemo } from "./a-barnum-demo";
+import { ChangePlan } from "./a-change-plan";
 import { ComBPlanner } from "./a-com-b-planner";
 import { ContextFace } from "./a-context-face";
+import { HabitTracker } from "./a-habit-tracker";
 import { HitTally } from "./a-hit-tally";
 import { IntentionGap } from "./a-intention-gap";
 import { NonverbalSorter } from "./a-nonverbal-sorter";
+import { PlanBuilder } from "./a-plan-builder";
+import { PublicationBias } from "./a-publication-bias";
 import { RamGates } from "./a-ram-gates";
 import { ThinSliceScatter } from "./a-thin-slice-scatter";
 
@@ -21,4 +25,8 @@ export const unit: Record<string, ComponentType<any>> = {
   "cold-reading-hit-tally": HitTally,
   "behaviour-change-intention-gap": IntentionGap,
   "behaviour-change-com-b-planner": ComBPlanner,
+  "behaviour-change-if-then-builder": PlanBuilder,
+  "behaviour-change-habit-tracker": HabitTracker,
+  "behaviour-change-publication-bias-funnel": PublicationBias,
+  "behaviour-change-personal-plan": ChangePlan,
 };

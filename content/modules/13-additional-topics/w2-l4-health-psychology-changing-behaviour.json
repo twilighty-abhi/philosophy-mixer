@@ -1,0 +1,79 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What did the Cochrane review of 182 medication adherence trials conclude?",
+      "options": [
+        "Simple reminders solve most adherence problems",
+        "Even the most effective interventions did not lead to large improvements",
+        "Pooling all 182 trials showed a large benefit",
+        "All the trials were at low risk of bias"
+      ],
+      "answer": 1,
+      "explain": "The trials were too varied to pool and most were at high risk of bias. Of the 17 best-quality trials, only 5 improved both adherence and clinical outcomes, and none gave large improvements."
+    },
+    {
+      "id": "q2",
+      "q": "In Armitage and Conner's meta-analysis of 185 studies, about how much of the variance in behaviour did the theory of planned behaviour explain?",
+      "options": ["About 90%", "About 60%", "About 5%", "27%"],
+      "answer": 3,
+      "explain": "27% for behaviour and 39% for intention, and less when behaviour was objectively observed (.21) than self-reported (.31)."
+    },
+    {
+      "id": "q3",
+      "q": "Why do Webb and Sheeran's experiments give stronger evidence about intentions than surveys do?",
+      "options": [
+        "They changed intentions on purpose, so a later change in behaviour can be attributed to the intention",
+        "They used larger samples than any survey",
+        "They only studied people who already had strong intentions",
+        "They measured intentions more often"
+      ],
+      "answer": 0,
+      "explain": "In a survey, intention and behaviour could go together because of a third factor. Manipulating intention in an experiment shows its causal effect: d = 0.66 on intention produced d = 0.36 on behaviour."
+    },
+    {
+      "id": "q4",
+      "q": "In the Cochrane network meta-analysis, how did varenicline compare with combination nicotine replacement therapy?",
+      "options": [
+        "Varenicline was clearly better",
+        "Varenicline was clearly worse",
+        "Not clearly different (OR 1.06)",
+        "They were never compared"
+      ],
+      "answer": 2,
+      "explain": "Varenicline beat single nicotine replacement (OR 1.57) and bupropion (OR 1.59), but was not better than combining two forms of nicotine replacement (OR 1.06)."
+    },
+    {
+      "id": "q5",
+      "q": "What did a 2026 meta-analysis of 65 behavioural weight-loss trials find?",
+      "options": [
+        "Large weight loss that was fully maintained",
+        "A small initial loss (about 3.25 kg more than controls) but no significant effect on keeping it off",
+        "No effect on weight at all",
+        "Programmes with more techniques worked much better"
+      ],
+      "answer": 1,
+      "explain": "Weight loss was g = -0.19, about 3.25 kg more than controls, with no significant effect on maintenance, and the number of behaviour-change techniques did not change the result."
+    }
+  ],
+  "written": {
+    "prompt": "A health campaign plans to change behaviour by giving people more information about the risks of inactivity. Using this lesson's evidence, explain in four or five sentences why this may achieve less than the planners hope, and what kind of approach has stronger evidence.",
+    "guidance": "A good answer explains that information mainly changes attitudes and intentions; that the theory of planned behaviour explains only a modest share of behaviour (27%, less when measured directly); that experimentally changing intentions by d = 0.66 changed behaviour by only d = 0.36; that if-then plans linking a situation to an action have a replicated, moderate effect, though smaller in real-world health settings; and that exercise programmes show small, setting-dependent effects. It should describe the evidence, not give personal health advice."
+  },
+  "cards": [
+    { "id": "c1", "front": "What does the theory of planned behaviour say drives behaviour?", "back": "Intention, which is shaped by attitude, subjective norm and perceived behavioural control." },
+    { "id": "c2", "front": "How much variance in behaviour did the theory of planned behaviour explain across 185 studies?", "back": "27% (39% for intention). Less for observed behaviour (.21) than self-reported (.31)." },
+    { "id": "c3", "front": "What is the intention-behaviour gap, in numbers?", "back": "In 47 experiments, a d = 0.66 change in intention produced only a d = 0.36 change in behaviour." },
+    { "id": "c4", "front": "What is an implementation intention?", "back": "An if-then plan linking a specific situation to a specific action." },
+    { "id": "c5", "front": "Effect of implementation intentions across 94 tests (Gollwitzer and Sheeran 2006)?", "back": "d = .65, medium to large. Recorded as replicated; smaller in real-world health settings." },
+    { "id": "c6", "front": "Risk ratio for quitting with nicotine replacement therapy (Cochrane, 133 studies)?", "back": "1.55 (95% CI 1.49 to 1.61) against control, rated high quality." },
+    { "id": "c7", "front": "Odds ratio for quitting with varenicline against placebo (network meta-analysis)?", "back": "2.88. Nicotine replacement 1.84, bupropion 1.82." },
+    { "id": "c8", "front": "Community group walking: effect on physical activity (2026 meta-analysis)?", "back": "g = 0.39 (95% CI 0.16 to 0.61). Effect on depressive symptoms uncertain." },
+    { "id": "c9", "front": "How much of their prescribed doses do people typically take, according to the Cochrane adherence review?", "back": "About half." }
+  ],
+  "reflection": "Think of a health-related change you intended to make and did not keep up. Where did the intention leak: getting started, remembering in the moment, or keeping going? What if-then plan would have fitted that moment?",
+  "deeper": [
+    { "kind": "Paper", "title": "Webb and Sheeran (2006), Does changing behavioral intentions engender behavior change?", "url": "https://doi.org/10.1037/0033-2909.132.2.249", "why": "The experimental meta-analysis behind the intention-behaviour gap numbers in this lesson." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 14: Stress, Lifestyle, and Health", "url": "https://openstax.org/details/books/psychology-2e", "why": "A free introductory textbook chapter on health and lifestyle. The chapter title was not verified. No free lecture dedicated to health behaviour change was found." }
+  ]
+}

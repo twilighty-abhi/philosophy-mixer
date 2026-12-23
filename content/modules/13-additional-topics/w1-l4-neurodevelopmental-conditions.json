@@ -1,0 +1,83 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What does 'neurodevelopmental' mean when applied to conditions such as autism, ADHD and dyslexia?",
+      "options": [
+        "Conditions caused only by brain injury",
+        "Conditions that begin in the developmental period and affect functioning such as thinking, communication, attention, learning or movement",
+        "Conditions that appear in old age",
+        "Conditions that affect mood only"
+      ],
+      "answer": 1,
+      "explain": "The umbrella covers conditions that start during development and affect functioning. It is not about injury, ageing or mood."
+    },
+    {
+      "id": "q2",
+      "q": "What did Peterson and Pennington's 2015 review conclude about the causes of dyslexia?",
+      "options": [
+        "It comes from a single visual defect",
+        "It is mainly caused by poor teaching",
+        "It is multifactorial: several interacting risk factors, with phonological deficits central but not the whole story",
+        "It reflects a lack of effort"
+      ],
+      "answer": 2,
+      "explain": "The review describes multiple genetic and environmental risks, differences in left-hemisphere language networks, and a thinking profile that includes phonological deficits plus weaker spoken-language skills and processing speed."
+    },
+    {
+      "id": "q3",
+      "q": "In the intellectual disability meta-analysis, when was estimated prevalence higher?",
+      "options": [
+        "When cases were identified with psychological scales rather than diagnostic systems",
+        "When diagnostic systems were used",
+        "In high-income countries",
+        "It was the same whatever method was used"
+      ],
+      "answer": 0,
+      "explain": "Prevalence was higher with psychological scales and in low- and middle-income countries. The method of identifying cases changes the headline number."
+    },
+    {
+      "id": "q4",
+      "q": "What did the 2026 genetic study by Morgan and colleagues find about a general 'n factor' for neurodevelopmental conditions?",
+      "options": [
+        "A single n factor explained the conditions very well",
+        "There was no genetic overlap at all between the conditions",
+        "Only rare genetic variants mattered",
+        "A single n factor did not fit well; a two-factor model fitted best"
+      ],
+      "answer": 3,
+      "explain": "The conditions are related but not one thing. A model with two related factors described the shared genetic risk better than one general factor. The study is new and not yet replicated."
+    },
+    {
+      "id": "q5",
+      "q": "Boys are over-represented among the weakest readers, but Arnett and colleagues (2017) found no sex difference among the strongest. What pattern accounts for this?",
+      "options": [
+        "Boys are taught to read later",
+        "Differences in both the average and the spread of reading skill",
+        "Girls are diagnosed less carefully",
+        "Boys have a different kind of dyslexia"
+      ],
+      "answer": 1,
+      "explain": "Small differences in average and spread barely show in the middle of a distribution but create large ratios in the tails. A slightly lower average can cancel out a wider spread at the top while adding to it at the bottom."
+    }
+  ],
+  "written": {
+    "prompt": "Why might the method used to identify cases change a prevalence estimate? Use at least two examples from this lesson or this week.",
+    "guidance": "A good answer explains that prevalence depends on where the line is drawn and how cases are found. It uses the intellectual disability meta-analysis (higher with psychological scales than with diagnostic systems, and varying by country income and study design), and another example such as the reading-skill tails (small differences in average and spread change who falls below a cut-off), the athlete eating-disorder figures, or the rise in autism and ADHD diagnoses. It concludes that a prevalence figure is only meaningful alongside its method."
+  },
+  "cards": [
+    { "id": "c1", "front": "What does 'neurodevelopmental' mean?", "back": "Conditions that begin in the developmental period and affect thinking, communication, attention, learning or movement." },
+    { "id": "c2", "front": "Which conditions do diagnostic manuals group as neurodevelopmental?", "back": "Autism, ADHD, intellectual disability, specific learning disorders (such as dyslexia) and tic disorders (such as Tourette syndrome)." },
+    { "id": "c3", "front": "What is the phonological-deficit account of dyslexia, and its limit?", "back": "Dyslexia stems mainly from weak processing of the sound structure of words. It is central, but other language skills and processing speed also play a part." },
+    { "id": "c4", "front": "Which brain regions showed under-activation in dyslexia across Chinese, English and German?", "back": "The left fusiform gyrus and the inferior parietal lobule (2026 meta-analysis of 48 studies)." },
+    { "id": "c5", "front": "What intellectual disability prevalence did Maulik and colleagues (2011) estimate?", "back": "10.37 per 1,000 people, varying with country income, age group and study design." },
+    { "id": "c6", "front": "How is Tourette syndrome defined?", "back": "Multiple motor tics and at least one vocal tic." },
+    { "id": "c7", "front": "What global prevalence of Tourette syndrome did the 2022 meta-analysis estimate?", "back": "0.5% (95% CI 0.3-0.8%); 0.7% in children and adolescents." },
+    { "id": "c8", "front": "What happened to tic severity in the Piacentini 2010 behavioural intervention trial?", "back": "Scores fell from 24.7 to 17.1, significantly more than with supportive therapy and education (126 children)." },
+    { "id": "c9", "front": "What is comorbidity?", "back": "The occurrence of two or more conditions in the same person." }
+  ],
+  "reflection": "This week has shown four times that a count of people with a condition depends on where the line is drawn and how cases are found. Pick one statistic about people that you have seen recently in the news. What would you want to know about how it was measured before you trusted it?",
+  "deeper": [
+    { "kind": "Paper", "title": "Peterson and Pennington (2015), Developmental dyslexia", "url": "https://doi.org/10.1146/annurev-clinpsy-032814-112842", "why": "A readable review of dyslexia at the levels of genes, brain and thinking skills. No free lecture specific to dyslexia, intellectual disability or Tourette syndrome was found." }
+  ]
+}

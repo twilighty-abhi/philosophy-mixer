@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What does it mean to be well calibrated?",
+      "options": [
+        "You are always very confident",
+        "You avoid giving any probability above 50 percent",
+        "Your confidence matches how often you turn out to be right",
+        "You are right more often than other people"
+      ],
+      "answer": 2,
+      "explain": "Calibration is the match between stated confidence and actual accuracy. Among claims you rate at 70 percent, about 70 percent should be true."
+    },
+    {
+      "id": "q2",
+      "q": "Forecaster A always says 50 percent. Forecaster B gives varied probabilities that track what happens fairly well. Who will usually have the better (lower) Brier score?",
+      "options": [
+        "A, because a 50 percent forecast can never be badly wrong",
+        "B, because the Brier score rewards both accuracy and honest, informative probabilities",
+        "They will score the same",
+        "Neither, because the Brier score only counts correct answers"
+      ],
+      "answer": 1,
+      "explain": "Always saying 50 percent costs 0.25 on every forecast. A forecaster whose probabilities track reality scores lower on average, because confident correct forecasts cost very little."
+    },
+    {
+      "id": "q3",
+      "q": "In Mellers and colleagues' (2014) forecasting tournament, what improved calibration and resolution?",
+      "options": [
+        "Training, teaming and tracking top performers into elite teams",
+        "Larger cash rewards for correct forecasts",
+        "Recruiting older forecasters",
+        "Giving forecasters less information so they relied on intuition"
+      ],
+      "answer": 0,
+      "explain": "Probability training, working in teams, and placing the top 2% from Year 1 together each improved both calibration and resolution."
+    },
+    {
+      "id": "q4",
+      "q": "You want to predict whether you will keep a new exercise routine for two months. What is the best place to start?",
+      "options": [
+        "How motivated you feel today",
+        "A friend's opinion of your willpower",
+        "The most inspiring success story you know",
+        "Your base rate: how often you have kept similar routines for two months before"
+      ],
+      "answer": 3,
+      "explain": "Start with the outside view, the base rate for your reference class, then adjust modestly for anything genuinely different this time."
+    },
+    {
+      "id": "q5",
+      "q": "Why should you write down what counts as success before you check a prediction?",
+      "options": [
+        "To make the prediction more likely to come true",
+        "So that you cannot fit the story to the result afterwards",
+        "Because the Brier score requires it",
+        "To make the prediction sound more scientific"
+      ],
+      "answer": 1,
+      "explain": "Deciding the test in advance stops you reinterpreting a miss as a hit once you know the outcome."
+    }
+  ],
+  "written": {
+    "prompt": "Write three dated, checkable predictions from your personal model, each with a probability. Then explain how you will decide whether each came true, and how many predictions you would want before drawing any conclusion about your calibration.",
+    "guidance": "A good answer gives three predictions that are specific enough to score (a behaviour, a time frame, a measure), each with a probability that is not just 50 or 100 percent, and a check-by date. It states in advance what counts as success for each. It recognises that three predictions, or even ten, say very little about calibration because chance dominates small samples, and that the record is structured self-observation rather than science. Strong answers start at least one probability from a base rate in the learner's own history."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is calibration?", "back": "Your confidence matches how often you are right. Of claims rated 80 percent, about 80 percent come true." },
+    { "id": "c2", "front": "What is overconfidence?", "back": "Being right less often than your confidence suggests." },
+    { "id": "c3", "front": "What is a Brier score?", "back": "The average squared gap between your forecast probability and the outcome (1 or 0). Lower is better." },
+    { "id": "c4", "front": "What Brier penalty does an 80 percent forecast get if the event does not happen?", "back": "0.64 (the gap is 0.8, squared)." },
+    { "id": "c5", "front": "What three things improved forecasting in Mellers and colleagues (2014)?", "back": "Training in probability, working in teams, and tracking top performers into elite teams." },
+    { "id": "c6", "front": "What is a base rate?", "back": "How often events like this one usually happen, in a suitable reference class." },
+    { "id": "c7", "front": "What is resolution, in forecasting?", "back": "Telling events apart: giving clearly higher probabilities to things that happen than to things that do not." },
+    { "id": "c8", "front": "What does good updating look like?", "back": "Changing your estimate in proportion to how strong the new evidence is: not completely, and not never." },
+    { "id": "c9", "front": "Why are ten self-predictions not enough to judge your calibration?", "back": "With so few outcomes, chance can make you look much better or worse than you are." }
+  ],
+  "reflection": "Think of a prediction you made about yourself recently, such as how long a task would take or how you would feel after an event. What probability would you have given it, and what actually happened? What does that suggest about one arrow in your personal model?",
+  "deeper": [
+    { "kind": "Paper", "title": "Mellers and colleagues (2014), Psychological strategies for winning a geopolitical forecasting tournament", "url": "https://doi.org/10.1177/0956797614524255", "why": "The tournament study behind the training, teaming and tracking result." },
+    { "kind": "Book", "title": "Tetlock and Gardner (2015), Superforecasting: The Art and Science of Prediction", "why": "A readable account of forecasting research, especially the chapters on calibration. Available from libraries or to buy; no free legal copy was found." }
+  ]
+}

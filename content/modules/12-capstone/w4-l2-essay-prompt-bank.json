@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What does a strong synthesis essay in this course draw on?",
+      "options": [
+        "Evidence from at least three modules, with the limits of each piece stated",
+        "As many studies as possible from the one module you know best",
+        "Only the most famous studies, because they are the most reliable",
+        "Personal experience, so that it stays practical"
+      ],
+      "answer": 0,
+      "explain": "The point of a synthesis is connection across fields. Each piece of evidence needs its badge and its limits."
+    },
+    {
+      "id": "q2",
+      "q": "You want to cite a classic study you remember from a popular book. What should you do first?",
+      "options": [
+        "Cite it as the book describes it",
+        "Check its replication status in the lesson card or the replication library",
+        "Find a newspaper article about it",
+        "Leave out the citation and state the finding as common knowledge"
+      ],
+      "answer": 1,
+      "explain": "Famous findings are not automatically sound. Ego depletion, for example, failed a large registered replication."
+    },
+    {
+      "id": "q3",
+      "q": "Which is the best description of a strong counter-argument?",
+      "options": [
+        "A weak objection you can easily dismiss",
+        "A point unrelated to your thesis, to show breadth",
+        "The best case a well-informed person could make against your thesis",
+        "Something you leave out so the essay stays focused"
+      ],
+      "answer": 2,
+      "explain": "Answering the strongest objection tests your thesis and shows the reader you have been fair. Sometimes the honest reply is to narrow the thesis."
+    },
+    {
+      "id": "q4",
+      "q": "Which of these is the best thesis?",
+      "options": [
+        "\"Habit is the secret of self-change.\"",
+        "\"There are many views on habits.\"",
+        "\"What is the role of habit in self-change?\"",
+        "\"For repeated behaviours in a stable setting, building a habit is better supported than relying on willpower, though habits take weeks to months to form.\""
+      ],
+      "answer": 3,
+      "explain": "A good thesis is one clear, arguable sentence that states its scope. The first is loud but unqualified, the second says nothing, and the third is a question, not a thesis."
+    },
+    {
+      "id": "q5",
+      "q": "Mertens and colleagues (2022) found an average nudge effect of d = 0.45. Maier and colleagues reanalysed the same studies. How should an essay treat this evidence?",
+      "options": [
+        "As settled: nudges have a medium effect",
+        "As disputed: state the original estimate and the reanalysis arguing that no clear effect remains after correcting for publication bias",
+        "As worthless: leave nudges out entirely",
+        "As settled the other way: nudges have been proven not to work"
+      ],
+      "answer": 1,
+      "explain": "Where experts disagree about the same evidence, state both sides and what each rests on. The badge is disputed."
+    }
+  ],
+  "written": {
+    "prompt": "Pick one prompt from the bank. Write your one-sentence thesis, name the three modules you will draw on, and say what evidence would change your mind.",
+    "guidance": "A good answer chooses one prompt and states a thesis that is a single, arguable, qualified sentence. It names three different modules and at least one specific finding from each, ideally with its evidence badge. It describes a concrete result that would count against the thesis, such as a large preregistered study finding the opposite, rather than something vague. Strong answers also anticipate the most serious objection."
+  },
+  "cards": [
+    { "id": "c1", "front": "What are the parts of the essay planning template?", "back": "Thesis; three evidence cards; the strongest counter-argument and a reply; what would change your mind." },
+    { "id": "c2", "front": "What goes on an evidence card?", "back": "Claim, citation, evidence badge and limit." },
+    { "id": "c3", "front": "How many modules should a synthesis essay draw on?", "back": "At least three." },
+    { "id": "c4", "front": "What makes a good essay prompt?", "back": "A real tension between findings from different modules." },
+    { "id": "c5", "front": "What is a qualified thesis?", "back": "One clear position that states its scope and limits." },
+    { "id": "c6", "front": "Why include the strongest objection?", "back": "To test the thesis and show the reader you have been fair." },
+    { "id": "c7", "front": "Where do you check a study's replication status?", "back": "Its lesson card and the course replication library." },
+    { "id": "c8", "front": "What accuracy did Bond and DePaulo (2006) find for lie detection?", "back": "About 54%, where 50% is chance (61% of truths, 47% of lies)." },
+    { "id": "c9", "front": "What are the six self-grading criteria?", "back": "Clear thesis; evidence correctly described and badged; limits stated; strong counter-argument; claims match evidence strength; plain writing." }
+  ],
+  "reflection": "Which prompt in the bank are you most tempted to answer with a loud, unqualified thesis? What does that suggest about a belief you hold strongly, and what evidence would you need to look at before writing about it?",
+  "deeper": [
+    { "kind": "Paper", "title": "Bond and DePaulo (2006), Accuracy of deception judgments", "url": "https://doi.org/10.1207/s15327957pspr1003_2", "why": "One of the evidence examples: a large meta-analysis with a clear, replicated result." },
+    { "kind": "Paper", "title": "Maier and colleagues (2022), No evidence for nudging after adjusting for publication bias", "url": "https://doi.org/10.1073/pnas.2200300119", "why": "One of the evidence examples: a reanalysis that shows how a finding becomes disputed. Free to read." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, Scientific Method", "url": "https://plato.stanford.edu/entries/scientific-method/", "why": "Background on how scientific arguments are structured." },
+    { "kind": "Lecture", "title": "Open Yale PSYC 110, Lecture 1: Introduction", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-1", "why": "A free general survey of psychology, useful for seeing the field as a whole. It is not a capstone lecture." }
+  ]
+}

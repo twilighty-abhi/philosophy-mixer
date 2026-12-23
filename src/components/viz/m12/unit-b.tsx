@@ -2,9 +2,13 @@
 
 import type { ComponentType } from "react";
 import { CalibrationQuiz } from "./b-calibration-quiz";
+import { EssayPlanner } from "./b-essay-planner";
 import { ModelBuilder } from "./b-model-builder";
+import { ModuleMap } from "./b-module-map";
 import { PredictionLedger } from "./b-prediction-ledger";
+import { PromptPicker } from "./b-prompt-picker";
 import { ReasonTrap } from "./b-reason-trap";
+import { RelationSorter } from "./b-relation-sorter";
 import { SelfOtherGrid } from "./b-self-other-grid";
 import { TinbergenSorter } from "./b-tinbergen-sorter";
 
@@ -17,4 +21,8 @@ export const unit: Record<string, ComponentType<any>> = {
   "capstone-self-other-grid": SelfOtherGrid,
   "capstone-calibration-quiz": CalibrationQuiz,
   "capstone-prediction-ledger": PredictionLedger,
+  "capstone-module-map": ModuleMap,
+  "capstone-relation-sorter": RelationSorter,
+  "capstone-prompt-picker": PromptPicker,
+  "capstone-essay-planner": EssayPlanner,
 };

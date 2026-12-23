@@ -1,0 +1,83 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What did Demontis and colleagues (2019) conclude from their genome-wide study of ADHD?",
+      "options": [
+        "ADHD is caused by a single gene",
+        "ADHD is purely environmental",
+        "Clinical ADHD is an extreme expression of continuous heritable traits",
+        "ADHD only exists in childhood"
+      ],
+      "answer": 2,
+      "explain": "The genetic signals for diagnosed ADHD strongly matched those for ordinary symptom levels in the general population. The study found 12 genetic regions, not one gene, and said nothing to suggest a purely environmental cause."
+    },
+    {
+      "id": "q2",
+      "q": "Relatively younger children in a school year have higher odds of an ADHD diagnosis (odds ratio 1.209). What does this most suggest?",
+      "options": [
+        "Comparison with older classmates influences who gets flagged",
+        "Birth month causes ADHD",
+        "ADHD is very rare",
+        "Medication does not work in young children"
+      ],
+      "answer": 0,
+      "explain": "The finding is an association. Its likeliest explanation is that a child's behaviour is judged against classmates who can be almost a year older, not that birth month changes biology."
+    },
+    {
+      "id": "q3",
+      "q": "How did the 2015 Cochrane review rate the evidence that methylphenidate improves teacher-rated ADHD symptoms?",
+      "options": [
+        "High quality",
+        "Very low quality, despite an average improvement",
+        "It found no improvement at all",
+        "It did not rate the evidence"
+      ],
+      "answer": 1,
+      "explain": "Symptoms improved on average (SMD -0.77), but all 185 trials were judged at high risk of bias and the trials were short, so the reviewers rated the evidence very low quality."
+    },
+    {
+      "id": "q4",
+      "q": "ADHD is described as highly heritable. What does heritability mean?",
+      "options": [
+        "The share of one person's ADHD caused by their genes",
+        "That ADHD cannot be helped",
+        "That a single gene is responsible",
+        "The share of variation between people in a population that is associated with genetic differences"
+      ],
+      "answer": 3,
+      "explain": "Heritability is a population statistic. It cannot be applied to one person, does not imply that traits are fixed, and the genetic evidence points to many variants rather than one gene."
+    },
+    {
+      "id": "q5",
+      "q": "Recorded ADHD prevalence in UK men was 3.60% at ages 18-24 but 0.05% at 65 and over. Which reading fits the reviews in this lesson best?",
+      "options": [
+        "ADHD disappears with age",
+        "Older generations were largely never recognised, so under-diagnosis there can coexist with possible over-diagnosis near the threshold in younger groups",
+        "Younger men are being diagnosed wrongly in almost every case",
+        "The figures prove ADHD is becoming more common"
+      ],
+      "answer": 1,
+      "explain": "Recorded diagnoses measure who has been recognised, not who has the traits. The reviews argue that under-recognition in some groups and over-diagnosis near the line in others can be true at the same time."
+    }
+  ],
+  "written": {
+    "prompt": "How can ADHD be over-diagnosed and under-diagnosed at the same time? Use at least two findings from this lesson in your answer.",
+    "guidance": "A good answer explains that ADHD is a continuous trait with a cut-off, so many people sit near the line and small shifts in judgement change who is diagnosed (the relative-age effect shows this). It then uses the recorded-diagnosis figures (3.60% in young men against 0.05% in men over 65) and the BMC Medicine paper's point about under-detection in older adults, minorities and people assigned female at birth to show that some groups are missed. It concludes that the two problems can affect different groups at once, and notes that the 2026 reviews are recent and interpretive."
+  },
+  "cards": [
+    { "id": "c1", "front": "What are the three basic characteristics of ADHD?", "back": "Inattention, hyperactivity and impulsivity." },
+    { "id": "c2", "front": "Besides having the traits, what two conditions must symptoms meet for a diagnosis?", "back": "They must be beyond what is typical for age, and cause impairment." },
+    { "id": "c3", "front": "How many genetic regions did Demontis and colleagues (2019) find, and what did they conclude?", "back": "12. Clinical ADHD is an extreme expression of continuous heritable traits." },
+    { "id": "c4", "front": "What ADHD prevalence did the 2023 meta-analysis find in children aged 3 to 12?", "back": "7.6% (95% CI 6.1-9.4%)." },
+    { "id": "c5", "front": "What was the standardised mean difference for methylphenidate on teacher-rated symptoms in the Cochrane review?", "back": "-0.77 (95% CI -0.90 to -0.64), rated very low-quality evidence." },
+    { "id": "c6", "front": "What were the most common non-serious side effects in the Cochrane review?", "back": "Sleep problems and reduced appetite (non-serious events 29% more likely)." },
+    { "id": "c7", "front": "What is the relative-age effect in ADHD?", "back": "Children who are young for their school year have higher odds of diagnosis (OR 1.209) and treatment (OR 1.133)." },
+    { "id": "c8", "front": "What is the biggest limit of the ADHD medication trials?", "back": "They are short (about 75 days on average in the Cochrane review), so long-term benefit is poorly tested." },
+    { "id": "c9", "front": "Which groups does the 2026 BMC Medicine paper say are systematically under-detected?", "back": "Older adults, marginalised minorities and people assigned female at birth." }
+  ],
+  "reflection": "Think of a trait you have more or less of than most people, such as restlessness, tidiness or shyness. Where would you draw the line between 'a lot of it' and 'a problem'? What would you want to know about someone's daily life before drawing it?",
+  "deeper": [
+    { "kind": "Paper", "title": "Storebø and colleagues (2015), Methylphenidate for children and adolescents with ADHD (Cochrane review)", "url": "https://doi.org/10.1002/14651858.CD009885.pub2", "why": "A careful look at what short-term trials show and why the reviewers rated the evidence so low. No free lecture devoted to ADHD was found." }
+  ]
+}

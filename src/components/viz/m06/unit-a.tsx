@@ -11,6 +11,8 @@ import { AttachmentWithinBetween } from "./a-attachment-variation";
 import { AttachmentEffectSizes, AttachmentStabilityScatter } from "./a-attachment-effects";
 import { EraOutcomes, SensitiveVsCritical } from "./a-era-outcomes";
 import { KohlbergDilemma } from "./a-kohlberg";
+import { MoralDumbfounding, MoralOrientationOverlap } from "./a-moral-intuition";
+import { HelperHindererRecord, InfantStudySimulator } from "./a-helper-hinderer";
 
 // Visuals registered by unit a of module 6. Names are quoted kebab-case and must be unique across the app.
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -27,4 +29,8 @@ export const unit: Record<string, ComponentType<any>> = {
   "era-adoptees-outcomes": EraOutcomes,
   "sensitive-vs-critical-period": SensitiveVsCritical,
   "kohlberg-heinz-dilemma": KohlbergDilemma,
+  "moral-dumbfounding-probe": MoralDumbfounding,
+  "moral-orientation-overlap": MoralOrientationOverlap,
+  "helper-hinderer-record": HelperHindererRecord,
+  "infant-study-file-drawer": InfantStudySimulator,
 };

@@ -1,0 +1,72 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "In Haidt's social intuitionist model, what role does moral reasoning usually play?",
+      "options": [
+        "It produces the moral judgement in the first place",
+        "It mostly follows the intuitive judgement and justifies it, and matters most in conversation with others",
+        "It plays no role at all",
+        "It is present only in adults with philosophical training"
+      ],
+      "answer": 1,
+      "explain": "Haidt said judgements usually come from fast intuitions, with reasoning mostly constructed afterwards. He did not say reasoning is irrelevant: other people's arguments can shift intuitions."
+    },
+    {
+      "id": "q2",
+      "q": "What is moral dumbfounding?",
+      "options": [
+        "Being unable to decide whether an act is right or wrong",
+        "Changing your verdict as soon as you hear a counter-argument",
+        "Keeping a moral verdict while being unable to give a reason that survives questioning",
+        "Refusing to answer moral questions"
+      ],
+      "answer": 2,
+      "explain": "In dumbfounding, the verdict stays even when every reason has been knocked down. Haidt read this as evidence that intuition comes first."
+    },
+    {
+      "id": "q3",
+      "q": "Why is the dual-process account of trolley dilemmas contested?",
+      "options": [
+        "Brain-region claims can be oversimplified, the dilemmas are artificial, and the emotion and reason split is blurry",
+        "No brain-imaging data were ever collected",
+        "Everyone gives the same answer to every trolley dilemma",
+        "It was never published in a journal"
+      ],
+      "answer": 0,
+      "explain": "Critics also point out that 'utilitarian' answers are not always driven by concern for the greater good."
+    },
+    {
+      "id": "q4",
+      "q": "What did the meta-analysis of care and justice orientations find about Gilligan's gender claim?",
+      "options": [
+        "Women use only care reasoning and men only justice reasoning",
+        "Women scored much higher on justice",
+        "The differences were large in every study",
+        "Differences were small, context mattered, and both sexes use both orientations"
+      ],
+      "answer": 3,
+      "explain": "Care d = -0.28 and justice d = 0.19. The strong gender claim was weakly supported, though the care orientation itself was widely accepted as a legitimate moral voice."
+    }
+  ],
+  "written": {
+    "prompt": "What does moral dumbfounding seem to show about how people make moral judgements? Give one reason to be cautious about that interpretation.",
+    "guidance": "A good answer explains that people keep a verdict after their reasons are knocked down, which suggests the verdict came from a fast intuition and reasons were found afterwards, supporting Haidt's social intuitionist model. For caution, it might note that the strong claim that reasoning is mostly after the fact is disputed, that reasoning can change views in conversation, that the stories are unusual, or that the samples are mostly WEIRD."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the social intuitionist model?", "back": "Haidt (2001): moral judgements arise from fast intuitions; reasoning mostly justifies them, and works mainly through conversation." },
+    { "id": "c2", "front": "What is moral dumbfounding?", "back": "Holding a moral verdict while being unable to give a reason that survives questioning." },
+    { "id": "c3", "front": "Name the five moral foundations measured by Graham and colleagues (2011).", "back": "Care/harm, fairness/reciprocity, loyalty to the group, authority/respect, purity/sanctity. (Liberty was added later.)" },
+    { "id": "c4", "front": "What does the dual-process account of moral judgement claim?", "back": "Fast emotional responses drive refusals to harm (deontological), and slower reasoning supports utilitarian calculation." },
+    { "id": "c5", "front": "Personal versus impersonal trolley dilemmas?", "back": "Impersonal: pull a switch to divert the trolley. Personal: push someone off a footbridge to stop it." },
+    { "id": "c6", "front": "What did Gilligan add to the debate?", "back": "A care orientation: reasoning in terms of relationships and responsibilities, which she argued Kohlberg's scale undervalued." },
+    { "id": "c7", "front": "How big are gender differences in care and justice reasoning?", "back": "Small: care d = -0.28, justice d = 0.19 (Jaffee and Hyde 2000)." },
+    { "id": "c8", "front": "What does WEIRD stand for?", "back": "Western, Educated, Industrialised, Rich, Democratic: the kind of samples most psychology research uses." }
+  ],
+  "reflection": "Think of a moral view you hold strongly. If someone took apart every reason you could give for it, would you change your mind? What does your answer suggest about where that view comes from?",
+  "deeper": [
+    { "kind": "Paper", "title": "Haidt (2001), The emotional dog and its rational tail", "url": "https://doi.org/10.1037/0033-295x.108.4.814", "why": "The paper that launched the social intuitionist model." },
+    { "kind": "Book", "title": "Haidt (2012), The Righteous Mind, chapter 2", "why": "A readable account of the intuition-first view. Available through libraries." },
+    { "kind": "Lecture", "title": "Open Yale PSYC 110, Lecture 15: A Person in the World of People: Morality", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-15", "why": "A free lecture on moral psychology. No specific Haidt lecture was confirmed." }
+  ]
+}

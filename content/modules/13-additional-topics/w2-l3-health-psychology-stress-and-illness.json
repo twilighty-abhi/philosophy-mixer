@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "In the common-cold study (Cohen, Tyrrell and Smith 1991), how did psychological stress relate to illness?",
+      "options": [
+        "Higher stress went with lower rates of infection",
+        "Rates of infection and clinical colds rose step by step with stress",
+        "There was no relationship once age was taken into account",
+        "Stress affected only people with allergies"
+      ],
+      "answer": 1,
+      "explain": "A dose-response pattern: infection ranged from about 74% to 90% and clinical colds from about 27% to 47% across stress levels, not explained by age, sex, education, allergies, weight, season or housing."
+    },
+    {
+      "id": "q2",
+      "q": "What did Segerstrom and Miller's 2004 meta-analysis find about people's own reports of feeling stressed?",
+      "options": [
+        "They tracked immune changes closely",
+        "They predicted death better than immune measures",
+        "They were not measured in any study",
+        "They generally did not track immune changes"
+      ],
+      "answer": 3,
+      "explain": "Self-reported stress generally did not correlate with immune change, which is why measuring stress only by questionnaire is a known weakness."
+    },
+    {
+      "id": "q3",
+      "q": "A meta-analysis of 148 studies found an odds ratio of 1.50 for survival among people with stronger social relationships. What is the best reading?",
+      "options": [
+        "An association in observational data, comparable in size to some established risk factors",
+        "Proof that social relationships cause longer life",
+        "A 150% increase in lifespan",
+        "No meaningful effect"
+      ],
+      "answer": 0,
+      "explain": "It means about 50% greater odds of survival, in observational data. That is a sizeable association, but confounding and reverse causation mean it is not proof of cause."
+    },
+    {
+      "id": "q4",
+      "q": "How does social isolation differ from loneliness?",
+      "options": [
+        "Isolation is a feeling; loneliness is a count of contacts",
+        "They are two words for the same thing",
+        "Isolation is the objective lack of ties; loneliness is the felt gap between wanted and actual relationships",
+        "Loneliness only affects older adults"
+      ],
+      "answer": 2,
+      "explain": "Isolation is objective and loneliness is subjective. A 2026 scoping review also linked them to different inflammatory markers, though that evidence is early-stage."
+    },
+    {
+      "id": "q5",
+      "q": "In the job-strain analysis of 13 European cohorts, the link was 1.43 in published studies but 1.16 in unpublished ones. What does that suggest?",
+      "options": [
+        "Unpublished studies used the wrong method",
+        "Publication bias: stronger results are more likely to be published",
+        "Job strain has become less harmful over time",
+        "The overall result must be zero"
+      ],
+      "answer": 1,
+      "explain": "When published studies show bigger effects than unpublished ones, the published literature probably overstates the true size. The pooled hazard ratio was 1.23."
+    }
+  ],
+  "written": {
+    "prompt": "A news story says: \"Loneliness kills: lonely people are far more likely to die early.\" In four or five sentences, explain what the research actually shows and give two reasons the link might not be causal.",
+    "guidance": "A good answer says that meta-analyses of observational studies do find higher odds of death for isolation (OR 1.29), loneliness (OR 1.26) and living alone (OR 1.32); explains confounding, using the example of the cohort whose 43% excess heart-attack risk shrank by about 84% after full adjustment; explains reverse causation, that illness can lead to isolation; and notes that trials show loneliness can be reduced modestly but not that this extends life."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the biopsychosocial model?", "back": "The view that health and illness depend on biological, psychological and social factors together. Engel applied the term to medicine in 1977." },
+    { "id": "c2", "front": "What is the main criticism of the biopsychosocial model?", "back": "It is a framework, not a testable theory, and lacks practical tools; a 2012 review called it \"not yet a model of mental health practice\"." },
+    { "id": "c3", "front": "How many people were given a virus in the common-cold study, and how many controls got salt water?", "back": "394 healthy people got one of five respiratory viruses; 26 got saline." },
+    { "id": "c4", "front": "What did chronic stress do to immunity in Segerstrom and Miller's meta-analysis?", "back": "It was linked to suppression of both cellular and humoral immunity. Stress lasting minutes raised some natural-immunity measures." },
+    { "id": "c5", "front": "What odds ratio did Holt-Lunstad and colleagues (2010) find for social relationships and survival?", "back": "1.50 (95% CI 1.42 to 1.59), from 148 studies: about 50% greater odds of survival." },
+    { "id": "c6", "front": "Mortality odds ratios in the 2015 follow-up for isolation, loneliness and living alone?", "back": "1.29, 1.26 and 1.32." },
+    { "id": "c7", "front": "Hazard ratio for job strain and coronary heart disease across 13 European cohorts?", "back": "1.23 (95% CI 1.10 to 1.37), adjusted for sex and age." },
+    { "id": "c8", "front": "Why is observational evidence on loneliness and death hard to interpret?", "back": "Confounding (health, income and behaviour can cause both) and reverse causation (illness can cause isolation)." },
+    { "id": "c9", "front": "How much did arts-based activities reduce loneliness in older adults (2026 meta-analysis of nine trials)?", "back": "A modest reduction: Hedges' g = -0.39 (95% CI -0.57 to -0.21)." }
+  ],
+  "reflection": "Pick one health problem you or someone close to you has had. Sketch its biological, psychological and social sides. Which side did the people treating it pay most attention to, and which did they leave out?",
+  "deeper": [
+    { "kind": "Paper", "title": "Holt-Lunstad, Smith and Layton (2010), Social relationships and mortality risk: a meta-analytic review", "url": "https://doi.org/10.1371/journal.pmed.1000316", "why": "The large meta-analysis behind many headlines about loneliness and health. Open access." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 14: Stress, Lifestyle, and Health", "url": "https://openstax.org/details/books/psychology-2e", "why": "A free introductory textbook chapter on stress and health. The chapter title was not verified." },
+    { "kind": "Video", "title": "Crash Course Psychology 26: Emotion, Stress and Health", "url": "https://thecrashcourse.com/courses/emotion-stress-and-health-crash-course-psychology-26/", "why": "A short, friendly overview video. The link is from the site's listing and was not checked." }
+  ]
+}

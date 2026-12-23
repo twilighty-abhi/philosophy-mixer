@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What score distribution would a true type theory predict, and what did Bess and Harvey (2002) find for MBTI scores?",
+      "options": [
+        "Predicts one hump; they found two",
+        "Predicts two humps; they found strongly centre-weighted scores, with earlier two-hump reports an artefact of scoring",
+        "Predicts a flat distribution; they found a flat distribution",
+        "Predicts two humps; they found two clear humps"
+      ],
+      "answer": 1,
+      "explain": "Types predict two clusters. In about 12,000 people, properly scored distributions had one hump in the middle, which does not support the type idea."
+    },
+    {
+      "id": "q2",
+      "q": "Which of these best defines reliability?",
+      "options": [
+        "Whether a test measures what it claims to measure",
+        "Whether a test is popular with employers",
+        "Whether a test gives consistent results",
+        "Whether a test's description of you feels accurate"
+      ],
+      "answer": 2,
+      "explain": "Reliability is consistency, over time and across items. Measuring the right thing and predicting something useful is validity."
+    },
+    {
+      "id": "q3",
+      "q": "Why can someone get a different MBTI letter on retest even when their score barely changes?",
+      "options": [
+        "Because the test is randomised each time",
+        "Because most people score near the middle, so a small shift can carry them across the cut-off",
+        "Because personality changes completely every few weeks",
+        "Because the MBTI has no scoring rules"
+      ],
+      "answer": 1,
+      "explain": "A hard cut-off in a centre-weighted distribution puts many people right next to the line. A small change in score flips the label."
+    },
+    {
+      "id": "q4",
+      "q": "What is the Barnum effect?",
+      "options": [
+        "Accepting vague, general statements as accurate descriptions of yourself",
+        "Scoring differently when tested by a stranger",
+        "The tendency for type tests to become more accurate with practice",
+        "Remembering only the flattering parts of feedback"
+      ],
+      "answer": 0,
+      "explain": "Vague statements feel personally accurate to almost everyone, so feeling that a result fits says little about a test's validity."
+    },
+    {
+      "id": "q5",
+      "q": "What did Fraley and Roisman (2019) conclude about adult attachment styles?",
+      "options": [
+        "They are fixed in infancy by the mother's behaviour",
+        "They are identical to Big Five neuroticism",
+        "They cannot be measured",
+        "Their links with early caregiving are weak and inconsistent, and early experience does not determine adult outcomes"
+      ],
+      "answer": 3,
+      "explain": "Adult styles are usually measured as two dimensions, are more changeable in childhood and adolescence, and are not determined by early experience."
+    }
+  ],
+  "written": {
+    "prompt": "Using ideas from across the module, explain why a single personality score at age 20 is an imperfect predictor of what a person will be like at 60. Write four or five sentences.",
+    "guidance": "A good answer mentions measurement error and reliability (one self-report snapshot); that rank-order stability rises with age but is only moderate in early adulthood and about .31 over 50 years; that mean levels change through the maturity principle and life roles; that interventions and effort can produce modest change; that situations shape behaviour alongside traits; and perhaps that labels from cut-offs, as in type tests, add further instability."
+  },
+  "cards": [
+    { "id": "c1", "front": "Type versus trait?", "back": "Categories (you are one or the other) versus continuous dimensions (you are somewhere along a line)." },
+    { "id": "c2", "front": "What are the four MBTI scales?", "back": "E/I, S/N, T/F and J/P, giving 16 types." },
+    { "id": "c3", "front": "Reliability versus validity?", "back": "Consistency of results, versus measuring what it claims and predicting something useful." },
+    { "id": "c4", "front": "What are norms?", "back": "The comparison group a score is interpreted against." },
+    { "id": "c5", "front": "MBTI test-retest correlations in Randall and colleagues (2017)?", "back": ".76 E-I, .75 S-N, .61 T-F, .78 J-P, from three studies of 314 university students." },
+    { "id": "c6", "front": "What did McCrae and Costa (1989) conclude about the MBTI?", "back": "No support for distinct types; it measures four independent dimensions that tap four of the five Big Five dimensions." },
+    { "id": "c7", "front": "What is the Barnum effect?", "back": "Accepting vague, general statements as accurate descriptions of yourself." },
+    { "id": "c8", "front": "How are adult attachment styles usually measured?", "back": "By questionnaire, as two dimensions: anxiety and avoidance." }
+  ],
+  "reflection": "Think of a personality label you have used for yourself: a type, a star sign, an attachment style. Run it through the three questions of reliability, validity and norms. What survives, and what would you now say instead?",
+  "deeper": [
+    { "kind": "Paper", "title": "McCrae and Costa (1989), Reinterpreting the Myers-Briggs Type Indicator from the perspective of the five-factor model", "url": "https://doi.org/10.1111/j.1467-6494.1989.tb00759.x", "why": "The study that showed the MBTI measures dimensions, not types, and how they relate to the Big Five." },
+    { "kind": "Paper", "title": "Pittenger (1993), The utility of the Myers-Briggs Type Indicator", "url": "https://doi.org/10.3102/00346543063004467", "why": "A thorough review of the evidence on the MBTI's reliability and validity." },
+    { "kind": "Book", "title": "McAdams, The Person", "why": "A personality textbook that places traits alongside goals and life stories. Library access." },
+    { "kind": "Video", "title": "Crash Course Psychology #22, Measuring Personality", "url": "https://thecrashcourse.com/courses/measuring-personality-crash-course-psychology-22/", "why": "A short general introduction to personality tests. No free lecture on the MBTI evidence itself was found." }
+  ]
+}

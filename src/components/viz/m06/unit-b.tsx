@@ -13,6 +13,8 @@ import { TwinPersonality } from "./b-twin-personality";
 import { StabilityByAge } from "./b-stability-by-age";
 import { RankVsMean } from "./b-rank-vs-mean";
 import { EffectSizeCurves } from "./b-effect-size-curves";
+import { TypeRetest } from "./b-type-retest";
+import { BarnumDemo } from "./b-barnum-demo";
 
 // Visuals registered by unit b of module 6. Names are quoted kebab-case and must be unique across the app.
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -29,4 +31,6 @@ export const unit: Record<string, ComponentType<any>> = {
   "personality-stability-by-age": StabilityByAge,
   "personality-rank-vs-mean-change": RankVsMean,
   "personality-change-effect-size-curves": EffectSizeCurves,
+  "personality-type-retest-flips": TypeRetest,
+  "personality-barnum-profile-demo": BarnumDemo,
 };

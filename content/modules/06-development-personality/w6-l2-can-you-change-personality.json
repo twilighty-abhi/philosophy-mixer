@@ -1,0 +1,82 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "In the 2017 meta-analysis of 207 intervention studies, what was the overall effect on personality traits?",
+      "options": [
+        "d = .37 over an average of 24 weeks: a small-to-moderate shift",
+        "d = 2.0: people became completely different",
+        "No measurable change at all",
+        "Changes that vanished at follow-up"
+      ],
+      "answer": 0,
+      "explain": "A bit more than a third of a standard deviation, mostly in emotional stability and then extraversion, and the changes persisted at follow-up."
+    },
+    {
+      "id": "q2",
+      "q": "What is an implementation intention?",
+      "options": [
+        "A general wish to become a better person",
+        "A questionnaire about your intentions",
+        "An if-then plan linking a specific situation to a specific action",
+        "A promise made to a therapist"
+      ],
+      "answer": 2,
+      "explain": "For example: \"If I am in a meeting, then I will speak first.\" In Hudson and Fraley's work, an implementation-intention intervention helped people reach desired changes."
+    },
+    {
+      "id": "q3",
+      "q": "In the smartphone app trial (Stieger and colleagues 2021), what did friends and family notice?",
+      "options": [
+        "Change for everyone, larger than self-reports",
+        "No change for anyone",
+        "Change only in people trying to decrease a trait",
+        "Change in people trying to increase a trait (d = 0.35), but not significantly in those trying to decrease one"
+      ],
+      "answer": 3,
+      "explain": "Observer ratings backed up self-reported change for increasers, but the decrease (d = -0.22) was not statistically significant."
+    },
+    {
+      "id": "q4",
+      "q": "Why might regression to the mean inflate the apparent effect of therapy on emotional stability?",
+      "options": [
+        "People often start therapy at an unusually low point, and extreme scores tend to move back towards average anyway",
+        "Therapy makes people forget their earlier answers",
+        "Questionnaires are always biased upwards",
+        "Therapists only accept emotionally stable patients"
+      ],
+      "answer": 0,
+      "explain": "Some improvement is expected even without treatment. Studies with comparison groups help separate that drift from the effect of the intervention."
+    },
+    {
+      "id": "q5",
+      "q": "Which is the biggest limitation of current personality-change studies?",
+      "options": [
+        "They include too many cultures",
+        "Outcomes are mostly self-reports and follow-ups are short",
+        "They never use randomisation",
+        "They only study children"
+      ],
+      "answer": 1,
+      "explain": "Self-reports can shift with expectations or reinterpretation, and most follow-ups last months, not years."
+    }
+  ],
+  "written": {
+    "prompt": "A friend says a 30-day app will \"completely rewire your personality\". In four or five sentences, use the evidence from this lesson to give a realistic reply.",
+    "guidance": "A good answer says that change is possible: interventions shifted traits by about d = .37 on average and a three-month app trial found self-reported effects around d = .5; that these are modest shifts with the before and after groups overlapping heavily; that observers confirmed change only for people trying to increase a trait; that most outcomes are self-reports with short follow-ups and motivated volunteers; and that concrete if-then plans and sustained behaviour change are the most plausible route, not a 30-day transformation."
+  },
+  "cards": [
+    { "id": "c1", "front": "Average effect of interventions on personality traits?", "back": "d = .37 over about 24 weeks (Roberts and colleagues 2017, 207 studies)." },
+    { "id": "c2", "front": "Which traits changed most in therapy studies?", "back": "Emotional stability most, then extraversion." },
+    { "id": "c3", "front": "What does d = .37 mean?", "back": "A shift of a bit more than a third of a standard deviation: small to moderate." },
+    { "id": "c4", "front": "What is an implementation intention?", "back": "An if-then plan linking a specific situation to a specific action." },
+    { "id": "c5", "front": "Self-reported effects in the smartphone app trial?", "back": "d = 0.52 for wanting to increase a trait, d = -0.58 for wanting to decrease (Stieger and colleagues 2021)." },
+    { "id": "c6", "front": "What is regression to the mean?", "back": "An extreme score on one occasion tends to be followed by one closer to average." },
+    { "id": "c7", "front": "What is the state-to-trait idea?", "back": "Repeated states or behaviours gradually accumulate into a trait." },
+    { "id": "c8", "front": "Main limitations of personality-change evidence?", "back": "Mostly self-reports, short follow-ups, and motivated volunteers." }
+  ],
+  "reflection": "Pick one trait you would like to shift a little. Write one specific if-then plan for a situation you will meet this week, and note who in your life might notice if it worked.",
+  "deeper": [
+    { "kind": "Paper", "title": "Roberts and colleagues (2017), A systematic review of personality trait change through intervention", "url": "https://doi.org/10.1037/bul0000088", "why": "The central evidence on whether interventions change traits. No book chapter or free lecture on personality change was found, so this is the best starting point." }
+  ]
+}

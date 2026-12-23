@@ -1,0 +1,80 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "How did Kohlberg score a person's level of moral development?",
+      "options": [
+        "By whether they said the man should steal the drug",
+        "By how they actually behaved in real situations",
+        "By the structure of the reasoning behind their verdict",
+        "By their age"
+      ],
+      "answer": 2,
+      "explain": "The verdict could be the same at every level. Kohlberg coded the justification, because that is what he thought develops."
+    },
+    {
+      "id": "q2",
+      "q": "\"He should not steal it, because if everyone broke the law whenever they felt like it, society would fall apart.\" Which level does this reason reflect?",
+      "options": ["Pre-conventional", "Conventional", "Post-conventional", "None: it is a verdict, not a reason"],
+      "answer": 1,
+      "explain": "Appealing to law, duty and social order is stage 4, in the conventional level. Pre-conventional would focus on punishment or self-interest; post-conventional on principles that can override a law."
+    },
+    {
+      "id": "q3",
+      "q": "Jaffee and Hyde's (2000) meta-analysis found care orientation d = -0.28 and justice orientation d = 0.19 between the sexes. What does this suggest?",
+      "options": [
+        "Gilligan's claim of strong gender differences is strongly supported",
+        "Men never use care reasoning",
+        "The differences are large and fixed",
+        "The differences are small, so the claim of strong gender differences is weakly supported"
+      ],
+      "answer": 3,
+      "explain": "Both effects are small, and the authors said the findings do not strongly support care being mainly female and justice mainly male."
+    },
+    {
+      "id": "q4",
+      "q": "Which is a key criticism of Kohlberg's theory?",
+      "options": [
+        "Moral reasoning about stories is only weakly linked to real behaviour",
+        "He never used dilemmas",
+        "He studied only animals",
+        "He claimed moral thinking does not change with age"
+      ],
+      "answer": 0,
+      "explain": "What people say in hypothetical dilemmas does not reliably predict what they do under pressure. Blasi's idea of moral identity is one attempt to explain the gap."
+    },
+    {
+      "id": "q5",
+      "q": "In Piaget's account, how does heteronomous morality differ from autonomous morality?",
+      "options": [
+        "Heteronomous: rules are agreements; autonomous: rules come from authority",
+        "Heteronomous: rules come from authority and badness is judged by damage; autonomous: rules are agreements and intentions matter",
+        "They are two names for the same thing",
+        "Heteronomous morality is found only in adults"
+      ],
+      "answer": 1,
+      "explain": "Younger children treat rules as fixed and judge by consequences. Older children treat rules as changeable agreements and weigh intentions."
+    }
+  ],
+  "written": {
+    "prompt": "Explain why scoring moral reasoning by the verdict alone would miss the point of Kohlberg's theory. Use the Heinz dilemma as your example.",
+    "guidance": "A good answer explains that Kohlberg's stages describe the form of reasoning, not the answer, so the same verdict (steal or not steal) can come from any stage. It gives at least two contrasting reasons for the same verdict, for example fear of punishment (pre-conventional) versus a principle that life outweighs property (post-conventional). It may note that this is also why the stages say little about moral behaviour."
+  },
+  "cards": [
+    { "id": "c1", "front": "What are Kohlberg's three levels?", "back": "Pre-conventional (stages 1-2), conventional (stages 3-4), post-conventional (stages 5-6)." },
+    { "id": "c2", "front": "What did Kohlberg score in his interviews?", "back": "The reasoning behind a moral verdict, not the verdict itself." },
+    { "id": "c3", "front": "Heteronomous versus autonomous morality (Piaget)?", "back": "Heteronomous: rules fixed by authority, badness judged by damage. Autonomous: rules are agreements, intentions matter." },
+    { "id": "c4", "front": "What is an invariant sequence?", "back": "Kohlberg's claim that everyone passes through the stages in the same order without skipping." },
+    { "id": "c5", "front": "What is the main cultural criticism of Kohlberg?", "back": "The scoring favours Western, individualist values, so post-conventional reasoning is rarely scored in some societies." },
+    { "id": "c6", "front": "What is moral identity, and who proposed it?", "back": "Augusto Blasi: people act morally when morality is central to how they see themselves." },
+    { "id": "c7", "front": "What distinction did Elliot Turiel draw?", "back": "Moral rules (harm, fairness) versus social conventions (such as manners), which children separate early." },
+    { "id": "c8", "front": "How big are gender differences in care and justice orientation?", "back": "Small: care d = -0.28, justice d = 0.19 (Jaffee and Hyde 2000)." }
+  ],
+  "reflection": "Think of a real moral decision you made recently. What reason did you actually act on: fear of consequences, what others would think, a rule, or a principle? Was it the same reason you would give if asked about it in the abstract?",
+  "deeper": [
+    { "kind": "Paper", "title": "Jaffee and Hyde (2000), Gender differences in moral orientation: a meta-analysis", "url": "https://doi.org/10.1037/0033-2909.126.5.703", "why": "The meta-analytic test of the gender critique." },
+    { "kind": "Book", "title": "Kohlberg, The Philosophy of Moral Development (essays)", "why": "Kohlberg's own statement of the theory. Available through libraries." },
+    { "kind": "Lecture", "title": "Open Yale PSYC 110, Lecture 15: A Person in the World of People: Morality", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-15", "why": "A free lecture on the psychology of morality." },
+    { "kind": "Video", "title": "Crash Course Psychology #19: Monkeys and Morality", "url": "https://thecrashcourse.com/courses/monkeys-and-morality-crash-course-psychology-19/", "why": "A short, accessible overview." }
+  ]
+}

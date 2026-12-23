@@ -1,0 +1,83 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "In Webb and Sheeran's 2006 meta-analysis, interventions changed intentions by d = 0.66. How much did behaviour change?",
+      "options": [
+        "Also by about d = 0.66",
+        "By d = 0.36, a smaller change",
+        "Not at all",
+        "By more than intentions did"
+      ],
+      "answer": 1,
+      "explain": "Behaviour changed by d = 0.36: real, but only about half the size of the change in intention. That shortfall is the intention-action gap, measured in experiments rather than surveys."
+    },
+    {
+      "id": "q2",
+      "q": "Why did Webb and Sheeran use experiments rather than surveys?",
+      "options": [
+        "Surveys cannot measure intentions",
+        "Experiments are always larger",
+        "A survey correlation between intention and behaviour cannot show that intentions cause behaviour",
+        "Surveys always overstate effects by exactly half"
+      ],
+      "answer": 2,
+      "explain": "People with strong intentions may differ in other ways, such as time or energy. Randomly raising intentions and then measuring behaviour isolates the causal effect."
+    },
+    {
+      "id": "q3",
+      "q": "Sam knows exactly how to cook healthy meals and wants to, but every evening he is exhausted and orders a takeaway out of habit. Which COM-B component is weakest?",
+      "options": [
+        "Psychological capability",
+        "Social opportunity",
+        "Physical capability",
+        "Automatic motivation"
+      ],
+      "answer": 3,
+      "explain": "He has the knowledge and the reflective wish. What fails is the in-the-moment pull of habit and tiredness, which is automatic motivation. A fix aimed there, such as a plan for that exact moment, suits it better than more information."
+    },
+    {
+      "id": "q4",
+      "q": "What did the 23-lab registered replication of ego depletion (Hagger and colleagues 2016) find?",
+      "options": [
+        "An effect close to zero, d = 0.04",
+        "A large effect, confirming willpower is a limited fuel",
+        "An effect only in men",
+        "It was abandoned before finishing"
+      ],
+      "answer": 0,
+      "explain": "Across 2,141 participants the pooled effect was d = 0.04, with a confidence interval that included zero. A 36-lab study in 2021 found d = 0.06."
+    },
+    {
+      "id": "q5",
+      "q": "Someone wants to exercise but has no safe place to do it. Which type of fix does the Behaviour Change Wheel point to?",
+      "options": [
+        "A motivational talk on the benefits of exercise",
+        "Restructuring the environment, to create the opportunity",
+        "Trying harder with more willpower",
+        "A longer lecture on health risks"
+      ],
+      "answer": 1,
+      "explain": "The missing piece is opportunity, so the matching fix changes the environment. Talks and lectures target motivation or knowledge, which are not the gap here."
+    }
+  ],
+  "written": {
+    "prompt": "Pick a behaviour you want to change, stated concretely (when and where). Using COM-B, say which component you think is weakest and why, and name one fix that matches that component rather than a general effort to \"want it more\".",
+    "guidance": "A good answer states a specific behaviour, not a vague aim. It works through capability (physical and psychological), opportunity (physical and social) and motivation (reflective and automatic) and gives a reason for choosing the weakest. The fix matches the component: training or a smaller first step for capability, changing the surroundings for opportunity, and for motivation a goal, incentive or plan that does not rely on in-the-moment willpower. A strong answer notes that intentions alone move behaviour less than expected (d = 0.66 to d = 0.36) and says how they would measure progress."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the intention-action gap?", "back": "The shortfall between intending to do something and actually doing it." },
+    { "id": "c2", "front": "Webb and Sheeran (2006): how much did changing intentions change behaviour?", "back": "Intention change d = 0.66 led to behaviour change d = 0.36, across 47 experimental tests." },
+    { "id": "c3", "front": "What does COM-B stand for?", "back": "Capability, Opportunity and Motivation, which together produce Behaviour." },
+    { "id": "c4", "front": "What are the two kinds of each COM-B component?", "back": "Capability: physical and psychological. Opportunity: physical and social. Motivation: reflective and automatic." },
+    { "id": "c5", "front": "What is the Behaviour Change Wheel?", "back": "Michie and colleagues' 2011 framework that links the COM-B diagnosis to types of intervention." },
+    { "id": "c6", "front": "How many techniques are in the 2013 behaviour change technique taxonomy?", "back": "93, in 16 groups." },
+    { "id": "c7", "front": "What happened to ego depletion in the 23-lab registered replication?", "back": "It failed: d = 0.04, close to zero (Hagger and colleagues 2016)." },
+    { "id": "c8", "front": "Kwasnicka and colleagues' five themes for maintaining change?", "back": "Motives, self-regulation, resources, habits, and environmental and social influences." }
+  ],
+  "reflection": "Think of a change you tried and abandoned. Looking back with COM-B, was the problem really a lack of motivation, or was it capability or opportunity? What would you change about the attempt if you started again tomorrow?",
+  "deeper": [
+    { "kind": "Paper", "title": "Michie, van Stralen and West (2011), The behaviour change wheel", "url": "https://doi.org/10.1186/1748-5908-6-42", "why": "Open access. The original description of COM-B and the Wheel." },
+    { "kind": "Text", "title": "The Behaviour Change Wheel website", "url": "https://www.behaviourchangewheel.com", "why": "Hosts materials from the book on using the Wheel in practice. No free lecture on the intention-action gap or the Wheel was found." }
+  ]
+}

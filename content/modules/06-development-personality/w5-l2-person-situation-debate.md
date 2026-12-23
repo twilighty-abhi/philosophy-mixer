@@ -32,6 +32,8 @@ Second, situations themselves. Funder and Ozer (1983) took famous experiments sh
 
 Neither is tiny. Neither explains most of what people do on its own.
 
+That is the key reframing. The debate began as "traits or situations: which matters?" and became "both matter, by similar amounts, and each explains only part of behaviour". Once both sides used the same yardstick, the contest looked less like a knockout and more like a draw.
+
 Try the simulation below. Start at .30 with one day, then use the buttons and the sliders.
 
 ```viz
@@ -47,6 +49,8 @@ One behaviour on one occasion is a noisy measure. Your friend might be quiet on 
 **Aggregation** means averaging behaviour across many occasions. The day-to-day noise tends to cancel out, and the stable difference between people shows through. Someone who is more talkative *on average over a month* is quite predictable, even if on any given day she might be quiet.
 
 So Mischel was right about single situations, and trait researchers were right about averages. They were answering different questions.
+
+An everyday comparison helps. Whether it rains on any particular day in your city is hard to predict a week ahead. But which of two cities gets more rain over a year is easy to say. Behaviour is similar: any single act is shaped by a crowd of momentary influences, while the long-run average reveals the stable difference between people. In the simulation, moving from one day to thirty raises the correlation a great deal. Real gains are smaller, because situations are not pure noise, but the direction is the same.
 
 ```myth
 Myth: A correlation of .30 means the trait is useless.
@@ -110,6 +114,8 @@ The practical upshot is a division of labour:
 - To predict how someone behaves **on average, over time and across settings**, traits work well.
 - To understand **a specific moment**, look hard at the situation.
 - In both cases, expect a lot of variation, within people as well as between them.
+
+None of this makes prediction easy. Even with traits and situations combined, a lot of what any one person does at any one moment stays hard to forecast. What the debate achieved was a clearer sense of which questions personality can answer well, such as who will tend to be more sociable over the coming year, and which it answers poorly, such as what one person will do in one meeting tomorrow.
 
 Back to your honest colleague. Her average honesty probably does predict how she behaves across many situations. But whether she praises the haircut may depend on the situation and her if-then signature far more than on her trait score.
 

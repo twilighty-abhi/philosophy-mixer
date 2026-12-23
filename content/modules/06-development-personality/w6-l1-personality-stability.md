@@ -45,6 +45,8 @@ personality-stability-by-age
 
 So personality settles as you age, but it never sets completely. Even the plateau of about .74 leaves room for people to change places.
 
+The meta-analysis also found that **temperament** measures in childhood were less consistent than adult traits. That fits week 4: early style carries forward, but loosely. And remember that these figures hold the gap between tests at about 6.7 years. The meta-analysis also found that longer gaps go with lower consistency, so a correlation always needs its time interval beside it.
+
 Later work refined this. In a large German sample of 14,718 adults, Specht and colleagues (2011) found that rank-order stability for four of the Big Five (emotional stability, extraversion, openness and agreeableness) followed an **inverted U**: rising to a peak between about 40 and 60, then falling again. Conscientiousness was the exception, with stability that kept rising.
 
 ```check
@@ -60,6 +62,10 @@ Correlations shrink as the gap between measurements grows, so the hardest test i
 ```
 
 That one study shows both halves of the answer. Over half a century, people's ranking is only loosely preserved, many individuals change reliably, and the group as a whole has matured.
+
+Two more figures from the same study are worth knowing. The share of people showing **reliable individual change**, a change bigger than measurement error alone would produce, ranged from 20% to 60% depending on the trait. And **profile stability**, how similar the overall shape of a person's five scores stayed, was .37. Your pattern of relative highs and lows is somewhat recognisable after 50 years, but far from preserved.
+
+A correlation of .31 over half a century is not nothing. It means a teenager's score still tells you something about the 66-year-old. But it is far from a fixed self.
 
 ## Which way do people change?
 
@@ -86,7 +92,11 @@ Bleidorn and colleagues (2013) tested this across cultures, with an internet sam
 
 Life events point the same way. In the German sample, Specht and colleagues found two things at once. Personality predicted which major life events people went on to experience, a **selection effect**. And personality changed in response to those events, a **socialisation effect**. Change is not just a clock ticking.
 
+The two effects can form a loop. Your traits make some life events more likely; those events then nudge your traits; the nudged traits shape what happens next. This is one reason why separating "who you are" from "what happened to you" is so hard over a lifetime.
+
 Genes are part of the story, but perhaps a smaller part of the *rise* in stability than you might expect. A meta-analysis of 24 behaviour-genetic studies with 21,057 sibling pairs (Briley and Tucker-Drob 2014) found that the genetic contribution to stability was moderate and roughly constant across ages. What grew was the environmental contribution, from near zero in early childhood to moderate in adulthood. So the rise in stability with age is mainly environmental.
+
+Put together, these findings give a picture of two sources of stability. Genes make a moderate contribution that stays roughly constant across ages. Environments account for the rise in stability, and the roles and events people move through are linked to change. One hopeful reading is that if environments help hold personality in place, changed environments may help move it. That is the subject of the next lesson.
 
 ## Cautions
 

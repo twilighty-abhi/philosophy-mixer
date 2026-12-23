@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "\"If the alarm sounds, the door is open. The door is closed.\" What follows?",
+      "options": [
+        "The alarm sounded",
+        "The alarm did not sound",
+        "Nothing follows",
+        "The door is broken"
+      ],
+      "answer": 1,
+      "explain": "This is modus tollens: if P then Q, not Q, so not P. \"Nothing follows\" is tempting because modus tollens feels less obvious than modus ponens, but it is just as valid."
+    },
+    {
+      "id": "q2",
+      "q": "Which of these patterns is invalid?",
+      "options": [
+        "If P then Q; P; so Q",
+        "If P then Q; not Q; so not P",
+        "If P then Q; Q; so P",
+        "None of them: all three are valid"
+      ],
+      "answer": 2,
+      "explain": "The third is affirming the consequent. Q can be true for some other reason, as a wet street can come from a street cleaner rather than rain."
+    },
+    {
+      "id": "q3",
+      "q": "In the E, K, 4, 7 task with the rule \"if vowel, then even number\", why should you not turn over the 4?",
+      "options": [
+        "Because 4 is the not-Q card",
+        "Because whatever is on its back, it cannot break the rule",
+        "Because 4 is even, so it confirms the rule",
+        "Because the rule is about letters, not numbers"
+      ],
+      "answer": 1,
+      "explain": "The rule is broken only by a vowel with an odd number. A vowel behind the 4 fits the rule, and a consonant behind it is not covered by the rule. Saying it \"confirms\" the rule is exactly the confirming habit that leads people astray."
+    },
+    {
+      "id": "q4",
+      "q": "People do much better when the same logical rule is about drinking age. Which statement best describes the state of the evidence?",
+      "options": [
+        "It proves that people have an evolved cheater-detection module",
+        "It shows that people are simply illogical with abstract material and nothing more",
+        "It is well established that content helps, but why it helps is disputed among several explanations",
+        "It has never been replicated"
+      ],
+      "answer": 2,
+      "explain": "The drinking-age advantage is well known. Cosmides's cheater-detection account is one explanation; permission schemas, relevance theory and familiarity are rivals, and the debate is open."
+    },
+    {
+      "id": "q5",
+      "q": "What is the only kind of case that can show \"if P, then Q\" is false?",
+      "options": [
+        "A case where P is false and Q is true",
+        "A case where P is true and Q is false",
+        "A case where both are false",
+        "A case where both are true"
+      ],
+      "answer": 1,
+      "explain": "The conditional promises only that P brings Q. It says nothing about cases where P is false, so those cannot break it, and a case with both true fits it."
+    }
+  ],
+  "written": {
+    "prompt": "Explain in your own words why choosing the card showing 4 cannot test the rule \"if a card has a vowel on one side, it has an even number on the other\", and why the 7 must be turned. Then give an everyday example of someone reasoning like the person who turns the 4.",
+    "guidance": "A good answer says that the rule is broken only by a vowel paired with an odd number; that whatever is behind the 4, the rule survives (a vowel fits it, a consonant is not covered); that the 7 could hide a vowel, which would break the rule, so turning it is modus tollens at work; and gives an example of looking for confirming cases instead of possible counterexamples, such as checking that successful people work hard instead of asking whether hard-working people are successful."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is modus ponens?", "back": "If P then Q; P; so Q. Valid." },
+    { "id": "c2", "front": "What is modus tollens?", "back": "If P then Q; not Q; so not P. Valid." },
+    { "id": "c3", "front": "What is affirming the consequent?", "back": "The invalid move from \"if P then Q\" and Q to P." },
+    { "id": "c4", "front": "What is denying the antecedent?", "back": "The invalid move from \"if P then Q\" and not P to not Q." },
+    { "id": "c5", "front": "What single kind of case falsifies \"if P then Q\"?", "back": "One where P is true and Q is false." },
+    { "id": "c6", "front": "Which cards are correct in the Wason selection task?", "back": "The P card and the not-Q card (E and 7 in the classic version)." },
+    { "id": "c7", "front": "What is the most common wrong answer to the classic Wason task?", "back": "E and 4 (the P card and the Q card)." },
+    { "id": "c8", "front": "What did Cosmides propose to explain the drinking-age advantage?", "back": "An evolved mechanism for detecting cheaters in social exchange. Disputed." },
+    { "id": "c9", "front": "Name two rival explanations for why social content helps in the Wason task.", "back": "Pragmatic reasoning schemas for permission and obligation; relevance theory or familiarity." }
+  ],
+  "reflection": "Think of a rule of thumb you believe about your own life, such as \"if I exercise in the morning, I have a better day.\" What would a P-and-not-Q case look like for it? Have you ever looked for one, or only for confirming cases?",
+  "deeper": [
+    { "kind": "Paper", "title": "Wason (1968), Reasoning about a rule", "url": "https://doi.org/10.1080/14640746808400161", "why": "The short, readable original paper." },
+    { "kind": "Chapter", "title": "forall x (open logic textbook), chapters on conditionals and truth tables", "url": "https://forallx.openlogicproject.org/", "why": "A free, careful treatment of conditionals." },
+    { "kind": "Video", "title": "Crash Course Philosophy #2, How to Argue: Philosophical Reasoning", "url": "https://thecrashcourse.com/courses/how-to-argue-philosophical-reasoning-crash-course-philosophy-2/", "why": "A general introduction to valid and invalid arguments. No free lecture specifically on the Wason task was found." }
+  ]
+}

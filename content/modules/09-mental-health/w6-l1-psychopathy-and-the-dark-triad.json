@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What is the PCL-R?",
+      "options": [
+        "A self-report quiz anyone can take online",
+        "A 20-item checklist scored by a trained rater using an interview and file records",
+        "A brain scan that detects psychopathy",
+        "A blood test for low empathy"
+      ],
+      "answer": 1,
+      "explain": "Hare's Psychopathy Checklist-Revised has 20 items scored 0 to 2 by a trained rater, using a structured interview and records. Maximum 40; 30 is the most common cut-off."
+    },
+    {
+      "id": "q2",
+      "q": "Psychopathy differs from antisocial personality disorder mainly because psychopathy:",
+      "options": [
+        "Is harmless",
+        "Is only found in children",
+        "Has nothing to do with personality",
+        "Adds interpersonal and emotional traits to antisocial behaviour"
+      ],
+      "answer": 3,
+      "explain": "ASPD is defined mostly by behaviours such as rule-breaking and deceit. Psychopathy adds traits such as lack of remorse, shallow emotion and grandiosity."
+    },
+    {
+      "id": "q3",
+      "q": "In Paulhus and Williams (2002), the correlation between psychopathy and narcissism scores was .50. Roughly what share of variation did the two scores have in common?",
+      "options": [
+        "50 percent",
+        "25 percent",
+        "5 percent",
+        "100 percent"
+      ],
+      "answer": 1,
+      "explain": "The shared variation is r squared: .50 times .50 is .25, about 25 percent. The two scores overlap, but most of their variation is not shared."
+    },
+    {
+      "id": "q4",
+      "q": "What does the D factor proposed by Moshagen and colleagues refer to?",
+      "options": [
+        "A brain region linked to psychopathy",
+        "A cut-off score on the PCL-R",
+        "A proposed common core of dark traits: putting one's own interests first while justifying harm to others",
+        "The dark triad trait most common in men"
+      ],
+      "answer": 2,
+      "explain": "Across four studies with more than 2,500 people, many dark traits appeared to share this core. Whether it adds beyond existing personality models is debated."
+    },
+    {
+      "id": "q5",
+      "q": "Why is the claim that one in five CEOs is a psychopath weak?",
+      "options": [
+        "The study it is linked to sampled 203 management trainees, not CEOs, and its abstract contains no such figure",
+        "The study found no psychopathic traits at all",
+        "The study only included prisoners",
+        "It comes from a large, repeatedly replicated survey of executives"
+      ],
+      "answer": 0,
+      "explain": "Babiak, Neumann and Hare studied professionals selected for management-development programmes. Traits were higher than in community samples, but the one-in-five number could not be traced to the paper."
+    }
+  ],
+  "written": {
+    "prompt": "In four or five sentences, explain why the claim \"one in five CEOs is a psychopath\" is weak, and what questions you would ask of any similar claim.",
+    "guidance": "A good answer says the 2010 study sampled 203 corporate professionals chosen for management development, not CEOs; that it found higher trait scores than community samples but its abstract has no one-in-five figure; that it is a single selected sample with no replication; and it lists general questions: who was measured, with which instrument (rater-scored PCL-R or self-report), at what cut-off, and whether the number appears in the paper."
+  },
+  "cards": [
+    { "id": "c1", "front": "Who wrote The Mask of Sanity, and when?", "back": "Hervey Cleckley, 1941." },
+    { "id": "c2", "front": "What is the PCL-R?", "back": "Robert Hare's 20-item checklist, scored 0 to 2 per item by a trained rater from interview and file records. Maximum 40; common cut-off 30." },
+    { "id": "c3", "front": "Name the four facets of the PCL-R.", "back": "Interpersonal, affective, lifestyle, antisocial." },
+    { "id": "c4", "front": "How does psychopathy differ from antisocial personality disorder?", "back": "ASPD lists mainly behaviours; psychopathy adds interpersonal and emotional traits such as lack of remorse." },
+    { "id": "c5", "front": "What are the three dark triad traits?", "back": "Narcissism, Machiavellianism and subclinical psychopathy." },
+    { "id": "c6", "front": "Correlations among dark triad scores in Paulhus and Williams (2002)?", "back": "Between .25 and .50, in 245 undergraduates (psychopathy-narcissism .50)." },
+    { "id": "c7", "front": "What is the D factor?", "back": "A proposed common core of dark traits: putting one's own interests above others while justifying the harm." },
+    { "id": "c8", "front": "Cognitive versus affective empathy?", "back": "Understanding what someone feels versus feeling it with them." },
+    { "id": "c9", "front": "Why is self-report a problem in dark-trait research?", "back": "People may answer strategically or without insight, and most studies measure only once." }
+  ],
+  "reflection": "Think of a time you heard someone casually called a \"psychopath\" or \"narcissist\". Having seen how researchers actually measure these traits, what would you now want to know before taking that kind of label seriously?",
+  "deeper": [
+    { "kind": "Paper", "title": "Skeem, Polaschek, Patrick and Lilienfeld (2011), Psychopathic personality: bridging the gap between scientific evidence and public policy", "url": "https://doi.org/10.1177/1529100611426706", "why": "The major review comparing research findings with popular beliefs." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, personality disorders section", "url": "https://openstax.org/books/psychology-2e", "why": "A free introduction. Hare's Without Conscience (1999) is a fuller popular account but is not free." },
+    { "kind": "Lecture", "title": "Open Yale PSYC 110, lecture 19: Mental illness, part II", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-19", "why": "The nearest free lecture: a broad 2007 section on personality disorders. No free lecture specifically on psychopathy was found." }
+  ]
+}

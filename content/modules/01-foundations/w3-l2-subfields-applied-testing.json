@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which description fits a psychiatrist?",
+      "options": [
+        "A medical doctor who specialises in mental illness and can prescribe medicines",
+        "Always a researcher with a doctorate in psychology",
+        "The same as a counsellor",
+        "A philosopher who studies the mind"
+      ],
+      "answer": 0,
+      "explain": "Psychiatrists are medical doctors. Psychologists usually hold a doctorate in psychology, and counsellors may have master's-level or other training. Exact rules vary by country."
+    },
+    {
+      "id": "q2",
+      "q": "What was Binet and Simon's 1905 scale originally for?",
+      "options": [
+        "Comparing the intelligence of different countries",
+        "Selecting army officers",
+        "Identifying children who needed extra help at school",
+        "Hiring factory workers"
+      ],
+      "answer": 2,
+      "explain": "It was a practical tool to find struggling schoolchildren. Binet warned that intelligence was not a single fixed quantity."
+    },
+    {
+      "id": "q3",
+      "q": "A psychologist studies how to design interviews that pick the best job applicants. Which subfield and which kind of research is this?",
+      "options": [
+        "Developmental, basic research",
+        "Industrial-organisational, applied research",
+        "Cognitive, basic research",
+        "Forensic, applied research"
+      ],
+      "answer": 1,
+      "explain": "Hiring is I-O territory, and solving a practical problem makes it applied research. The same psychologist might also ask basic questions about what makes teams work."
+    },
+    {
+      "id": "q4",
+      "q": "What did Lewis and colleagues (2011) conclude about Morton's skull measurements?",
+      "options": [
+        "Morton had faked most of his data, as Gould said",
+        "Skulls cannot be measured reliably",
+        "Morton's published values were largely accurate and he did not manipulate his data, contrary to Gould",
+        "Gould was right on every point"
+      ],
+      "answer": 2,
+      "explain": "Only 7 of the 308 remeasured skulls differed significantly. Weisberg and others reply that Gould's broader critique still holds, so the dispute continues."
+    },
+    {
+      "id": "q5",
+      "q": "In the test-bias simulation, why does a score gap appear between two groups of equal ability?",
+      "options": [
+        "Because one group tried harder",
+        "Because some items rely on knowledge one group has had less chance to learn",
+        "Because the groups were different sizes",
+        "Because ability always differs between groups"
+      ],
+      "answer": 1,
+      "explain": "The model gives both groups the same ability. The gap comes from the items, which is a problem of validity: the test is partly measuring exposure, not only ability."
+    }
+  ],
+  "written": {
+    "prompt": "Explain how an intelligence test could be useful, and how it could be misused. Use the history in this lesson as your examples.",
+    "guidance": "A good answer gives a useful purpose, such as Binet's aim of identifying children who need extra help at school. It then describes a misuse, such as using army test scores to argue for immigration restriction or sterilisation, and explains why that use was flawed: scores depend on education, language and test conditions, so they may not measure what they claim. Strong answers make the general point that a test is valid or invalid for a particular purpose, and mention that critiques of bias, like Gould's, also need checking."
+  },
+  "cards": [
+    { "id": "c1", "front": "Basic versus applied research?", "back": "Seeking general knowledge versus solving a practical problem. The line is blurry and findings flow both ways." },
+    { "id": "c2", "front": "What does a cognitive psychologist study?", "back": "Attention, memory, language and reasoning." },
+    { "id": "c3", "front": "What is I-O psychology?", "back": "Industrial-organisational psychology: psychology applied to work, hiring and teams." },
+    { "id": "c4", "front": "Psychologist, psychiatrist, counsellor: the key difference?", "back": "Psychologist: usually a doctorate in psychology. Psychiatrist: a medical doctor who can prescribe. Counsellor: master's-level or other training. Rules vary by country." },
+    { "id": "c5", "front": "Who built the first practical intelligence test, when, and why?", "back": "Binet and Simon, 1905: a 30-item scale to identify children who needed extra help at school." },
+    { "id": "c6", "front": "Galton and \"nature and nurture\"?", "back": "He popularised the pairing in the 1870s (it is in the title of his 1874 book). Whether he coined it is unconfirmed." },
+    { "id": "c7", "front": "What were the Army Alpha and Beta tests?", "back": "US Army intelligence tests in the First World War, given to about 1.7 million men, later used in arguments for immigration restriction and eugenics." },
+    { "id": "c8", "front": "What did Lewis and colleagues (2011) examine and find?", "back": "Whether Morton's skull data were biased as Gould claimed. Of 308 skulls remeasured, only 7 differed significantly; they concluded Morton did not manipulate data. Still disputed." }
+  ],
+  "reflection": "Think of a test or score that has been used to judge you: an exam, an aptitude test, a credit score. What was it good at measuring, and what did it miss about you?",
+  "deeper": [
+    { "kind": "Paper", "title": "Lewis and colleagues (2011), The mismeasure of science", "url": "https://doi.org/10.1371/journal.pbio.1001071", "why": "Open access. A clear example of re-checking a famous claim about bias." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, section 1.3: Contemporary psychology", "url": "https://openstax.org/books/psychology-2e/pages/1-3-contemporary-psychology", "why": "A free overview of the subfields of psychology." },
+    { "kind": "Video", "title": "Crash Course Psychology #23: Controversy of Intelligence", "url": "https://thecrashcourse.com/courses/controversy-of-intelligence-crash-course-psychology-23/", "why": "Covers the history of IQ testing and eugenics. A partial fit: it does not name Binet or the Army tests. No free lecture on the subfields was found." }
+  ]
+}

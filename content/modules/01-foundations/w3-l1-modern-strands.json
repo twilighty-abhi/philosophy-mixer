@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What does the biopsychosocial model propose?",
+      "options": [
+        "Only biology really matters in illness",
+        "Biological, psychological and social factors all need to be included to understand illness",
+        "Social factors matter more than biological ones",
+        "Psychology cannot study health"
+      ],
+      "answer": 1,
+      "explain": "Engel (1977) argued a purely biological model leaves things out. The model is a framework telling you where to look, not a precise theory of how much each factor matters."
+    },
+    {
+      "id": "q2",
+      "q": "Which perspective asks what problem a mental trait might have solved for our ancestors?",
+      "options": [
+        "Behavioural",
+        "Humanistic",
+        "Cognitive",
+        "Evolutionary"
+      ],
+      "answer": 3,
+      "explain": "The evolutionary perspective asks why a mechanism exists. Critics say some of its stories are hard to test."
+    },
+    {
+      "id": "q3",
+      "q": "What does \"levels of explanation\" mean?",
+      "options": [
+        "A behaviour can be explained at several levels, from neurons to culture, and these answer different questions",
+        "Only the lowest level, neurons, gives a real explanation",
+        "Psychology has easy and hard levels of study",
+        "Each person has a level of understanding"
+      ],
+      "answer": 0,
+      "explain": "Explanations at different levels are not rivals. A hormone explanation and a cultural explanation can both be true of the same sleepless night."
+    },
+    {
+      "id": "q4",
+      "q": "A researcher says: \"Now that we have found the brain area involved, we don't need to talk about beliefs.\" Which view is this?",
+      "options": [
+        "The biopsychosocial model",
+        "Reductionism",
+        "Functionalism",
+        "The sociocultural perspective"
+      ],
+      "answer": 1,
+      "explain": "Reductionism holds that higher-level facts can be fully explained by lower-level ones. Many psychologists accept that lower levels constrain higher ones but argue higher-level explanations are still needed."
+    },
+    {
+      "id": "q5",
+      "q": "What is a \"just-so story\" criticism?",
+      "options": [
+        "That a study used too few participants",
+        "That an explanation sounds plausible as an account of the past but cannot be tested",
+        "That a theory is too complicated",
+        "That a finding only applies to children"
+      ],
+      "answer": 1,
+      "explain": "The criticism is aimed at some evolutionary explanations: a neat story about ancestors can be easy to invent and hard to check."
+    }
+  ],
+  "written": {
+    "prompt": "Pick a behaviour, such as procrastination, and explain it from two different perspectives. Say what each one adds, and whether the two explanations compete or work at different levels.",
+    "guidance": "A good answer names two perspectives and gives a specific explanation from each (for example behavioural: avoiding the task brings relief that reinforces avoidance; cognitive: the task is seen as huge and vague). It says what question each answers and what each leaves out, and recognises that explanations at different levels usually complement rather than contradict each other. Strong answers suggest what evidence or method each perspective would use to test its explanation."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is a perspective in psychology?", "back": "A standing way of asking questions about behaviour, with its own typical methods." },
+    { "id": "c2", "front": "What does the biological perspective study, and with what methods?", "back": "Brain, neurotransmitters, hormones and genes; using imaging, lesion studies, drug studies and genetics." },
+    { "id": "c3", "front": "What does evolutionary psychology ask?", "back": "What problem a mental trait might have helped ancestors solve (for example Tooby and Cosmides)." },
+    { "id": "c4", "front": "What is the biopsychosocial model, and who proposed it?", "back": "Explanations of illness should include biological, psychological and social factors. Engel, 1977." },
+    { "id": "c5", "front": "Is the biopsychosocial model a testable theory?", "back": "Not really. It is a framework that tells you where to look, not what you will find." },
+    { "id": "c6", "front": "What is reductionism?", "back": "The view that higher-level facts can be fully explained by lower-level ones." },
+    { "id": "c7", "front": "Why are different levels of explanation not rivals?", "back": "They answer different questions, so several can be true of the same behaviour." },
+    { "id": "c8", "front": "What does the sociocultural perspective add?", "back": "The role of social context, groups, norms and culture." }
+  ],
+  "reflection": "Think of something you did this week that you would like to understand better. Explain it through two lenses from this lesson. Which explanation would you have reached for first, and why do you think that is?",
+  "deeper": [
+    { "kind": "Paper", "title": "Engel (1977), The need for a new medical model: A challenge for biomedicine", "url": "https://doi.org/10.1126/science.847460", "why": "The paper that introduced the biopsychosocial model." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, section 1.3: Contemporary psychology", "url": "https://openstax.org/books/psychology-2e/pages/1-3-contemporary-psychology", "why": "A free textbook overview of the modern perspectives." },
+    { "kind": "Lecture", "title": "Open Yale PSYC 110, lecture 2: Foundations: This Is Your Brain", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-2", "why": "Neuroscience as a perspective on mental life. It fits the biological lens only; no free lecture on the other perspectives or the biopsychosocial model was found." }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "A sign says: \"Every year, thousands of visitors take stones from this beach, damaging it.\" Which norms does it send?",
+      "options": [
+        "Only an injunctive norm: taking stones is wrong",
+        "Only a descriptive norm: lots of people take stones",
+        "An injunctive norm that taking stones is wrong, and a descriptive norm that many people do it",
+        "No norm at all, just information"
+      ],
+      "answer": 2,
+      "explain": "It disapproves of the behaviour (injunctive) while telling you that many people do it (descriptive). Focus theory warns that the descriptive message can work against the intended one."
+    },
+    {
+      "id": "q2",
+      "q": "What is pluralistic ignorance?",
+      "options": [
+        "When most people privately reject a norm but wrongly believe most others accept it",
+        "When a group does not know the official rules",
+        "When people copy the emotions of those around them",
+        "When a crowd loses its sense of individual identity"
+      ],
+      "answer": 0,
+      "explain": "Everyone misjudges everyone else. In Prentice and Miller's studies, students thought they were more uncomfortable with campus drinking than the average student, so a norm that few privately held stayed in place."
+    },
+    {
+      "id": "q3",
+      "q": "In the household energy study (Schultz and colleagues 2007), what happened to households already using less than average when told only the neighbourhood average?",
+      "options": [
+        "They cut their use even further",
+        "They used more energy, a boomerang effect",
+        "Nothing changed",
+        "They stopped reading the messages"
+      ],
+      "answer": 1,
+      "explain": "The descriptive norm pulled them up towards the average. Adding a message of approval for their low use removed the boomerang."
+    },
+    {
+      "id": "q4",
+      "q": "The Facebook study found effects between d = 0.001 and d = 0.02. What is the best interpretation?",
+      "options": [
+        "Facebook can strongly change people's moods",
+        "The study found no effect at all",
+        "The effects are large because the sample was huge",
+        "Feed content slightly shifted the words people posted; the effects are tiny per person and feelings were not measured"
+      ],
+      "answer": 3,
+      "explain": "A large sample makes small effects detectable, not large. The outcome was word use in posts, so the study cannot show that feelings themselves changed."
+    },
+    {
+      "id": "q5",
+      "q": "What was the main ethical objection to the Facebook emotional contagion study?",
+      "options": [
+        "Users had not given specific informed consent to take part in an experiment",
+        "The sample was too small to be useful",
+        "The study was carried out by students",
+        "The results were never published"
+      ],
+      "answer": 0,
+      "explain": "The authors argued that Facebook's Data Use Policy counted as consent. Many disagreed, and PNAS published an editorial expression of concern in July 2014."
+    }
+  ],
+  "written": {
+    "prompt": "A university wants to reduce heavy drinking. It plans a poster saying: \"Most students drink less than you think.\" Using the ideas of descriptive norms, injunctive norms, pluralistic ignorance and the boomerang effect, explain why this might help some students and backfire with others, and how the poster could be improved.",
+    "guidance": "A good answer explains that the poster corrects a descriptive norm that students tend to overestimate, as in pluralistic ignorance (Prentice and Miller; Borsari and Carey's meta-analysis of consistent self-other gaps). It notes that heavy drinkers may move down towards the true norm, but that light drinkers or non-drinkers could drift upwards, as in the boomerang effect in Schultz and colleagues' energy study. It suggests adding an injunctive message that approves of drinking little, and acknowledges that real-world results of norm campaigns are mixed."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is a descriptive norm?", "back": "A belief about what most people actually do." },
+    { "id": "c2", "front": "What is an injunctive norm?", "back": "A belief about what most people approve or disapprove of." },
+    { "id": "c3", "front": "What does the focus theory of normative conduct claim?", "back": "Norms guide behaviour mainly when they are salient, in focus at that moment (Cialdini, Reno and Kallgren 1990)." },
+    { "id": "c4", "front": "What is pluralistic ignorance?", "back": "Most people privately reject a norm but wrongly believe most others accept it." },
+    { "id": "c5", "front": "Prentice and Miller (1993): what did Princeton students believe about drinking?", "back": "That they were more uncomfortable with campus drinking practices than the average student." },
+    { "id": "c6", "front": "What is the boomerang effect of a descriptive norm message?", "back": "People already better than the average (such as low energy users) move towards it, doing worse. Adding an approval message removed it (Schultz and colleagues 2007)." },
+    { "id": "c7", "front": "What is emotional contagion?", "back": "The tendency to catch others' emotions, usually explained through mimicry of faces, voices and posture." },
+    { "id": "c8", "front": "Facebook study (Kramer and colleagues 2014): sample and effect sizes?", "back": "689,003 users for one week; effects between d = 0.001 and d = 0.02." },
+    { "id": "c9", "front": "Why can't the Facebook study show that emotions spread online?", "back": "It changed what people saw and measured words in their posts, not how they felt." }
+  ],
+  "reflection": "Pick a group you belong to: friends, colleagues, classmates. Name one thing you assume 'everyone' in it does or approves of. How do you actually know? Could this be a case where most people privately feel the way you do?",
+  "deeper": [
+    { "kind": "Paper", "title": "Kramer, Guillory and Hancock (2014), Experimental evidence of massive-scale emotional contagion through social networks", "url": "https://doi.org/10.1073/pnas.1320040111", "why": "Short and open access. Read it alongside the expression of concern to judge the effect sizes and the ethics for yourself." },
+    { "kind": "Paper", "title": "Schultz and colleagues (2007), The constructive, destructive, and reconstructive power of social norms", "url": "https://doi.org/10.1111/j.1467-9280.2007.01917.x", "why": "The household energy field experiment behind the boomerang effect. No free chapter or lecture on norms was found." }
+  ]
+}

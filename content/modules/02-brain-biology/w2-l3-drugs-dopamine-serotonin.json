@@ -1,0 +1,60 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What does an SSRI do at the synapse?",
+      "options": ["Blocks the reuptake of serotonin, leaving more in the cleft", "Blocks the release of dopamine", "Activates opioid receptors", "Destroys serotonin-releasing neurons"],
+      "answer": 0,
+      "explain": "SSRIs are selective serotonin reuptake inhibitors: they block the transporters that clear serotonin from the cleft. The other options describe other drug actions, or none."
+    },
+    {
+      "id": "q2",
+      "q": "A monkey receives a reward it fully expected. According to Schultz's recordings, what do its dopamine neurons do at that moment?",
+      "options": ["Fire a large burst", "Show little change", "Fall silent for several seconds", "Fire a burst only after a long delay"],
+      "answer": 1,
+      "explain": "A fully expected reward produces little change. The burst appears for unexpected reward, and a dip appears when an expected reward fails to arrive: the signature of a reward prediction error."
+    },
+    {
+      "id": "q3",
+      "q": "Which is the best-supported statement about the serotonin theory of depression?",
+      "options": ["It has been proven that low serotonin causes depression", "It is irrelevant, because SSRIs do not affect serotonin", "A simple low-serotonin cause is not supported by the best reviews, though the meaning of that is debated", "One 2022 paper alone has settled the question for good"],
+      "answer": 2,
+      "explain": "The simple deficit story was never established and is not supported by Moncrieff and colleagues' umbrella review. But one review does not settle everything, and critics argue it did not test modern serotonin accounts."
+    },
+    {
+      "id": "q4",
+      "q": "Naloxone reverses opioid overdose. What kind of drug is it?",
+      "options": ["An opioid agonist", "A dopamine agonist", "A reuptake inhibitor", "An opioid antagonist"],
+      "answer": 3,
+      "explain": "Naloxone occupies opioid receptors and blocks them, so opioid drugs cannot act. That makes it an antagonist, the opposite of an agonist such as morphine."
+    },
+    {
+      "id": "q5",
+      "q": "What did Cipriani and colleagues' 2018 network meta-analysis of 522 trials find?",
+      "options": ["No antidepressant beat placebo", "All 21 drugs beat placebo, with modest odds ratios from 1.37 to 2.13", "Only one drug beat placebo", "All drugs were equally effective, with an odds ratio of about 5"],
+      "answer": 1,
+      "explain": "Every drug beat placebo for response, with odds ratios from 1.37 (reboxetine) to 2.13 (amitriptyline): a real but modest average advantage, from evidence of moderate to very low certainty."
+    }
+  ],
+  "written": {
+    "prompt": "In four or five sentences, distinguish \"wanting\" from \"liking\" and explain why the difference matters for understanding addiction.",
+    "guidance": "A good answer defines liking as the pleasure of receiving a reward and wanting (incentive salience) as the motivational pull towards it; cites Berridge and Robinson's review, where rats with almost all dopamine removed from key areas still showed normal liking reactions but lost motivation to seek rewards; links dopamine more to wanting than liking; and explains that in addiction wanting can persist or grow while liking fades, so a person may crave a drug they no longer enjoy. It may mention that tolerance and adaptation add to this, and that the wanting account competes with others such as prediction error."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is an agonist?", "back": "A drug that activates a receptor (for example, morphine at opioid receptors)." },
+    { "id": "c2", "front": "What is an antagonist?", "back": "A drug that occupies a receptor and blocks it (for example, naloxone at opioid receptors, caffeine at adenosine receptors)." },
+    { "id": "c3", "front": "How do SSRIs act?", "back": "They block serotonin reuptake, leaving more serotonin in the cleft." },
+    { "id": "c4", "front": "How does cocaine act at the synapse?", "back": "It blocks dopamine transporters, so dopamine is not cleared from the cleft." },
+    { "id": "c5", "front": "What did Schultz's recordings from monkey dopamine neurons show?", "back": "A reward prediction error: burst for unexpected reward, little change for expected reward, dip when expected reward is omitted." },
+    { "id": "c6", "front": "What is incentive salience?", "back": "'Wanting': the motivational pull towards a reward, as distinct from 'liking' it." },
+    { "id": "c7", "front": "Why does tolerance occur?", "back": "The brain adapts to repeated use, for example by reducing receptors or changing release, so the same dose does less." },
+    { "id": "c8", "front": "What did the 2022 serotonin umbrella review conclude?", "back": "No consistent evidence that depression is associated with lowered serotonin activity (disputed in interpretation)." },
+    { "id": "c9", "front": "In Kirsch and colleagues (2008), when did the drug-placebo difference meet conventional clinical-significance criteria?", "back": "Only at the upper end of very severe depression, mainly because the placebo response was weaker there." }
+  ],
+  "reflection": "Think of a habit or craving of your own, perhaps your phone, a snack, a game. Does the wanting feel as strong as the liking, or stronger? What does the distinction between them change about how you see it?",
+  "deeper": [
+    { "kind": "Paper", "title": "Moncrieff and colleagues (2023), The serotonin theory of depression: a systematic umbrella review of the evidence", "url": "https://doi.org/10.1038/s41380-022-01661-0", "why": "Open access. Best read alongside a published critique, since its interpretation is disputed." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, 4.5 Substance Use and Abuse", "url": "https://openstax.org/books/psychology-2e/pages/4-5-substance-use-and-abuse", "why": "Free, beginner-level section on drugs. Its listing was confirmed but its content was not read for this course." },
+    { "kind": "Lecture", "title": "Sapolsky, Stanford Human Behavioral Biology, lecture 13: Advanced Neurology and Endocrinology", "url": "https://www.youtube.com/watch?v=kAfz0yAcOyQ", "why": "No free lecture specifically on drug action or the serotonin debate was found; this is the closest. Not watched for this course." }
+  ]
+}

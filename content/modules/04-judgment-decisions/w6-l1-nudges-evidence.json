@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which of these is a nudge?",
+      "options": [
+        "Banning sugary drinks in schools",
+        "A large tax on cigarettes",
+        "Enrolling employees in a pension plan automatically, with a simple way to opt out",
+        "A fine for not recycling"
+      ],
+      "answer": 2,
+      "explain": "A nudge changes how the choice is set up while leaving every option open and incentives mostly unchanged. Bans, taxes and fines remove options or change incentives."
+    },
+    {
+      "id": "q2",
+      "q": "After its published correction, what was the pooled effect in the Mertens and colleagues (2022) nudge meta-analysis, before any adjustment for publication bias?",
+      "options": [
+        "d = 0.04",
+        "d = 0.43",
+        "d = 0.62",
+        "d = 2.0"
+      ],
+      "answer": 1,
+      "explain": "The corrected unadjusted average was d = 0.43 (originally reported as 0.45). 0.04 is Maier and colleagues' bias-adjusted estimate, and 0.62 is the figure for defaults alone."
+    },
+    {
+      "id": "q3",
+      "q": "DellaVigna and Linos (2022) compared government nudge-unit trials with nudge papers in academic journals. What did they find?",
+      "options": [
+        "Nudge-unit effects were much smaller: 1.4 percentage points against 8.7",
+        "Nudge-unit effects were larger, because governments reach more people",
+        "The two were almost identical",
+        "Nudges in government trials backfired on average"
+      ],
+      "answer": 0,
+      "explain": "Nudge units averaged 1.4 percentage points and academic papers 8.7. About 70% of the gap was put down to selective publication made worse by low statistical power."
+    },
+    {
+      "id": "q4",
+      "q": "What is publication bias?",
+      "options": [
+        "Journals preferring famous authors",
+        "Studies with significant results being more likely to be published than studies that found nothing",
+        "Researchers refusing to publish replications",
+        "Deliberate faking of data"
+      ],
+      "answer": 1,
+      "explain": "When null results stay unpublished, the published record overstates the average effect, as the funnel simulation shows."
+    },
+    {
+      "id": "q5",
+      "q": "In Johnson and Goldstein's online experiment, 42% agreed to donate under opt-in, 82% under opt-out, and 79% with no default. What does the no-default figure suggest?",
+      "options": [
+        "That most people did not want to be donors",
+        "That opt-out systems force people to donate against their wishes",
+        "That defaults have no effect",
+        "That many people were willing to donate, and the opt-in form held them back"
+      ],
+      "answer": 3,
+      "explain": "When people had to make an active choice, most chose to donate. One reading is that the opt-in default, not unwillingness, kept consent low."
+    }
+  ],
+  "written": {
+    "prompt": "In four or five sentences, explain why defaults might change behaviour more reliably than information campaigns, and say what the bias-corrected evidence suggests about the average nudge.",
+    "guidance": "A good answer says that defaults require no effort or attention: doing nothing produces the default outcome, and people tend to stick with the pre-set option through inertia, effort and a sense that the default is a recommendation; that information campaigns require people to notice, understand and then act; that in the Mertens meta-analysis defaults had the largest effect (d = 0.62) and information smaller ones (0.34); and that after correcting for publication bias the average nudge effect shrinks sharply, possibly to near zero (Maier and colleagues: 0.04), with defaults a likely exception, and that nudge units at scale found 1.4 rather than 8.7 percentage points."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is choice architecture?", "back": "The way options are presented: order, defaults, wording and effort. There is no neutral design." },
+    { "id": "c2", "front": "What is a nudge?", "back": "A change in choice architecture that predictably alters behaviour without forbidding options or changing incentives much." },
+    { "id": "c3", "front": "What is the default effect?", "back": "The tendency to stay with the pre-set option." },
+    { "id": "c4", "front": "Johnson and Goldstein (2003): consent in opt-in versus opt-out countries?", "back": "Opt-in about 4% to 28%; opt-out about 86% to 99.98%. Nearly 60 points apart, no overlap." },
+    { "id": "c5", "front": "Madrian and Shea (2001): pension participation before and after automatic enrolment?", "back": "37.4% before, 85.9% after, at one large US company." },
+    { "id": "c6", "front": "Mertens and colleagues' corrected pooled nudge effect, and what it ignores?", "back": "d = 0.43 (corrected from 0.45), not adjusted for publication bias." },
+    { "id": "c7", "front": "Maier and colleagues' bias-adjusted average nudge effect?", "back": "0.04 (95% interval 0.00 to 0.14). They concluded no evidence remains for an average effect; disputed." },
+    { "id": "c8", "front": "DellaVigna and Linos (2022): nudge units versus academic papers?", "back": "1.4 versus 8.7 percentage points, across 126 trials and 23 million people. About 70% of the gap from selective publication." },
+    { "id": "c9", "front": "What is publication bias?", "back": "Significant results get published more often than null ones, so the published average overstates the effect." }
+  ],
+  "reflection": "Look at one choice you made this week that came with a default: a subscription that renewed, a pre-ticked box, the first option on a menu. Did you choose it, or did you just not change it? Which defaults in your life would you set differently if you made the choice afresh?",
+  "deeper": [
+    { "kind": "Paper", "title": "DellaVigna and Linos (2022), RCTs to scale: comprehensive evidence from two nudge units", "url": "https://doi.org/10.3982/ECTA18709", "why": "The clearest test of what nudges achieve when every result is counted, not just the published ones." },
+    { "kind": "Book", "title": "Thaler and Sunstein, Nudge (2008)", "why": "The book that made nudges famous. No free legal copy is known." },
+    { "kind": "Text", "title": "Noba, Judgment and Decision Making (Bazerman)", "url": "https://nobaproject.com/modules/judgment-and-decision-making", "why": "A free textbook module that covers defaults for retirement saving and organ donation. No free lecture on nudges was found." }
+  ]
+}

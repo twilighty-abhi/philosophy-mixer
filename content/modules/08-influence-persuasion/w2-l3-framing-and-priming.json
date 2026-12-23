@@ -1,0 +1,83 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What is equivalence framing?",
+      "options": [
+        "Presenting different facts to different audiences",
+        "Describing logically identical options in different words, such as gains versus losses",
+        "Adding emotional images to a message",
+        "Removing options until only one is left"
+      ],
+      "answer": 1,
+      "explain": "Equivalence frames describe the same outcome in different words. Emphasis framing, by contrast, spotlights different considerations, so the content is not identical."
+    },
+    {
+      "id": "q2",
+      "q": "Why did the elderly-priming walking study fail to replicate, according to Doyen and colleagues (2012)?",
+      "options": [
+        "The corridors were a different length",
+        "The original was shown to be fraudulent",
+        "With automatic timing there was no effect, and slower walking appeared only when experimenters expected it",
+        "The participants forgot the words too quickly"
+      ],
+      "answer": 2,
+      "explain": "Infrared timing with 120 students found no effect. In a second experiment the effect appeared only when experimenters had been led to expect slow walking, pointing to experimenter expectations rather than the prime."
+    },
+    {
+      "id": "q3",
+      "q": "How did gain-loss framing fare in the Many Labs projects?",
+      "options": [
+        "It replicated, though in Many Labs 2 only about half as strongly as the original",
+        "It failed in both projects",
+        "It was not tested",
+        "It reversed direction"
+      ],
+      "answer": 0,
+      "explain": "Framing replicated in Many Labs 1 (d about 0.6) and Many Labs 2, where it was about half the original strength. Real but moderate."
+    },
+    {
+      "id": "q4",
+      "q": "What did the Registered Replication Report of \"professor\" priming (O'Donnell and colleagues 2018) find?",
+      "options": [
+        "A 13.1% advantage for professor primes, matching the original",
+        "A difference of 0.14% between professor and hooligan primes",
+        "That hooligan primes improved scores",
+        "That the study could not be run"
+      ],
+      "answer": 1,
+      "explain": "In the main analysis of 23 labs and 4,493 people, the difference was 0.14%, against 13.1% in the original. The 13.1% is the original claim, not the replication."
+    },
+    {
+      "id": "q5",
+      "q": "An advert says a product is \"95% fat-free\". Which response best resists the frame?",
+      "options": [
+        "Assume the claim is false",
+        "Restate it as \"5% fat\" and judge whether that suits you",
+        "Trust it, since numbers are objective",
+        "Look for a version of the advert with a celebrity"
+      ],
+      "answer": 1,
+      "explain": "Translating into the opposite frame removes the spin while keeping the fact. The number is probably true; the frame is what tilts your feeling about it."
+    }
+  ],
+  "written": {
+    "prompt": "Explain the difference between framing and behavioural priming as influence techniques, and why one has a much better replication record than the other. Then rewrite one news headline you have seen in both a gain frame and a loss frame, and say how a reader could resist whichever frame was chosen.",
+    "guidance": "A good answer explains that framing changes how the same facts are presented and that gain-loss framing replicated in Many Labs 1 and 2 (smaller than the original, small to moderate in Kühberger's meta-analysis). It explains that behavioural priming claims subtle concepts change complex behaviour, and that famous examples (walking speed, professor primes, money primes) failed in larger, preregistered or automatically measured replications, while a meta-analysis reporting a small average effect is disputed. It gives a headline in both frames and suggests translating into the opposite frame and asking what has been left out of the spotlight."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is equivalence framing?", "back": "The same facts in different words, usually as gains versus losses." },
+    { "id": "c2", "front": "What is emphasis framing?", "back": "Highlighting different considerations of an issue, such as cost versus freedom." },
+    { "id": "c3", "front": "Original result of the disease problem (Tversky and Kahneman 1981)?", "back": "72% chose the sure option when lives were framed as saved (N = 152); 22% when framed as lost (N = 155)." },
+    { "id": "c4", "front": "Replication status of gain-loss framing?", "back": "Replicated: Many Labs 1 (d about 0.6) and Many Labs 2 (about half the original strength)." },
+    { "id": "c5", "front": "What is semantic priming?", "back": "Faster processing of a related concept after exposure, such as recognising \"nurse\" faster after \"doctor\"." },
+    { "id": "c6", "front": "Replication status of the elderly walking-speed priming study?", "back": "Failed. Doyen and colleagues (2012) found no effect with automatic timing; an effect appeared only when experimenters expected it." },
+    { "id": "c7", "front": "What did Weingarten and colleagues (2016) find?", "back": "A small average effect of word primes on behaviour (d = 0.35, 133 studies). Disputed by sceptics." },
+    { "id": "c8", "front": "A resistance move for an equivalence frame?", "back": "Translate it into the opposite frame and see whether your choice changes." }
+  ],
+  "reflection": "Think of a choice you made recently where the information was presented as a gain or a loss: a discount, a health statistic, a warning. Restate it in the opposite frame. Would you have chosen differently?",
+  "deeper": [
+    { "kind": "Paper", "title": "Doyen and colleagues (2012), Behavioral priming: It's all in the mind, but whose mind?", "url": "https://doi.org/10.1371/journal.pone.0029081", "why": "Open access, and a vivid example of how a replication was designed to rule out experimenter expectations." },
+    { "kind": "Book", "title": "Kahneman, Thinking, Fast and Slow, chapters on priming and framing", "why": "The source of the popular account. Kahneman later cautioned about the priming chapter, so read it alongside this lesson. No free legal copy was confirmed." }
+  ]
+}

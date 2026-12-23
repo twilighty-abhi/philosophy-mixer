@@ -1,0 +1,136 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What are the four processes in Bandura's social learning theory?",
+      "options": [
+        "Reward, punishment, extinction, recovery",
+        "Attention, retention, reproduction, motivation",
+        "Encoding, storage, retrieval, forgetting",
+        "Sense, think, feel, act"
+      ],
+      "answer": 1,
+      "explain": "Watching turns into doing only if you notice the model, remember what it did, are able to do it, and have a reason to. The other options are conditioning and memory terms."
+    },
+    {
+      "id": "q2",
+      "q": "A child sees an older sibling praised for sharing, and starts sharing more. What is this called?",
+      "options": [
+        "Vicarious reinforcement",
+        "Negative reinforcement",
+        "Spontaneous recovery",
+        "A demand characteristic"
+      ],
+      "answer": 0,
+      "explain": "Seeing a model's behaviour rewarded makes you more likely to perform it yourself. That is vicarious reinforcement. It affects whether you show what you learned."
+    },
+    {
+      "id": "q3",
+      "q": "Which is a fair criticism of the Bobo doll studies?",
+      "options": [
+        "They had no control group",
+        "They were done on animals",
+        "The doll is designed to be hit and the setting was artificial, so imitating play may not reflect real aggression",
+        "No children were actually studied"
+      ],
+      "answer": 2,
+      "explain": "There was a control group of 24, and the participants were 72 nursery-age children. The real concerns are the punching-toy doll, the artificial setting, the gap between play and real aggression, and demand characteristics."
+    },
+    {
+      "id": "q4",
+      "q": "What did Oostenbroek and colleagues (2016) find when they tested 106 infants at 1, 3, 6 and 9 weeks?",
+      "options": [
+        "Strong imitation from the first week",
+        "Imitation only of tongue movements",
+        "Imitation appeared at exactly 6 weeks",
+        "No evidence of imitation: gestures were as likely after control models as after matching ones"
+      ],
+      "answer": 3,
+      "explain": "Infants were as likely to produce a gesture after a control model as after the matching one. Earlier positive findings appeared only in limited slices of the data, not overall."
+    },
+    {
+      "id": "q5",
+      "q": "Which statement about mirror neurons is best supported?",
+      "options": [
+        "They are cells in monkey premotor cortex that fire both when acting and when seeing the same action, but their role in understanding actions is disputed",
+        "They have been shown to be the basis of human empathy",
+        "They explain how children learn language",
+        "They do not exist"
+      ],
+      "answer": 0,
+      "explain": "The cells are real. Hickok (2009) argued that evidence for the action-understanding theory is lacking in monkeys and that human evidence argues against it. Claims about empathy and language go far beyond the data."
+    }
+  ],
+  "written": {
+    "prompt": "Why is \"mirror neurons explain empathy\" a bigger claim than the evidence supports? Answer in four or five sentences.",
+    "guidance": "A good answer says what mirror neurons are (cells first found in monkey premotor cortex that fire both when acting and when watching the same action); notes that even the narrower theory that they underlie action understanding is disputed, with Hickok (2009) arguing the monkey evidence is lacking and the human evidence argues against it; explains that empathy involves far more than recognising an action, so the jump from 'fires when watching' to 'explains empathy' is large; and concludes that the empathy claim is speculation beyond the data, while the debate about their function continues."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "front": "What is observational learning?",
+      "back": "Learning by watching others (a model), without being rewarded directly yourself."
+    },
+    {
+      "id": "c2",
+      "front": "What did Bandura, Ross and Ross (1961) find?",
+      "back": "Children who saw an adult act aggressively towards a Bobo doll were more likely to copy its specific acts, including novel ones."
+    },
+    {
+      "id": "c3",
+      "front": "Who took part in the 1961 Bobo doll study?",
+      "back": "72 children (36 boys, 36 girls) from the Stanford University nursery school, aged 37 to 69 months."
+    },
+    {
+      "id": "c4",
+      "front": "What are Bandura's four processes?",
+      "back": "Attention, retention, reproduction, motivation."
+    },
+    {
+      "id": "c5",
+      "front": "What is vicarious reinforcement?",
+      "back": "Seeing a model rewarded, which makes you more likely to perform what you learned."
+    },
+    {
+      "id": "c6",
+      "front": "What is a demand characteristic?",
+      "back": "A cue that leads participants to guess what the experimenter wants and act accordingly."
+    },
+    {
+      "id": "c7",
+      "front": "What did Meltzoff and Moore (1977) report?",
+      "back": "That infants 12 to 21 days old imitated facial and manual gestures. The claim is now disputed."
+    },
+    {
+      "id": "c8",
+      "front": "What did Oostenbroek and colleagues (2016) find?",
+      "back": "In 106 infants tested from 1 to 9 weeks, no evidence of neonatal imitation."
+    },
+    {
+      "id": "c9",
+      "front": "What are mirror neurons?",
+      "back": "Cells, first found in monkey premotor cortex, that fire both when acting and when seeing the same action done by another."
+    }
+  ],
+  "reflection": "Think of a habit, phrase or skill you picked up from someone else without anyone teaching you. Who was the model, and which of the four steps made it stick? Is there something you have learned by watching but never actually done, and why not?",
+  "deeper": [
+    {
+      "kind": "Paper",
+      "title": "Oostenbroek and colleagues (2016), Comprehensive longitudinal study challenges the existence of neonatal imitation in humans",
+      "url": "https://doi.org/10.1016/j.cub.2016.03.047",
+      "why": "The large longitudinal test of newborn imitation."
+    },
+    {
+      "kind": "Chapter",
+      "title": "OpenStax Psychology 2e, chapter 6: Learning (observational learning section)",
+      "url": "https://openstax.org/books/psychology-2e/pages/6-introduction",
+      "why": "A free textbook chapter including observational learning."
+    },
+    {
+      "kind": "Video",
+      "title": "Crash Course Psychology #12, The Bobo Beatdown",
+      "url": "https://thecrashcourse.com/courses/the-bobo-beatdown-crash-course-psychology-12/",
+      "why": "A short episode on learning through observation. It predates some replication findings, and whether it covers the critiques was not confirmed. No free lecture on neonatal imitation or mirror neurons was found."
+    }
+  ]
+}

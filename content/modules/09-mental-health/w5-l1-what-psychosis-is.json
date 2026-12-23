@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which is the best definition of a hallucination?",
+      "options": [
+        "A belief that stays fixed despite strong evidence against it",
+        "Speech that drifts until it is hard to follow",
+        "A perception with no outside source",
+        "A loss of motivation and drive"
+      ],
+      "answer": 2,
+      "explain": "A hallucination is a perception without an outside source, such as hearing a voice when no one is speaking. A fixed belief is a delusion, drifting speech is disorganised thinking, and lost motivation is a negative symptom."
+    },
+    {
+      "id": "q2",
+      "q": "Why are hallucinations and delusions called \"positive\" symptoms?",
+      "options": [
+        "They are added to normal experience",
+        "They are less harmful than other symptoms",
+        "They respond best to an optimistic attitude",
+        "They are the mildest form of psychosis"
+      ],
+      "answer": 0,
+      "explain": "\"Positive\" means present or added, not good. Negative symptoms are the things taken away, such as expression and motivation."
+    },
+    {
+      "id": "q3",
+      "q": "A friend says that because surveys find about 5 percent of ordinary people report psychotic-like experiences, 5 percent of people must have a psychotic disorder. What is wrong with this?",
+      "options": [
+        "Nothing; the two figures measure the same thing",
+        "The surveys only included patients",
+        "Most of these experiences are brief and pass, and disorder depends on distress, persistence and loss of function",
+        "The true figure for experiences is under 0.1 percent"
+      ],
+      "answer": 2,
+      "explain": "Roughly 75 to 90 percent of these experiences were transitory in follow-up data. Lifetime risk of schizophrenia is about 0.7 percent, far lower than the rate of passing experiences."
+    },
+    {
+      "id": "q4",
+      "q": "In Fazel and colleagues' 2009 meta-analysis, what happened to the raised odds of violence when substance misuse was taken into account?",
+      "options": [
+        "The odds were much higher in people with no substance misuse",
+        "Most of the excess was in people who also misused substances",
+        "Substance misuse made no difference",
+        "The odds fell below those of the general population"
+      ],
+      "answer": 1,
+      "explain": "The odds ratio was 2.1 without substance misuse and 8.9 with it, similar to the risk from substance misuse alone."
+    },
+    {
+      "id": "q5",
+      "q": "Which is the strongest reason to be cautious about using Rosenhan's 1973 study as evidence that diagnosis is meaningless?",
+      "options": [
+        "It was published in a minor journal",
+        "Pseudopatients were never admitted",
+        "It is small and disputed, and spotting a deliberate fake is a different question from whether diagnosis is reliable and valid",
+        "It was later replicated with the opposite result"
+      ],
+      "answer": 2,
+      "explain": "It had eight pseudopatients, its records have been questioned, and Spitzer argued its main result does not bear on reliability or validity. There is no formal replication either way."
+    }
+  ],
+  "written": {
+    "prompt": "In four or five sentences, explain why a single unusual experience, such as hearing your name called in an empty room, does not on its own mean that someone has a psychotic disorder.",
+    "guidance": "A good answer says that brief psychotic-like experiences are fairly common in the general population (median about 5 percent) and that most are transitory; describes the continuum view; names the factors that distinguish a disorder (distress, frequency, persistence, loss of function); notes that diagnosis of schizophrenia requires a lasting disturbance with real impairment; and may add that the continuum interpretation is itself debated."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is psychosis?", "back": "A state of lost contact with shared reality. A set of experiences that can occur in many conditions, not a single disease." },
+    { "id": "c2", "front": "Hallucination versus delusion?", "back": "A hallucination is a perception with no outside source. A delusion is a fixed belief that holds against strong evidence and is not shared by the person's culture." },
+    { "id": "c3", "front": "What does \"positive\" mean in \"positive symptoms\"?", "back": "Added to experience (present), not good." },
+    { "id": "c4", "front": "Name two negative symptoms.", "back": "Any two of: flat emotional expression, little speech, lost motivation, social withdrawal." },
+    { "id": "c5", "front": "Is schizophrenia the same as split personality?", "back": "No. It involves disturbed perception, belief and thought. Multiple identities belong to dissociative identity disorder." },
+    { "id": "c6", "front": "What does the psychosis continuum view claim?", "back": "Psychotic experiences vary by degree across the population, from common and mild to rare and severe. Disorder depends on distress, frequency, persistence and impairment." },
+    { "id": "c7", "front": "Median lifetime risk of schizophrenia in McGrath's 2008 review?", "back": "7.2 per 1,000 people, about 0.7 percent, with big differences between places." },
+    { "id": "c8", "front": "Violence odds ratio in schizophrenia without versus with substance misuse (Fazel 2009)?", "back": "2.1 without, 8.9 with." },
+    { "id": "c9", "front": "Main weaknesses of Rosenhan's 1973 study?", "back": "Only eight pseudopatients; doubts about its records (Cahalan 2019); and Spitzer's point that spotting a fake says little about diagnostic reliability and validity." }
+  ],
+  "reflection": "Think about how psychosis or schizophrenia is shown in a film, series or news story you remember. Which of the myths in this lesson did it lean on, and what would a more accurate version have shown?",
+  "deeper": [
+    { "kind": "Paper", "title": "Rosenhan (1973), On being sane in insane places", "url": "https://www.science.org/doi/10.1126/science.179.4070.250", "why": "The original study. Read it alongside the critiques in this lesson." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, Psychological disorders (schizophrenia section)", "url": "https://openstax.org/books/psychology-2e", "why": "A free textbook chapter covering the symptoms and diagnosis." },
+    { "kind": "Lecture", "title": "Robert Sapolsky, Stanford Human Behavioral Biology, lecture 24: Schizophrenia", "url": "https://www.youtube.com/watch?v=nEnklxGAmak", "why": "A vivid lecture on the illness. Recorded in 2010, so it predates recent genetic findings." },
+    { "kind": "Lecture", "title": "Open Yale PSYC 110, lecture 19: Mental illness, part II", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-19", "why": "Covers schizophrenia, dissociative disorders and personality disorders (2007)." }
+  ]
+}

@@ -187,7 +187,7 @@ export function AnchoringLab() {
       </Intro>
 
       <Card>
-        <Stage stageRef={stageRef} label="Anchoring task" height={300}>
+        <Stage stageRef={stageRef} label="Anchoring task" interactive height={300}>
           <div className="flex w-full max-w-xl flex-col items-center gap-4 px-6 text-center">
             {current && (
               <>

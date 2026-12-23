@@ -36,6 +36,8 @@ The logic: going from fraternal to identical twins adds about half of the geneti
 twin-heritability-calculator
 ```
 
+Work through the three presets. In "genes only", identical twins (0.6) are exactly twice as alike as fraternal twins (0.3). That is the pattern you would expect if all the family resemblance came from shared genes, so the shared-environment estimate is zero. In "family only", both kinds of twin are equally alike (0.5 each). The identical twins' extra genetic sharing adds nothing, so the heritability estimate is zero and the resemblance is credited to the home they share. In every case, whatever makes even identical twins differ from each other (1 minus their correlation) is credited to the **non-shared environment**, along with measurement error.
+
 ```check
 {"id": "falconer", "q": "For a trait, identical twins correlate 0.6 and fraternal twins correlate 0.4. What is Falconer's estimate of heritability?", "options": ["0.2", "0.4", "0.6"], "answer": 1, "explain": "2 × (0.6 − 0.4) = 0.4. The difference between the twin types is 0.2, and doubling it gives the estimate."}
 ```
@@ -48,10 +50,12 @@ twin-heritability-calculator
 {"who": "Bouchard and colleagues", "year": "1990", "title": "Sources of human psychological differences: the Minnesota study of twins reared apart. Science", "method": "Twins (and triplets) separated in infancy and raised in different homes were brought together and assessed on many psychological measures, over about a week each.", "sample": "More than 100 sets of twins or triplets reared apart.", "result": "About 70% of the variation in IQ was associated with genetic variation. On personality, interests and attitudes, identical twins raised apart were about as similar as identical twins raised together.", "status": "mixed", "statusNote": "Consistent with the later large meta-analysis of twin studies. Critics have raised questions about how the twins were recruited and how fully they were separated; those criticisms were not checked for this course, so treat the exact figures with caution.", "href": "https://doi.org/10.1126/science.2218526"}
 ```
 
+Notice what the reared-apart design adds. Identical twins raised in different homes share their genes but not their family environment. If they turn out about as alike as identical twins raised together, then sharing a home added little extra similarity on those traits, at least within the range of homes the twins were placed in.
+
 ## What fifty years of twin studies show
 
 ```study
-{"who": "Polderman and colleagues", "year": "2015", "title": "Meta-analysis of the heritability of human traits based on fifty years of twin studies. Nature Genetics", "method": "A meta-analysis that pooled almost every twin study published over fifty years, across physical, medical and psychological traits.", "sample": "17,804 traits from 2,748 publications, covering 14,558,903 partly overlapping twin pairs.", "result": "Across all traits, the average reported heritability was 49%: about half the variation went with genetic differences and half with environmental ones. For 69% of traits, the twin correlations fitted a simple model in which genetic effects just add up.", "status": "replicated", "statusNote": "This is itself a summary of thousands of studies, and the broad pattern of moderate heritability across traits is consistent across them. Its numbers carry all the assumptions of the twin method described below.", "href": "https://doi.org/10.1038/ng.3285"}
+{"who": "Polderman and colleagues", "year": "2015", "title": "Meta-analysis of the heritability of human traits based on fifty years of twin studies. Nature Genetics", "method": "A meta-analysis that pooled twin studies published over fifty years, across a very wide range of traits.", "sample": "17,804 traits from 2,748 publications, covering 14,558,903 partly overlapping twin pairs.", "result": "Across all traits, the average reported heritability was 49%: about half the variation went with genetic differences and half with environmental ones. For 69% of traits, the twin correlations fitted a simple model in which genetic effects just add up, and the data did not fit substantial effects of shared environment or of genes interacting.", "status": "replicated", "statusNote": "This is itself a summary of thousands of studies, and the broad pattern of moderate heritability across traits is consistent across them. Its numbers carry all the assumptions of the twin method described below.", "href": "https://doi.org/10.1038/ng.3285"}
 ```
 
 ## What heritability means, exactly
@@ -85,10 +89,10 @@ Fact: Height and eyesight are both heritable, and both are changed by environmen
 The classic twin model rests on assumptions:
 
 - **The equal environments assumption.** Identical and fraternal twins share their environments to the same extent, where it matters for the trait.
-- **No assortative mating.** Parents do not pair up by resembling each other on the trait (if they do, fraternal twins share more than 50% of the relevant variants).
+- **No assortative mating.** Parents do not pair up by resembling each other on the trait.
 - **Additive genetic effects.** Genes simply add up, rather than interacting with each other.
 
-When these fail, the estimates are biased. The commonest criticism is that identical twins are treated more alike than fraternal twins: dressed alike, confused for each other, kept together. If so, part of their extra similarity is environmental, and Falconer's formula wrongly credits it to genes. Use the second part of the calculator above to see how fast that inflates the estimate. How large this bias is in practice is still argued over.
+When these fail, the estimates are biased. The commonest criticism is that identical twins are treated more alike than fraternal twins. If so, part of their extra similarity is environmental, and Falconer's formula wrongly credits it to genes. Use the second part of the calculator above to see how fast that inflates the estimate. How large this bias is in practice is still argued over.
 
 ```myth
 Myth: Twin studies prove that genes are destiny.
@@ -98,7 +102,7 @@ Fact: Twin studies show that genetic differences matter on average across a popu
 ## Heritability can change with circumstances
 
 ```study
-{"who": "Turkheimer and colleagues", "year": "2003", "title": "Socioeconomic status modifies heritability of IQ in young children. Psychological Science", "method": "IQ test scores of 7-year-old twins from a large US study, many from families near or below the poverty line, were analysed with a model that let the genetic and environmental shares vary with family socioeconomic status.", "sample": "7-year-old twins from the National Collaborative Perinatal Project.", "result": "In poor families, about 60% of the variation in IQ was associated with the shared environment and the genetic contribution was close to zero. In affluent families the result was roughly the reverse.", "status": "mixed", "statusNote": "Whether this pattern holds in other samples and other countries is not settled. Later replication results were not checked for this course.", "href": "https://doi.org/10.1046/j.0956-7976.2003.psci_1475.x"}
+{"who": "Turkheimer and colleagues", "year": "2003", "title": "Socioeconomic status modifies heritability of IQ in young children. Psychological Science", "method": "Intelligence test (WISC) scores of 7-year-old twins from a large research project, many from families near or below the poverty line, were analysed with a model that let the genetic and environmental shares vary with family socioeconomic status.", "sample": "7-year-old twins from the National Collaborative Perinatal Project.", "result": "In poor families, about 60% of the variation in IQ was associated with the shared environment and the genetic contribution was close to zero. In affluent families the result was roughly the reverse.", "status": "mixed", "statusNote": "Whether this pattern holds in other samples and other countries is not settled. Later replication results were not checked for this course.", "href": "https://doi.org/10.1046/j.0956-7976.2003.psci_1475.x"}
 ```
 
 ```viz bars
@@ -109,11 +113,11 @@ This is the point of the definition made concrete. The same trait, at the same a
 
 ## The laws of behaviour genetics
 
-In 2000 the psychologist Eric Turkheimer summed up the field in three "laws". Paraphrased:
+In 2000 Turkheimer summed up the field in three "laws". Paraphrased:
 
 1. All human behavioural traits are heritable.
 2. The effect of being raised in the same family is smaller than the effect of genes.
-3. A substantial portion of the variation in complex human behavioural traits is not accounted for by genes or families.
+3. A substantial portion of the variation is not accounted for by genes or families.
 
 In 2015 Chabris and colleagues added a **fourth law**: a typical behavioural trait is associated with very many genetic variants, each of which has a tiny effect. You will see why that matters in the next lesson.
 

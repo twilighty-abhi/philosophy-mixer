@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What is the main weakness of the argument from analogy for other minds?",
+      "options": [
+        "It has too many premises to check",
+        "It generalises from a single case, your own",
+        "It assumes what it sets out to prove",
+        "It cannot be stated clearly"
+      ],
+      "answer": 1,
+      "explain": "The argument links behaviour to mental states using only your own case, then extends that link to everyone else. One case is a very small sample for such a sweeping conclusion."
+    },
+    {
+      "id": "q2",
+      "q": "In the Maxi task, the chocolate is moved while Maxi is away. A typical 3-year-old says Maxi will look:",
+      "options": [
+        "Where Maxi left it",
+        "Where the chocolate really is now",
+        "Nowhere, because he will ask his mother",
+        "In both places at once"
+      ],
+      "answer": 1,
+      "explain": "Children of about 3 tend to answer from their own knowledge of where the chocolate is. From about 4 to 5, children tend to say Maxi will look where he believes it is."
+    },
+    {
+      "id": "q3",
+      "q": "Simulation theory says you understand other people mainly by:",
+      "options": [
+        "Applying an implicit set of rules about how minds work",
+        "Reading body language and nothing else",
+        "Imagining yourself in their position and using your own mind as a model of theirs",
+        "Asking them directly what they think"
+      ],
+      "answer": 2,
+      "explain": "Simulation theory uses your own mind as the model. The rival, theory-theory, says you apply an implicit theory. Hybrid views mix the two."
+    },
+    {
+      "id": "q4",
+      "q": "What is the current status of Onishi and Baillargeon's (2005) claim that 15-month-olds track false beliefs?",
+      "options": [
+        "Fully replicated in many labs",
+        "Proven false by a single study",
+        "Contested: replication attempts on related infant measures have often failed",
+        "It was about chimpanzees, not infants"
+      ],
+      "answer": 2,
+      "explain": "Several attempts to replicate related infant false-belief measures failed, though they tested related tasks rather than this exact one. The question is open, not settled either way."
+    },
+    {
+      "id": "q5",
+      "q": "A child passes every false-belief task you give her. What does this show?",
+      "options": [
+        "That she can predict behaviour from beliefs, which is a skill; whether she has experiences is a separate question",
+        "That she is conscious, which solves the problem of other minds",
+        "Nothing, because the task has never replicated",
+        "That simulation theory is true"
+      ],
+      "answer": 0,
+      "explain": "The task measures theory of mind, an empirical skill. The philosophical problem of other minds asks whether there is experience behind behaviour, and passing a test is still behaviour."
+    }
+  ],
+  "written": {
+    "prompt": "Explain why the argument from analogy is a weak defence of belief in other minds, and describe what most philosophers now put in its place. Is the replacement a proof?",
+    "guidance": "A good answer lays out the analogy argument (my behaviour goes with my mental states; others behave similarly; so they probably have similar mental states), and says the weakness is generalising from one case. It then explains inference to the best explanation: the hypothesis that others have minds explains their talk and behaviour better than rivals. It notes that this is a strong reason, not a proof, and may mention Chalmers's view that it is as good a solution as we are likely to get, or the Wittgensteinian alternative and its cost."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the problem of other minds?", "back": "The challenge of justifying belief that others have conscious mental states, when you only have direct access to your own." },
+    { "id": "c2", "front": "What is the argument from analogy?", "back": "My behaviour goes with my mental states; others behave similarly; so they probably have similar mental states. Associated with J. S. Mill." },
+    { "id": "c3", "front": "What is the main weakness of the argument from analogy?", "back": "It generalises from a single case: yourself." },
+    { "id": "c4", "front": "What is the usual modern defence of belief in other minds?", "back": "Inference to the best explanation: that others have minds explains their behaviour and language better than any rival hypothesis." },
+    { "id": "c5", "front": "What is theory of mind?", "back": "The ability to attribute mental states such as beliefs, desires and intentions to others, and to predict their behaviour from them." },
+    { "id": "c6", "front": "What does the false-belief task test?", "back": "Whether a child can predict someone's action from a belief that is untrue." },
+    { "id": "c7", "front": "At about what age do children pass the verbal false-belief task?", "back": "Around 4 to 5 years. Children of about 3 tend to answer with the object's real location." },
+    { "id": "c8", "front": "Theory-theory versus simulation theory?", "back": "Theory-theory: we use an implicit theory of minds. Simulation theory: we run our own mind as a model of the other person's." },
+    { "id": "c9", "front": "What question did Premack and Woodruff ask in 1978?", "back": "Does the chimpanzee have a theory of mind? Their paper coined the term." }
+  ],
+  "reflection": "Think of a time you were sure you knew what someone else was thinking, and were wrong. Were you answering from what they knew, or from what you knew? What does that suggest about how you read other minds?",
+  "deeper": [
+    { "kind": "Paper", "title": "Wimmer and Perner (1983), Beliefs about beliefs", "url": "https://doi.org/10.1016/0010-0277(83)90004-5", "why": "The original false-belief task, the starting point for decades of research on children's theory of mind." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, Other Minds", "url": "https://plato.stanford.edu/entries/other-minds/", "why": "A free, thorough guide to the analogy argument, inference to the best explanation and the other responses. No free lecture on other minds or false-belief tasks was found." }
+  ]
+}

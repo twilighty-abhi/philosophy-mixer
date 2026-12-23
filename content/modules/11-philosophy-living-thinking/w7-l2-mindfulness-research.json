@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What was MBCT designed to do?",
+      "options": [
+        "Treat chronic pain without medication",
+        "Prevent relapse in people with recurrent depression",
+        "Teach Buddhist doctrine in a secular setting",
+        "Improve attention in schoolchildren"
+      ],
+      "answer": 1,
+      "explain": "Segal, Williams and Teasdale built MBCT to prevent depressive relapse, on the idea that relapse is often set off by rumination. That remains the use with the strongest evidence."
+    },
+    {
+      "id": "q2",
+      "q": "Why is a waitlist control a weak comparison in mindfulness trials?",
+      "options": [
+        "It cannot separate the method from expectation, attention and group support",
+        "Waitlist groups always get worse on their own",
+        "Waitlist groups are usually much larger than treatment groups",
+        "It makes the trial too short to measure anything"
+      ],
+      "answer": 0,
+      "explain": "A waitlist group gets nothing for now, so any benefit in the mindfulness group could come from expecting to improve, a kind instructor or a weekly group. An active control matched for time and attention removes those explanations."
+    },
+    {
+      "id": "q3",
+      "q": "What did Kral and colleagues (2022) find in 218 adults randomised to MBSR, an active control or a waitlist?",
+      "options": [
+        "Large increases in grey matter after MBSR",
+        "Brain changes only in the active control group",
+        "No structural brain change from MBSR compared with either control",
+        "That MBSR shrank parts of the brain"
+      ],
+      "answer": 2,
+      "explain": "They found no change in grey matter volume, density or cortical thickness, and say they failed to replicate earlier findings such as Hölzel and colleagues 2011, which had 16 MBSR participants and 17 controls."
+    },
+    {
+      "id": "q4",
+      "q": "In the PREVENT trial, how did MBCT with support to taper antidepressants compare with staying on antidepressants over 24 months?",
+      "options": [
+        "MBCT was clearly better",
+        "MBCT was clearly worse",
+        "MBCT was tested only against a waitlist",
+        "There was no clear difference in time to relapse"
+      ],
+      "answer": 3,
+      "explain": "The hazard ratio was 0.89 with a 95% confidence interval of 0.67 to 1.18, which crosses 1. MBCT did about as well as staying on medication, not better."
+    },
+    {
+      "id": "q5",
+      "q": "What did Schlosser and colleagues' 2019 survey of 1,232 regular meditators find?",
+      "options": [
+        "About a quarter (25.6%) reported a particularly unpleasant experience they thought their practice may have caused",
+        "Unpleasant experiences happened only on retreats",
+        "Almost no one reported any unpleasant experience",
+        "Most people were seriously harmed by meditation"
+      ],
+      "answer": 0,
+      "explain": "315 of 1,232 (25.6%) reported such an experience. The survey did not measure severity or harm, so it cannot say how serious these experiences were."
+    }
+  ],
+  "written": {
+    "prompt": "A friend says: \"Mindfulness is scientifically proven. It reduces stress, rewires your brain and should be taught in every school.\" In four or five sentences, say which parts of this the evidence supports and which it does not.",
+    "guidance": "A good answer says that mindfulness programmes do produce modest improvements in anxiety, depression, distress and pain against no treatment or some controls; that the advantage shrinks or disappears against active programmes designed to help (Galante 2021, Goyal 2014); that the strongest evidence is specific, for MBCT in preventing relapse in recurrent depression (Kuyken 2016); that the large Kral 2022 trial found no structural brain change; and that the MYRIAD school trial of 8,376 students found no benefit and slightly worse scores for at-risk students. A strong answer mentions waitlist controls and expectancy."
+  },
+  "cards": [
+    { "id": "c1", "front": "How is mindfulness usually defined in research?", "back": "Paying attention to present experience, on purpose, without judging it (Kabat-Zinn's wording)." },
+    { "id": "c2", "front": "What are MBSR and MBCT?", "back": "MBSR: Kabat-Zinn's eight-week Mindfulness-Based Stress Reduction course (founded 1979). MBCT: mindfulness-based cognitive therapy, MBSR combined with cognitive therapy to prevent depressive relapse." },
+    { "id": "c3", "front": "What did Kuyken and colleagues' 2016 pooled analysis find for MBCT?", "back": "In 1,258 patients from 9 trials, lower relapse risk over 60 weeks: HR 0.69 vs no MBCT, 0.79 vs active treatments including antidepressants." },
+    { "id": "c4", "front": "What is a hazard ratio?", "back": "A comparison of how fast an event happens in two groups. 1 means no difference; below 1 means the event happens at a lower rate in the first group." },
+    { "id": "c5", "front": "What did Goyal and colleagues (2014) find across 47 trials?", "back": "Moderate evidence of small gains for anxiety (0.38), depression (0.30) and pain (0.33) at 8 weeks; no evidence meditation beat an active treatment." },
+    { "id": "c6", "front": "Why are active controls important in mindfulness trials?", "back": "They match time, attention and expectation, so any remaining benefit can be credited to the method itself." },
+    { "id": "c7", "front": "What did the MYRIAD school trial find?", "back": "In 84 schools and 8,376 students aged 11 to 13, at-risk students had slightly worse scores, small and not clinically relevant. No clear benefit." },
+    { "id": "c8", "front": "Does MBSR change brain structure, according to Kral and colleagues (2022)?", "back": "No. In 218 adults they found no change in grey matter volume, density or thickness against either control." },
+    { "id": "c9", "front": "How common were unpleasant meditation experiences in Schlosser and colleagues' 2019 survey?", "back": "25.6% of 1,232 regular meditators reported one they thought their practice may have caused. Severity was not measured." }
+  ],
+  "reflection": "Think of a wellbeing practice you use or have been told about. What kind of evidence do you actually have that it works for you, and what would a fair comparison look like?",
+  "deeper": [
+    { "kind": "Paper", "title": "Van Dam and colleagues (2018), Mind the hype: a critical evaluation and prescriptive agenda for research on mindfulness and meditation", "url": "https://doi.org/10.1177/1745691617709589", "why": "A widely cited critique of how mindfulness research is done and reported, with proposals for doing it better. No free lecture on mindfulness research was found." },
+    { "kind": "Book", "title": "Segal, Williams and Teasdale, Mindfulness-Based Cognitive Therapy for Depression", "url": "https://openlibrary.org/works/OL18592263W", "why": "The book by the developers of MBCT, explaining the thinking behind it." }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which question is the mind-body problem?",
+      "options": [
+        "How to treat mental illness",
+        "Whether animals feel pain",
+        "How mental things such as thoughts and feelings relate to physical things such as brains",
+        "Why human brains are so large"
+      ],
+      "answer": 2,
+      "explain": "The mind-body problem is about the relation between the mental and the physical. Treatment is a clinical question, animal pain is a different question (week 6), and brain size is biology."
+    },
+    {
+      "id": "q2",
+      "q": "Substance dualism holds that:",
+      "options": [
+        "Mind and body are two different kinds of thing that can each exist on their own",
+        "The mind is the brain",
+        "Only minds exist",
+        "There is one kind of stuff with two kinds of property"
+      ],
+      "answer": 0,
+      "explain": "Substance dualism says mind and body are two kinds of substance. \"The mind is the brain\" is the identity theory, \"only minds exist\" is idealism, and one stuff with two kinds of property is property dualism."
+    },
+    {
+      "id": "q3",
+      "q": "Descartes reasons: \"I can clearly conceive of my mind existing without my body, so they are really separable.\" Which is the standard objection to this step?",
+      "options": [
+        "Descartes could not really doubt his body",
+        "Being able to conceive of A without B does not prove A can exist without B",
+        "Minds are larger than bodies",
+        "The argument proves too little because it only covers humans"
+      ],
+      "answer": 1,
+      "explain": "Conceivability does not guarantee possibility. People could conceive of water without H2O, yet water is H2O."
+    },
+    {
+      "id": "q4",
+      "q": "What was Princess Elisabeth's objection in 1643?",
+      "options": [
+        "That Descartes had no evidence he was thinking",
+        "That minds cannot doubt",
+        "That God could not keep mind and body in step",
+        "That a mind with no size or place could not move a body, since moving something seems to need contact"
+      ],
+      "answer": 3,
+      "explain": "This is the interaction problem. If the mind is non-physical and unextended, it is unclear how it could push on anything physical."
+    },
+    {
+      "id": "q5",
+      "q": "Epiphenomenalism escapes part of the interaction problem. What does it give up in exchange?",
+      "options": [
+        "The idea that mental states cause anything",
+        "The idea that the brain causes mental states",
+        "The existence of the body",
+        "The existence of mental states"
+      ],
+      "answer": 0,
+      "explain": "Epiphenomenalism says the brain causes mental states but mental states cause nothing. So your pain would be real but would not make you wince."
+    }
+  ],
+  "written": {
+    "prompt": "Explain in four or five sentences why Princess Elisabeth's objection is hard for a Cartesian substance dualist to answer, and how one other form of dualism tries to avoid it.",
+    "guidance": "A good answer says that Descartes's mind has no size or place, while moving a body seems to need contact; that saying the two are united, or naming a meeting point such as the pineal gland, only moves the question; that causal closure adds a second difficulty, since physical events seem already fully caused; and that epiphenomenalism (the mind never acts on the body) or parallelism and occasionalism (no interaction, kept in step by God) avoid the question, each at a cost."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the mind-body problem?", "back": "The question of how mental things (thoughts, feelings, sensations, intentions) relate to physical things (brains, bodies, matter)." },
+    { "id": "c2", "front": "What is substance dualism?", "back": "The view that mind and body are two different kinds of substance: a non-physical mind and a physical body." },
+    { "id": "c3", "front": "What does the cogito show?", "back": "That thinking cannot be doubted while it is happening. \"I think, therefore I am.\"" },
+    { "id": "c4", "front": "What is the main objection to Descartes's step from \"I can conceive mind without body\" to \"they are separable\"?", "back": "Conceivability does not guarantee possibility: water without H2O was conceivable, yet water is H2O." },
+    { "id": "c5", "front": "Who raised the interaction objection to Descartes, and when?", "back": "Princess Elisabeth of Bohemia, in letters beginning in 1643." },
+    { "id": "c6", "front": "What is causal closure?", "back": "The claim that every physical event has a sufficient physical cause." },
+    { "id": "c7", "front": "What is property dualism?", "back": "One kind of stuff, but with two kinds of property: physical and mental. Most modern dualists hold this view." },
+    { "id": "c8", "front": "What is epiphenomenalism?", "back": "Mental states are caused by the brain but cause nothing themselves." },
+    { "id": "c9", "front": "What do parallelism and occasionalism say?", "back": "Mind and body never interact; they are kept in step by God (associated with Leibniz and Malebranche)." }
+  ],
+  "reflection": "Think of a moment today when a thought seemed to cause an action, such as deciding to stand up. Does it feel to you as if something non-physical pushed your body? Which of the views in this lesson best matches how it feels, and does how it feels count as evidence?",
+  "deeper": [
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, Dualism", "url": "https://plato.stanford.edu/entries/dualism/", "why": "A rigorous and readable map of every form of dualism." },
+    { "kind": "Chapter", "title": "Descartes, Discourse on Method, Part IV", "url": "https://www.gutenberg.org/ebooks/59", "why": "The short original version of the argument, free on Project Gutenberg." },
+    { "kind": "Lecture", "title": "Open Yale Courses PHIL 176, Death (Shelly Kagan), Lecture 2: The Nature of Persons: Dualism vs. Physicalism", "url": "https://oyc.yale.edu/philosophy/phil-176/lecture-2", "why": "A free lecture with video and transcript. Its fit is judged from the title; it was not watched for this course." }
+  ]
+}

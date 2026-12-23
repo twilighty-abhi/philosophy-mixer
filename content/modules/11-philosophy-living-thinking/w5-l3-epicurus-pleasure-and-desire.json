@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which of these did Epicurus count as natural and necessary desires?",
+      "options": [
+        "Fame and admiration",
+        "Food, shelter and friendship",
+        "Luxury food and fine wine",
+        "Power over others"
+      ],
+      "answer": 1,
+      "explain": "Food, shelter and friendship are needed for happiness and easy to satisfy. Luxury food is natural but unnecessary; fame and power are empty desires with no natural limit."
+    },
+    {
+      "id": "q2",
+      "q": "What does ataraxia mean?",
+      "options": [
+        "Intense bodily pleasure",
+        "Freedom from bodily pain",
+        "Tranquillity: freedom from mental disturbance",
+        "Fear of the gods"
+      ],
+      "answer": 2,
+      "explain": "Ataraxia is a calm, undisturbed mind. Freedom from bodily pain has its own name, aponia. Together they make up static pleasure."
+    },
+    {
+      "id": "q3",
+      "q": "How is the Brickman lottery study best described?",
+      "options": [
+        "A large randomised trial proving that money cannot buy happiness",
+        "A small interview study, measured at one time, suggesting adaptation is partial",
+        "Proof that nobody adapts to good or bad events",
+        "A study that has been completely overturned"
+      ],
+      "answer": 1,
+      "explain": "It interviewed 22 winners, 22 controls and 29 accident victims once each. Later long-term research supports adaptation to many events, but not full adaptation to all, so its status is mixed."
+    },
+    {
+      "id": "q4",
+      "q": "What did the 2023 collaboration by Killingsworth, Kahneman and Mellers conclude about income and day-to-day happiness?",
+      "options": [
+        "Happiness plateaus at about $75,000 for everyone",
+        "Income has no link with happiness at all",
+        "Only life evaluation rises with income",
+        "The plateau shows up only for the least happy people; for happier people wellbeing keeps rising with income"
+      ],
+      "answer": 3,
+      "explain": "The reanalysis confirmed flattening only for the least happy group. Among happier people wellbeing kept rising with log income, and it accelerated for the happiest. The 2010 plateau was overstated because of a ceiling effect."
+    },
+    {
+      "id": "q5",
+      "q": "Holt-Lunstad and colleagues (2010) found stronger social relationships went with higher survival odds. What can we conclude?",
+      "options": [
+        "There is a strong, consistent link, but the observational design cannot show that relationships cause longer life",
+        "Friendship has been proven to make people live longer",
+        "The link appears only in older people",
+        "The link disappears once initial health is taken into account"
+      ],
+      "answer": 0,
+      "explain": "The association held across age, sex, initial health and follow-up length in 148 studies. But the studies observed people rather than assigning them friends, so illness could reduce relationships as well as the reverse."
+    }
+  ],
+  "written": {
+    "prompt": "Pick one desire of your own that Epicurus would call empty (neither natural nor necessary). Explain why he would classify it that way, and describe how you could test, in your own life, whether letting it go would leave you calmer.",
+    "guidance": "A good answer names a desire with no natural limit (such as status, followers or ever more money) and links the classification to the idea that a desire without a stopping point cannot be satisfied and keeps you anxious. It then describes a simple personal test: a period of acting without chasing it, with some way of noticing calm or anxiety before and after. A strong answer adds the limits of such a test (no control, expectation) and notes that research on adaptation shows a mixed picture."
+  },
+  "cards": [
+    { "id": "c1", "front": "Where did Epicurus teach, and what was the school called?", "back": "On a property he bought in Athens. The school was called the Garden." },
+    { "id": "c2", "front": "What is ataraxia?", "back": "Tranquillity: freedom from disturbance in the mind." },
+    { "id": "c3", "front": "What is aponia?", "back": "Freedom from pain in the body." },
+    { "id": "c4", "front": "What are Epicurus's three kinds of desire?", "back": "Natural and necessary; natural but unnecessary; neither natural nor necessary (empty)." },
+    { "id": "c5", "front": "What is Epicurus's advice for each kind of desire?", "back": "Satisfy the natural and necessary, allow some of the natural but unnecessary, drop the empty ones." },
+    { "id": "c6", "front": "Who wrote On the Nature of Things (De Rerum Natura)?", "back": "Lucretius, a Roman poet of the first century BCE, setting out Epicurean physics and ethics." },
+    { "id": "c7", "front": "What is hedonic adaptation?", "back": "The tendency to drift back towards your usual level of happiness after good or bad events. It is real but partial, and varies by event." },
+    { "id": "c8", "front": "What did Holt-Lunstad and colleagues (2010) find?", "back": "Across 148 studies and 308,849 people, stronger social relationships went with 50% higher odds of survival (OR 1.50)." },
+    { "id": "c9", "front": "What did Kahneman and Deaton (2010) claim, and how was it revised?", "back": "Emotional wellbeing stopped rising beyond about $75,000. In 2023 the plateau was found only for the least happy people." }
+  ],
+  "reflection": "Make a quick list of five things you currently want. Sort them into Epicurus's three kinds. Which one costs you the most calm, and what would change if you held it more loosely?",
+  "deeper": [
+    { "kind": "Paper", "title": "Killingsworth, Kahneman and Mellers (2023), Income and emotional well-being: a conflict resolved", "url": "https://doi.org/10.1073/pnas.2208661120", "why": "A model of researchers who disagreed resolving a dispute openly, and the current best reading of the income question." },
+    { "kind": "Chapter", "title": "Stanford Encyclopedia of Philosophy, Epicurus", "url": "https://plato.stanford.edu/entries/epicurus/", "why": "Read the sections on pleasure and desire for the scholarly debate about kinetic and static pleasure." },
+    { "kind": "Lecture", "title": "Open Yale PHIL 176 (Shelly Kagan), Lecture 17: The Badness of Death, Part II", "url": "https://oyc.yale.edu/philosophy/phil-176/lecture-17", "why": "Kagan reads and reconstructs Epicurus's argument about death, useful for week 8. No free lecture on Epicurus's theory of pleasure was found." }
+  ]
+}

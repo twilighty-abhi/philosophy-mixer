@@ -16,6 +16,8 @@ So which is it? Are the public simply wrong? Or are they measuring something the
 
 Experts usually define risk as **expected harm**: the probability of something bad happening multiplied by how bad it would be. That gives one number, often deaths per year.
 
+To see what that definition does, compare two made-up hazards. Hazard A kills 1 person a year, every year, in separate accidents. Hazard B kills nobody for 99 years and then 100 people in a single disaster. Over a century, both kill 100 people, so on the expected-harm definition they are equally risky. Almost nobody feels that way. Hazard B is catastrophic, sudden and hard to imagine controlling, and that changes how it feels, even though the death count is the same.
+
 Ordinary people judge risk on many more dimensions. Is it voluntary or forced on me? Can I control it? Could it kill many people at once? Is it fair? Do I trust the people in charge of it? These are not the same question as "how many people will die", and treating them as if they were hides the real source of the disagreement.
 
 ## Mapping how people feel about hazards
@@ -99,6 +101,8 @@ Fact: The two sides use different definitions. Each can be right on its own term
 Myth: Dread always makes people overreact.
 Fact: Dread also shapes attention, regulation and trust, with mixed results. Sometimes it pushes people towards larger risks; sometimes it draws attention to hazards that deserve it.
 ```
+
+Seen this way, many arguments about risk are really arguments about which features should count. Someone who opposes a new technology may accept that its expected death toll is low and still object that the risk is imposed on them without consent, or that a single failure could be catastrophic. Pointing at the death count does not answer that objection, because it is about a different question.
 
 ## Using this
 

@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which statement is the first noble truth?",
+      "options": [
+        "Craving is the cause of suffering",
+        "Life contains dukkha, from pain to subtle restlessness",
+        "Suffering can end",
+        "The eightfold path leads to the end of suffering"
+      ],
+      "answer": 1,
+      "explain": "The first truth names dukkha. Craving as its cause is the second truth, its ending the third, and the eightfold path the fourth."
+    },
+    {
+      "id": "q2",
+      "q": "What does the no-self (anatta) teaching deny?",
+      "options": [
+        "That persons exist and act in any sense",
+        "That thoughts and feelings are real",
+        "That anything among the five aggregates is a permanent, unified, independent self",
+        "That people are responsible for what they do"
+      ],
+      "answer": 2,
+      "explain": "Anatta denies a permanent, unified, independent self. At the level of conventional truth, persons exist, act and are responsible."
+    },
+    {
+      "id": "q3",
+      "q": "A friend says: \"The Anattalakkhana argument proves there is no self.\" What is the main objection to that claim?",
+      "options": [
+        "The argument shows that no aggregate is the self, but not that no self exists anywhere",
+        "The argument was written by Hume, not the Buddha",
+        "The argument depends on a brain-imaging study",
+        "The argument accepts that the body is a permanent self"
+      ],
+      "answer": 0,
+      "explain": "Checking each aggregate and finding none is the self leaves open whether a self exists beyond them. Nyaya and Vedanta thinkers pressed this point, and the Buddhist Personalists accepted a kind of person."
+    },
+    {
+      "id": "q4",
+      "q": "Which is the fairest summary of Killingsworth and Gilbert (2010)?",
+      "options": [
+        "Mind-wandering was proven by experiment to cause unhappiness",
+        "Mind-wandering was rare except during boring activities",
+        "Mind-wandering was common, in 46.9% of samples, and went with lower happiness",
+        "Mind-wandering was usually pleasant"
+      ],
+      "answer": 2,
+      "explain": "Minds wandered often and wandering went with lower happiness. The study was observational, so it cannot prove cause, though time-lag analyses suggest wandering tended to come first."
+    },
+    {
+      "id": "q5",
+      "q": "How does traditional Buddhist mindfulness differ from secular mindfulness programmes?",
+      "options": [
+        "Secular programmes add rebirth and doctrine",
+        "In the tradition, mindfulness is one factor of the eightfold path, set within ethics and community; secular programmes isolate attention training",
+        "They are the same practice with different names",
+        "The tradition does not include mindfulness at all"
+      ],
+      "answer": 1,
+      "explain": "Mindfulness (sati) is one of eight factors in the path. Secular programmes extract the skill of attending to present experience without judgment and leave the doctrine out."
+    }
+  ],
+  "written": {
+    "prompt": "Compare Hume's bundle theory of the self with the Buddhist analysis into five aggregates. Where do they agree, where do they differ, and what is one objection that applies to both?",
+    "guidance": "A good answer says that both find no self apart from passing experiences (perceptions for Hume, the five aggregates for Buddhism); that Hume's claim is epistemological, about what introspection reveals, while the Buddhist claim is tied to a path of ethics and practice aimed at ending suffering; that Buddhism also distinguishes conventional from ultimate truth; and that a shared objection is that a bundle seems to need something to unify it, or that showing no part is the self does not show there is no self. Mentioning Hume's own doubts in the Appendix is a plus."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is dukkha?", "back": "Suffering or unsatisfactoriness, from obvious pain to subtle restlessness." },
+    { "id": "c2", "front": "What are the four noble truths, in short?", "back": "Dukkha exists; its cause is craving; it can end; the eightfold path is the way to end it." },
+    { "id": "c3", "front": "What is craving, in the Buddhist sense used here?", "back": "Grasping at things being other than they are." },
+    { "id": "c4", "front": "What are the five aggregates?", "back": "Form, feeling tone, perception, mental formations, consciousness." },
+    { "id": "c5", "front": "What is anatta, and what does it not deny?", "back": "The teaching that no aggregate is a permanent, unified, independent self. It does not deny that persons exist in the conventional sense." },
+    { "id": "c6", "front": "What is dependent origination?", "back": "The teaching that everything arises depending on conditions; mental events cause one another in chains with no extra thinker behind them." },
+    { "id": "c7", "front": "What is Hume's bundle theory?", "back": "Looking inward, Hume found only particular perceptions, so the self is a bundle of perceptions. He later voiced doubts in the Appendix." },
+    { "id": "c8", "front": "What is the difference between samatha and vipassana?", "back": "Samatha develops concentration; vipassana develops insight." },
+    { "id": "c9", "front": "What did Killingsworth and Gilbert (2010) find?", "back": "Minds wandered in 46.9% of samples, and wandering went with lower happiness. Observational, not an experiment." },
+    { "id": "c10", "front": "What three families of meditation did Dahl, Lutz and Davidson (2015) propose?", "back": "Attentional, constructive and deconstructive." }
+  ],
+  "reflection": "Think of a moment this week that stayed with you as irritation or worry long after it was over. Using the chain in this lesson, which part was the event itself and which part did your mind add afterwards?",
+  "deeper": [
+    { "kind": "Paper", "title": "Killingsworth and Gilbert (2010), A wandering mind is an unhappy mind", "url": "https://doi.org/10.1126/science.1192439", "why": "The experience-sampling study on how often minds wander and how it relates to happiness." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, Buddha", "url": "https://plato.stanford.edu/entries/buddha/", "why": "A careful scholarly overview of the Buddha's teaching, including no-self and the debates around it. No free lecture on Buddhist psychology was found, so start here." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, Abhidharma", "url": "https://plato.stanford.edu/entries/abhidharma/", "why": "How later Buddhist scholars analysed the mind into its parts in detail." }
+  ]
+}

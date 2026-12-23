@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which stage of sleep shows large, slow brain waves?",
+      "options": [
+        "REM",
+        "N1",
+        "N3",
+        "Relaxed waking"
+      ],
+      "answer": 2,
+      "explain": "N3 is slow-wave or deep sleep, defined by large, slow waves. REM brain waves look almost like waking, and N1 is light sleep where the waves are only starting to slow."
+    },
+    {
+      "id": "q2",
+      "q": "What is REM atonia?",
+      "options": [
+        "The loss of tone in most skeletal muscles during REM sleep",
+        "The rapid twitching of the eyes in REM",
+        "The large slow waves of deep sleep",
+        "Waking up unable to remember dreams"
+      ],
+      "answer": 0,
+      "explain": "During REM, most skeletal muscles lose their tone, which stops you acting out dreams. When it fails, as in REM behaviour disorder, people do act them out."
+    },
+    {
+      "id": "q3",
+      "q": "About how long does one sleep cycle last?",
+      "options": [
+        "10 minutes",
+        "4 hours",
+        "30 minutes",
+        "90 minutes"
+      ],
+      "answer": 3,
+      "explain": "Cycles through the stages last about 90 minutes, and a healthy adult night often has about 4 to 6 of them."
+    },
+    {
+      "id": "q4",
+      "q": "What does the activation-synthesis hypothesis propose?",
+      "options": [
+        "Dreams are disguised expressions of hidden wishes",
+        "Dreams are the cortex trying to make sense of random activation from the brainstem",
+        "Dreams are an exact replay of the day's memories",
+        "Dreams only happen in NREM sleep"
+      ],
+      "answer": 1,
+      "explain": "Hobson and McCarley (1977) proposed that dreams come from the cortex interpreting brainstem activation during REM. Disguised wishes is Freud's idea. The theory is disputed, partly because dreams also occur outside REM."
+    },
+    {
+      "id": "q5",
+      "q": "Someone sleeps only five hours instead of their usual eight by getting up early. Which kind of sleep are they likely to lose most of?",
+      "options": [
+        "REM sleep, because REM periods are longest in the later cycles",
+        "Deep N3 sleep, because it is spread evenly through the night",
+        "Nothing in particular; every stage is cut equally",
+        "N1 sleep, because it only happens in the morning"
+      ],
+      "answer": 0,
+      "explain": "Deep sleep is concentrated early in the night and REM grows longer towards morning, so cutting off the end of the night removes a large share of REM."
+    }
+  ],
+  "written": {
+    "prompt": "Why is \"REM sleep equals dreaming\" an oversimplification? Answer in four or five sentences, using what you know about how REM was discovered and what has been found since.",
+    "guidance": "A good answer explains that Aserinsky and Kleitman (1953) found recurring periods of rapid eye movement with wake-like brain waves, and that people woken from them often reported dreams, which is where the link came from. It then says that dreams are also reported from NREM sleep, though they are usually shorter and less vivid, so REM is not the only dreaming stage. It may add that this dreaming outside REM is one challenge to the activation-synthesis hypothesis, which tied dreams to brainstem activity in REM, and that forebrain systems also seem to generate dreams."
+  },
+  "cards": [
+    { "id": "c1", "front": "What does EEG measure?", "back": "The combined electrical activity of many neurons, recorded as waves from electrodes on the scalp." },
+    { "id": "c2", "front": "What are the four stages of sleep?", "back": "N1 (light), N2 (spindles and K-complexes), N3 (deep, slow-wave) and REM." },
+    { "id": "c3", "front": "What are sleep spindles?", "back": "Short bursts of faster waves, about 11 to 16 cycles per second, that mark N2 sleep." },
+    { "id": "c4", "front": "Who discovered REM sleep, and when?", "back": "Aserinsky and Kleitman, in 1953." },
+    { "id": "c5", "front": "What three things mark REM sleep?", "back": "Wake-like brain waves, rapid eye movements and loss of muscle tone (atonia)." },
+    { "id": "c6", "front": "How does a night's sleep change from early to late cycles?", "back": "Early cycles have more deep N3 sleep; later cycles have more REM." },
+    { "id": "c7", "front": "Which chemical messenger is high in REM, and which are low?", "back": "Acetylcholine is high; noradrenaline and serotonin are low." },
+    { "id": "c8", "front": "Which stage does sleepwalking come from?", "back": "Deep NREM sleep, not REM." },
+    { "id": "c9", "front": "What is the continuity hypothesis of dreams?", "back": "Dreams tend to reflect the concerns of waking life." }
+  ],
+  "reflection": "For the next three mornings, before you check your phone, jot down anything you remember dreaming. Do your dreams seem to echo what is on your mind during the day? What does that suggest about the continuity hypothesis, and what are the limits of testing it this way?",
+  "deeper": [
+    { "kind": "Paper", "title": "Aserinsky and Kleitman (1953), Regularly occurring periods of eye motility, and concomitant phenomena, during sleep", "url": "https://doi.org/10.1126/science.118.3062.273", "why": "The original report of REM sleep." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 4: States of Consciousness", "url": "https://openstax.org/books/psychology-2e/pages/4-introduction", "why": "Free, beginner-level coverage of sleep stages and dreams." },
+    { "kind": "Lecture", "title": "Open Yale Courses PSYC 110, Lecture 17: Some Mysteries: Sleep, Dreams, and Laughter (Bloom)", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-17", "why": "An introductory lecture covering sleep and dreams." }
+  ]
+}

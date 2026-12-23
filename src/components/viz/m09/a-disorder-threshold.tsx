@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useState } from "react";
 import { C, Frame, Pill, Slider, gauss, rng } from "../shared";
 
 // Illustrative model, not real data. 100 made-up people, each with a distress score and an
@@ -40,8 +40,10 @@ function isCase(p: { distress: number; impairment: number }, rule: Rule, cut: nu
   return d || i;
 }
 
+const PEOPLE = makePeople();
+
 export function DisorderThreshold() {
-  const people = useMemo(makePeople, []);
+  const people = PEOPLE;
   const [rule, setRule] = useState<Rule>("both");
   const [cut, setCut] = useState(6.5);
 

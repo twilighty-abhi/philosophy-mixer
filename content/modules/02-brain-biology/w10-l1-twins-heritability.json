@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What does heritability describe?",
+      "options": [
+        "How much of one person's trait is caused by their genes",
+        "The share of the variation in a trait, in a particular population at a particular time, that is associated with genetic differences",
+        "Whether a trait can be changed by the environment",
+        "How likely a parent is to pass a habit to a child"
+      ],
+      "answer": 1,
+      "explain": "Heritability is about differences between people in a population, at a time. It says nothing about the make-up of one individual or about whether a trait can be changed."
+    },
+    {
+      "id": "q2",
+      "q": "Identical twins correlate 0.8 on a trait and fraternal twins correlate 0.5. What is Falconer's estimate of heritability?",
+      "options": [
+        "0.3",
+        "0.8",
+        "1.3",
+        "0.6"
+      ],
+      "answer": 3,
+      "explain": "2 × (0.8 − 0.5) = 0.6. The 0.3 is the difference between the twin types before doubling."
+    },
+    {
+      "id": "q3",
+      "q": "What does the equal environments assumption state?",
+      "options": [
+        "Identical and fraternal twins share their trait-relevant environments to the same extent",
+        "Everyone in a population has the same environment",
+        "Identical twins have equal genes",
+        "Adopted children are placed in random families"
+      ],
+      "answer": 0,
+      "explain": "The twin method credits identical twins' extra similarity to genes. That only works if identical twins do not also share a more similar environment than fraternal twins."
+    },
+    {
+      "id": "q4",
+      "q": "What did the 2015 meta-analysis of fifty years of twin studies (Polderman and colleagues) find overall?",
+      "options": [
+        "Almost all traits are fully genetic",
+        "Genes have no detectable effect on psychological traits",
+        "Average reported heritability across traits was 49%, about half genetic and half environmental variation",
+        "Shared family environment explains most differences"
+      ],
+      "answer": 2,
+      "explain": "Across 17,804 traits the average was 49%, and for 69% of traits the twin data fitted a simple additive genetic model."
+    },
+    {
+      "id": "q5",
+      "q": "Turkheimer and colleagues (2003) found that in poor families the genetic contribution to children's IQ variation was close to zero, while in affluent families it was large. What does this show?",
+      "options": [
+        "Heritability is not a fixed property of a trait; it can differ between populations and circumstances",
+        "Poor children have different genes",
+        "IQ is not heritable at all",
+        "Twin studies cannot measure IQ"
+      ],
+      "answer": 0,
+      "explain": "The same trait at the same age had very different heritability depending on family circumstances, which is what the definition (a particular population at a particular time) implies."
+    }
+  ],
+  "written": {
+    "prompt": "Explain in four or five sentences how height can be highly heritable and yet have risen a lot across generations.",
+    "guidance": "A good answer defines heritability as the share of variation within a population at a time that is associated with genetic differences; explains that within one generation, differences between taller and shorter people are partly linked to genes; says that a change affecting everyone, such as better nutrition, shifts the whole population's average without changing that within-population pattern; and concludes that heritability says nothing about whether, or how much, a trait can be changed by the environment."
+  },
+  "cards": [
+    { "id": "c1", "front": "What share of their segregating genes do identical (MZ) and fraternal (DZ) twins share?", "back": "MZ about 100%; DZ about 50% on average." },
+    { "id": "c2", "front": "What is Falconer's formula?", "back": "Heritability ≈ 2 × (MZ correlation − DZ correlation)." },
+    { "id": "c3", "front": "Define heritability.", "back": "The share of the variation in a trait, in a particular population at a particular time, that is statistically associated with genetic differences." },
+    { "id": "c4", "front": "Does a high heritability mean a trait cannot be changed?", "back": "No. Height is highly heritable, yet average height rose sharply over a century because of nutrition." },
+    { "id": "c5", "front": "What is the equal environments assumption?", "back": "That identical and fraternal twins share their trait-relevant environments to the same extent." },
+    { "id": "c6", "front": "What are Turkheimer's three laws of behaviour genetics (paraphrased)?", "back": "1. All behavioural traits are heritable. 2. Being raised in the same family matters less than genes. 3. Much variation is explained by neither genes nor families." },
+    { "id": "c7", "front": "What is the fourth law of behaviour genetics (Chabris and colleagues 2015)?", "back": "A typical trait is associated with very many genetic variants, each with a tiny effect." },
+    { "id": "c8", "front": "What is the non-shared environment?", "back": "Environmental influences that make siblings differ from each other. After childhood they tend to matter more than the shared environment." },
+    { "id": "c9", "front": "What average heritability did Polderman and colleagues (2015) find across 17,804 traits?", "back": "49%." }
+  ],
+  "reflection": "Think of a trait you share with a parent or sibling. How many different routes, genetic and environmental, could explain the resemblance? Which of them would a twin study be able to separate, and which not?",
+  "deeper": [
+    { "kind": "Paper", "title": "Polderman and colleagues (2015), Meta-analysis of the heritability of human traits based on fifty years of twin studies", "url": "https://doi.org/10.1038/ng.3285", "why": "The large-scale summary of fifty years of twin research." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 3: Psychology and the brain", "url": "https://openstax.org/books/psychology-2e/pages/3-introduction", "why": "A free textbook chapter that includes genes, heredity and behaviour at beginner level." },
+    { "kind": "Lecture", "title": "Sapolsky, Human Behavioral Biology lecture 6: Behavioral Genetics I", "url": "https://www.youtube.com/watch?v=e0WZx7lUOrY", "why": "A Stanford lecture on behaviour genetics. The course dates from 2010 and predates the DNA-based findings in lesson 10.2." },
+    { "kind": "Lecture", "title": "Sapolsky, Human Behavioral Biology lecture 7: Behavioral Genetics II", "url": "https://www.youtube.com/watch?v=RG5fN6KrDJE", "why": "The continuation of lecture 6." }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What is the first principle of the Nuremberg Code?",
+      "options": [
+        "Research must be published",
+        "The voluntary consent of the participant is essential",
+        "Participants must be paid",
+        "Research must be reviewed by a government"
+      ],
+      "answer": 1,
+      "explain": "Written in the August 1947 verdict of the trial of Nazi doctors, the Code puts voluntary consent first. It also requires avoiding unnecessary suffering and letting participants withdraw."
+    },
+    {
+      "id": "q2",
+      "q": "What was the central abuse in the Tuskegee study?",
+      "options": [
+        "Researchers deliberately infected healthy men with syphilis",
+        "The men were paid too little",
+        "The study used too small a sample",
+        "Men with syphilis were not told their diagnosis accurately and were not offered treatment, even after penicillin became standard"
+      ],
+      "answer": 3,
+      "explain": "The men already had syphilis. The abuse was withholding information and treatment for decades. Confusing it with deliberate infection is a common mistake."
+    },
+    {
+      "id": "q3",
+      "q": "A study recruits only residents of a care home because they are easy to reach, though the results are meant to benefit everyone. Which Belmont principle is most at stake?",
+      "options": [
+        "Justice",
+        "Beneficence",
+        "Respect for persons",
+        "None; convenience is acceptable"
+      ],
+      "answer": 0,
+      "explain": "Justice concerns the fair distribution of the burdens and benefits of research. Placing the burden on one easy-to-reach group, while others share the benefits, raises a justice problem. Respect for persons may also matter if residents' capacity to consent is reduced."
+    },
+    {
+      "id": "q4",
+      "q": "Why was Beecher's 1966 paper important?",
+      "options": [
+        "It exposed one notorious researcher",
+        "It proved that medical research was safe",
+        "It showed, through 22 examples, that ethically problematic research was found in mainstream work, not just among a few villains",
+        "It created the Belmont Report"
+      ],
+      "answer": 2,
+      "explain": "Beecher named no one. His point was that the problem was widespread, which turned attention to the system rather than to individual bad actors."
+    },
+    {
+      "id": "q5",
+      "q": "Burger (2009) partly replicated Milgram's study. What did he change to protect participants?",
+      "options": [
+        "He stopped the procedure at 150 volts",
+        "He told participants the shocks were fake",
+        "He used only children",
+        "He ran it online"
+      ],
+      "answer": 0,
+      "explain": "In Milgram's data, 79% of those who went past 150 volts continued to the end, so stopping there spared participants the most stressful part while still allowing a comparison."
+    }
+  ],
+  "written": {
+    "prompt": "A researcher plans to study stress by recruiting only first-year students from her own university, who will get course credit for taking part. Using the three Belmont principles, explain what an ethics reviewer should check about this plan.",
+    "guidance": "A good answer takes each principle in turn. Respect for persons: students must understand the study, including its risks, and be free to refuse or withdraw without losing credit; because she teaches at the same university, the pressure to take part needs care. Beneficence: the stress induced should be as small as possible, the expected benefits should justify it, and there should be a plan to reduce any lasting upset. Justice: the burden falls on one convenient group, first-year students, so the reviewer should ask whether that is fair and whether the benefits reach that group too."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the Nuremberg Code?", "back": "Principles set out in the August 1947 verdict of the trial of Nazi doctors. First principle: voluntary consent is essential." },
+    { "id": "c2", "front": "What is the Declaration of Helsinki?", "back": "Ethical principles for medical research on people, issued by the World Medical Association in June 1964." },
+    { "id": "c3", "front": "What was the Tuskegee study?", "back": "A US Public Health Service study (1932 to 1972) of 600 African American men in Alabama, 399 with syphilis, who were not told their diagnosis accurately or offered treatment." },
+    { "id": "c4", "front": "How did the Tuskegee study end, and what followed?", "back": "It ended in 1972 after an Associated Press story. A $10 million settlement followed in 1974, and it is cited as background to the 1974 National Research Act." },
+    { "id": "c5", "front": "What did Beecher (1966) show?", "back": "22 examples of ethically problematic studies, showing the problem was in mainstream research, not just a few villains." },
+    { "id": "c6", "front": "The three Belmont principles?", "back": "Respect for persons (autonomy and protection; basis of informed consent), beneficence (maximise benefit, minimise harm), justice (fair share of burdens and benefits)." },
+    { "id": "c7", "front": "What did Milgram (1963) report?", "back": "26 of 40 men (65%) went to the maximum 450 volts, believing the shocks were real; 14 broke off. Many showed visible distress." },
+    { "id": "c8", "front": "What did Baumrind (1964) criticise?", "back": "The harm to Milgram's participants and the lack of adequate protection for them." },
+    { "id": "c9", "front": "Why is Little Albert an ethics case study?", "back": "An infant was deliberately frightened to condition a fear, the fear was not removed, and there was no modern consent process." }
+  ],
+  "reflection": "Think of a time you were asked to agree to something, such as an app's terms, a medical procedure or a workplace survey. Did you understand what you were agreeing to? Was saying no a real option? What would informed, voluntary consent have looked like in that situation?",
+  "deeper": [
+    { "kind": "Paper", "title": "Baumrind (1964), Some thoughts on ethics of research", "url": "https://doi.org/10.1037/h0040128", "why": "The short, sharp critique of Milgram that started the ethics debate." },
+    { "kind": "Paper", "title": "Milgram (1964), Issues in the study of obedience: a reply to Baumrind", "url": "https://doi.org/10.1037/h0044954", "why": "Milgram's answer to Baumrind. Read the two side by side." },
+    { "kind": "Text", "title": "The Belmont Report", "url": "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html", "why": "The original statement of the three principles. Short and readable." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, section 2.4: Ethics", "url": "https://openstax.org/books/psychology-2e/pages/2-4-ethics", "why": "A free textbook section on research ethics. No free lecture on research ethics or the Milgram controversy was confirmed." }
+  ]
+}

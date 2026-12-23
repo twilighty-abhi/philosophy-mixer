@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What does far transfer mean in brain-training research?",
+      "options": [
+        "Getting better at the exact task you practised",
+        "Improvement on tasks that are quite different from the trained task, such as reasoning tests",
+        "Forgetting the training after a long gap",
+        "Training for a long time"
+      ],
+      "answer": 1,
+      "explain": "Far transfer is improvement that spreads to different abilities. Getting better at the trained task, or at very similar tasks, is the practice effect and near transfer."
+    },
+    {
+      "id": "q2",
+      "q": "What did Redick and colleagues (2013) find after 20 sessions of dual n-back training?",
+      "options": [
+        "Large gains in intelligence scores",
+        "Worse performance on ability tests",
+        "No real change, because the study was too small to tell",
+        "Improvement on the trained tasks, but no transfer to any ability test"
+      ],
+      "answer": 3,
+      "explain": "People improved at what they practised, but no ability test improved. The study had an active placebo group and is described as having high statistical power, so smallness is not the explanation."
+    },
+    {
+      "id": "q3",
+      "q": "In cognitive load theory, what is extraneous load?",
+      "options": [
+        "The difficulty that comes from the topic itself",
+        "The effort that builds understanding",
+        "Load added by poor presentation, such as clutter or a separate key",
+        "Physical tiredness after studying"
+      ],
+      "answer": 2,
+      "explain": "Extraneous load comes from how material is presented, not from the topic. The topic's own difficulty is intrinsic load, and the effort of building understanding is germane load."
+    },
+    {
+      "id": "q4",
+      "q": "Working memory capacity correlates with reasoning. Why is that not, by itself, evidence that training working memory will improve reasoning?",
+      "options": [
+        "A correlation does not show cause: a third factor could drive both, or the link could run the other way",
+        "Correlations between abilities are always close to zero",
+        "Reasoning cannot be measured",
+        "The correlation only appears in experts"
+      ],
+      "answer": 0,
+      "explain": "Two things going together across people does not mean changing one will change the other. That is exactly the gap the training studies tested, and far transfer was not found."
+    },
+    {
+      "id": "q5",
+      "q": "What is the expertise reversal effect?",
+      "options": [
+        "Experts forget more than beginners",
+        "Support that helps beginners, such as worked examples, can lose its benefit or even hurt as learners become experienced",
+        "Beginners learn faster than experts",
+        "Experts have smaller working memory capacity"
+      ],
+      "answer": 1,
+      "explain": "Guidance that prevents overload in a novice can become redundant for an expert, who then has to process material they already know."
+    }
+  ],
+  "written": {
+    "prompt": "Design a fair test of whether a brain-training app improves everyday memory. Describe the groups, what each would do, what you would measure, and why.",
+    "guidance": "A good answer randomly assigns people to groups; includes an active control group that does an alternative activity for the same time, so that expectations are matched; measures outcomes that are different from the trained game (for example, a real-world memory task), not just the game score; tests before and after, and ideally again later to see if any gain lasts; and uses a reasonably large sample. A strong answer explains that a no-contact control cannot rule out expectation effects."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is working memory capacity (WMC), and how is it usually measured?", "back": "How much a person can hold and work with in mind at once; measured with complex span tasks, such as remembering letters while checking sums." },
+    { "id": "c2", "front": "What does Engle's executive attention view say WMC reflects?", "back": "The ability to keep goal-relevant information active and block distraction, not just storage space." },
+    { "id": "c3", "front": "What is far transfer?", "back": "Improvement on tasks unlike the one you trained on." },
+    { "id": "c4", "front": "What did Jaeggi and colleagues (2008) claim?", "back": "That n-back training raised fluid intelligence scores, more so with more days of training." },
+    { "id": "c5", "front": "What did the 2016 meta-analysis by Melby-Lervag, Redick and Hulme find?", "back": "Across 87 publications and 145 comparisons, no convincing far transfer when compared with active controls." },
+    { "id": "c6", "front": "What is an active control group?", "back": "A comparison group that does an alternative activity for the same time, so expectations are matched." },
+    { "id": "c7", "front": "What are the three kinds of load in cognitive load theory?", "back": "Intrinsic (the topic's own difficulty), extraneous (from poor presentation) and germane (effort that builds understanding)." },
+    { "id": "c8", "front": "What is split attention, in cognitive load theory?", "back": "Having to switch between separate sources, such as a diagram and its key, which wastes working memory." },
+    { "id": "c9", "front": "What is the expertise reversal effect?", "back": "Support that helps beginners can lose its benefit, or backfire, for experienced learners." }
+  ],
+  "reflection": "Think of a set of notes, slides or instructions you use often. Where do they make you hold something in mind while you search for something else? Redesign one page so that each label sits next to what it describes.",
+  "deeper": [
+    { "kind": "Paper", "title": "Melby-Lervag, Redick and Hulme (2016), Working memory training does not improve performance on measures of intelligence or other far transfer", "url": "https://doi.org/10.1177/1745691616635612", "why": "The largest meta-analysis of working memory training in this lesson." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 8: Memory", "url": "https://openstax.org/books/psychology-2e/pages/8-introduction", "why": "A free textbook chapter on memory, for background." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC, Lecture 10: Memory I", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/memory-i/", "why": "Background on short-term memory capacity only. No free lecture on working memory training or cognitive load was found." }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Your memory of your first day at school, with a sense of being back there, is an example of:",
+      "options": [
+        "Episodic memory",
+        "Semantic memory",
+        "Procedural memory",
+        "Priming"
+      ],
+      "answer": 0,
+      "explain": "It is a personally experienced event, tied to a time and place, with a sense of re-experiencing it. That is episodic memory."
+    },
+    {
+      "id": "q2",
+      "q": "Knowing how to tie your shoelaces, without being able to explain the steps clearly, is an example of:",
+      "options": [
+        "Episodic memory",
+        "Semantic memory",
+        "Procedural memory",
+        "Short-term memory"
+      ],
+      "answer": 2,
+      "explain": "Skills that show up in performance and are hard to put into words are procedural memory, part of the non-declarative branch."
+    },
+    {
+      "id": "q3",
+      "q": "What is priming?",
+      "options": [
+        "Deliberately repeating information to keep it in mind",
+        "An earlier exposure changing later processing without your awareness",
+        "Forgetting caused by similar information",
+        "Remembering an event in vivid detail"
+      ],
+      "answer": 1,
+      "explain": "Priming is a change in processing caused by earlier exposure, such as recognising \"nurse\" faster after reading \"doctor\", without being aware of the influence."
+    },
+    {
+      "id": "q4",
+      "q": "What did Clayton and Dickinson's scrub jay study show, and what could it not show?",
+      "options": [
+        "That jays have no memory for past events",
+        "That jays remember facts but not places",
+        "That jays definitely re-experience the past just as humans do",
+        "That jays remember what they hid, where and when, but not whether they re-experience the event"
+      ],
+      "answer": 3,
+      "explain": "The jays met behavioural criteria for episodic-like memory. Whether they have the subjective sense of mental time travel cannot be tested by their behaviour."
+    },
+    {
+      "id": "q5",
+      "q": "Tulving linked episodic memory to autonoetic consciousness. What does that mean?",
+      "options": [
+        "Awareness of yourself as existing across time, with a past and a future",
+        "Learning that happens without any awareness",
+        "A type of amnesia",
+        "The ability to focus attention on one thing"
+      ],
+      "answer": 0,
+      "explain": "Autonoetic consciousness is the self-awareness that lets you travel back to your own past, and forward to imagined futures."
+    }
+  ],
+  "written": {
+    "prompt": "Give one argument for treating episodic and semantic memory as separate systems, and one argument against. Then say which you find more convincing and why.",
+    "guidance": "For: they feel different (re-experiencing versus just knowing), semantic memory usually loses its source, and H.M.-type damage removes the ability to form new episodic memories. Against: semantic memory often grows out of repeated episodes, which suggests a continuum; and some patients with severe hippocampal damage can still learn a few new facts slowly, which fits neither a fully separate nor a fully shared system. A good answer takes a reasoned position and acknowledges that the question is still open."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is semantic memory?", "back": "General knowledge about the world: facts, word meanings and concepts, usually without memory of where they were learned." },
+    { "id": "c2", "front": "What is episodic memory?", "back": "Memory for personally experienced events, tied to a time and place, with a sense of re-experiencing them." },
+    { "id": "c3", "front": "What did Tulving mean by mental time travel?", "back": "Re-experiencing past events from your own point of view, and imagining future ones." },
+    { "id": "c4", "front": "What is autonoetic consciousness?", "back": "Awareness of oneself as existing across time; Tulving linked it to episodic memory." },
+    { "id": "c5", "front": "What is procedural memory?", "back": "Memory for skills and habits, shown in performance and hard to put into words." },
+    { "id": "c6", "front": "What is priming?", "back": "A change in processing caused by an earlier exposure, without awareness of the influence." },
+    { "id": "c7", "front": "Which brain structures support skill learning, in the simplified picture?", "back": "The basal ganglia and the cerebellum, among others." },
+    { "id": "c8", "front": "What did scrub jays show in Clayton and Dickinson (1998)?", "back": "Episodic-like memory: they remembered what food they hid, where and when." },
+    { "id": "c9", "front": "What is the difference between a remember and a know judgement?", "back": "Remember: recalling an event with vivid detail. Know: a sense that it happened, without detail." }
+  ],
+  "reflection": "Pick one thing you have learned in this course so far. Can you remember the moment you learned it (episodic), or do you just know it now (semantic)? Then pick a skill you want to build from this course, and decide what kind of practice it really needs.",
+  "deeper": [
+    { "kind": "Paper", "title": "Tulving (2002), Episodic memory: from mind to brain", "url": "https://doi.org/10.1146/annurev.psych.53.100901.135114", "why": "Tulving's own review of episodic memory and mental time travel." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 8: Memory", "url": "https://openstax.org/books/psychology-2e/pages/8-introduction", "why": "A free textbook chapter on the types of memory." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC, Lecture 11: Memory II: Amnesia and Memory Systems", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/memory-ii/", "why": "A fair fit: it covers types of memory and neural memory systems, though it does not name episodic memory or Tulving in its chapter titles." }
+  ]
+}

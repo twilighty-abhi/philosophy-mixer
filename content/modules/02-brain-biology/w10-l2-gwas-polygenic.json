@@ -1,0 +1,130 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which combination best explains why most candidate-gene findings failed to replicate?",
+      "options": [
+        "Small samples, flexible analysis and publication bias, plus the wrong assumption that single genes have large effects",
+        "DNA could not be measured accurately before 2010",
+        "The studies used twins instead of unrelated people",
+        "Genes have no association with behaviour"
+      ],
+      "answer": 0,
+      "explain": "With effects spread across thousands of tiny variants, small studies of one gene mostly produce false alarms, and publication bias let those alarms dominate the literature."
+    },
+    {
+      "id": "q2",
+      "q": "What does a genome-wide association study (GWAS) do?",
+      "options": [
+        "Tests one gene with a strong biological story",
+        "Compares identical and fraternal twin correlations",
+        "Tests hundreds of thousands to millions of SNPs across the genome against a trait, with a strict significance threshold",
+        "Measures chemical marks on DNA caused by the environment"
+      ],
+      "answer": 2,
+      "explain": "A GWAS scans the whole genome without picking a candidate. The strict threshold guards against chance hits from so many tests, and tiny effects mean it needs very large samples."
+    },
+    {
+      "id": "q3",
+      "q": "Kong and colleagues (2018) built a polygenic score from the variants parents did NOT pass on to their children. What did it show?",
+      "options": [
+        "It had no relation to the children's education",
+        "It predicted the children's educational attainment, with an effect 29.9% as large as the inherited score: parents' genes acting through the environment",
+        "It predicted education better than the inherited score",
+        "It proved education is entirely environmental"
+      ],
+      "answer": 1,
+      "explain": "Genes a child never received can still matter by shaping the home the parents create. This is genetic nurture, and it means part of a GWAS signal is not a direct genetic effect."
+    },
+    {
+      "id": "q4",
+      "q": "What happens to polygenic score estimates for educational attainment when siblings within the same family are compared?",
+      "options": [
+        "They get larger",
+        "They stay exactly the same",
+        "They disappear completely",
+        "They get smaller, because comparing siblings removes indirect effects that travel through families and ancestry"
+      ],
+      "answer": 3,
+      "explain": "Within-sibling estimates were smaller for educational attainment, height, cognitive ability and other traits (Howe and colleagues 2022). Okbay and colleagues estimated direct effects explain roughly half of the education score's association."
+    },
+    {
+      "id": "q5",
+      "q": "What is 'missing heritability'?",
+      "options": [
+        "The finding that genes do not matter for behaviour",
+        "The gap between heritability estimated from twins and the lower estimates from measured DNA variants",
+        "Heritability that is lost when people move to a new country",
+        "Twin studies that were never published"
+      ],
+      "answer": 1,
+      "explain": "DNA-based estimates come out lower than twin estimates. Proposed reasons include rare variants, structural variation, gene-gene interactions and inflated twin estimates; there is no consensus."
+    }
+  ],
+  "written": {
+    "prompt": "What is genetic nurture, and why does it complicate the interpretation of a GWAS for educational attainment? Answer in four or five sentences.",
+    "guidance": "A good answer explains that parents' genes shape the environment they provide, so genes a child did not inherit can still affect the child's outcomes; cites Kong and colleagues' finding that a score from non-transmitted variants had an effect 29.9% as large as the transmitted score; says this means a population GWAS mixes direct genetic effects with indirect environmental ones (along with ancestry and assortative mating); and notes that within-sibling comparisons shrink the estimates, with direct effects explaining roughly half of the education score's association."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "front": "What is a SNP?",
+      "back": "A single-nucleotide polymorphism: a spot in the DNA where people differ by a single letter."
+    },
+    {
+      "id": "c2",
+      "front": "What is a polygenic score?",
+      "back": "A sum of a person's many small-effect variants, each weighted by its GWAS result."
+    },
+    {
+      "id": "c3",
+      "front": "What did Risch and colleagues (2009) find for the 5-HTTLPR by stress interaction?",
+      "back": "No interaction: odds ratio 1.01 (95% CI 0.94 to 1.10) across 14 studies and 14,250 people. Stress itself did predict depression."
+    },
+    {
+      "id": "c4",
+      "front": "In Duncan and Keller's review, what share of first reports versus replication attempts were significant?",
+      "back": "96% of first reports versus 27% of replication attempts: a sign of publication bias."
+    },
+    {
+      "id": "c5",
+      "front": "How much variation in educational attainment do the best polygenic scores explain (European ancestry)?",
+      "back": "About 11 to 13% (Lee 2018) and about 12 to 16% (Okbay 2022)."
+    },
+    {
+      "id": "c6",
+      "front": "What is missing heritability?",
+      "back": "The gap between twin-based heritability and lower DNA-based estimates. No consensus on its cause."
+    },
+    {
+      "id": "c7",
+      "front": "What is genetic nurture?",
+      "back": "Parents' genes, including ones not passed on, affecting a child through the environment the parents create."
+    },
+    {
+      "id": "c8",
+      "front": "Why do polygenic scores predict less well outside European ancestry?",
+      "back": "GWAS participants are mostly of European ancestry (around 78% as of 2018), so the scores are tuned to those samples."
+    },
+    {
+      "id": "c9",
+      "front": "What is the status of candidate-gene findings for depression?",
+      "back": "Failed: 18 historical candidate genes showed no support in samples of 62,138 to 443,264 people (Border 2019)."
+    }
+  ],
+  "reflection": "If a company offered you a polygenic score for some trait you care about, what would you want to know before taking the number seriously? Think about variance explained, ancestry and within-family effects.",
+  "deeper": [
+    {
+      "kind": "Paper",
+      "title": "Border and colleagues (2019), No support for historical candidate gene or candidate gene-by-interaction hypotheses for major depression",
+      "url": "https://doi.org/10.1176/appi.ajp.2018.18070881",
+      "why": "The large preregistered test that closed the book on candidate genes for depression."
+    },
+    {
+      "kind": "Chapter",
+      "title": "OpenStax Psychology 2e, chapter 3: Psychology and the brain",
+      "url": "https://openstax.org/books/psychology-2e/pages/3-introduction",
+      "why": "Free beginner background on genes and behaviour. No free lecture on GWAS or polygenic scores was found."
+    }
+  ]
+}

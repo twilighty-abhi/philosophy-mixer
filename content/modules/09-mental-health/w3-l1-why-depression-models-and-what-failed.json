@@ -1,0 +1,88 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What are the three parts of Beck's cognitive triad?",
+      "options": [
+        "Negative views of the past, the present and dreams",
+        "Negative views of the self, the world and the future",
+        "Negative thoughts, negative feelings and negative behaviour",
+        "Poor sleep, poor appetite and poor concentration"
+      ],
+      "answer": 1,
+      "explain": "The triad is a negative view of the self (\"I'm worthless\"), the world (\"nothing works\") and the future (\"it will never improve\")."
+    },
+    {
+      "id": "q2",
+      "q": "What did Maier and Seligman's 2016 review conclude about the original learned helplessness theory?",
+      "options": [
+        "It was confirmed: animals learn that they are helpless",
+        "The animals had never failed to escape",
+        "It got it backward: passivity is the default, and what is learned is control",
+        "Helplessness is caused by a single gene"
+      ],
+      "answer": 2,
+      "explain": "The failure-to-escape finding stood, but the explanation was reversed. Passivity under prolonged adversity is the default; detecting control, via the medial prefrontal cortex, switches it off."
+    },
+    {
+      "id": "q3",
+      "q": "Which statement best describes what the large studies of 5-HTTLPR found?",
+      "options": [
+        "No gene-by-stress interaction, but stress itself remained a strong risk factor",
+        "The interaction was real but smaller than first reported",
+        "Neither genes nor stress have anything to do with depression",
+        "The interaction held only in the original New Zealand cohort, so it is a local effect"
+      ],
+      "answer": 0,
+      "explain": "Culverhouse 2018 (31 data sets, 38,802 people) found no significant interaction and found life stress to be a strong risk factor. Border 2019 found no support for any candidate gene or interaction."
+    },
+    {
+      "id": "q4",
+      "q": "Why are small studies with flexible analyses especially likely to produce false positives?",
+      "options": [
+        "Small studies always use the wrong statistics",
+        "Chance swings are larger in small samples, and trying many analyses makes a lucky 'significant' result more likely; publication bias then favours those results",
+        "Small studies are usually funded by companies",
+        "Large studies cannot detect any real effect"
+      ],
+      "answer": 1,
+      "explain": "Small samples make chance look like signal, flexible analyses give luck many chances, and publication bias selects the lucky results for print."
+    },
+    {
+      "id": "q5",
+      "q": "What does it mean to call depression multifactorial?",
+      "options": [
+        "It has many different diagnoses",
+        "It is treated by many different professionals",
+        "It is caused mainly by one factor with many symptoms",
+        "Many factors act together, and no single one is necessary or sufficient"
+      ],
+      "answer": 3,
+      "explain": "Genes, early adversity, current stress, personality, rumination, sleep, inflammation, isolation and illness can all contribute; none alone is required or enough."
+    }
+  ],
+  "written": {
+    "prompt": "A news story announces that scientists have found a gene that decides whether stress will make you depressed. Using the 5-HTTLPR story, explain in four or five sentences what questions you would ask before believing it.",
+    "guidance": "A good answer asks how large the sample was, whether the analysis was preregistered, and whether the result has been replicated in independent, larger samples. It notes that Caspi 2003 (847 people) was not supported by Culverhouse 2018 (38,802 people) or Border 2019 (up to 443,264), and that depression risk is polygenic, so a single common variant is unlikely to matter much. It also notes that stress itself remained a strong risk factor, so the failure of the gene claim does not mean stress is irrelevant."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is Beck's cognitive triad?", "back": "A negative view of the self, the world and the future." },
+    { "id": "c2", "front": "What did the 1967 learned helplessness experiment find?", "back": "Animals given inescapable shock later often failed to escape shock they could have avoided." },
+    { "id": "c3", "front": "What is the key idea of Maier and Seligman's 2016 revision?", "back": "Passivity is the default response to prolonged adversity; what is learned is control, which inhibits the passivity." },
+    { "id": "c4", "front": "Which brain regions does the 2016 revision link to passivity and to detecting control?", "back": "Passivity: the dorsal raphe in the brainstem (a serotonin region). Detecting control: the medial prefrontal cortex." },
+    { "id": "c5", "front": "What did Caspi and colleagues (2003) claim?", "back": "Carriers of the 5-HTTLPR short allele were more likely to become depressed after stressful life events." },
+    { "id": "c6", "front": "What did Border and colleagues (2019) find?", "back": "In preregistered tests of 18 candidate genes, in samples of 62,138 to 443,264 people, no clear support for any gene or gene-by-environment effect." },
+    { "id": "c7", "front": "What part of the 5-HTTLPR story still stands?", "back": "Stressful life events are a strong risk factor for depression. Only the gene-by-stress interaction failed." },
+    { "id": "c8", "front": "What does polygenic mean?", "back": "Influenced by very many genetic variants (thousands), each with a tiny effect." },
+    { "id": "c9", "front": "Name three reasons a celebrated finding can be a false positive.", "back": "Small samples, flexible analyses and publication bias." }
+  ],
+  "reflection": "Think of a time you heard a single cause offered for why someone became depressed, in the news or in conversation. Having read about the models and the 5-HTTLPR story, how would you describe the cause more accurately now?",
+  "deeper": [
+    { "kind": "Paper", "title": "Border and colleagues (2019), No support for historical candidate gene or candidate gene-by-interaction hypotheses for major depression", "url": "https://doi.org/10.1176/appi.ajp.2018.18070881", "why": "A model of how to test a famous claim properly, with preregistration and very large samples." },
+    { "kind": "Paper", "title": "Maier and Seligman (2016), Learned helplessness at fifty: insights from neuroscience", "url": "https://doi.org/10.1037/rev0000033", "why": "The original authors explain why they reversed their own theory." },
+    { "kind": "Chapter", "title": "Noba Project, Mood disorders", "url": "https://nobaproject.com/modules/mood-disorders", "why": "A free, readable chapter that includes causes of depression." },
+    { "kind": "Lecture", "title": "Open Yale PSYC 110, Lecture 18: Mental illness part I", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-18", "why": "Its last chapter covers biological, cognitive and interpersonal theories of depression. It was recorded in 2007, before the 5-HTTLPR collapse, so watch it alongside this lesson." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC, Psychopathology II", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/psychopathology-ii/", "why": "Covers the neural basis of depression." },
+    { "kind": "Video", "title": "Sapolsky on depression (Stanford talk)", "url": "https://www.youtube.com/watch?v=NOAgplgTxfc", "why": "Optional. A Stanford talk on depression; only its title was confirmed, and whether it covers learned helplessness was not checked." }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which kind of evidence most directly tests whether a brain region is necessary for a task?",
+      "options": [
+        "An fMRI scan showing the region is active during the task",
+        "An EEG recording during the task",
+        "Disrupting or losing the region, then checking whether the task suffers",
+        "A questionnaire about how people do the task"
+      ],
+      "answer": 2,
+      "explain": "Scans and EEG are correlational: they show what goes along with the task. Lesions and temporary disruption such as TMS change the brain and test whether the region is needed."
+    },
+    {
+      "id": "q2",
+      "q": "What does TMS do?",
+      "options": [
+        "A magnetic pulse from a coil on the scalp induces small electric currents in the cortex underneath",
+        "It records the spikes of single neurons through the skull",
+        "It injects a dye that shows which areas are active",
+        "It permanently removes a small piece of cortex"
+      ],
+      "answer": 0,
+      "explain": "TMS excites or disrupts a patch of cortex for a short time, which is why it can create a temporary, reversible 'virtual lesion'."
+    },
+    {
+      "id": "q3",
+      "q": "Patient 1, with damage to region X, is impaired on task A but fine on task B. Patient 2, with damage to region Y, is fine on task A but impaired on task B. What is this pattern called, and why does it matter?",
+      "options": [
+        "A single dissociation; it shows task A is harder",
+        "A double dissociation; the crossing pattern is hard to explain by task difficulty and suggests separable systems",
+        "Converging evidence; it shows both regions do both tasks",
+        "A virtual lesion; it shows the damage is temporary"
+      ],
+      "answer": 1,
+      "explain": "With only one patient, task A might just be harder. The opposite pattern in a second patient rules that out, which is why a double dissociation is stronger evidence."
+    },
+    {
+      "id": "q4",
+      "q": "What is the main limitation of single-neuron recording?",
+      "options": [
+        "It cannot detect spikes",
+        "Its timing is too slow",
+        "It samples only a tiny number of neurons, and in humans only in rare patients with clinical implants",
+        "It is completely harmless, so it gives no information"
+      ],
+      "answer": 2,
+      "explain": "Single-cell recording has superb detail in space and time. The catch is coverage, plus the fact that in humans it depends on clinical need."
+    },
+    {
+      "id": "q5",
+      "q": "A company says its tDCS headset will sharpen your thinking. What does the evidence in this lesson suggest?",
+      "options": [
+        "Strong support: tDCS reliably boosts thinking in healthy people",
+        "Weak support: a review of single-session tDCS in healthy people found no significant cognitive effect in any of 59 analyses",
+        "It is identical to TMS, so the same evidence applies",
+        "It works only in animals"
+      ],
+      "answer": 1,
+      "explain": "Horvath and colleagues (2015) found no significant effect in 59 analyses, results in healthy people are inconsistent, and how much current reaches the brain is debated."
+    }
+  ],
+  "written": {
+    "prompt": "Why might a researcher combine fMRI and TMS in one study? Explain in four or five sentences what each method contributes and what neither can do alone.",
+    "guidance": "A good answer says that fMRI can show which areas are more active during a task across the whole brain at a scale of millimetres, but that this is correlational; that TMS can temporarily disrupt a patch of cortex in healthy people and test whether the task suffers, giving evidence of necessity; that fMRI can guide where to place the TMS coil; that TMS has its own limits (mostly the cortical surface, spatially blunt, hard to create a convincing sham); and that converging evidence from methods with different weaknesses is stronger than either alone."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the difference between observing and intervening methods?", "back": "Observing methods (scans, EEG) record activity and are correlational. Intervening methods (lesions, stimulation, drugs) change the brain and check the result." },
+    { "id": "c2", "front": "Necessary versus sufficient: what does each mean for a brain region?", "back": "Necessary: removing it abolishes the behaviour. Sufficient: stimulating it can trigger the behaviour." },
+    { "id": "c3", "front": "What is a double dissociation?", "back": "Damage to X impairs task A but not B, while damage to Y impairs B but not A, suggesting separable systems." },
+    { "id": "c4", "front": "What is TMS, and what is a virtual lesion?", "back": "Magnetic pulses from a scalp coil that induce currents in the cortex. A virtual lesion is the temporary disruption it can cause." },
+    { "id": "c5", "front": "Name two limits of TMS.", "back": "Any two of: mostly reaches the cortical surface; spatially blunt; clicks and scalp sensations make a convincing sham hard." },
+    { "id": "c6", "front": "What is deep brain stimulation?", "back": "Implanted electrodes deliver continuous pulses to deep structures; the textbook example is treating Parkinson's disease." },
+    { "id": "c7", "front": "What is optogenetics?", "back": "Making chosen cells sensitive to light so they can be switched on or off with flashes, with millisecond timing (Boyden and colleagues 2005)." },
+    { "id": "c8", "front": "What is a concept cell?", "back": "A human medial temporal lobe neuron that responds selectively to a particular person, landmark or object across very different pictures (Quiroga and colleagues 2005)." },
+    { "id": "c9", "front": "Why are human intervention and recording studies usually small?", "back": "They depend on patients who need surgery or implants for their own care, with consent and ethical oversight." }
+  ],
+  "reflection": "Think of a claim you have heard that a brain area is 'the centre' of some feeling or skill. Was the evidence a scan, a patient with damage, or stimulation? Now that you know the difference, how confident should you be in that claim?",
+  "deeper": [
+    { "kind": "Paper", "title": "Rorden and Karnath (2004), Using human brain lesions to infer function: a relic from a past era in the fMRI age?", "url": "https://doi.org/10.1038/nrn1521", "why": "A review of why lesion studies still matter alongside brain scans." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, section 3.4: The brain and spinal cord", "url": "https://openstax.org/books/psychology-2e/pages/3-4-the-brain-and-spinal-cord", "why": "A free textbook section that briefly describes brain methods. It covers EEG and fMRI, not TMS or DBS." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.13 The Human Brain (Kanwisher), Lecture 4: Cognitive Neuroscience Methods I", "url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/resources/lecture-4-cognitive-neuroscience-methods-i/", "why": "A free university lecture on the methods of cognitive neuroscience." }
+  ]
+}

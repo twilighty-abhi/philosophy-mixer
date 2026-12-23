@@ -10,6 +10,7 @@ import { ClassicalConditioning } from "./b-classical-conditioning";
 import { Contingency } from "./b-contingency";
 import { ReinforcementSchedules } from "./b-reinforcement-schedules";
 import { ConsequenceMatrix } from "./b-consequence-matrix";
+import { FourProcesses } from "./b-four-processes";
 
 // Visuals registered by unit b of module 3. Names are quoted kebab-case and must be unique across the app.
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -23,4 +24,5 @@ export const unit: Record<string, ComponentType<any>> = {
   "conditioning-contingency-explorer": Contingency,
   "operant-reinforcement-schedules": ReinforcementSchedules,
   "operant-consequence-sorter": ConsequenceMatrix,
+  "observational-four-processes": FourProcesses,
 };

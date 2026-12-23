@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What is nociception?",
+      "options": [
+        "The unpleasant experience of pain",
+        "Pain relief caused by expectation",
+        "The detection of potentially harmful stimuli by nerve endings",
+        "The release of endorphins in the brain"
+      ],
+      "answer": 2,
+      "explain": "Nociception is the signal: nociceptors responding to heat, pressure or chemicals strong enough to cause damage. Pain is the experience the brain builds, which can come apart from nociception."
+    },
+    {
+      "id": "q2",
+      "q": "What does gate control theory say?",
+      "options": [
+        "Spinal circuits, influenced by touch input and by signals from the brain, adjust how much pain signal gets through",
+        "Pain is simply proportional to the amount of injury",
+        "Only C fibres matter for pain",
+        "Touch always makes pain worse"
+      ],
+      "answer": 0,
+      "explain": "Melzack and Wall proposed a gate in the spinal cord that touch can partly close and the brain can open or close. The specific circuit has been revised, but the idea of modulation remains central."
+    },
+    {
+      "id": "q3",
+      "q": "What does the SCN9A finding in families from northern Pakistan show?",
+      "options": [
+        "Pain is purely learned from culture",
+        "All pain is caused by genes",
+        "Endorphins are the cause of pain",
+        "A single gene can be necessary for pain signalling in humans"
+      ],
+      "answer": 3,
+      "explain": "Mutations that break SCN9A, which builds the Nav1.7 sodium channel in pain-signalling nerves, left people unable to feel pain from birth. One molecule turned out to be necessary."
+    },
+    {
+      "id": "q4",
+      "q": "What did the Cochrane review of placebo versus no treatment find?",
+      "options": [
+        "Large effects on almost every condition",
+        "Small average effects, mainly on self-reported outcomes such as pain, which varied widely between trials",
+        "Placebos cure infections",
+        "No one responds to placebos at all"
+      ],
+      "answer": 1,
+      "explain": "Across 234 trials, effects were small on average (a standardised difference of -0.23 for continuous outcomes, -0.28 for pain), very small for yes-or-no outcomes, and highly variable for pain. Only 8% of trials were at low risk of bias."
+    },
+    {
+      "id": "q5",
+      "q": "In the pooled analysis by Zunhammer and colleagues (2018), what did placebos do?",
+      "options": [
+        "Reduced pain ratings clearly, but changed the brain pain signature only a little",
+        "Had no effect on pain ratings",
+        "Changed the brain pain signature a lot, but not pain ratings",
+        "Made pain worse in most people"
+      ],
+      "answer": 0,
+      "explain": "Across 20 studies and 603 people, placebos reduced reported pain (g = -0.66) but had a very small effect on the signature. This suggests placebos work largely through routes other than the core pain-signal pattern."
+    }
+  ],
+  "written": {
+    "prompt": "Explain why the finding that the dorsal anterior cingulate is active during social rejection does not prove that rejection is physically painful. Use the idea of reverse inference and the evidence from Woo and colleagues (2014).",
+    "guidance": "A good answer says that Eisenberger and colleagues found anterior cingulate activity during exclusion in Cyberball, a region also active in physical pain. It explains that concluding \"pain\" from activity in a region that serves many processes is reverse inference, which is weak. It describes Woo and colleagues' result: classifiers separated pain from warmth and rejection from its control (92% and 80%), but the rejection pattern performed at chance on pain and vice versa, even within the dorsal anterior cingulate. It concludes that the two share regions but not patterns, so \"rejection hurts\" is a metaphor rather than an identity, while noting that exclusion reliably causes distress."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the difference between nociception and pain?", "back": "Nociception is the detection of potentially harmful stimuli; pain is the unpleasant experience the brain builds from it and from context." },
+    { "id": "c2", "front": "A-delta fibres versus C fibres?", "back": "A-delta: thin, myelinated, fast, sharp first pain. C: unmyelinated, slow, dull or burning second pain." },
+    { "id": "c3", "front": "Gate control theory in one line?", "back": "A spinal gate, closed partly by touch input and opened or closed by the brain, regulates how much pain signal goes up (Melzack and Wall 1965)." },
+    { "id": "c4", "front": "Which gene was broken in people born unable to feel pain (Cox and colleagues 2006)?", "back": "SCN9A, which builds the Nav1.7 sodium channel." },
+    { "id": "c5", "front": "Which brain areas relate to how unpleasant pain feels?", "back": "The insula and anterior cingulate cortex, among others." },
+    { "id": "c6", "front": "What is reverse inference?", "back": "Concluding that a specific mental process is happening from activity in a region that serves many processes." },
+    { "id": "c7", "front": "How well did the 2013 brain pain signature tell painful heat from warmth in new people?", "back": "93% sensitivity and specificity. It was weaker for physical versus social pain (85% and 73%)." },
+    { "id": "c8", "front": "How large are placebo effects on average (Cochrane review, 234 trials)?", "back": "Small: about -0.23 on continuous outcomes and -0.28 for pain, clearest on self-reported outcomes and highly variable." },
+    { "id": "c9", "front": "What is descending control of pain?", "back": "Signals from the brain that dampen pain, partly by releasing the body's own opioids (endorphins)." }
+  ],
+  "reflection": "Think of a time pain felt much worse or much milder than the injury seemed to deserve. What was going on around you: your attention, your mood, what you expected? How does gate control help you make sense of it?",
+  "deeper": [
+    { "kind": "Paper", "title": "Melzack and Wall (1965), Pain mechanisms: a new theory", "url": "https://doi.org/10.1126/science.150.3699.971", "why": "The origin of modern pain science." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 5: Sensation and Perception (pain)", "url": "https://openstax.org/books/psychology-2e/pages/5-introduction", "why": "Free beginner-level coverage. No free lecture specifically on pain was found." }
+  ]
+}

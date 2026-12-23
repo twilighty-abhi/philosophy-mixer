@@ -1,0 +1,71 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which of these is the strongest reason LaPiere's 1934 study is weak evidence for an attitude-behaviour gap?",
+      "options": [
+        "It was too large to analyse",
+        "The questionnaire was answered by different people, about an abstract group, than the ones who served a particular couple",
+        "The couple were never refused anywhere",
+        "It was pre-registered"
+      ],
+      "answer": 1,
+      "explain": "It compares one person's behaviour with another person's words, about different targets: 'members of the Chinese race' in the abstract versus a well-dressed couple with a white companion. Only about half the places replied, and there was no systematic design."
+    },
+    {
+      "id": "q2",
+      "q": "Kraus's 1995 meta-analysis of 88 studies found an average attitude-behaviour correlation of .38. What is the best reading of that?",
+      "options": [
+        "Attitudes do not predict behaviour",
+        "Attitudes almost perfectly predict behaviour",
+        "There is a real but moderate link, with many individuals not acting on their attitudes",
+        "Behaviour causes attitudes, not the reverse"
+      ],
+      "answer": 2,
+      "explain": "An r of .38 is a clear trend but far from perfect. It also cannot by itself say which way the causation runs."
+    },
+    {
+      "id": "q3",
+      "q": "According to Glasman and Albarracin (2006), which attitude is most likely to predict later behaviour?",
+      "options": [
+        "One formed from hearsay and held with doubt",
+        "One that changes from week to week",
+        "One that takes a long time to bring to mind",
+        "One based on direct experience, stable, easily brought to mind and held with confidence"
+      ],
+      "answer": 3,
+      "explain": "Accessibility, stability, direct experience and confidence all strengthened the link across 128 conditions with 4,598 participants."
+    },
+    {
+      "id": "q4",
+      "q": "What does the matching principle say?",
+      "options": [
+        "Attitudes and behaviour should be measured at the same level of specificity to predict well",
+        "People match their attitudes to their friends'",
+        "Every attitude matches exactly one behaviour",
+        "General attitudes predict single acts best"
+      ],
+      "answer": 0,
+      "explain": "A general attitude predicts a general pattern of behaviour; a specific act is predicted by a specific attitude about that act. Kraus found larger correlations when the two were measured at corresponding levels."
+    }
+  ],
+  "written": {
+    "prompt": "Pick an attitude you hold strongly (for example about health, money or the environment) and a specific behaviour last week that did not match it. Using the conditions from this lesson, explain in four or five sentences why the attitude did not predict that behaviour, and what would make a better predictor.",
+    "guidance": "A good answer uses the matching principle (a general attitude versus a specific act), and at least one of accessibility, stability, direct experience and confidence. It may mention other forces such as habit, cost or what others expect, and suggest a specific attitude or intention that would predict the act better. It recognises the link is moderate (r = .38 on average), not absent."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is an attitude?", "back": "A fairly stable evaluation of something as good or bad, usually with feeling, belief and behaviour parts." },
+    { "id": "c2", "front": "What did LaPiere (1934) report?", "back": "Refused service once in 251 establishments; about 92% of 128 later questionnaire replies said they would not serve Chinese guests." },
+    { "id": "c3", "front": "Give two reasons LaPiere is weak evidence.", "back": "Different people answered the letter than served the couple; the question was about an abstract group, not a particular couple. Also: half did not reply, no systematic design." },
+    { "id": "c4", "front": "Average attitude-behaviour correlation in Kraus (1995)?", "back": "r = .38, across 88 studies." },
+    { "id": "c5", "front": "Four features that make attitudes predict behaviour better (Glasman and Albarracin 2006)?", "back": "Easy to bring to mind, stable, based on direct experience, held with confidence." },
+    { "id": "c6", "front": "What is the matching principle?", "back": "Attitudes predict behaviour best when both are measured at the same level of specificity." },
+    { "id": "c7", "front": "What three inputs shape intention in the theory of planned behaviour?", "back": "Attitude to the act, subjective norms, and perceived control." },
+    { "id": "c8", "front": "Name two ways behaviour can shape attitudes.", "back": "Cognitive dissonance and self-perception (also the foot-in-the-door effect)." }
+  ],
+  "reflection": "Choose one habit you would like to change. Is your attitude towards it general or specific, based on experience or hearsay, confident or shaky? What small action could you take first and see whether the attitude follows?",
+  "deeper": [
+    { "kind": "Paper", "title": "Glasman and Albarracin (2006), Forming attitudes that predict future behavior", "url": "https://doi.org/10.1037/0033-2909.132.5.778", "why": "The meta-analysis behind the list of conditions in this lesson." },
+    { "kind": "Chapter", "title": "Noba: Attitudes and Behavior", "url": "https://nobaproject.com/", "why": "A free, open textbook chapter on the topic. No free lecture specifically on attitude-behaviour consistency was found." }
+  ]
+}

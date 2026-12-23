@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "In Festinger and Carlsmith (1959), why did the $20 group not change their view of the task?",
+      "options": [
+        "They did not believe they would be paid",
+        "$20 was enough justification for the lie, so there was little dissonance to reduce",
+        "They forgot what the task was like",
+        "They were more suspicious of the experiment"
+      ],
+      "answer": 1,
+      "explain": "A large reward explains the behaviour on its own. With only $1, the lie was not justified by the payment, so the $1 group reduced the clash by deciding the task was more enjoyable (+1.35 against -0.05 and -0.45)."
+    },
+    {
+      "id": "q2",
+      "q": "What did the 39-lab replication by Vaidis and colleagues (2024, N = 4,898) find?",
+      "options": [
+        "A strong effect of perceived choice, exactly as dissonance theory predicts",
+        "No effect of anything",
+        "That the $1 group rated the task higher than the $20 group",
+        "No effect of high versus low choice, but writing a counter-attitudinal essay did shift attitudes compared with a neutral essay"
+      ],
+      "answer": 3,
+      "explain": "Part held and part did not. Note also that it tested a related design (Croyle and Cooper), not the $1 and $20 study."
+    },
+    {
+      "id": "q3",
+      "q": "What is the problem Chen and Risen (2010) identified in the free-choice paradigm?",
+      "options": [
+        "The choice reveals which item the person already preferred, so ratings can spread apart with no change of mind",
+        "Participants were paid too much",
+        "The samples were too small",
+        "People lie about their choices"
+      ],
+      "answer": 0,
+      "explain": "First ratings are partly noise, so two items can look tied when one is truly preferred. The choice reflects the true preference, and later ratings drift towards it, mimicking attitude change."
+    },
+    {
+      "id": "q4",
+      "q": "How does self-perception theory explain the $1 result differently from dissonance theory?",
+      "options": [
+        "It says the $1 group felt more discomfort",
+        "It says the $1 group was lying on the rating scale",
+        "It says people infer their attitude from their own behaviour, as an observer would, with no tension needed",
+        "It says money has no effect on attitudes"
+      ],
+      "answer": 2,
+      "explain": "Bem argued people read their attitudes off their behaviour: 'I said it was fun for only a dollar, so I must have liked it a bit.' Dissonance theory instead requires an uncomfortable tension that people are motivated to reduce."
+    },
+    {
+      "id": "q5",
+      "q": "A friend says a gruelling hazing ritual made her love her university society. Which idea fits best, and how strong is its evidence?",
+      "options": [
+        "Spreading of alternatives; very strong",
+        "Effort justification; supported by Aronson and Mills, but with mixed replication",
+        "Insufficient justification; settled",
+        "Self-serving bias; untested"
+      ],
+      "answer": 1,
+      "explain": "Valuing something more because it cost you effort or pain is effort justification. Aronson and Mills found it; a 1966 study agreed in direction, but a later attempt reportedly failed."
+    }
+  ],
+  "written": {
+    "prompt": "Describe a time you defended a costly decision more strongly than the facts justified. Which of the four ways of reducing dissonance did you use? Then explain how Bem's self-perception theory would describe the same episode differently.",
+    "guidance": "A good answer names a concrete decision, identifies a reduction route (changing the belief, adding a justification, trivialising, or changing behaviour), and explains it as easing a clash between two cognitions. It then retells the episode in self-perception terms: inferring your attitude from watching your own behaviour, without any tension. It might note that the two accounts are hard to tell apart and that both may operate."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is cognitive dissonance?", "back": "The uncomfortable tension from holding two clashing cognitions, such as a belief and awareness of your own behaviour." },
+    { "id": "c2", "front": "Name four ways to reduce dissonance.", "back": "Change the behaviour, change the belief, add a justifying thought, or make the issue seem unimportant." },
+    { "id": "c3", "front": "Festinger and Carlsmith (1959): enjoyment ratings for $1, $20 and control?", "back": "+1.35, -0.05 and -0.45 (0 = neutral). 60 men analysed." },
+    { "id": "c4", "front": "What is insufficient justification?", "back": "When the outside reason for a behaviour is too small to explain it, people shift their attitude to justify it instead." },
+    { "id": "c5", "front": "What is effort justification?", "back": "Valuing something more because you suffered or worked hard to get it." },
+    { "id": "c6", "front": "What is the free-choice paradigm?", "back": "Rate items, choose between two rated about equally, then rate again to look for spreading of alternatives." },
+    { "id": "c7", "front": "What was Chen and Risen's (2010) critique?", "back": "Choices reveal existing preferences, so the free-choice design can show spreading without any attitude change." },
+    { "id": "c8", "front": "Who proposed self-perception theory, and what does it say?", "back": "Daryl Bem (1967). People infer their attitudes from their own behaviour, as an observer would, without needing tension." },
+    { "id": "c9", "front": "What did the 39-lab test (Vaidis and colleagues, 2024) find?", "back": "No effect of high versus low choice; a counter-attitudinal essay did shift attitudes compared with a neutral one." }
+  ],
+  "reflection": "Think of a purchase, course, job or relationship you put a lot into. Write one sentence describing it as you would to a friend, and one as a neutral stranger would. Where do the two differ, and why?",
+  "deeper": [
+    { "kind": "Paper", "title": "Festinger and Carlsmith (1959), Cognitive consequences of forced compliance", "url": "https://doi.org/10.1037/h0041593", "why": "The classic experiment. Short and clearly written." },
+    { "kind": "Chapter", "title": "Harmon-Jones and Mills (2019), An introduction to cognitive dissonance theory and an overview of current perspectives on the theory", "url": "https://doi.org/10.1037/0000135-001", "why": "A modern overview of the theory and its revisions." },
+    { "kind": "Lecture", "title": "Open Yale PSYC 110, Lecture 16: Self and Other, Part I", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-16", "why": "Covers Festinger's theory, a free-choice study, insufficient justification, When Prophecy Fails and hazing. Recorded in 2007, before the multi-lab test." }
+  ]
+}

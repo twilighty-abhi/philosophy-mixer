@@ -2,9 +2,13 @@
 
 import type { ComponentType } from "react";
 import { EmotionAffectMap } from "./a-affect-map";
+import { DopamineClaimChecker } from "./a-dopamine-claims";
+import { EmotionEffectSizes } from "./a-effect-sizes";
 import { FearCircuit } from "./a-fear-circuit";
 import { EmotionFaceLabelling } from "./a-face-labelling";
 import { RewardPredictionError } from "./a-prediction-error";
+import { RegulationBrain } from "./a-regulation-brain";
+import { RegulationTimeline } from "./a-regulation-timeline";
 import { EmotionTheorySequencer } from "./a-theory-sequencer";
 import { WantingLiking } from "./a-wanting-liking";
 
@@ -17,4 +21,8 @@ export const unit: Record<string, ComponentType<any>> = {
   "fear-conditioning-circuit": FearCircuit,
   "reward-prediction-error": RewardPredictionError,
   "reward-wanting-liking": WantingLiking,
+  "dopamine-claim-checker": DopamineClaimChecker,
+  "emotion-effect-sizes": EmotionEffectSizes,
+  "regulation-process-timeline": RegulationTimeline,
+  "regulation-strategy-brain": RegulationBrain,
 };

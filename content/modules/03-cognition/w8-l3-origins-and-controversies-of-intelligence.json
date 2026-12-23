@@ -1,0 +1,88 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which is the best definition of heritability?",
+      "options": [
+        "The percentage of a person's IQ that comes from their genes",
+        "A fixed property of a trait that is the same in every society",
+        "The share of differences between people in a particular population and environment that is associated with genetic differences",
+        "How strongly a trait runs in families, whatever the cause"
+      ],
+      "answer": 2,
+      "explain": "Heritability describes differences within one population in one range of environments. It does not apply to individuals, it can change, and it says nothing about whether a trait can be changed."
+    },
+    {
+      "id": "q2",
+      "q": "What is the Flynn effect?",
+      "options": [
+        "Large rises in IQ test scores across generations",
+        "The correlation between IQ and income",
+        "Gains from brain-training programs",
+        "Bias in IQ tests against some groups"
+      ],
+      "answer": 0,
+      "explain": "Pietschnig and Voracek (2015) found average gains of about 0.28 full-scale IQ points per year across 271 samples, smaller in recent decades. Gains have reversed in some countries."
+    },
+    {
+      "id": "q3",
+      "q": "The APA task force (Neisser and colleagues 1996) discussed the average Black-White IQ gap in the United States. What did it conclude about its cause?",
+      "options": [
+        "That it was mainly genetic",
+        "That it was entirely due to test bias",
+        "That it was fully explained by socioeconomic status",
+        "That no one knew the cause, and that there was no support for a genetic interpretation"
+      ],
+      "answer": 3,
+      "explain": "The report put the gap at about one standard deviation, said it did not result from obvious test bias or simply from socioeconomic status, and stated that no one knew the cause. Later work (Nisbett and colleagues 2012) reported the gap had narrowed by about 0.33 SD."
+    },
+    {
+      "id": "q4",
+      "q": "What did the Melby-Lervåg, Redick and Hulme (2016) meta-analysis find about working memory training?",
+      "options": [
+        "Strong improvements in reading and reasoning",
+        "No convincing improvement on far-transfer measures such as non-verbal ability or reading",
+        "That it harms general intelligence",
+        "Benefits only for adults over 60"
+      ],
+      "answer": 1,
+      "explain": "People improve on the trained tasks, but there was no convincing transfer to different abilities. Simons and colleagues (2016) reached a similar conclusion about commercial brain training."
+    },
+    {
+      "id": "q5",
+      "q": "How is the evidence on stereotype threat best described?",
+      "options": [
+        "Mixed: a small average effect in the girls' maths and science literature, with signs of publication bias",
+        "Uniformly strong and large across every group and test",
+        "Entirely refuted",
+        "Impossible to test"
+      ],
+      "answer": 0,
+      "explain": "Flore and Wicherts (2015) found a mean effect of -0.22 across 47 effect sizes, with several signs of publication bias. The effect may exist in some conditions but is smaller and less general than popular accounts suggest."
+    }
+  ],
+  "written": {
+    "prompt": "Explain how intelligence can be substantially heritable and yet average IQ scores can rise or fall by several points within a few decades.",
+    "guidance": "A good answer defines heritability as the share of differences between people within one population, in one range of environments, that is associated with genetic differences. It explains that a change affecting everyone, such as better nutrition, more schooling or changes in daily life, can shift the whole population's average without changing who ranks above whom, so heritability can stay high. It uses the evidence: Flynn gains of about 0.28 points a year (Pietschnig and Voracek 2015), and the Norwegian finding that both the rise and the reversal happened within families, so they were environmental (Bratsberg and Rogeberg 2018). A strong answer adds that for the same reason, heritability within groups cannot by itself explain differences between groups."
+  },
+  "cards": [
+    { "id": "c1", "front": "Does heritability describe individuals?", "back": "No. It describes differences between people in a particular population and range of environments." },
+    { "id": "c2", "front": "How does the heritability of intelligence change with age (Plomin and Deary 2015)?", "back": "It rises: from about 20% in infancy to perhaps 80% in later adulthood. Estimates vary by study." },
+    { "id": "c3", "front": "What did the Savage and colleagues (2018) GWAS of 269,867 people find?", "back": "205 genomic regions and 1,016 genes linked to intelligence, each variant with a tiny effect. Genetic scores explain only a modest share (up to about 5%)." },
+    { "id": "c4", "front": "What did Tucker-Drob and Bates (2016) find about heritability and family income?", "back": "Heritability was moderately lower in poorer families in US studies, but the effect was zero or reversed in Western Europe and Australia." },
+    { "id": "c5", "front": "How large is the average Flynn gain?", "back": "About 0.28 full-scale IQ points per year (roughly 3 per decade), larger for fluid reasoning (0.41) than crystallised knowledge (0.21), and smaller in recent decades." },
+    { "id": "c6", "front": "What did the Norwegian conscript data show about the Flynn effect and its reversal?", "back": "Both the rise and the fall happened within families, so both were environmentally caused (Bratsberg and Rogeberg 2018)." },
+    { "id": "c7", "front": "Can heritability within groups explain differences between groups?", "back": "No. It describes variation within a population and cannot by itself explain differences between groups." },
+    { "id": "c8", "front": "What is stereotype threat, and how strong is the evidence?", "back": "Worse performance linked to fear of confirming a negative stereotype. Mixed: a small average effect (-0.22 in one meta-analysis) with signs of publication bias." },
+    { "id": "c9", "front": "Why is Gardner's multiple intelligences theory criticised?", "back": "The proposed intelligences correlate with each other and lack independent tests (Waterhouse 2006). They are better seen as talents." },
+    { "id": "c10", "front": "What does the evidence say about brain training?", "back": "People improve on the trained tasks, with little convincing transfer to everyday thinking or general ability." }
+  ],
+  "reflection": "Think of a time you heard someone say a trait was \"genetic\" and so could not be changed, or that a difference between groups must be \"in the genes\". Using the idea that heritability describes differences within one population, how would you now explain what that claim can and cannot tell us?",
+  "deeper": [
+    { "kind": "Paper", "title": "Pietschnig and Voracek (2015), One century of global IQ gains: a formal meta-analysis of the Flynn effect", "url": "https://doi.org/10.1177/1745691615577701", "why": "The largest summary of the Flynn effect." },
+    { "kind": "Paper", "title": "Neisser and colleagues (1996), Intelligence: knowns and unknowns", "url": "https://doi.org/10.1037/0003-066X.51.2.77", "why": "The APA task force report: a careful consensus statement on what is and is not known." },
+    { "kind": "Book", "title": "Ritchie (2015), Intelligence: All That Matters", "url": "https://openlibrary.org/works/OL21657126W", "why": "Short chapters on heritability and the Flynn effect." },
+    { "kind": "Lecture", "title": "Open Yale PSYC 110, Why Are People Different?: Differences", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-13", "why": "A lecture on individual differences. It has not been checked whether it covers the Flynn effect or group differences." },
+    { "kind": "Video", "title": "Crash Course Psychology 23: Controversy of Intelligence", "url": "https://thecrashcourse.com/courses/controversy-of-intelligence-crash-course-psychology-23/", "why": "A lighter, shorter introduction to the debates." }
+  ]
+}

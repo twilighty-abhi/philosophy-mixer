@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "In the language of this lesson, what is bias in judgment?",
+      "options": [
+        "Random scatter between judgments of the same case",
+        "A systematic average miss in one direction",
+        "A lack of confidence",
+        "Any use of a heuristic"
+      ],
+      "answer": 1,
+      "explain": "Bias is the average error, the direction everyone misses in. Random scatter is noise."
+    },
+    {
+      "id": "q2",
+      "q": "Five judges each estimate the same value independently, and you average their answers. What happens?",
+      "options": [
+        "Both noise and bias are reduced",
+        "Neither changes",
+        "Noise is partly cancelled, but any bias they share remains",
+        "Bias is cancelled, but noise remains"
+      ],
+      "answer": 2,
+      "explain": "Independent random errors point in different directions and partly cancel. A shared systematic error points the same way for everyone, so it survives in the average."
+    },
+    {
+      "id": "q3",
+      "q": "When do simple models tend to predict new cases better than flexible ones?",
+      "options": [
+        "When data are limited and noisy",
+        "When data are abundant and clean",
+        "When the environment never changes",
+        "Always"
+      ],
+      "answer": 0,
+      "explain": "With few, noisy data points, a flexible model fits the noise (high variance). The simple model's bias is a price worth paying for its stability."
+    },
+    {
+      "id": "q4",
+      "q": "According to Kahneman and Klein (2009), when is expert intuition likely to be trustworthy?",
+      "options": [
+        "When the expert feels very confident",
+        "When the decision has to be made quickly",
+        "When the expert has many years in the job, whatever the field",
+        "When the environment is regular and the expert has had lots of practice with quick, clear feedback"
+      ],
+      "answer": 3,
+      "explain": "Both conditions are needed. Confidence alone is not a reliable sign of accuracy, and years of experience in an irregular field with poor feedback do not build reliable intuition."
+    },
+    {
+      "id": "q5",
+      "q": "What does a noise audit measure?",
+      "options": [
+        "How far professionals' judgments of the same cases differ from one another",
+        "The average direction of professionals' errors",
+        "How quickly professionals decide",
+        "How confident professionals feel"
+      ],
+      "answer": 0,
+      "explain": "A noise audit gives several people the same cases and measures the spread. In one insurance company, the median difference between two underwriters' prices was 55%."
+    }
+  ],
+  "written": {
+    "prompt": "Explain why averaging five independent judgments reduces noise but not bias. Then say why this means a team should give its estimates separately before discussing them.",
+    "guidance": "A good answer defines noise as random scatter and bias as a shared systematic error; explains that independent random errors point in different directions and partly cancel in an average, while a shared bias points the same way for everyone and survives; and notes that if people discuss first, their judgments stop being independent (they may converge on one person's view), so the noise no longer cancels as well. A strong answer adds that bias needs a different fix, such as checking against outcomes or base rates."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is bias, in the statistical sense used here?", "back": "A systematic average miss in one direction." },
+    { "id": "c2", "front": "What is noise in judgment?", "back": "Unwanted variability in judgments that should be identical." },
+    { "id": "c3", "front": "What is variance in the bias-variance trade-off?", "back": "How much a model's predictions would change if it were trained on a different sample of data." },
+    { "id": "c4", "front": "State the bias-variance trade-off in one line.", "back": "Simple models risk bias; flexible models risk variance; the best predictions balance the two." },
+    { "id": "c5", "front": "What is overfitting?", "back": "Fitting the quirks of past data so closely that predictions for new cases get worse." },
+    { "id": "c6", "front": "What is a noise audit?", "back": "Several professionals judge the same cases, and the spread of their judgments is measured." },
+    { "id": "c7", "front": "In the insurance noise audit, what was the actual median price difference, and what did executives expect?", "back": "55% actual; executives' median expectation was 10%." },
+    { "id": "c8", "front": "What are Kahneman and Klein's two conditions for trustworthy intuition?", "back": "A regular, predictable environment, and practice with quick, clear feedback." },
+    { "id": "c9", "front": "Why does averaging independent judgments help?", "back": "Their random errors partly cancel. Shared bias does not." }
+  ],
+  "reflection": "Think of an area where you have a strong gut feeling, such as reading people, judging food, picking investments or estimating how long tasks take. Does that area meet Kahneman and Klein's two conditions? Have you had quick, clear feedback on your judgments there?",
+  "deeper": [
+    { "kind": "Paper", "title": "Kahneman and Klein (2009), Conditions for intuitive expertise: a failure to disagree", "url": "https://doi.org/10.1037/a0016755", "why": "Two researchers from rival traditions agree on when intuition can be trusted." },
+    { "kind": "Book", "title": "Kahneman, Sibony and Sunstein (2021), Noise: A Flaw in Human Judgment", "why": "The book-length case for treating noise as seriously as bias. No free copy is known." },
+    { "kind": "Text", "title": "Kahneman, Rosenfield, Gandhi and Blaser (2016), Noise: how to overcome the high, hidden cost of inconsistent decision making", "url": "https://hbr.org/2016/10/noise", "why": "A shorter, earlier article on noise in organisations." },
+    { "kind": "Lecture", "title": "Tetlock, Superforecasting (Long Now Foundation)", "url": "https://longnow.org/talks/02015-tetlock/", "why": "Adjacent rather than direct: covers scoring forecasts and combining a team's judgments. No free lecture on bias-variance or noise was found." }
+  ]
+}

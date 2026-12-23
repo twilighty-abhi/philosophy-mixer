@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "In Nichols and Knobe's study, how did responsibility judgements about a deterministic universe change between the abstract question and the concrete Bill case?",
+      "options": [
+        "They were the same in both",
+        "Far more people said the person was fully responsible in the vivid, emotional case",
+        "Far fewer people said the person was fully responsible in the vivid case",
+        "Nobody said anyone was responsible in either case"
+      ],
+      "answer": 1,
+      "explain": "Only 14% said full responsibility was possible in the abstract, but 72% said Bill was fully morally responsible. Later work suggests the effect is real in direction but small."
+    },
+    {
+      "id": "q2",
+      "q": "What did Vohs and Schooler (2008) claim?",
+      "options": [
+        "Reading that free will is an illusion made people cheat more",
+        "Cheating makes people stop believing in free will",
+        "Believing in free will makes people less intelligent",
+        "Reading about the brain made people more honest"
+      ],
+      "answer": 0,
+      "explain": "Their claim was that weakening belief in free will increased cheating. In Experiment 1, the effect ran through weaker free-will belief."
+    },
+    {
+      "id": "q3",
+      "q": "Many Labs 5 found a cheating effect of d = 0.076, with a 95% confidence interval from -0.082 to 0.22. What does that interval tell you?",
+      "options": [
+        "The effect is large and certain",
+        "The data are consistent with no effect at all, since the interval includes zero",
+        "Cheating went down after reading about determinism",
+        "The study was too small to say anything"
+      ],
+      "answer": 1,
+      "explain": "An interval that includes zero means the data are consistent with no difference. With 621 participants, this is a fairly precise null result, not a small study."
+    },
+    {
+      "id": "q4",
+      "q": "Someone who denies that anyone is ultimately responsible asks how punishment could still be justified. Which answer fits their view?",
+      "options": [
+        "Only because wrongdoers deserve to suffer",
+        "It cannot be justified in any way",
+        "By its effects: deterring others, protecting the public or rehabilitating the offender",
+        "Only if the offender agrees to it"
+      ],
+      "answer": 2,
+      "explain": "Without ultimate responsibility, desert-based (retributive) punishment loses its footing, but forward-looking aims such as deterrence, protection and rehabilitation remain."
+    },
+    {
+      "id": "q5",
+      "q": "Why does the failed replication of Vohs and Schooler not settle the philosophical free-will debate?",
+      "options": [
+        "Because replications never count as evidence",
+        "Because it answers a psychological question about behaviour, not the question of whether responsibility requires free will",
+        "Because the replications actually found the same effect",
+        "Because philosophers have no views about free will"
+      ],
+      "answer": 1,
+      "explain": "Whether a belief changes behaviour is a psychological question. Whether we are free and responsible is a different question, about what is true and fair."
+    }
+  ],
+  "written": {
+    "prompt": "A journalist writes: \"The cheating study failed to replicate, so we now know free will is real after all.\" In four or five sentences, explain what is wrong with this reasoning.",
+    "guidance": "A good answer separates the psychological question (does believing in free will change behaviour?) from the philosophical one (does responsibility require free will, and do we have it?). It explains that Vohs and Schooler's claim was about the first, and that the large replications (Many Labs 5, 621 participants; Nadelhoffer and colleagues' five studies) suggest belief changes have little or no effect on cheating. It points out that this says nothing either way about whether free will exists: a true belief can have no effect on behaviour, and so can a false one. It might add that intuitions are also mixed and framing-dependent, as Nichols and Knobe showed."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is experimental philosophy?", "back": "Testing ordinary people's intuitions on philosophical questions with short scenarios and questionnaires." },
+    { "id": "c2", "front": "Nichols and Knobe (2007): abstract question versus concrete Bill case?", "back": "Abstract: 86% said full responsibility was not possible in a deterministic universe (14% yes). Concrete Bill case: 72% said Bill was fully morally responsible." },
+    { "id": "c3", "front": "What is the performance-error explanation of Nichols and Knobe's result?", "back": "People's underlying theory leans incompatibilist, but strong emotion in vivid cases distorts how they apply it." },
+    { "id": "c4", "front": "What did Vohs and Schooler (2008) claim?", "back": "Reading that free will is an illusion increased cheating (30 undergraduates in Exp. 1; 119 usable in Exp. 2)." },
+    { "id": "c5", "front": "What did Many Labs 5 find about the Vohs and Schooler effect?", "back": "With 621 participants: no change in free-will belief (d = 0.064) and no difference in cheating (d = 0.076). Both intervals include zero." },
+    { "id": "c6", "front": "What did Genschow and colleagues' 2023 meta-analysis of 145 experiments find?", "back": "Belief in free will could be shifted, but there was no evidence that shifting it changed moral behaviour." },
+    { "id": "c7", "front": "What is retributivism about punishment?", "back": "The view that wrongdoers deserve punishment because they are responsible for what they did." },
+    { "id": "c8", "front": "What forward-looking aims can justify punishment without desert?", "back": "Deterring others, protecting the public and rehabilitating the offender." },
+    { "id": "c9", "front": "What does preregistration mean?", "back": "Registering a study's plan and analysis in advance, so they cannot be changed after the data are seen." }
+  ],
+  "reflection": "Think about how you react to a news story about a terrible crime compared with a calm discussion of whether people are ultimately responsible. Do your answers shift the way Nichols and Knobe's participants did? Which reaction do you trust more, and why?",
+  "deeper": [
+    { "kind": "Paper", "title": "Buttrick and colleagues (2020), Many Labs 5: Registered replication of Vohs and Schooler (2008), Experiment 1", "url": "https://doi.org/10.1177/2515245920917931", "why": "An exemplary registered replication. A model of how to test a famous finding." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, Moral Responsibility", "url": "https://plato.stanford.edu/entries/moral-responsibility/", "why": "The philosophical side: what responsibility is and what it requires. Free. No free lecture on these experiments was found." }
+  ]
+}

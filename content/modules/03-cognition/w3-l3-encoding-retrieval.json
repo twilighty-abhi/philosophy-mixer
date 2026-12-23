@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which task involves the deepest processing of a word?",
+      "options": [
+        "Counting its letters",
+        "Checking whether it is printed in capitals",
+        "Deciding whether it describes something pleasant",
+        "Repeating it aloud several times"
+      ],
+      "answer": 2,
+      "explain": "Judging pleasantness requires thinking about what the word means. Counting letters, checking capitals and repeating it aloud all stay at the level of form or sound."
+    },
+    {
+      "id": "q2",
+      "q": "What is the main criticism of Craik and Lockhart's levels-of-processing framework?",
+      "options": [
+        "Deep processing has never been shown to help memory",
+        "It is circular: depth was hard to define except as whatever produces better memory",
+        "It only applies to children",
+        "It was never published in a journal"
+      ],
+      "answer": 1,
+      "explain": "The core result is robust, but without an independent measure of depth the theory risks explaining memory by memory."
+    },
+    {
+      "id": "q3",
+      "q": "What is the current state of evidence for Godden and Baddeley's land-and-underwater result?",
+      "options": [
+        "Mixed: a direct replication did not find the effect, while a meta-analysis finds context effects reliable but modest",
+        "It has been replicated perfectly many times",
+        "It was overturned: context has no effect on memory at all",
+        "It has never been tested again"
+      ],
+      "answer": 0,
+      "explain": "Murre's 2021 replication with 16 divers found no matching advantage, while Smith and Vela's meta-analysis finds environmental context effects reliable but reduced by meaning-based processing and mental reinstatement."
+    },
+    {
+      "id": "q4",
+      "q": "Dunlosky and colleagues rated ten study techniques. Which pair was rated as having high utility?",
+      "options": [
+        "Highlighting and rereading",
+        "Rereading and practice testing",
+        "Highlighting and distributed practice",
+        "Practice testing and distributed practice"
+      ],
+      "answer": 3,
+      "explain": "Practice testing and spacing were rated high. Highlighting and rereading were rated low."
+    },
+    {
+      "id": "q5",
+      "q": "In Karpicke and Blunt (2011), how did retrieval practice compare with concept mapping?",
+      "options": [
+        "Concept mapping was better for inference questions",
+        "Retrieval practice was better for both factual and inference questions",
+        "They were equally good",
+        "Retrieval practice was better only for simple facts"
+      ],
+      "answer": 1,
+      "explain": "Retrieval practice beat elaborative concept mapping on both kinds of question, which matters because concept mapping is itself an active method."
+    }
+  ],
+  "written": {
+    "prompt": "Build a one-week plan for studying a new chapter using what this lesson teaches. Say what you would do on which days, and give the reason for each step.",
+    "guidance": "A good plan starts with a first reading aimed at meaning (deep processing), such as asking what each idea means and how it connects to known ideas; replaces rereading with closed-book recall followed by checking (the testing effect); spreads several recall sessions across the week instead of doing them all at once, with gaps that widen (the spacing effect); and uses the results of self-testing to spot what is not yet known instead of trusting the feeling of familiarity. A strong answer mentions mixing topics where possible and explains why rereading and highlighting are left out."
+  },
+  "cards": [
+    { "id": "c1", "front": "What are the three stages of memory?", "back": "Encoding, storage and retrieval." },
+    { "id": "c2", "front": "What did Craik and Lockhart's levels of processing claim?", "back": "Deeper, meaning-based processing at encoding gives better memory than shallow processing of surface features." },
+    { "id": "c3", "front": "What is encoding specificity?", "back": "A retrieval cue works best when it matches the conditions present at encoding." },
+    { "id": "c4", "front": "What is context-dependent memory, and how strong is it?", "back": "Better recall when the test setting matches the learning setting. Reliable but modest, and reduced by mentally reinstating the context." },
+    { "id": "c5", "front": "What is the spacing effect?", "back": "Spreading study over separate sessions beats massing it, for lasting memory." },
+    { "id": "c6", "front": "What is the testing effect?", "back": "Retrieving information improves later memory more than restudying it." },
+    { "id": "c7", "front": "What was the average classroom effect of quizzing in Yang and colleagues (2021)?", "back": "g = 0.499, a medium effect, across 222 studies and 48,478 students." },
+    { "id": "c8", "front": "Which study techniques had high utility in Dunlosky and colleagues (2013)?", "back": "Practice testing and distributed practice." },
+    { "id": "c9", "front": "Why is rereading misleading as a study method?", "back": "It feels fluent and familiar, creating an illusion of knowing." },
+    { "id": "c10", "front": "What is a desirable difficulty?", "back": "A difficulty during learning, such as the effort of recalling after a gap, that improves long-term memory." }
+  ],
+  "reflection": "Look back at how you have studied the lessons in this course so far. Where did you reread instead of recall, and where did you cram instead of space? Choose one change you will make for next week, and decide exactly when you will do it.",
+  "deeper": [
+    { "kind": "Paper", "title": "Dunlosky and colleagues (2013), Improving students' learning with effective learning techniques", "url": "https://doi.org/10.1177/1529100612453266", "why": "The major review that rates ten common study techniques by the strength of their evidence." },
+    { "kind": "Chapter", "title": "Noba Project: Memory (encoding, storage, retrieval)", "url": "https://nobaproject.com/modules/memory-encoding-storage-retrieval", "why": "A free, readable module on the three stages of memory." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC, Lecture 10: Memory I", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/memory-i/", "why": "A reasonable fit: it covers creating and storing memories and factors affecting retention, though not spacing or retrieval practice by name." }
+  ]
+}

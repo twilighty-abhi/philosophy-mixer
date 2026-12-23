@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "In Kuhn's account, what is normal science?",
+      "options": [
+        "Constantly trying to refute the field's core theory",
+        "Puzzle-solving within a shared paradigm, with most anomalies set aside",
+        "The period before a field has any shared framework",
+        "Any science that follows the scientific method"
+      ],
+      "answer": 1,
+      "explain": "Normal science works inside a paradigm and solves the puzzles it sets. Anomalies are expected and mostly set aside, until they pile up into a crisis."
+    },
+    {
+      "id": "q2",
+      "q": "Which is the best reading of Kuhn's incommensurability, according to the Stanford Encyclopedia of Philosophy?",
+      "options": [
+        "Rival paradigms cannot be compared in any way at all",
+        "Rival paradigms are really the same theory in different words",
+        "There is no fully neutral measuring stick between paradigms, but shared values such as accuracy and simplicity still guide the choice",
+        "Measurement in science is impossible"
+      ],
+      "answer": 2,
+      "explain": "Incommensurability \"did not mean\" non-comparability. Kuhn later described it as a mismatch in networks of key terms, and named five shared values that guide theory choice without fully settling it."
+    },
+    {
+      "id": "q3",
+      "q": "For Lakatos, what makes a research programme degenerating?",
+      "options": [
+        "It is old",
+        "It has been refuted once",
+        "Its adjustments only patch failures after the fact and predict nothing new",
+        "Most scientists do not belong to it"
+      ],
+      "answer": 2,
+      "explain": "A progressive programme's adjustments lead to new predictions that come true. A degenerating one only explains away its failures."
+    },
+    {
+      "id": "q4",
+      "q": "Feyerabend's slogan \"anything goes\" is best read as:",
+      "options": [
+        "The conclusion that no fixed methodological rule holds across all of the history of science",
+        "Permission to fake data",
+        "A recommendation to replace science with magic",
+        "A summary of Lakatos's method"
+      ],
+      "answer": 0,
+      "explain": "The Stanford Encyclopedia presents it as the conclusion of his argument that every methodological rule has only limited validity, and calls the slogan itself \"a little misleading\"."
+    },
+    {
+      "id": "q5",
+      "q": "In the Open Science Collaboration's 2015 project, what share of the 100 replications produced a statistically significant result, compared with the originals?",
+      "options": [
+        "About 90%, almost the same as the originals",
+        "36%, against 97% of the originals",
+        "39%, against 47% of the originals",
+        "None of them"
+      ],
+      "answer": 1,
+      "explain": "36% of replications against 97% of originals, with replication effects about half the size. The 39% figure is the share subjectively rated as replicated, and 47% is the share of original effects inside the replication's confidence interval."
+    }
+  ],
+  "written": {
+    "prompt": "Choose one of Popper, Kuhn or Lakatos and use their view to interpret psychology's replication crisis in four or five sentences. Then say briefly what someone holding one of the other views would add or object to.",
+    "guidance": "A good answer states the chosen view accurately (refutation; paradigm, anomaly and crisis; or progressive versus degenerating programmes); applies it to concrete features of the crisis, such as the 36% versus 97% significance figures, small samples and flexible analysis; notes that the crisis was found by scientists checking each other; and gives a fair contrast from a second view, for example that Lakatos would judge a programme over time rather than on one failed replication."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is a paradigm, in Kuhn's sense?", "back": "A shared set of exemplary achievements, methods and assumptions that a scientific community works within." },
+    { "id": "c2", "front": "What are Kuhn's four stages?", "back": "Pre-science, normal science, crisis, revolution (then a new normal science)." },
+    { "id": "c3", "front": "What is an anomaly, for Kuhn?", "back": "A result that does not fit the paradigm. Expected in normal science; when many resist solution, a crisis begins." },
+    { "id": "c4", "front": "What five shared values did Kuhn say guide theory choice?", "back": "Accuracy, consistency, scope, simplicity and fruitfulness." },
+    { "id": "c5", "front": "What are Lakatos's hard core and protective belt?", "back": "The hard core is the programme's central assumptions, never given up. The protective belt is the adjustable auxiliary hypotheses around it." },
+    { "id": "c6", "front": "Progressive versus degenerating programme?", "back": "Progressive: adjustments lead to new predictions that come true. Degenerating: adjustments only patch old failures." },
+    { "id": "c7", "front": "What did the Open Science Collaboration (2015) find?", "back": "Of 100 replicated psychology studies, 36% gave significant results (originals 97%), with effects about half the size." },
+    { "id": "c8", "front": "What did Ioannidis (2005) argue?", "back": "With small studies, small effects, flexible analysis and many tested relationships, a published positive finding is more likely false than true." },
+    { "id": "c9", "front": "What did Meehl (1978) say happens to theories in soft psychology?", "back": "They are rarely refuted and tend to fade away, partly because significance tests mostly reflect statistical power." }
+  ],
+  "reflection": "Think of a belief, plan or relationship you have kept going despite things not fitting. Were your explanations for the misfits progressive, leading to something new you could check, or degenerating, simply explaining each problem away? What would tell you it was time for your own small revolution?",
+  "deeper": [
+    { "kind": "Paper", "title": "Open Science Collaboration (2015), Estimating the reproducibility of psychological science", "url": "https://doi.org/10.1126/science.aac4716", "why": "The project that put psychology's replication problem in numbers." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, Thomas Kuhn", "url": "https://plato.stanford.edu/entries/thomas-kuhn/", "why": "A free, careful account of paradigms, incommensurability and the objections." },
+    { "kind": "Video", "title": "Crash Course Philosophy #8, Karl Popper, Science, and Pseudoscience", "url": "https://thecrashcourse.com/courses/karl-popper-science-and-pseudoscience-crash-course-philosophy-8/", "why": "Sets up the debate. No free lecture on Kuhn, Lakatos or Feyerabend was found." }
+  ]
+}

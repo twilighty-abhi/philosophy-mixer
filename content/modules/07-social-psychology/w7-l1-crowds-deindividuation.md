@@ -28,6 +28,8 @@ Later psychologists tried to turn this idea into something testable. They called
 
 Two ingredients matter in that theory: **anonymity** (nobody knows who you are) and **group immersion** (you feel part of a mass). The prediction is that each pushes people towards antisocial behaviour.
 
+You can see why the idea appeals. Think of the rude comments people post under anonymous usernames, or the things people shout at a football match that they would never say to a stranger in a shop. Deindividuation offers a simple story for both: take away the name and the face, and the person's ordinary restraints switch off. The question is whether careful studies bear that story out.
+
 ## The Halloween study
 
 One of the cleverest tests took place on Halloween, in a natural setting.
@@ -104,6 +106,8 @@ Fact: One interview study of 21 survivors of 11 emergencies found more solidarit
 ## Putting it together
 
 The story of crowd psychology is a story of a theory meeting evidence. Le Bon's mad crowd was an essay. Deindividuation tried to make it testable, and the Halloween study seemed to support it. But the larger review found that anonymity mostly makes people follow the local norm, and riot case studies found limits and logic. The social identity account replaced the "loss of mind" story: in a crowd, people do not stop being themselves so much as start being "us".
+
+That gives you a practical question to ask about any crowd, online or off, including ones you are in: not "have these people lost their minds?" but "who do they think they are, and what does that group consider normal?" On the social identity account, the answer is a better guide to what the crowd will do next.
 
 ```note What researchers still argue about
 **Online crowds.** Does the SIDE pattern hold in online settings, where anonymity is common and groups form quickly?

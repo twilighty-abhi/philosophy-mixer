@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "In Ochsner and colleagues' (2002) brain-scanning study, reappraising negative pictures was accompanied by:",
+      "options": [
+        "Increased prefrontal activity and decreased amygdala activity",
+        "No change in brain activity",
+        "Decreased prefrontal activity only",
+        "Increased amygdala activity only"
+      ],
+      "answer": 0,
+      "explain": "Lateral and medial prefrontal activity rose and amygdala activity fell, along with reported negative feeling. It was one study of 15 women, and the brain pattern's replication was not confirmed."
+    },
+    {
+      "id": "q2",
+      "q": "Webb and colleagues (2012) found that trying to suppress the experience of an emotion:",
+      "options": [
+        "Was the most effective strategy of all",
+        "Did not reduce emotional outcomes (d+ about -0.04)",
+        "Always made the emotion much worse",
+        "Was never studied"
+      ],
+      "answer": 1,
+      "explain": "Suppressing the experience had essentially no effect, while suppressing expression had a moderate one (0.32). What you suppress matters."
+    },
+    {
+      "id": "q3",
+      "q": "Affect labelling is best described as:",
+      "options": [
+        "Pushing a feeling out of your mind",
+        "Changing the situation that caused the feeling",
+        "A medication for anxiety",
+        "Putting a feeling into words, which can reduce emotional reactivity"
+      ],
+      "answer": 3,
+      "explain": "Naming the feeling, for example labelling an emotional face with a word, reduced amygdala responses in Lieberman and colleagues' study. Torre and Lieberman call it implicit regulation."
+    },
+    {
+      "id": "q4",
+      "q": "In Aldao and colleagues' (2010) meta-analysis, which habitual strategy had the largest link with symptoms of mental health problems?",
+      "options": [
+        "Reappraisal",
+        "Acceptance",
+        "Rumination",
+        "Problem-solving"
+      ],
+      "answer": 2,
+      "explain": "Rumination had a large relationship. Reappraisal and acceptance had only small-to-medium ones, and all of these are correlations."
+    },
+    {
+      "id": "q5",
+      "q": "Why is \"always reappraise, never suppress\" not well-supported advice?",
+      "options": [
+        "Because reappraisal has never been tested at scale",
+        "Because effects depend on what is suppressed, the outcome measured and the context, and the mental health evidence is correlational",
+        "Because suppression is always more effective",
+        "Because affect labelling has replaced both"
+      ],
+      "answer": 1,
+      "explain": "Reappraisal does have strong support, including a 21,644-person test. But suppressing expression worked moderately well in the meta-analysis, and the habitual-strategy links cannot show cause."
+    }
+  ],
+  "written": {
+    "prompt": "Describe one situation in which suppressing your expression might be reasonable, and one in which it would probably be costly. Use evidence from this lesson to support each.",
+    "guidance": "A good answer gives a short-term situation where you need to stay composed, such as a work meeting, and cites that suppressing expression had a moderate effect on emotional outcomes (d+ = 0.32) and reduces what others see. For a costly case it might describe hiding feelings habitually, for example with a partner, citing that suppression often leaves the feeling unchanged or raises bodily arousal, that Gross and John linked habitual suppression to worse relationships and less positive emotion, and that trying to suppress the experience or thought itself did not help. It notes the habitual evidence is correlational."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is reappraisal?", "back": "Changing the meaning of a situation to change its emotional impact." },
+    { "id": "c2", "front": "What is suppression?", "back": "Holding back the outward expression of an emotion while still feeling it." },
+    { "id": "c3", "front": "What did affect labelling do in the brain in Lieberman and colleagues (2007)?", "back": "Reduced amygdala responses and increased right ventrolateral prefrontal activity." },
+    { "id": "c4", "front": "What did Wang and colleagues (2021) test, and with how many people?", "back": "Two brief reappraisal interventions against two controls, with 21,644 people in 87 countries and regions. Reappraisal reduced negative and increased positive emotion." },
+    { "id": "c5", "front": "Which habitual strategy had the largest link with symptoms in Aldao and colleagues (2010)?", "back": "Rumination." },
+    { "id": "c6", "front": "How big was Aldao and colleagues' meta-analysis?", "back": "114 studies and 241 effect sizes." },
+    { "id": "c7", "front": "Webb and colleagues (2012): effect of perspective taking?", "back": "d+ = 0.45." },
+    { "id": "c8", "front": "Is suppression always harmful?", "back": "No. Suppressing expression had a moderate effect (d+ = 0.32); suppressing the experience or thought did not help. It depends on what is suppressed and the context." },
+    { "id": "c9", "front": "What does \"implicit emotion regulation\" mean for affect labelling?", "back": "It regulates emotion without the person trying to feel better: they are just describing the feeling." }
+  ],
+  "reflection": "Think of a feeling you often hide from others. Is it the expression you hide, or do you also try not to feel it at all? After this lesson, what might you try differently, and in which situations would you keep hiding it?",
+  "deeper": [
+    { "kind": "Paper", "title": "Webb, Miles and Sheeran (2012), Dealing with feeling: a meta-analysis of the effectiveness of strategies derived from the process model", "url": "https://doi.org/10.1037/a0027600", "why": "A thorough review of which regulation strategies work." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 10: Emotion and motivation", "url": "https://openstax.org/books/psychology-2e/pages/10-introduction", "why": "A free textbook chapter for background." },
+    { "kind": "Video", "title": "Lisa Feldman Barrett, You aren't at the mercy of your emotions: your brain creates them (TED)", "url": "https://www.ted.com/talks/lisa_feldman_barrett_you_aren_t_at_the_mercy_of_your_emotions_your_brain_creates_them", "why": "Optional context on the value of finer emotion concepts; it is not specifically about affect labelling. No free lecture on reappraisal or affect labelling was found." }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What is the readiness potential?",
+      "options": [
+        "A muscle twitch that happens before a movement",
+        "A slow build-up of electrical brain activity, recorded by EEG, before a voluntary movement",
+        "The moment a person feels the urge to move",
+        "A measure of how ready someone feels to decide"
+      ],
+      "answer": 1,
+      "explain": "The RP is brain activity picked up on the scalp. The moment of feeling the urge is W, a separate measure that comes from the participant's own report."
+    },
+    {
+      "id": "q2",
+      "q": "In Libet's 1983 experiment, where did the reported urge (W) fall?",
+      "options": [
+        "Before the readiness potential began",
+        "After the movement",
+        "After RP onset but before the movement",
+        "At exactly the same time as RP onset"
+      ],
+      "answer": 2,
+      "explain": "The RP began several hundred milliseconds before W: about 350 ms in the type II series and about 800 ms in the type I series, according to the abstract. The movement came after W."
+    },
+    {
+      "id": "q3",
+      "q": "A friend says: \"Soon and colleagues showed the brain makes your decisions 7 seconds before you do.\" What is the most important correction?",
+      "options": [
+        "The prediction was only modestly above the 50% chance level, for a trivial left-or-right choice",
+        "The study used EEG, not fMRI",
+        "The lead time was 7 milliseconds, not 7 seconds",
+        "Nobody has ever tried to repeat the study"
+      ],
+      "answer": 0,
+      "explain": "The lead time really was up to 7 seconds (about 10 allowing for the slow fMRI signal). But accuracy was only modestly above chance, roughly 60% at best, so the earlier activity tilted the odds rather than fixing the choice."
+    },
+    {
+      "id": "q4",
+      "q": "According to Schurger and colleagues' 2012 accumulator model, why does the readiness potential look like a ramp?",
+      "options": [
+        "Because the brain plans each movement about half a second ahead",
+        "Because trials are lined up on the moment random drift crossed a threshold and then averaged",
+        "Because the EEG equipment warms up",
+        "Because people consciously decide before the ramp starts"
+      ],
+      "answer": 1,
+      "explain": "If every trial ends at a threshold, averaging backwards from those crossings must produce a rise towards it, even if each trial is random drift with no plan."
+    },
+    {
+      "id": "q5",
+      "q": "Which position from the last lesson is least troubled by Libet-style results?",
+      "options": [
+        "Libertarianism that requires choices to start in conscious will",
+        "Hard determinism",
+        "Compatibilism",
+        "None: all positions are refuted by them"
+      ],
+      "answer": 2,
+      "explain": "Compatibilists never claimed decisions come from a conscious spark with no brain activity before it. What matters on their view is acting on your own reasons, which these experiments do not test."
+    }
+  ],
+  "written": {
+    "prompt": "Give two reasons why Libet-style results may not show that free will is an illusion. Then say which position on free will they put most pressure on, and why.",
+    "guidance": "A good answer picks two of: the clock-based report of W is subjective; the RP is an average aligned to movements, seen only by looking back, so it does not show prediction of single acts; decoding at roughly 60% against 50% chance is far from determining a choice; the choices are trivial and arbitrary, and Maoz and colleagues (2019) found no RP-like signal for deliberate choices; Schurger's model explains the RP as averaged noise crossing a threshold. It then says the results bear most on libertarian views that need choices to originate in conscious will, while compatibilists never required a conscious spark free of prior brain activity, and notes the data do not establish determinism."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the readiness potential (RP)?", "back": "A slow build-up of electrical brain activity, recorded on the scalp by EEG, before a voluntary movement." },
+    { "id": "c2", "front": "What did participants do in Libet and colleagues' 1983 study?", "back": "Flicked the wrist whenever they wished while watching a fast clock dot, then reported where the dot was when they first felt the urge (W)." },
+    { "id": "c3", "front": "According to the abstract of Libet (1983), how far did RP onset precede the reported urge?", "back": "About 350 ms in type II series (no sense of pre-planning) and about 800 ms in type I series." },
+    { "id": "c4", "front": "What are the often-quoted Libet figures, and where do they come from?", "back": "RP about 550 ms and W about 200 ms before the movement. They fit the type II case but come from secondary accounts, not the abstract." },
+    { "id": "c5", "front": "What was Libet's proposed veto?", "back": "The idea that conscious will might still stop an already-prepared act in the last 100 to 200 ms before it happens." },
+    { "id": "c6", "front": "What did Soon and colleagues (2008) find?", "back": "fMRI patterns predicted a left or right button choice up to 7 s early (about 10 s allowing for the slow signal), but only modestly above the 50% chance level." },
+    { "id": "c7", "front": "What is Schurger's (2012) reinterpretation of the RP?", "back": "Random neural drift triggers a movement when it crosses a threshold; averaging backwards from those crossings produces the ramp. It need not be a prepared decision." },
+    { "id": "c8", "front": "What did Maoz and colleagues (2019) find?", "back": "RP-like activity before arbitrary choices but not before deliberate ones (which charity got a $1000 donation). 18 participants analysed." }
+  ],
+  "reflection": "Think of a small, arbitrary choice you made today, such as which cup to take, and a deliberate one you thought through. Do they feel like the same kind of act? What would it take to convince you that brain activity before either choice made it any less yours?",
+  "deeper": [
+    { "kind": "Paper", "title": "Schurger, Sitt and Dehaene (2012), An accumulator model for spontaneous neural activity prior to self-initiated movement", "url": "https://doi.org/10.1073/pnas.1210467109", "why": "The key reinterpretation of the readiness potential." },
+    { "kind": "Paper", "title": "Maoz, Yaffe, Koch and Mudrik (2019), Neural precursors of decisions that matter", "url": "https://elifesciences.org/articles/39787", "why": "The follow-up on deliberate versus arbitrary choices. Free to read." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, Free Will", "url": "https://plato.stanford.edu/entries/freewill/", "why": "Includes a section on neuroscience and free will. Free." },
+    { "kind": "Book", "title": "Sapolsky (2023), Determined", "why": "The sceptic's case, for contrast. No free lecture on the Libet debate was found." }
+  ]
+}

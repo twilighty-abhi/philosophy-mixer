@@ -1,0 +1,83 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which of these is an example of cognitive change?",
+      "options": [
+        "Leaving the room before an argument starts",
+        "Hiding your facial expression",
+        "Reinterpreting what an event means for you",
+        "Looking away from a distressing scene"
+      ],
+      "answer": 2,
+      "explain": "Cognitive change alters the meaning of the situation, as in reappraisal. Leaving is situation selection, hiding your face is response modulation, and looking away is attentional deployment."
+    },
+    {
+      "id": "q2",
+      "q": "Response modulation acts:",
+      "options": [
+        "After the emotional response has started",
+        "Before you enter the situation",
+        "Only while you are asleep",
+        "On where you direct your attention"
+      ],
+      "answer": 0,
+      "explain": "It is the response-focused family: slowing your breathing, exercising, hiding expression or using substances once the emotion is already under way."
+    },
+    {
+      "id": "q3",
+      "q": "In Webb, Miles and Sheeran's (2012) meta-analysis, attentional deployment had an overall effect of about zero. Why?",
+      "options": [
+        "Because no study tested any attention strategy",
+        "Because attention has no effect on emotion",
+        "Because the authors excluded attention studies from the average",
+        "Because distraction helped (d+ = 0.27) while concentration hurt (d+ = -0.26), and the two cancelled out"
+      ],
+      "answer": 3,
+      "explain": "The family average hides two tactics pulling in opposite directions. The specific tactic matters more than the family it belongs to."
+    },
+    {
+      "id": "q4",
+      "q": "Gross and John (2003) found that people who habitually reappraised reported more positive emotion and better well-being. Why should you be cautious about this result?",
+      "options": [
+        "It was retracted",
+        "It is correlational and based on self-report, so it cannot show that reappraising causes the benefits",
+        "It was done with animals",
+        "The sample was too large to be reliable"
+      ],
+      "answer": 1,
+      "explain": "People who reappraise may differ in other ways that explain their well-being. Only experiments can show cause."
+    },
+    {
+      "id": "q5",
+      "q": "Which families of strategies are called antecedent-focused?",
+      "options": [
+        "Only situation selection",
+        "Only response modulation",
+        "The first four: situation selection, situation modification, attentional deployment and cognitive change",
+        "All five families equally"
+      ],
+      "answer": 2,
+      "explain": "The first four act before the emotion has fully formed. Response modulation, the fifth, is response-focused."
+    }
+  ],
+  "written": {
+    "prompt": "Pick an emotional situation from your own life (for example, a difficult conversation, a long queue, an exam). Name one strategy from each of the five families that you could use, and say which you think would suit that situation best and why.",
+    "guidance": "A good answer gives a clear example for each family: situation selection (whether to go), situation modification (changing the setting), attentional deployment (distraction or focus), cognitive change (a reappraisal) and response modulation (breathing, exercise, hiding expression). It chooses one with a reason that fits the circumstances, and ideally notes that early strategies are not always possible, avoidance can shrink your life, and specific tactics differ in effectiveness even within a family."
+  },
+  "cards": [
+    { "id": "c1", "front": "How did Gross (1998) define emotion regulation?", "back": "The processes by which people influence which emotions they have, when they have them, and how they experience and express them." },
+    { "id": "c2", "front": "List the five families of the process model, in timeline order.", "back": "Situation selection, situation modification, attentional deployment, cognitive change, response modulation." },
+    { "id": "c3", "front": "What are the four steps of the modal model of emotion?", "back": "Situation, attention, appraisal, response." },
+    { "id": "c4", "front": "What is reappraisal?", "back": "Reinterpreting a situation to change its emotional impact: a form of cognitive change." },
+    { "id": "c5", "front": "What does antecedent-focused mean?", "back": "Acting before the emotion has fully formed: the first four families." },
+    { "id": "c6", "front": "Webb and colleagues (2012): average effect of cognitive change?", "back": "d+ = 0.36, from 306 experimental comparisons." },
+    { "id": "c7", "front": "Webb and colleagues (2012): distraction versus concentration?", "back": "Distraction d+ = 0.27; concentration d+ = -0.26. Together they average out to 0.00 for attentional deployment." },
+    { "id": "c8", "front": "What does ERQ stand for?", "back": "Emotion Regulation Questionnaire, developed in Gross and John (2003) to measure habitual reappraisal and suppression." }
+  ],
+  "reflection": "Think back over the last week. When you felt something strongly and wanted to feel differently, which family of strategies did you reach for first? Is there a family you almost never use?",
+  "deeper": [
+    { "kind": "Paper", "title": "Gross (2015), Emotion regulation: current status and future prospects", "url": "https://doi.org/10.1080/1047840X.2014.940781", "why": "A clear update on the process model by its originator." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 10: Emotion and motivation", "url": "https://openstax.org/books/psychology-2e/pages/10-introduction", "why": "A free textbook chapter on emotion and coping. No free lecture on the process model was found." }
+  ]
+}

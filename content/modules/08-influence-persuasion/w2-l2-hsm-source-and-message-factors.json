@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What is the main difference in emphasis between the heuristic-systematic model and the elaboration likelihood model?",
+      "options": [
+        "The HSM ignores how involved people are",
+        "The HSM stresses that heuristic and systematic processing can run at the same time",
+        "The HSM is only about fear appeals",
+        "The HSM says people always think carefully"
+      ],
+      "answer": 1,
+      "explain": "Both are dual-process models and both use involvement. The HSM's distinctive point is that the two kinds of processing can operate together and interact."
+    },
+    {
+      "id": "q2",
+      "q": "What does the sufficiency principle say?",
+      "options": [
+        "People process a message until they feel confident enough in their judgement",
+        "People always use the minimum effort possible",
+        "A sufficient number of arguments always persuades",
+        "Memory is sufficient to recall any message"
+      ],
+      "answer": 0,
+      "explain": "If a quick rule gives enough confidence, people stop; if not, they think harder. The threshold for \"enough\" can move, for instance when a decision matters more."
+    },
+    {
+      "id": "q3",
+      "q": "According to Kumkale and Albarracín's meta-analysis, when does the sleeper effect appear?",
+      "options": [
+        "Whenever a message comes from a low-credibility source",
+        "Only in advertising",
+        "Only under specific conditions, such as the discounting cue coming after the message",
+        "Never; it has been disproved"
+      ],
+      "answer": 2,
+      "explain": "It needs a strong initial impact from both message and cue, the cue after the message, and an audience motivated or able to think. Remove any of these and it tends not to appear."
+    },
+    {
+      "id": "q4",
+      "q": "Which fear appeal is most likely to change behaviour, according to both fear-appeal meta-analyses?",
+      "options": [
+        "One with maximum gore and no advice",
+        "One that describes a serious threat and a clear action people believe they can take",
+        "One that avoids mentioning the threat at all",
+        "One that uses humour instead of fear"
+      ],
+      "answer": 1,
+      "explain": "Both analyses agree that efficacy (a clear, doable action) makes fear appeals work better. Strong fear without it produced defensive responses in Witte and Allen's analysis."
+    },
+    {
+      "id": "q5",
+      "q": "On which point do Witte and Allen (2000) and Tannenbaum and colleagues (2015) disagree?",
+      "options": [
+        "Whether fear appeals work at all",
+        "Whether efficacy statements help",
+        "Whether strong fear with low efficacy backfires",
+        "Whether fear appeals have ever been studied"
+      ],
+      "answer": 2,
+      "explain": "Witte and Allen found strong fear with low efficacy produced the most defensive responses. Tannenbaum and colleagues found no circumstances in which fear appeals backfired. Both find fear appeals work and efficacy helps."
+    }
+  ],
+  "written": {
+    "prompt": "Redesign a safe-driving advert that currently shows only a graphic crash. Explain what you would change and why, using the fear-appeal evidence, and then explain how a viewer could recognise and resist a fear appeal that is being used to sell them something they do not need.",
+    "guidance": "A good answer keeps a serious, personally relevant threat but adds efficacy: a specific, doable action, ideally a one-time one. It cites the evidence: Witte and Allen found strong fear with low efficacy produced defensive responses, and Tannenbaum and colleagues found an average effect of d = 0.29, larger with efficacy statements. For resistance, it suggests separating the size of the threat from the product, asking how likely the threat is for you, checking whether the offered action is the best one, and slowing down when fear pushes for an immediate decision."
+  },
+  "cards": [
+    { "id": "c1", "front": "Who proposed the heuristic-systematic model?", "back": "Shelly Chaiken (1980)." },
+    { "id": "c2", "front": "What is the sufficiency principle?", "back": "People process a message only as much as they need to feel confident enough." },
+    { "id": "c3", "front": "What are the two parts of source credibility?", "back": "Expertise (it knows) and trustworthiness (it will tell you honestly)." },
+    { "id": "c4", "front": "What is the sleeper effect?", "back": "A message from a discounted source gains persuasive impact over time as the reason for doubt comes apart from the message." },
+    { "id": "c5", "front": "What did Gillig and Greenwald (1974) find?", "back": "No sleeper effect in seven replications with 656 people in total." },
+    { "id": "c6", "front": "What is efficacy in fear-appeal research?", "back": "The belief that you can do something effective about the threat." },
+    { "id": "c7", "front": "Average effect of fear appeals in Tannenbaum and colleagues (2015)?", "back": "d = 0.29 across 248 samples and 27,372 people; larger with efficacy statements." },
+    { "id": "c8", "front": "What is reactance?", "back": "An urge to push back when you feel your freedom is being threatened." }
+  ],
+  "reflection": "Think of a fact you believe but cannot remember where you learned. How would you find out whether it came from a source you would trust? Is there a belief you hold that might be a sleeper effect at work?",
+  "deeper": [
+    { "kind": "Paper", "title": "Witte and Allen (2000), A meta-analysis of fear appeals", "url": "https://doi.org/10.1177/109019810002700506", "why": "Practical rules for public health messages, and the source of the efficacy argument." },
+    { "kind": "Chapter", "title": "Chaiken, Liberman and Eagly (1989), Heuristic and systematic information processing within and beyond the persuasion context, in Uleman and Bargh (eds), Unintended Thought", "why": "The theoretical development of the HSM. Published by Guilford Press; needs library access." },
+    { "kind": "Text", "title": "Noba Project, Persuasion: So Easily Fooled (Robert Levine)", "url": "https://nobaproject.com/modules/persuasion-so-easily-fooled", "why": "A short free overview of source trustworthiness, heuristics and defences. No free lecture on the HSM, fear appeals or the sleeper effect was found." }
+  ]
+}

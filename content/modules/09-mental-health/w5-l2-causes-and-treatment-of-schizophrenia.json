@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Twin studies put the heritability of schizophrenia at about:",
+      "options": [
+        "5 percent",
+        "20 percent",
+        "80 percent",
+        "100 percent"
+      ],
+      "answer": 2,
+      "explain": "Sullivan and colleagues estimated 81 percent; the 2022 genome-wide paper summarises it as 60 to 80 percent. It cannot be 100 percent, because identical twins often differ."
+    },
+    {
+      "id": "q2",
+      "q": "What did the largest genome-wide study (Trubetskoy and colleagues 2022) find about the genetics of schizophrenia?",
+      "options": [
+        "A single gene accounts for most cases",
+        "Hundreds of genome regions are involved, each adding a small amount of risk",
+        "Only rare mutations matter",
+        "Genes play no measurable role"
+      ],
+      "answer": 1,
+      "explain": "It found 287 associated regions in up to 76,755 people with schizophrenia and 243,649 controls, consistent with many variants of small effect."
+    },
+    {
+      "id": "q3",
+      "q": "Which statement best describes the \"version III\" dopamine hypothesis?",
+      "options": [
+        "Too little dopamine everywhere in the brain causes all symptoms",
+        "Many upstream causes converge on over-active dopamine release in the striatum, which makes ordinary events feel significant",
+        "Dopamine has been shown to play no part in schizophrenia",
+        "Dopamine explains negative and cognitive symptoms better than positive ones"
+      ],
+      "answer": 1,
+      "explain": "Howes and Kapur proposed a final common pathway in the striatum. It explains positive symptoms best; negative and cognitive symptoms probably involve other systems."
+    },
+    {
+      "id": "q4",
+      "q": "In the 2014 meta-analysis of CBT for psychosis, what happened when the people rating symptoms were masked to who had received therapy?",
+      "options": [
+        "The measured effect shrank, from 0.62 to 0.15",
+        "The effect grew larger",
+        "Nothing changed",
+        "Therapy appeared harmful"
+      ],
+      "answer": 0,
+      "explain": "Unmasked assessors gave an effect of 0.62 on overall symptoms; masked assessors 0.15. Knowing who had therapy can bias ratings."
+    },
+    {
+      "id": "q5",
+      "q": "Which treatment has the best evidence for schizophrenia that has not responded to other antipsychotics?",
+      "options": [
+        "Chlorpromazine",
+        "Clozapine",
+        "CBT for psychosis on its own",
+        "No treatment has been tested for this group"
+      ],
+      "answer": 1,
+      "explain": "In the 1988 trial, 30 percent responded to clozapine against 4 percent on chlorpromazine, and a meta-analysis of 21 papers gave a number needed to treat of 9."
+    }
+  ],
+  "written": {
+    "prompt": "In four or five sentences, explain why a high heritability estimate for schizophrenia does not mean that a given person's illness is predetermined by their genes.",
+    "guidance": "A good answer defines heritability as the share of variation across a population linked to genetic differences, not a property of one person; notes that identical twins are often discordant (38.6 percent concordance with no affected parent); explains that risk comes from many small-effect variants combined with environmental factors such as childhood adversity and heavy cannabis use; and mentions the stress-vulnerability model, in which no single factor is necessary or sufficient."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is heritability?", "back": "The share of variation in a trait across a population, at a particular time, that tracks genetic differences. Not a statement about one person." },
+    { "id": "c2", "front": "What is the stress-vulnerability model?", "back": "Genes and early life set a level of vulnerability; later stresses and exposures help decide whether illness appears." },
+    { "id": "c3", "front": "Why are candidate-gene claims doubted?", "back": "Large genome-wide studies found many variants of small effect, not single genes with big effects." },
+    { "id": "c4", "front": "What does the C4 finding connect?", "back": "Genetic risk to the pruning of synapses during adolescence. It explains only a small part of risk." },
+    { "id": "c5", "front": "Odds ratio for psychosis after childhood adversity (Varese 2012)?", "back": "2.78 (95% interval 2.34 to 3.31), across 36 studies." },
+    { "id": "c6", "front": "Which cannabis pattern had the highest odds of first-episode psychosis in Di Forti 2019?", "back": "Daily use of high-potency types: adjusted odds ratio 4.8 (2.5 to 6.3)." },
+    { "id": "c7", "front": "Which symptoms do antipsychotics help most?", "back": "Positive symptoms such as hallucinations and delusions." },
+    { "id": "c8", "front": "What is coordinated specialty care?", "back": "A package for a first episode: low-dose medication, therapy, family support and help with work or study." },
+    { "id": "c9", "front": "Median share meeting strict recovery criteria in a 50-study review (Jääskeläinen 2013)?", "back": "13.5 percent, about 1 in 7. It had not risen over recent decades." }
+  ],
+  "reflection": "Before this lesson, which single cause of schizophrenia would you have named if asked? How has the many-small-causes picture changed the way you think about risk factors for other conditions?",
+  "deeper": [
+    { "kind": "Paper", "title": "Trubetskoy and colleagues (2022), Mapping genomic loci implicates genes and synaptic biology in schizophrenia", "url": "https://www.nature.com/articles/s41586-022-04434-5", "why": "The largest genetic study of schizophrenia. Open access." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, schizophrenia section", "url": "https://openstax.org/books/psychology-2e", "why": "A free textbook overview of causes and treatment." },
+    { "kind": "Lecture", "title": "Robert Sapolsky, Stanford Human Behavioral Biology, lecture 24: Schizophrenia", "url": "https://www.youtube.com/watch?v=nEnklxGAmak", "why": "A lively lecture on the biology. Recorded in 2010, before the 2022 genetics paper." }
+  ]
+}

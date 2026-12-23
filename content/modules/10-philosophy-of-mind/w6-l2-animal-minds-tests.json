@@ -1,0 +1,83 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "In Gallup's mirror test, where is the mark placed, and why?",
+      "options": [
+        "On the hand, so the animal can see it directly",
+        "Somewhere visible only in a mirror, so touching it shows the animal is using the reflection",
+        "On the mirror itself, to attract attention",
+        "Anywhere, because the dye has a strong smell"
+      ],
+      "answer": 1,
+      "explain": "The mark goes on places such as the brow and ear that the animal can see only in the mirror, and the dye is odourless. Touching it then suggests the animal links the reflection to its own body."
+    },
+    {
+      "id": "q2",
+      "q": "Kohda and colleagues (2019) found that marked cleaner wrasse scraped the mark area when a mirror was present. How should you describe this result?",
+      "options": [
+        "Settled proof that fish have a human-like sense of self",
+        "A failed experiment",
+        "A notable but disputed result, so far extended only by the same lab",
+        "Irrelevant, because fish cannot be tested"
+      ],
+      "answer": 2,
+      "explain": "The controls were careful, but no independent replication was found, and what it means is contested. Either fish show a form of self-recognition, or the test measures something simpler than thought."
+    },
+    {
+      "id": "q3",
+      "q": "What does Morgan's canon advise?",
+      "options": [
+        "Explain behaviour by the simplest psychological process that is adequate",
+        "Always credit animals with human-like minds",
+        "Ignore behaviour and study brains instead",
+        "Never test animals that cannot see"
+      ],
+      "answer": 0,
+      "explain": "It is a guard against over-attribution. Critics add that it is applied unevenly and that under-attribution is also an error."
+    },
+    {
+      "id": "q4",
+      "q": "A species that lives mainly by smell ignores the mirror completely. What is the most careful conclusion?",
+      "options": [
+        "It has no self-awareness",
+        "It is not conscious",
+        "The test may not suit how this animal uses its senses, so failing tells you little",
+        "It must be less intelligent than monkeys"
+      ],
+      "answer": 2,
+      "explain": "The mirror test is visual. Failing may reflect lack of interest in mirrors or reliance on other senses, not an absence of self-awareness."
+    },
+    {
+      "id": "q5",
+      "q": "In the cleaner wrasse study, what explanation does the transparent-mark condition help rule out?",
+      "options": [
+        "That the fish attacks its reflection as a rival",
+        "That the fish scrapes because it can feel the mark on its skin",
+        "That the fish is too young to be tested",
+        "That the fish prefers the colour of the mark"
+      ],
+      "answer": 1,
+      "explain": "A transparent mark is applied the same way but shows nothing in the mirror. Fish did not scrape at transparent marks, so the felt sensation alone does not explain the scraping."
+    }
+  ],
+  "written": {
+    "prompt": "Explain why over-attribution and under-attribution of minds to animals are both risks. Use the mirror test or the cleaner wrasse result as an example.",
+    "guidance": "A good answer defines over-attribution (reading human thoughts into animals that lack them, which Morgan's canon guards against) and under-attribution (denying a capacity an animal really has). It uses an example: passing the mirror test may rest on bodily self-recognition, not a rich self-concept (risk of over-reading), while failing may reflect a test that suits vision-dominant species (risk of under-reading). It may note that the wrasse result forces a choice between crediting fish with self-recognition and doubting the test, and that using many tests across many species, with controls, is the best protection against both errors."
+  },
+  "cards": [
+    { "id": "c1", "front": "Who developed the mirror self-recognition test, and when?", "back": "Gordon Gallup, 1970, with chimpanzees." },
+    { "id": "c2", "front": "What is the logic of the mark test?", "back": "Touching a mark visible only in a mirror suggests the animal recognises the reflection as its own body." },
+    { "id": "c3", "front": "What happened when Gallup tested macaque monkeys?", "back": "Stump-tailed, rhesus and cynomolgus macaques never showed mark-directed behaviour, even after three weeks with a mirror." },
+    { "id": "c4", "front": "Which species did Kohda and colleagues test in 2019?", "back": "The cleaner wrasse, a small reef fish." },
+    { "id": "c5", "front": "What is the replication status of the cleaner wrasse result?", "back": "Disputed. Extended by the same lab in 2023 and 2024; no independent replication found." },
+    { "id": "c6", "front": "What is one limit of the mirror test?", "back": "It is visual, so it favours vision-dominant species. Failing may reflect lack of interest in mirrors." },
+    { "id": "c7", "front": "What is Morgan's canon?", "back": "Explain behaviour by the simplest psychological process adequate to explain it." },
+    { "id": "c8", "front": "What did Krupenye and colleagues (2016) find with great apes?", "back": "Apes looked in anticipation towards where an agent with a false belief would search. The paper says the understanding may be only implicit." }
+  ],
+  "reflection": "Think of an animal you know well, a pet or one you have watched closely. Which of its behaviours do you read as signs of thought or feeling? For one of them, what simpler explanation might Morgan's canon suggest, and which explanation do you find more convincing?",
+  "deeper": [
+    { "kind": "Paper", "title": "Kohda and colleagues (2019), If a fish can pass the mark test", "url": "https://doi.org/10.1371/journal.pbio.3000021", "why": "Open access. A clear account of the controls and of the question the result raises for the mirror test." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, Animal Consciousness", "url": "https://plato.stanford.edu/entries/consciousness-animal/", "why": "A free guide to how philosophers and scientists reason about animal minds. No free lecture on animal cognition tests was found." }
+  ]
+}

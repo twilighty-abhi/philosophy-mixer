@@ -1,0 +1,87 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What is lateral reading?",
+      "options": [
+        "Reading a page more slowly and carefully",
+        "Leaving a site to see what other sources say about it, its publisher and its claim",
+        "Reading only the headline and the first paragraph",
+        "Checking whether the site has a .org address"
+      ],
+      "answer": 1,
+      "explain": "Lateral reading means opening new tabs to check the source from the outside. Design and web address are features a site controls, so they say little."
+    },
+    {
+      "id": "q2",
+      "q": "In Guess and colleagues (2020), how did digital literacy tips improve discernment?",
+      "options": [
+        "They raised belief in mainstream news",
+        "They had no effect in any sample",
+        "They lowered perceived accuracy of all headlines, but more for false ones, so the gap widened",
+        "They lowered belief in all news by exactly the same amount"
+      ],
+      "answer": 2,
+      "explain": "Discernment rose by 26.5% in the US sample and 17.5% in the educated Indian sample because false headlines lost more credibility than mainstream ones. There was no effect in the rural northern Indian sample."
+    },
+    {
+      "id": "q3",
+      "q": "How does Sunstein (2016) characterise manipulation?",
+      "options": [
+        "Influence that does not sufficiently engage or appeal to a person's capacity for reflection and deliberation",
+        "Any influence that uses numbers or statistics",
+        "Any influence that is illegal",
+        "Any emotional appeal"
+      ],
+      "answer": 0,
+      "explain": "The key is whether the influence engages the person's reflective capacities. Emotional appeals are not automatically manipulation on this account."
+    },
+    {
+      "id": "q4",
+      "q": "What does the publicity test ask about a nudge?",
+      "options": [
+        "Whether it has been published in a journal",
+        "Whether it is cheap to run",
+        "Whether most people like it",
+        "Whether it would still work if people knew about it"
+      ],
+      "answer": 3,
+      "explain": "A nudge people would accept once they understood it passes. One that only works when people do not know about it fails."
+    },
+    {
+      "id": "q5",
+      "q": "What did Pennycook and colleagues (2021) find about why people share false news?",
+      "options": [
+        "People share false news because they cannot tell true from false at all",
+        "Sharing intentions were relatively insensitive to truth, and prompting people to think about accuracy improved what they shared",
+        "Accuracy prompts made people share more false news",
+        "Only bots share false news"
+      ],
+      "answer": 1,
+      "explain": "Many people do not ask whether something is true before sharing. A subtle accuracy prompt brought that judgement into play, including in a Twitter field experiment."
+    }
+  ],
+  "written": {
+    "prompt": "An online shop shows \"Only 2 left! Offer ends in 09:59\" when stock is plentiful and the timer resets each visit. In four or five sentences, apply the five questions from this lesson (transparency, reasons, vulnerability, consent, benefit and harm) and say whether you would call it persuasion or manipulation.",
+    "guidance": "A good answer notes that it fails the transparency or publicity test because it would stop working if shoppers knew the stock was plentiful and the timer fake; that it gives no real reason, only false information; that it exploits a vulnerability, time pressure and fear of missing out; that shoppers would not consent if they understood it; and that the benefit goes to the seller at the shopper's expense. It concludes that it fits the accounts of manipulation in the lesson, for example Susser and colleagues' idea of covert influence exploiting decision-making vulnerabilities."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is lateral reading?", "back": "Checking a source by leaving it to see what other sources say about it." },
+    { "id": "c2", "front": "Who read laterally in Wineburg and McGrew (2019)?", "back": "The professional fact-checkers. Historians and students mostly stayed on the page." },
+    { "id": "c3", "front": "What is discernment in misinformation research?", "back": "The gap between how accurate people rate true items and false items." },
+    { "id": "c4", "front": "What is an accuracy prompt?", "back": "A small nudge to think about whether something is true before sharing it." },
+    { "id": "c5", "front": "Jeong, Cho and Hwang (2012) meta-analysis of media literacy?", "back": "51 interventions, average effect d = .37. More sessions helped; more components hurt." },
+    { "id": "c6", "front": "Rational persuasion, coercion and manipulation?", "back": "Persuasion gives reasons the person can assess; coercion uses threats; manipulation bypasses or subverts the person's reasoning." },
+    { "id": "c7", "front": "Susser, Roessler and Nissenbaum's definition of online manipulation?", "back": "Using information technology to covertly influence decision-making by targeting and exploiting decision-making vulnerabilities." },
+    { "id": "c8", "front": "What is the publicity test?", "back": "Would the nudge or influence still work if the person knew about it?" },
+    { "id": "c9", "front": "The three Belmont Report principles?", "back": "Respect for persons, beneficence and justice." },
+    { "id": "c10", "front": "Main limits of media literacy?", "back": "It can breed cynicism, attention is limited, and platform design and incentives also shape what people see." }
+  ],
+  "reflection": "Think of the last time you tried to change someone's mind, at work or at home. Run it through the five questions. Would it still have worked if they had known exactly what you were doing?",
+  "deeper": [
+    { "kind": "Paper", "title": "Guess and colleagues (2020), A digital media literacy intervention increases discernment between mainstream and false news in the United States and India", "url": "https://doi.org/10.1073/pnas.1920498117", "why": "The US and India trial of digital literacy tips. Open access." },
+    { "kind": "Paper", "title": "Susser, Roessler and Nissenbaum (2019), Technology, autonomy, and manipulation", "url": "https://doi.org/10.14763/2019.2.1410", "why": "A clear philosophical account of online manipulation and why it harms autonomy. Open access." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy entry on autonomy", "url": "https://plato.stanford.edu/entries/autonomy-moral/", "why": "Background on the idea of autonomy that runs through debates about manipulation." },
+    { "kind": "Video", "title": "Crash Course Navigating Digital Information, episode 3: Check Yourself with Lateral Reading", "url": "https://thecrashcourse.com/?p=1472", "why": "A short, free video on lateral reading." }
+  ]
+}

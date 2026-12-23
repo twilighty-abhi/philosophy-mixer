@@ -86,6 +86,14 @@ Myth: Central-route persuasion is always the better kind.
 Fact: It tends to last longer, but careful thinking about a flawed argument can still lead you astray, and can entrench the error.
 ```
 
+## Back to the pain reliever
+
+Now you can describe the two viewers from the start of the lesson in the model's terms.
+
+The viewer with weekly headaches has high **motivation**: the product is personally relevant. If they are also watching without distraction, they have the **ability** to think. So they are on the central route, and whether they are persuaded depends on how good the ingredient claims are. If the claims are weak, the famous actor should not save the advert.
+
+The half-watching viewer has low motivation and low ability. They are on the peripheral route, so the actor does the work, and the claims barely register. The model predicts their warmer feeling towards the product will fade sooner and do less to guide what they buy, though, as the next section shows, that durability prediction is less consistent in the evidence than in textbooks.
+
 ## Recognising and resisting peripheral persuasion
 
 **How to recognise it.** Notice when you are in low-elaboration mode: tired, rushed, distracted or not very interested. That is exactly when cues do the work: a celebrity, a confident voice, a long list of reasons you did not read, background music that puts you in a good mood.

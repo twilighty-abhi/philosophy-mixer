@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "A colleague says, \"I'm definitely a better driver than most people on this road.\" Which form of overconfidence is this, if they are wrong?",
+      "options": [
+        "Overestimation",
+        "Overprecision",
+        "Overplacement",
+        "Underconfidence"
+      ],
+      "answer": 2,
+      "explain": "Overplacement is believing you are better than others. Overestimation is about your own absolute performance, and overprecision is being too sure that an estimate is exactly right."
+    },
+    {
+      "id": "q2",
+      "q": "What is the core of the statistical critique of the Dunning-Kruger graph?",
+      "options": [
+        "Regression to the mean plus the belief that one is above average can produce the same graph even if everyone judges themselves equally accurately",
+        "The original participants cheated on the tests",
+        "The samples were too large",
+        "The graders were biased against low scorers"
+      ],
+      "answer": 0,
+      "explain": "When skill and self-estimates are imperfectly related, sorting by score makes the bottom group look like overestimators and the top group like underestimators. A general better-than-average shift lifts every group."
+    },
+    {
+      "id": "q3",
+      "q": "What did Jansen, Rafferty and Griffiths (2021) conclude from their model and large replication?",
+      "options": [
+        "The Dunning-Kruger effect is entirely a statistical artefact",
+        "Low performers place themselves at the very top",
+        "High performers are the most overconfident",
+        "Low performers were less able to judge whether their own answers were correct, a narrower version of the original claim"
+      ],
+      "answer": 3,
+      "explain": "Comparing model versions on about 4,000 people per study, they found support for low performers being worse at judging their own correctness in grammar and logic."
+    },
+    {
+      "id": "q4",
+      "q": "According to Moore and Healy (2008), on a very hard task people tend to:",
+      "options": [
+        "Underestimate their score and overplace themselves",
+        "Overestimate their score but underplace themselves",
+        "Be perfectly calibrated",
+        "Show only overprecision"
+      ],
+      "answer": 1,
+      "explain": "On hard tasks people overestimate their own performance but believe others did even better. On easy tasks the pattern reverses."
+    },
+    {
+      "id": "q5",
+      "q": "Crawford and Ruscio (2021) repeated Fernbach and colleagues' study three times. What held up?",
+      "options": [
+        "Both the drop in self-rated understanding and the moderation of political views",
+        "Neither result",
+        "Only the drop in self-rated understanding after explaining",
+        "Only the moderation of political views"
+      ],
+      "answer": 2,
+      "explain": "People again felt they understood policies less after explaining them, but their policy views did not become less extreme."
+    }
+  ],
+  "written": {
+    "prompt": "Explain, with an example from your own life, how you could check whether your confidence is well calibrated. Say what you would record, how you would score it, and what result would tell you that you are overconfident.",
+    "guidance": "A good answer picks a repeated judgement (exam questions, work estimates, predictions about how long tasks take) and describes writing down a confidence level or a 90% range before finding out the truth. It explains grouping answers by confidence and comparing each group's accuracy with the stated confidence, or counting how often 90% ranges contain the true value, and may mention the Brier score. It says that accuracy below stated confidence, or ranges that contain the answer much less than 9 times in 10, means overconfidence, and notes that a fair check needs enough judgements to avoid reading too much into a few."
+  },
+  "cards": [
+    { "id": "c1", "front": "What does it mean to be well calibrated?", "back": "Your confidence matches your accuracy: when you say 70% sure, you are right about 70% of the time." },
+    { "id": "c2", "front": "What are the three forms of overconfidence (Moore and Healy 2008)?", "back": "Overestimation (own performance), overplacement (compared with others), overprecision (too-narrow ranges)." },
+    { "id": "c3", "front": "What did Kruger and Dunning (1999) report for the bottom quarter of scorers?", "back": "They scored around the 12th percentile but estimated the 62nd, across the studies." },
+    { "id": "c4", "front": "What is the double-burden explanation of the Dunning-Kruger effect?", "back": "The skills needed to do a task well are the same skills needed to recognise your own errors, so low performers lack both." },
+    { "id": "c5", "front": "How can regression to the mean produce the Dunning-Kruger graph?", "back": "When self-estimates and scores are imperfectly related, people sorted to the bottom by score have estimates that fall closer to the middle, above their score; the top group's fall below." },
+    { "id": "c6", "front": "What did Gignac and Zajenkowski (2020) find with 929 people?", "back": "The classic quarter plot appeared, but tests that avoid the artefact found almost no extra inaccuracy among low scorers; the better-than-average effect was large (d = 1.71)." },
+    { "id": "c7", "front": "What is the illusion of explanatory depth?", "back": "Believing you understand how something works until you try to explain it step by step." },
+    { "id": "c8", "front": "What is a Brier score?", "back": "The mean squared error between probability forecasts and outcomes. Lower is better; 0 is perfect." },
+    { "id": "c9", "front": "Is the \"Mount Stupid\" graph from the Dunning-Kruger paper?", "back": "No. It is an internet creation, not a research result." }
+  ],
+  "reflection": "Pick one area where you feel very confident, such as a skill at work or a subject you know well. When did you last check that confidence against an outside result? Write one prediction about it now, with a confidence level, that you can check within the next month.",
+  "deeper": [
+    { "kind": "Paper", "title": "Gignac and Zajenkowski (2020), The Dunning-Kruger effect is (mostly) a statistical artefact", "url": "https://doi.org/10.1016/j.intell.2020.101449", "why": "The clearest statement of the statistical critique, with tests that avoid the artefact." },
+    { "kind": "Paper", "title": "Jansen, Rafferty and Griffiths (2021), A rational model of the Dunning-Kruger effect", "url": "https://doi.org/10.1038/s41562-021-01057-0", "why": "Read alongside Gignac: a large replication arguing that part of the effect is real." },
+    { "kind": "Paper", "title": "Dunlosky and colleagues (2013), Improving students' learning with effective learning techniques", "url": "https://doi.org/10.1177/1529100612453266", "why": "A long, open review rating study techniques, including the ones that produce false confidence." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, Chapter 7 Thinking and intelligence", "url": "https://openstax.org/books/psychology-2e/pages/7-introduction", "why": "Free textbook background on judgement and thinking. No free lecture on calibration or the Dunning-Kruger effect was found." }
+  ]
+}

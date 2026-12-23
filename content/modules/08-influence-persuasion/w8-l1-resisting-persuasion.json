@@ -1,0 +1,83 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "According to Brehm's theory, what is psychological reactance?",
+      "options": [
+        "Pleasure at being persuaded by a trusted source",
+        "An unpleasant motivational state, aroused when a freedom is threatened, that pushes people to restore it",
+        "A memory bias that makes old beliefs feel true",
+        "A clinical diagnosis for people who argue a lot"
+      ],
+      "answer": 1,
+      "explain": "Reactance is a motivational state triggered by a threat to freedom. People try to restore the freedom, for example by rejecting the message or doing the forbidden thing."
+    },
+    {
+      "id": "q2",
+      "q": "Which statement best fits the persuasion knowledge model?",
+      "options": [
+        "People know nothing about persuasion tactics until they are trained",
+        "Recognising a tactic makes people immune to it",
+        "People build up knowledge of persuaders' goals and tactics over a lifetime and use it to cope, for example by discounting a message",
+        "Persuasion knowledge only applies to children"
+      ],
+      "answer": 2,
+      "explain": "Friestad and Wright describe knowledge built across a lifetime and used to cope with persuasion attempts. Recognition helps, but it is not full protection."
+    },
+    {
+      "id": "q3",
+      "q": "Wood and Quinn (2003) found that warning people about an upcoming appeal on a topic that is highly involving for them tends to produce:",
+      "options": [
+        "Preemptive agreement",
+        "No change at all",
+        "Immediate compliance",
+        "Defensive resistance: bolstering their existing view"
+      ],
+      "answer": 3,
+      "explain": "On involving topics, or once the appeal is delivered, people defend their views. Preemptive agreement was the pattern for less involving topics, before the appeal."
+    },
+    {
+      "id": "q4",
+      "q": "Ravi reads only the parts of a report that support what he already thinks. Which of Fransen and colleagues' four clusters is this?",
+      "options": [
+        "Biased processing",
+        "Avoidance",
+        "Empowerment",
+        "Contesting"
+      ],
+      "answer": 0,
+      "explain": "Selective attention to agreeable material is biased processing. Avoidance would mean not reading at all; contesting would mean arguing with it."
+    },
+    {
+      "id": "q5",
+      "q": "Why is blanket scepticism, distrusting every source equally, described as a vulnerability?",
+      "options": [
+        "Because it makes people more likely to believe adverts",
+        "Because it fails to tell good information from bad, so it blocks accurate information along with misleading claims",
+        "Because sceptical people are easier to flatter",
+        "Because it always triggers reactance in others"
+      ],
+      "answer": 1,
+      "explain": "The value of resistance lies in discrimination. Rejecting everything throws away good information too."
+    }
+  ],
+  "written": {
+    "prompt": "In four or five sentences, explain when resisting persuasion can be harmful, using at least one concept from this lesson.",
+    "guidance": "A good answer says that resistance protects against manipulation and weak arguments but does not check whether a message is good; gives an example such as rejecting accurate health advice because it was phrased forcefully (reactance) or attending only to agreeable parts of a message (biased processing); explains that blanket scepticism fails to discriminate good from bad information; and suggests separating the method of persuasion from the content, for example by asking whether you disagree with the claim or with being told what to do."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is psychological reactance?", "back": "A motivational state aroused when a freedom is threatened, pushing people to restore it. Proposed by Brehm (1966)." },
+    { "id": "c2", "front": "What kind of wording is commonly treated as a trigger for reactance?", "back": "Forceful, controlling language, such as \"you must\" or \"you have no choice\"." },
+    { "id": "c3", "front": "What is persuasion knowledge?", "back": "What people learn over a lifetime about persuaders' goals and tactics, used to cope with persuasion attempts (Friestad and Wright 1994)." },
+    { "id": "c4", "front": "What is forewarning?", "back": "Telling people in advance that they will be persuaded, or what position the persuader will take." },
+    { "id": "c5", "front": "What is preemptive agreement?", "back": "Shifting towards a warned-of position before the appeal arrives, found for less involving topics (Wood and Quinn 2003)." },
+    { "id": "c6", "front": "The four clusters of resistance strategies (Fransen and colleagues 2015)?", "back": "Avoidance, contesting, biased processing, empowerment." },
+    { "id": "c7", "front": "The three motives for resistance (Fransen and colleagues 2015)?", "back": "Threat to freedom, reluctance to change, concern about being deceived." },
+    { "id": "c8", "front": "A useful self-check when you feel resistant to a message?", "back": "Am I disagreeing with the content, or with being told what to do?" }
+  ],
+  "reflection": "Think of a piece of advice you rejected that, looking back, was probably right. Was your resistance about the content or about how it was delivered? Which of the four strategies did you use?",
+  "deeper": [
+    { "kind": "Paper", "title": "Wood and Quinn (2003), Forewarned and forearmed? Two meta-analytic syntheses of forewarnings of influence appeals", "url": "https://doi.org/10.1037/0033-2909.129.1.119", "why": "The meta-analyses behind the forewarning findings." },
+    { "kind": "Paper", "title": "Steindl and colleagues (2015), Understanding psychological reactance: New developments and findings", "url": "https://doi.org/10.1027/2151-2604/a000222", "why": "A modern overview of reactance research. No free lecture on reactance or resistance was found." }
+  ]
+}

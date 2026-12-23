@@ -28,6 +28,7 @@ export function InvestmentModel() {
     { label: "from investments", v: WEIGHTS.inv * inv, col: C.good },
   ];
   const commit = parts.reduce((a, p) => a + p.v, 0);
+  const starts = parts.map((_, k) => parts.slice(0, k).reduce((a, p) => a + p.v, 0));
   const x = (v: number) => 20 + (v / 10) * (W - 40);
   const zone = sat <= 4 && commit >= 5;
 
@@ -37,8 +38,6 @@ export function InvestmentModel() {
     if (k === "inv") setInv(v);
     setPreset("custom");
   }
-
-  let start = 0;
 
   return (
     <Frame
@@ -76,12 +75,10 @@ export function InvestmentModel() {
           Modelled commitment
         </text>
         <rect x="20" y="24" width={W - 40} height="34" fill={C.grid} rx="3" />
-        {parts.map((p) => {
-          const x0 = x(start);
-          start += p.v;
-          return <rect key={p.label} x={x0} y="24" width={Math.max(0, x(start) - x0)} height="34" fill={p.col} />;
-        })}
-        <text x={x(commit) + 6} y="46" fontSize="13" fill="currentColor">
+        {parts.map((p, k) => (
+          <rect key={p.label} x={x(starts[k])} y="24" width={Math.max(0, x(starts[k] + p.v) - x(starts[k]))} height="34" fill={p.col} />
+        ))}
+        <text x={Math.min(x(commit) + 6, W - 56)} y="46" fontSize="13" fill="currentColor">
           {commit.toFixed(1)} / 10
         </text>
         {parts.map((p, k) => (
@@ -97,7 +94,7 @@ export function InvestmentModel() {
         {zone
           ? "Low satisfaction, yet high commitment. Rusbult and Martz called this kind of pattern nonvoluntary dependence: what holds the person in place is not liking the relationship but what they would lose, and how little they could go to."
           : sat >= 6 && commit >= 5
-            ? "Commitment here rests largely on satisfaction. This is the ordinary case the model was first built for."
+            ? "Commitment here rests largely on satisfaction. This is the ordinary case: the person stays because they want to."
             : "Commitment is lower. Notice how much of the change can come from alternatives and investments, not only from how the person feels."}
       </p>
     </Frame>

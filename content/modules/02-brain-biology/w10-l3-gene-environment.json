@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What is active gene-environment correlation?",
+      "options": [
+        "Parents providing both a child's genes and the home environment",
+        "Other people reacting to a child's inherited traits",
+        "Genes changing in response to the environment",
+        "People choosing environments that fit their own tendencies"
+      ],
+      "answer": 3,
+      "explain": "Active rGE is the person doing the selecting. Providing genes and home together is passive rGE; other people's reactions are evocative rGE."
+    },
+    {
+      "id": "q2",
+      "q": "If environments in a population become more equal, what usually happens to heritability?",
+      "options": [
+        "It rises, because environmental differences make up a smaller share of the remaining variation",
+        "It falls to zero",
+        "It stays the same, because it is fixed by the genes",
+        "It becomes impossible to measure"
+      ],
+      "answer": 0,
+      "explain": "Heritability is a share of the total variation. Reduce the environmental part and the genetic part becomes a bigger share, without any change in the genes."
+    },
+    {
+      "id": "q3",
+      "q": "Which statement about epigenetics best fits the evidence?",
+      "options": [
+        "It rewrites the DNA sequence in response to experience",
+        "It has proved that trauma is inherited across generations in humans",
+        "It refers to chemical marks that change gene activity without changing the sequence; human claims of inherited trauma rest on weak evidence",
+        "It is another word for genetics"
+      ],
+      "answer": 2,
+      "explain": "Epigenetic marks are real biology. But the human transgenerational claims face small samples, tissue and cell-type confounds and genetic confounding."
+    },
+    {
+      "id": "q4",
+      "q": "A trait is highly heritable within each of two groups. What does that tell you about the cause of an average difference between the groups?",
+      "options": [
+        "The difference must be mostly genetic",
+        "Nothing directly: the between-group difference could be entirely environmental",
+        "The difference must be exactly as heritable as the trait",
+        "The difference must be caused by gene-environment interaction"
+      ],
+      "answer": 1,
+      "explain": "The seeds-and-soil thought experiment shows high within-field heritability alongside a between-field gap caused entirely by soil."
+    },
+    {
+      "id": "q5",
+      "q": "Which question can behavioural genetics speak to most directly?",
+      "options": [
+        "What is a fair way to distribute school funding?",
+        "How much people in a population differ on a trait and how those differences go along with genetic differences",
+        "Whether a new teaching method would raise a child's reading level",
+        "Whether a trait should be considered desirable"
+      ],
+      "answer": 1,
+      "explain": "Genetics speaks to variance. Whether an intervention works (malleability) needs intervention evidence, and what is fair needs values."
+    }
+  ],
+  "written": {
+    "prompt": "Explain the seeds-and-soil thought experiment in four or five sentences, and say what it shows about using heritability to explain differences between groups of people.",
+    "guidance": "A good answer describes genetically varied seeds from one bag sown in poor and rich soil; explains that within each field height differences are mainly genetic, so heritability is high; notes that the gap between the fields is caused entirely by the soil; concludes that within-group heritability says nothing about the causes of between-group differences; and may add that making the soil within a field more even would raise heritability without the genes changing."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is passive gene-environment correlation?", "back": "Parents provide both genes and an environment, both shaped by the parents' own genes." },
+    { "id": "c2", "front": "What is evocative gene-environment correlation?", "back": "A person's traits draw particular responses from others, which become part of their environment." },
+    { "id": "c3", "front": "What is active gene-environment correlation?", "back": "People select environments that fit their tendencies." },
+    { "id": "c4", "front": "What is gene-environment interaction (GxE)?", "back": "The effect of an environment depends on genotype (or the effect of genes depends on the environment)." },
+    { "id": "c5", "front": "What is epigenetics?", "back": "Chemical marks on DNA that change gene activity without changing the DNA sequence." },
+    { "id": "c6", "front": "Why can heritability differ between settings?", "back": "It is a share of the variation in a population, so it changes when the amount of environmental (or genetic) variation changes." },
+    { "id": "c7", "front": "What did Kong and colleagues (2018) find about non-transmitted parental variants?", "back": "A score built from them predicted children's educational attainment, with an effect 29.9% as large as the transmitted score." },
+    { "id": "c8", "front": "What three questions should be kept apart in arguments about genes?", "back": "Variance (how and why people differ), malleability (can an intervention change it), and values (what is fair)." }
+  ],
+  "reflection": "Think of a trait you have that you might call 'just how I am'. Which environments have you chosen, or drawn from other people, because of it? How might that loop have made the trait stronger over time?",
+  "deeper": [
+    { "kind": "Paper", "title": "Kong and colleagues (2018), The nature of nurture: effects of parental genotypes", "url": "https://doi.org/10.1126/science.aan6877", "why": "The study that measured genetic nurture using genes parents did not pass on." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 3: Psychology and the brain", "url": "https://openstax.org/books/psychology-2e/pages/3-introduction", "why": "Free beginner background on genes, environment and behaviour." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.13 The Human Brain, Lecture 10: Development, Nature and Nurture I", "url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/resources/lecture-10-development-nature-nurture-i/", "why": "A lecture on nature and nurture in brain development; chosen by its title. No free lecture on genetic nurture or polygenic scores was found." }
+  ]
+}

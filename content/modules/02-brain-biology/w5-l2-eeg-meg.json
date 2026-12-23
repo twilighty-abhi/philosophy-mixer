@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What does scalp EEG mainly measure?",
+      "options": [
+        "Changes in blood oxygen",
+        "The spikes of individual neurons",
+        "Summed synaptic electrical activity from many thousands of aligned cortical neurons",
+        "How much glucose the brain uses"
+      ],
+      "answer": 2,
+      "explain": "Single spikes are far too small to see from the scalp. EEG picks up the summed currents of many neurons, mainly pyramidal cells, receiving input together. Blood oxygen is what fMRI tracks."
+    },
+    {
+      "id": "q2",
+      "q": "A researcher wants to know which small region deep in the brain produces a response. Why is EEG a poor choice?",
+      "options": [
+        "EEG is too slow to catch the response",
+        "Many different source arrangements can produce the same scalp pattern, and the skull smears the signal",
+        "EEG cannot be used with adults",
+        "EEG only works during sleep"
+      ],
+      "answer": 1,
+      "explain": "That is the inverse problem. EEG is excellent at when, weak at where."
+    },
+    {
+      "id": "q3",
+      "q": "Why do researchers average dozens or more EEG trials to get an event-related potential?",
+      "options": [
+        "Random noise cancels out across trials while the response locked to the event stays",
+        "Averaging makes the brain's response bigger",
+        "Averaging tells you where the response comes from",
+        "Averaging removes the alpha rhythm entirely, which is the only noise"
+      ],
+      "answer": 0,
+      "explain": "The response happens at the same time after each event; noise does not. Averaging does not fix localisation."
+    },
+    {
+      "id": "q4",
+      "q": "In Kutas and Hillyard's 1980 study, what made the N400 larger?",
+      "options": [
+        "Very familiar words",
+        "Loud sounds",
+        "A final word that made no sense in the sentence",
+        "Pictures of faces"
+      ],
+      "answer": 2,
+      "explain": "Senseless endings, such as the often-quoted 'He spread the warm bread with socks', produced a larger negative wave around 400 milliseconds."
+    },
+    {
+      "id": "q5",
+      "q": "How does MEG compare with EEG?",
+      "options": [
+        "MEG is slower but cheaper",
+        "MEG measures blood flow instead of electricity",
+        "MEG measures the magnetic fields of the same currents, with similar millisecond timing and better localisation for some sources",
+        "MEG can read specific thoughts"
+      ],
+      "answer": 2,
+      "explain": "Magnetic fields pass through the skull with less distortion. MEG is expensive, less available, and sensitive to differently oriented sources than EEG."
+    }
+  ],
+  "written": {
+    "prompt": "Explain the inverse problem in your own words, and why it limits what EEG can say about where in the brain a signal comes from. Use four or five sentences.",
+    "guidance": "A good answer says that EEG measures voltage at the scalp, which is the sum of currents from many sources inside the head; that working backwards from the scalp pattern to the sources is the inverse problem; that many different arrangements of sources can produce the same scalp pattern, so there is no single answer without extra assumptions; that the skull also smears the signal; and that this is why EEG is strong on timing but weak on location, and why MEG or fMRI are often used when location matters."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is EEG?", "back": "Recording of tiny voltage changes at the scalp produced by the summed synaptic activity of many neurons." },
+    { "id": "c2", "front": "Which neurons contribute most to the EEG signal, and why?", "back": "Pyramidal cells in the cortex, because they sit side by side and point the same way, so their currents add up." },
+    { "id": "c3", "front": "What is EEG good at, and weak at?", "back": "Good at timing (milliseconds). Weak at locating where signals come from." },
+    { "id": "c4", "front": "What is the inverse problem?", "back": "Many different arrangements of sources inside the brain can produce the same pattern on the scalp." },
+    { "id": "c5", "front": "What frequency is the alpha rhythm, and when is it prominent?", "back": "About 8 to 12 Hz; prominent with relaxed, closed eyes, over the back of the head." },
+    { "id": "c6", "front": "What is an event-related potential (ERP)?", "back": "The average EEG response, time-locked to many repeats of an event." },
+    { "id": "c7", "front": "What is the P300?", "back": "A positive wave about 300 milliseconds after a rare or surprising target." },
+    { "id": "c8", "front": "What is the N400?", "back": "A negative wave peaking around 400 milliseconds, larger for words that do not fit the sentence." },
+    { "id": "c9", "front": "What is MEG?", "back": "Recording of the tiny magnetic fields made by the brain's currents, with superconducting sensors in a shielded room." },
+    { "id": "c10", "front": "What did Cortese and colleagues (2016) find for neurofeedback in ADHD?", "back": "An effect on unblinded ratings (SMD 0.35), but none on probably blinded ratings or in sham-controlled trials." }
+  ],
+  "reflection": "Think of a gadget, app or advert that claims to read or train your brain waves. Using what you now know about what EEG can and cannot measure, what question would you want answered before believing its claims?",
+  "deeper": [
+    { "kind": "Paper", "title": "Buzsaki, Anastassiou and Koch (2012), The origin of extracellular fields and currents: EEG, ECoG, LFP and spikes", "url": "https://doi.org/10.1038/nrn3241", "why": "A clear account of where electrical brain signals come from. Advanced but rewarding." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, section 3.4: The brain and spinal cord", "url": "https://openstax.org/books/psychology-2e/pages/3-4-the-brain-and-spinal-cord", "why": "A free textbook section. EEG gets only a sentence or two." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.13 The Human Brain (Kanwisher), Lecture 5: Cognitive Neuroscience Methods II", "url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/resources/lecture-5-cognitive-neuroscience-methods-ii/", "why": "A free university lecture on brain methods. It was not confirmed to cover EEG or MEG specifically." }
+  ]
+}

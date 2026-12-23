@@ -1,0 +1,135 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What is the core argument of Henrich, Heine and Norenzayan (2010)?",
+      "options": [
+        "WEIRD participants are more intelligent than others",
+        "Most behavioural science studies WEIRD people, who are often unusual among humans, yet the results are treated as universal",
+        "Psychology should stop studying Western people",
+        "All findings from Western samples are false"
+      ],
+      "answer": 1,
+      "explain": "The problem is the combination: an unusual group supplies most of the data, and its results are presented as facts about humans in general. That does not make the findings false; it makes their generality untested."
+    },
+    {
+      "id": "q2",
+      "q": "In Arnett's count of top journals for 2003 to 2007, as cited by Henrich and colleagues, what share of research subjects came from the United States?",
+      "options": [
+        "About 5%",
+        "About 12%",
+        "About 40%",
+        "About 68%"
+      ],
+      "answer": 3,
+      "explain": "68% came from the US, which has under 5% of the world's population. 96% came from Western industrialised countries, which hold about 12%."
+    },
+    {
+      "id": "q3",
+      "q": "What did Thalmayer, Toscanelli and Arnett (2021) find for 2014 to 2018?",
+      "options": [
+        "The American share had disappeared",
+        "The American share fell to a little over 60%, mostly replaced by other English-speaking and Western European countries",
+        "The American share had risen",
+        "Majority-world samples had reached about half"
+      ],
+      "answer": 1,
+      "explain": "There was some change, but mostly towards other Western countries. Authors and samples from the majority world were still only 4 to 5%."
+    },
+    {
+      "id": "q4",
+      "q": "What does a constraints-on-generality statement add to a paper?",
+      "options": [
+        "A list of the ethical rules the study followed",
+        "The exact p-value of the main result",
+        "A statement of which populations, materials and conditions the authors expect the result to hold for, and why",
+        "A promise that the result is universal"
+      ],
+      "answer": 2,
+      "explain": "Simons, Shoda and Lindsay (2017) proposed it so that readers stop assuming a finding applies to everyone. Authors say which people they expect it to apply to."
+    },
+    {
+      "id": "q5",
+      "q": "Many Labs 2 repeated 28 findings in 125 samples across 36 countries and territories. What did it suggest about WEIRD and less WEIRD samples?",
+      "options": [
+        "For those effects, results varied more with the effect studied than with the sample, and there was little difference between WEIRD and less WEIRD cultures",
+        "Every finding reversed in non-WEIRD samples",
+        "The WEIRD problem is not real for any finding",
+        "Non-WEIRD samples could not be tested"
+      ],
+      "answer": 0,
+      "explain": "For that set of effects, the sample mattered less than feared. But other findings, such as Müller-Lyer susceptibility and game offers, do vary, so generality has to be tested effect by effect."
+    }
+  ],
+  "written": {
+    "prompt": "Pick a finding from earlier in this course, such as the testing effect or the Loftus and Palmer wording effect. Explain what you would need to test before claiming it applies to all humans, and write a one-sentence constraints-on-generality statement for it as it stands today.",
+    "guidance": "A good answer identifies who the original participants were (often students in one Western country), names the dimensions on which the population could differ (culture, language, age, education, schooling, familiarity with tests), proposes replications in varied populations using the same procedure, and notes that a result can generalise for some groups and not others. The constraints-on-generality sentence should name the population and conditions the evidence actually covers, for example 'We expect this effect to hold for university students in English-speaking countries learning word lists in a laboratory; we have no evidence for other groups or materials.'"
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "front": "What does WEIRD stand for?",
+      "back": "Western, Educated, Industrialised, Rich and Democratic (Henrich, Heine and Norenzayan 2010)."
+    },
+    {
+      "id": "c2",
+      "front": "Top journals 2003 to 2007: what share of subjects were American, and what share Western?",
+      "back": "68% American; 96% from Western industrialised countries, which hold about 12% of the world's population."
+    },
+    {
+      "id": "c3",
+      "front": "What share of the world's population is American, according to Arnett (2008)?",
+      "back": "Under 5%."
+    },
+    {
+      "id": "c4",
+      "front": "In the Journal of Personality and Social Psychology, what share of American samples were only psychology undergraduates?",
+      "back": "67%."
+    },
+    {
+      "id": "c5",
+      "front": "What did Thalmayer, Toscanelli and Arnett (2021) find?",
+      "back": "For 2014 to 2018, authors and samples were a little over 60% American; majority-world authors and samples were still 4 to 5%."
+    },
+    {
+      "id": "c6",
+      "front": "How did American undergraduates compare on the Müller-Lyer illusion?",
+      "back": "They were at the extreme end, needing one line about a fifth longer before judging them equal. San foragers were unaffected."
+    },
+    {
+      "id": "c7",
+      "front": "What is the Ultimatum Game, and what do students typically offer?",
+      "back": "A proposer offers a share of money and a responder accepts or rejects. Students typically offer 40 to 50%, most often 50%."
+    },
+    {
+      "id": "c8",
+      "front": "What is a constraints-on-generality statement?",
+      "back": "A statement in a paper of which populations, materials and conditions the result is expected to hold for, and why (Simons, Shoda and Lindsay 2017)."
+    },
+    {
+      "id": "c9",
+      "front": "What did Many Labs 2 test?",
+      "back": "28 findings across 125 samples in 36 countries and territories."
+    }
+  ],
+  "reflection": "Think about the groups you belong to: your country, your education, your age, your work. Which psychological claims you have heard might fit people like you but not others? Is there a belief about 'human nature' you hold that you have only ever checked against people similar to yourself?",
+  "deeper": [
+    {
+      "kind": "Paper",
+      "title": "Henrich, Heine and Norenzayan (2010), The weirdest people in the world?",
+      "url": "https://doi.org/10.1017/S0140525X0999152X",
+      "why": "The paper that named the problem. It was published with commentaries from other researchers, worth reading alongside it."
+    },
+    {
+      "kind": "Book",
+      "title": "Henrich (2020), The WEIRDest People in the World",
+      "why": "A book-length treatment by one of the original authors. Its contents were not checked for this course."
+    },
+    {
+      "kind": "Text",
+      "title": "Noba Project, The replication crisis in psychology",
+      "url": "https://nobaproject.com/modules/the-replication-crisis-in-psychology",
+      "why": "A free module on replication, which connects to the question of whether findings hold in other samples. No free lecture on WEIRD psychology was found."
+    }
+  ]
+}

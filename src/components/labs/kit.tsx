@@ -203,6 +203,8 @@ export class Run {
       if (timeoutMs !== undefined) timer = setTimeout(() => finish(null), timeoutMs);
     });
     this.waiter = waiter;
+    // A listener can be cancelled while nobody is awaiting it; mark the rejection as handled.
+    done.catch(() => {});
     return {
       done,
       get hit() {
@@ -489,18 +491,21 @@ export function Stage({
   height = 300,
   stageRef,
   label,
+  interactive = false,
 }: {
   children: ReactNode;
   height?: number;
   stageRef?: React.Ref<HTMLDivElement>;
   label: string;
+  /** Holds form controls, so text selection stays enabled. */
+  interactive?: boolean;
 }) {
   return (
     <div
       ref={stageRef}
       tabIndex={-1}
       aria-label={label}
-      className="relative flex w-full select-none items-center justify-center overflow-hidden rounded-xl outline-none focus-visible:ring-2 focus-visible:ring-accent"
+      className={`relative flex w-full ${interactive ? "" : "select-none"} items-center justify-center overflow-hidden rounded-xl outline-none focus-visible:ring-2 focus-visible:ring-accent`}
       style={{ height, background: STAGE_BG, color: STAGE_FG }}
     >
       {children}

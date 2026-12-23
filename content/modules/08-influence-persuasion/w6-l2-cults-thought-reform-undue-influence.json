@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Schein's model of coercive persuasion proceeds through which stages?",
+      "options": [
+        "Recruitment, payment, exit",
+        "Unfreezing, changing, refreezing",
+        "Forgetting, relearning, testing",
+        "Fear, shame, gratitude"
+      ],
+      "answer": 1,
+      "explain": "Existing beliefs are shaken loose (unfreezing), new ones are adopted under pressure (changing), and a supportive environment fixes them in place (refreezing)."
+    },
+    {
+      "id": "q2",
+      "q": "Lalich's idea of bounded choice emphasises that members:",
+      "options": [
+        "Have no choice at all",
+        "Choose just as freely as anyone outside the group",
+        "Make real choices within a structure that narrows the options and makes leaving costly",
+        "Are mainly controlled by threats of violence"
+      ],
+      "answer": 2,
+      "explain": "Bounded choice is a middle position: choices are real, but a charismatic leader, a transcendent belief system, systems of control and systems of influence narrow what feels possible."
+    },
+    {
+      "id": "q3",
+      "q": "Why do many scholars doubt the idea of irresistible brainwashing?",
+      "options": [
+        "Most people who meet recruiters do not join, and many members leave voluntarily",
+        "Laboratory experiments have proved it impossible",
+        "Brainwashing is illegal, so groups do not attempt it",
+        "High-control groups do not exist"
+      ],
+      "answer": 0,
+      "explain": "The recruitment and leaving evidence fits ordinary social processes better than an irresistible technique. No laboratory study has proved it impossible; that option overstates the case."
+    },
+    {
+      "id": "q4",
+      "q": "What is Zablocki's (1997) version of the brainwashing idea mainly about?",
+      "options": [
+        "Recruiting strangers with an irresistible technique",
+        "Hypnosis during group rituals",
+        "The effect of loaded language on newcomers",
+        "Manipulating the costs of leaving for long-standing members"
+      ],
+      "answer": 3,
+      "explain": "Zablocki argued the concept's consistent meaning concerns exit costs for veteran members, not recruitment, and that scholars dismissed it too early."
+    },
+    {
+      "id": "q5",
+      "q": "What can the Rousselet and colleagues (2017) study tell us?",
+      "options": [
+        "How common cult membership is in the general population",
+        "Possible features of joining and leaving that are worth testing, such as parallels with addiction and the role of social precariousness",
+        "That most former members recover fully within a year",
+        "That cult membership causes psychiatric illness"
+      ],
+      "answer": 1,
+      "explain": "With 31 self-selected former members interviewed retrospectively, the study suggests hypotheses. It cannot establish prevalence or cause."
+    }
+  ],
+  "written": {
+    "prompt": "In four or five sentences, explain why warning-sign checklists for recognising cults or high-control groups should be treated with caution, and how you would use such indicators sensibly.",
+    "guidance": "A good answer notes that the indicators are descriptive, not diagnostic criteria, and that popular checklists such as the BITE model are not validated scientific instruments; that unusual beliefs or heavy demands alone are not the concern, so checklists risk pathologising minority religions; that most research rests on self-selected former members; and that a sensible use is to look for several indicators together (for example pressure to cut outside ties, a uniquely authoritative leader, punishment for questioning, escalating demands, an us-versus-them story), with control, exploitation and harm as the real question."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is ideological totalism?", "back": "Lifton's term for an all-encompassing system of belief and control, described from interviews with people who went through Chinese re-education programmes." },
+    { "id": "c2", "front": "Name four of Lifton's features of thought reform.", "back": "Any four of: control of communication and environment, mystical authority, demand for purity, confession, doctrine beyond question, loaded language, doctrine over person, dividing who deserves to exist." },
+    { "id": "c3", "front": "What are Schein's three stages of coercive persuasion?", "back": "Unfreezing, changing, refreezing." },
+    { "id": "c4", "front": "What is bounded choice (Lalich 2004)?", "back": "Real choice within a structure (leader, belief system, control, influence) that narrows options and makes leaving costly." },
+    { "id": "c5", "front": "What does Zablocki (1997) argue about brainwashing?", "back": "That the idea was dismissed too quickly, and that it concerns the costs of leaving for long-standing members, not recruitment." },
+    { "id": "c6", "front": "Why is the word \"cult\" contested?", "back": "It is a loaded label; scholars often prefer \"new religious movement\" or \"high-control group\"." },
+    { "id": "c7", "front": "What did Barker (1984) find about Unification Church workshops?", "back": "Most people who attended did not join." },
+    { "id": "c8", "front": "What is social precariousness, and why does it matter for leaving?", "back": "Having no secure home, job or friends outside the group. Rousselet and colleagues found it can prevent departure." }
+  ],
+  "reflection": "Think of a group you have belonged to that asked a lot of you: a team, a workplace, a community. Which of the ordinary pressures in this lesson did you feel? What made it easy, or hard, to step back from it?",
+  "deeper": [
+    { "kind": "Paper", "title": "Zablocki (1997), The blacklisting of a concept: The strange history of the brainwashing conjecture in the sociology of religion", "url": "https://doi.org/10.1525/nr.1997.1.1.96", "why": "The case for taking coercive persuasion seriously, from one side of the debate." },
+    { "kind": "Chapter", "title": "Lalich (2004), Bounded Choice, chapter on the four dimensions (University of California Press)", "why": "The bounded choice model in full." },
+    { "kind": "Video", "title": "TED-Ed, Why do people join cults? (Janja Lalich)", "url": "https://ed.ted.com/lessons/why-do-people-join-cults-janja-lalich", "why": "A short free video lesson by the researcher behind bounded choice." }
+  ]
+}

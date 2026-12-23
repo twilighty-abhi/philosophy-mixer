@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which of these is NOT something an ethics review board normally checks before a study starts?",
+      "options": [
+        "The balance of risks and benefits",
+        "Whether participants will give informed consent",
+        "Whether the results will be published in a prestigious journal",
+        "How participants' data will be stored and protected"
+      ],
+      "answer": 2,
+      "explain": "Boards check risks and benefits, consent, privacy, participant selection, withdrawal and debriefing. Where a study is published is not their concern."
+    },
+    {
+      "id": "q2",
+      "q": "A researcher wants to use a cover story. Which condition is part of the usual safeguards for deception?",
+      "options": [
+        "Participants must never be told the truth",
+        "No honest design would work, and participants are debriefed as early as possible with the chance to withdraw their data",
+        "Deception is allowed whenever it makes a study easier",
+        "Only experienced researchers may use deception"
+      ],
+      "answer": 1,
+      "explain": "Deception is allowed only when no non-deceptive alternative works, the study has real value, risks are minimal, and participants are told the truth and can withdraw their data."
+    },
+    {
+      "id": "q3",
+      "q": "A lab finds it can answer its question with 20 rats instead of the planned 40. Which of the 3Rs is this?",
+      "options": [
+        "Refinement",
+        "Replacement",
+        "Reduction",
+        "Review"
+      ],
+      "answer": 2,
+      "explain": "Reduction means using the fewest animals that will give a clear answer. Replacement means avoiding animals altogether; refinement means minimising suffering."
+    },
+    {
+      "id": "q4",
+      "q": "In the 2014 Facebook study, how large were the effects on what users posted?",
+      "options": [
+        "Very small: d = 0.02 for positive words and d = 0.001 for negative words",
+        "Large: users' posts changed dramatically",
+        "Zero: there was no effect",
+        "Moderate: about half a standard deviation"
+      ],
+      "answer": 0,
+      "explain": "With 689,003 users, even tiny effects could be detected. That combination, a huge sample and a tiny effect, is part of the ethical debate."
+    },
+    {
+      "id": "q5",
+      "q": "A dataset has had names removed but includes each person's job, town and birth date. Why might it still be a privacy risk?",
+      "options": [
+        "It is not a risk; removing names makes data anonymous",
+        "Combining several pieces of information can be enough to re-identify someone",
+        "Only medical data can be a privacy risk",
+        "Birth dates are always secret"
+      ],
+      "answer": 1,
+      "explain": "Rich datasets can often be re-identified by combining details. De-identification lowers the risk but does not guarantee anonymity."
+    }
+  ],
+  "written": {
+    "prompt": "A researcher wants to study conformity by telling participants they are in a study of visual perception, while actors in the room deliberately give wrong answers. Argue for or against allowing this deception, using at least one Belmont principle and the usual safeguards.",
+    "guidance": "A good answer explains why the cover story is needed (if people knew the study was about conformity, they would behave differently), then weighs it. On the 'for' side: the knowledge has real value, no honest design would work, the risk is likely minimal, and a prompt debriefing with the option to withdraw data can restore respect for persons. On the 'against' side: participants cannot give fully informed consent, they may feel embarrassed or foolish when told, and deception may erode trust in research. A strong answer reaches a reasoned verdict with conditions, and names the principle (respect for persons, beneficence) it relies on."
+  },
+  "cards": [
+    { "id": "c1", "front": "What does an ethics review board (IRB or research ethics committee) check?", "back": "Risks and benefits, consent, privacy, selection of participants, and plans for withdrawal and debriefing, before data collection." },
+    { "id": "c2", "front": "What does informed consent require?", "back": "Understanding the purpose (as far as possible), procedures, risks, benefits and the right to withdraw, and agreeing voluntarily." },
+    { "id": "c3", "front": "Who needs extra protection in research?", "back": "Children, patients, prisoners and others in dependent positions whose freedom to refuse is limited." },
+    { "id": "c4", "front": "The four usual safeguards for deception?", "back": "No honest alternative works; the study has real value; risk is minimal; participants are told the truth early and can withdraw their data." },
+    { "id": "c5", "front": "What is debriefing?", "back": "After the study, telling participants the true purpose and why any deception was used, answering questions and offering data withdrawal." },
+    { "id": "c6", "front": "What are the 3Rs of animal research?", "back": "Replacement (avoid animals where possible), reduction (use the fewest), refinement (minimise suffering). From Russell and Burch (1959)." },
+    { "id": "c7", "front": "Why can 'anonymous' data still be risky?", "back": "Combining several pieces of information in a rich dataset can re-identify people." },
+    { "id": "c8", "front": "What did the 2014 Facebook study do, and why was it criticised?", "back": "It hid emotional posts in the News Feeds of 689,003 users and measured their posts. The journal raised concerns about informed consent and opting out." }
+  ],
+  "reflection": "Which apps or services that you use might be running experiments on you right now, for example testing different layouts, prices or feeds? Would you want to be asked first? What would make you comfortable saying yes?",
+  "deeper": [
+    { "kind": "Paper", "title": "Kramer, Guillory and Hancock (2014), Experimental evidence of massive-scale emotional contagion through social networks", "url": "https://doi.org/10.1073/pnas.1320040111", "why": "A short paper. Read it together with the expression of concern below." },
+    { "kind": "Text", "title": "PNAS (2014), Editorial expression of concern", "url": "https://doi.org/10.1073/pnas.1412469111", "why": "The journal's own statement of concern about consent in the Facebook study." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, section 2.4: Ethics", "url": "https://openstax.org/books/psychology-2e/pages/2-4-ethics", "why": "A free textbook section on research ethics. No free lecture on research ethics was found." }
+  ]
+}

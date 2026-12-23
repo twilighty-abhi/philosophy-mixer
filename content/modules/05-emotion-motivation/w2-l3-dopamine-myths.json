@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Rats with up to 99% of the dopamine in the nucleus accumbens and neostriatum removed:",
+      "options": [
+        "Showed no signs of pleasure at all",
+        "Showed normal taste reactions of liking, but no longer sought rewards as before",
+        "Sought rewards more than ever",
+        "Showed no change of any kind"
+      ],
+      "answer": 1,
+      "explain": "Liking survived and seeking dropped. That pattern is the main evidence that dopamine is about wanting rather than pleasure."
+    },
+    {
+      "id": "q2",
+      "q": "Which of these is a well-supported role of dopamine?",
+      "options": [
+        "Producing the feeling of pleasure when you eat",
+        "Storing long-term memories of facts",
+        "Signalling reward prediction errors and supporting the willingness to put in effort",
+        "Controlling appetite for food"
+      ],
+      "answer": 2,
+      "explain": "Prediction errors (lesson 2) and effort and vigour (Hamid and colleagues; Salamone and Correa) are among dopamine's roles. Salamone and Correa say accumbens dopamine does not drive basic food motivation or appetite."
+    },
+    {
+      "id": "q3",
+      "q": "\"Dopamine detox\" claims are best described as:",
+      "options": [
+        "Shown by clinical trials to lower dopamine",
+        "A surgical technique",
+        "Dangerous for everyone who tries them",
+        "Using the language of neurochemistry without evidence that dopamine is lowered or reset"
+      ],
+      "answer": 3,
+      "explain": "No peer-reviewed study was found showing a reset, and the originator said the name was not literal. Any benefit is more plausibly from fewer habit cues."
+    },
+    {
+      "id": "q4",
+      "q": "Parkinson's disease involves:",
+      "options": [
+        "Loss of dopamine neurons, which causes movement problems",
+        "Too much dopamine everywhere in the brain",
+        "A permanent excess of pleasure",
+        "Running out of dopamine through overuse of screens"
+      ],
+      "answer": 0,
+      "explain": "Losing dopamine neurons produces the movement problems of Parkinson's disease, one of the clearest signs that dopamine does far more than reward."
+    },
+    {
+      "id": "q5",
+      "q": "Salamone and Correa (2012) say that calling dopamine neurons \"reward neurons\" is:",
+      "options": [
+        "Exactly right",
+        "An overgeneralisation, because dopamine is also involved in effort, activation and aversive motivation",
+        "Right for humans but wrong for rats",
+        "Impossible to judge with current methods"
+      ],
+      "answer": 1,
+      "explain": "Their review lists many roles beyond reward, including effort, staying engaged with a task, learning, and motivation to avoid bad outcomes."
+    }
+  ],
+  "written": {
+    "prompt": "Rewrite the sentence \"my phone gives me a dopamine hit\" in a more accurate way, using the ideas of wanting, expectation and prediction error. Then say what, if anything, is worth keeping from the advice to do a \"dopamine detox\".",
+    "guidance": "A good answer replaces pleasure with wanting: notifications have become cues that predict something possibly rewarding, so they create a pull to check, which may not be enjoyable; because outcomes are uncertain, they keep producing prediction errors. It notes that no one can measure a 'hit' from outside the brain. On the detox, it says there is no evidence of a dopamine reset, but reducing cues and taking scheduled breaks may help for behavioural reasons, such as weakening habit triggers."
+  },
+  "cards": [
+    { "id": "c1", "front": "Is dopamine the pleasure chemical?", "back": "No. Pleasure depends mostly on small hedonic hotspots; dopamine is more about wanting, learning and effort." },
+    { "id": "c2", "front": "What did Salamone and Correa (2012) say about \"reward neurons\"?", "back": "Calling dopamine neurons reward neurons is an overgeneralisation." },
+    { "id": "c3", "front": "Which disease involves the loss of dopamine neurons?", "back": "Parkinson's disease, which causes movement problems." },
+    { "id": "c4", "front": "Is dopamine involved only in seeking good things?", "back": "No. Salamone and Correa list aversive motivation, avoiding bad things, among its roles." },
+    { "id": "c5", "front": "Are there peer-reviewed studies showing that a dopamine detox lowers dopamine?", "back": "None were found." },
+    { "id": "c6", "front": "Where did \"dopamine fasting\" come from?", "back": "A guide by Cameron Sepah (UCSF), based on cognitive behavioural therapy, for curbing dependence on constant stimuli. He said the name was not meant literally." },
+    { "id": "c7", "front": "If a phone break helps, what is the likely real mechanism?", "back": "Fewer cues triggering the habit, not a dopamine reset." },
+    { "id": "c8", "front": "Where does pleasure (\"liking\") come from, according to Berridge and Kringelbach?", "back": "A small set of hedonic hotspots within limbic circuits, not the dopamine system." },
+    { "id": "c9", "front": "Why are sentences like \"X is the Y chemical\" nearly always wrong?", "back": "A neurotransmitter does different jobs in different regions, through different receptors and on different timescales." }
+  ],
+  "reflection": "Think of one habit you have tried to cut back on: phone, snacks, a website. What cues usually set it off? If you were to design a \"break\" from it, what would you change about those cues, now that you know the dopamine story is not the reason it might work?",
+  "deeper": [
+    { "kind": "Paper", "title": "Salamone and Correa (2012), The mysterious motivational functions of mesolimbic dopamine", "url": "https://doi.org/10.1016/j.neuron.2012.10.021", "why": "The effort and motivation view of dopamine." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 10: Emotion and motivation", "url": "https://openstax.org/books/psychology-2e/pages/10-introduction", "why": "A free textbook overview of motivation." },
+    { "kind": "Text", "title": "Grinspoon (2020), Dopamine fasting: misunderstanding science spawns a maladaptive fad. Harvard Health Publishing", "url": "https://www.harvardhealth.org/blog/dopamine-fasting-misunderstanding-science-spawns-a-maladaptive-fad-2020022618917", "why": "Optional reading on where dopamine fasting came from. No free lecture on dopamine myths was found." }
+  ]
+}

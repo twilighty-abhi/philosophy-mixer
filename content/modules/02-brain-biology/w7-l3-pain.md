@@ -54,10 +54,10 @@ One way the brain closes the gate is by releasing its own opioid chemicals, call
 What would it be like to feel no pain at all? A rare group of people know.
 
 ```study
-{"who": "Cox and colleagues", "year": "2006", "title": "An SCN9A channelopathy causes congenital inability to experience pain. Nature", "method": "Genetic mapping in families where several members had been unable to feel pain since birth.", "sample": "Three related-parent families from northern Pakistan; the number of affected people was not read for this course.", "result": "Affected people carried one of three different mutations that each break a gene called SCN9A. The gene builds a sodium channel (Nav1.7) used by pain-signalling nerves, and the mutations stopped the channel working.", "status": "replicated", "statusNote": "Later work has found further variants and confirmed the mechanism, according to the research brief.", "href": "https://doi.org/10.1038/nature05413"}
+{"who": "Cox and colleagues", "year": "2006", "title": "An SCN9A channelopathy causes congenital inability to experience pain. Nature", "method": "Genetic mapping in families where several members had been unable to feel pain since birth.", "sample": "Three consanguineous families (the parents were related) from northern Pakistan; the number of affected people was not read for this course.", "result": "Affected people carried one of three different mutations that each break a gene called SCN9A. The gene builds a sodium channel (Nav1.7) used by pain-signalling nerves, and the mutations stopped the channel working.", "status": "replicated", "statusNote": "Later work has found further variants and confirmed the mechanism, according to the research brief.", "href": "https://doi.org/10.1038/nature05413"}
 ```
 
-People who cannot feel pain suffer injuries they do not notice. That shows what pain is for: it is a warning system. It also shows that, in humans, a single molecule can be necessary for pain signalling.
+People born unable to feel pain suffer injuries. That shows what pain is for: it is a warning system. It also shows that, in humans, a single molecule can be necessary for pain signalling.
 
 ## Can a brain scan measure pain?
 
@@ -81,7 +81,7 @@ Pain is private. Doctors have to rely on what people tell them. So a brain-based
 
 Here is the logical problem. The anterior cingulate is active in many states, not just pain. Concluding "this region is active, so the person is in pain" is called **reverse inference**, and it is weak when a region does many jobs.
 
-Woo and colleagues (2014) tested it more directly. They scanned 60 people experiencing painful heat and, separately, looking at photos of an ex-partner who had rejected them. Pattern classifiers told pain from warmth, and rejection from a friend, with 92% and 80% accuracy. But the rejection pattern performed at chance on pain, and the pain pattern at chance on rejection, even within the dorsal anterior cingulate. The two share regions, but not patterns.
+Woo and colleagues (2014) tested it more directly. They scanned 60 people experiencing painful heat and, separately, looking at photos of an ex-partner and of a friend. Pattern classifiers told pain from warmth, and rejection from a friend, with 92% and 80% accuracy. But the rejection pattern performed at chance on pain, and the pain pattern at chance on rejection, even within the dorsal anterior cingulate. The two share regions, but not patterns.
 
 ```check
 {"id": "reverse", "q": "Why does activity in the anterior cingulate during social exclusion not prove that rejection is physically painful?", "options": ["The scanner cannot detect activity in that region", "The region is active in many mental states, and finer patterns for rejection and pain turn out to differ", "Social exclusion produces no distress"], "answer": 1, "explain": "Inferring a specific mental state from a region that serves many processes is reverse inference. When Woo and colleagues looked at detailed activity patterns, pain and rejection were represented differently, even where they overlapped."}
@@ -111,7 +111,7 @@ Fact: Average placebo effects are small and show up mostly on things people repo
 
 Pain starts with nociceptors and travels on fast and slow fibres, but what you feel is decided further up. Spinal gates, signals from the brain and the brain's own opioids all turn the signal up or down. A single gene can be necessary for pain, a brain pattern can track it in the lab, and expectations can change how much it hurts.
 
-**Chronic pain**, pain that lasts beyond healing, can involve nerves that have become more sensitive and changes in the brain. It is not "all in the mind", though psychological factors influence it, and psychological treatments help some people. Anyone with ongoing pain should be assessed by a clinician.
+**Chronic pain**, pain that lasts beyond healing, can involve nerves that have become more sensitive and changes in the brain. It is not "all in the mind", though psychological factors influence it, and psychological treatments help some people.
 
 ```note What researchers still argue about
 **How much of gate control survives?** The broad idea is accepted; the details of the circuit are still being revised.

@@ -24,6 +24,10 @@ A **Bayesian model of cognition** describes a task as a problem of inference. It
 
 Put those together with Bayes' rule and the model says what an **ideal observer** would do: the best possible performance given the information available. Researchers then compare people with that ideal.
 
+Here is how a strong test works in principle, using a task like the vision-and-touch one from the first lesson this week. First, measure how noisy each sense is on its own, by testing vision alone and touch alone. From those two measurements, the ideal-observer model predicts how much weight each sense should get when both are available, and how precise the combined judgement should be. Only then test people with both senses together, and compare.
+
+The key feature is the order. The ingredients are measured first, and the prediction is made before the critical data come in. Keep that order in mind: most of the criticisms below are about studies that skip it.
+
 ## The strongest cases
 
 The best evidence comes from perception and movement, where the information can be controlled precisely.
@@ -97,6 +101,8 @@ Optimality claims also face an empirical problem.
 Supporters of Bayesian modelling do not deny these problems. They argue for three safeguards: measure priors independently, check that the same prior works across different tasks, and use neural data to constrain the models. They also argue that the Bayesian approach is a research strategy, a way of asking "what would the best solution be here?", not a single theory that stands or falls with one experiment.
 
 One way to read Bayesian models, then, is as useful descriptions of what a task demands and how close people come. Another is as claims about the machinery of the brain. Much of the argument is about which reading a given paper is making.
+
+The two sides are closer than the labels suggest. Critics do not say that Bayes' rule is wrong, or that people never come close to the ideal. Defenders do not say every published fit is convincing. The live question is narrower and more useful: which Bayesian claims have been tested in a way that could have failed, and which have only been fitted.
 
 ```myth
 Myth: The critics say the brain is not Bayesian.

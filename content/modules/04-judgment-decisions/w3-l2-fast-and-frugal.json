@@ -1,0 +1,129 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What does the recognition heuristic say?",
+      "options": [
+        "If you recognise one option and not the other, infer that the recognised one scores higher on what you are judging",
+        "Choose the option you know most facts about",
+        "Choose at random when unsure",
+        "Always look up every option before choosing"
+      ],
+      "answer": 0,
+      "explain": "It uses mere recognition as the cue. It works when recognition correlates with the thing being judged, such as city size."
+    },
+    {
+      "id": "q2",
+      "q": "When does take-the-best stop searching?",
+      "options": [
+        "When all cues agree",
+        "After it has checked every cue",
+        "When it runs out of time",
+        "At the first cue, in order of validity, that tells the options apart"
+      ],
+      "answer": 3,
+      "explain": "It checks cues from most to least valid and stops at the first that discriminates, ignoring all the rest."
+    },
+    {
+      "id": "q3",
+      "q": "What does the less-is-more effect require?",
+      "options": [
+        "Knowing nothing at all about the options",
+        "A large sample of past cases",
+        "Recognition that correlates with the answer better than chance, plus partial knowledge of the options",
+        "That the person has used the heuristic before"
+      ],
+      "answer": 2,
+      "explain": "Partial recognition lets recognition discriminate. Someone who recognises everything, or nothing, cannot use it."
+    },
+    {
+      "id": "q4",
+      "q": "Why can the 1/N rule (split money equally) match sophisticated portfolio models?",
+      "options": [
+        "It uses more information than the models",
+        "The models' inputs must be estimated from noisy data, and the estimation errors swamp their benefits",
+        "Markets always reward equal splits",
+        "It calculates the best portfolio more quickly"
+      ],
+      "answer": 1,
+      "explain": "DeMiguel and colleagues estimated that around 3,000 months of data would be needed for a 25-asset portfolio before the optimising method reliably pays off."
+    },
+    {
+      "id": "q5",
+      "q": "What do experiments say about whether people actually use take-the-best?",
+      "options": [
+        "Some people behave like it, but many look at more information than it needs",
+        "Everyone uses it all the time",
+        "Nobody ever uses it",
+        "It is used only by experts"
+      ],
+      "answer": 0,
+      "explain": "Newell and Shanks (2003) and Bergert and Nosofsky (2007) found a mix of strategy users. A rule that works well on data is not automatically the rule minds use."
+    }
+  ],
+  "written": {
+    "prompt": "Describe a situation where the recognition heuristic would mislead you, and explain in terms of the environment why it fails there.",
+    "guidance": "A good answer states the heuristic; gives a case where recognition does not track the thing being judged, such as a product or person that is famous because of a scandal or for being bad, or heavy advertising making a mediocre brand familiar; and explains that the heuristic works only when recognition correlates with the criterion, so in that environment the correlation breaks or reverses. A strong answer links this to Simon's scissors: the rule is fine, but it is the wrong rule for that environment."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "front": "What is the adaptive toolbox?",
+      "back": "Gigerenzer and colleagues' name for a set of simple rules, each suited to particular environments."
+    },
+    {
+      "id": "c2",
+      "front": "What is the recognition heuristic?",
+      "back": "If you recognise one of two options and not the other, infer the recognised one is higher on the criterion."
+    },
+    {
+      "id": "c3",
+      "front": "What is the less-is-more effect?",
+      "back": "Recognising only some options can give better accuracy than recognising all, under specific conditions."
+    },
+    {
+      "id": "c4",
+      "front": "How does take-the-best work?",
+      "back": "Check cues in order of validity; stop at the first that discriminates and choose the option it favours."
+    },
+    {
+      "id": "c5",
+      "front": "What does non-compensatory mean?",
+      "back": "One cue cannot be outweighed by others; later cues cannot make up for the deciding one."
+    },
+    {
+      "id": "c6",
+      "front": "What is tallying?",
+      "back": "Counting the cues that favour each option, with equal weights."
+    },
+    {
+      "id": "c7",
+      "front": "What is the 1/N rule?",
+      "back": "Spread money equally across N options, ignoring forecasts of returns."
+    },
+    {
+      "id": "c8",
+      "front": "When do simple rules tend to beat regression?",
+      "back": "When data are scarce and noisy, because fitted weights partly fit chance. With plenty of stable data, regression usually wins."
+    },
+    {
+      "id": "c9",
+      "front": "What did Gigerenzer and Goldstein (1996) find in their simulations?",
+      "back": "Take-the-best matched or outperformed competing procedures, including multiple regression, in speed and accuracy."
+    }
+  ],
+  "reflection": "Think of a decision you make repeatedly, such as choosing a restaurant, a product or a route. Do you weigh many factors, or does one cue usually settle it? Would a simple, consistent rule do as well as your current approach?",
+  "deeper": [
+    {
+      "kind": "Paper",
+      "title": "Gigerenzer and Gaissmaier (2011), Heuristic decision making",
+      "url": "https://doi.org/10.1146/annurev-psych-120709-145346",
+      "why": "A review of the whole research programme."
+    },
+    {
+      "kind": "Book",
+      "title": "Gigerenzer, Todd and the ABC Research Group (1999), Simple Heuristics That Make Us Smart",
+      "why": "The book that set out the programme. No free legal copy is known, and no free lecture on these heuristics was found."
+    }
+  ]
+}

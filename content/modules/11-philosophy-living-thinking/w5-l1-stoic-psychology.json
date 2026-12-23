@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which of these is \"up to us\" in Epictetus's sense?",
+      "options": [
+        "Our reputation",
+        "Our judgement about an insult",
+        "Whether we stay healthy",
+        "What other people think of us"
+      ],
+      "answer": 1,
+      "explain": "Our judgement is a choice, so it is up to us. Reputation, health (the body) and other people's opinions depend on others or on nature, so Epictetus puts them outside our power."
+    },
+    {
+      "id": "q2",
+      "q": "A friend says: \"I felt a flash of anger before I could even think, so Stoicism says I failed.\" What would a Stoic reply?",
+      "options": [
+        "Yes, a wise person feels nothing at all",
+        "No, that first flash is a pre-emotion; a passion only follows if you assent to the judgement behind it",
+        "No, because anger is always justified",
+        "Yes, because the event itself caused the anger"
+      ],
+      "answer": 1,
+      "explain": "The Stoics called the involuntary first jolt a pre-emotion. It does not count as a passion because no assent has been given. What matters is what you do with the impression next."
+    },
+    {
+      "id": "q3",
+      "q": "What does Stoic \"apatheia\" mean?",
+      "options": [
+        "Freedom from passions that rest on false judgements",
+        "Not caring about anything",
+        "Hiding your feelings from others",
+        "Refusing to act on the world"
+      ],
+      "answer": 0,
+      "explain": "Apatheia is freedom from the passions, not coldness. Stoics still aimed at good feelings (eupatheiai) such as joy, caution and goodwill."
+    },
+    {
+      "id": "q4",
+      "q": "Which exercise involves rehearsing possible setbacks in advance so they are less of a shock?",
+      "options": [
+        "The view from above",
+        "The evening review",
+        "Premeditation of adversity (premeditatio malorum)",
+        "Assent"
+      ],
+      "answer": 2,
+      "explain": "Premeditatio malorum is rehearsing what could go wrong. The view from above shrinks a problem by imagining it from high up; the evening review looks back over the day."
+    },
+    {
+      "id": "q5",
+      "q": "What is the strongest scientific objection to the Stoic theory of emotion?",
+      "options": [
+        "Emotions have nothing to do with how we interpret events",
+        "Ancient texts cannot be trusted at all",
+        "Emotions also involve fast processes that are not judgements, so not all passions are judgements",
+        "Controlled trials have shown Stoic exercises are harmful"
+      ],
+      "answer": 2,
+      "explain": "Appraisal does shape emotion, which modern theories also say. The overreach is the claim that all passions are judgements. No controlled trial of Stoic exercises exists, so there is no evidence of harm either way."
+    }
+  ],
+  "written": {
+    "prompt": "Pick a recent frustration of your own. Describe it in the Stoic model as event, impression, assent and impulse. Where, if anywhere, could you have withheld assent, and what part of the situation was up to you?",
+    "guidance": "A good answer separates the event from the impression (the value judgement that arrived with it); notes any first jolt as a pre-emotion rather than a failure; identifies the moment of assent and what a different judgement might have been; and splits the situation into what was a choice and what was an outcome. A strong answer also notices any limit, such as a part of the distress that was not about judgement at all."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the dichotomy of control?", "back": "Epictetus's split between what is up to us (judgements, intentions, desires, choices) and what is not (body, reputation, wealth, others' actions), with our worth placed only in the first." },
+    { "id": "c2", "front": "Who produced the Enchiridion?", "back": "Arrian, Epictetus's student, compiled it from Epictetus's teaching." },
+    { "id": "c3", "front": "What is assent in Stoic psychology?", "back": "Accepting an impression as true. On the Stoic view, assent is what leads on to an impulse: an emotion or an urge to act." },
+    { "id": "c4", "front": "What is a pre-emotion (propatheia)?", "back": "An involuntary first jolt, such as a flinch or flush, that is not yet a passion because no assent has been given." },
+    { "id": "c5", "front": "What are eupatheiai?", "back": "Stoic \"good feelings\" that follow from correct judgements. Diogenes Laertius lists three kinds: joy, caution and wishing (including wishing others well)." },
+    { "id": "c6", "front": "What does apatheia mean, and what does it not mean?", "back": "Freedom from passions that rest on false judgements. It does not mean apathy or feeling nothing." },
+    { "id": "c7", "front": "What is the view from above?", "back": "An exercise of imagining your situation from a great height to shrink the problem to its real size." },
+    { "id": "c8", "front": "Why should the Meditations not be read as a systematic treatise?", "back": "It was Marcus Aurelius's private notebook of reminders to himself, not written for publication." },
+    { "id": "c9", "front": "When and where did Stoicism begin?", "back": "Athens, around 300 BCE, with Zeno of Citium, who taught under a painted porch (stoa)." }
+  ],
+  "reflection": "Think of one thing you currently worry about. Which part of it is a choice you can make this week, and which part is an outcome you cannot settle? Is there a place where the Stoic lens helps, and a place where it would be unfair to yourself or someone else?",
+  "deeper": [
+    { "kind": "Text", "title": "Epictetus, Enchiridion (Project Gutenberg)", "url": "https://www.gutenberg.org/ebooks/45109", "why": "Short and foundational. Sections 1 and 5 are the ones discussed in this lesson." },
+    { "kind": "Chapter", "title": "Stanford Encyclopedia of Philosophy, Stoicism", "url": "https://plato.stanford.edu/entries/stoicism/", "why": "A careful scholarly overview. Read the sections on ethics and on the emotions." },
+    { "kind": "Lecture", "title": "Open Yale PHIL 181 (Tamar Gendler), Lecture 8: Flourishing and Detachment", "url": "https://oyc.yale.edu/philosophy/phil-181/lecture-8", "why": "Covers Epictetus's Handbook on what is up to us, with Boethius and Admiral Stockdale's prisoner-of-war experience as test cases." }
+  ]
+}

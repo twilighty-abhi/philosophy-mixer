@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What was H.M.'s main memory problem after his surgery?",
+      "options": [
+        "He lost his general intelligence",
+        "He could not form new lasting memories of events and facts",
+        "He could not learn any new skill",
+        "He lost the ability to use language"
+      ],
+      "answer": 1,
+      "explain": "His central loss was anterograde amnesia for declarative memory. His intelligence and short-term memory were largely intact, and he could still learn skills such as mirror drawing."
+    },
+    {
+      "id": "q2",
+      "q": "Which of these is an example of non-declarative memory?",
+      "options": [
+        "Remembering what you did on your last birthday",
+        "Knowing that Paris is the capital of France",
+        "Knowing what the word \"harbour\" means",
+        "Getting better at riding a bike with practice"
+      ],
+      "answer": 3,
+      "explain": "Skills show up in performance rather than in what you can state, so they are non-declarative. Events, facts and word meanings are all declarative."
+    },
+    {
+      "id": "q3",
+      "q": "H.M. lost memories from the period just before his surgery, but kept much of his earlier life. What does this pattern suggest?",
+      "options": [
+        "Older memories depend less on the medial temporal lobe than recent ones",
+        "All memories depend equally on the hippocampus",
+        "The hippocampus is only used for skills",
+        "His older memories were made up"
+      ],
+      "answer": 0,
+      "explain": "A loss that hits recent memories harder than old ones suggests memories become less dependent on the hippocampus as they are consolidated over time."
+    },
+    {
+      "id": "q4",
+      "q": "Why should we be cautious about drawing conclusions from H.M. alone?",
+      "options": [
+        "Because he was more intelligent than most people",
+        "Because his results were never published",
+        "Because one person may have other factors, such as extra brain damage, epilepsy and medication, that limit how far the results generalise",
+        "Because single cases are always replicated"
+      ],
+      "answer": 2,
+      "explain": "H.M. had other damage, epilepsy and medication. His case is convincing because later studies of other patients and animals pointed the same way, not because one case is enough."
+    },
+    {
+      "id": "q5",
+      "q": "Which statement about the hippocampus fits the evidence best?",
+      "options": [
+        "It is the place where all long-term memories are permanently stored",
+        "It is crucial for forming and consolidating new declarative memories, while long-term storage is spread across the cortex",
+        "It controls skill learning",
+        "It is needed for short-term memory"
+      ],
+      "answer": 1,
+      "explain": "H.M. kept short-term memory and skill learning, so the hippocampus is not needed for those. It is central to forming and stabilising new memories of facts and events."
+    }
+  ],
+  "written": {
+    "prompt": "Explain how H.M.'s improvement at mirror drawing, combined with his inability to remember doing it, supports the idea of multiple memory systems. Then give one reason to be careful about this conclusion.",
+    "guidance": "A good answer says that his error scores fell across days, so some kind of learning was being stored; that he could not recall the sessions, so declarative memory for the episodes was not; that one ability surviving while another fails (a dissociation) suggests they rely on different systems, with skill learning depending on regions such as the basal ganglia and cerebellum rather than the medial temporal lobe; and that caution is needed because H.M. is a single case with extra brain damage, epilepsy and medication, and because the mirror-drawing result is known here only from a secondary source."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is anterograde amnesia?", "back": "The inability to form new memories after an injury." },
+    { "id": "c2", "front": "What is retrograde amnesia?", "back": "Loss of memories from before an injury. In H.M. it was limited to the period shortly before surgery." },
+    { "id": "c3", "front": "What was removed in H.M.'s 1953 surgery?", "back": "Parts of the medial temporal lobes on both sides, including the hippocampus." },
+    { "id": "c4", "front": "What is declarative (explicit) memory?", "back": "Memory for facts and events that you can consciously recall and state." },
+    { "id": "c5", "front": "What is non-declarative (implicit) memory?", "back": "Memory shown in performance rather than recall, such as skills, habits, priming and conditioning." },
+    { "id": "c6", "front": "Which brain region is central for forming new declarative memories?", "back": "The hippocampus and nearby medial temporal lobe structures." },
+    { "id": "c7", "front": "What is consolidation?", "back": "The process that stabilises a new memory over time, after which it depends less on the hippocampus." },
+    { "id": "c8", "front": "What abilities did H.M. keep after surgery?", "back": "Short-term memory, general intelligence, much of his older past, and the ability to learn new skills." },
+    { "id": "c9", "front": "What is a dissociation, in brain research?", "back": "When damage impairs one ability but leaves another working, suggesting the two rely on different systems." }
+  ],
+  "reflection": "Think of a skill you can do well but would struggle to explain, such as typing, cooking a favourite dish or a sport. What could you describe about how you learned it, and what could you only show? What does that tell you about the two kinds of memory?",
+  "deeper": [
+    { "kind": "Paper", "title": "Scoville and Milner (1957), Loss of recent memory after bilateral hippocampal lesions", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC497229/", "why": "The original report on H.M. and the other patients. A free full text is available." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 8: Memory", "url": "https://openstax.org/books/psychology-2e/pages/8-introduction", "why": "A free textbook chapter that covers memory and the brain." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC, Lecture 11: Memory II: Amnesia and Memory Systems", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/memory-ii/", "why": "A strong fit: chapters on H.M. and the hippocampus, types of memory, retrograde amnesia and memory systems." }
+  ]
+}

@@ -16,7 +16,7 @@ const EVENTS: Ev[] = [
   { y: 1966, kind: "harm", title: "1966: Beecher's 22 examples", what: "Beecher, a Harvard anaesthetist, published 22 examples of ethically problematic studies in the New England Journal of Medicine on 16 June 1966, without naming anyone.", led: "It showed the problem was not limited to a few villains: it was in mainstream research." },
   { y: 1974.5, kind: "rule", title: "1974: National Research Act", what: "Signed on 12 July 1974.", led: "It created the US National Commission for the Protection of Human Subjects, which wrote the Belmont Report." },
   { y: 1979, kind: "rule", title: "1979: Belmont Report", what: "Dated 18 April 1979, written by the National Commission.", led: "Three principles: respect for persons, beneficence and justice. Most modern review systems build on them." },
-  { y: 2009, kind: "debate", title: "2009: Burger's partial replication", what: "Burger repeated part of Milgram's procedure with 70 adults, but stopped at 150 volts to protect participants.", led: "An example of redesigning a study so it can pass modern ethics review." },
+  { y: 2009, kind: "debate", title: "2009: Burger's partial replication", what: "Burger repeated part of Milgram's procedure with 70 adults, but stopped at 150 volts to protect participants.", led: "An example of redesigning a study to protect participants while still learning something from it." },
 ];
 
 const COL = { harm: C.bad, rule: C.good, debate: C.b };
@@ -57,19 +57,15 @@ export function EthicsTimeline() {
               rx={4}
               fill={COL[ev.kind]}
               opacity={pick === i ? 1 : 0.45}
-              onClick={() => { setPick(i); setShowLed(false); }}
-              className="cursor-pointer"
             />
           ) : (
             <circle
               key={i}
               cx={x(ev.y)}
-              cy={i % 2 ? 58 : 82 - 12}
+              cy={i % 2 ? 56 : 70}
               r={pick === i ? 7 : 5}
               fill={COL[ev.kind]}
               opacity={pick === i ? 1 : 0.65}
-              onClick={() => { setPick(i); setShowLed(false); }}
-              className="cursor-pointer"
             />
           ),
         )}

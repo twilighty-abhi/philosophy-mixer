@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "According to Zajonc's account, why does an audience help on easy tasks but hurt on hard ones?",
+      "options": [
+        "Audiences give helpful advice on easy tasks",
+        "People try less hard on hard tasks when watched",
+        "Others' presence raises arousal, which strengthens the dominant response, and the dominant response is usually right on easy tasks and wrong on hard ones",
+        "Audiences only watch people doing easy tasks"
+      ],
+      "answer": 2,
+      "explain": "Arousal boosts whatever response is most practised. On a well-learned task that is the correct one; on a new task it is often a mistake."
+    },
+    {
+      "id": "q2",
+      "q": "Bond and Titus (1983) pooled 241 studies. Which statement about their findings is correct?",
+      "options": [
+        "The effects were large, explaining over half the variation in performance",
+        "Effects were small, explaining 0.3% to 3% of the variance, and were surprisingly unrelated to evaluation apprehension",
+        "An audience improved accuracy on complex tasks",
+        "Arousal rose on simple tasks but not complex ones"
+      ],
+      "answer": 1,
+      "explain": "Facilitation is reliable but small. Accuracy on complex tasks got worse, and arousal rose only on complex tasks."
+    },
+    {
+      "id": "q3",
+      "q": "What was the key design move in Latane, Williams and Harkins (1979)?",
+      "options": [
+        "Having people perform while only believing others were performing too, which separated effort loss from coordination loss",
+        "Paying people more in groups",
+        "Using only professional athletes",
+        "Comparing different countries"
+      ],
+      "answer": 0,
+      "explain": "If no one else is really there, coordination cannot fail. The drop in output that remained showed reduced effort itself."
+    },
+    {
+      "id": "q4",
+      "q": "Which change to a group assignment would most likely reduce social loafing, going by Karau and Williams (1993)?",
+      "options": [
+        "Making the group bigger",
+        "Grading only the final pooled product",
+        "Keeping contributions anonymous",
+        "Giving each person an identifiable part that will be evaluated, on a task they find meaningful"
+      ],
+      "answer": 3,
+      "explain": "Evaluation potential and task meaningfulness were among the strongest moderators. Anonymous, pooled effort is where loafing thrives."
+    },
+    {
+      "id": "q5",
+      "q": "What did Strube's 2005 re-analysis of Triplett's 1898 data find?",
+      "options": [
+        "Very strong evidence for social facilitation",
+        "That Triplett had studied adults, not young people",
+        "Very little evidence of social facilitation on the simple task Triplett studied",
+        "That Triplett's data were lost"
+      ],
+      "answer": 2,
+      "explain": "The 'first social psychology experiment' turns out to be weak evidence for its own famous conclusion, even though the broader effect is supported at small size by later meta-analysis."
+    }
+  ],
+  "written": {
+    "prompt": "You are setting up a four-person group project. Using what you learned about social loafing and social facilitation, describe in four or five sentences how you would organise the work, and why.",
+    "guidance": "A good answer makes each person's contribution identifiable and evaluated; tries to make the task meaningful to the group; separates effort loss from coordination loss, perhaps by giving people distinct parts; and uses facilitation sensibly, for example doing well-practised work together but tackling hard new parts alone at first. It notes the facilitation effects are small."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is social facilitation?", "back": "A change in performance caused by the real or imagined presence of others." },
+    { "id": "c2", "front": "What is a dominant response?", "back": "The most practised or most likely response in a situation." },
+    { "id": "c3", "front": "What was Zajonc's (1965) explanation of social facilitation?", "back": "Others' presence raises arousal, which strengthens the dominant response: good on easy tasks, bad on hard ones." },
+    { "id": "c4", "front": "How big were facilitation effects in Bond and Titus's 241-study meta-analysis?", "back": "Small: 0.3% to 3% of the variance in a typical experiment." },
+    { "id": "c5", "front": "What is social loafing?", "back": "Putting in less effort when working with pooled effort in a group than when working alone." },
+    { "id": "c6", "front": "What two losses are mixed together in Ringelmann's rope-pulling data?", "back": "Coordination loss and loss of effort (motivation)." },
+    { "id": "c7", "front": "How did Latane, Williams and Harkins (1979) separate effort from coordination?", "back": "People shouted or clapped while believing others were performing with them, so coordination could not fail." },
+    { "id": "c8", "front": "Name two strong moderators of social loafing from Karau and Williams (1993).", "back": "Evaluation potential and task meaningfulness (also expectations of co-workers and culture)." },
+    { "id": "c9", "front": "What did Strube (2005) find in Triplett's 1898 data?", "back": "Very little evidence of social facilitation on Triplett's simple reel-winding task." }
+  ],
+  "reflection": "Think of a group you are in now, at work, in study or at home. Where is effort pooled and anonymous? What would change if each person's part were visible, and would that make the task feel more or less meaningful?",
+  "deeper": [
+    { "kind": "Paper", "title": "Karau and Williams (1993), Social loafing: A meta-analytic review and theoretical integration", "url": "https://doi.org/10.1037/0022-3514.65.4.681", "why": "The main review of when loafing appears and when it disappears." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 12: Social Psychology", "url": "https://openstax.org/books/psychology-2e/pages/12-introduction", "why": "A free textbook chapter on social psychology. It could not be confirmed that it covers facilitation or loafing. No free lecture on these topics was found." }
+  ]
+}

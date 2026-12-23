@@ -1,0 +1,69 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "According to the ELM, what two things decide whether a message is processed on the central route?",
+      "options": ["Message length and loudness", "The speaker's age and status", "Motivation and ability", "The medium and the time of day"],
+      "answer": 2,
+      "explain": "The central route needs the person to want to think about the message (motivation, such as personal relevance) and to be able to (ability, such as time and freedom from distraction)."
+    },
+    {
+      "id": "q2",
+      "q": "Someone hears a pitch while distracted by a phone call. What does the ELM predict will influence them most?",
+      "options": ["The quality of the arguments", "Simple cues such as an attractive or famous source", "The statistics in the small print", "Their own counter-arguments"],
+      "answer": 1,
+      "explain": "Distraction lowers ability, so elaboration is low and peripheral cues carry the effect. Argument quality and counter-arguing need careful thought."
+    },
+    {
+      "id": "q3",
+      "q": "What did Many Labs 3 find when it replicated the need-for-cognition and argument-quality study?",
+      "options": [
+        "Strong arguments persuaded more than weak ones, but the interaction with need for cognition did not replicate",
+        "Nothing replicated at all",
+        "Both the main effect and the interaction replicated at full size",
+        "Weak arguments persuaded more than strong ones"
+      ],
+      "answer": 0,
+      "explain": "The argument-quality main effect replicated clearly. The claim that argument quality matters more for people high in need for cognition did not (F = 0.129, p = .72)."
+    },
+    {
+      "id": "q4",
+      "q": "What is a major criticism of the ELM?",
+      "options": [
+        "It ignores motivation",
+        "It has never been tested",
+        "It applies only to advertising",
+        "Because a variable can play several roles, it can explain almost any result after the fact"
+      ],
+      "answer": 3,
+      "explain": "The multiple-roles idea gives the model flexibility, but it makes the model hard to falsify. The model does include motivation and has been tested in many settings."
+    },
+    {
+      "id": "q5",
+      "q": "In Petty, Cacioppo and Goldman (1981), what mattered more when the policy did NOT affect the students personally?",
+      "options": ["Argument quality", "The source's expertise", "The length of the message", "Nothing changed attitudes"],
+      "answer": 1,
+      "explain": "Under low involvement, source expertise mattered more than argument quality. Under high involvement, argument quality dominated."
+    }
+  ],
+  "written": {
+    "prompt": "Think of an advert or a social media post that tried to change your opinion recently. Using the ELM, explain which route it was aimed at and why, what your motivation and ability were at the time, and what you could have done to evaluate it on the central route.",
+    "guidance": "A good answer identifies the main features of the message as arguments or cues, judges whether motivation (relevance, interest) and ability (time, distraction, knowledge) were high or low at the time, and predicts which route was likely. It notes what the model predicts about durability, and mentions that this prediction is less consistent in the evidence than in textbooks. It ends with a concrete move, such as stripping away the source and mood to ask what the arguments actually are, or delaying the decision."
+  },
+  "cards": [
+    { "id": "c1", "front": "Who proposed the elaboration likelihood model?", "back": "Richard Petty and John Cacioppo." },
+    { "id": "c2", "front": "What is elaboration?", "back": "Careful thinking about the content of a message." },
+    { "id": "c3", "front": "What two things set the route in the ELM?", "back": "Motivation and ability." },
+    { "id": "c4", "front": "What is need for cognition?", "back": "How much a person enjoys effortful thinking." },
+    { "id": "c5", "front": "What does the central route depend on?", "back": "Argument quality. The resulting attitudes are predicted to be more durable, resistant and predictive of behaviour." },
+    { "id": "c6", "front": "Give three examples of peripheral cues.", "back": "An attractive or famous source, a pleasant mood, the sheer number of arguments." },
+    { "id": "c7", "front": "What did Many Labs 3 find about the ELM?", "back": "Strong arguments beat weak ones (replicated), but the need-for-cognition interaction did not replicate." },
+    { "id": "c8", "front": "What is the main criticism of the ELM?", "back": "It is hard to falsify, because one variable can act as a cue, an argument or a bias." }
+  ],
+  "reflection": "When are you most often in low-elaboration mode: late at night, scrolling, in a shop when tired? Which kinds of decision do you tend to make in those moments, and which would you rather move to a time when you can think?",
+  "deeper": [
+    { "kind": "Paper", "title": "Petty, Cacioppo and Goldman (1981), Personal involvement as a determinant of argument-based persuasion", "url": "https://doi.org/10.1037/0022-3514.41.5.847", "why": "The cleanest early demonstration of the two routes." },
+    { "kind": "Chapter", "title": "Petty and Cacioppo (1986), The elaboration likelihood model of persuasion, Advances in Experimental Social Psychology", "url": "https://doi.org/10.1016/S0065-2601(08)60214-2", "why": "The full statement of the model. Needs library access." },
+    { "kind": "Text", "title": "Noba Project, Persuasion: So Easily Fooled (Robert Levine)", "url": "https://nobaproject.com/modules/persuasion-so-easily-fooled", "why": "Its section \"Two Paths to Persuasion\" is a short, free introduction to the central and peripheral routes. No free lecture video on the ELM was found." }
+  ]
+}

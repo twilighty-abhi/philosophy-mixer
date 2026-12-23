@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What is anchoring?",
+      "options": [
+        "Sticking with a brand you already own",
+        "Judgements being pulled towards a number seen first, even an irrelevant one",
+        "Refusing to change a price once it is set",
+        "Preferring the middle option in a range"
+      ],
+      "answer": 1,
+      "explain": "Anchoring is the pull of an initial number on later judgements. Tversky and Kahneman (1974) described it as one of three shortcuts used under uncertainty, and it replicated in Many Labs 1."
+    },
+    {
+      "id": "q2",
+      "q": "A phone comes in 128 GB for £700 and 512 GB for £900. The maker adds 256 GB for £880. What is the 256 GB model most likely doing?",
+      "options": [
+        "Setting a reference price for the 128 GB model",
+        "Offering a zero price",
+        "Reducing choice overload",
+        "Acting as a decoy that makes the 512 GB model look like obvious value"
+      ],
+      "answer": 3,
+      "explain": "The 256 GB model is only slightly cheaper than the 512 GB one but offers half the storage, so the 512 GB model dominates it. That is the asymmetric dominance pattern."
+    },
+    {
+      "id": "q3",
+      "q": "What did Scheibehenne, Greifeneder and Todd's (2010) meta-analysis find about choice overload?",
+      "options": [
+        "An average effect of virtually zero, with large differences between studies",
+        "A large effect in almost every study",
+        "That the jam study was fabricated",
+        "That more choice always increases sales"
+      ],
+      "answer": 0,
+      "explain": "Across 63 conditions from 50 experiments (N = 5,036), the mean effect was virtually zero, but the variation was considerable. A 2015 meta-analysis then found a significant effect once four moderators were included."
+    },
+    {
+      "id": "q4",
+      "q": "Why is Ariely, Loewenstein and Prelec's (2003) social-security-number result marked as disputed?",
+      "options": [
+        "The authors withdrew it",
+        "Nobody has tried to repeat it",
+        "A lab re-run found very weak anchoring on ordinary goods and none for lotteries",
+        "It was shown to be a hoax like the Vicary story"
+      ],
+      "answer": 2,
+      "explain": "Fudenberg, Levine and Maniadis (2012) re-ran the goods experiments and found very weak anchoring effects. Anchoring on estimates is robust; anchoring of what people will pay is less certain."
+    },
+    {
+      "id": "q5",
+      "q": "Which is the best first step to resist a reference price such as \"was £400, now £199\"?",
+      "options": [
+        "Wait until the discount gets bigger",
+        "Decide roughly what the item is worth to you, and check other sellers, before looking at the discount",
+        "Choose the option with the largest percentage saving",
+        "Ask the seller whether the discount is real"
+      ],
+      "answer": 1,
+      "explain": "A reference price works by setting the comparison point. Fixing your own value first, and comparing with outside benchmarks, takes that comparison point away."
+    }
+  ],
+  "written": {
+    "prompt": "Describe a recent purchase or subscription sign-up. Identify any anchor, reference price, decoy, free offer or very large range of options you faced, say how strong the evidence is for each device you spotted, and explain what you would do differently next time.",
+    "guidance": "A good answer names specific devices from the purchase; rates them honestly (anchoring robust for estimates but disputed for willingness to pay, the decoy mixed, the zero-price effect based on one paper, choice overload conditional on factors such as complexity and preference uncertainty); and gives concrete counter-steps, such as deciding a value first, ignoring crossed-out prices, removing options nobody would choose, and pricing free elements at zero."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is anchoring?", "back": "Judgements are pulled towards an initial number, even an irrelevant one." },
+    { "id": "c2", "front": "What is coherent arbitrariness?", "back": "Arbitrary anchors shift the level of what people will pay, but the ordering of values stays sensible (Ariely, Loewenstein and Prelec 2003). Disputed." },
+    { "id": "c3", "front": "What is a reference price?", "back": "The price a buyer is invited to compare with, such as a crossed-out \"was\" price." },
+    { "id": "c4", "front": "What is the decoy (asymmetric dominance) effect?", "back": "Adding an option clearly worse than one target option shifts choice towards that target." },
+    { "id": "c5", "front": "Frederick, Lee and Baskin (2014) on the decoy effect?", "back": "19 studies with natural (experienced, non-numerical) stimuli found no attraction effect." },
+    { "id": "c6", "front": "What did Shampanier, Mazar and Ariely (2007) find about zero prices?", "back": "Choices shift disproportionately to a product when its price drops to zero, probably through affect. No replication found." },
+    { "id": "c7", "front": "Choice-overload mean effect in the 2010 meta-analysis?", "back": "Virtually zero, with high variance (63 conditions from 50 experiments, N = 5,036)." },
+    { "id": "c8", "front": "The four moderators of choice overload (Chernev and colleagues 2015)?", "back": "Choice set complexity, decision task difficulty, preference uncertainty, decision goal." },
+    { "id": "c9", "front": "How do you resist a decoy?", "back": "Cross out the option nobody would choose, then decide between what is left." }
+  ],
+  "reflection": "Open a subscription or shop page you use often. Which of the four devices can you find on it? Which of them do you think has affected your own choices in the past?",
+  "deeper": [
+    { "kind": "Paper", "title": "Scheibehenne, Greifeneder and Todd (2010), Can there ever be too many options?", "url": "https://doi.org/10.1086/651235", "why": "Shows how a famous effect shrinks when many studies are pooled." },
+    { "kind": "Book", "title": "Kahneman, Thinking, Fast and Slow (anchoring chapter)", "why": "A readable account of anchoring by one of the researchers who described it. No free legal copy was confirmed, and no free lecture on these topics was found." }
+  ]
+}

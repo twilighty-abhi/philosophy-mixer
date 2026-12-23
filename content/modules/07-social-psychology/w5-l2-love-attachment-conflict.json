@@ -1,0 +1,131 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "In the two-dimension view of adult attachment, what does attachment anxiety refer to?",
+      "options": [
+        "Discomfort with closeness",
+        "General nervousness in social situations",
+        "Fear of rejection or abandonment",
+        "A diagnosed anxiety disorder"
+      ],
+      "answer": 2,
+      "explain": "Attachment anxiety is fear of rejection or abandonment in close relationships. Discomfort with closeness is the other dimension, attachment avoidance."
+    },
+    {
+      "id": "q2",
+      "q": "Why is the nationally representative survey by Mickelson, Kessler and Shaver (1997) a better estimate of how common each attachment style is than Hazan and Shaver's newspaper quiz?",
+      "options": [
+        "It used a newer, longer questionnaire",
+        "Newspaper readers who choose to answer a love quiz are a self-selected sample, not the population",
+        "It found exactly the same numbers",
+        "The newspaper quiz only included students"
+      ],
+      "answer": 1,
+      "explain": "Self-selected respondents may differ from everyone else. A nationally representative sample is designed to reflect the population, and it found 59% secure, 25% avoidant and 11% anxious."
+    },
+    {
+      "id": "q3",
+      "q": "What was Heyman and Slep's (2001) main criticism of divorce-prediction accuracy figures?",
+      "options": [
+        "The models were fitted and tested on the same couples, without cross-validation on new couples",
+        "The studies used too many couples",
+        "The couples were filmed without consent",
+        "The studies measured physiology instead of behaviour"
+      ],
+      "answer": 0,
+      "explain": "A model built on couples whose outcomes are known overstates its accuracy on those couples, especially when the outcome is fairly rare. Only testing on new couples shows how well it really predicts."
+    },
+    {
+      "id": "q4",
+      "q": "In the simulation, when only 20% of couples separate, guessing that every couple stays together is right about 80% of the time. What does this show?",
+      "options": [
+        "Guessing is the best method for predicting divorce",
+        "Divorce cannot be predicted at all",
+        "Most couples in the real studies stayed together",
+        "When an outcome is rare, a high accuracy figure can hide very little real predictive skill"
+      ],
+      "answer": 3,
+      "explain": "Accuracy has to be compared with what a trivial rule would score. With a low base rate, a model can look impressive while doing little better than always predicting the common outcome."
+    },
+    {
+      "id": "q5",
+      "q": "Suppose contempt during arguments predicts later divorce. Why does this not show that avoiding contempt would prevent divorce?",
+      "options": [
+        "Because contempt is too rare to matter",
+        "Because contempt may be a symptom of an already unhappy relationship rather than a cause",
+        "Because the prediction was made in a laboratory",
+        "Because contempt only predicts divorce in men"
+      ],
+      "answer": 1,
+      "explain": "A predictor in an observational study can be a sign of the underlying problem rather than its cause. Whether changing it helps has to be tested directly, ideally in randomised trials."
+    }
+  ],
+  "written": {
+    "prompt": "Explain why predicting divorce is not the same as knowing how to prevent it. Use at least two ideas from this lesson.",
+    "guidance": "A good answer explains that the conflict studies are observational, so a predictor such as contempt or defensiveness may be a symptom of unhappiness rather than a cause; that even the prediction itself is uncertain, since accuracy figures came from models not cross-validated on new couples (Heyman and Slep 2001) and the 1992 model got only preliminary support; that a low base rate can make accuracy look better than it is; and that evidence for any treatment has to come from testing the treatment, ideally in randomised trials, not from the original prediction studies."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "front": "Attachment anxiety against attachment avoidance?",
+      "back": "Anxiety: fear of rejection or abandonment. Avoidance: discomfort with closeness."
+    },
+    {
+      "id": "c2",
+      "front": "What is a secure base?",
+      "back": "A partner (or caregiver) who provides safety, making it easier to explore and take on the world."
+    },
+    {
+      "id": "c3",
+      "front": "What did Hazan and Shaver (1987) propose?",
+      "back": "That romantic love works like attachment: seeking closeness, distress on separation, a partner as a secure base."
+    },
+    {
+      "id": "c4",
+      "front": "Attachment styles in a nationally representative US sample (Mickelson, Kessler and Shaver 1997)?",
+      "back": "59% secure, 25% avoidant, 11% anxious."
+    },
+    {
+      "id": "c5",
+      "front": "What did Gottman and Levenson (1992) find in 73 couples?",
+      "back": "'Nonregulated' couples showed more negative affect, defensiveness and withdrawal and had a greater risk of separation or divorce."
+    },
+    {
+      "id": "c6",
+      "front": "What are Gottman's \"Four Horsemen\"?",
+      "back": "Criticism, contempt, defensiveness and stonewalling. The label comes from his later writing."
+    },
+    {
+      "id": "c7",
+      "front": "What is cross-validation, and why do divorce-prediction figures need it?",
+      "back": "Testing a model on new cases it was not built from. A model fitted and tested on the same couples overstates its accuracy."
+    },
+    {
+      "id": "c8",
+      "front": "Prediction against causal advice?",
+      "back": "A predictor may be a symptom, not a cause, so predicting an outcome does not tell you how to change it."
+    }
+  ],
+  "reflection": "Think of an argument you have had with someone close. Looking back, were the things that went badly causes of the trouble, or signs of something that was already wrong? How would you tell the difference?",
+  "deeper": [
+    {
+      "kind": "Paper",
+      "title": "Gottman and Levenson (1992), Marital processes predictive of later dissolution",
+      "url": "https://doi.org/10.1037/0022-3514.63.2.221",
+      "why": "The observational study of 73 couples discussed in this lesson."
+    },
+    {
+      "kind": "Chapter",
+      "title": "Noba, Attachment Through the Life Course (Fraley)",
+      "url": "https://nobaproject.com/modules/attachment-through-the-life-course",
+      "why": "A free chapter covering adult romantic attachment and Hazan and Shaver. It presents the styles as categories."
+    },
+    {
+      "kind": "Lecture",
+      "title": "Open Yale PSYC 110, Lecture 9: Love",
+      "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-9",
+      "why": "Covers love and attraction, including Sternberg's triangular theory. No free lecture on adult attachment or Gottman's conflict research was found."
+    }
+  ]
+}

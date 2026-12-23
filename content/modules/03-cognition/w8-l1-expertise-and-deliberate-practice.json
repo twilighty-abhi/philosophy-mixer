@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Chase and Simon (1973) found that a chess master was much better than weaker players at recalling:",
+      "options": [
+        "Random arrangements of pieces only",
+        "Real game positions, but not (or barely) random arrangements",
+        "Both real and random positions equally",
+        "Neither kind of position"
+      ],
+      "answer": 1,
+      "explain": "The advantage was large for real positions and largely disappeared for random ones. That points to stored patterns (chunks), not a bigger memory. A small advantage on random positions has been reported in later work."
+    },
+    {
+      "id": "q2",
+      "q": "In Chi, Feltovich and Glaser's (1981) sorting study, how did physics experts group problems?",
+      "options": [
+        "By surface features, such as whether a slope was involved",
+        "By how long the problem text was",
+        "By underlying principles, such as conservation of energy",
+        "By how difficult they expected each one to be"
+      ],
+      "answer": 2,
+      "explain": "Novices sorted by surface features; experts sorted by the principle that would solve the problem. Experts see deep structure."
+    },
+    {
+      "id": "q3",
+      "q": "What did the Macnamara, Hambrick and Oswald (2014) meta-analysis find?",
+      "options": [
+        "Deliberate practice explained a share of performance differences that varied by domain, from about 26% in games to under 1% in professions",
+        "Deliberate practice explained nearly all differences in every domain",
+        "Deliberate practice explained no differences at all",
+        "Deliberate practice explained the same share in every domain"
+      ],
+      "answer": 0,
+      "explain": "The figures were 26% (games), 21% (music), 18% (sports), 4% (education) and under 1% (professions). Practice matters, but most differences come from other things. Ericsson disputed how the studies defined deliberate practice."
+    },
+    {
+      "id": "q4",
+      "q": "According to Kahneman and Klein (2009), when is expert intuition most likely to be trustworthy?",
+      "options": [
+        "When the expert feels very confident",
+        "When the expert has many years in the job, whatever the field",
+        "When the field is about long-term political forecasting",
+        "When the environment is regular enough to be predictable and the expert has learned it through fast, clear feedback"
+      ],
+      "answer": 3,
+      "explain": "Confidence and years alone are not enough. The environment must have learnable regularities, and the person must have had a real chance to learn them through good feedback."
+    },
+    {
+      "id": "q5",
+      "q": "Where does the famous \"10,000 hours\" figure stand?",
+      "options": [
+        "It is the exact average found for the best violinists in Ericsson's 1993 study",
+        "It is a later popularisation; the best violinists in the original study had an estimated 7,410 hours by age 18, and a 2019 replication did not reproduce the core finding",
+        "It was confirmed as a threshold by the 2014 meta-analysis",
+        "It is the minimum Campitelli and Gobet found for chess masters"
+      ],
+      "answer": 1,
+      "explain": "The number could not be traced to a result in the 1993 paper. Campitelli and Gobet's survey suggested a minimum of about 3,000 hours for chess masters, with huge individual differences."
+    }
+  ],
+  "written": {
+    "prompt": "Explain the Einstellung effect, using the Bilalić, McLeod and Gobet (2008) chess study, and give an everyday example of it from work, study or home.",
+    "guidance": "A good answer defines the Einstellung effect as a familiar, habitual solution blocking a better one. It describes the study: chess experts who found a familiar solution kept their attention on that pattern (eye tracking showed this) and missed a shorter, better solution, while believing they were searching for alternatives. It notes the status (no independent replication confirmed). The everyday example should show an experienced person applying a habitual method when a simpler or better one is available, such as always using a long spreadsheet routine when a single function would do. A strong answer links it to mental set and to the point that expertise has costs as well as benefits."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is a chunk?", "back": "A familiar group of items stored and recalled as one unit, taking one slot in working memory." },
+    { "id": "c2", "front": "Why did chess masters do barely better than beginners on random positions?", "back": "Their advantage is stored patterns from real games (chunks), which random positions do not contain." },
+    { "id": "c3", "front": "How do physics experts and novices sort problems differently?", "back": "Novices by surface features; experts by underlying principles (Chi, Feltovich and Glaser 1981)." },
+    { "id": "c4", "front": "What is deliberate practice?", "back": "Structured, effortful training aimed at specific weaknesses, with feedback, usually designed by a teacher or coach." },
+    { "id": "c5", "front": "In Ericsson and colleagues (1993), how much had the best and good violinists practised by 18?", "back": "Estimated averages of about 7,410 hours (best) and about 5,301 hours (good). Not 10,000." },
+    { "id": "c6", "front": "What share of performance differences did deliberate practice explain in the 2014 meta-analysis?", "back": "Games 26%, music 21%, sports 18%, education 4%, professions under 1%." },
+    { "id": "c7", "front": "What did Macnamara and Maitra's 2019 violin replication find?", "back": "With 39 violinists, the core finding was not replicated; practice still mattered but considerably less than in the original." },
+    { "id": "c8", "front": "What is the Einstellung effect?", "back": "A habitual, familiar solution blocks you from finding a better one." },
+    { "id": "c9", "front": "When is expert intuition reliable (Kahneman and Klein 2009)?", "back": "In regular, predictable environments where the person has learned the patterns through fast, clear feedback." }
+  ],
+  "reflection": "Pick a skill you have practised for a long time. How much of that time was deliberate practice (targeting weaknesses, with feedback) and how much was comfortable repetition? Does your field give you fast, clear feedback, so that your gut feelings in it deserve trust?",
+  "deeper": [
+    { "kind": "Paper", "title": "Macnamara, Hambrick and Oswald (2014), Deliberate practice and performance in music, games, sports, education, and professions: a meta-analysis", "url": "https://doi.org/10.1177/0956797614535810", "why": "The key evidence on how much practice explains." },
+    { "kind": "Book", "title": "Ericsson and Pool (2016), Peak: Secrets from the New Science of Expertise", "url": "https://openlibrary.org/works/OL21817078W", "why": "The deliberate-practice view, from its main advocate." },
+    { "kind": "Book", "title": "Gobet (2016), Understanding Expertise: A Multi-Disciplinary Approach", "url": "https://openlibrary.org/works/OL21163139W", "why": "A more cautious view of the same evidence." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, 7.4 What are intelligence and creativity?", "url": "https://openstax.org/books/psychology-2e/pages/7-4-what-are-intelligence-and-creativity", "why": "Free reading. No free lecture specifically on expertise or deliberate practice was found." }
+  ]
+}

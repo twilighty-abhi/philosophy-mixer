@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which of these is the key difference between mania and hypomania in DSM-5?",
+      "options": [
+        "Mania involves elevated mood; hypomania involves low mood",
+        "Mania lasts at least a week and causes marked impairment or hospital admission; hypomania lasts at least four days and is noticeable but not severely impairing",
+        "Hypomania is more severe than mania but shorter",
+        "Mania happens only in bipolar II"
+      ],
+      "answer": 1,
+      "explain": "Both are elevated states with raised energy. Mania is longer (at least a week) and severe enough to markedly impair life or lead to admission. Hypomania is milder and lasts at least four days."
+    },
+    {
+      "id": "q2",
+      "q": "What is required for a diagnosis of bipolar II?",
+      "options": [
+        "At least one manic episode",
+        "Chronic mild mood swings over a long time",
+        "At least one hypomanic episode and at least one major depressive episode",
+        "Frequent changes of mood within a single day"
+      ],
+      "answer": 2,
+      "explain": "Bipolar II needs hypomania plus major depression. A manic episode would make it bipolar I, and chronic milder swings describe cyclothymia."
+    },
+    {
+      "id": "q3",
+      "q": "Why is bipolar disorder often first taken for depression alone?",
+      "options": [
+        "People usually seek help when depressed, and past highs go unmentioned unless someone asks about them",
+        "Bipolar disorder and depression are caused by the same single gene",
+        "Mania cannot be remembered afterwards",
+        "Doctors are not allowed to ask about past mood"
+      ],
+      "answer": 0,
+      "explain": "Help-seeking happens mostly during lows. Without questions about past manic or hypomanic periods, or a relative's account, the picture looks unipolar. A meta-analysis put the average gap to first management at 5.8 years."
+    },
+    {
+      "id": "q4",
+      "q": "Two twin studies estimate the heritability of bipolar disorder at 85% (67 pairs, interval 73 to 93%) and 93% (38 pairs, interval 69 to 100%). What is the most reasonable reading?",
+      "options": [
+        "The second study proves heritability is 93%",
+        "Both point to high heritability; the smaller study is much less precise",
+        "The two studies contradict each other",
+        "Bipolar disorder is entirely genetic"
+      ],
+      "answer": 1,
+      "explain": "Both estimates are high and their intervals overlap. The study with fewer pairs has a wider interval, so its higher point estimate is not stronger evidence. High heritability is still not 100%."
+    },
+    {
+      "id": "q5",
+      "q": "What did the largest genome-wide study of bipolar disorder (Mullins and colleagues 2021) find?",
+      "options": [
+        "A single bipolar gene",
+        "No genetic associations at all",
+        "64 associated loci in 41,917 cases, with risk concentrated in synaptic signalling genes",
+        "That bipolar I and II are genetically unrelated"
+      ],
+      "answer": 2,
+      "explain": "It found 64 loci, enrichment in synaptic signalling genes and in prefrontal cortex and hippocampus neurons, and a high but imperfect genetic correlation between bipolar I and II. All participants were of European ancestry."
+    }
+  ],
+  "written": {
+    "prompt": "Explain in four or five sentences how hypomania differs from simply being in a very good mood, and why this difference matters for how bipolar II is recognised.",
+    "guidance": "A good answer says hypomania is a distinct period of at least four days of elevated or irritable mood with raised energy and further features such as less need for sleep, racing thoughts or risky activity, noticeable to other people, whereas a good mood is ordinary variation without that cluster of changes. It notes that hypomania does not severely impair life, so it may not prompt anyone to seek help. It explains that people tend to seek help while depressed, so past hypomania is easily missed unless someone asks or a relative describes it, which is part of why recognition took 5.8 years on average in a meta-analysis. It avoids suggesting the reader can diagnose anyone."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is mania (DSM-5)?", "back": "At least a week of abnormally elevated, expansive or irritable mood with raised energy and at least three further features, causing marked impairment or hospital admission." },
+    { "id": "c2", "front": "What is hypomania?", "back": "A similar but milder state lasting at least four days, noticeable to others but not severely impairing." },
+    { "id": "c3", "front": "Bipolar I versus bipolar II?", "back": "Bipolar I needs at least one manic episode. Bipolar II needs hypomania plus at least one major depressive episode." },
+    { "id": "c4", "front": "What is cyclothymia?", "back": "Milder mood swings that persist over a long time." },
+    { "id": "c5", "front": "Lifetime prevalence of the whole bipolar spectrum in the World Mental Health surveys?", "back": "2.4% (bipolar I 0.6%, bipolar II 0.4%, subthreshold 1.4%), in 61,392 adults across 11 countries." },
+    { "id": "c6", "front": "How long, on average, between onset of bipolar disorder and first management, in a meta-analysis of 27 studies?", "back": "5.8 years, with very high variation between studies." },
+    { "id": "c7", "front": "What two twin heritability estimates for bipolar disorder appear in this lesson?", "back": "85% (interval 73 to 93%, 67 pairs) and 93% (interval 69 to 100%, 38 pairs)." },
+    { "id": "c8", "front": "What did Mullins and colleagues (2021) find?", "back": "64 genetic loci from 41,917 cases and 371,549 controls, enriched in synaptic signalling genes and prefrontal cortex and hippocampus neurons." },
+    { "id": "c9", "front": "Which other condition shares genetic risk with bipolar disorder, according to Craddock and Sklar (2013)?", "back": "Schizophrenia." }
+  ],
+  "reflection": "Think about how often you hear words like \"bipolar\" or \"manic\" used casually for ordinary mood changes. Now that you know what mania and hypomania involve, how would you describe what those casual uses get wrong?",
+  "deeper": [
+    { "kind": "Paper", "title": "Merikangas and colleagues (2011), Prevalence and correlates of bipolar spectrum disorder in the World Mental Health Survey Initiative", "url": "https://doi.org/10.1001/archgenpsychiatry.2011.12", "why": "The international prevalence data used in this lesson." },
+    { "kind": "Chapter", "title": "Noba Project, Mood disorders", "url": "https://nobaproject.com/modules/mood-disorders", "why": "A free chapter that covers bipolar disorder alongside depression." },
+    { "kind": "Lecture", "title": "Open Yale PSYC 110, Lecture 18: Mental illness part I (guest Susan Nolen-Hoeksema)", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-18", "why": "Has a chapter on bipolar disorders, mania and hypomania. Recorded in 2007." },
+    { "kind": "Text", "title": "NIMH, Bipolar disorder", "url": "https://www.nimh.nih.gov/health/topics/bipolar-disorder", "why": "A plain-language overview from the US National Institute of Mental Health." }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which problem was DSM-III (1980) mainly designed to fix?",
+      "options": [
+        "Clinicians disagreeing about which diagnosis a patient had",
+        "Low cure rates for mental disorders",
+        "The lack of brain scans in psychiatry",
+        "Uncertainty about the right drug doses"
+      ],
+      "answer": 0,
+      "explain": "DSM-III introduced explicit symptom checklists to raise reliability, meaning agreement between clinicians. It deliberately avoided theories about causes."
+    },
+    {
+      "id": "q2",
+      "q": "Two clinicians agree on 94% of the people they assess, but the diagnosis is rare. Why might kappa still be low?",
+      "options": [
+        "Kappa only counts disagreements",
+        "Most of their agreement could come from both saying 'no', which would happen often by chance",
+        "Kappa cannot be calculated for rare diagnoses",
+        "A 94% agreement rate always gives a kappa of 0.94"
+      ],
+      "answer": 1,
+      "explain": "Kappa removes the agreement expected by chance. With a rare diagnosis, chance agreement is already very high, so raw agreement can look impressive while agreement on who has the condition is poor."
+    },
+    {
+      "id": "q3",
+      "q": "Which is the fairest summary of Rosenhan's 1973 study today?",
+      "options": [
+        "Fully replicated and still the best evidence on diagnosis",
+        "Proof that diagnosis never works",
+        "Famous and influential, but never replicated and subject to fraud allegations, some of which remain unproven",
+        "Formally retracted after a court case"
+      ],
+      "answer": 2,
+      "explain": "It was never replicated. Spitzer criticised its logic, and Cahalan and Scull allege embellishment or fraud. Scull himself says the claim that most pseudopatients never existed is likely but unprovable."
+    },
+    {
+      "id": "q4",
+      "q": "In the DSM-5 field trials, how did the 23 diagnoses with enough data turn out?",
+      "options": [
+        "All reached very good agreement",
+        "5 very good, 9 good, 6 questionable and 3 unacceptable",
+        "Most were unacceptable",
+        "Agreement was identical for every diagnosis"
+      ],
+      "answer": 1,
+      "explain": "Agreement varied widely. The authors concluded most were good to very good, but nine of the 23 were questionable or unacceptable."
+    },
+    {
+      "id": "q5",
+      "q": "Which pair are both criticisms of categorical diagnosis?",
+      "options": [
+        "Diagnoses are too reliable, and symptoms never overlap",
+        "Only children get diagnosed, and adults never do",
+        "Comorbidity (people meeting several diagnoses at once) and heterogeneity (people with one label sharing few symptoms)",
+        "Kappa is too strict, and checklists are too long"
+      ],
+      "answer": 2,
+      "explain": "Comorbidity suggests the boxes overlap; heterogeneity suggests one box holds very different people. Both question whether the categories carve nature at clean joints."
+    }
+  ],
+  "written": {
+    "prompt": "Explain, in four or five sentences, why a diagnosis can be reliable without being valid. Use an analogy of your own, and say what kind of evidence would be needed to show validity.",
+    "guidance": "A good answer defines reliability as agreement between raters or over time and validity as the label tracking something real. It gives an analogy where people agree consistently but are wrong, such as a miscalibrated scale everyone uses. It notes that DSM-III mainly improved reliability. It says validity needs evidence that the label predicts course, causes or treatment response."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the DSM?", "back": "The American Psychiatric Association's Diagnostic and Statistical Manual of Mental Disorders, listing disorders with symptom criteria." },
+    { "id": "c2", "front": "What is the ICD?", "back": "The World Health Organization's International Classification of Diseases, used by most countries for official health statistics." },
+    { "id": "c3", "front": "What did DSM-III (1980) introduce?", "back": "Explicit symptom checklists to raise agreement between clinicians, without committing to theories of cause." },
+    { "id": "c4", "front": "Reliability versus validity?", "back": "Reliability: do raters (or the same rater at two times) agree? Validity: does the label track something real that predicts course, cause or treatment?" },
+    { "id": "c5", "front": "What does Cohen's kappa measure?", "back": "Agreement between raters after removing the agreement expected by chance. 0 is chance level, 1 is perfect." },
+    { "id": "c6", "front": "DSM-5 field-trial kappa bands?", "back": "0.60-0.79 very good, 0.40-0.59 good, 0.20-0.39 questionable, below 0.20 unacceptable." },
+    { "id": "c7", "front": "What did Rosenhan (1973) report?", "back": "Eight pseudopatients said they heard voices, were admitted to 12 hospitals, behaved normally and stayed 7 to 52 days." },
+    { "id": "c8", "front": "Who published a 1975 critique of Rosenhan, and what was one point?", "back": "Robert Spitzer. Discharge 'in remission' showed staff did recognise recovery." },
+    { "id": "c9", "front": "What is comorbidity?", "back": "One person meeting criteria for more than one disorder at the same time." }
+  ],
+  "reflection": "Think of a label that is often applied to people in everyday life, such as 'introvert' or 'perfectionist'. Would different friends agree on who it fits? Even if they did, would that make the label describe something real?",
+  "deeper": [
+    { "kind": "Paper", "title": "Regier and colleagues (2013), DSM-5 field trials, Part II", "url": "https://doi.org/10.1176/appi.ajp.2012.12070999", "why": "Real data on how often clinicians agree." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, 15.2 Diagnosing and classifying psychological disorders", "url": "https://openstax.org/books/psychology-2e/pages/15-2-diagnosing-and-classifying-psychological-disorders", "why": "A free overview of the DSM and the ICD." },
+    { "kind": "Lecture", "title": "Open Yale PSYC 110, lecture 19 (Paul Bloom)", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-19", "why": "Its first chapter covers the boundary of mental illness and the critique of labelling." },
+    { "kind": "Lecture", "title": "MIT 9.00SC, Psychopathology I", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/psychopathology-i/", "why": "Has a chapter on how mental disorders are diagnosed. It is not confirmed whether Rosenhan is discussed." },
+    { "kind": "Paper", "title": "Rosenhan (1973), On being sane in insane places", "url": "https://doi.org/10.1126/science.179.4070.250", "why": "The original paper. Read it alongside Spitzer's 1975 critique and the later doubts." }
+  ]
+}

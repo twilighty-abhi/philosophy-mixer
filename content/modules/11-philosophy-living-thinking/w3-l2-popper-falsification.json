@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What is Hume's problem of induction?",
+      "options": [
+        "Inductive arguments are always false",
+        "No number of past observations logically guarantees the next case, and defending induction by its past success is itself inductive",
+        "Science does not need evidence",
+        "Deductive logic is unreliable"
+      ],
+      "answer": 1,
+      "explain": "The problem is not that induction usually fails. It is that it cannot be justified without circularity: the claim that nature will stay uniform rests on nature having been uniform so far."
+    },
+    {
+      "id": "q2",
+      "q": "Why did Popper think a theory that explains every possible outcome is weak, not strong?",
+      "options": [
+        "Because it is probably false",
+        "Because it forbids no observation, so it tells you nothing about what to expect",
+        "Because it was invented by a psychologist",
+        "Because it cannot be written mathematically"
+      ],
+      "answer": 1,
+      "explain": "A theory earns its keep by ruling things out. One that fits any result makes no risky prediction, so no test can catch it out, and it gives you no guidance about which outcome to expect."
+    },
+    {
+      "id": "q3",
+      "q": "A study predicts an effect and finds none. A defender says the measuring instrument must have been faulty. Which idea best describes this move?",
+      "options": [
+        "The asymmetry of falsification",
+        "The positive test strategy",
+        "The Duhem-Quine thesis: a failed prediction can be blamed on an auxiliary assumption rather than the theory",
+        "Corroboration"
+      ],
+      "answer": 2,
+      "explain": "Theories are tested together with auxiliary assumptions, such as that the instrument works. Logic alone does not say which part of the bundle to give up when a prediction fails."
+    },
+    {
+      "id": "q4",
+      "q": "In Wason's 2-4-6 task, why did most participants announce the wrong rule?",
+      "options": [
+        "They mostly tested sets that fitted their own narrower guess, so every answer was \"yes\"",
+        "The rule was too complicated to discover",
+        "They were not told whether their sets fitted",
+        "They refused to propose any sets"
+      ],
+      "answer": 0,
+      "explain": "Only 6 of 29 got it right first time. Testing only cases that fit a guess narrower than the true rule produces a stream of \"yes\" answers that can never reveal the guess is wrong."
+    },
+    {
+      "id": "q5",
+      "q": "What did Klayman and Ha (1987) argue about the positive test strategy?",
+      "options": [
+        "It is always a bias and should be avoided",
+        "It never produces errors",
+        "It is often a good heuristic, but leads to systematic errors in some situations, such as when your guess is narrower than the truth",
+        "It only appears in children"
+      ],
+      "answer": 2,
+      "explain": "Testing cases you expect to fit is often useful. It goes wrong in particular situations, and people use it as a default when information is lacking or the task is demanding."
+    }
+  ],
+  "written": {
+    "prompt": "Choose a claim you hear in everyday life that seems hard to falsify (from advertising, horoscopes, politics or self-help). In four or five sentences, say what observation, if any, would count against it, how its defenders might explain that observation away, and how the claim could be sharpened to make it testable.",
+    "guidance": "A good answer states the claim precisely; tries to name an observation the claim forbids and notices if there is none; spots escape routes such as vague words, \"may\", or a built-in excuse for failure; mentions that a failed test can be blamed on auxiliary assumptions; and rewrites the claim so that it names a measurable outcome that could go the other way."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the problem of induction?", "back": "No number of observed cases logically guarantees an unobserved one, and defending induction by its track record is circular (Hume)." },
+    { "id": "c2", "front": "What does it mean for a claim to be falsifiable?", "back": "It forbids some possible observation: there is something that, if seen, would show it wrong." },
+    { "id": "c3", "front": "What is the asymmetry Popper relied on?", "back": "No number of confirming cases proves a general claim, but one genuine counterexample refutes it." },
+    { "id": "c4", "front": "What is corroboration, in Popper's sense?", "back": "Surviving severe tests. It gives a reason to prefer a theory for now, never proof." },
+    { "id": "c5", "front": "What contrast first drove Popper's demarcation idea?", "back": "Einstein's risky prediction about light bending, checked at the 1919 eclipse, against Freud, Adler and Marx, whose theories seemed to fit any outcome." },
+    { "id": "c6", "front": "What is the Duhem-Quine thesis in one line?", "back": "Theories are tested together with auxiliary assumptions, so a failed prediction does not say which part is wrong." },
+    { "id": "c7", "front": "In Wason's 2-4-6 task (1960), how many of 29 participants gave the right rule at their first announcement, and what was the rule?", "back": "6 of 29. Any three numbers in increasing order." },
+    { "id": "c8", "front": "What is a positive test strategy?", "back": "Testing cases you expect to fit your hypothesis. Often sensible, but it fails when your guess is narrower than the truth (Klayman and Ha 1987)." },
+    { "id": "c9", "front": "What is confirmation bias?", "back": "Seeking or favouring evidence that supports what you already think." }
+  ],
+  "reflection": "Think of a belief you hold firmly about yourself or about how the world works. What observation would make you give it up? If you cannot name one, is that because the belief is very well supported, or because it is built so that nothing could count against it?",
+  "deeper": [
+    { "kind": "Paper", "title": "Klayman and Ha (1987), Confirmation, disconfirmation, and information in hypothesis testing", "url": "https://doi.org/10.1037/0033-295X.94.2.211", "why": "The careful case that testing for \"yes\" is often reasonable, and exactly when it is not." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, Karl Popper", "url": "https://plato.stanford.edu/entries/popper/", "why": "A free, thorough account of falsification, demarcation and the objections." },
+    { "kind": "Video", "title": "Crash Course Philosophy #8, Karl Popper, Science, and Pseudoscience", "url": "https://thecrashcourse.com/courses/karl-popper-science-and-pseudoscience-crash-course-philosophy-8/", "why": "A short, free introduction to the same ideas." }
+  ]
+}

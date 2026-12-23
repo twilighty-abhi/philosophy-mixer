@@ -2,9 +2,14 @@
 
 import type { ComponentType } from "react";
 import { CohortRecognition } from "./c-cohort";
+import { CorrelationScatter } from "./c-correlation";
 import { CriticalPeriodShapes } from "./c-critical-period";
+import { FlynnCurve } from "./c-flynn";
 import { GardenPathReader } from "./c-garden-path";
+import { HeritabilitySim } from "./c-heritability";
+import { IqCurve } from "./c-iq-curve";
 import { NumberMemory } from "./c-number-memory";
+import { PracticeVariance } from "./c-practice-variance";
 import { PrototypeExemplar } from "./c-prototype-exemplar";
 import { StatisticalSegmentation } from "./c-segmentation";
 import { WarmthRatings } from "./c-warmth";
@@ -21,4 +26,9 @@ export const unit: Record<string, ComponentType<any>> = {
   "concepts-prototype-exemplar": PrototypeExemplar,
   "reasoning-wason-selection": WasonSelection,
   "insight-warmth-ratings": WarmthRatings,
+  "expertise-practice-variance": PracticeVariance,
+  "intelligence-iq-curve": IqCurve,
+  "intelligence-correlation-scatter": CorrelationScatter,
+  "intelligence-flynn-curve": FlynnCurve,
+  "intelligence-heritability-sim": HeritabilitySim,
 };

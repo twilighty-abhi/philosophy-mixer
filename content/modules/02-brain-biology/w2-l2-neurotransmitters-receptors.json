@@ -1,0 +1,61 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What is the main excitatory neurotransmitter in the brain?",
+      "options": ["GABA", "Serotonin", "Glutamate", "Endorphin"],
+      "answer": 2,
+      "explain": "Glutamate carries most fast excitation. GABA is the main inhibitory transmitter, which makes it the most tempting wrong answer; serotonin acts widely as a modulator, and endorphins are opioid peptides."
+    },
+    {
+      "id": "q2",
+      "q": "Which kind of receptor produces the faster, briefer response?",
+      "options": ["Ionotropic, because the receptor is itself a channel that opens directly", "Metabotropic, because G-proteins act instantly", "Both are equally fast; they differ only in size", "Neither: speed depends only on the transmitter"],
+      "answer": 0,
+      "explain": "Ionotropic receptors open as channels the moment transmitter binds. Metabotropic receptors work through internal messengers, which is slower and longer-lasting."
+    },
+    {
+      "id": "q3",
+      "q": "Parkinson's disease is caused by loss of which pathway?",
+      "options": ["A serotonin pathway from the gut", "A GABA pathway in the cerebellum", "The noradrenaline pathway from the locus coeruleus", "The dopamine pathway from the substantia nigra to the striatum"],
+      "answer": 3,
+      "explain": "Loss of the dopamine pathway from the substantia nigra to the striatum causes Parkinson's disease. This is the movement pathway, separate from dopamine's reward-related pathways."
+    },
+    {
+      "id": "q4",
+      "q": "Why can serotonin excite one neuron and inhibit another?",
+      "options": ["It changes chemically on the way across the cleft", "The two neurons carry different receptor subtypes for it", "Glial cells convert it into a different transmitter", "It cannot; each transmitter has one fixed effect"],
+      "answer": 1,
+      "explain": "The molecule is the same. Serotonin acts through many receptor subtypes, and different subtypes can have opposite effects on the cells they sit on."
+    },
+    {
+      "id": "q5",
+      "q": "In the experiments reviewed by Berridge and Robinson (1998), what happened to rats with up to 99 percent of their dopamine removed from key areas?",
+      "options": ["They lost all pleasure reactions to sweet tastes", "They still showed normal 'liking' reactions to sweet tastes, but lost motivation to seek rewards", "They became more motivated to seek rewards", "They could no longer taste the difference between sugar and quinine"],
+      "answer": 1,
+      "explain": "Their 'liking' reactions stayed normal, while their motivation to seek rewards fell. That is the evidence behind the idea that dopamine supports 'wanting' more than 'liking'."
+    }
+  ],
+  "written": {
+    "prompt": "A wellness article says: \"Dopamine is the pleasure chemical, so activities that boost dopamine make you happier.\" In four or five sentences, explain why this is an oversimplification, using at least one piece of evidence.",
+    "guidance": "A good answer says that dopamine acts in several separate pathways (movement, reward learning and motivation, hormone control); that its effects depend on receptor subtypes and locations; that in Berridge and Robinson's review, rats with up to 99 percent dopamine depletion still showed normal liking reactions to sweet tastes while losing motivation, suggesting dopamine is closer to 'wanting' than 'liking'; and that the general rule of 'one chemical, one feeling' fails because transmitters act through many receptors and often as modulators. It may note that the wanting-versus-liking account is itself debated."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the main excitatory transmitter in the brain?", "back": "Glutamate." },
+    { "id": "c2", "front": "What is the main inhibitory transmitter in the adult brain?", "back": "GABA." },
+    { "id": "c3", "front": "What is a neuromodulator?", "back": "A transmitter that changes how other signals are processed (responsiveness, thresholds, plasticity), often over wide areas." },
+    { "id": "c4", "front": "What is an ionotropic receptor?", "back": "A receptor that is itself an ion channel, opening directly when transmitter binds: fast and brief." },
+    { "id": "c5", "front": "What is a metabotropic receptor?", "back": "A receptor that acts through internal chemical messengers (G-proteins): slower and longer-lasting." },
+    { "id": "c6", "front": "Which brain region releases noradrenaline?", "back": "The locus coeruleus." },
+    { "id": "c7", "front": "What do curare and botulinum toxin act on?", "back": "Acetylcholine's action at the junction between nerve and skeletal muscle, which they block." },
+    { "id": "c8", "front": "What is incentive salience?", "back": "The 'wanting' component of reward, which Berridge and Robinson link to dopamine, as distinct from 'liking'." },
+    { "id": "c9", "front": "Where is about 90 percent of the body's serotonin made?", "back": "In the gut, where it affects digestion." },
+    { "id": "c10", "front": "What happened to the claim that oxytocin raises trust?", "back": "The simple nasal-spray finding has not replicated well (Nave, Camerer and McCullough 2015)." }
+  ],
+  "reflection": "Where have you met a \"chemical of\" slogan, perhaps a dopamine detox, a serotonin-boosting food, or a love hormone? Having done this lesson, how would you rewrite that claim so it says only what the evidence supports?",
+  "deeper": [
+    { "kind": "Paper", "title": "Berridge and Robinson (1998), What is the role of dopamine in reward: hedonic impact, reward learning, or incentive salience?", "url": "https://doi.org/10.1016/S0165-0173(98)00019-8", "why": "The classic review behind the 'wanting versus liking' idea." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, 3.2 Cells of the Nervous System", "url": "https://openstax.org/books/psychology-2e/pages/3-2-cells-of-the-nervous-system", "why": "Free and beginner level, with a neurotransmitter table." },
+    { "kind": "Lecture", "title": "Sapolsky, Stanford Human Behavioral Biology, lecture 11: Introduction to Neuroscience II", "url": "https://www.youtube.com/watch?v=uqU9lmFztOU", "why": "A general neuroscience lecture. Not watched for this course, so its coverage of neurotransmitters is unchecked." }
+  ]
+}

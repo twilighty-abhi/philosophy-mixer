@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What makes an intervention a boost rather than a nudge?",
+      "options": [
+        "It changes the default option",
+        "It builds a competence that people can use to make their own choices",
+        "It removes some options altogether",
+        "It works without people needing to make any effort"
+      ],
+      "answer": 1,
+      "explain": "Boosts build skills such as risk literacy. Nudges change how the choice is laid out and usually need no effort, which is why the last option describes a nudge."
+    },
+    {
+      "id": "q2",
+      "q": "What does decision hygiene mainly aim to reduce?",
+      "options": [
+        "Feelings in decision making",
+        "The amount of information used",
+        "Noise: unwanted scatter in judgements",
+        "Only one specific, known bias"
+      ],
+      "answer": 2,
+      "explain": "Like hand-washing, decision hygiene works without knowing which particular error is present. Its main target is noise, the variability between and within judges."
+    },
+    {
+      "id": "q3",
+      "q": "What is the bias blind spot?",
+      "options": [
+        "Seeing biases in other people more readily than in yourself",
+        "Failing to notice base rates",
+        "Being unable to see bright colours at the edge of vision",
+        "Forgetting a bias soon after learning about it"
+      ],
+      "answer": 0,
+      "explain": "It is one reason that learning about biases does not switch them off: people tend to see the bias in others and not in their own thinking."
+    },
+    {
+      "id": "q4",
+      "q": "Which practice reduces noise in a group judgement?",
+      "options": [
+        "Discussing the question fully before anyone forms a view",
+        "Letting the most confident person speak first",
+        "Skipping the evidence and going with a shared gut feeling",
+        "Having people judge independently, then averaging their judgements"
+      ],
+      "answer": 3,
+      "explain": "Independent judgements keep errors separate, so they partly cancel out when averaged. Discussing first, or hearing a confident person first, lets one person's error spread."
+    },
+    {
+      "id": "q5",
+      "q": "What did Morewedge and colleagues (2015) find about single-session debiasing training?",
+      "options": [
+        "It had no effect at all",
+        "It reduced bias straight away and the effect lasted at least two months, with a game working better than a video",
+        "It worked only for the video, not the game",
+        "It was proven to improve real-world decisions at work"
+      ],
+      "answer": 1,
+      "explain": "Both formats gave medium to large immediate effects that lasted at least two months, and the game did better. Transfer to real decisions outside the tests was not shown."
+    }
+  ],
+  "written": {
+    "prompt": "In four or five sentences, give one reason why knowing about a bias may not remove it, and describe one process change that could protect a decision from bias without anyone needing to spot the bias.",
+    "guidance": "A good answer says that many biases come from fast, automatic processes that run before conscious correction and feel natural from the inside, so people do not notice them in their own thinking (the bias blind spot), and that warnings have small effects (for example, warnings did not remove anchoring in Wilson and colleagues 1996); then describes a decision-hygiene practice such as forming independent judgements before discussion, breaking a decision into separately scored parts, delaying an overall intuition until the evidence is in, or averaging several judgements, and explains that it works like hand-washing, without needing to know which error is present."
+  },
+  "cards": [
+    { "id": "c1", "front": "Nudge versus boost?", "back": "A nudge changes the environment to steer behaviour; a boost builds a skill so people choose well themselves." },
+    { "id": "c2", "front": "What is debiasing?", "back": "Any attempt to reduce a bias." },
+    { "id": "c3", "front": "What are the three targets of debiasing?", "back": "The person (training), the task (how information is presented) and the process (checklists, independent judgements)." },
+    { "id": "c4", "front": "What is the bias blind spot?", "back": "Seeing bias in others more readily than in yourself." },
+    { "id": "c5", "front": "What is decision hygiene?", "back": "Process habits that reduce noise without needing to know which bias is at work (Kahneman, Sibony and Sunstein 2021)." },
+    { "id": "c6", "front": "Why form independent judgements before discussion?", "back": "So each person's errors stay separate and can cancel out when combined, instead of the first speaker's error spreading." },
+    { "id": "c7", "front": "Morewedge and colleagues (2015): what did one training session achieve?", "back": "Medium to large immediate reductions in bias lasting at least two months; a game beat a video. Transfer to real decisions untested." },
+    { "id": "c8", "front": "What training improved forecasting accuracy in Mellers and colleagues (2014)?", "back": "Brief probability training: correcting biases, using reference classes, and heuristics such as averaging." }
+  ],
+  "reflection": "Think of a decision you will make soon with other people, at work, in a club or in your family. How could you collect everyone's view independently before the discussion starts, and which parts of the decision could you score separately?",
+  "deeper": [
+    { "kind": "Paper", "title": "Hertwig and Grüne-Yanoff (2017), Nudging and boosting: steering or empowering good decisions", "url": "https://doi.org/10.1177/1745691617702496", "why": "The paper that sets out what boosts are and how they differ from nudges." },
+    { "kind": "Text", "title": "Noise (Harvard Business Review article, October 2016)", "url": "https://hbr.org/2016/10/noise", "why": "A short article on noise in organisations and how to reduce it. The full treatment is in the book Noise (2021), which has no free copy." },
+    { "kind": "Lecture", "title": "Tetlock, Superforecasting (Long Now talk, 2015)", "url": "https://longnow.org/talks/02015-tetlock/", "why": "On scoring forecasts and the team and training methods that improved accuracy. No lecture devoted to boosts or debiasing was found." }
+  ]
+}

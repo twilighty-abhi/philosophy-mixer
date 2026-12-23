@@ -1,0 +1,137 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What does satisficing mean?",
+      "options": [
+        "Searching every option and picking the best, whatever the cost",
+        "Choosing at random to save effort",
+        "Setting an aspiration level and taking the first option that meets it",
+        "Avoiding a choice until more information arrives"
+      ],
+      "answer": 2,
+      "explain": "Satisficing compares each option with one standard and stops at the first that meets it. If none does, the aspiration level is lowered."
+    },
+    {
+      "id": "q2",
+      "q": "What are the two blades of Simon's scissors?",
+      "options": [
+        "The structure of the environment and the cognitive capacities of the person",
+        "Emotion and logic",
+        "Gains and losses",
+        "Fast and slow thinking"
+      ],
+      "answer": 0,
+      "explain": "You cannot understand how rational behaviour \"cuts\" by looking at only one blade. The same rule can work in one environment and fail in another."
+    },
+    {
+      "id": "q3",
+      "q": "Bounded rationality assumes that real decision makers have:",
+      "options": [
+        "No real goals",
+        "Unlimited memory but little time",
+        "Perfect foresight but limited information",
+        "Limited information, limited time and limited computing power"
+      ],
+      "answer": 3,
+      "explain": "All three are limited, and rational behaviour has to be judged given those limits."
+    },
+    {
+      "id": "q4",
+      "q": "What does the wider evidence say about choice overload (the idea that too many options demotivate)?",
+      "options": [
+        "A large, consistent effect, as in the jam study",
+        "An average effect of virtually zero across 50 experiments, with big differences between studies",
+        "More choice always increases buying",
+        "It has never been tested beyond the jam study"
+      ],
+      "answer": 1,
+      "explain": "Scheibehenne and colleagues pooled 63 conditions with 5,036 people and found an average effect near zero. The famous jam result is not the typical one."
+    },
+    {
+      "id": "q5",
+      "q": "How do the bounded-rationality view and the heuristics-and-biases view differ?",
+      "options": [
+        "One says people optimise and the other says they do not",
+        "They make identical claims in different words",
+        "Both agree people do not optimise; one treats shortcuts as sensible adaptations to limits, the other as departures from a norm",
+        "Bounded rationality says heuristics are always errors"
+      ],
+      "answer": 2,
+      "explain": "The disagreement is not about whether people optimise. It is about what to conclude from the fact that they do not."
+    }
+  ],
+  "written": {
+    "prompt": "Explain why satisficing can be a sensible strategy when hunting for a flat, and describe one situation where it might leave you worse off.",
+    "guidance": "A good answer defines satisficing and an aspiration level; explains that each viewing costs time and effort and that good flats may be taken while you keep looking, so stopping at a good-enough option can beat an exhaustive search once costs are counted; mentions lowering the aspiration level if nothing meets it; and gives a case where it may leave value on the table, such as an aspiration set far too low, a very high-stakes decision with few options and cheap search, or an environment the rule does not fit (the scissors idea)."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "front": "What is bounded rationality?",
+      "back": "Decision making under limits on information, time and computing power; rationality judged given those limits."
+    },
+    {
+      "id": "c2",
+      "front": "Who proposed bounded rationality, and when?",
+      "back": "Herbert Simon, in the 1950s."
+    },
+    {
+      "id": "c3",
+      "front": "What is satisficing?",
+      "back": "Searching options in turn and stopping at the first that meets your aspiration level."
+    },
+    {
+      "id": "c4",
+      "front": "What is an aspiration level?",
+      "back": "The standard an option must meet to count as good enough. It can be lowered if nothing meets it."
+    },
+    {
+      "id": "c5",
+      "front": "What is Simon's scissors metaphor?",
+      "back": "Rational behaviour is shaped by two blades: the structure of the environment and the person's cognitive capacities."
+    },
+    {
+      "id": "c6",
+      "front": "What is the \"optimisation under constraints\" reading of bounded rationality?",
+      "back": "Limits are costs of search; the best strategy takes them into account, so behaviour is still optimal given the costs."
+    },
+    {
+      "id": "c7",
+      "front": "What did the jam study (Iyengar and Lepper 2000) report?",
+      "back": "Nearly 30% bought jam after seeing 6 flavours, against 3% after seeing 24."
+    },
+    {
+      "id": "c8",
+      "front": "What did the 2010 meta-analysis of choice overload find?",
+      "back": "An average effect of virtually zero across 50 experiments, with large variation between studies."
+    }
+  ],
+  "reflection": "Pick a recent decision where you searched for a long time (a purchase, a holiday, a course). Did the extra search pay for itself? What aspiration level, set in advance, would have let you stop sooner?",
+  "deeper": [
+    {
+      "kind": "Paper",
+      "title": "Simon (1956), Rational choice and the structure of the environment",
+      "url": "https://doi.org/10.1037/h0042769",
+      "why": "The paper that introduced satisficing."
+    },
+    {
+      "kind": "Text",
+      "title": "Stanford Encyclopedia of Philosophy, Bounded rationality",
+      "url": "https://plato.stanford.edu/entries/bounded-rationality/",
+      "why": "A thorough, free overview of the idea and its different readings."
+    },
+    {
+      "kind": "Text",
+      "title": "Noba, Judgment and Decision Making (Bazerman)",
+      "url": "https://nobaproject.com/modules/judgment-and-decision-making",
+      "why": "A free textbook module with a section on bounded rationality."
+    },
+    {
+      "kind": "Lecture",
+      "title": "Daniel Kahneman, Nobel lecture: Maps of bounded rationality",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2002/kahneman/lecture/",
+      "why": "The closest free talk. It presents Kahneman's side, not Simon's or Gigerenzer's. No lecture on bounded rationality itself was found."
+    }
+  ]
+}

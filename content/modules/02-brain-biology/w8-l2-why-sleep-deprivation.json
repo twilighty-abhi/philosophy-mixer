@@ -1,0 +1,131 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "In Van Dongen and colleagues' 2003 experiment, what happened to people restricted to 6 hours in bed for two weeks?",
+      "options": [
+        "They adapted fully after a few days",
+        "Their performance kept declining, but their sense of sleepiness levelled off",
+        "They improved because they slept more efficiently",
+        "They felt much worse but performed normally"
+      ],
+      "answer": 1,
+      "explain": "Deficits built up night after night, reaching the level of up to 2 nights of total deprivation, while sleepiness ratings rose at first and then barely changed. People under-notice their own impairment."
+    },
+    {
+      "id": "q2",
+      "q": "Which of these is a theory about the function of sleep?",
+      "options": [
+        "Opponent-process theory",
+        "Gate control theory",
+        "Synaptic homeostasis",
+        "The homunculus"
+      ],
+      "answer": 2,
+      "explain": "The synaptic homeostasis hypothesis (Tononi and Cirelli) says sleep scales down synapses strengthened during waking. Opponent process is about colour vision, gate control about pain, and the homunculus is a body map."
+    },
+    {
+      "id": "q3",
+      "q": "Why is the evidence linking short sleep to earlier death hard to interpret?",
+      "options": [
+        "It comes from a single small study",
+        "It used only mice",
+        "It is observational, with self-reported sleep and many possible confounders",
+        "It was a randomised trial with too few people"
+      ],
+      "answer": 2,
+      "explain": "The meta-analysis covered nearly 1.4 million people, but they were observed, not assigned to sleep amounts. Illness can cause long sleep, and other factors may drive both sleep and health."
+    },
+    {
+      "id": "q4",
+      "q": "How is the glymphatic \"sleep washes the brain\" finding best described today?",
+      "options": [
+        "Influential but contested, and based mainly on mice",
+        "Settled and confirmed in humans",
+        "Retracted as fraudulent",
+        "A finding about vision"
+      ],
+      "answer": 0,
+      "explain": "Xie and colleagues (2013) reported faster clearance during sleep in mice; Miao and colleagues (2024) reported the opposite in mice, and that study has been criticised in turn. Human relevance is not established."
+    },
+    {
+      "id": "q5",
+      "q": "According to Lim and Dinges's meta-analysis, which ability is hit hardest by short-term sleep loss?",
+      "options": [
+        "Accuracy on reasoning tasks",
+        "Vocabulary",
+        "Simple attention: lapses where people fail to respond",
+        "Long-term memory for childhood events"
+      ],
+      "answer": 2,
+      "explain": "The largest effect was on lapses in simple attention (g = -0.776). Reasoning accuracy was barely affected (g = -0.125, not significant)."
+    }
+  ],
+  "written": {
+    "prompt": "A friend recommends a bestselling science book about sleep and quotes several dramatic statistics from it. In five or six sentences, explain how you would judge which of its claims to trust, using the Why We Sleep dispute as an example.",
+    "guidance": "A good answer separates the core claim from the specific figures: the idea that chronic short sleep impairs performance is backed by experiments such as Van Dongen and colleagues (2003) and a meta-analysis (Lim and Dinges 2010). It notes that health claims like early death rest on observational data, which shows association, not cause, and that long sleep is also linked to higher mortality. It mentions checking whether numbers are even possible (percentages over 100%), whether graphs leave out data, and whether quotes are correctly attributed, all of which Walker conceded in his reply to Guzey's critique. It concludes that you should look for the primary studies, prefer experiments and meta-analyses over single striking figures, and treat the book as a starting point."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "front": "What is sleep pressure, and what chemical signals it?",
+      "back": "The drive to sleep that builds the longer you are awake. Adenosine accumulating in the brain is one signal."
+    },
+    {
+      "id": "c2",
+      "front": "How does caffeine work?",
+      "back": "It blocks adenosine receptors, muffling the sleep pressure signal."
+    },
+    {
+      "id": "c3",
+      "front": "What is the synaptic homeostasis hypothesis?",
+      "back": "Waking strengthens synapses overall; sleep scales them back down, saving energy and keeping learning efficient."
+    },
+    {
+      "id": "c4",
+      "front": "What did Van Dongen and colleagues (2003) find?",
+      "back": "6 hours or less for two weeks gave cumulative deficits equal to up to 2 nights without sleep, while people's sleepiness ratings levelled off."
+    },
+    {
+      "id": "c5",
+      "front": "What does the Cappuccio (2010) meta-analysis show about sleep length and death?",
+      "back": "Both short sleep (RR 1.12) and long sleep (RR 1.30) are linked to higher mortality, in observational data."
+    },
+    {
+      "id": "c6",
+      "front": "How much sleep do expert panels recommend for adults?",
+      "back": "7 or more hours (AASM and SRS); 7 to 9 for adults, 7 to 8 for older adults (National Sleep Foundation). Needs vary."
+    },
+    {
+      "id": "c7",
+      "front": "What is the glymphatic hypothesis?",
+      "back": "That fluid flowing through the brain clears waste faster during sleep. Based on mouse work and now contested."
+    },
+    {
+      "id": "c8",
+      "front": "Why was Walker's 2019 Neuron essay retracted?",
+      "back": "For duplicating paragraphs from his earlier Lancet article, not because of the book's science."
+    }
+  ],
+  "reflection": "Think about your sleep over the past week. Were there days you felt fine on less sleep? Knowing that people's sense of sleepiness levels off while their performance keeps dropping, how much would you now trust that feeling?",
+  "deeper": [
+    {
+      "kind": "Paper",
+      "title": "Van Dongen and colleagues (2003), The cumulative cost of additional wakefulness",
+      "url": "https://doi.org/10.1093/sleep/26.2.117",
+      "why": "The key dose-response experiment on chronic sleep restriction."
+    },
+    {
+      "kind": "Chapter",
+      "title": "OpenStax Psychology 2e, chapter 4: States of Consciousness",
+      "url": "https://openstax.org/books/psychology-2e/pages/4-introduction",
+      "why": "Free, beginner-level coverage of sleep."
+    },
+    {
+      "kind": "Lecture",
+      "title": "Open Yale Courses PSYC 110, Lecture 17 (sleep and dreams section)",
+      "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-17",
+      "why": "The only sleep lecture found in the course list; it does not cover sleep-restriction research specifically."
+    }
+  ]
+}

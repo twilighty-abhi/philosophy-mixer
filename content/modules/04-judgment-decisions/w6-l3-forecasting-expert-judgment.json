@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "A forecaster is well calibrated. Of all the events they said were 70% likely, how many should have happened?",
+      "options": [
+        "All of them",
+        "About 70%",
+        "About 50%",
+        "None of them"
+      ],
+      "answer": 1,
+      "explain": "Calibration means stated probabilities match long-run frequencies. If all of them had happened, the forecaster would have been underconfident."
+    },
+    {
+      "id": "q2",
+      "q": "Forecaster A has a Brier score of 0.12 and forecaster B has 0.25 on the same questions. What can you say?",
+      "options": [
+        "B is better, because a higher score is better",
+        "A is more confident, but not necessarily better",
+        "They are equally good",
+        "A is better: lower Brier scores mean more accurate probability forecasts, and B is doing no better than always saying 50%"
+      ],
+      "answer": 3,
+      "explain": "Lower is better. A score of 0.25 is what you get by saying 50% every time, so B has shown no skill over that."
+    },
+    {
+      "id": "q3",
+      "q": "What did Grove and colleagues' (2000) meta-analysis find about mechanical versus clinical prediction?",
+      "options": [
+        "Clinicians were substantially better in most studies",
+        "Mechanical prediction was about 10% more accurate on average, substantially better in 33% to 47% of studies, and worse in only 6% to 16%",
+        "The two methods were always identical",
+        "Formulas only worked for medical diagnosis"
+      ],
+      "answer": 1,
+      "explain": "On average, combining cues by rule beat combining them by judgement. Clinicians were substantially better in only a small minority of studies."
+    },
+    {
+      "id": "q4",
+      "q": "What happened to the superforecasters in the years after they were identified?",
+      "options": [
+        "They regressed quickly to average accuracy, showing their success was luck",
+        "They kept high accuracy for two years running",
+        "They became overconfident and scored worse than average",
+        "They stopped forecasting"
+      ],
+      "answer": 1,
+      "explain": "If early success were luck, regression to the mean would pull them back to average. They stayed accurate, which suggests real skill, though replication outside the tournament is limited."
+    },
+    {
+      "id": "q5",
+      "q": "In Tetlock's study, which kind of thinker did better?",
+      "options": [
+        "Foxes: those who drew on many ideas, hedged and updated",
+        "Hedgehogs: those who applied one big theory",
+        "Neither: both did exactly as well as chance",
+        "Whoever was most confident"
+      ],
+      "answer": 0,
+      "explain": "Foxes, who were lower in need for closure, outperformed hedgehogs. This is a single-study result and has not been separately replicated."
+    }
+  ],
+  "written": {
+    "prompt": "Describe two habits that might make someone a better forecaster, and explain in four or five sentences why each would improve their Brier score.",
+    "guidance": "A good answer names habits such as starting from base rates or reference classes (how often things like this have happened before); updating in small steps as new evidence arrives instead of holding on to one big theory, as foxes do; keeping score so that mistakes give feedback; moving towards 50% when unsure, because confident misses are heavily penalised by squaring; and averaging several independent views. It links each habit to calibration (probabilities matching frequencies) or resolution (separating events that happen from those that do not)."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is calibration?", "back": "Stated probabilities match reality: of events called 70% likely, about 70% happen." },
+    { "id": "c2", "front": "What is resolution (discrimination)?", "back": "Separating events that happen from those that do not by giving them different probabilities." },
+    { "id": "c3", "front": "What is the Brier score?", "back": "The average squared gap between probability forecasts and outcomes (1 or 0). Lower is better; always saying 50% scores 0.25." },
+    { "id": "c4", "front": "Tetlock's expert study: how many experts and predictions?", "back": "284 experts and about 29,000 predictions." },
+    { "id": "c5", "front": "Fox versus hedgehog?", "back": "Foxes draw on many ideas, hedge and update; hedgehogs apply one big theory. Foxes did better." },
+    { "id": "c6", "front": "What were the three levers tested in the Good Judgment Project?", "back": "Training, teaming and tracking." },
+    { "id": "c7", "front": "Who were the superforecasters, and what did they do?", "back": "About the top 2% of the tournament; they kept high accuracy for two years instead of regressing to the mean." },
+    { "id": "c8", "front": "Grove and colleagues (2000): mechanical versus clinical prediction?", "back": "Mechanical about 10% more accurate on average; substantially better in 33% to 47% of studies, clinicians in 6% to 16%." },
+    { "id": "c9", "front": "Why do formulas often beat experts?", "back": "They combine cues consistently every time, while people use cues inconsistently and get swayed by vivid details." }
+  ],
+  "reflection": "Write down three predictions about your own life for the next month, each with a probability, such as finishing a book or a plan going ahead. Put a reminder in your calendar to score them. What do you expect to learn about your own calibration?",
+  "deeper": [
+    { "kind": "Paper", "title": "Mellers and colleagues (2015), Identifying and cultivating superforecasters as a method of improving probabilistic predictions", "url": "https://doi.org/10.1177/1745691615577794", "why": "The paper on who the superforecasters were and why they stayed good." },
+    { "kind": "Lecture", "title": "Tetlock, Superforecasting (Long Now talk, 23 November 2015)", "url": "https://longnow.org/talks/02015-tetlock/", "why": "Tetlock describes the forecasting tournament, scoring in probabilities, outside-view thinking and team aggregation." },
+    { "kind": "Text", "title": "Edge Master Class transcript on superforecasting", "url": "https://www.edge.org/node/26464", "why": "A free, longer discussion of the same research. The book Superforecasting (Tetlock and Gardner 2015) has no free copy." }
+  ]
+}

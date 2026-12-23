@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "A shopping site adds travel insurance to your basket with the box already ticked. Which of Gray and colleagues' five strategies is this?",
+      "options": [
+        "Nagging",
+        "Sneaking",
+        "Forced action",
+        "Obstruction"
+      ],
+      "answer": 1,
+      "explain": "Sneaking covers hidden costs and pre-ticked paid extras. Forced action would be requiring something unrelated before you could continue."
+    },
+    {
+      "id": "q2",
+      "q": "What does obstruction usually look like?",
+      "options": [
+        "A pop-up asking for the same thing every visit",
+        "A decline button worded to make you feel guilty",
+        "A process made harder than necessary, such as a cancellation that takes many steps",
+        "A countdown timer on a product page"
+      ],
+      "answer": 2,
+      "explain": "Obstruction exploits effort aversion by making the task you want, often cancelling, tedious. The other options are nagging, confirmshaming and fake urgency."
+    },
+    {
+      "id": "q3",
+      "q": "In Luguri and Strahilevitz's study 1, how did aggressive dark patterns affect acceptance of a paid protection plan?",
+      "options": [
+        "They lowered it, because people noticed the tricks",
+        "They had no measurable effect",
+        "They raised it slightly, from 11.3% to 13%",
+        "They raised it from 11.3% to 41.9%, but caused a strong backlash"
+      ],
+      "answer": 3,
+      "explain": "Aggressive patterns nearly quadrupled acceptance but provoked a backlash. Mild patterns raised it to 25.8% without one."
+    },
+    {
+      "id": "q4",
+      "q": "What did Mathur and colleagues (2019) find when they crawled about 11,000 shopping websites?",
+      "options": [
+        "1,818 dark pattern instances on 1,254 sites, about 11.1%, with 22 third parties selling them ready-made",
+        "Dark patterns on almost every site",
+        "No dark patterns at all on large retailers",
+        "Dark patterns only on sites outside the EU and US"
+      ],
+      "answer": 0,
+      "explain": "They found dark patterns on about one in nine sites, of 15 types in 7 categories, and found that some were sold as off-the-shelf products."
+    },
+    {
+      "id": "q5",
+      "q": "Which statement about the EU Digital Services Act is accurate, according to this lesson?",
+      "options": [
+        "It bans every persuasive design technique",
+        "Article 25 bars platforms from interfaces that deceive or manipulate users, without using the phrase \"dark pattern\" in its text",
+        "It only applies to cookie banners",
+        "It was the first law ever to use the term \"dark pattern\" in its articles"
+      ],
+      "answer": 1,
+      "explain": "Article 25 covers deceptive or manipulative interface design that impairs free and informed decisions. The phrase appears in a recital, not the article itself."
+    }
+  ],
+  "written": {
+    "prompt": "Describe a time you struggled to cancel something or felt pushed into a choice by an app or website. Name the dark pattern family or families involved, explain which psychological lever each one used, and say what you would check next time before signing up.",
+    "guidance": "A good answer names specific families (for example obstruction for a hard cancellation, sneaking for a hidden renewal price, confirmshaming for guilt-laden decline wording); links each to a lever such as effort aversion, defaults, scarcity, social proof or loss framing; uses the evidence that even mild patterns more than doubled acceptance in Luguri and Strahilevitz's study; and lists concrete checks, such as finding the cancellation route and the post-trial price first."
+  },
+  "cards": [
+    { "id": "c1", "front": "Who coined the term \"dark patterns\", and when?", "back": "Harry Brignull, in 2010." },
+    { "id": "c2", "front": "Gray and colleagues' (2018) five dark pattern strategies?", "back": "Nagging, obstruction, sneaking, interface interference, forced action." },
+    { "id": "c3", "front": "What is confirmshaming?", "back": "Wording the decline option to make you feel guilty or foolish for choosing it." },
+    { "id": "c4", "front": "What is sneaking?", "back": "Hidden costs or pre-ticked extras slipped into a purchase." },
+    { "id": "c5", "front": "Mathur and colleagues (2019) crawl results?", "back": "About 53,000 product pages on about 11,000 shopping sites: 1,818 instances on 1,254 sites (about 11.1%)." },
+    { "id": "c6", "front": "Luguri and Strahilevitz (2021) study 1 acceptance rates?", "back": "11.3% control, 25.8% mild dark patterns, 41.9% aggressive dark patterns." },
+    { "id": "c7", "front": "Which dark patterns provoked backlash in Luguri and Strahilevitz?", "back": "Only the aggressive ones. Mild ones worked without a backlash." },
+    { "id": "c8", "front": "A dark pattern in nudge terms?", "back": "A nudge turned against the user: choice design that serves the designer at the user's expense." },
+    { "id": "c9", "front": "One check to do before any subscription sign-up?", "back": "Find out how to cancel, and what you will pay after any trial, before entering card details." }
+  ],
+  "reflection": "Pick one app or subscription you use. Go to its cancellation or account-deletion page and count the steps, then count the steps to sign up. What does the difference tell you?",
+  "deeper": [
+    { "kind": "Paper", "title": "Mathur and colleagues (2019), Dark patterns at scale", "url": "https://doi.org/10.1145/3359183", "why": "An open, large-scale evidence base on how common dark patterns are." },
+    { "kind": "Text", "title": "Deceptive Design (Harry Brignull)", "url": "https://www.deceptive.design", "why": "A catalogue of real examples to practise auditing. No book chapter or free lecture on dark patterns was found." },
+    { "kind": "Text", "title": "US Federal Trade Commission (2022), Bringing Dark Patterns to Light", "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/P214800%20Dark%20Patterns%20Report%209.14.2022%20-%20FINAL.pdf", "why": "The US regulator's 2022 staff report on dark patterns. Its existence was confirmed for this course, but it was not read in full." }
+  ]
+}

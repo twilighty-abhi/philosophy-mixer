@@ -7,6 +7,10 @@ import { LtpSynapse } from "./b-ltp-synapse";
 import { TaxiDesigns } from "./b-taxi-designs";
 import { CriticalPeriod } from "./b-critical-period";
 import { CaveatSorter } from "./b-caveat-sorter";
+import { DoubleDissociation } from "./b-double-dissociation";
+import { MethodsMap } from "./b-methods-map";
+import { ErpAveraging } from "./b-erp-averaging";
+import { EegBands } from "./b-eeg-bands";
 
 // Visuals registered by unit b of module 2. Names are quoted kebab-case and must be unique across the app.
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -17,4 +21,8 @@ export const unit: Record<string, ComponentType<any>> = {
   "plasticity-taxi-designs": TaxiDesigns,
   "critical-period-window": CriticalPeriod,
   "neurogenesis-caveat-sorter": CaveatSorter,
+  "lesion-double-dissociation": DoubleDissociation,
+  "brain-methods-map": MethodsMap,
+  "eeg-erp-averaging": ErpAveraging,
+  "eeg-band-explorer": EegBands,
 };

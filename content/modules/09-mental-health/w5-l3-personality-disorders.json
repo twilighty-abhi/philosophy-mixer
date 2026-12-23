@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What are the three DSM-5 personality disorder clusters?",
+      "options": [
+        "Groups of disorders shown by brain scans to share a cause",
+        "Descriptive groupings of disorders that look alike",
+        "Stages that a person moves through in order",
+        "Categories that were removed from DSM-5"
+      ],
+      "answer": 1,
+      "explain": "The clusters (odd or eccentric; dramatic, emotional, erratic; anxious, fearful) are descriptive. They are not validated types with separate causes."
+    },
+    {
+      "id": "q2",
+      "q": "Which is a central problem with the categorical system for personality disorders?",
+      "options": [
+        "It has too few diagnoses to cover anyone",
+        "It applies only to children",
+        "Frequent overlap between diagnoses and arbitrary cut-offs on traits that vary smoothly",
+        "It contains no behavioural criteria"
+      ],
+      "answer": 2,
+      "explain": "Many people meet criteria for several disorders, thresholds such as five of nine are conventions, and traits vary continuously in the population."
+    },
+    {
+      "id": "q3",
+      "q": "ICD-11 describes personality disorder mainly by:",
+      "options": [
+        "Severity (mild, moderate, severe) plus optional trait qualifiers",
+        "Which cluster the person fits",
+        "IQ score",
+        "A genetic test"
+      ],
+      "answer": 0,
+      "explain": "ICD-11 dropped the separate categories in favour of a severity rating, trait qualifiers such as negative affectivity and detachment, and an optional borderline pattern specifier."
+    },
+    {
+      "id": "q4",
+      "q": "In Zanarini and colleagues' 16-year study, which outcome was clearly harder for the borderline group to reach?",
+      "options": [
+        "Remission of symptoms",
+        "Recovery, which also needed good social and work functioning",
+        "Staying in the study",
+        "All outcomes were equally easy"
+      ],
+      "answer": 1,
+      "explain": "Remission reached 78 to 99 percent, but recovery reached 40 to 60 percent, against 75 to 85 percent in the comparison group."
+    },
+    {
+      "id": "q5",
+      "q": "What did the 2012 Cochrane review conclude about psychological therapies for borderline personality disorder?",
+      "options": [
+        "None showed any benefit",
+        "Medication works better than any therapy",
+        "Several specialist therapies, including DBT, showed benefits, but none has a very robust evidence base",
+        "DBT has been proven to cure the condition"
+      ],
+      "answer": 2,
+      "explain": "28 trials with 1,804 participants showed indications of benefit, with DBT the most studied, but the authors called for more replication."
+    }
+  ],
+  "written": {
+    "prompt": "In four or five sentences, explain how long-term follow-up studies have changed the way researchers think about the outlook for borderline personality disorder, and why the picture is not entirely simple.",
+    "guidance": "A good answer describes the McLean study (290 patients, 16 years); reports that remission was common (78 to 99 percent) against the older view of a lifelong condition; explains that recovery including good social and work functioning was lower (40 to 60 percent against 75 to 85 percent) and recurrence higher (10 to 36 percent against 4 to 7 percent); and notes that this is one cohort whose replication was not checked here."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is a personality disorder?", "back": "An enduring, rigid pattern of thinking, feeling and behaving that departs markedly from cultural expectations, starts by early adulthood and causes distress or impairment." },
+    { "id": "c2", "front": "Name the three DSM-5 clusters.", "back": "A: odd or eccentric. B: dramatic, emotional, erratic. C: anxious, fearful." },
+    { "id": "c3", "front": "With a rule of five of nine criteria, how few criteria can two diagnosed people share?", "back": "One." },
+    { "id": "c4", "front": "How does ICD-11 classify personality disorder?", "back": "By severity (mild, moderate, severe), with optional trait qualifiers and a borderline pattern specifier." },
+    { "id": "c5", "front": "What does HiTOP propose?", "back": "Describing mental health problems with a hierarchy of dimensions, from narrow traits to broad spectra, instead of categories." },
+    { "id": "c6", "front": "What did the DSM-5 alternative model require for a diagnosis?", "back": "Impairment in self and interpersonal functioning, plus problem traits." },
+    { "id": "c7", "front": "Who developed DBT, and what are its four skill areas?", "back": "Marsha Linehan. Mindfulness, distress tolerance, emotion regulation, interpersonal effectiveness." },
+    { "id": "c8", "front": "Share of variation in borderline features linked to genes in the 2008 twin study?", "back": "42 percent (self-reported features, not diagnoses)." },
+    { "id": "c9", "front": "Remission and recovery in the 16-year McLean study?", "back": "Remission 78 to 99 percent; recovery 40 to 60 percent (comparison group 75 to 85 percent)." }
+  ],
+  "reflection": "Think of a trait you have that is strong in some situations and mild in others. How does seeing it as a dimension, a matter of degree, feel different from imagining it as a category you either fit or do not?",
+  "deeper": [
+    { "kind": "Paper", "title": "Tyrer, Reed and Crawford (2015), Classification, assessment, prevalence, and effect of personality disorder", "url": "https://doi.org/10.1016/S0140-6736(14)61995-4", "why": "A clear overview of the case for dimensional classification." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, personality disorders section", "url": "https://openstax.org/books/psychology-2e", "why": "A free introductory textbook section." },
+    { "kind": "Lecture", "title": "Open Yale PSYC 110, lecture 19: Mental illness, part II", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-19", "why": "Includes a section on personality disorders. From 2007, so it predates ICD-11 and HiTOP. No free lecture devoted to DBT or dimensional models was found." }
+  ]
+}

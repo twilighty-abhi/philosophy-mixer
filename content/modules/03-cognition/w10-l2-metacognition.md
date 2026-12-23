@@ -106,6 +106,8 @@ metacognition-calibration-resolution
 {"id": "cal-res", "q": "A student rates every answer on a quiz as \"70% sure\", and gets exactly 70% right. What is true of their metacognition?", "options": ["Good calibration and good resolution", "Good calibration overall, but no resolution", "Poor calibration, but good resolution"], "answer": 1, "explain": "Their average confidence matches their accuracy, so they are calibrated overall. But because every rating is the same, their confidence gives no information about which answers are right. That is zero resolution."}
 ```
 
+Both matter when you study, in different ways. Resolution decides whether you pick the right items to review: if your confidence cannot tell what you know from what you do not, you will spend time on the wrong cards. Calibration decides when you stop: if all your confidence is shifted upwards, you will stop studying everything too early, even if you rank the items in the right order. A learner can do well on one and badly on the other.
+
 There is a further complication. Someone who is better at the task itself will tend to show better confidence discrimination for trivial reasons, without being any better at judging themselves. Fleming and Lau (2014) reviewed methods that separate metacognitive skill from task skill.
 
 One such method is **meta-d'** (pronounced "meta-d-prime"), developed by Maniscalco and Lau (2012). It expresses how well confidence tracks accuracy in the same units used to measure task performance. Comparing the two gives a person's **metacognitive efficiency**, which can then be compared across people who differ in task ability.

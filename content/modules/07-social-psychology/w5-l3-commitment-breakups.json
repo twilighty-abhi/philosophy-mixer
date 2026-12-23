@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which three factors does Rusbult's investment model say determine commitment?",
+      "options": [
+        "Satisfaction, quality of alternatives and investment size",
+        "Attractiveness, similarity and proximity",
+        "Trust, passion and intimacy",
+        "Age, income and education"
+      ],
+      "answer": 0,
+      "explain": "Commitment rises with satisfaction and investment size and falls as the quality of alternatives rises. The other lists mix in ideas from attraction research and other theories."
+    },
+    {
+      "id": "q2",
+      "q": "Someone is very satisfied in their relationship but leaves it. Which explanation fits the investment model best?",
+      "options": [
+        "They must have been less satisfied than they said",
+        "Attractive alternatives and small investments can lower commitment even when satisfaction is high",
+        "The model cannot explain leaving a satisfying relationship",
+        "High satisfaction always lowers commitment"
+      ],
+      "answer": 1,
+      "explain": "Because commitment depends on all three factors, good alternatives and little to lose can outweigh high satisfaction."
+    },
+    {
+      "id": "q3",
+      "q": "What is an important limitation of Rusbult's 1980 paper?",
+      "options": [
+        "It did not measure commitment",
+        "It studied only married couples",
+        "It did not follow couples over time to see who actually stayed or left",
+        "It found that investments lowered commitment"
+      ],
+      "answer": 2,
+      "explain": "The paper used a role-play and a survey of ongoing relationships. It measured commitment, but tests of real staying and leaving came from later work."
+    },
+    {
+      "id": "q4",
+      "q": "What is the state of the evidence on cohabitation before marriage and later divorce?",
+      "options": [
+        "It is proven that cohabiting causes divorce",
+        "No link has ever been found",
+        "The link has reversed, so cohabiting now protects against divorce",
+        "Contested: some analyses find the link weaker in newer cohorts, others argue that is an artefact of short observation"
+      ],
+      "answer": 3,
+      "explain": "Reinhold (2010) and Manning and Cohen (2012) found weakening; Rosenfeld and Roesler (2019) argue the association is consistent once marriages pass five years. A reversal is not supported."
+    },
+    {
+      "id": "q5",
+      "q": "Commitment is one of the best predictors of break-up. Why does that not show that boosting commitment would keep couples together?",
+      "options": [
+        "Because the finding is correlational, and commitment partly is the intention to stay, so it is a predictor rather than a proven lever",
+        "Because commitment cannot be measured",
+        "Because the meta-analysis included only married couples",
+        "Because commitment predicts break-up in the opposite direction"
+      ],
+      "answer": 0,
+      "explain": "A correlational predictor is not the same as something you can change to change the outcome, and the measure of commitment already contains the intention to stay. It is not established that manipulating these factors improves outcomes."
+    }
+  ],
+  "written": {
+    "prompt": "Why must the investment model not be used to blame people who stay in harmful relationships? Explain in four or five sentences, using the model's own terms.",
+    "guidance": "A good answer explains that the model describes average patterns, not what any individual should do; that large investments (time, shared friends, possessions, memories) and poor alternatives can keep people committed even when satisfaction is very low, so staying is understandable in the model's terms; that in abusive relationships these factors are part of why people stay, which the model can help explain but not justify judging; and that using a descriptive model as a moral verdict confuses explanation with blame. It may add that the model rests on self-reports from mostly Western samples."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is commitment, in relationship research?", "back": "The intention to stay in a relationship, together with feeling psychologically attached to it." },
+    { "id": "c2", "front": "Who proposed the investment model, and when?", "back": "Caryl Rusbult, 1980." },
+    { "id": "c3", "front": "What is satisfaction in the investment model?", "back": "Rewards minus costs, judged against what you expect from a relationship." },
+    { "id": "c4", "front": "What is quality of alternatives?", "back": "How good your options look outside the relationship." },
+    { "id": "c5", "front": "What is investment size?", "back": "What you would lose by leaving: time, shared friends, possessions, memories." },
+    { "id": "c6", "front": "Le and colleagues (2010): scale, and one strong predictor of break-up?", "back": "137 studies, 37,761 participants. Commitment was described as one of the best predictors; the fuller ranking is unconfirmed." },
+    { "id": "c7", "front": "What is accommodation (Rusbult and colleagues 1991)?", "back": "Holding back the urge to retaliate against a partner's destructive behaviour and responding constructively." },
+    { "id": "c8", "front": "Correlational predictor against controllable lever?", "back": "A predictor goes with an outcome on average; a lever is something you can change to change the outcome. One does not imply the other." }
+  ],
+  "reflection": "Think of a commitment in your life, a relationship, a job or a course. Rate your satisfaction, your alternatives and your investment. Does the model explain why you are still in it, or why you left? What does it miss?",
+  "deeper": [
+    { "kind": "Paper", "title": "Rusbult (1980), Commitment and satisfaction in romantic associations: a test of the investment model", "url": "https://doi.org/10.1016/0022-1031(80)90007-4", "why": "The original test of the investment model." },
+    { "kind": "Paper", "title": "Le, Dove, Agnew, Korn and Mutso (2010), Predicting nonmarital romantic relationship dissolution", "url": "https://doi.org/10.1111/j.1475-6811.2010.01285.x", "why": "The meta-analysis of what predicts break-ups." },
+    { "kind": "Lecture", "title": "Open Yale PSYC 110, Lecture 9: Love", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-9", "why": "The nearest free lecture: it covers Sternberg's intimacy, passion and commitment. No free lecture or chapter on the investment model or break-ups was found." }
+  ]
+}

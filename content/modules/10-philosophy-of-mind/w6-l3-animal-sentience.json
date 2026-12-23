@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What does sentience mean in this lesson?",
+      "options": [
+        "The capacity to have experiences that feel good or bad, such as pain and pleasure",
+        "Intelligence high enough to solve problems",
+        "Recognising yourself in a mirror",
+        "Being able to use language"
+      ],
+      "answer": 0,
+      "explain": "Sentience is about feeling. An animal could be sentient without being clever or passing a mirror test, and it is sentience that matters most for concern about suffering."
+    },
+    {
+      "id": "q2",
+      "q": "What does the New York Declaration on Animal Consciousness (2024) say?",
+      "options": [
+        "Only mammals are conscious",
+        "All animals are certainly conscious",
+        "There is strong support for consciousness in mammals and birds, and at least a realistic possibility in all vertebrates and many invertebrates",
+        "Consciousness cannot be studied scientifically"
+      ],
+      "answer": 2,
+      "explain": "It grades its confidence: strong support for mammals and birds, a realistic possibility for all vertebrates and many invertebrates, and it adds that ignoring a realistic possibility in decisions is irresponsible."
+    },
+    {
+      "id": "q3",
+      "q": "Birch's precautionary approach says that where sentience is a realistic possibility, you should:",
+      "options": [
+        "Wait for certainty before doing anything",
+        "Give proportionate protection rather than gamble with the animal's interests",
+        "Ban every use of the animal",
+        "Ignore it unless the animal is intelligent"
+      ],
+      "answer": 1,
+      "explain": "It rejects both waiting for certainty and all-or-nothing bans. Protection should be proportionate to the evidence."
+    },
+    {
+      "id": "q4",
+      "q": "Which of these is a marker of sentience that researchers use?",
+      "options": [
+        "Body size",
+        "Number of legs",
+        "Living in groups",
+        "Guarding or tending a wound"
+      ],
+      "answer": 3,
+      "explain": "Wound-tending is one of the markers, alongside nociceptors, responses to pain relief, trade-offs, learning to avoid harm and mood-like states. No single marker is decisive."
+    },
+    {
+      "id": "q5",
+      "q": "Why does the precautionary approach reject certainty as the threshold for protection?",
+      "options": [
+        "Because certainty about another being's feelings is not available even for humans, so the rule would protect nobody",
+        "Because all animals are known to be sentient",
+        "Because scientists dislike certainty",
+        "Because the Cambridge Declaration already proved it"
+      ],
+      "answer": 0,
+      "explain": "The problem of other minds means direct proof of feeling is never available. A certainty rule would become a permanent reason to do nothing."
+    }
+  ],
+  "written": {
+    "prompt": "Why is sentience, rather than intelligence, the key notion for animal ethics? Use one example from the lesson, and say how the precautionary approach handles uncertainty about it.",
+    "guidance": "A good answer defines sentience as the capacity for experiences that feel good or bad, and explains that suffering depends on feeling, not on cleverness: an animal could be sentient but not intelligent. It gives an example, such as decapod crustaceans recognised as sentient in the UK Act 2022, or the New York Declaration's realistic possibility for insects. It explains that certainty is unavailable, so the precautionary approach gives proportionate protection where sentience is a realistic possibility, and it may note the open problem of balancing costs against uncertain sentience."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is sentience?", "back": "The capacity for experiences that feel good or bad to the subject, such as pain, pleasure and distress." },
+    { "id": "c2", "front": "When and where was the Cambridge Declaration on Consciousness proclaimed?", "back": "7 July 2012, at the Francis Crick Memorial Conference, Churchill College, Cambridge." },
+    { "id": "c3", "front": "Which animals does the Cambridge Declaration name?", "back": "All mammals and birds, and many other creatures, including octopuses. A footnote extends it to all vertebrates and many invertebrates." },
+    { "id": "c4", "front": "When was the New York Declaration on Animal Consciousness presented, and by whom?", "back": "19 April 2024, at NYU, by Kristin Andrews, Jeff Sebo and Jonathan Birch." },
+    { "id": "c5", "front": "What is the role of \"realistic possibility\" in the New York Declaration?", "back": "It is the threshold at which an animal's possible consciousness should be taken into account in decisions affecting it." },
+    { "id": "c6", "front": "What is Birch's book on the precautionary approach?", "back": "The Edge of Sentience: Risk and Precaution in Humans, Other Animals, and AI (2024), open access." },
+    { "id": "c7", "front": "Name four markers of sentience.", "back": "Any four of: nociceptors and pain-processing brain regions; responses to analgesics or anxiolytics; trade-offs; learning to avoid harm; wound-tending; mood-like states." },
+    { "id": "c8", "front": "Which animals does the UK Animal Welfare (Sentience) Act 2022 recognise as sentient?", "back": "All cephalopod molluscs and decapod crustaceans." },
+    { "id": "c9", "front": "What did Bateson and colleagues (2011) find in honeybees?", "back": "Bees that had been shaken classified ambiguous stimuli more pessimistically." }
+  ],
+  "reflection": "Think about the animals you eat, keep or share your home with. Where would you set your own threshold of evidence for taking their possible feelings into account? Does anything you do now fall on the wrong side of the line you just drew?",
+  "deeper": [
+    { "kind": "Book", "title": "Birch (2024), The Edge of Sentience", "url": "https://doi.org/10.1093/9780191966729.001.0001", "why": "Open access. The full precautionary framework, applied to animals, humans at the edges of life, and AI." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, Animal Consciousness", "url": "https://plato.stanford.edu/entries/consciousness-animal/", "why": "A free overview of the philosophical and scientific debate about which animals are conscious." },
+    { "kind": "Video", "title": "Crash Course Philosophy #42, Non-Human Animals", "url": "https://thecrashcourse.com/courses/non-human-animals-crash-course-philosophy-42/", "why": "Covers the ethics side. No free video lecture on the science of animal sentience was found." },
+    { "kind": "Text", "title": "Quanta Magazine, Insects and other animals have consciousness, experts declare", "url": "https://www.quantamagazine.org/insects-and-other-animals-have-consciousness-experts-declare-20240419/", "why": "A readable news account of the 2024 New York Declaration." }
+  ]
+}

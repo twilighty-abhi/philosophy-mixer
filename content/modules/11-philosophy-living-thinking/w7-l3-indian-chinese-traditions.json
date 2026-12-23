@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What does Advaita Vedanta, as taught by Shankara, say about the self?",
+      "options": [
+        "There is no self, only passing aggregates",
+        "The self is a bundle of perceptions",
+        "The individual self (atman) is identical with ultimate reality (Brahman)",
+        "The self is a set of social roles"
+      ],
+      "answer": 2,
+      "explain": "Advaita affirms one self, identical with Brahman, and says the sense of a separate self comes from ignorance. Buddhism, by contrast, denies a permanent self."
+    },
+    {
+      "id": "q2",
+      "q": "In Samkhya, where do thought and emotion belong?",
+      "options": [
+        "To prakriti, nature, along with the body",
+        "To purusha, the true self",
+        "To Brahman, ultimate reality",
+        "To li, ritual propriety"
+      ],
+      "answer": 0,
+      "explain": "Samkhya places thought and emotion in prakriti. The true self, purusha, is pure witnessing consciousness, and suffering comes from confusing the two."
+    },
+    {
+      "id": "q3",
+      "q": "What is Mencius's child-at-the-well example meant to show?",
+      "options": [
+        "That children need constant supervision",
+        "That compassion arises naturally, without any thought of reward",
+        "That people act well only when others are watching",
+        "That moral order must be imposed by law"
+      ],
+      "answer": 1,
+      "explain": "Anyone would feel sudden alarm and compassion, and not from hoping for reward or fearing blame. Mencius takes this as a natural sprout of goodness that can be cultivated."
+    },
+    {
+      "id": "q4",
+      "q": "Which is the best description of the evidence from helper-hinderer studies with infants?",
+      "options": [
+        "Every infant tested prefers the helper, so babies have a full moral sense",
+        "The original study has been shown to be fraudulent",
+        "Infants show no preference at all",
+        "About two in three infants choose the helper, but publication bias suggests the true effect is smaller"
+      ],
+      "answer": 3,
+      "explain": "Margoni and Surian's 2018 meta-analysis estimated about two in three infants prefer the prosocial character, with signs of publication bias. The status is mixed, and other explanations than a moral sense exist."
+    },
+    {
+      "id": "q5",
+      "q": "What did Vignoles and colleagues (2016) find in surveys across 33 nations?",
+      "options": [
+        "Cultural models of self vary along several dimensions, so a simple East versus West split does not fit",
+        "East Asian and Western cultures differ exactly as Markus and Kitayama predicted",
+        "There are no cultural differences in how people see themselves",
+        "Only students show cultural differences"
+      ],
+      "answer": 0,
+      "explain": "They found a seven-dimensional model of independence and interdependence. Some predictions held, but a two-way contrast did not describe global variation."
+    }
+  ],
+  "written": {
+    "prompt": "Why is \"Eastern versus Western thinking\" a risky simplification? Use at least one example from the traditions and one from the research in this lesson.",
+    "guidance": "A good answer points out that Indian and Chinese thought are each families of traditions with deep internal disagreement, for example Advaita's single self against Buddhist no-self, or Mencius against Xunzi on human nature; that Vignoles and colleagues found seven dimensions of selfhood across 33 nations rather than a two-way split; that common self-report measures often fail to show the differences Markus and Kitayama predicted; and that much psychology relies on WEIRD samples, so the 'Western' baseline is itself unusual (Henrich and colleagues 2010)."
+  },
+  "cards": [
+    { "id": "c1", "front": "In Advaita Vedanta, what is atman?", "back": "The self, said to be identical with Brahman, ultimate reality." },
+    { "id": "c2", "front": "Purusha versus prakriti?", "back": "Purusha: pure witnessing consciousness. Prakriti: nature, including body, thought and emotion." },
+    { "id": "c3", "front": "What are ren and li in Confucian thought?", "back": "Ren: humaneness. Li: ritual propriety." },
+    { "id": "c4", "front": "Mencius on human nature?", "back": "Good in sprout form: natural tendencies such as compassion that must be cultivated." },
+    { "id": "c5", "front": "Xunzi on human nature?", "back": "Bad, meaning crude and self-seeking; goodness must be shaped by ritual and teaching." },
+    { "id": "c6", "front": "What is wu-wei?", "back": "Effortless, unforced action in tune with the situation, not doing nothing." },
+    { "id": "c7", "front": "Who is Cook Ding?", "back": "A character in the Zhuangzi who carves an ox so skilfully that his knife never dulls: a picture of wu-wei." },
+    { "id": "c8", "front": "What does WEIRD stand for?", "back": "Western, educated, industrialised, rich, democratic." },
+    { "id": "c9", "front": "What did Hamlin, Wynn and Bloom (2007) find?", "back": "Infants aged 6 and 10 months preferred a helper character to a hinderer. Replication status: mixed." }
+  ],
+  "reflection": "Go back to your ten \"I am ...\" answers. How many were traits and how many were roles or relationships? Which of the traditions in this lesson describes your own sense of self best, and which challenges it most?",
+  "deeper": [
+    { "kind": "Paper", "title": "Henrich, Heine and Norenzayan (2010), The weirdest people in the world?", "url": "https://doi.org/10.1017/S0140525X0999152X", "why": "The influential argument that most psychology is based on unusual samples. No free lecture on Indian or Chinese philosophy was found." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, Mencius", "url": "https://plato.stanford.edu/entries/mencius/", "why": "A scholarly guide to Mencius, including the sprouts and the debate with Xunzi." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, Zhuangzi", "url": "https://plato.stanford.edu/entries/zhuangzi/", "why": "Covers the Butcher Ding passage, the butterfly dream and the composite nature of the text." },
+    { "kind": "Text", "title": "Chinese Text Project", "url": "https://ctext.org/", "why": "Free primary texts, including the Mencius." }
+  ]
+}

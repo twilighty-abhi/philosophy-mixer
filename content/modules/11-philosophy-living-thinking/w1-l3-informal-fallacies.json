@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "\"Smoking can't be that harmful. My grandfather smoked and lived to 95.\" This is closest to:",
+      "options": [
+        "Straw man",
+        "Begging the question",
+        "Hasty generalisation",
+        "Equivocation"
+      ],
+      "answer": 2,
+      "explain": "One case is used to override a pattern across many people. Nothing is misrepresented (straw man), the conclusion is not assumed (begging the question), and no word shifts meaning (equivocation)."
+    },
+    {
+      "id": "q2",
+      "q": "When is an attack on a person's character most defensible?",
+      "options": [
+        "Never: it is always the ad hominem fallacy",
+        "When the claim they made is false anyway",
+        "When it concerns their reliability and their word is the evidence being relied on",
+        "When the person attacked has been rude first"
+      ],
+      "answer": 2,
+      "explain": "If you are relying on someone's testimony, their honesty bears directly on the evidence. It is fallacious when the attack replaces checking a claim that can be checked on its own."
+    },
+    {
+      "id": "q3",
+      "q": "\"We must ban it, or society will fall apart.\" The best label is:",
+      "options": [
+        "False dilemma",
+        "Circular reasoning",
+        "Tu quoque",
+        "Red herring"
+      ],
+      "answer": 0,
+      "explain": "Only two options are offered, a ban or collapse, when many others exist. It could also involve a slippery slope, but the two-option framing is the core move."
+    },
+    {
+      "id": "q4",
+      "q": "On the Bayesian view of Hahn and Oaksford, what decides whether \"no one has found any harm, so it is probably safe\" is a good argument?",
+      "options": [
+        "Whether it matches the textbook form of a fallacy",
+        "How much finding nothing should shift belief, which depends on things like how hard people looked",
+        "Whether the speaker is an expert",
+        "Nothing: arguments from ignorance are always fallacies"
+      ],
+      "answer": 1,
+      "explain": "The same pattern can be strong or weak. After a thorough search, finding nothing is good evidence of safety; when nobody has looked, it is close to no evidence at all."
+    },
+    {
+      "id": "q5",
+      "q": "Why is the conjunction fallacy (the Linda problem) better described as an error of judgement than a faulty argument?",
+      "options": [
+        "Because it breaks a rule of logic, not of probability",
+        "Because nobody lays out premises and a conclusion: people make a probability judgement that breaks the conjunction rule",
+        "Because it has never been replicated",
+        "Because it only happens with frequencies"
+      ],
+      "answer": 1,
+      "explain": "Rating \"A and B\" above \"A\" breaks a rule of probability inside a judgement. No argument is offered. The effect is easy to reproduce, though its size depends on wording and frequency formats reduce it."
+    }
+  ],
+  "written": {
+    "prompt": "Find a persuasive argument in the news or on social media. Say whether it matches one of the fallacy patterns from this lesson, and then explain, in three or four sentences, whether the context rescues it or not.",
+    "guidance": "A good answer quotes or paraphrases the argument fairly; names the pattern but also says exactly which premise or link is weak; asks the context question (is the source's honesty actually at issue, did anyone really search, is each step of the slope supported, are the cited experts relevant and in agreement); and reaches a verdict that could go either way. Simply naming a fallacy without a diagnosis is a weak answer."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the difference between a formal and an informal fallacy?", "back": "A formal fallacy is bad because of its shape; an informal fallacy is bad because of its content or context." },
+    { "id": "c2", "front": "What is a straw man?", "back": "Refuting a distorted, weaker version of someone's position." },
+    { "id": "c3", "front": "What is begging the question, in logic?", "back": "Using the conclusion, or something equivalent to it, as a premise." },
+    { "id": "c4", "front": "What is a false dilemma?", "back": "Presenting two options as the only ones when others exist." },
+    { "id": "c5", "front": "When is an appeal to authority reasonable?", "back": "When the expert is in the relevant field and reflects broad agreement among experts." },
+    { "id": "c6", "front": "What is equivocation?", "back": "Using one word in two different senses within one argument." },
+    { "id": "c7", "front": "Fallacy versus cognitive bias?", "back": "A fallacy is a faulty argument you can lay out; a bias is a systematic pattern in judgement, usually not conscious." },
+    { "id": "c8", "front": "What does the Bayesian view add to the study of fallacies?", "back": "It judges an argument by how much its evidence should shift probability, so the same pattern can be strong or weak." },
+    { "id": "c9", "front": "What is the conjunction fallacy?", "back": "Judging \"A and B\" as more probable than \"A\" alone." },
+    { "id": "c10", "front": "What four questions make a practical filter for a persuasive argument?", "back": "Is the premise true? Is it relevant? Is it enough? Is anything important left out?" }
+  ],
+  "reflection": "Think of the last time you dismissed someone's view because of who they were. Was their honesty or expertise actually relevant to what they claimed, or could the claim have been checked on its own?",
+  "deeper": [
+    { "kind": "Paper", "title": "Hahn and Oaksford (2007), The rationality of informal argumentation: a Bayesian approach to reasoning fallacies", "url": "https://doi.org/10.1037/0033-295X.114.3.704", "why": "The Bayesian case that some fallacies are weak arguments, not worthless ones." },
+    { "kind": "Text", "title": "Internet Encyclopedia of Philosophy, Fallacies", "url": "https://iep.utm.edu/fallacy/", "why": "A free, wide-ranging catalogue of fallacies with discussion." },
+    { "kind": "Video", "title": "Crash Course Philosophy #2, How to Argue: Philosophical Reasoning", "url": "https://thecrashcourse.com/courses/how-to-argue-philosophical-reasoning-crash-course-philosophy-2/", "why": "No free lecture devoted to informal fallacies was found; this is the nearest. It was not confirmed to cover named fallacies." }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What does determinism say?",
+      "options": [
+        "Nothing that happens has a cause",
+        "The state of the world at one time, plus the laws of nature, fixes everything that happens afterwards",
+        "Your choices make no difference to what happens",
+        "Quantum physics is false"
+      ],
+      "answer": 1,
+      "explain": "Determinism is about the past and the laws fixing the future. The third option is fatalism, a different idea: determinism treats your choices as real causes."
+    },
+    {
+      "id": "q2",
+      "q": "A philosopher says: \"You act freely when you act on reasons you endorse, without coercion, even if those reasons have causes.\" Which position is this?",
+      "options": [
+        "Hard determinism",
+        "Libertarianism",
+        "Compatibilism",
+        "Fatalism"
+      ],
+      "answer": 2,
+      "explain": "This is a typical compatibilist account. It makes freedom a matter of how you act, not of whether your act was caused."
+    },
+    {
+      "id": "q3",
+      "q": "Frankfurt's case of Jones and Black is aimed mainly at which idea?",
+      "options": [
+        "That you are responsible only if you could have done otherwise",
+        "That determinism is true",
+        "That people have no free will",
+        "That neuroscientists can read minds"
+      ],
+      "answer": 0,
+      "explain": "The target is the principle of alternative possibilities. Jones could not have done otherwise, because Black's device would force him, yet he acted on his own and seems responsible."
+    },
+    {
+      "id": "q4",
+      "q": "What is the main problem libertarians have to solve?",
+      "options": [
+        "Showing that physics is deterministic",
+        "Explaining why people feel free",
+        "Explaining how an undetermined choice is controlled by the person rather than random",
+        "Showing that nobody is ever responsible"
+      ],
+      "answer": 2,
+      "explain": "If a choice is undetermined, it can look like chance. Agent causation and Kane's self-forming actions are attempts to explain how such a choice can still be yours."
+    },
+    {
+      "id": "q5",
+      "q": "Why does the luck problem (pressed by Pereboom and Strawson) not depend on whether determinism is true?",
+      "options": [
+        "Because it assumes determinism is false",
+        "Because whether choices are determined or random, they come from factors the person did not choose",
+        "Because it is about politics, not physics",
+        "Because it is based on brain-scan experiments"
+      ],
+      "answer": 1,
+      "explain": "The argument covers both cases. Determined choices trace back to causes you did not choose; undetermined ones add only chance. Either way, the claim goes, you are not ultimately responsible."
+    }
+  ],
+  "written": {
+    "prompt": "State the consequence argument in your own words, then give one reply a compatibilist could make to it.",
+    "guidance": "A good answer gives the steps: if determinism is true, our acts follow from the past and the laws of nature; we have no control over the past or the laws; so we have no control over what follows from them, including our acts. It credits Ginet (1966) and van Inwagen (1983). It then gives a compatibilist reply: either that \"can\" or \"control\" does not work the way the argument needs, or that the relevant power is the ability to act on one's own reasons, which determinism leaves in place. It might also mention that van Inwagen conceded one formal version (Rule Beta) is invalid."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is determinism?", "back": "The thesis that the state of the world at one time, plus the laws of nature, fixes everything that happens afterwards." },
+    { "id": "c2", "front": "What does incompatibilism say?", "back": "Free will and determinism cannot both be true." },
+    { "id": "c3", "front": "What is hard determinism?", "back": "Determinism is true, so there is no free will." },
+    { "id": "c4", "front": "What is libertarian free will?", "back": "We have free will, so determinism must be false for at least some human choices. (Not the political view.)" },
+    { "id": "c5", "front": "What is compatibilism?", "back": "Free will and determinism can both be true: you act freely when you act on reasons you endorse, without coercion or compulsion." },
+    { "id": "c6", "front": "Who first set out the consequence argument, and whose version is best known?", "back": "Carl Ginet (1966) first; Peter van Inwagen's 1983 version is the best known." },
+    { "id": "c7", "front": "What does a Frankfurt case show, if it works?", "back": "That someone can be morally responsible even though they could not have done otherwise. (Harry Frankfurt, 1969.)" },
+    { "id": "c8", "front": "What is the difference between fatalism and determinism?", "back": "Fatalism says the outcome comes whatever you choose. Determinism says your choices are real causes in the chain." },
+    { "id": "c9", "front": "What are Robert Kane's self-forming actions?", "back": "Choices in which indeterminism during deliberation makes the person the ultimate source of the choice. Kane, The Significance of Free Will (1996)." }
+  ],
+  "reflection": "Think of a time you blamed someone, or yourself, for a choice. Did your blame depend on believing they could have done otherwise, or on the choice coming from who they are? Which position on the tree does your answer put you nearest to?",
+  "deeper": [
+    { "kind": "Paper", "title": "Frankfurt (1969), Alternate possibilities and moral responsibility", "url": "https://doi.org/10.2307/2023833", "why": "The original Frankfurt case. Short and readable." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, Free Will", "url": "https://plato.stanford.edu/entries/freewill/", "why": "A complete map of the debate. Free." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, Compatibilism", "url": "https://plato.stanford.edu/entries/compatibilism/", "why": "The compatibilist side in detail, including Frankfurt cases. Free." },
+    { "kind": "Video", "title": "Crash Course Philosophy #24, Determinism vs Free Will", "url": "https://thecrashcourse.com/courses/determinism-vs-free-will-crash-course-philosophy-24/", "why": "A short general introduction. The page was checked, the video was not watched, so its content is judged from the title." },
+    { "kind": "Video", "title": "Crash Course Philosophy #25, Compatibilism", "url": "https://thecrashcourse.com/courses/compatibilism-crash-course-philosophy-25/", "why": "The follow-up episode. Page checked, video not watched." },
+    { "kind": "Text", "title": "Internet Encyclopedia of Philosophy, Free Will", "url": "https://iep.utm.edu/freewill/", "why": "A second, free overview reading." }
+  ]
+}

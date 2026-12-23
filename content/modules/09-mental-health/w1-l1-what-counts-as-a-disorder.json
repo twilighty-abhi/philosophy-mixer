@@ -1,0 +1,87 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Wakefield's harmful dysfunction analysis says a mental disorder needs which two parts?",
+      "options": [
+        "Statistical rarity plus social disapproval",
+        "Distress plus an abnormal brain scan",
+        "Failure of a mechanism to do what it evolved to do, plus harm judged by cultural standards",
+        "Impairment plus a diagnosis made by a doctor"
+      ],
+      "answer": 2,
+      "explain": "Dysfunction is meant to be a factual part (an evolved mechanism failing) and harm a value part (bad for the person by their culture's standards). Rarity is not required, and it is a definition, not a procedure or a test."
+    },
+    {
+      "id": "q2",
+      "q": "Why is 'statistically unusual' a poor definition of mental disorder?",
+      "options": [
+        "Many unusual traits are harmless, and rarity or disapproval can reflect social norms rather than illness",
+        "Disorders are always common",
+        "Statistics cannot be applied to people",
+        "The diagnostic manuals forbid it"
+      ],
+      "answer": 0,
+      "explain": "Rare traits such as exceptional talent are not disorders, and the history of homosexuality being listed until 1973 shows how disapproval can be passed off as medical fact."
+    },
+    {
+      "id": "q3",
+      "q": "What did Szasz mainly argue in 1960?",
+      "options": [
+        "Schizophrenia is caused by parenting",
+        "'Mental illness' is a metaphor, and psychiatry deals with problems in living",
+        "Therapy never works",
+        "Every mental disorder has a brain lesion that will one day be found"
+      ],
+      "answer": 1,
+      "explain": "Szasz argued that real illness is bodily damage and that 'mental illness' is a metaphor. Most researchers reject the strong version, but the challenge pushes the field to justify its medical language."
+    },
+    {
+      "id": "q4",
+      "q": "Kendell and Jablensky distinguish validity from utility. Which pair is correct?",
+      "options": [
+        "Validity: is it cheap to diagnose; utility: is it accurate",
+        "Both words mean that two clinicians agree",
+        "Validity: is it a real, distinct condition; utility: does it help predict course and choose treatment",
+        "Utility: is there a lab test for it; validity: do patients accept it"
+      ],
+      "answer": 2,
+      "explain": "Validity is about whether the category is real and distinct. Utility is about whether it is useful in practice. A diagnosis can be useful without being a clean natural category."
+    },
+    {
+      "id": "q5",
+      "q": "One US survey found about 46.4% of adults met criteria for a disorder at some point in life; a pooled analysis of 63 countries found 29.2%. What is the best reading?",
+      "options": [
+        "One of the studies must be wrong",
+        "The figures count different sets of disorders in different places, so prevalence depends on how wide the definition is",
+        "Mental disorders are becoming rarer over time",
+        "Americans are more than twice as likely to have a disorder as anyone else"
+      ],
+      "answer": 1,
+      "explain": "The 29.2% counts only mood, anxiety and substance disorders, pooled across many countries. Kessler's 46.4% also counts impulse-control disorders and is a US estimate. Different nets catch different numbers."
+    }
+  ],
+  "written": {
+    "prompt": "A person has felt low, slept badly and lost interest in their usual activities for several weeks after a parent died. In four or five sentences, explain how the distress-and-impairment rule and Wakefield's harmful dysfunction analysis might classify this differently, and say why the difference matters.",
+    "guidance": "A good answer says that the distress-and-impairment rule might count this as a disorder because there is real suffering and disruption to daily life. It explains that harmful dysfunction asks whether an evolved mechanism has failed, and that sadness after a loss is that mechanism working properly, so there is harm but no dysfunction. It notes that the dysfunction half is hard to test in practice. It ends by saying why the line matters: a label can open access to help but can also medicalise normal grief or bring stigma."
+  },
+  "cards": [
+    { "id": "c1", "front": "How do the diagnostic manuals describe a mental disorder?", "back": "A clinically significant disturbance in thinking, emotion or behaviour, reflecting a problem in psychological, biological or developmental processes, usually with distress or impairment." },
+    { "id": "c2", "front": "Who proposed the harmful dysfunction analysis, and when?", "back": "Jerome Wakefield, 1992." },
+    { "id": "c3", "front": "What are the two parts of harmful dysfunction?", "back": "Dysfunction: a mechanism failing to do what it evolved to do (fact). Harm: that failure being bad for the person by cultural standards (value)." },
+    { "id": "c4", "front": "What is the main weakness of the distress-and-impairment rule?", "back": "Distress is subjective, and impairment depends on what the setting demands, so the same trait can impair in one place and not another." },
+    { "id": "c5", "front": "When did the American Psychiatric Association's board vote to remove homosexuality from its manual?", "back": "December 1973 (upheld by a members' referendum in 1974). An example of social norms being presented as medical fact." },
+    { "id": "c6", "front": "What was Szasz's central claim?", "back": "'Mental illness' is a metaphor; what psychiatry treats are problems in living. The strong version is widely rejected." },
+    { "id": "c7", "front": "Validity versus utility of a diagnosis?", "back": "Validity: is it a real, distinct condition? Utility: does it help predict course and choose treatment?" },
+    { "id": "c8", "front": "What share of US adults met criteria for some DSM-IV disorder in their lifetime in the National Comorbidity Survey Replication?", "back": "About 46.4% (9,282 adults, Kessler 2005). The figure depends on which disorders are counted." },
+    { "id": "c9", "front": "For people with severe mental illness, which is the bigger public health concern: perpetrating violence or being a victim of it?", "back": "Being a victim (Choe, Teplin and Abram 2008 review)." }
+  ],
+  "reflection": "Think of a time you or someone you know went through a hard stretch: grief, a breakup, a stressful job. Which of the definitions in this lesson would have called it a disorder, and which would not? Which answer feels right to you, and why?",
+  "deeper": [
+    { "kind": "Paper", "title": "Wakefield (1992), The concept of mental disorder", "url": "https://doi.org/10.1037/0003-066X.47.3.373", "why": "The most cited definition, and the clearest way to see the fact and value problem." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, 15.1 What are psychological disorders?", "url": "https://openstax.org/books/psychology-2e/pages/15-1-what-are-psychological-disorders", "why": "A free, plain-language introduction." },
+    { "kind": "Lecture", "title": "Open Yale PSYC 110, lecture 18: Mental Illness, Part I", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-18", "why": "Its second chapter covers the criteria for abnormality (distress, dysfunction and deviance) and the DSM." },
+    { "kind": "Lecture", "title": "MIT 9.00SC, Psychopathology I", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/psychopathology-i/", "why": "Chapters on what a mental disorder is and how disorders are diagnosed." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, Mental disorder", "url": "https://plato.stanford.edu/entries/mental-disorder/", "why": "A thorough philosophical survey of the definitions and the debates." }
+  ]
+}

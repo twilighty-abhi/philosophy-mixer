@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "In Ellis's ABC model, what produces the emotional consequence (C)?",
+      "options": [
+        "The activating event (A)",
+        "The person's beliefs about the event (B)",
+        "The therapist's advice",
+        "The person's mood the day before"
+      ],
+      "answer": 1,
+      "explain": "Ellis argued that beliefs about an event, not the event itself, produce the emotional consequence. \"A causes C\" is the everyday view he set out to challenge."
+    },
+    {
+      "id": "q2",
+      "q": "Which part of CBT has no close equivalent in ancient Stoicism?",
+      "options": [
+        "Questioning the judgements behind an emotion",
+        "Reflecting on loss and death",
+        "A theory of what is truly good",
+        "Behavioural experiments and step-by-step exposure to feared situations"
+      ],
+      "answer": 3,
+      "explain": "Reframing judgements and reflecting on death are Stoic themes, and the theory of the good is distinctively Stoic. Testing predictions in real life and graded exposure are CBT additions."
+    },
+    {
+      "id": "q3",
+      "q": "The Stoic Week results are best described as:",
+      "options": [
+        "Suggestive but uncontrolled: volunteers measured before and after, with no comparison group",
+        "A randomised controlled trial showing Stoicism works",
+        "Proof that Stoicism is as good as CBT",
+        "Evidence that Stoic training is harmful"
+      ],
+      "answer": 0,
+      "explain": "Without a control group, improvements could come from expectation, regression to the mean or dropouts. The data are suggestive, not proof, and they show no harm."
+    },
+    {
+      "id": "q4",
+      "q": "What is the main limitation of Karl and colleagues' (2022) finding that \"Stoic ideology\" goes with lower wellbeing?",
+      "options": [
+        "It was a small laboratory experiment",
+        "It had no pre-registration",
+        "The scale measured something closer to emotional suppression, a popular misreading, than ancient Stoicism, and the design was correlational",
+        "It studied only Stoic philosophers"
+      ],
+      "answer": 2,
+      "explain": "The authors themselves describe the measured attitude as a misreading of Stoicism. And a survey at one point in time cannot show what causes what."
+    },
+    {
+      "id": "q5",
+      "q": "What is the deepest difference between CBT and Stoicism?",
+      "options": [
+        "CBT says thoughts matter and Stoicism says they do not",
+        "CBT is deliberately neutral about values; Stoicism says virtue is the only true good",
+        "Stoicism is only about the body",
+        "CBT was invented before Stoicism"
+      ],
+      "answer": 1,
+      "explain": "Both agree that interpretation shapes emotion. CBT aims at symptoms and functioning, whatever you value; Stoicism tells you what to value."
+    }
+  ],
+  "written": {
+    "prompt": "Name one way a CBT thought record is more \"scientific\" than a Stoic reappraisal, and one thing a person might lose by using only the thought record. Use an example situation.",
+    "guidance": "A good answer explains that the thought record treats a thought as a hypothesis and weighs evidence for and against it, and that CBT as a whole uses manuals and controlled trials; it then notes that a thought record leaves accurate but painful thoughts in place, whereas the Stoic also asks whether the thing is up to you and whether it is truly bad; and it shows both with one concrete example. A strong answer adds that the extra value of Stoic ethics has not been tested."
+  },
+  "cards": [
+    { "id": "c1", "front": "What does the ABC model say?", "back": "Beliefs (B) about an activating event (A), not the event itself, produce the emotional consequence (C)." },
+    { "id": "c2", "front": "Who created REBT, and when?", "back": "Albert Ellis, in the 1950s. He cited Epictetus as an inspiration." },
+    { "id": "c3", "front": "What is Beck's cognitive triad?", "back": "Negative views of the self, the world and the future." },
+    { "id": "c4", "front": "What goes on a thought record?", "back": "The situation, the automatic thought, evidence for and against it, and a balanced alternative, with the belief re-rated afterwards." },
+    { "id": "c5", "front": "Why can't Stoic Week show that Stoic training works?", "back": "No control group, self-selected volunteers and self-published reports." },
+    { "id": "c6", "front": "What did Hofmann and colleagues (2012) review, and what did they find?", "back": "106 of 269 meta-analyses of CBT. Strongest support for anxiety disorders, somatoform disorders, bulimia, anger and stress; CBT beat the comparison in 7 of 11 response-rate reviews." },
+    { "id": "c7", "front": "What is the key difference in the question each method asks of a thought?", "back": "CBT: is it accurate? Stoicism: is it about something up to me, and is the value judgement correct?" },
+    { "id": "c8", "front": "What do third-wave therapies such as ACT and DBT emphasise?", "back": "Noticing thoughts and accepting them, without needing to dispute each one." }
+  ],
+  "reflection": "Think of a thought that bothers you and that may well be accurate. What would a thought record do with it, and what would a Stoic do with it? Which approach feels more useful to you, and why?",
+  "deeper": [
+    { "kind": "Paper", "title": "Hofmann and colleagues (2012), The efficacy of cognitive behavioral therapy: a review of meta-analyses", "url": "https://doi.org/10.1007/s10608-012-9476-1", "why": "A broad review of what the CBT trials show, and where they are weak." },
+    { "kind": "Chapter", "title": "Robertson (2018), Stoicism and Ellis's rational therapy (REBT), in The Philosophy of Cognitive-Behavioural Therapy", "url": "https://doi.org/10.4324/9780429482748-6", "why": "A chapter on the historical link between Stoicism and Ellis. The record is confirmed; the chapter text was not read for this lesson." },
+    { "kind": "Lecture", "title": "Open Yale PHIL 181 (Tamar Gendler), Lecture 8: Flourishing and Detachment", "url": "https://oyc.yale.edu/philosophy/phil-181/lecture-8", "why": "Covers the Stoic side only (Epictetus on what is up to us). No free lecture on the CBT link was found." }
+  ]
+}

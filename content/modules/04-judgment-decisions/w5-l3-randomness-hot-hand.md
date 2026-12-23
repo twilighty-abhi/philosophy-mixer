@@ -32,8 +32,10 @@ The **gambler's fallacy** is the belief that after a streak, the opposite outcom
 
 It is wrong for a simple reason. Each flip of a fair coin is **independent**: it is not affected by what came before. The chance of tails stays at 50%, every time.
 
+But surely things even out in the long run? They do, in a sense, and seeing how is the cure for the fallacy. Suppose your first 5 flips are all heads, and you then flip 995 more. On average, those 995 will be about half heads, roughly 497 or 498. Your total is then about 502 or 503 heads out of 1,000: very close to 50%. The early streak has not been cancelled by a run of tails. It has been diluted until it no longer shows. Coins do not correct the past; they just keep adding new flips until the past stops mattering.
+
 ```myth
-Myth: The gambler's fallacy is wrong because randomness does not even out.
+Myth: Chance evens things out, so after a run of heads, tails has to catch up.
 Fact: Over a very large number of flips, the share of heads does get close to 50%. But that happens because the early streak gets swamped by many later flips, not because later flips push the other way.
 ```
 

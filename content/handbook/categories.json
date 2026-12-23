@@ -1,19 +1,104 @@
 [
-  { "id": "memory-learning", "name": "Memory and learning", "description": "How we take in, store, lose and distort memories, how conditioning works, and which study methods help." },
-  { "id": "attention-perception", "name": "Attention and perception", "description": "What we notice, what we miss, and how the brain builds what we see, hear and feel." },
-  { "id": "thinking-language", "name": "Thinking, language and intelligence", "description": "Concepts, problem solving, language, expertise, creativity and how intelligence is measured." },
-  { "id": "brain-body", "name": "Brain and body", "description": "Neurons, brain systems, sleep, stress, hormones, evolution and genes." },
-  { "id": "judgment-probability", "name": "Judgment and probability", "description": "Mental shortcuts and errors in judging how likely, how many or how true something is." },
-  { "id": "decision-choice", "name": "Decisions and choices", "description": "How people weigh gains, losses, risks and options, and how the way choices are set out changes them." },
-  { "id": "self-knowledge", "name": "Self-knowledge", "description": "How well we know our own minds, skills and reasons, and where self-assessment goes wrong." },
-  { "id": "emotion-motivation", "name": "Emotion, motivation and habits", "description": "What emotions are, what drives us, self-control, goals and habits." },
-  { "id": "social-perception", "name": "How we see others", "description": "Explaining other people's behaviour, attitudes, dissonance, stereotypes, prejudice and attraction." },
-  { "id": "social-influence", "name": "Social influence and groups", "description": "Conformity, obedience, norms, group decisions, helping, aggression and crowds." },
-  { "id": "persuasion-manipulation", "name": "Persuasion and manipulation", "description": "How persuasion and compliance tactics work, how manipulation and misinformation operate, and how to resist them." },
-  { "id": "development-personality", "name": "Development and personality", "description": "How minds change from infancy to old age, attachment, moral growth and personality traits." },
-  { "id": "mental-health", "name": "Mental health and therapy", "description": "How disorders are defined, what is known about them, and what the evidence says about treatments." },
-  { "id": "research-methods", "name": "Research methods and statistics", "description": "How studies are designed and analysed, and the problems that make findings unreliable." },
-  { "id": "logic-knowledge", "name": "Logic, argument and knowledge", "description": "Good and bad arguments, fallacies, what knowledge is, and how science decides what to believe." },
-  { "id": "philosophy-of-mind", "name": "Philosophy of mind", "description": "Mind and body, consciousness, free will, personal identity and whether machines can think." },
-  { "id": "ethics-living", "name": "Ethics and the good life", "description": "Moral theories, moral psychology and the traditions that ask how to live well." }
+  {
+    "id": "memory-learning",
+    "name": "Memory and learning",
+    "description": "How we take in, store, lose and distort memories, how conditioning works, and which study methods help.",
+    "hue": 150
+  },
+  {
+    "id": "attention-perception",
+    "name": "Attention and perception",
+    "description": "What we notice, what we miss, and how the brain builds what we see, hear and feel.",
+    "hue": 172
+  },
+  {
+    "id": "thinking-language",
+    "name": "Thinking, language and intelligence",
+    "description": "Concepts, problem solving, language, expertise, creativity and how intelligence is measured.",
+    "hue": 130
+  },
+  {
+    "id": "brain-body",
+    "name": "Brain and body",
+    "description": "Neurons, brain systems, sleep, stress, hormones, evolution and genes.",
+    "hue": 195
+  },
+  {
+    "id": "judgment-probability",
+    "name": "Judgment and probability",
+    "description": "Mental shortcuts and errors in judging how likely, how many or how true something is.",
+    "hue": 95
+  },
+  {
+    "id": "decision-choice",
+    "name": "Decisions and choices",
+    "description": "How people weigh gains, losses, risks and options, and how the way choices are set out changes them.",
+    "hue": 70
+  },
+  {
+    "id": "self-knowledge",
+    "name": "Self-knowledge",
+    "description": "How well we know our own minds, skills and reasons, and where self-assessment goes wrong.",
+    "hue": 45
+  },
+  {
+    "id": "emotion-motivation",
+    "name": "Emotion, motivation and habits",
+    "description": "What emotions are, what drives us, self-control, goals and habits.",
+    "hue": 28
+  },
+  {
+    "id": "social-perception",
+    "name": "How we see others",
+    "description": "Explaining other people's behaviour, attitudes, dissonance, stereotypes, prejudice and attraction.",
+    "hue": 12
+  },
+  {
+    "id": "social-influence",
+    "name": "Social influence and groups",
+    "description": "Conformity, obedience, norms, group decisions, helping, aggression and crowds.",
+    "hue": 355
+  },
+  {
+    "id": "persuasion-manipulation",
+    "name": "Persuasion and manipulation",
+    "description": "How persuasion and compliance tactics work, how manipulation and misinformation operate, and how to resist them.",
+    "hue": 335
+  },
+  {
+    "id": "development-personality",
+    "name": "Development and personality",
+    "description": "How minds change from infancy to old age, attachment, moral growth and personality traits.",
+    "hue": 310
+  },
+  {
+    "id": "mental-health",
+    "name": "Mental health and therapy",
+    "description": "How disorders are defined, what is known about them, and what the evidence says about treatments.",
+    "hue": 290
+  },
+  {
+    "id": "research-methods",
+    "name": "Research methods and statistics",
+    "description": "How studies are designed and analysed, and the problems that make findings unreliable.",
+    "hue": 208
+  },
+  {
+    "id": "logic-knowledge",
+    "name": "Logic, argument and knowledge",
+    "description": "Good and bad arguments, fallacies, what knowledge is, and how science decides what to believe.",
+    "hue": 245
+  },
+  {
+    "id": "philosophy-of-mind",
+    "name": "Philosophy of mind",
+    "description": "Mind and body, consciousness, free will, personal identity and whether machines can think.",
+    "hue": 270
+  },
+  {
+    "id": "ethics-living",
+    "name": "Ethics and the good life",
+    "description": "Moral theories, moral psychology and the traditions that ask how to live well.",
+    "hue": 232
+  }
 ]

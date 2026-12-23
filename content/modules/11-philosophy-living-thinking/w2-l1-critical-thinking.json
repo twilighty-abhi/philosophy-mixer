@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What does \"transfer\" mean in learning research?",
+      "options": [
+        "Forgetting something you learned",
+        "Applying something learned in one setting to a new one",
+        "Moving a skill from short-term to long-term memory",
+        "Copying a method from a classmate"
+      ],
+      "answer": 1,
+      "explain": "Transfer is using learning in a new context. The transfer problem is that this often fails to happen on its own, even when the new problem has the same structure."
+    },
+    {
+      "id": "q2",
+      "q": "What did the meta-analysis by Abrami and colleagues (2015) find about teaching critical thinking?",
+      "options": [
+        "No effect overall",
+        "A large effect, about the same for every teaching method",
+        "Benefits only in philosophy courses",
+        "A small-to-moderate average benefit (0.30), larger with dialogue, authentic problems and mentoring"
+      ],
+      "answer": 3,
+      "explain": "The weighted mean was 0.30 across 341 effect sizes. Dialogue, anchored problems and mentoring each helped, most when combined. That is a real but modest benefit."
+    },
+    {
+      "id": "q3",
+      "q": "According to Mercier and Sperber's argumentative theory, what will a person reasoning alone tend to do?",
+      "options": [
+        "Look for arguments that support the view they already hold",
+        "Reach more accurate conclusions than a group",
+        "Weigh both sides evenly",
+        "Avoid reasoning altogether"
+      ],
+      "answer": 0,
+      "explain": "If reasoning evolved to persuade and evaluate others, then on its own it produces support for your own side. That is how the theory explains confirmation and myside bias."
+    },
+    {
+      "id": "q4",
+      "q": "Which of these is a disposition rather than a skill?",
+      "options": [
+        "Mapping the structure of an argument",
+        "Willingness to change your mind",
+        "Spotting an equivocation",
+        "Calculating a probability"
+      ],
+      "answer": 1,
+      "explain": "Dispositions are attitudes and habits that make you use the skills. The other three are abilities you could have and never use."
+    },
+    {
+      "id": "q5",
+      "q": "Willingham argues critical thinking is hard to teach as a general skill. What is his main reason?",
+      "options": [
+        "Most people are not intelligent enough",
+        "Schools do not spend enough time on it",
+        "Thinking is intertwined with knowledge of the subject, so general advice does not help without that knowledge",
+        "Critical thinking is mostly a matter of personality"
+      ],
+      "answer": 2,
+      "explain": "His argument is that you cannot think well about something you know little about. Transfer happens when people recognise a problem's deep structure, which subject knowledge helps them do."
+    }
+  ],
+  "written": {
+    "prompt": "Describe a belief you hold on a topic you care about, and state the strongest argument against it that you can find. Then explain how you would check whether your own thinking about it is one-sided, drawing on the argumentative theory and the transfer problem.",
+    "guidance": "A good answer states the belief plainly and gives a genuinely strong opposing argument (a steelman, not a straw man); explains that reasoning alone tends towards myside bias, so the other side has to be supplied deliberately; names concrete checks such as asking in advance what would change your mind, writing down predictions, or discussing it with someone well informed who disagrees; and notes that knowing about biases does not guarantee spotting them in a new setting."
+  },
+  "cards": [
+    { "id": "c1", "front": "What are the two parts of critical thinking in most definitions?", "back": "Skills (such as analysing arguments) and dispositions (such as willingness to change your mind)." },
+    { "id": "c2", "front": "What is the transfer problem?", "back": "Learning often fails to carry over to new settings, even when the new problem has the same structure." },
+    { "id": "c3", "front": "What did Nisbett and colleagues (1987) conclude about teaching reasoning?", "back": "Even brief formal training in inferential rules, such as statistical rules, may improve everyday reasoning." },
+    { "id": "c4", "front": "What was the average effect in Abrami and colleagues' 2015 meta-analysis?", "back": "A weighted mean effect size of 0.30 across 341 effect sizes: small to moderate." },
+    { "id": "c5", "front": "What is myside bias?", "back": "Favouring evidence and arguments for your own side." },
+    { "id": "c6", "front": "What does the argumentative theory of reasoning claim?", "back": "Reasoning's function is to produce and evaluate arguments meant to persuade others." },
+    { "id": "c7", "front": "What is steelmanning?", "back": "Stating the strongest version of an opposing view before criticising it." },
+    { "id": "c8", "front": "What does Willingham claim about general critical-thinking skills?", "back": "Thinking is intertwined with subject knowledge, so general skills are hard to teach on their own." },
+    { "id": "c9", "front": "What is argument mapping?", "back": "Drawing an argument as a diagram of claims, reasons and objections." }
+  ],
+  "reflection": "Pick one idea from this week, such as the counterexample method or the P-and-not-Q test. Where in your own work or life did it apply in the past month without you noticing? What deep structure would help you recognise it next time?",
+  "deeper": [
+    { "kind": "Paper", "title": "Mercier and Sperber (2011), Why do humans reason? Arguments for an argumentative theory", "url": "https://doi.org/10.1017/S0140525X10000968", "why": "The argumentative theory in full, with open commentary from many researchers." },
+    { "kind": "Text", "title": "Willingham (2007), Critical thinking: why is it so hard to teach?", "url": "https://www.aft.org/sites/default/files/media/2014/Crit_Thinking.pdf", "why": "A short, clear free article for teachers on why thinking skills depend on knowledge." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, Informal logic", "url": "https://plato.stanford.edu/entries/logic-informal/", "why": "A free overview of the field that studies everyday argument." },
+    { "kind": "Video", "title": "Crash Course Philosophy #14, Anti-Vaxxers, Conspiracy Theories and Epistemic Responsibility", "url": "https://thecrashcourse.com/courses/anti-vaxxers-conspiracy-theories-epistemic-responsibility-crash-course-philosophy-14/", "why": "Related rather than direct: no free lecture on teaching critical thinking was found. Title and page load confirmed; content not checked." }
+  ]
+}

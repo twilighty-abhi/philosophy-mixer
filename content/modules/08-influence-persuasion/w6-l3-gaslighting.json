@@ -1,0 +1,72 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which is closest to the scholarly definition of gaslighting?",
+      "options": [
+        "Any lie told to a partner",
+        "A disagreement about what happened in the past",
+        "A sustained pattern that systematically makes someone doubt their own perception, memory or judgement",
+        "Forgetting something you were told"
+      ],
+      "answer": 2,
+      "explain": "The scholarly use requires a sustained pattern aimed at the target's trust in their own mind, which increases their dependence on the manipulator. Single lies, disagreements and forgetting are not enough."
+    },
+    {
+      "id": "q2",
+      "q": "Sweet (2019) argued that gaslighting works largely by:",
+      "options": [
+        "Mobilising social inequalities and stereotypes, such as the association of femininity with irrationality",
+        "Purely private psychological tricks that have nothing to do with social context",
+        "Physical threats",
+        "Exploiting ordinary memory errors at random"
+      ],
+      "answer": 0,
+      "explain": "Sweet's sociological account says gaslighting draws power from gender stereotypes, vulnerabilities related to race, nationality and sexuality, and institutional inequalities."
+    },
+    {
+      "id": "q3",
+      "q": "Why do researchers say a single denial is not enough to count as gaslighting?",
+      "options": [
+        "Single events are always harmless",
+        "Denials are never deliberate",
+        "Memory is perfect, so denials are easy to spot",
+        "The concept concerns a sustained pattern, and one-off mismatches are common in ordinary memory"
+      ],
+      "answer": 3,
+      "explain": "Memory is fallible and shared events are often remembered differently. The concept is about a repeated pattern, with features such as attacks on sanity and isolation from people who could confirm what happened."
+    },
+    {
+      "id": "q4",
+      "q": "What is the state of empirical measurement of gaslighting?",
+      "options": [
+        "Mature, with validated measures for every setting",
+        "Early scales exist, but how common gaslighting is, what causes it and what it leads to remain unknown",
+        "There have been no empirical studies at all",
+        "Controlled trials have shown which responses work best"
+      ],
+      "answer": 1,
+      "explain": "Scales such as Kukreja and Pandey's 12-item workplace measure are new and not yet independently replicated. They do not establish prevalence, causes or outcomes."
+    }
+  ],
+  "written": {
+    "prompt": "In four or five sentences, explain how you would tell gaslighting apart from two people simply remembering a conversation differently.",
+    "guidance": "A good answer says memory is fallible and differing recollections are normal, so doubt alone is not evidence of manipulation; that the scholarly concept requires a sustained pattern; and that the features to look for together are repeated denial of what happened, attacks on the person's sanity, isolation from people who could confirm events, and growing self-doubt. It may add that in an ordinary memory difference both people can check and update, while in the pattern the target is told they cannot be trusted, and that intent is hard to establish."
+  },
+  "cards": [
+    { "id": "c1", "front": "Where does the word \"gaslighting\" come from?", "back": "The 1938 play Gas Light and its 1940 and 1944 film versions." },
+    { "id": "c2", "front": "What is the scholarly definition of gaslighting?", "back": "A sustained pattern in which one person systematically causes another to doubt their perceptions, memory or judgement, increasing dependence on the manipulator." },
+    { "id": "c3", "front": "What is Sweet's (2019) main claim?", "back": "Gaslighting is primarily sociological: it draws power from stereotypes and social inequalities, not only private psychology." },
+    { "id": "c4", "front": "What is the philosophical claim attributed to Abramson (2014)?", "back": "Gaslighting aims to make someone feel their reactions are crazy, undermining their standing as an independent person with a legitimate view. (No abstract available; summary unconfirmed.)" },
+    { "id": "c5", "front": "What is epistemic injustice?", "back": "Wronging a person in their capacity as a knower (Fricker 2007)." },
+    { "id": "c6", "front": "Is a single lie gaslighting?", "back": "Not in the scholarly sense, which requires a sustained pattern." },
+    { "id": "c7", "front": "What four features do researchers look for together?", "back": "Repeated denial of what happened, attacks on sanity, isolation from people who could confirm events, and growing self-doubt." },
+    { "id": "c8", "front": "What is the state of gaslighting scales?", "back": "New and not yet independently replicated, for example a 12-item workplace scale (Kukreja and Pandey 2023, N = 679)." }
+  ],
+  "reflection": "Think about how you have heard the word \"gaslighting\" used recently, online or in conversation. Would those uses meet the scholarly definition? What is lost when a precise word is used for every disagreement?",
+  "deeper": [
+    { "kind": "Paper", "title": "Sweet (2019), The sociology of gaslighting. American Sociological Review", "url": "https://doi.org/10.1177/0003122419874843", "why": "The main sociological account." },
+    { "kind": "Paper", "title": "Abramson (2014), Turning up the lights on gaslighting. Philosophical Perspectives", "url": "https://doi.org/10.1111/phpe.12046", "why": "The main philosophical analysis." },
+    { "kind": "Lecture", "title": "Author interview about The sociology of gaslighting (audio)", "url": "https://sagesociology.libsyn.com/webpage/sre-the-sociology-of-gaslighting", "why": "Free audio interview with the author about the article." }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which of these is true of every valid argument?",
+      "options": [
+        "Its conclusion is true",
+        "Its premises are all true",
+        "It cannot have all true premises and a false conclusion",
+        "It is persuasive to a reasonable listener"
+      ],
+      "answer": 2,
+      "explain": "Validity is about the link: if the premises were true, the conclusion would have to be. A valid argument can still have false premises and a false conclusion, and persuasiveness is a matter of rhetoric, not logic."
+    },
+    {
+      "id": "q2",
+      "q": "\"Every French city is in Europe. Lyon is in Europe. So Lyon is in France.\" Every statement is true. What is the best verdict?",
+      "options": [
+        "Sound, because everything in it is true",
+        "Invalid, because the same form can lead from true premises to a false conclusion",
+        "Valid but unsound",
+        "Inductive and strong"
+      ],
+      "answer": 1,
+      "explain": "Swap in Berlin and you get true premises with a false conclusion, so the form guarantees nothing. True parts do not make a valid link, and an invalid argument cannot be sound."
+    },
+    {
+      "id": "q3",
+      "q": "A sound argument is one that:",
+      "options": [
+        "Is valid and has all true premises",
+        "Is strong and has a likely conclusion",
+        "Has a conclusion most experts accept",
+        "Has no unstated premises"
+      ],
+      "answer": 0,
+      "explain": "Soundness is validity plus true premises. \"Strong with true premises\" describes a cogent inductive argument, and expert agreement or completeness of wording are not part of the definition."
+    },
+    {
+      "id": "q4",
+      "q": "In the belief bias study by Evans, Barston and Pollard (1983), people judging syllogisms tended to:",
+      "options": [
+        "Judge purely by logical form",
+        "Reject every conclusion they found surprising, even valid ones, but judge believable ones by logic",
+        "Accept believable conclusions more often, even when the argument was invalid",
+        "Ignore the conclusion and look only at the premises"
+      ],
+      "answer": 2,
+      "explain": "Believable conclusions were accepted more often than unbelievable ones, and the effect was biggest for invalid arguments. Logic still had some effect, so people were not ignoring form entirely."
+    },
+    {
+      "id": "q5",
+      "q": "Your lights are out but your neighbours' lights are on, so you conclude a fuse has probably blown. This is:",
+      "options": [
+        "A deductive argument",
+        "An inference to the best explanation",
+        "An invalid argument and therefore bad reasoning",
+        "Circular reasoning"
+      ],
+      "answer": 1,
+      "explain": "You start from an observation and infer the hypothesis that best explains it. That is abduction. Calling it \"invalid\" applies a deductive standard to an argument that never aimed at a guarantee."
+    }
+  ],
+  "written": {
+    "prompt": "Find a paragraph from an opinion piece or a social media post that argues for something. Identify its conclusion, list its premises including at least one unstated premise, and say whether it is best judged as deductive, inductive or abductive. Then say where you would attack it.",
+    "guidance": "A good answer states the conclusion in one plain sentence; lists the premises as full sentences; names a hidden premise the argument needs; picks the right type and says why (guarantee, probability or explanation); and locates the weakness either in a premise that may be false or in a step that does not follow, rather than simply disagreeing with the conclusion. Rebuilding the argument charitably before criticising it is a plus."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is a premise?", "back": "A statement offered as a reason for a conclusion." },
+    { "id": "c2", "front": "What makes an argument valid?", "back": "It is impossible for all its premises to be true and its conclusion false." },
+    { "id": "c3", "front": "What makes an argument sound?", "back": "It is valid and all its premises are true." },
+    { "id": "c4", "front": "How does inductive strength differ from deductive validity?", "back": "Strength comes in degrees; validity is all or nothing." },
+    { "id": "c5", "front": "What is abduction?", "back": "Inference to the best explanation: inferring the hypothesis that would best explain an observation." },
+    { "id": "c6", "front": "What is the counterexample method?", "back": "Show a form is invalid by building a same-form argument with true premises and a false conclusion." },
+    { "id": "c7", "front": "What is an enthymeme?", "back": "An argument with an unstated premise." },
+    { "id": "c8", "front": "What is belief bias?", "back": "Judging an argument by whether you like its conclusion rather than by its form." },
+    { "id": "c9", "front": "What is the principle of charity?", "back": "Rebuild an argument in its strongest form before criticising it." },
+    { "id": "c10", "front": "What are the only two ways to defeat a deductive argument?", "back": "Show a premise is false, or show the conclusion does not follow." }
+  ],
+  "reflection": "Think of a belief you hold strongly on a contested topic. Write the best argument you know for the opposite view, as charitably as you can. Which premise would you actually reject, and would you have been able to name it before today?",
+  "deeper": [
+    { "kind": "Paper", "title": "Evans, Barston and Pollard (1983), On the conflict between logic and belief in syllogistic reasoning", "url": "https://doi.org/10.3758/BF03196976", "why": "The classic study showing how people fail to separate logic from belief." },
+    { "kind": "Chapter", "title": "forall x (open logic textbook), chapters on arguments and validity", "url": "https://forallx.openlogicproject.org/", "why": "A clear, free introduction to validity and argument form." },
+    { "kind": "Video", "title": "Crash Course Philosophy #2, How to Argue: Philosophical Reasoning", "url": "https://thecrashcourse.com/courses/how-to-argue-philosophical-reasoning-crash-course-philosophy-2/", "why": "A short introduction to deductive reasoning. The page was confirmed to load; the video content was not checked." },
+    { "kind": "Video", "title": "Crash Course Philosophy #3, How to Argue: Induction and Abduction", "url": "https://thecrashcourse.com/courses/how-to-argue-induction-abduction-crash-course-philosophy-3/", "why": "The follow-up episode on induction and inference to the best explanation." }
+  ]
+}

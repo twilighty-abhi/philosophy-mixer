@@ -33,7 +33,7 @@ The key variable was how many other people the participant *believed* were on th
 ```
 
 ```viz bars
-{"title": "Share who reported the seizure before the victim fell silent (Darley and Latané 1968)", "series": ["Reported in time"], "groups": [{"label": "Only me and the victim (11 of 13)", "values": [85]}, {"label": "Me, the victim and 1 other (16 of 26)", "values": [62]}, {"label": "Me, the victim and 4 others (4 of 13)", "values": [31]}], "caption": "Figures from secondary summaries of the paper, which agree with each other. The counts shown do not add up to the 70 people analysed, so treat them as approximate."}
+{"title": "Share who reported the seizure before the victim fell silent (Darley and Latané 1968)", "series": ["Reported in time"], "groups": [{"label": "Just the victim (11 of 13)", "values": [85]}, {"label": "Victim + 1 other (16 of 26)", "values": [62]}, {"label": "Victim + 4 others (4 of 13)", "values": [31]}], "caption": "Groups show who else the participant believed was on the intercom. Figures from secondary summaries of the paper, which agree with each other. The counts shown do not add up to the 70 people analysed, so treat them as approximate."}
 ```
 
 The drop is steep. Believing four other people could hear dropped the reporting rate from 85% to 31%, compared with believing you were alone with the victim.

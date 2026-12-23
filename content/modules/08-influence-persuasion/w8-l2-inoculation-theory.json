@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What are the two usual components of an inoculation message?",
+      "options": [
+        "Repetition and fluency",
+        "A threat (warning of an attack) and refutational preemption (a weakened attack with its refutation)",
+        "Reciprocity and scarcity",
+        "Fear and reassurance"
+      ],
+      "answer": 1,
+      "explain": "The threat motivates people to defend their view; the refutational preemption gives them the content to defend it with."
+    },
+    {
+      "id": "q2",
+      "q": "What makes technique-based inoculation different from issue-based inoculation?",
+      "options": [
+        "It corrects one specific false claim in detail",
+        "It only works for climate change",
+        "It teaches manipulation techniques that recur across topics, so it may protect against claims the learner has not seen",
+        "It uses brain scans to measure resistance"
+      ],
+      "answer": 2,
+      "explain": "Issue-based inoculation targets one claim. Technique-based inoculation teaches general tricks such as false dichotomies, scapegoating and fake experts."
+    },
+    {
+      "id": "q3",
+      "q": "In Maertens and colleagues (2021), what happened to the inoculation effect when people were not tested at regular intervals?",
+      "options": [
+        "It decayed significantly over 2 months and was no longer significant",
+        "It stayed stable for at least 3 months",
+        "It grew stronger over time",
+        "It disappeared within a day"
+      ],
+      "answer": 0,
+      "explain": "That was Experiment 2. In Experiment 1, with regular testing, the effect stayed stable for at least 3 months. The abstract does not say why the two differed."
+    },
+    {
+      "id": "q4",
+      "q": "What did Modirrousta-Galian and Higham (2023) argue about gamified inoculation?",
+      "options": [
+        "The games improve discrimination more than earlier studies reported",
+        "The games have no effect on any response",
+        "The games only work for older adults",
+        "With comparable true and fake items, the games did not improve discrimination but made people say \"false\" more often to everything"
+      ],
+      "answer": 3,
+      "explain": "Their ROC reanalysis separated discrimination from response bias. They found a shift in bias rather than better discrimination. Defenders dispute this."
+    },
+    {
+      "id": "q5",
+      "q": "Roozenbeek and colleagues (2022) tested short inoculation videos. Which of these was part of their design?",
+      "options": [
+        "A single small lab study",
+        "A field experiment on YouTube with 22,632 people",
+        "A radio campaign",
+        "A brain-imaging study"
+      ],
+      "answer": 1,
+      "explain": "The paper reported seven preregistered studies: six randomised experiments with 6,464 people and a YouTube field experiment with 22,632."
+    }
+  ],
+  "written": {
+    "prompt": "Using the two experiments in Maertens and colleagues (2021) as evidence, explain in four or five sentences how long inoculation protection seems to last, and what the evidence cannot yet tell us.",
+    "guidance": "A good answer states that with regular testing the effect stayed stable for at least 3 months (Experiment 1), while without regular testing it decayed significantly over 2 months to a non-significant effect (Experiment 2); notes that the difference suggests something about repeated contact matters; is careful to say the abstract does not establish why, so the idea that tests act as boosters is a hypothesis; and mentions remaining limits, such as reliance on online samples and the open question of whether effects show up in real-world sharing."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is inoculation theory?", "back": "The idea that exposure to a weakened version of a persuasive attack, with its refutation, builds resistance to the full-strength attack." },
+    { "id": "c2", "front": "The two components of inoculation?", "back": "Threat (a warning that your belief may be attacked) and refutational preemption (a weakened attack plus its refutation)." },
+    { "id": "c3", "front": "What are cultural truisms, in McGuire's terms?", "back": "Beliefs almost everyone accepts and nobody challenges, so they are poorly defended." },
+    { "id": "c4", "front": "What is technique-based inoculation?", "back": "Teaching manipulation techniques that recur across topics, such as false dichotomies, scapegoating and fake experts." },
+    { "id": "c5", "front": "What is the Bad News game?", "back": "An online game in which players take the role of a fake news producer and learn six manipulation techniques (Roozenbeek and van der Linden 2019)." },
+    { "id": "c6", "front": "Maertens and colleagues (2021) on durability?", "back": "Stable for at least 3 months with regular testing (Experiment 1); significant decay over 2 months without it (Experiment 2)." },
+    { "id": "c7", "front": "Discrimination versus response bias?", "back": "Discrimination: how well you tell real from fake. Response bias: your overall leaning towards one answer, such as \"false\"." },
+    { "id": "c8", "front": "The main critique of gamified inoculation?", "back": "It may shift response bias (more \"false\" answers) rather than improve discrimination (Modirrousta-Galian and Higham 2023)." },
+    { "id": "c9", "front": "What is prebunking?", "back": "Warning people about misleading techniques or claims before they meet them, rather than correcting afterwards." }
+  ],
+  "reflection": "Which of the techniques in this lesson (emotional language, false dichotomy, scapegoating, ad hominem, fake experts) have you seen most often in your own feeds or conversations? Write down one recent example and name the technique.",
+  "deeper": [
+    { "kind": "Paper", "title": "Roozenbeek and colleagues (2022), Psychological inoculation improves resilience against misinformation on social media", "url": "https://doi.org/10.1126/sciadv.abo6254", "why": "The large video study, including the YouTube field experiment. Open access." },
+    { "kind": "Chapter", "title": "Lewandowsky and colleagues (2012), Misinformation and its correction, section on prevention and inoculation", "url": "https://doi.org/10.1177/1529100612451018", "why": "A thorough review that places inoculation among other ways of countering misinformation." },
+    { "kind": "Video", "title": "Inoculation Science: short inoculation videos and games", "url": "https://inoculation.science/", "why": "Short videos on techniques such as emotional language, false dichotomy, scapegoating, ad hominem and fake experts, plus the games discussed in this lesson." }
+  ]
+}

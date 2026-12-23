@@ -1,0 +1,82 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "How does HiTOP decide which problems belong together?",
+      "options": [
+        "By which medication is used to treat them",
+        "By how symptoms actually correlate with each other in data",
+        "By committee vote, as in the DSM",
+        "By which brain region each problem involves"
+      ],
+      "answer": 1,
+      "explain": "HiTOP is built from the pattern of how symptoms go together across many samples, with syndromes grouped under broader spectra such as internalizing and externalizing."
+    },
+    {
+      "id": "q2",
+      "q": "According to the diathesis-stress model, when is a disorder most likely?",
+      "options": [
+        "When a vulnerability combines with a stressful trigger",
+        "Whenever a person has a genetic risk, whatever happens to them",
+        "Whenever a stressful event happens, whoever it happens to",
+        "Only in childhood"
+      ],
+      "answer": 0,
+      "explain": "The model's point is the combination. The same stressor can tip one person into disorder and not another, depending on the vulnerability they bring."
+    },
+    {
+      "id": "q3",
+      "q": "Why is the phrase 'a gene for depression' misleading?",
+      "options": [
+        "Depression has no genetic component",
+        "Only one gene is involved, and it has not been found",
+        "Thousands of genetic variants each add a small amount of risk, alongside many non-genetic causes",
+        "Genes only affect physical illnesses"
+      ],
+      "answer": 2,
+      "explain": "Psychiatric conditions have many small genetic contributions and many causes at other levels, which Kendler called their 'dappled' nature."
+    },
+    {
+      "id": "q4",
+      "q": "What is the p factor?",
+      "options": [
+        "A personality test used in clinics",
+        "A brain region linked to psychosis",
+        "A single general factor summarising a person's tendency to have many kinds of mental health problem",
+        "The probability that a diagnosis is correct"
+      ],
+      "answer": 2,
+      "explain": "Caspi and colleagues found one general factor in the Dunedin cohort, by analogy with 'g' in intelligence. Whether it is real or a product of the statistical method is debated."
+    },
+    {
+      "id": "q5",
+      "q": "In the US survey, half of lifetime cases had started by what age?",
+      "options": ["14", "24", "30", "45"],
+      "answer": 0,
+      "explain": "Half by 14 and three quarters by 24. Median onset was 11 for anxiety and impulse-control disorders, 20 for substance use and 30 for mood disorders."
+    }
+  ],
+  "written": {
+    "prompt": "Argue for or against moving clinical practice towards dimensions instead of categories, using comorbidity as your main piece of evidence. Write four or five sentences.",
+    "guidance": "A good answer explains what comorbidity is and that it is the norm (for example, that the four US disorder groups add to 89% while any disorder is 46.4%). It says how dimensional models such as HiTOP make overlap expected by grouping problems into broader spectra. It recognises that a clinic still needs a cut-off to decide who gets help, so dimensions do not remove the threshold problem. A strong answer notes that HiTOP is still a research proposal and that its value for treatment decisions is not yet known."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is comorbidity?", "back": "Meeting criteria for more than one diagnosis, at the same time or over a lifetime." },
+    { "id": "c2", "front": "Category versus dimension?", "back": "A category is an either-or label. A dimension is a continuum on which everyone has some amount." },
+    { "id": "c3", "front": "What is HiTOP?", "back": "The Hierarchical Taxonomy of Psychopathology: a research model grouping symptoms by how they correlate, with syndromes under broad spectra." },
+    { "id": "c4", "front": "Name three HiTOP spectra.", "back": "Internalizing (distress, fear), externalizing (rule-breaking, substance use) and thought disorder." },
+    { "id": "c5", "front": "What is the p factor?", "back": "A single general factor capturing broad liability to mental health problems (Caspi and colleagues, Dunedin cohort)." },
+    { "id": "c6", "front": "What is RDoC?", "back": "The US National Institute of Mental Health's Research Domain Criteria (2010): studying basic dimensions such as threat, reward and cognitive control across levels, instead of DSM labels." },
+    { "id": "c7", "front": "What is a diathesis?", "back": "A vulnerability (genetic, temperamental or from early experience) that raises risk when stress arrives." },
+    { "id": "c8", "front": "What did Kendler mean by the 'dappled' causes of psychiatric illness?", "back": "Many factors at many levels (genes, brain, learning, relationships, culture), with no single privileged level." },
+    { "id": "c9", "front": "Median age of onset for anxiety disorders in the US survey?", "back": "11 years." },
+    { "id": "c10", "front": "By what age had three quarters of lifetime cases started in the US survey?", "back": "24." }
+  ],
+  "reflection": "Think about a trait of your own, such as how much you worry or how impulsive you are. Does it feel more like a box you are in or out of, or a position on a scale that shifts with circumstances? What would change if you thought about it the other way?",
+  "deeper": [
+    { "kind": "Paper", "title": "Kotov and colleagues (2017), The Hierarchical Taxonomy of Psychopathology", "url": "https://doi.org/10.1037/abn0000258", "why": "The clearest statement of the dimensional alternative." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 15 introduction", "url": "https://openstax.org/books/psychology-2e/pages/15-introduction", "why": "Free context on how classification works." },
+    { "kind": "Lecture", "title": "Open Yale PSYC 110, lecture 18: Mental Illness, Part I", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-18", "why": "A loose fit only: no free lecture on dimensional models or HiTOP was found. This one covers DSM criteria and theories of the causes of depression." },
+    { "kind": "Text", "title": "HiTOP consortium website", "url": "https://www.hitop-system.org/", "why": "The consortium's own description of the model and its current state." }
+  ]
+}

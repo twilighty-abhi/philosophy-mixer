@@ -113,6 +113,16 @@ Try telling reciprocity and commitment apart in these invented scenarios. After 
 {"set": "rc"}
 ```
 
+## Running the four-question check
+
+Lesson 1 gave you four questions for any persuasion claim. Here is how reciprocity and commitment score.
+
+**Reciprocity.** Field data with real behaviour: yes, Falk's mailing measured real donations. Independently replicated: not that mailing, although gift-exchange effects appear in other field settings. How big, and for whom: donations became clearly more frequent, but you do not know whether the gifts paid for themselves, or how the effect varies between people. Works when the target knows: unknown, and the limits above suggest a gift seen as a cynical move may backfire.
+
+**Commitment.** Field data: yes, many environmental studies measure real behaviour. Replicated: there are enough studies for a meta-analysis, but its authors call the results mixed. How big: the pooled size was not available here. Works when the target knows: not tested in the work covered here.
+
+That is a typical result for this module. Both principles have real support, and both have gaps that the confident tone of popular books tends to skip over.
+
 ## Putting the two together
 
 Reciprocity and commitment often work as a pair. A favour gets the first small yes, and the small yes becomes a stand that later requests are built on. When you notice one, look for the other.

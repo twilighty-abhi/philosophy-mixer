@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Reductionism about testimony says that trusting what you are told is justified:",
+      "options": [
+        "Never, because testimony is always second-hand",
+        "Only by your own evidence that testimony has been reliable",
+        "By default, unless you have a reason to doubt it",
+        "Only when the speaker is an official authority"
+      ],
+      "answer": 1,
+      "explain": "Reductionism, Hume's view, reduces the justification of testimony to your own experience of its reliability. Trust by default is anti-reductionism."
+    },
+    {
+      "id": "q2",
+      "q": "What is Coady's \"too many facts\" worry against Hume-style reductionism?",
+      "options": [
+        "There are too many facts for anyone to learn in a lifetime",
+        "Testimony contains too many false facts to be trusted",
+        "No one could independently check enough cases of testimony to justify all the testimony they rely on",
+        "Children learn too many facts too quickly to be reasoning"
+      ],
+      "answer": 2,
+      "explain": "The worry is that the checking job is impossibly large. Much of what you would check testimony against is itself testimony, which adds the circularity worry."
+    },
+    {
+      "id": "q3",
+      "q": "A friend who means well passes on a statistic she cannot trace. In Sperber and colleagues' terms, what is in doubt?",
+      "options": [
+        "Her competence: whether she actually has the information",
+        "Her benevolence: whether she intends to tell you the truth",
+        "Both competence and benevolence equally",
+        "Neither, because she is a friend"
+      ],
+      "answer": 0,
+      "explain": "Her good intentions cover benevolence. What is missing is competence: she does not know where the number came from, so she cannot vouch for it."
+    },
+    {
+      "id": "q4",
+      "q": "Before the concept of sexual harassment existed, a person suffering it struggled to make sense of their experience. This is an example of:",
+      "options": [
+        "Testimonial injustice",
+        "Hermeneutical injustice",
+        "Reductionism",
+        "Credibility excess"
+      ],
+      "answer": 1,
+      "explain": "Hermeneutical injustice is a gap in shared concepts that leaves someone unable to understand or explain their own experience. Testimonial injustice is being believed less because of prejudice."
+    },
+    {
+      "id": "q5",
+      "q": "What did the 2020 meta-analysis of 88 experiments find about children aged 3 to 6?",
+      "options": [
+        "They trust any adult equally",
+        "They trust only their parents",
+        "They generally favour knowledgeable informants, and this preference is stronger at four than at three",
+        "They ignore whether informants seem knowledgeable and choose by appearance"
+      ],
+      "answer": 2,
+      "explain": "Children were selective, with medium-to-large effects. Four-year-olds favoured knowledgeable informants more than three-year-olds, and older children put knowledge ahead of social traits when the two conflicted."
+    }
+  ],
+  "written": {
+    "prompt": "Pick one thing you believe only because of testimony (for example a medical fact, a historical event, or a scientific claim). In four or five sentences, explain what makes your trust in it reasonable or unreasonable, using at least two ideas from this lesson.",
+    "guidance": "A good answer names the source and the chain it came through; asks about the source's competence and benevolence; considers whether independent sources with different interests agree; says whether a reductionist (Hume) would accept the trust and how an anti-reductionist (Reid, Coady) would see it; and admits where the learner could not check further."
+  },
+  "cards": [
+    { "id": "c1", "front": "What does \"testimony\" mean in philosophy?", "back": "Believing something because someone, or some source, said so. Teachers, books, news and signs all count." },
+    { "id": "c2", "front": "What is reductionism about testimony, and who is its classic defender?", "back": "Trust in testimony is justified only by your own evidence that testimony is reliable. Hume (1748)." },
+    { "id": "c3", "front": "What is anti-reductionism about testimony?", "back": "You may accept testimony by default unless you have reasons to doubt it. Reid; Coady (1992)." },
+    { "id": "c4", "front": "What two worries does Coady raise against global reductionism?", "back": "Circularity or regress (the checking relies on more testimony) and \"too many facts\" (no one could check enough cases)." },
+    { "id": "c5", "front": "What does Lackey (2008) argue testimony can do that a simple \"passing along\" view denies?", "back": "Generate knowledge in a hearer even when the speaker lacks it, provided the speaker is a reliable reporter." },
+    { "id": "c6", "front": "What is epistemic vigilance, and what two things does a reliable informant need?", "back": "Mental mechanisms that guard against being misinformed (Sperber and colleagues 2010). Competence and benevolence." },
+    { "id": "c7", "front": "What is testimonial injustice?", "back": "Giving a speaker less credibility than they deserve because of prejudice about their identity (Miranda Fricker 2007)." },
+    { "id": "c8", "front": "What is hermeneutical injustice?", "back": "A gap in shared concepts that leaves someone unable to make sense of their own experience (Miranda Fricker 2007)." },
+    { "id": "c9", "front": "Elizabeth Fricker and Miranda Fricker: which wrote on what?", "back": "Elizabeth Fricker (1995): a mixed view of testimony. Miranda Fricker (2007): epistemic injustice." }
+  ],
+  "reflection": "Think of a source you trust a great deal and one you distrust. For each, ask honestly: is your judgement about their competence and benevolence, or about whether you like what they say? Has anyone ever given you less credibility than you deserved, or have you done that to someone else?",
+  "deeper": [
+    { "kind": "Paper", "title": "Sperber and colleagues (2010), Epistemic vigilance", "url": "https://doi.org/10.1111/j.1468-0017.2010.01394.x", "why": "The paper behind the competence and benevolence questions, linking philosophy and psychology." },
+    { "kind": "Text", "title": "Internet Encyclopedia of Philosophy, Epistemic Injustice (Rob Sinclair)", "url": "https://iep.utm.edu/epistemic-injustice/", "why": "A free, clear overview of Miranda Fricker's ideas and the main objections to them." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, Epistemological problems of testimony", "url": "https://plato.stanford.edu/entries/testimony-episprob/", "why": "A free survey of reductionism, anti-reductionism and the hybrid views." },
+    { "kind": "Video", "title": "Crash Course Philosophy #14, Anti-Vaxxers, Conspiracy Theories and Epistemic Responsibility", "url": "https://thecrashcourse.com/courses/anti-vaxxers-conspiracy-theories-epistemic-responsibility-crash-course-philosophy-14/", "why": "A related short video on responsible belief. No free lecture on testimony itself was found." }
+  ]
+}

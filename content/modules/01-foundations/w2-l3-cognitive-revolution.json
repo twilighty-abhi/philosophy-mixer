@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What does chunking mean?",
+      "options": [
+        "Repeating items silently to keep them in mind",
+        "Grouping items into larger meaningful units so that limited memory holds more",
+        "Forgetting items in large groups",
+        "Splitting a long task into breaks"
+      ],
+      "answer": 1,
+      "explain": "Chunking packages items, such as digits, into larger units, such as a three-digit area code. Silent repetition is a different strategy, called rehearsal."
+    },
+    {
+      "id": "q2",
+      "q": "According to Cowan (2001), how many chunks can short-term memory hold when chunking and rehearsal are controlled?",
+      "options": [
+        "About seven",
+        "About twenty",
+        "About three to five",
+        "There is no limit"
+      ],
+      "answer": 2,
+      "explain": "Cowan brought together evidence for a core limit of about three to five chunks, and described Miller's seven as a rough estimate and partly a rhetorical device."
+    },
+    {
+      "id": "q3",
+      "q": "What is the information-processing metaphor?",
+      "options": [
+        "The claim that brains are literally computers",
+        "Treating the mind as a system that takes in, stores, transforms and puts out information, to build testable models",
+        "The idea that information cannot be measured",
+        "A theory that memory is like a river"
+      ],
+      "answer": 1,
+      "explain": "It is a tool for building box-and-arrow models that can be tested with reaction times and errors. It does not say brains work the way computers do."
+    },
+    {
+      "id": "q4",
+      "q": "Which is the fairest summary of the critique associated with Leahey (1992)?",
+      "options": [
+        "Nothing changed in psychology in the 1950s",
+        "Behaviourism never existed",
+        "\"Revolution\" overstates a gradual, uneven shift in a field that was never as uniformly behaviourist as the story says",
+        "Miller invented the study of memory"
+      ],
+      "answer": 2,
+      "explain": "The critique accepts that the field changed but rejects the picture of a sudden overthrow. Others defend the word because vocabulary and methods really did change."
+    },
+    {
+      "id": "q5",
+      "q": "Why might your digit span in an ordinary test come out near seven, even if Cowan is right about four chunks?",
+      "options": [
+        "Because the test was too easy",
+        "Because in an ordinary test you can rehearse and chunk the digits, which stretches the span",
+        "Because Cowan studied only children",
+        "Because digits are not real memories"
+      ],
+      "answer": 1,
+      "explain": "Cowan's figure applies when chunking and rehearsal are controlled. A simple span test allows both, so the two numbers measure different things."
+    }
+  ],
+  "written": {
+    "prompt": "Explain how you could use chunking to remember a 12-digit number, and why it works. Then say what your own results in the digit-span exercise suggest about Miller's and Cowan's numbers.",
+    "guidance": "A good answer groups the digits into a few meaningful units (for example three or four groups, ideally linked to something familiar such as a year or a date) and explains that short-term memory seems limited in the number of units it holds, not the number of digits, so fewer, larger chunks fit. For the second part, it reports the learner's spans honestly and interprets them: a span near seven fits Miller's rough figure for an ordinary test, while Cowan's three to five chunks applies when rehearsal and chunking are controlled, which the exercise did not do."
+  },
+  "cards": [
+    { "id": "c1", "front": "What did Miller (1956) propose?", "back": "People handle roughly seven items at a time across many tasks, and chunking increases effective capacity." },
+    { "id": "c2", "front": "What is chunking?", "back": "Grouping items into larger meaningful units." },
+    { "id": "c3", "front": "What did Cowan (2001) argue?", "back": "With chunking and rehearsal controlled, short-term memory holds about three to five chunks." },
+    { "id": "c4", "front": "What is the information-processing metaphor?", "back": "Treating the mind as a system that takes in, stores, transforms and outputs information. A tool for building models, not a claim that brains are computers." },
+    { "id": "c5", "front": "Who wrote Cognitive Psychology (1967)?", "back": "Ulric Neisser. OpenStax calls it the first cognitive psychology textbook." },
+    { "id": "c6", "front": "What did Tolman (1948) argue?", "back": "Rats form cognitive maps (inner representations of space), not just stimulus-response chains." },
+    { "id": "c7", "front": "What date did Miller later recall as the birth of cognitive science?", "back": "11 September 1956, the second day of a symposium on information theory at MIT. A retrospective origin date." },
+    { "id": "c8", "front": "Why question the word \"revolution\"?", "back": "The change was gradual and uneven, and behaviourism was never as uniform as the story says (Leahey 1992)." },
+    { "id": "c9", "front": "What is rehearsal, in short-term memory?", "back": "Silently repeating items to keep them in mind." }
+  ],
+  "reflection": "Where in your life do you already chunk without thinking: phone numbers, passwords, music, a sport? What would happen if you had to hold the same information as separate pieces?",
+  "deeper": [
+    { "kind": "Paper", "title": "Miller (1956), The magical number seven, plus or minus two", "url": "https://psychclassics.yorku.ca/Miller/", "why": "Free, short and witty. One of the most cited papers in psychology." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, section 1.2: History of psychology", "url": "https://openstax.org/books/psychology-2e/pages/1-2-history-of-psychology", "why": "Free. Says the cognitive revolution grew from linguistics, neuroscience and computer science, and mentions Neisser's 1967 textbook." },
+    { "kind": "Lecture", "title": "Open Yale PSYC 110, lecture 4: Foundations: Skinner", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-4", "why": "Covers the criticisms of behaviourism that fed into the shift (Tolman's cognitive maps, Chomsky). No free lecture on the cognitive revolution itself was found." }
+  ]
+}

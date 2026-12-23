@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Logical behaviourism says that:",
+      "options": [
+        "Mental words refer to hidden inner objects",
+        "Talk about mental states is really talk about behaviour and dispositions to behave",
+        "Only the brain exists",
+        "Psychologists should study only what they can observe"
+      ],
+      "answer": 1,
+      "explain": "Logical behaviourism is a claim about meaning. The last option is methodological behaviourism, a research policy in psychology, which is a different idea."
+    },
+    {
+      "id": "q2",
+      "q": "Which problem helped sink logical behaviourism?",
+      "options": [
+        "An experiment in 1956 refuted it",
+        "It denied that the brain exists",
+        "A person can be in pain and hide it, and behaviour lists keep needing other mental states",
+        "It was too friendly to dualism"
+      ],
+      "answer": 2,
+      "explain": "Hidden pain shows pain is not just behaviour, and definitions like \"winces unless she wants to hide it\" bring other mental states back in, so the analysis goes in circles."
+    },
+    {
+      "id": "q3",
+      "q": "Why did Place compare \"a sensation is a brain process\" with \"lightning is an electrical discharge\"?",
+      "options": [
+        "To show that both are true by the meaning of the words",
+        "To show that sensations are electrical",
+        "To show that lightning is a mental event",
+        "To show that an identity can be a discovery, not a matter of definition"
+      ],
+      "answer": 3,
+      "explain": "Nobody learned what lightning is by analysing the word. Place suggested that what sensations are could likewise be discovered."
+    },
+    {
+      "id": "q4",
+      "q": "How does type identity differ from token identity?",
+      "options": [
+        "Type identity says each kind of mental state is one kind of brain state; token identity says only that each particular mental event is some physical event",
+        "Type identity is about humans and token identity is about animals",
+        "Type identity is a form of dualism",
+        "Token identity denies that mental events cause anything"
+      ],
+      "answer": 0,
+      "explain": "Type identity matches kinds with kinds. Token identity is weaker: it allows the same kind of mental state to be realised by different kinds of brain state."
+    },
+    {
+      "id": "q5",
+      "q": "In the causal-closure argument, which step does an interactionist dualist like Descartes reject?",
+      "options": [
+        "That mental events cause physical events",
+        "That every physical event has a sufficient physical cause",
+        "That mental events exist",
+        "That the conclusion follows"
+      ],
+      "answer": 1,
+      "explain": "The interactionist thinks the mind adds causes that physics does not contain, so physics is not causally closed. An epiphenomenalist would instead reject the first step."
+    }
+  ],
+  "written": {
+    "prompt": "Lay out the causal-closure argument for physicalism in three or four sentences. Then name one step a dualist might reject, and give the standard reply to that move.",
+    "guidance": "A good answer states the steps: mental events cause physical events; every physical event has a sufficient physical cause; events are not systematically caused twice over; so mental events are physical. It then picks one move, for example rejecting closure (reply: the quantum gap is doubted by most physicists and philosophers), rejecting mental causation (epiphenomenalism; reply: then our talk about experience is unexplained), or accepting overdetermination (reply: Kim's worry that the non-physical cause does no work)."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is physicalism?", "back": "The view that everything is physical, or depends on the physical." },
+    { "id": "c2", "front": "Who wrote The Concept of Mind, and when?", "back": "Gilbert Ryle, 1949. By the standard account he accused Descartes of a \"category mistake\"." },
+    { "id": "c3", "front": "What is logical behaviourism?", "back": "The view that mental talk is talk about behaviour and dispositions to behave." },
+    { "id": "c4", "front": "What is the identity theory, in one line?", "back": "Mental states are brain states, a fact discovered empirically, not known from the meaning of words." },
+    { "id": "c5", "front": "Who developed the identity theory?", "back": "U. T. Place (1956), Herbert Feigl (1958) and J. J. C. Smart (1959)." },
+    { "id": "c6", "front": "How does Occam's razor feature in Smart's argument?", "back": "If brain processes suffice, do not posit extra non-physical sensations, which would be unexplained \"nomological danglers\"." },
+    { "id": "c7", "front": "Type versus token identity?", "back": "Type: each kind of mental state is one kind of brain state. Token: each particular mental event is some physical event." },
+    { "id": "c8", "front": "What are the steps of the causal-closure argument?", "back": "Mental events cause physical events; every physical event has a sufficient physical cause; no systematic overdetermination; so mental events are physical." },
+    { "id": "c9", "front": "What is eliminative materialism?", "back": "The view (Paul and Patricia Churchland) that folk categories like belief and desire may be abandoned as false, like phlogiston." }
+  ],
+  "reflection": "Think of the last strong feeling you had, such as anger or relief. If someone showed you a scan of your brain at that moment, would you say the scan showed the feeling itself, or only its traces? What, if anything, would seem to be left out?",
+  "deeper": [
+    { "kind": "Paper", "title": "Place (1956), Is consciousness a brain process?", "url": "https://doi.org/10.1111/j.2044-8295.1956.tb00560.x", "why": "Short, clear and the origin of the identity theory." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, The Mind/Brain Identity Theory", "url": "https://plato.stanford.edu/entries/mind-identity/", "why": "Covers the objections and replies; read as an overview." },
+    { "kind": "Lecture", "title": "Open Yale Courses PHIL 176, Death (Shelly Kagan), Lecture 2: The Nature of Persons: Dualism vs. Physicalism", "url": "https://oyc.yale.edu/philosophy/phil-176/lecture-2", "why": "A free lecture with video and transcript; not watched for this course, so its fit is judged from the title." },
+    { "kind": "Text", "title": "MIT OpenCourseWare 24.09, session 10: From behaviorism to the identity theory", "url": "https://ocw.mit.edu/courses/24-09-minds-and-machines-fall-2011/resources/mit24_09f11_lec10/", "why": "Lecture notes (text only, not video) that walk from behaviourism to identity theory." }
+  ]
+}

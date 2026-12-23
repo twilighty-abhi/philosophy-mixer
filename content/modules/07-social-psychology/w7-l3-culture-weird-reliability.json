@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What does the WEIRD critique (Henrich, Heine and Norenzayan 2010) claim?",
+      "options": [
+        "That findings from Western samples are always wrong for other societies",
+        "That most behavioural science studies people from Western, Educated, Industrialised, Rich and Democratic societies, who are often unusual, so findings cannot be assumed universal",
+        "That psychology should only study non-Western people",
+        "That cultural differences only affect social behaviour, not perception or reasoning"
+      ],
+      "answer": 1,
+      "explain": "The claim is about generalisation, not error. The review covers domains as basic as visual perception and spatial reasoning, so even those cannot be assumed to be the same everywhere."
+    },
+    {
+      "id": "q2",
+      "q": "In the Open Science Collaboration (2015), the share of 'successful' replications ranged from 36% to 68%. Why?",
+      "options": [
+        "Different teams made different mistakes",
+        "The figures come from different years",
+        "Some studies were counted twice",
+        "Success was defined in different ways: significance, overlap of effect sizes, the teams' judgement, or combining original and replication data"
+      ],
+      "answer": 3,
+      "explain": "36% were significant on their own, 39% were judged replicated, 47% had the original effect inside the replication's 95% confidence interval, and 68% were significant when the data were combined. Each answers a slightly different question."
+    },
+    {
+      "id": "q3",
+      "q": "Which two effects did not replicate in Many Labs 1?",
+      "options": [
+        "Flag priming and currency priming",
+        "Mere exposure and intergroup contact",
+        "Anchoring and the bystander effect",
+        "All thirteen effects failed"
+      ],
+      "answer": 0,
+      "explain": "Ten of the 13 effects replicated consistently, imagined contact had weak support, and flag priming and currency priming did not replicate."
+    },
+    {
+      "id": "q4",
+      "q": "In Many Labs 2, what happened to the median effect size?",
+      "options": [
+        "It stayed about the same",
+        "It doubled",
+        "It fell from d = 0.60 in the originals to d = 0.15 in the replications",
+        "It became negative"
+      ],
+      "answer": 2,
+      "explain": "15 of 28 findings (54%) were significant in the original direction, 21 had smaller effects than the originals, and the median effect fell to about a quarter of its original size."
+    },
+    {
+      "id": "q5",
+      "q": "A news article reports a single, small study of 40 students showing a surprising social effect. Which question from this lesson matters least for judging it?",
+      "options": [
+        "Has an independent team replicated it?",
+        "Was it preregistered?",
+        "Who were the participants?",
+        "How famous is the lead researcher?"
+      ],
+      "answer": 3,
+      "explain": "Sample size, preregistration, independent replication, effect size, the population and how lifelike the task is all bear on whether to believe it. Fame does not."
+    }
+  ],
+  "written": {
+    "prompt": "Choose one finding from this module that you would put in the 'trust' list and one you would put in the 'hold loosely' list. For each, explain your placement using at least three of the six questions for judging a claim.",
+    "guidance": "A good answer names findings that match the lesson's lists (for example mere exposure or intergroup contact to trust; stereotype threat, induced-compliance dissonance or the Stanford prison experiment to hold loosely) and cites their replication status. It applies questions such as sample size, preregistration, independent replication, effect size, who the participants were, and whether the task resembles real life, and it notes that even the 'trust' list is provisional."
+  },
+  "cards": [
+    { "id": "c1", "front": "What does WEIRD stand for?", "back": "Western, Educated, Industrialised, Rich and Democratic." },
+    { "id": "c2", "front": "What is the main point of the WEIRD critique?", "back": "Most samples come from WEIRD societies, which are often statistically unusual, so findings cannot be assumed to hold for all humans." },
+    { "id": "c3", "front": "What is a replication?", "back": "An attempt to repeat a study, usually with new participants, to see if the same result appears." },
+    { "id": "c4", "front": "Open Science Collaboration (2015): headline results?", "back": "100 replications. 36% significant, against 97% of originals. Replication effects about half the size." },
+    { "id": "c5", "front": "Many Labs 1 (2014): results?", "back": "13 effects, 36 samples, 6,344 people. 10 replicated, imagined contact weak, flag and currency priming failed." },
+    { "id": "c6", "front": "Many Labs 2 (2018): results?", "back": "28 findings, 125 samples, 15,305 people. 15 (54%) significant in the original direction; median d fell from 0.60 to 0.15." },
+    { "id": "c7", "front": "What is preregistration?", "back": "Writing down hypotheses and the analysis plan before collecting data." },
+    { "id": "c8", "front": "Which module findings are on the 'hold loosely' list?", "back": "Stereotype threat, induced-compliance dissonance, Milgram's obedience findings, IAT predictive claims, the Stanford prison experiment." },
+    { "id": "c9", "front": "Which popular claims should be discarded?", "back": "'38 witnesses did nothing', 'everyone obeys', and 'the Stanford prison experiment shows situations make people evil'." }
+  ],
+  "reflection": "Think of a psychology 'fact' you believed before this course, perhaps one you have repeated to others. Run it through the six questions. Would it go on the trust, hold loosely or discard list?",
+  "deeper": [
+    { "kind": "Paper", "title": "Open Science Collaboration (2015), Estimating the reproducibility of psychological science", "url": "https://doi.org/10.1126/science.aac4716", "why": "The landmark replication project. The abstract alone gives all the headline figures." },
+    { "kind": "Chapter", "title": "Noba, The Replication Crisis in Psychology (Diener and Biswas-Diener)", "url": "https://nobaproject.com/modules/the-replication-crisis-in-psychology", "why": "A free textbook chapter on the 2015 project. It does not cover Many Labs or WEIRD." },
+    { "kind": "Book", "title": "Henrich (2020), The WEIRDest People in the World", "why": "A book-length version of the argument about WEIRD societies. No free copy was checked." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC, Lecture 23: Social Psychology II", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/social-psychology-ii/", "why": "Includes a video chapter on cultural psychology. No free lecture on WEIRD samples or Many Labs was found." }
+  ]
+}

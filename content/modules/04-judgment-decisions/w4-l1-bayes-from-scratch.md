@@ -40,6 +40,18 @@ Now count the positive tests. There are 9 real cases plus 90 false alarms, which
 
 The test did not fail. It caught almost everyone who had the condition. The problem is the size of the two groups. A small false-alarm rate applied to a big healthy group produces more positives than a high catch rate applied to a small sick group. This is why the prior, often called the **base rate**, matters so much.
 
+## The same sum in Bayes' words
+
+Now map the counts back onto the three words, so you can see that you have just used Bayes' rule.
+
+1. **Prior.** Before the test, 10 in 1,000 people have the condition: 1%.
+2. **Likelihood.** A positive result is very likely if you have the condition (9 of 10) and much less likely if you do not (90 of 990, about 9%). The ratio between those two is what makes a positive result evidence at all.
+3. **Posterior.** After a positive result, you are in the group of 99. Of those, 9 have the condition, so your belief should move from 1% to about 9%.
+
+Notice what happened. The evidence moved the belief a long way, from 1% to about 9%, roughly nine times higher. But it did not move it anywhere near 90%, because it started so low. A strong piece of evidence applied to a small prior still gives a modest posterior.
+
+The rustle in the grass works the same way. A rustle is more likely if there is a snake than if there is not, so it should raise your worry. But if snakes are rare, most rustles are still the wind. A second clue, such as a hiss, would multiply the evidence again.
+
 Play with the numbers below. Start with "Rare: 1 in 100", then press "Show only positive tests" to see who is left. Then make the condition common and watch the answer change, with the test itself untouched.
 
 ```viz bayes-icon-array
@@ -59,7 +71,7 @@ Fact: It depends on how common the condition is and how often the test gives fal
 
 When you hear "the test catches 90% of cases", that number is vivid and feels like the answer. The base rate is abstract and easy to ignore. Counting people brings it back into view, because you have to say out loud how big each group is.
 
-Gerd Gigerenzer and Ulrich Hoffrage tested this idea directly.
+Gigerenzer and Hoffrage tested this idea directly.
 
 ```study
 {"who": "Gigerenzer and Hoffrage", "year": "1995", "title": "How to improve Bayesian reasoning without instruction: frequency formats. Psychological Review, 102(4)", "method": "Students solved Bayesian problems like the test example. The same problems were written either as probabilities (percentages and conditional probabilities) or as natural frequencies (counts such as 9 out of 10). Answers counted as Bayesian only if both the reasoning and the result were right.", "sample": "60 students, each answering 15 problems.", "result": "Bayesian reasoning appeared in 46% of answers in the standard frequency format and 50% in the short frequency format, against 16% in the standard probability format and 28% in the short probability format.", "status": "replicated", "statusNote": "Yes, with conditions. A meta-analysis of 35 articles and 226 performance estimates (McDowell and Jacobs 2017) supports a natural-frequency advantage, though its size depends on other features of the task.", "href": "https://doi.org/10.1037/0033-295X.102.4.684"}

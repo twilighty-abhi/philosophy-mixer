@@ -32,6 +32,16 @@ Myth: A test that is 90% accurate gives you 90% certainty.
 Fact: How much a positive result means depends on how common the condition is. A test that catches 90% of cases can still be wrong about most of the people it flags if the condition is rare.
 ```
 
+## Same test, different people
+
+Because PPV depends on prevalence, the same test can mean very different things in different groups. Take the same mammogram, with the same sensitivity and false-alarm rate, and imagine, hypothetically, a group of 1,000 women in which 1 in 10 has cancer instead of 1 in 100.
+
+- 100 have cancer, and the test catches 90 of them.
+- 900 do not, and 9% of them, 81 women, get a false alarm.
+- So 171 test positive, and 90 of them have cancer: just over half.
+
+Nothing about the machine changed. Only the group did. This is why a positive result means more when a test is used in a group where the condition is common than when it is used to screen everyone, and why the first question to ask about any result is "how common is this in people like me?"
+
 ## The same problem, two ways
 
 Below is the mammography problem in two formats. Answer version A first, honestly, before you look at version B.

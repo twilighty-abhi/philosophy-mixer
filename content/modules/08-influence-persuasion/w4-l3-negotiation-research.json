@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What does BATNA stand for, and why does it matter?",
+      "options": [
+        "Best alternative to a negotiated agreement: a stronger one lets you walk away, which gives you bargaining power",
+        "Basic agreement terms and number of attempts: it sets how long talks can last",
+        "Bargaining anchor that needs adjusting: it is the first offer in a negotiation",
+        "Best available tactic for negotiating aggressively: it decides who opens"
+      ],
+      "answer": 0,
+      "explain": "Your BATNA is what you will do if no deal is reached. The better it is, the less you need this particular deal."
+    },
+    {
+      "id": "q2",
+      "q": "Two flatmates argue over who gets the bigger room. One cares most about space; the other cares most about being near the bathroom and paying less rent. They agree that one takes the big room and pays a larger share of the rent. What kind of bargaining is this?",
+      "options": [
+        "Distributive, because they split a fixed amount",
+        "Integrative, because they traded things they valued differently",
+        "Anchoring, because one of them spoke first",
+        "Obstruction, because one made the task harder"
+      ],
+      "answer": 1,
+      "explain": "They created value by trading on differences in what each cared about. That is integrative bargaining, the kind perspective-taking helps uncover."
+    },
+    {
+      "id": "q3",
+      "q": "According to Galinsky and Mussweiler (2001), what removed the first mover's advantage?",
+      "options": [
+        "Refusing to respond to the first offer at all",
+        "Making the negotiation happen by e-mail instead of face to face",
+        "Responding with a figure just below the first offer",
+        "The receiver thinking about the opponent's alternatives, the opponent's reservation price or their own target"
+      ],
+      "answer": 3,
+      "explain": "Focusing on information that contradicts the anchor eliminated the advantage. Their experiments included both face-to-face and e-mail negotiations."
+    },
+    {
+      "id": "q4",
+      "q": "What did Galinsky, Maddux, Gilin and White (2008) find about perspective-taking and empathy?",
+      "options": [
+        "Both helped equally",
+        "Empathy helped more than perspective-taking",
+        "Perspective-taking helped negotiators find hidden agreements and claim value; empathy helped much less and sometimes hurt",
+        "Neither made any difference"
+      ],
+      "answer": 2,
+      "explain": "Understanding the other side's situation helped; sharing their feelings was not nearly as advantageous and at times was detrimental to finding a deal and to individual profit."
+    },
+    {
+      "id": "q5",
+      "q": "What did Mazei and colleagues' (2015) meta-analysis find about gender and negotiation outcomes?",
+      "options": [
+        "There is no average difference",
+        "Men did better on average, but the gap shrank with experience, information and negotiating for others, and could reverse",
+        "Women did better on average in every condition",
+        "Men did better on average, and the gap was the same in every condition"
+      ],
+      "answer": 1,
+      "explain": "Across 123 effect sizes (N = 10,888), the average favoured men, but context changed the size of the gap a great deal, and under some conditions it reversed."
+    }
+  ],
+  "written": {
+    "prompt": "You are about to ask for a pay rise or negotiate the price of something important. Plan it using this lesson: state your BATNA and reservation point, explain whether you would make the first offer and why, and describe what you would do if the other side opened first with a number far from yours.",
+    "guidance": "A good answer names a concrete BATNA and reservation point; argues for opening first if well informed, citing the first-offer advantage found by Galinsky and Mussweiler (2001), and perhaps a precise rather than round figure (Mason and colleagues 2013); explains that if the other side opens, the defence is to focus on one's own target and the other side's alternatives and reservation price, which removed the advantage in experiments; and mentions perspective-taking to find trades, with the caveat that most of this evidence comes from lab studies with students."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is distributive negotiation?", "back": "Splitting a fixed amount: one side's gain is the other's loss." },
+    { "id": "c2", "front": "What is integrative negotiation?", "back": "Expanding what is available by trading things each side values differently." },
+    { "id": "c3", "front": "What is a BATNA?", "back": "Best alternative to a negotiated agreement: what you do if no deal is reached." },
+    { "id": "c4", "front": "What is a reservation point?", "back": "The worst deal you would still accept." },
+    { "id": "c5", "front": "Galinsky and Mussweiler (2001) main finding?", "back": "Whoever makes the first offer tends to get the better outcome; first offers anchor final prices." },
+    { "id": "c6", "front": "How do you remove a first offer's pull, according to Galinsky and Mussweiler?", "back": "Think about your own target, or the other side's alternatives or reservation price." },
+    { "id": "c7", "front": "Mason and colleagues (2013) on precise offers?", "back": "Precise first offers draw smaller counteroffer adjustments than round ones; precise offerers seem better informed." },
+    { "id": "c8", "front": "Perspective-taking versus empathy in negotiation (Galinsky and colleagues 2008)?", "back": "Perspective-taking (understanding their view) helped create and claim value; empathy (sharing feelings) helped less and sometimes hurt." },
+    { "id": "c9", "front": "Mazei and colleagues (2015) sample?", "back": "123 effect sizes, N = 10,888." }
+  ],
+  "reflection": "Think of the last time you accepted someone else's opening number, for a price, a deadline or a salary. What would you have needed to know beforehand to answer with a number of your own?",
+  "deeper": [
+    { "kind": "Paper", "title": "Galinsky and Mussweiler (2001), First offers as anchors", "url": "https://doi.org/10.1037/0022-3514.81.4.657", "why": "The core first-offer study." },
+    { "kind": "Book", "title": "Fisher and Ury, Getting to Yes (1981), chapters on interests and options", "url": "https://openlibrary.org/works/OL1837566W", "why": "The classic principled-negotiation framework. No free legal copy was confirmed." },
+    { "kind": "Text", "title": "Harvard Program on Negotiation", "url": "https://www.pon.harvard.edu/", "why": "Free practitioner articles from a leading research centre, including a summary of the precise-offers research. No free university lecture on negotiation was found." }
+  ]
+}

@@ -9,12 +9,12 @@ type Tx = {
   id: string;
   name: string;
   cls: Cls;
-  effect: "excites" | "inhibits" | "depends on the receptor";
+  effect: "excites" | "inhibits" | "depends on the receptor" | "not covered";
   roles: string[];
   where?: string;
   receptors?: string;
   drugs?: string;
-  clinical: string;
+  clinical?: string;
   slogan?: { says: string; better: string };
   modulator?: boolean;
 };
@@ -74,34 +74,37 @@ const TX: Tx[] = [
     id: "na",
     name: "Noradrenaline",
     cls: "Monoamine",
-    effect: "depends on the receptor",
+    effect: "not covered",
     roles: ["Increases arousal and alertness", "Supports attention and the stress response"],
-    where: "Released from the locus coeruleus, a small cluster of cells in the brainstem.",
-    clinical: "Part of the body's stress response, covered later in the course.",
+    where: "Released from the locus coeruleus.",
     modulator: true,
   },
   {
     id: "endo",
     name: "Endorphins",
     cls: "Neuropeptide",
-    effect: "depends on the receptor",
+    effect: "not covered",
     roles: ["Opioid peptides that reduce pain"],
-    drugs: "Mimicked by morphine and heroin.",
-    clinical: "The body's own versions of the opioid drugs.",
+    drugs: "Mimicked by morphine and heroin, which act on the same system.",
   },
   {
     id: "oxt",
     name: "Oxytocin and vasopressin",
     cls: "Neuropeptide",
-    effect: "depends on the receptor",
+    effect: "not covered",
     roles: ["Roles in birth, bonding and water balance"],
-    clinical: "Oxytocin acts in birth; vasopressin in water balance.",
     slogan: { says: "The love hormone, or the trust chemical", better: "The simplest finding, that a nasal spray of oxytocin raises trust, has not replicated well, and large genetic studies found no consistent link." },
   },
 ];
 
 const CLASSES: (Cls | "All")[] = ["All", "Amino acid", "Monoamine", "Acetylcholine", "Neuropeptide"];
-const EFFECT_COLOUR = { excites: C.good, inhibits: C.bad, "depends on the receptor": C.b };
+const EFFECT_COLOUR = { excites: C.good, inhibits: C.bad, "depends on the receptor": C.b, "not covered": C.soft };
+const EFFECT_LABEL = {
+  excites: "Mainly excites",
+  inhibits: "Mainly inhibits",
+  "depends on the receptor": "Excites or inhibits, depending on the receptor",
+  "not covered": "Its effect on the receiving cell is not covered here",
+};
 
 export function TransmitterExplorer() {
   const [cls, setCls] = useState<Cls | "All">("All");
@@ -130,7 +133,7 @@ export function TransmitterExplorer() {
         ))}
       </div>
       <div className="mt-4 grid gap-4 sm:grid-cols-[12rem_1fr]">
-        <div className="flex flex-col gap-1" role="list" aria-label="Transmitters">
+        <div className="flex flex-col gap-1">
           {list.map((t) => (
             <button
               key={t.id}
@@ -154,7 +157,7 @@ export function TransmitterExplorer() {
           </p>
           <p className="mt-2">
             <span className="font-medium" style={{ color: EFFECT_COLOUR[tx.effect] }}>
-              {tx.effect === "depends on the receptor" ? "Excites or inhibits, depending on the receptor" : tx.effect === "excites" ? "Mainly excites" : "Mainly inhibits"}
+              {EFFECT_LABEL[tx.effect]}
             </span>
           </p>
           <ul className="mt-2 list-disc space-y-1 pl-5">
@@ -175,10 +178,12 @@ export function TransmitterExplorer() {
               {tx.drugs}
             </p>
           )}
-          <p className="mt-2">
-            <span className="text-muted">Clinical link: </span>
-            {tx.clinical}
-          </p>
+          {tx.clinical && (
+            <p className="mt-2">
+              <span className="text-muted">Clinical link: </span>
+              {tx.clinical}
+            </p>
+          )}
           {tx.slogan && (
             <div className="mt-3 rounded-md border border-line p-3">
               <p>
@@ -198,7 +203,7 @@ export function TransmitterExplorer() {
             <svg viewBox="0 0 12 12" className="h-3 w-3" aria-hidden="true">
               <circle cx="6" cy="6" r="5" fill={c} />
             </svg>
-            {k === "depends on the receptor" ? "excites or inhibits, by receptor" : `mainly ${k}`}
+            {k === "depends on the receptor" ? "excites or inhibits, by receptor" : k === "not covered" ? "effect not covered here" : `mainly ${k}`}
           </span>
         ))}
       </div>

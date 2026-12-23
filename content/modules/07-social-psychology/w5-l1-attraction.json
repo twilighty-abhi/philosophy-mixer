@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What does the newer meta-analysis of mere exposure (Montoya and colleagues 2017) add to the simple rule \"more exposure, more liking\"?",
+      "options": [
+        "Exposure has no effect on liking at all",
+        "Liking tends to rise and then level off or fall with many repetitions, depending on the stimulus and procedure",
+        "Liking rises without limit as exposure increases",
+        "Exposure only works for faces, not for objects"
+      ],
+      "answer": 1,
+      "explain": "Across 268 curve estimates, liking followed an inverted U: up at first, then levelling off or falling. The shape depended on stimulus type, exposure time and how ratings were taken."
+    },
+    {
+      "id": "q2",
+      "q": "In Montoya, Horton and Kirchner's meta-analysis, which kind of similarity predicted attraction at every stage of a relationship?",
+      "options": [
+        "Actual similarity in measured traits",
+        "Similarity in physical attractiveness",
+        "Neither kind",
+        "Perceived similarity"
+      ],
+      "answer": 3,
+      "explain": "Perceived similarity predicted attraction at all stages. Actual similarity mattered when people had not interacted or had only brief contact, and its effect in existing relationships was not significant."
+    },
+    {
+      "id": "q3",
+      "q": "In Eastwick and Finkel's speed-dating study, what happened to the sex differences people reported in their stated preferences?",
+      "options": [
+        "They showed up even more strongly at the event",
+        "They did not appear in how real partners' attractiveness and earning prospects related to interest",
+        "They reversed: women cared more about looks at the event",
+        "The study did not measure stated preferences"
+      ],
+      "answer": 1,
+      "explain": "Before the event, men said they valued attractiveness more and women earning prospects. At the event, those traits related to interest in the same way for both sexes, and stated ideals did not predict desire."
+    },
+    {
+      "id": "q4",
+      "q": "Joel, Eastwick and Finkel (2017) used more than 100 self-report measures to predict romantic desire. What could their models not predict?",
+      "options": [
+        "The unique chemistry between two particular people",
+        "How much a person desires others in general",
+        "How much a person is desired by others in general",
+        "Anything at all"
+      ],
+      "answer": 0,
+      "explain": "The models predicted 4% to 18% of a person's general desire for others and 7% to 27% of how desired they were, but none of the pair-specific part."
+    },
+    {
+      "id": "q5",
+      "q": "Which statement about the evidence in this lesson is most accurate?",
+      "options": [
+        "Bornstein's figures of 208 experiments and r = .26 were confirmed directly from the paper",
+        "The Westgate housing study was read in full for this lesson",
+        "The Eastwick and Finkel result has been partly supported by a direct replication with 307 participants",
+        "Reciprocity of liking was tested in a study reviewed in this lesson"
+      ],
+      "answer": 2,
+      "explain": "Selterman and colleagues (2015) found no gender difference in how partners' traits related to interest. Bornstein's figures and the Westgate details come from secondary summaries, and reciprocity was not checked."
+    }
+  ],
+  "written": {
+    "prompt": "Why might the preferences people state before meeting someone fail to predict whom they are actually attracted to? Give two possible reasons and connect each to evidence from this lesson.",
+    "guidance": "A good answer describes the Eastwick and Finkel result (stated ideals did not predict desire, and stated sex differences did not appear in real interest) and the Joel and colleagues result (profiles predicted none of the pair-specific chemistry). It offers reasons such as: people may describe what they think they should want, or what is socially expected, rather than what moves them; attraction in the moment depends on the interaction and on perceived similarity, which only appears once people meet; and much of what matters is unique to the pair, so no list of traits can capture it. It treats these reasons as possibilities rather than findings."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is propinquity?", "back": "Physical nearness, which predicts who becomes friends or partners." },
+    { "id": "c2", "front": "What is the mere exposure effect?", "back": "Repeated exposure to something tends to increase liking for it (Zajonc 1968)." },
+    { "id": "c3", "front": "What shape did Montoya and colleagues (2017) find for exposure and liking?", "back": "An inverted U: liking rises, then levels off or falls with many repetitions." },
+    { "id": "c4", "front": "Actual against perceived similarity: which predicts attraction in existing relationships?", "back": "Perceived similarity. Actual similarity's effect in existing relationships was not significant (Montoya, Horton and Kirchner 2008)." },
+    { "id": "c5", "front": "What is the matching hypothesis, and how well supported is it?", "back": "People pair with partners of similar attractiveness. Mixed support." },
+    { "id": "c6", "front": "Eastwick and Finkel (2008): did stated ideals predict desire at speed dating?", "back": "No. And stated sex differences did not appear in how real partners' traits related to interest." },
+    { "id": "c7", "front": "What could profile measures predict in Joel, Eastwick and Finkel (2017), and what not?", "back": "4-18% of general desire for others and 7-27% of being desired; none of pair-specific chemistry." },
+    { "id": "c8", "front": "Bornstein's (1989) mere exposure meta-analysis: size and effect?", "back": "208 experiments and r about .26. Both figures come from a secondary summary and were not confirmed against the paper." }
+  ],
+  "reflection": "Think of two close friends or partners in your life. How did you first meet them, and how much did nearness and repeated contact play a part? Did they match the kind of person you would have described in advance?",
+  "deeper": [
+    { "kind": "Paper", "title": "Eastwick and Finkel (2008), Sex differences in mate preferences revisited", "url": "https://doi.org/10.1037/0022-3514.94.2.245", "why": "The speed-dating study at the heart of this lesson." },
+    { "kind": "Chapter", "title": "Noba, Attraction and Beauty (Franklin and Zebrowitz)", "url": "https://nobaproject.com/modules/attraction-and-beauty", "why": "A free chapter covering mere exposure and matching on attractiveness. It does not cover proximity or speed dating." },
+    { "kind": "Lecture", "title": "Open Yale PSYC 110, Lecture 9: Love (guest Peter Salovey)", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-9", "why": "Covers proximity, similarity, familiarity and attractiveness. It also presents the rickety-bridge study, which failed to replicate, so treat that part sceptically. The page offers a transcript, audio and slides." }
+  ]
+}

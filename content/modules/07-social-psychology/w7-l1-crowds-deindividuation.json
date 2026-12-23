@@ -1,0 +1,83 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What kind of evidence was Le Bon's 1895 account of the irrational crowd based on?",
+      "options": [
+        "Laboratory experiments with groups",
+        "None in the modern sense: it was an essay, not an empirical study",
+        "A meta-analysis of crowd studies",
+        "Video recordings of riots"
+      ],
+      "answer": 1,
+      "explain": "The Crowd was an essay. It was highly influential, but it did not measure anything, which is why later researchers tried to test its ideas."
+    },
+    {
+      "id": "q2",
+      "q": "What did Postmes and Spears' (1998) review find about deindividuation?",
+      "options": [
+        "Strong, consistent evidence that anonymity makes people antisocial",
+        "That anonymity has no effect on behaviour",
+        "That only children are affected by anonymity",
+        "Little consistent support for antisocial effects; people in anonymous groups tended to follow the local norm"
+      ],
+      "answer": 3,
+      "explain": "Anonymity did not simply unleash bad behaviour. It made people follow situation-specific norms, whether those pointed towards aggression or towards helping."
+    },
+    {
+      "id": "q3",
+      "q": "An anonymous online group is organising volunteers to help after a flood. What does the SIDE model predict about anonymity in this group?",
+      "options": [
+        "It will strengthen identification with the group and its helpful norm",
+        "It will make members more likely to behave antisocially",
+        "It will have no effect because the group is online",
+        "It will make members ignore the group's norms"
+      ],
+      "answer": 0,
+      "explain": "SIDE says anonymity shifts attention from the individual to the group, so group norms guide behaviour more strongly. Here the norm is helping, so anonymity should strengthen it."
+    },
+    {
+      "id": "q4",
+      "q": "Why is the word 'limits' important in Reicher's (1984) study of the St Pauls riot?",
+      "options": [
+        "Because the riot was limited to a few people",
+        "Because the police limited the crowd's movement",
+        "Because a mindless crowd should do anything, yet this crowd's actions stopped at points that reflected its shared identity",
+        "Because the study had a limited sample"
+      ],
+      "answer": 2,
+      "explain": "Limits that make sense in terms of who the crowd thinks it is are hard to square with the idea of a crowd that has lost its mind."
+    },
+    {
+      "id": "q5",
+      "q": "How strong is the evidence that people in disasters usually help each other rather than panic, based on this lesson?",
+      "options": [
+        "Very strong: many large experiments agree",
+        "Suggestive: one qualitative interview study of 21 survivors of 11 emergencies supports it",
+        "There is no evidence at all",
+        "It has been disproved"
+      ],
+      "answer": 1,
+      "explain": "Drury, Cocking and Reicher (2009) found broad support for solidarity over panic, but it is a small qualitative study, so the conclusion is supported but not strongly."
+    }
+  ],
+  "written": {
+    "prompt": "A city council is planning how to police a large protest. One official says: \"Crowds lose their minds, so we should treat the whole crowd as a threat from the start.\" Using the research in this lesson, explain what is wrong with the assumption behind this, and say how certain the evidence is.",
+    "guidance": "A good answer traces the assumption to Le Bon's essay and notes it was not based on data. It explains that the deindividuation review found anonymous groups tend to follow local norms rather than becoming antisocial, and that the St Pauls case showed crowd action with limits linked to shared identity. It describes the ESIM claim that treating a whole crowd as dangerous can change its identity and escalate conflict, while saying plainly that this part was not confirmed from the paper for this lesson and that the case for identity-based policing was not tested in the sources here."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is deindividuation?", "back": "The proposal that anonymity and group immersion lower self-awareness and weaken inner restraints, so people act more extremely." },
+    { "id": "c2", "front": "What was Le Bon's view of crowds (1895)?", "back": "As usually summarised: people in crowds lose rational control, become suggestible and impulsive, and follow a 'collective mind'. It was an essay, not a study." },
+    { "id": "c3", "front": "What did the Halloween study (Diener and colleagues 1976) find?", "back": "More stealing when children were anonymous and in groups; highest in anonymous groups whose responsibility had been shifted onto the group." },
+    { "id": "c4", "front": "What did Postmes and Spears (1998) find?", "back": "Little consistent evidence that deindividuation causes antisocial behaviour. Anonymous groups tended to follow the local norm." },
+    { "id": "c5", "front": "What does SIDE stand for, and what does it claim?", "back": "Social identity model of deindividuation effects. Anonymity strengthens group identity, so people follow the group's norms more closely." },
+    { "id": "c6", "front": "What is ESIM?", "back": "The elaborated social identity model of crowds, set out by Drury and Reicher, focusing on crowd identity, conflict and collective empowerment." },
+    { "id": "c7", "front": "What did Reicher's study of the 1980 St Pauls riot emphasise?", "back": "That crowd action had limits that reflected the crowd's shared identity, rather than being mindless." },
+    { "id": "c8", "front": "Do people in disasters usually panic?", "back": "One interview study of 21 survivors of 11 emergencies found more solidarity than panic. Suggestive, not definitive." }
+  ],
+  "reflection": "Think of a time you were part of a large crowd: a concert, a match, a protest, a packed station. Did you feel you had lost yourself, or that you had become part of an 'us'? What were the unspoken norms, and how did you know them?",
+  "deeper": [
+    { "kind": "Paper", "title": "Postmes and Spears (1998), Deindividuation and antinormative behavior: a meta-analysis", "url": "https://doi.org/10.1037/0033-2909.123.3.238", "why": "The review that undermined classic deindividuation theory." },
+    { "kind": "Chapter", "title": "Reicher (2001), The psychology of crowd dynamics, in Hogg and Tindale (eds), Blackwell Handbook of Social Psychology: Group Processes", "why": "A chapter on crowd dynamics by the author of the St Pauls study. This citation was not independently checked, and no free copy was found. No free lecture on crowds was found either." }
+  ]
+}

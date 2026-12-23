@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What is a hidden profile?",
+      "options": [
+        "A fake identity used in an experiment",
+        "A situation where the best option only becomes visible when members pool information that each of them holds alone",
+        "A candidate who hides their past",
+        "The secret preference of a group's leader"
+      ],
+      "answer": 1,
+      "explain": "Each member's own facts point the wrong way. Only the combined, unshared facts reveal the best option, which is why groups that talk mainly about shared facts miss it."
+    },
+    {
+      "id": "q2",
+      "q": "What did Lu, Yuan and McLeod's 2012 meta-analysis of 65 studies find?",
+      "options": [
+        "Groups found hidden profiles easily",
+        "Groups discussed unique facts more than shared ones",
+        "Groups mentioned more shared than unique information, and hidden-profile groups were eight times less likely to find the solution than groups with full information",
+        "Hidden profiles only occur in political groups"
+      ],
+      "answer": 2,
+      "explain": "Across 3,189 groups, the pattern Stasser and Titus found held: shared information dominated, and the best answer was much harder to reach."
+    },
+    {
+      "id": "q3",
+      "q": "Which statement describes group polarisation?",
+      "options": [
+        "After discussion, a group moves further in the direction its members already leaned",
+        "A group splits into two opposing camps",
+        "A group always becomes more willing to take risks",
+        "A group settles on the average of its members' views"
+      ],
+      "answer": 0,
+      "explain": "Polarisation is a shift towards the pole the group started nearer. It can go towards caution as well as risk."
+    },
+    {
+      "id": "q4",
+      "q": "What did the 1994 meta-analysis by Mullen and colleagues find about groupthink?",
+      "options": [
+        "Cohesive groups always made worse decisions",
+        "Groupthink was confirmed in every study",
+        "Cohesive groups made better decisions in every condition",
+        "No overall effect of cohesiveness on decision quality, but poorer decisions in cohesive groups with directive leaders or cohesion based on liking"
+      ],
+      "answer": 3,
+      "explain": "The general claim did not hold. Two narrower conditions did show problems. A 1998 review added that most of Janis's theory remained untested."
+    },
+    {
+      "id": "q5",
+      "q": "Why are Janis's case studies weak evidence for groupthink?",
+      "options": [
+        "They were too recent to analyse",
+        "They were chosen after the fact, so signs of excessive agreement may be found without knowing whether successful groups show them too",
+        "They used too many participants",
+        "They were laboratory experiments"
+      ],
+      "answer": 1,
+      "explain": "Picking famous failures and looking for a cause invites confirmation. A fair test compares groups that decided well and badly."
+    }
+  ],
+  "written": {
+    "prompt": "Design a 30-minute meeting process for a team choosing between three suppliers, where different team members have researched different suppliers. Explain in four or five sentences how your process guards against the hidden profile problem and against polarisation.",
+    "guidance": "A good answer collects each person's facts or independent judgement before discussion; explicitly asks for unique information; perhaps assigns someone to argue against the leading option; has the most senior person speak last; and explains why each step helps, linking to Stasser and Titus (shared facts dominate) and to the persuasive-arguments and social-comparison explanations of polarisation. It may note that the evidence for specific procedures was not reviewed here."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is a hidden profile?", "back": "A decision where the best option only appears when members pool the information each holds alone." },
+    { "id": "c2", "front": "What did Stasser and Titus (1985) find?", "back": "Discussion was dominated by shared information and by facts supporting existing preferences; groups chose the candidate most members already favoured." },
+    { "id": "c3", "front": "Hidden-profile meta-analysis (Lu, Yuan and McLeod 2012): key numbers?", "back": "65 studies, 101 effects, 3,189 groups; hidden-profile groups were eight times less likely to find the solution." },
+    { "id": "c4", "front": "What is group polarisation?", "back": "After discussion, a group moves further in the direction its members already leaned." },
+    { "id": "c5", "front": "Two explanations of group polarisation?", "back": "Persuasive arguments and social comparison." },
+    { "id": "c6", "front": "Who described groupthink, and in what book?", "back": "Irving Janis, Victims of Groupthink (1972)." },
+    { "id": "c7", "front": "Main weakness of the evidence for groupthink?", "back": "It rests on case studies chosen after the fact; experimental tests give only partial support." },
+    { "id": "c8", "front": "Under what conditions did cohesion predict poorer decisions (Mullen and colleagues 1994)?", "back": "With a directive leader, and when cohesion was based on members liking each other rather than task commitment." },
+    { "id": "c9", "front": "Main fix for hidden profiles?", "back": "Collect each member's information or judgement independently before discussion starts." }
+  ],
+  "reflection": "Think of the last group decision you were part of that went badly. Was there information someone had that never came up? Was there a leader whose view set the direction early? What one change to how the discussion ran might have helped?",
+  "deeper": [
+    { "kind": "Paper", "title": "Stasser and Titus (1985), Pooling of unshared information in group decision making", "url": "https://doi.org/10.1037/0022-3514.48.6.1467", "why": "The original hidden-profile study." },
+    { "kind": "Book", "title": "Janis (1972), Victims of Groupthink", "url": "https://openlibrary.org/search?q=janis+victims+of+groupthink", "why": "The book that introduced groupthink. Read it alongside the critiques in this lesson." },
+    { "kind": "Video", "title": "Crash Course Psychology #38, Social Influence", "url": "https://thecrashcourse.com/courses/social-influence-crash-course-psychology-38/", "why": "A short video that mentions groupthink. No free lecture on group decision-making was found." }
+  ]
+}

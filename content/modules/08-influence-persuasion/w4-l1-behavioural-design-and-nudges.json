@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which of these is a nudge, in Thaler and Sunstein's sense?",
+      "options": [
+        "A tax on sugary drinks",
+        "A ban on smoking indoors",
+        "Making automatic pension enrolment the default, with an easy way to opt out",
+        "A fine for late tax returns"
+      ],
+      "answer": 2,
+      "explain": "A nudge changes how the choice is presented without forbidding options or changing incentives much. Taxes, bans and fines change incentives or remove options."
+    },
+    {
+      "id": "q2",
+      "q": "After its published correction, what average effect did Mertens and colleagues (2022) report for nudges?",
+      "options": [
+        "d = 0.43 (95% CI 0.38 to 0.48)",
+        "d = 4.3",
+        "Exactly zero",
+        "d = 0.45, unchanged from the original"
+      ],
+      "answer": 0,
+      "explain": "The corrected figure is d = 0.43. The originally published 0.45 was revised after a retracted paper was removed and coding errors fixed. Others then argued the effect shrinks much further after adjusting for publication bias."
+    },
+    {
+      "id": "q3",
+      "q": "What did DellaVigna and Linos (2022) find when they compared nudge-unit trials with academic papers?",
+      "options": [
+        "Nudge units found larger effects than academics",
+        "The two were identical",
+        "Nudge units found no effect at all",
+        "Nudge units averaged about 1.4 percentage points against about 8.7 in academic papers"
+      ],
+      "answer": 3,
+      "explain": "The nudges still worked on average, but much less. Selective publication combined with low statistical power explained about 70% of the gap."
+    },
+    {
+      "id": "q4",
+      "q": "Why did Maier and colleagues (2022) argue there was no evidence for an average nudge effect?",
+      "options": [
+        "They found that the original studies were fraudulent",
+        "After statistically adjusting for publication bias, the average effect was no longer supported",
+        "They ran new experiments that all failed",
+        "They objected to nudging on ethical grounds"
+      ],
+      "answer": 1,
+      "explain": "They re-analysed Mertens's data with robust Bayesian meta-analysis, found strong evidence of publication bias outside the food domain, and after adjustment found no evidence of an average effect, while noting that some nudges may still work."
+    },
+    {
+      "id": "q5",
+      "q": "Which type of nudge had the largest average effect in Mertens and colleagues' corrected analysis?",
+      "options": [
+        "Commitment devices",
+        "Reminders and decision assistance",
+        "Defaults",
+        "Information about the options"
+      ],
+      "answer": 2,
+      "explain": "Defaults averaged d = 0.62, ahead of decision information (0.34), decision assistance (0.28) and commitment (0.23). Changing the structure of the choice beat telling people more."
+    }
+  ],
+  "written": {
+    "prompt": "Name a nudge you have met recently: a default setting, a pre-ticked box, a reminder or a reordered menu. Explain how it works, use the three ethics questions from the lesson to decide whether it served you or the designer, and say how confident you can be that nudges of that type actually change behaviour much.",
+    "guidance": "A good answer identifies the nudge type and mechanism (for a default: inertia, perceived endorsement, effort); applies transparency, endorsement on reflection and whether the nudger gains at the person's expense; and gives a calibrated view of the evidence: defaults are among the strongest nudges, but average nudge effects shrink a lot after publication-bias correction and in real-world nudge-unit trials (about 1.4 points against 8.7 in papers)."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is choice architecture?", "back": "The way a choice is presented: order, defaults, wording, effort." },
+    { "id": "c2", "front": "What is a nudge?", "back": "A feature of choice design that predictably changes behaviour without forbidding options or changing incentives much." },
+    { "id": "c3", "front": "Three reasons defaults work?", "back": "Inertia, perceived endorsement, and the effort of considering alternatives." },
+    { "id": "c4", "front": "Madrian and Shea (2001): pension participation before and after automatic enrolment?", "back": "37% to 86% (employees in months 3 to 15 at one large US company; NBER summary)." },
+    { "id": "c5", "front": "Mertens and colleagues (2022) average nudge effect?", "back": "d = 0.43 (95% CI 0.38 to 0.48) after correction; first published as 0.45." },
+    { "id": "c6", "front": "Nudge-unit trials versus academic papers (DellaVigna and Linos 2022)?", "back": "About 1.4 percentage points against 8.7; about 70% of the gap explained by selective publication and low power." },
+    { "id": "c7", "front": "Szaszi and colleagues (2022) bias-adjusted nudge effect?", "back": "Between d = 0.08 (severe bias assumed) and d = 0.31 (moderate bias)." },
+    { "id": "c8", "front": "What is sludge?", "back": "Friction that makes a desirable action harder, such as a long cancellation process." },
+    { "id": "c9", "front": "What is a boost?", "back": "An intervention that builds people's own decision skills instead of steering them." }
+  ],
+  "reflection": "Look at the settings on your phone or a service you pay for. Which defaults have you never changed? For each one, would you choose it from a blank form today?",
+  "deeper": [
+    { "kind": "Paper", "title": "DellaVigna and Linos (2022), RCTs to scale", "url": "https://doi.org/10.3982/ECTA18709", "why": "The key real-world test of how well nudges work outside published papers." },
+    { "kind": "Book", "title": "Thaler and Sunstein, Nudge (2008), first chapters", "url": "https://openlibrary.org/search?q=nudge+thaler+sunstein", "why": "The source of the concept. No free legal copy was confirmed, and no free lecture on nudges was found." }
+  ]
+}

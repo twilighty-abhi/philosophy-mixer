@@ -1,0 +1,87 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What is the positive manifold?",
+      "options": [
+        "The finding that IQ rises steadily with age",
+        "The finding that scores on different mental tests all correlate positively",
+        "A type of pattern puzzle used in IQ tests",
+        "The finding that some abilities trade off against others"
+      ],
+      "answer": 1,
+      "explain": "Spearman noticed that test scores go up and down together and proposed g to explain it. The pattern is very well replicated; what causes it is still debated."
+    },
+    {
+      "id": "q2",
+      "q": "In CHC theory, what is crystallised intelligence?",
+      "options": [
+        "Reasoning with new problems where knowledge does not help",
+        "Speed of mental processing",
+        "Short-term memory capacity",
+        "Accumulated knowledge and skill, such as vocabulary"
+      ],
+      "answer": 3,
+      "explain": "Crystallised intelligence (Gc) is what you have learned. Reasoning with new problems is fluid intelligence (Gf)."
+    },
+    {
+      "id": "q3",
+      "q": "A test gives the same person very different scores on two occasions a week apart. Which property is it lacking?",
+      "options": [
+        "Reliability",
+        "Predictive validity",
+        "Norming",
+        "A general factor"
+      ],
+      "answer": 0,
+      "explain": "Reliability is consistency. A test can only predict outcomes well (validity) if it is reasonably reliable in the first place."
+    },
+    {
+      "id": "q4",
+      "q": "What is the dispute between Schmidt and Hunter (1998) and Sackett and colleagues (2022) about?",
+      "options": [
+        "Whether intelligence exists at all",
+        "Whether IQ correlates negatively with job performance",
+        "How corrections for range restriction affect estimates of how well cognitive ability predicts job performance",
+        "Whether the Flynn effect is real"
+      ],
+      "answer": 2,
+      "explain": "Both sides agree the link is positive. Sackett and colleagues argue the older corrections were too large, lowering the estimate from about .51 to .31."
+    },
+    {
+      "id": "q5",
+      "q": "Strenze (2007) found a corrected correlation of .20 between intelligence and later income. What does that mean?",
+      "options": [
+        "Income is mostly determined by IQ",
+        "There is a real but small link: most of the differences in income come from other things",
+        "There is no relationship between IQ and income",
+        "People with higher IQs earn 20% more"
+      ],
+      "answer": 1,
+      "explain": "Squaring .20 gives about 4% of the variation shared. A correlation is not a percentage difference in pay, and r = .20 leaves most variation unexplained."
+    }
+  ],
+  "written": {
+    "prompt": "Explain why a correlation of .5 between IQ and a later outcome is called large, yet still leaves most of the variation in that outcome unexplained. Use an example.",
+    "guidance": "A good answer says that .5 is large by the common convention (.1 small, .3 moderate, .5 large) and is big compared with most predictors in psychology. It explains that squaring r gives the share of variation in common: .5 squared is .25, so about a quarter is shared and three-quarters is due to other things. It gives an example, such as many people in the top quarter on the test not being in the top quarter on the outcome, or two people with the same score ending up in very different jobs. A strong answer adds that a correlation describes groups, not destiny for one person, and that some reported figures are corrected estimates, which are higher than raw ones."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is g?", "back": "A general factor that statistically underlies the positive correlations among cognitive tests (Spearman 1904). Its cause is unknown." },
+    { "id": "c2", "front": "What is fluid intelligence?", "back": "Reasoning with new problems, not dependent on specific knowledge (Gf)." },
+    { "id": "c3", "front": "What is crystallised intelligence?", "back": "Accumulated knowledge and skill, such as vocabulary (Gc)." },
+    { "id": "c4", "front": "What are the mean and standard deviation of the IQ scale?", "back": "Mean 100, standard deviation 15, relative to a norm group. 130 is roughly the top 2%." },
+    { "id": "c5", "front": "What is Carroll's three-stratum model?", "back": "g at the top, about eight broad abilities in the middle, many narrow skills at the bottom." },
+    { "id": "c6", "front": "Reliability versus validity?", "back": "Reliability: the test gives consistent results. Validity: it measures what it claims and predicts what it should." },
+    { "id": "c7", "front": "What did Strenze (2007) find for education, occupation and income?", "back": "Corrected correlations of .56, .43 and .20 across all studies (.56, .45, .23 in the best studies)." },
+    { "id": "c8", "front": "What is the older and the revised estimate for how well cognitive ability predicts job performance?", "back": "Older: about .51 (Schmidt and Hunter 1998). Revised: .31 (Sackett and colleagues), and .22 in 21st-century studies. Disputed." },
+    { "id": "c9", "front": "How much does an extra year of education raise IQ-type scores?", "back": "Roughly 1 to 5 points, according to Ritchie and Tucker-Drob's (2018) meta-analysis of more than 600,000 participants." }
+  ],
+  "reflection": "Have you ever been given, or given yourself, a score from a short online test of intelligence or personality? Knowing about reliability and norm groups, how much weight would you now give that score, and what would you need to know about the test to trust it?",
+  "deeper": [
+    { "kind": "Paper", "title": "Deary, Strand, Smith and Fernandes (2007), Intelligence and educational achievement", "url": "https://doi.org/10.1016/j.intell.2006.02.001", "why": "The large English cohort study linking tests at 11 to exams at 16." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, 7.4 What are intelligence and creativity?", "url": "https://openstax.org/books/psychology-2e/pages/7-4-what-are-intelligence-and-creativity", "why": "A free beginner's account of intelligence and its measurement." },
+    { "kind": "Book", "title": "Ritchie (2015), Intelligence: All That Matters", "url": "https://openlibrary.org/works/OL21657126W", "why": "A short, careful overview of intelligence research." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC, Intelligence session", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/intelligence/", "why": "An introductory psychology session on intelligence; it has not been watched to confirm content." },
+    { "kind": "Video", "title": "Crash Course Psychology 23: Controversy of Intelligence", "url": "https://thecrashcourse.com/courses/controversy-of-intelligence-crash-course-psychology-23/", "why": "A lighter, shorter option." }
+  ]
+}

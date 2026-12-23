@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Stark's account of coercive control mainly describes:",
+      "options": [
+        "A single violent episode",
+        "A clinical diagnosis of the abusive partner",
+        "Arguments in which both partners shout",
+        "An ongoing pattern that restricts a partner's freedom, with or without physical violence"
+      ],
+      "answer": 3,
+      "explain": "The core idea is a pattern over time: intimidation, isolation, monitoring and control of everyday resources and routines. Physical violence may or may not be part of it."
+    },
+    {
+      "id": "q2",
+      "q": "In Johnson's typology, violence that arises from particular conflicts that escalate, without a broader pattern of control, is called:",
+      "options": [
+        "Intimate terrorism",
+        "Situational couple violence",
+        "Violent resistance",
+        "Coercive control"
+      ],
+      "answer": 1,
+      "explain": "Situational couple violence lacks the general control pattern. Intimate terrorism is violence within such a pattern, and violent resistance is violence used in response to a controlling partner."
+    },
+    {
+      "id": "q3",
+      "q": "Rusbult and Martz (1995) found that commitment among women at a shelter was greater when:",
+      "options": [
+        "Their economic alternatives were poorer and their investments larger",
+        "They were more dissatisfied with the relationship",
+        "They had more friends outside the relationship",
+        "They had been in the relationship for a shorter time"
+      ],
+      "answer": 0,
+      "explain": "Poorer economic alternatives, heavier investments and less dissatisfaction (less severe abuse) all went with greater commitment, which in turn predicted returning to the partner."
+    },
+    {
+      "id": "q4",
+      "q": "What did the Namnyak and colleagues (2008) review conclude about \"Stockholm syndrome\"?",
+      "options": [
+        "It is a validated diagnosis found in most abused partners",
+        "It explains why most people return to abusive partners",
+        "The literature is mostly case reports, the term is used ambiguously, and there are no validated diagnostic criteria",
+        "It was shown to be a myth by a large controlled trial"
+      ],
+      "answer": 2,
+      "explain": "Only 12 papers met the inclusion criteria, mostly case reports. That is not proof it never occurs, but it is not a validated diagnosis and most researchers avoid the term for intimate abuse."
+    },
+    {
+      "id": "q5",
+      "q": "Why does Johnson's typology suggest that different studies can give different pictures of partner violence?",
+      "options": [
+        "Because researchers in different countries define violence differently",
+        "Because shelter and court samples show more control-based violence and general surveys show more situational violence",
+        "Because surveys are always less accurate than shelter records",
+        "Because control-based violence is too rare to measure"
+      ],
+      "answer": 1,
+      "explain": "Who you sample shapes what you find. Each kind of sample sees a different group of people, which is one reason researchers argue about how common each type is."
+    }
+  ],
+  "written": {
+    "prompt": "In four or five sentences, explain why researchers describe leaving an abusive relationship as a process rather than an event, and what this implies for how outsiders should think about someone who returns to a partner.",
+    "guidance": "A good answer draws on Anderson and Saunders' review: people typically go through several shifts in thinking and often several attempts before leaving permanently, and distress can be high just after leaving. It links this to the investment model (poor alternatives and large investments sustain commitment even when satisfaction is low) and notes that the period around leaving can carry elevated risk (Campbell and colleagues). It concludes that returning is not a sign of weakness or of not minding, but part of a process shaped by dependence, danger and practical barriers."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is coercive control (Stark 2007)?", "back": "An ongoing pattern of intimidation, isolation, monitoring and control of everyday resources and routines that restricts a partner's freedom, with or without physical violence." },
+    { "id": "c2", "front": "What is intimate terrorism in Johnson's typology?", "back": "Violence embedded in a general pattern of control." },
+    { "id": "c3", "front": "What is situational couple violence?", "back": "Violence that arises from particular conflicts that escalate, without a broader pattern of control." },
+    { "id": "c4", "front": "What are the three ingredients of commitment in the investment model?", "back": "Satisfaction, quality of alternatives, and size of investments." },
+    { "id": "c5", "front": "What is nonvoluntary dependence?", "back": "Staying because alternatives are poor and investments large, not because the relationship is satisfying (Rusbult and Martz 1995)." },
+    { "id": "c6", "front": "Why is leaving described as a process?", "back": "People typically go through several shifts in thinking, and often several attempts, before leaving permanently (Anderson and Saunders 2003)." },
+    { "id": "c7", "front": "What did Campbell and colleagues (2003) find about estrangement?", "back": "Estrangement, especially from a controlling partner, was linked to higher risk of intimate partner femicide." },
+    { "id": "c8", "front": "Is there a validated diagnosis of Stockholm syndrome?", "back": "No. A 2008 review found mostly case reports and no validated criteria." },
+    { "id": "c9", "front": "Which law in England and Wales made controlling or coercive behaviour an offence?", "back": "Section 76 of the Serious Crime Act 2015." }
+  ],
+  "reflection": "Think of a time you heard someone judged for staying in, or going back to, a difficult relationship. How would the investment model and the idea of leaving as a process change the way you would think or talk about that situation now?",
+  "deeper": [
+    { "kind": "Paper", "title": "Anderson and Saunders (2003), Leaving an abusive partner: An empirical review of predictors, the process of leaving, and psychological well-being", "url": "https://doi.org/10.1177/1524838002250769", "why": "Explains why leaving is better understood as a process." },
+    { "kind": "Chapter", "title": "Stark (2007), Coercive Control, introduction and chapter 1 (Oxford University Press)", "why": "The book-length account of the framework this lesson starts from. No free lecture on coercive control was found." }
+  ]
+}

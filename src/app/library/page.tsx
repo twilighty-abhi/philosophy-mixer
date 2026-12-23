@@ -1,6 +1,7 @@
 import { compactLessons, getBooks, getCourses, getSources, moduleRefs } from "@/lib/library";
 import { LibraryExplorer } from "@/components/reference/library-explorer";
 import { DataBackup } from "@/components/reference/data-backup";
+import { PageCover } from "@/components/art/covers/pages";
 
 export const metadata = { title: "Library" };
 
@@ -23,19 +24,22 @@ export default function LibraryPage() {
 
   return (
     <div className="space-y-10">
-      <div>
-        <h1 className="text-3xl font-semibold tracking-tight">Library</h1>
-        <p className="mt-2 max-w-2xl text-muted">
-          Every paper, book and lecture the course draws on: {sources.length} sources cited in the lesson briefs,{" "}
-          {books.length} core books with summaries, and {courses.length} free courses and lecture series.
-          {unconfirmed > 0 && (
-            <>
-              {" "}
-              {unconfirmed} {unconfirmed === 1 ? "citation" : "citations"} could not be confirmed online and{" "}
-              {unconfirmed === 1 ? "is" : "are"} tagged.
-            </>
-          )}
-        </p>
+      <div className="flex items-center gap-6">
+        <div className="min-w-0 flex-1">
+          <h1 className="text-3xl font-semibold tracking-tight">Library</h1>
+          <p className="mt-2 max-w-2xl text-muted">
+            Every paper, book and lecture the course draws on: {sources.length} sources cited in the lesson briefs,{" "}
+            {books.length} core books with summaries, and {courses.length} free courses and lecture series.
+            {unconfirmed > 0 && (
+              <>
+                {" "}
+                {unconfirmed} {unconfirmed === 1 ? "citation" : "citations"} could not be confirmed online and{" "}
+                {unconfirmed === 1 ? "is" : "are"} tagged.
+              </>
+            )}
+          </p>
+        </div>
+        <PageCover page="library" />
       </div>
       <LibraryExplorer {...compactSources(sources)} books={books} courses={courses} modules={modules} />
       <DataBackup />

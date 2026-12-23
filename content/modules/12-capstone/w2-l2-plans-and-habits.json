@@ -78,7 +78,7 @@
   ],
   "reflection": "Pick one good habit you already have, such as brushing your teeth or making coffee. What is its cue? Could that existing habit serve as the cue for a new behaviour you want to add?",
   "deeper": [
-    { "kind": "Paper", "title": "Lally and colleagues (2010), How are habits formed", "url": "https://doi.org/10.1002/ejsp.674", "why": "The real-world habit study behind the 66-day figure and the 18 to 254 day range." },
+    { "kind": "Paper", "title": "Lally and colleagues (2010), How are habits formed", "url": "https://doi.org/10.1002/ejsp.674", "why": "The real-world habit study behind the figure of about 66 days on average and the 18 to 254 day range." },
     { "kind": "Chapter", "title": "Wood and Rünger (2016), Psychology of habit", "url": "https://doi.org/10.1146/annurev-psych-122414-033417", "why": "A chapter-length review of how habits form and persist. No free lecture on habit formation was found." }
   ]
 }

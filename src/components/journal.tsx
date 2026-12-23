@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import type { LessonIndex } from "@/components/review";
+import { StateSpot } from "@/components/art/spots/states";
 
 type Entry = {
   id: number;
@@ -77,6 +78,7 @@ export function JournalList({ lessons }: { lessons: LessonIndex }) {
   if (entries.length === 0) {
     return (
       <div className="rounded-xl border border-line bg-card px-6 py-10 text-center">
+        <StateSpot name="emptyJournal" className="mx-auto mb-4 w-24" />
         <p className="text-lg font-semibold">Your journal is empty.</p>
         <p className="mx-auto mt-2 max-w-md text-sm text-muted">
           Each finished lesson ends with a written question and a reflection. What you save there collects here, so you
@@ -106,7 +108,12 @@ export function JournalList({ lessons }: { lessons: LessonIndex }) {
         </span>
       </div>
 
-      {groups.length === 0 && <p className="text-sm text-muted">No entries match that search.</p>}
+      {groups.length === 0 && (
+        <div className="flex items-center gap-3">
+          <StateSpot name="noResults" className="w-12" />
+          <p className="text-sm text-muted">No entries match that search.</p>
+        </div>
+      )}
 
       {groups.map(([lessonKey, list]) => {
         const lesson = lessons[lessonKey];

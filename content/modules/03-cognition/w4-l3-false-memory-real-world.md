@@ -118,7 +118,7 @@ They come apart most when something has been added after the event: suggestion, 
 None of this means memory is generally fabricated. Most everyday memory is accurate in its gist. The lesson is narrower and more useful: when the details matter, treat confidence as one clue, check what happened to the memory after the event, and value the earliest record.
 
 ```note What researchers still argue about
-**What counts as a false memory?** Believing an event happened, having some images of it, and having a full recollection are different things. The 15% and 53.4% figures in this lesson come largely from that choice.
+**What counts as a false memory?** Believing an event happened, having some images of it, and having a full recollection are different things. The 15% and 30.4% figures in this lesson come largely from that choice.
 
 **From the lab to therapy.** How well implantation studies reflect memories recovered in real therapy is disputed, and is returned to in module 9.
 

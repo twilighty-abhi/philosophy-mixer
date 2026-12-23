@@ -70,7 +70,7 @@ The second example is a visual illusion. Try it before reading on.
 muller-lyer-match
 ```
 
-In the **Müller-Lyer illusion**, two lines of equal length look different because of the fins at their ends. Data from Segall and colleagues (1966), covering 16 societies and reviewed by Henrich and colleagues, show that people differ in how strongly they see it. American undergraduates sat at the extreme end: they needed one line to be about a fifth longer than the other before they judged the two equal. San foragers of the Kalahari were unaffected.
+In the **Müller-Lyer illusion**, two lines of equal length look different because of the fins at their ends. Data from Segall and colleagues (1966), reviewed by Henrich and colleagues, show that people differ in how strongly they see it. American undergraduates sat at the extreme end: they needed one line to be about a fifth longer than the other before they judged the two equal. San foragers of the Kalahari were unaffected.
 
 This is a striking case, because vision seems like the kind of basic process that should be the same everywhere. It suggests that even perception may not be identical across human populations. Why it differs is a separate question that this lesson does not try to settle.
 

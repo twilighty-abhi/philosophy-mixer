@@ -122,5 +122,5 @@ One practical reading follows. If written-down ideals predict so little, then a 
 
 **How much does context matter?** Small towns, universities and dating apps change who meets whom, and so may change which of these factors matters most.
 
-**A caution on a famous study.** The free Yale lecture linked below also presents the "rickety bridge" study, in which arousal was said to be mistaken for attraction. The replication database lists that finding as failed to replicate.
+**A caution on a famous study.** The free Yale lecture linked below also presents the "rickety bridge" study, in which arousal was said to be mistaken for attraction. The replication database lists that finding as failed to replicate: four 1979 studies in other fear-producing settings, not the bridge itself, did not reproduce it, and no direct replication of the bridge was found.
 ```

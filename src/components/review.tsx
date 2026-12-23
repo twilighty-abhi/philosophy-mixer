@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { formatWhen } from "@/components/dashboard";
+import { StateSpot } from "@/components/art/spots/states";
 
 export type LessonIndex = Record<string, { title: string; module: string }>;
 
@@ -236,6 +237,7 @@ function Kbd({ children }: { children: React.ReactNode }) {
 function Empty({ counts }: { counts: Counts }) {
   return (
     <div className="rounded-xl border border-line bg-card px-6 py-10 text-center">
+      <StateSpot name="noCardsDue" className="mx-auto mb-4 w-24" />
       <p className="text-lg font-semibold">Nothing to review right now.</p>
       {counts.total === 0 ? (
         <p className="mx-auto mt-2 max-w-md text-sm text-muted">
@@ -275,13 +277,18 @@ function Summary({
   const minutes = Math.max(1, Math.round(elapsed / 60000));
   return (
     <div className="rounded-xl border border-line bg-card px-6 py-8">
-      <p className="text-xs font-medium uppercase tracking-wide text-muted">Session complete</p>
-      <p className="mt-1 text-2xl font-semibold">
-        {total} {total === 1 ? "card" : "cards"} reviewed in about {minutes} {minutes === 1 ? "minute" : "minutes"}.
-      </p>
-      <p className="mt-1 text-sm text-muted">
-        You recalled {recalled} of {total} ({Math.round((recalled / total) * 100)}%).
-      </p>
+      <div className="flex items-start gap-4">
+        <div className="min-w-0 flex-1">
+          <p className="text-xs font-medium uppercase tracking-wide text-muted">Session complete</p>
+          <p className="mt-1 text-2xl font-semibold">
+            {total} {total === 1 ? "card" : "cards"} reviewed in about {minutes} {minutes === 1 ? "minute" : "minutes"}.
+          </p>
+          <p className="mt-1 text-sm text-muted">
+            You recalled {recalled} of {total} ({Math.round((recalled / total) * 100)}%).
+          </p>
+        </div>
+        <StateSpot name="sessionDone" className="w-16 sm:w-20" />
+      </div>
       <div className="mt-5 flex h-3 overflow-hidden rounded-full" aria-hidden>
         {RATINGS.map((r) =>
           tally[r.value] ? (

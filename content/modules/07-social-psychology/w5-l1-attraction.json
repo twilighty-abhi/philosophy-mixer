@@ -79,6 +79,6 @@
   "deeper": [
     { "kind": "Paper", "title": "Eastwick and Finkel (2008), Sex differences in mate preferences revisited", "url": "https://doi.org/10.1037/0022-3514.94.2.245", "why": "The speed-dating study at the heart of this lesson." },
     { "kind": "Chapter", "title": "Noba, Attraction and Beauty (Franklin and Zebrowitz)", "url": "https://nobaproject.com/modules/attraction-and-beauty", "why": "A free chapter covering mere exposure and matching on attractiveness. It does not cover proximity or speed dating." },
-    { "kind": "Lecture", "title": "Open Yale PSYC 110, Lecture 9: Love (guest Peter Salovey)", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-9", "why": "Covers proximity, similarity, familiarity and attractiveness. It also presents the rickety-bridge study, which failed to replicate, so treat that part sceptically. The page offers a transcript, audio and slides." }
+    { "kind": "Lecture", "title": "Open Yale PSYC 110, Lecture 9: Love (guest Peter Salovey)", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-9", "why": "Covers proximity, similarity, familiarity and attractiveness. It also presents the rickety-bridge study, which is listed as failed (four 1979 studies in other fear settings did not reproduce it, and the bridge itself has not been directly replicated), so treat that part sceptically. The page offers a transcript, audio and slides." }
   ]
 }

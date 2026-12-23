@@ -44,7 +44,7 @@ Set the variation to zero and the effect vanishes. Turn it up and the "improveme
 ## Beecher's powerful placebo
 
 ```study
-{"who": "Beecher", "year": "1955", "title": "The powerful placebo. JAMA, 159(17)", "method": "An analysis of earlier trials, counting how many patients improved on placebo.", "sample": "15 trials with 1,082 patients (counts as reported by Kienle and Kiene 1997).", "result": "About 35 percent of patients were said to respond to placebo, across many conditions.", "status": "failed", "statusNote": "As a measure of the placebo effect, it failed: Kienle and Kiene (1997) reanalysed the trials and found no evidence of any placebo effect in them. Natural recovery, regression to the mean, extra treatments, scaling bias and polite answers could explain the improvements.", "href": "https://doi.org/10.1001/jama.1955.02960340022006"}
+{"who": "Beecher", "year": "1955", "title": "The powerful placebo. JAMA, 159(17)", "method": "An analysis of earlier trials, counting how many patients improved on placebo.", "sample": "15 trials with 1,082 patients (counts as reported by Kienle and Kiene 1997).", "result": "About 35 percent of patients were said to respond to placebo, across many conditions.", "status": "mixed", "statusNote": "The claim of a powerful placebo was overstated: a large Cochrane review found no clinically important placebo effect overall, though placebos may ease patient-reported pain and nausea, and that is hard to separate from reporting bias. Kienle and Kiene (1997) reanalysed Beecher's trials and found no evidence of any placebo effect in them.", "href": "https://doi.org/10.1001/jama.1955.02960340022006"}
 ```
 
 The lesson from Beecher is a lesson about comparisons. A placebo group alone cannot tell you what a placebo does.

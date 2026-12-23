@@ -7,16 +7,21 @@ export type Art = ComponentType<{ className?: string }>;
  * Colour variables for illustrations, derived from one hue so each module has its
  * own palette and the art follows the light or dark theme automatically.
  *
- *   --art-a      main accent            --art-wash   pale background tint
+ *   --art-a      main accent (the hue)  --art-wash   pale background tint
  *   --art-b      warm second accent     --art-soft   mid tint for large shapes
  *   --art-c      cool third accent      --art-paper  card surface
  *   --art-ink    outlines and details   --art-line   faint rules and grids
  */
 export function artVars(hue: number): CSSProperties {
+  const h = ((hue % 360) + 360) % 360;
+  // The second accent is always warm and the third always cool, chosen so neither
+  // sits too close to the module's own hue (which would turn muddy).
+  const warm = h < 60 || h > 330 ? 92 : h <= 120 ? 30 : 78;
+  const cool = h >= 190 && h <= 290 ? 168 : 238;
   return {
-    "--art-a": `oklch(0.64 0.15 ${hue})`,
-    "--art-b": `oklch(0.74 0.13 ${(hue + 50) % 360})`,
-    "--art-c": `oklch(0.56 0.12 ${(hue + 310) % 360})`,
+    "--art-a": `oklch(0.64 0.15 ${h})`,
+    "--art-b": `oklch(0.8 0.14 ${warm})`,
+    "--art-c": `oklch(0.58 0.11 ${cool})`,
     "--art-wash": "color-mix(in oklab, var(--art-a) 11%, var(--card))",
     "--art-soft": "color-mix(in oklab, var(--art-a) 30%, var(--card))",
     "--art-paper": "var(--card)",

@@ -14,7 +14,7 @@ Every statement comes from the fact-checked research library (`library/modules/*
 - `evidence`: `status` (replicated, mixed, failed, disputed, not-tested), `note`, and `findingId` when a row in the replication file covers the idea. With a `findingId` the status must equal that row's status.
 - `watchFor`, `counter`, `origin`: optional; include only what the library supports.
 - `related`: ids of other entries.
-- `lessons`: lesson keys `<module-folder>/<lesson-file-without-.md>`.
+- `lessons`: lesson keys `<module-folder>/<lesson-file-without-.md>`. May be empty only when `evidence.findingId` is valid (the idea is then in the replication record but taught in no lesson); the entry page says so and links to the Evidence row.
 
 ## Linking from lessons
 
@@ -26,4 +26,4 @@ Link to `/handbook/<id>`. `getEntriesForLesson(key)` in `src/lib/handbook.ts` re
 node scripts/validate-handbook.mjs
 ```
 
-It fails on missing fields, invalid kinds, categories or statuses, duplicate ids, unknown related ids, missing lessons, unknown findingIds, status mismatches and dashes. Short or long explanations are warnings.
+It fails on missing fields, invalid kinds, categories or statuses, duplicate ids, unknown related ids, lessons that do not exist (an empty list is allowed only with a valid findingId), unknown findingIds, status mismatches and dashes. Short or long explanations are warnings.

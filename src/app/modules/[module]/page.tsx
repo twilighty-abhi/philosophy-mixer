@@ -3,6 +3,8 @@ import { notFound } from "next/navigation";
 import { getCourse, getFinishedKeys, getWeeks, MODULES } from "@/lib/content";
 import { LessonTick, ProgressBar } from "@/components/progress";
 import { labsFor } from "@/lib/labs";
+import { ArtScope } from "@/components/art/kit";
+import { getModuleCover, ModuleCover } from "@/components/art/covers/modules";
 
 export function generateStaticParams() {
   return getCourse().map((m) => ({ module: m.slug }));
@@ -21,6 +23,7 @@ export default async function ModulePage({ params }: PageProps<"/modules/[module
   if (weeks.length === 0) notFound();
   const keys = weeks.flatMap((w) => w.lessons.map((l) => l.key));
   const finished = getFinishedKeys();
+  const hasCover = Boolean(getModuleCover(slug));
 
   return (
     <div className="space-y-8">
@@ -28,13 +31,25 @@ export default async function ModulePage({ params }: PageProps<"/modules/[module
         <Link href="/" className="text-sm text-muted hover:text-foreground">
           ← All modules
         </Link>
-        <p className="mt-4 text-sm font-medium" style={{ color: `oklch(0.55 0.13 ${meta.hue})` }}>
-          Module {meta.number}
-        </p>
-        <h1 className="text-3xl font-semibold tracking-tight">{meta.title}</h1>
-        <p className="mt-2 max-w-2xl text-muted">{meta.blurb}</p>
-        <div className="mt-5 max-w-md">
-          <ProgressBar keys={keys} hue={meta.hue} />
+        <div className="mt-4 flex flex-col overflow-hidden rounded-2xl border border-line bg-card md:grid md:grid-cols-[minmax(0,6fr)_minmax(0,5fr)]">
+          <div className="flex flex-col justify-center p-6 sm:p-8">
+            <p className="text-sm font-medium" style={{ color: `oklch(0.55 0.13 ${meta.hue})` }}>
+              Module {meta.number}
+            </p>
+            <h1 className="text-3xl font-semibold tracking-tight">{meta.title}</h1>
+            <p className="mt-2 max-w-2xl text-muted">{meta.blurb}</p>
+            <div className="mt-5 max-w-md">
+              <ProgressBar keys={keys} hue={meta.hue} />
+            </div>
+          </div>
+          {hasCover && (
+            <ArtScope
+              hue={meta.hue}
+              className="order-first flex items-center border-b border-line bg-[var(--art-wash)] md:order-last md:border-b-0 md:border-l"
+            >
+              <ModuleCover slug={slug} className="block h-auto w-full" />
+            </ArtScope>
+          )}
         </div>
       </div>
 

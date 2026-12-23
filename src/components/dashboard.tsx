@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { useProgress } from "@/components/progress";
+import { StateSpot } from "@/components/art/spots/states";
 
 export type Dashboard = {
   today: string;
@@ -77,18 +78,29 @@ function Tile({
   children,
   sub,
   href,
+  art,
 }: {
   label: string;
   children: React.ReactNode;
   sub?: React.ReactNode;
   href?: string;
+  /** Optional small illustration shown in the tile's top-right corner. */
+  art?: React.ReactNode;
 }) {
-  const body = (
+  const text = (
     <>
       <p className="text-xs font-medium uppercase tracking-wide text-muted">{label}</p>
       <div className="mt-1 text-2xl font-semibold tabular-nums">{children}</div>
       {sub && <div className="mt-1 text-sm text-muted">{sub}</div>}
     </>
+  );
+  const body = art ? (
+    <div className="flex items-start gap-3">
+      <div className="min-w-0 flex-1">{text}</div>
+      {art}
+    </div>
+  ) : (
+    text
   );
   const cls = "block h-full rounded-xl border border-line bg-card p-4";
   return href ? (
@@ -129,6 +141,7 @@ export function TodayStrip() {
       </Tile>
       <Tile
         label="Streak"
+        art={<StateSpot name="streak" className="w-11" />}
         sub={
           !data
             ? " "
@@ -293,6 +306,7 @@ export function ProgressDashboard({ modules }: { modules: ModuleRow[] }) {
         </Tile>
         <Tile
           label="Streak"
+          art={<StateSpot name="streak" className="w-11" />}
           sub={data ? `Longest ${data.streak.longest} · ${data.streak.activeDays} active ${data.streak.activeDays === 1 ? "day" : "days"}` : " "}
         >
           {data ? `${data.streak.current} ${data.streak.current === 1 ? "day" : "days"}` : "–"}
@@ -301,6 +315,22 @@ export function ProgressDashboard({ modules }: { modules: ModuleRow[] }) {
           {data ? data.labs.total : "–"}
         </Tile>
       </section>
+
+      {ready && doneTotal === 0 && (
+        <section className="flex flex-wrap items-center gap-4 rounded-xl border border-line bg-card p-5">
+          <StateSpot name="nothingYet" className="w-16" />
+          <div className="min-w-0 flex-1">
+            <h2 className="font-semibold">Nothing completed yet</h2>
+            <p className="mt-1 text-sm text-muted">
+              Mark a lesson complete when you finish it and it is counted here. Its flashcards join your review deck at
+              the same time.
+            </p>
+          </div>
+          <Link href="/" className="rounded-md bg-foreground px-4 py-2 text-sm font-medium text-background hover:opacity-85">
+            Start the course
+          </Link>
+        </section>
+      )}
 
       <section className="rounded-xl border border-line bg-card p-5">
         <div className="flex flex-wrap items-baseline justify-between gap-2">

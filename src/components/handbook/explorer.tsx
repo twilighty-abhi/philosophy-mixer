@@ -4,6 +4,9 @@ import Link from "next/link";
 import { memo, useDeferredValue, useMemo, useState } from "react";
 import { flushSync } from "react-dom";
 import { StatusBadge } from "@/components/findings";
+import { artVars, ArtScope } from "@/components/art/kit";
+import { getHandbookCover } from "@/components/art/covers/handbook";
+import { KIND_HUE, kindSpots } from "@/components/art/spots/kinds";
 import {
   categoryColour,
   KIND_LABEL,
@@ -30,8 +33,19 @@ const fold = (s: string) =>
 
 type Prepared = HandbookRow & { letter: string; hay: string; nameKey: string };
 
-function chip(active: boolean) {
-  return `rounded-full border px-3 py-1 text-sm transition-colors ${
+/** The small illustration for a kind, sized for a filter chip. */
+function KindIcon({ kind }: { kind: Kind }) {
+  const Spot = kindSpots[kind];
+  if (!Spot) return null;
+  return (
+    <span style={artVars(KIND_HUE[kind] ?? 220)} className="inline-block h-5 w-5 shrink-0 overflow-hidden rounded-full" aria-hidden="true">
+      <Spot className="block h-full w-full" />
+    </span>
+  );
+}
+
+function chip(active: boolean, pad = "px-3") {
+  return `rounded-full border ${pad} py-1 text-sm transition-colors ${
     active ? "border-foreground bg-foreground text-background" : "border-line hover:border-muted"
   }`;
 }
@@ -126,16 +140,22 @@ export function HandbookExplorer({ rows, categories }: { rows: HandbookRow[]; ca
           {categories.map((c) => {
             const o = overview.get(c.id)!;
             const active = category === c.id;
+            const Cover = getHandbookCover(c.id);
             return (
               <li key={c.id}>
                 <button
                   type="button"
                   onClick={() => pickCategory(c.id)}
                   aria-pressed={active}
-                  className={`flex h-full w-full flex-col rounded-xl border bg-card p-4 text-left transition-colors hover:border-muted ${
+                  className={`flex h-full w-full flex-col overflow-hidden rounded-xl border bg-card p-4 text-left transition-colors hover:border-muted ${
                     active ? "border-foreground" : "border-line"
                   }`}
                 >
+                  {Cover && (
+                    <ArtScope hue={c.hue} className="-mx-4 -mt-4 mb-3 border-b border-line">
+                      <Cover className="block h-auto w-full" />
+                    </ArtScope>
+                  )}
                   <span className="flex items-baseline justify-between gap-3">
                     <span className="font-medium" style={{ color: categoryColour(c.hue, "text") }}>
                       {c.name}
@@ -240,7 +260,14 @@ export function HandbookExplorer({ rows, categories }: { rows: HandbookRow[]; ca
               All
             </button>
             {KINDS.filter((k) => kindCounts[k]).map((k) => (
-              <button key={k} type="button" onClick={() => setKind(kind === k ? "all" : k)} aria-pressed={kind === k} className={chip(kind === k)}>
+              <button
+                key={k}
+                type="button"
+                onClick={() => setKind(kind === k ? "all" : k)}
+                aria-pressed={kind === k}
+                className={`${chip(kind === k, "pl-1 pr-3")} inline-flex items-center gap-1.5`}
+              >
+                <KindIcon kind={k} />
                 {KIND_LABEL[k]} <span className="tabular-nums opacity-70">{kindCounts[k]}</span>
               </button>
             ))}

@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { StateSpot } from "@/components/art/spots/states";
 import { useDeferredValue, useEffect, useMemo, useState } from "react";
 import type { SearchDoc } from "@/lib/library";
 import { inputClass } from "./shared";
@@ -189,7 +190,12 @@ export function SearchClient() {
               </section>
             );
           })}
-          {total === 0 && <p className="text-sm text-muted">Nothing matches every word. Try fewer or shorter words.</p>}
+          {total === 0 && (
+            <div className="flex items-center gap-4">
+              <StateSpot name="noResults" className="h-20 w-20 shrink-0" />
+              <p className="text-sm text-muted">Nothing matches every word. Try fewer or shorter words.</p>
+            </div>
+          )}
         </div>
       )}
     </div>

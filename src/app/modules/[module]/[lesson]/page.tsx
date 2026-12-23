@@ -9,7 +9,7 @@ import { LessonQuiz, StudyTimer, TextEntry } from "@/components/lesson/interacti
 import { TutorPanel } from "@/components/tutor";
 import { ReadingProgress } from "@/components/site-header";
 import { ArtScope } from "@/components/art/kit";
-import { getLessonArt } from "@/components/art/lessons";
+import { getLessonArt, LessonArt } from "@/components/art/lessons";
 
 export function generateStaticParams() {
   return getAllLessons().map((l) => ({ module: l.moduleSlug, lesson: l.id }));
@@ -96,7 +96,7 @@ export default async function LessonPage({ params }: PageProps<"/modules/[module
 
   if (finished) {
     const { data } = finished;
-    const LessonBanner = getLessonArt(slug, id);
+    const hasBanner = getLessonArt(slug, id) !== null;
     return (
       <article className="mx-auto max-w-3xl">
         <StudyTimer />
@@ -104,9 +104,9 @@ export default async function LessonPage({ params }: PageProps<"/modules/[module
         <Link href={`/modules/${slug}`} className="text-sm text-muted hover:text-foreground">
           ← {meta.title}
         </Link>
-        {LessonBanner && (
+        {hasBanner && (
           <ArtScope hue={meta.hue} className="mt-5 overflow-hidden rounded-2xl border border-line">
-            <LessonBanner className="block h-auto w-full" />
+            <LessonArt moduleSlug={slug} lessonId={id} className="block h-auto w-full" />
           </ArtScope>
         )}
         <p className="mt-5 text-sm font-medium" style={{ color: `oklch(0.55 0.13 ${meta.hue})` }}>

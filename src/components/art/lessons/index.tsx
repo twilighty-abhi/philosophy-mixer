@@ -1,3 +1,4 @@
+import { createElement } from "react";
 import type { Art } from "../kit";
 import { lessonArt as m00 } from "./m00";
 import { lessonArt as m01 } from "./m01";
@@ -35,4 +36,10 @@ const BY_MODULE: Record<string, Record<string, Art>> = {
 
 export function getLessonArt(moduleSlug: string, lessonId: string): Art | null {
   return BY_MODULE[moduleSlug]?.[lessonId] ?? null;
+}
+
+/** Renders a lesson's banner illustration, or nothing if the lesson has none. */
+export function LessonArt({ moduleSlug, lessonId, className }: { moduleSlug: string; lessonId: string; className?: string }) {
+  const art = getLessonArt(moduleSlug, lessonId);
+  return art ? createElement(art, { className }) : null;
 }

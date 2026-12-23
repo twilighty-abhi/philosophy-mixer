@@ -86,11 +86,20 @@ General-knowledge questions inside exercises (the calibration game, the anchorin
 
 The handbook was compiled unit by unit from the briefs, glossaries and replication file, then merged where the same idea appeared in several modules. When modules disagreed on a status, the replication file wins; otherwise a real status beats "not tested", and between two real statuses the more cautious one is kept. Entry examples are invented everyday illustrations, not findings.
 
+## 20. Illustrations are drawn in code, in one style (2026-12-24)
+
+The owner asked for many illustrations. All of them are inline SVG components under `src/components/art/`, drawn to one written style guide (`src/components/art/ART.md`): flat geometric shapes, ink outlines, no text, abstract people, calm metaphors for sensitive topics. There are no generated or downloaded images, so there is nothing to license and everything stays sharp at any size.
+
+Colour comes only from eight CSS variables set per module from its hue (`artVars` in `kit.tsx`), so the art follows the light and dark themes and can be re-toned in one place. The first palette derived all three accents from the hue and produced muddy olives and a green moon; it was changed so the second accent is always warm and the third always cool.
+
+Every lesson has a banner (266), every module, lab and handbook group a cover, and the main pages a header. Illustrations are decorative and hidden from screen readers.
+
 ## Open items
 
-- Lesson evidence labels have not yet been reconciled against the corrected replication database. Known case: the infant helper study is "mixed" in a Module 11 lesson and failed in Module 6's check.
-- The 68 book summaries are being fact-checked; until that finishes, chapter lists are mostly unconfirmed and criticisms unsourced.
-- 51 findings in the replication database have no handbook entry, because no lesson teaches them.
+- Two studies carry different evidence labels in different modules, with no database entry to settle them: social relationships and mortality (replicated in Module 11, not tested in Module 13) and intentions and behaviour (replicated in Module 12, not tested in Module 13). See `content/reconciliation-report-*.md` for everything the reconciliation changed and left open.
+- A Module 13 research brief (`w2-l3`) contains two statements about one mortality study that pull in different directions; the lesson uses only the supported one.
+- Book summaries: 52 of 68 follow confirmed chapter lists; 15 are still unconfirmed, and many criticism sources are second-hand. See `library/books/verification-report.md`.
+- The handbook includes a few clinical and treatment findings (for example CBT for insomnia) that sit oddly among effects and mental models; they were kept.
 - The AI tutor has never made a real API call; its answer quality is untested.
 - Every page has been loaded in a headless browser without a crash, but visuals and labs have not been clicked through one by one, and phone-width layout is unverified.
 - Care ethics and two other ethical traditions were left out of the Module 11 ethics lesson because the brief had no checked source for them.

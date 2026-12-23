@@ -103,7 +103,7 @@ Here is a sketch for "Is habit the secret of self-change?", using only evidence 
 
 - **Thesis:** the qualified one above.
 - **Card 1 (Module 12):** changing intentions moves behaviour much less than it moves the intention (Webb and Sheeran 2006, replicated). Limit: an average across many behaviours.
-- **Card 2 (Module 12, drawing on Module 5):** in a real-world study, habits took about 66 days to form, roughly two months, with a range of 18 to 254 days (Lally and colleagues 2010, not tested by exact replication). Limit: one study of volunteers; secondary sources differ on whether 66 is a mean or a median.
+- **Card 2 (Module 12, drawing on Module 5):** in a real-world study, habits took about 66 days on average to form, roughly two months, with a range of 18 to 254 days (Lally and colleagues 2010, not tested by exact replication). Limit: one study of volunteers; secondary sources differ on whether 66 is a mean or a median.
 - **Card 3 (Module 5):** the willpower-as-resource idea failed a large preregistered replication (Hagger and colleagues 2016, failed). Limit: this tests one standard paradigm, not every form of self-control.
 - **Counter-argument:** if nudges and willpower are both weak, perhaps habit evidence is weak too; one study of volunteers is thin.
 - **Reply:** concede that the timing evidence is thin; point to the broader habit reviews in [how habits form](/modules/05-emotion-motivation/w5-l1-how-habits-form) and [plans and habits](/modules/12-capstone/w2-l2-plans-and-habits), and narrow the thesis to stable, repeated behaviours.

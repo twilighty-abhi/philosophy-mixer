@@ -47,7 +47,7 @@ content/            What the learner sees
   handbook/         Handbook entries
   AUTHORING.md      How finished lessons are written
 src/app/            Pages and JSON endpoints
-src/components/     UI, lesson blocks, visuals (viz/), labs, tutor
+src/components/     UI, lesson blocks, visuals (viz/), illustrations (art/), labs, tutor
 src/lib/            Content loader, database, flashcard scheduling
 scripts/            Content and handbook validators
 data/mindworks.db   Your progress (created on first run, not in git)
@@ -60,6 +60,7 @@ Key documents:
 - [AGENTS.md](AGENTS.md): rules for AI agents working in this repository
 - [library/README.md](library/README.md): formats and rules for the research library
 - [content/AUTHORING.md](content/AUTHORING.md): how to write a finished lesson
+- [src/components/art/ART.md](src/components/art/ART.md): the illustration style guide
 
 ## How content gets made
 

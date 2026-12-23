@@ -117,7 +117,10 @@ for (const e of entries) {
     if (new Set(e.related).size !== e.related.length) err(id, "related has duplicates");
   }
 
-  if (!Array.isArray(e.lessons) || e.lessons.length === 0) err(id, "lessons must be a non-empty array");
+  // An entry may have no lessons only when it is backed by a finding in the replication file.
+  const hasFinding = e.evidence?.findingId !== undefined && findingStatus.has(e.evidence.findingId);
+  if (!Array.isArray(e.lessons)) err(id, "lessons must be an array");
+  else if (e.lessons.length === 0 && !hasFinding) err(id, "lessons may be empty only when evidence.findingId is valid");
   else for (const l of e.lessons) if (!hasLesson(l)) err(id, `lesson "${l}" does not exist`);
 
   const text = JSON.stringify(e);

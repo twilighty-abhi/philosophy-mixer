@@ -366,7 +366,8 @@
     "example": "Before posting, a pop-up asks \"Is this headline accurate?\", and you stop to check.",
     "evidence": {
       "status": "replicated",
-      "note": "Arechar et al. (2023) found accuracy prompts generally improved sharing quality in 16 countries, so the direction replicates. The size of the effect varies and was not in the abstracts."
+      "note": "Arechar et al. (2023) found accuracy prompts generally improved sharing quality in 16 countries, so the direction replicates. The size of the effect varies and was not in the abstracts.",
+      "findingId": "accuracy-prompts"
     },
     "watchFor": "Notice whether you share things because you believe them or because they are exciting or fit your group.",
     "counter": "Pause and ask whether the content is true before you share it.",
@@ -2356,7 +2357,8 @@
     "example": "The old worry was that showing a fact-check to a committed supporter would only entrench their view.",
     "evidence": {
       "status": "failed",
-      "note": "Wood and Porter (2019) found no backfire across 52 issues, and Swire-Thompson et al. (2020) reviewed the literature and agreed. The original sample sizes could not be confirmed."
+      "note": "Wood and Porter (2019) found no backfire across 52 issues, and Swire-Thompson et al. (2020) reviewed the literature and agreed. The original sample sizes could not be confirmed.",
+      "findingId": "backfire-effect"
     },
     "counter": "The evidence suggests fact-checks are worth giving. Short, clear ones help on average.",
     "origin": "Reported by Nyhan and Reifler in 2010.",
@@ -2463,7 +2465,8 @@
     "example": "A quiz says 'You sometimes doubt yourself but hide it well', and you feel it was written for you, though it fits almost everyone.",
     "evidence": {
       "status": "replicated",
-      "note": "The library says the effect has been reproduced in many later studies, from later reviews not individually verified."
+      "note": "The library says the effect has been reproduced in many later studies, from later reviews not individually verified.",
+      "findingId": "forer-barnum-effect"
     },
     "watchFor": "Notice a reading that feels uncannily personal but contains only broad statements.",
     "counter": "Use the swap test: would a random classmate accept it too? Keep a tally of hits and misses, and prefer predictions that could fail.",
@@ -7047,7 +7050,8 @@
     "example": "A student who revises in the exam hall's style of quiet room may feel the facts come more easily there.",
     "evidence": {
       "status": "mixed",
-      "note": "Murre's 2021 direct replication with 16 divers did not find the advantage, while Smith and Vela's meta-analysis found reliable effects."
+      "note": "Murre's 2021 direct replication with 16 divers did not find the advantage, while Smith and Vela's meta-analysis found reliable effects.",
+      "findingId": "godden-baddeley-context-memory"
     },
     "counter": "Mentally reinstating the original context can help recall.",
     "origin": "Godden and Baddeley, 1975.",
@@ -7144,7 +7148,8 @@
     "example": "You hear a rumour that a shop owner is fraudulent, later hear it was false, yet still feel uneasy buying there.",
     "evidence": {
       "status": "replicated",
-      "note": "The direction replicates across 32 studies in a meta-analysis (Walter and Tukachinsky, 2020). The original sample size could not be confirmed."
+      "note": "The direction replicates across 32 studies in a meta-analysis (Walter and Tukachinsky, 2020). The original sample size could not be confirmed.",
+      "findingId": "continued-influence-misinformation"
     },
     "watchFor": "Notice when a debunked claim is still colouring your judgment of a person or event.",
     "counter": "Corrections work better when they supply a coherent alternative explanation that fills the gap.",
@@ -7846,7 +7851,8 @@
     "example": "Someone scores high on a questionnaire about manipulating others; that is a degree, not a label of evil.",
     "evidence": {
       "status": "replicated",
-      "note": "A meta-analysis found the traits substantially intercorrelated; whether they are distinct remains disputed."
+      "note": "A meta-analysis found the traits substantially intercorrelated; whether they are distinct remains disputed.",
+      "findingId": "dark-triad-overlap"
     },
     "origin": "Paulhus and Williams, 2002.",
     "related": [
@@ -8863,7 +8869,8 @@
     "example": "The idea was that printing a reasoning test in a blurry font would make people reason better.",
     "evidence": {
       "status": "failed",
-      "note": "Many Labs 2 did not replicate it. The library has no row for it in the replication file."
+      "note": "Making text harder to read did not improve reasoning in Many Labs 2 (d = -0.03 against 0.64 originally) or in an earlier attempt by Thompson and colleagues.",
+      "findingId": "disfluency-analytic-reasoning"
     },
     "origin": "Alter, Oppenheimer, Epley and Eyre, 2007.",
     "related": [
@@ -9013,8 +9020,9 @@
     "explanation": "The dodo bird verdict is the claim that well-designed therapies work about equally well. In 1936 Saul Rosenzweig borrowed the dodo's line from Alice in Wonderland, \"everybody has won and all must have prizes\". Bruce Wampold and colleagues argue that when bona fide therapies, meaning those designed to heal and delivered by trained people, are compared head to head, differences are small. For example, a meta-analysis of direct comparisons in PTSD found no differences between bona fide therapies. They say shared common factors, such as a warm relationship, a believable rationale, expectation of improvement and the therapist's skill, explain most of the benefit. Critics reply that specific techniques clearly matter for some problems, such as exposure therapy for phobias and OCD.",
     "example": "A trial compares two sensible therapies and finds both about equally helpful on average.",
     "evidence": {
-      "status": "not-tested",
-      "note": "The library records the argument and one PTSD meta-analysis; critics dispute that it applies everywhere."
+      "status": "disputed",
+      "note": "Meta-analyses have found little difference between bona fide therapies, but the head-to-head trials are too small to rule out clinically relevant differences. Critics say specific techniques matter for some problems, so the question is open.",
+      "findingId": "dodo-bird-verdict"
     },
     "origin": "Rosenzweig, 1936.",
     "related": [
@@ -15543,7 +15551,8 @@
     "example": "You see the same dubious health claim shared in several posts, and by the fifth time it feels like something you already knew.",
     "evidence": {
       "status": "replicated",
-      "note": "A meta-analysis of 51 studies confirmed the repetition effect. A systematic map of 93 reports found the research is almost all Western and mostly convenience samples, with few external replications."
+      "note": "A meta-analysis of 51 studies confirmed the repetition effect. A systematic map of 93 reports found the research is almost all Western and mostly convenience samples, with few external replications.",
+      "findingId": "illusory-truth"
     },
     "watchFor": "Notice when a claim feels familiar and ask where you first heard it, and whether you ever saw evidence for it.",
     "counter": "Check the claim against a reliable source instead of trusting the feeling of familiarity. The library notes that knowing better only sometimes protects you.",
@@ -15889,11 +15898,12 @@
     "kind": "effect",
     "category": "emotion-motivation",
     "oneLine": "The claim that feeling disgust unrelated to a moral question makes moral judgments harsher.",
-    "explanation": "Wheatley and Haidt (2005) gave highly hypnotisable people a post-hypnotic cue to feel disgust at a word, and found harsher moral judgments when it appeared in a vignette (two studies). Later work was less convincing. Landy and Goodwin (2015) meta-analysed 50 studies and found a small effect (d = 0.11) that disappears (d = -0.01) once publication bias is accounted for. Confounds mean even the small figure is best read as an upper bound. The library says the evidence is failed or weak.",
+    "explanation": "Wheatley and Haidt (2005) gave highly hypnotisable people a post-hypnotic cue to feel disgust at a word, and found harsher moral judgments when it appeared in a vignette (two studies). Later work was less convincing. Landy and Goodwin (2015) meta-analysed 50 studies and found a small effect (d = 0.11) that disappears (d = -0.01) once publication bias is accounted for. Confounds mean even the small figure is best read as an upper bound. The library rates the evidence as mixed: the strong version is unsupported.",
     "example": "A bad smell in the room makes you rate a harmless act as worse.",
     "evidence": {
-      "status": "failed",
-      "note": "A meta-analysis of 50 studies found a small effect that disappeared after correcting for publication bias. The library has no direct replication of the hypnosis study."
+      "status": "mixed",
+      "note": "A meta-analysis of 50 studies found only a tiny average effect of incidental disgust on moral severity (d = 0.11), which vanishes after adjusting for publication bias. The idea is not dead, but the strong version is unsupported.",
+      "findingId": "incidental-disgust-moral-judgment"
     },
     "watchFor": "Be sceptical when a striking claim says tiny cues change your morals.",
     "origin": "Wheatley and Haidt, 2005.",
@@ -16152,8 +16162,9 @@
     "explanation": "Using looking time, Onishi and Baillargeon (2005) argued that 15-month-old infants already track other people's false beliefs without being able to say so. The library records that replications of related infant false-belief measures have often failed. These tested anticipatory looking and related tasks rather than this exact paradigm, and the library found no published ManyBabies result. This is a case where one experiment gave a striking claim that later work has not clearly supported. Looking-time studies measure how long a baby stares at a scene, with longer looks taken to mean surprise. The difficulty is that a long look can have several explanations, which is part of why the result is disputed.",
     "example": "A baby watches a person reach for a hiding place that the baby knows is empty, and looks longer when the person does something unexpected.",
     "evidence": {
-      "status": "disputed",
-      "note": "Replications of related infant false-belief measures have often failed, though they used different tasks. The library's sources for this are search summaries, not full papers."
+      "status": "mixed",
+      "note": "Replication attempts of infant looking-time and anticipatory-looking false-belief tasks have often failed, and the best-powered test found here (185 children aged 2 to 4) gave mixed results. Whether infants have an implicit grasp of false belief is still open.",
+      "findingId": "infant-implicit-false-belief"
     },
     "origin": "Onishi and Baillargeon, 2005.",
     "related": [
@@ -16176,8 +16187,9 @@
     "explanation": "Some studies reported that infants look longer when an actor searches in a place that does not match her belief, or look ahead to where she will search. If true, this would mean understanding of belief long before children can answer questions. Large later attempts to replicate these tasks mostly failed: one preregistered effort found only one of four reliably replicated and that one disappeared once confounds were removed, and the tasks did not correlate with each other. A meta-analysis showed an effect that shrank over publication years and signs of publication bias. The question is still open.",
     "example": "A 15-month-old looks longer when a person reaches for a hidden toy in the wrong place, as if surprised.",
     "evidence": {
-      "status": "disputed",
-      "note": "Several preregistered replications failed, but the multi-lab ManyBabies 2 project had no published results when the library was written."
+      "status": "mixed",
+      "note": "Replication attempts of infant looking-time and anticipatory-looking false-belief tasks have often failed, and the best-powered test found here (185 children aged 2 to 4) gave mixed results. Whether infants have an implicit grasp of false belief is still open.",
+      "findingId": "infant-implicit-false-belief"
     },
     "origin": "Onishi and Baillargeon, 2005.",
     "related": [
@@ -16203,7 +16215,8 @@
     "example": "A baby is shown a puppet helping and another blocking, and reaches for the helper.",
     "evidence": {
       "status": "failed",
-      "note": "ManyBabies 4 found chance-level choice, and two smaller replication attempts also failed."
+      "note": "ManyBabies 4 found chance-level choice, and two smaller replication attempts also failed.",
+      "findingId": "helper-hinderer-infants"
     },
     "origin": "Hamlin, Wynn and Bloom, 2007.",
     "related": [
@@ -19107,7 +19120,8 @@
     "example": "After a relative insists you got lost at a mall as a child, you begin to recall the scene in detail.",
     "evidence": {
       "status": "replicated",
-      "note": "Murphy and colleagues' 2023 preregistered replication with N = 123 found 35% against the original 25%. How many are full false memories is still debated."
+      "note": "Murphy and colleagues' 2023 preregistered replication with N = 123 found 35% against the original 25%. How many are full false memories is still debated.",
+      "findingId": "loftus-pickrell-lost-in-mall"
     },
     "watchFor": "Suggestive questioning raises the risk of false memories; this does not show that every recovered memory is false or true.",
     "origin": "Loftus and Pickrell, 1995.",
@@ -20010,8 +20024,9 @@
     "explanation": "Participants given harmless but taboo stories, such as a consensual act between adults, often say the act is wrong yet struggle to explain why. Haidt used this as evidence that judgement comes first and reasons come later. Critics suggest participants may be reading hidden harms into the stories, but the library says it did not verify this criticism. The classic stories include a dog and a consensual act between adults. The effect was taken to show that people hold the verdict first and go looking for reasons afterwards, which is the heart of the social intuitionist view.",
     "example": "You insist something is wrong, then realise you cannot name anyone it harms.",
     "evidence": {
-      "status": "mixed",
-      "note": "A replication-style study found the estimate fell to about zero under a stricter procedure. The library did not check studies reporting dumbfounding."
+      "status": "disputed",
+      "note": "Many people do stick to a moral judgment about a harmless taboo story while failing to give reasons. Critics say this is partly because they do not accept that the act is truly harmless, and no large replication project was found.",
+      "findingId": "moral-dumbfounding"
     },
     "watchFor": "Notice when you are certain something is wrong but cannot say why.",
     "origin": "Associated with Jonathan Haidt, 2001.",
@@ -23846,7 +23861,8 @@
     "example": "You play a game as a fake news producer and later spot the same tricks in real headlines.",
     "evidence": {
       "status": "mixed",
-      "note": "Large studies show gains, but a re-analysis (Modirrousta-Galian and Higham, 2023) found the games did not improve discrimination. Durability depended on design in Maertens et al. (2021)."
+      "note": "Large studies show gains, but a re-analysis (Modirrousta-Galian and Higham, 2023) found the games did not improve discrimination. Durability depended on design in Maertens et al. (2021).",
+      "findingId": "inoculation-misinformation"
     },
     "counter": "The library says prebunking teaches how manipulation works and builds resistance in advance.",
     "origin": "Roozenbeek and van der Linden, 2019; Roozenbeek et al., 2022.",
@@ -24159,7 +24175,8 @@
     "example": "A suspect is told \"we have you on camera\", though no such footage exists.",
     "evidence": {
       "status": "replicated",
-      "note": "The lab effect has been replicated conceptually, including a 2003 replication whose figures are second-hand and unconfirmed."
+      "note": "The lab effect has been replicated conceptually, including a 2003 replication whose figures are second-hand and unconfirmed.",
+      "findingId": "false-confessions-interrogation"
     },
     "watchFor": "Be sceptical when told evidence exists without being shown it.",
     "counter": "Kassin and colleagues recommended recording interrogations; the library notes that innocent people who wrongly believe innocence will protect them often waive their rights.",
@@ -24279,7 +24296,8 @@
     "example": "A 1% chance of meeting a hero seemed more tempting than a 1% chance of 50 cash. The big replication did not find that.",
     "evidence": {
       "status": "failed",
-      "note": "Failed in Many Labs 2. The library has no row for it in the replication file."
+      "note": "The predicted pattern did not replicate in Many Labs 2: the tiny effect that appeared went the opposite way (d = -0.08 against 0.74 originally).",
+      "findingId": "rottenstreich-hsee-affect-risk"
     },
     "origin": "Rottenstreich and Hsee, 2001.",
     "related": [
@@ -33569,7 +33587,8 @@
     "example": "Told \"if a package is marked fragile, it goes on the top shelf\", people check fragile packages and top-shelf items, but forget to check packages on lower shelves.",
     "evidence": {
       "status": "replicated",
-      "note": "The abstract-task failure recurs throughout later literature, according to reviews. This is a judgement, as no formal replication project was located."
+      "note": "The abstract-task failure recurs throughout later literature, according to reviews. This is a judgement, as no formal replication project was located.",
+      "findingId": "wason-selection-task"
     },
     "watchFor": "Notice when you only look for evidence that would confirm your idea.",
     "counter": "Ask which case would falsify the rule, then check that one.",
@@ -33653,8 +33672,8 @@
     "explanation": "WEIRD stands for Western, Educated, Industrialised, Rich and Democratic. Henrich, Heine and Norenzayan (2010) argued that most behavioural science draws on WEIRD participants, who are often unusual among humans, yet results are treated as universal. Using Arnett's analysis of top journals for 2003 to 2007, they report 68% of subjects from the United States and 96% from Western industrialised countries (with only about 12% of the world's population), and 73% of first authors at American universities. Thalmayer et al. (2021) found that in 2014 to 2018 authors and samples were a little over 60% American, so some change has happened. The library says WEIRD does not mean results are wrong, only that they must be tested.",
     "example": "A claim about 'human nature' based on first-year psychology students at a few American universities.",
     "evidence": {
-      "status": "failed",
-      "note": "The library records that findings from Western student samples often do not generalise to humans in general. Many Labs 2, testing 28 findings across 125 samples in 36 countries and territories, found little difference between WEIRD and less WEIRD cultures, so the picture is mixed.",
+      "status": "not-tested",
+      "note": "The replication file now treats this as a review and a descriptive audit of who gets sampled, not something a replication can test, so it has no replication status. Many Labs 2, testing 28 findings across 125 samples in 36 countries and territories, found little difference between WEIRD and less WEIRD cultures.",
       "findingId": "weird-samples"
     },
     "watchFor": "When a study says 'people', ask who was actually sampled.",
@@ -34074,5 +34093,910 @@
     "lessons": [
       "06-development-personality/w1-l3-vygotsky-and-theory-of-mind"
     ]
+  },
+  {
+    "id": "macbeth-effect",
+    "name": "Macbeth effect",
+    "kind": "effect",
+    "category": "emotion-motivation",
+    "oneLine": "The claim that remembering your own immoral acts makes you want to wash.",
+    "explanation": "The claim is that guilt about a moral failing creates a wish to clean oneself. Zhong and Liljenquist (2006) reported it in four studies with 60, 27, 32 and 45 participants. Later attempts found much less. Earp and colleagues (2014) ran several experiments and found no effect in any of them. A meta-analysis by Siev (2018) of 1,746 participants found a pooled effect of g = 0.17, against 0.33 to 0.75 in the original studies. Many Labs 2 tested 7,001 people on one original study and found d = 0.00: copying out an unethical account did not change how desirable cleaning products seemed. The link between moral threat and cleansing is not established.",
+    "example": "After telling a small lie to a friend, you suddenly feel you must scrub your hands, and you put it down to guilt when it was only the smell of the soap.",
+    "evidence": {
+      "status": "failed",
+      "note": "Many Labs 2 (7,001 people) found no effect, and a meta-analysis found a pooled effect far smaller than the original studies. The link between guilt and wanting to wash is not established.",
+      "findingId": "macbeth-effect"
+    },
+    "related": [
+      "cleanliness-and-moral-judgment",
+      "behavioural-priming",
+      "unethical-brightness",
+      "replication-crisis"
+    ],
+    "lessons": []
+  },
+  {
+    "id": "warm-cup",
+    "name": "Warm-cup effect",
+    "kind": "effect",
+    "category": "social-perception",
+    "oneLine": "The claim that holding a warm drink makes you see other people as warmer.",
+    "explanation": "The claim is that bodily warmth leaks into social judgement, so a hot drink makes strangers seem friendlier. Williams and Bargh (2008) reported it in two studies with 41 and 53 participants. Lynott and colleagues (2014) ran three replications with 861 people in total and found no effect in any lab or when the results were pooled. Chabris and colleagues (2019) ran field replications with samples more than three times as large, of 128 and 177 people, and found correlations of r = -.03 and .02. A much larger replication found no link between holding warm or cold objects and judging people as warm or cold, so the embodied warmth effect is not supported.",
+    "example": "You are handed a hot coffee just before meeting a new colleague, and you wonder whether the cup is why she seems so friendly. The research says it is not.",
+    "evidence": {
+      "status": "failed",
+      "note": "Three replications with 861 people and two field replications found no effect. The warmth link is not supported.",
+      "findingId": "warm-cup"
+    },
+    "related": [
+      "behavioural-priming",
+      "grounded-cognition",
+      "money-priming-self-reliance",
+      "warmth-and-competence"
+    ],
+    "lessons": []
+  },
+  {
+    "id": "money-priming-self-reliance",
+    "name": "Money priming",
+    "aka": [
+      "Money reminders"
+    ],
+    "kind": "effect",
+    "category": "decision-choice",
+    "oneLine": "The claim that being reminded of money makes people more self-sufficient and less willing to help.",
+    "explanation": "The claim is that subtle reminders of money change behaviour, making people work alone and help others less. Vohs, Mead and Goode (2006) reported it, though the sample sizes were not recorded in the library. Rohrer, Pashler and Harris (2019) re-ran the original studies and found no evidence of money priming. A student replication project (Boyce 2023) gave the finding a score of 0.25 on a scale from 0 to 1, which counts as mixed. Careful attempts to reproduce money-priming effects have mostly turned up nothing, so reminders of money do not reliably change behaviour or attitudes.",
+    "example": "A shop displays banknotes in its window, and the owner expects customers to become less helpful to each other. Later tests suggest they would not.",
+    "evidence": {
+      "status": "failed",
+      "note": "Rohrer and colleagues re-ran the original studies and found no money priming, and a student replication scored it as mixed. Reminders of money do not reliably change behaviour.",
+      "findingId": "money-priming-self-reliance"
+    },
+    "related": [
+      "currency-priming",
+      "behavioural-priming",
+      "priming",
+      "replication-crisis"
+    ],
+    "lessons": []
+  },
+  {
+    "id": "hostility-priming-srull-wyer",
+    "name": "Hostility priming",
+    "kind": "effect",
+    "category": "social-perception",
+    "oneLine": "The claim that seeing hostile words makes ambiguous behaviour look more hostile.",
+    "explanation": "The claim is that if hostile ideas are made easy to bring to mind, someone's ambiguous behaviour is read as more hostile. Srull and Wyer (1979) reported it in two studies with 96 participants each. A Registered Replication Report (McCarthy 2018) tested it with 7,373 people and found an average effect of d = -0.08 across labs. One outcome had an interval excluding zero in the predicted direction, but the effect was tiny. A later paper (McCarthy 2021) found d = 0.09 for a close replication and d = 0.05 for a conceptual one, both including zero. Evidence for priming of person judgements is weaker than textbook accounts suggest.",
+    "example": "You read a list of aggressive words, then hear about a stranger who slams a door, and you are meant to judge him as hostile. In the large tests, you would judge him much as anyone else would.",
+    "evidence": {
+      "status": "failed",
+      "note": "A registered replication report with 7,373 people found an average effect near zero, and a later paper found the same for close and conceptual versions.",
+      "findingId": "hostility-priming-srull-wyer"
+    },
+    "related": [
+      "priming",
+      "behavioural-priming",
+      "hostile-attribution-bias",
+      "registered-replication-report"
+    ],
+    "lessons": []
+  },
+  {
+    "id": "verbal-overshadowing",
+    "name": "Verbal overshadowing",
+    "kind": "effect",
+    "category": "memory-learning",
+    "oneLine": "Describing a face in words can make you worse at recognising it later.",
+    "explanation": "The claim is that putting a visual memory into words damages it. Schooler and Engstler-Schooler (1990) reported it in several studies, for example 117 people in Study 4. In two Registered Replication Reports (Alogna 2014), with 1,105 participants in the main experiments, people who described the robber were 4% less likely to pick him from a lineup when the tasks came straight after one another, and 16% less likely when the description was delayed by 20 minutes. The original effect was 25% worse. Describing a face in words did make witnesses worse at picking it out, but the effect was smaller than first reported and depended on the timing of the tasks.",
+    "example": "A witness is asked to describe a thief in detail and then to pick him from a lineup. She does a little worse than someone who was not asked to describe him.",
+    "evidence": {
+      "status": "replicated",
+      "note": "Two registered replication reports found the effect, but it was smaller than the original and depended on timing.",
+      "findingId": "verbal-overshadowing"
+    },
+    "related": [
+      "eyewitness-confidence",
+      "memory-implantation",
+      "reconstructive-memory",
+      "registered-replication-report"
+    ],
+    "lessons": []
+  },
+  {
+    "id": "moral-reminders-cheating",
+    "name": "Ten Commandments cheating effect",
+    "kind": "effect",
+    "category": "ethics-living",
+    "oneLine": "The claim that recalling the Ten Commandments before a test makes people cheat less.",
+    "explanation": "The claim is that reminding people of a moral code just before a task makes them more honest. Mazar, Amir and Ariely (2008) reported it, with 229 people in Study 1. A Registered Replication Report (Verschuere 2018) pooled 19 replications with 4,674 people. The group reminded of morality solved 0.11 more matrices than the neutral group (95% interval -0.09 to 0.31), which points the opposite way to the original claim and is not distinguishable from zero. A huge replication found that recalling the Ten Commandments did not reduce cheating, so the proposed link between moral reminders and honest behaviour is not supported.",
+    "example": "Before a quiz with an honour system, a teacher asks pupils to recall the Ten Commandments. In the large replication, this made no difference to how much they cheated.",
+    "evidence": {
+      "status": "failed",
+      "note": "A registered replication report pooling 19 replications (4,674 people) found no reduction in cheating.",
+      "findingId": "moral-reminders-cheating"
+    },
+    "related": [
+      "honesty-pledge-signing",
+      "free-will-belief-cheating",
+      "moral-identity",
+      "behavioural-priming"
+    ],
+    "lessons": []
+  },
+  {
+    "id": "honesty-pledge-signing",
+    "name": "Signing an honesty pledge first",
+    "kind": "technique",
+    "category": "ethics-living",
+    "oneLine": "The claim that signing an honesty declaration before you report, not after, reduces lying.",
+    "explanation": "The claim is that a signature at the top of a form, rather than the bottom, makes people more honest because it makes ethics salient. Shu and colleagues (2012) reported it in studies and in field data. Kristal and colleagues (2020) ran a direct replication with 1,235 people and five conceptual replications with 4,559 people in total. They found no effect of signing first on honest reporting in any of six studies. The library adds that the original field data showed signs of fabrication, so the claim is considered discredited.",
+    "example": "A tax office moves the signature box from the bottom of the form to the top, hoping people will report more honestly. The replications say it would change nothing.",
+    "evidence": {
+      "status": "failed",
+      "note": "A direct replication and five conceptual replications found no effect in any of six studies, and the original field data showed signs of fabrication.",
+      "findingId": "honesty-pledge-signing"
+    },
+    "related": [
+      "moral-reminders-cheating",
+      "nudge",
+      "free-will-belief-cheating",
+      "replication-crisis"
+    ],
+    "lessons": []
+  },
+  {
+    "id": "hungry-judges",
+    "name": "Hungry judges",
+    "kind": "effect",
+    "category": "decision-choice",
+    "oneLine": "The claim that judges rule more harshly before a meal break and more leniently just after.",
+    "explanation": "The claim is that tiredness and hunger sway courtroom decisions. Danziger, Levav and Avnaim-Pesso (2011) reported that favourable rulings dropped before meal breaks, using about 1,100 rulings by 8 judges. Weinshall-Margel and Shapard (2011) pointed out that case order is not random: prisoners without a lawyer usually go last and are less likely to win, and easier cases may be placed after breaks, so scheduling can mimic a hunger effect. Glockner (2016) and Lakens (2017) argue the size of the effect is implausible. A real effect of hunger on judges remains unproven, so the library calls it disputed.",
+    "example": "A graph shows a judge granting fewer requests late in the morning and more after lunch. Before blaming hunger, you would check how the cases were ordered.",
+    "evidence": {
+      "status": "disputed",
+      "note": "Critics showed that case ordering and scheduling can produce the same pattern, and others argue the effect size is implausible. A real effect of hunger is unproven.",
+      "findingId": "hungry-judges"
+    },
+    "related": [
+      "ego-depletion",
+      "glucose-willpower-claim",
+      "selection-bias",
+      "questionable-research-practices"
+    ],
+    "lessons": []
+  },
+  {
+    "id": "handwriting-vs-typing",
+    "name": "Longhand note-taking advantage",
+    "kind": "effect",
+    "category": "memory-learning",
+    "oneLine": "The claim that taking notes by hand helps you learn more than typing them on a laptop.",
+    "explanation": "The claim is that typing lets you copy lectures word for word without thinking, so handwriting leads to better understanding. Mueller and Oppenheimer (2014) reported it in three studies, with 65 people in Study 1 after exclusions, 149 in Experiment 2 and 109 in Experiment 3. Urry and colleagues (2021) ran a direct replication with 142 people. Laptop notes contained more words and more verbatim text, as in the original, but laptop users did not do worse on the quiz. A small meta-analysis of eight similar studies agreed. Other studies were mixed, so the pen-beats-keyboard result is unreliable.",
+    "example": "A student is told to swap her laptop for a notebook to learn better. A 142-person replication found no such difference on conceptual questions.",
+    "evidence": {
+      "status": "mixed",
+      "note": "A direct replication with 142 people found laptop users did not do worse on the quiz, and a meta-analysis of eight similar studies agreed. Other studies were mixed.",
+      "findingId": "handwriting-vs-typing"
+    },
+    "related": [
+      "retrieval-practice",
+      "testing-effect",
+      "effect-size",
+      "replication-crisis"
+    ],
+    "lessons": []
+  },
+  {
+    "id": "bilingual-advantage",
+    "name": "Bilingual advantage",
+    "kind": "effect",
+    "category": "thinking-language",
+    "oneLine": "The claim that speaking two languages improves executive function.",
+    "explanation": "The claim is that speaking two languages improves executive function, the mental skills of control such as inhibition, shifting and working memory. Bialystok and colleagues (2004) reported an advantage in older adults. A large meta-analysis by Lehtonen and colleagues (2018), covering 891 effect sizes from 152 adult studies, found a very small bilingual advantage for inhibition, shifting and working memory before correcting for bias. After correcting for publication bias the advantage disappeared, and there was a small disadvantage for verbal fluency. Early studies reported an advantage but many large studies find none, and publication bias is likely.",
+    "example": "A report claims that learning Spanish will sharpen your attention. Large pooled studies suggest the gain, if any, is too small to detect.",
+    "evidence": {
+      "status": "disputed",
+      "note": "A meta-analysis of 152 adult studies found a very small advantage that vanished after correcting for publication bias.",
+      "findingId": "bilingual-advantage"
+    },
+    "related": [
+      "executive-attention-view",
+      "publication-bias",
+      "effect-size",
+      "linguistic-relativity"
+    ],
+    "lessons": []
+  },
+  {
+    "id": "growth-mindset",
+    "name": "Growth mindset",
+    "kind": "effect",
+    "category": "emotion-motivation",
+    "oneLine": "The idea that believing intelligence can grow improves how well pupils do at school.",
+    "explanation": "The claim is that pupils who believe intelligence is changeable achieve more, and that teaching this belief helps. Blackwell, Trzesniewski and Dweck (2007) reported it in two studies, with 373 and 99 pupils. Sisk and colleagues (2018) ran two meta-analyses, one of 273 studies with 365,915 people and one of 43 intervention studies with 57,155, and found weak overall effects, with some support among low-income or at-risk students. A national experiment (Yeager 2019, 12,490 students) found a short online intervention raised grades among lower achievers, mainly where peer norms matched the message. Effects are real but small, and early claims of dramatic change overstated them.",
+    "example": "A school runs a short online lesson on how the brain grows. Some lower-achieving pupils improve a little, mostly where classmates also value effort.",
+    "evidence": {
+      "status": "mixed",
+      "note": "Meta-analyses found weak overall effects, a large national experiment found benefits for lower achievers in supportive settings, and two replications failed.",
+      "findingId": "growth-mindset"
+    },
+    "related": [
+      "scarcity-mindset",
+      "stress-mindset-effect",
+      "deliberate-practice",
+      "effect-size"
+    ],
+    "lessons": []
+  },
+  {
+    "id": "moral-licensing",
+    "name": "Moral licensing",
+    "kind": "effect",
+    "category": "ethics-living",
+    "oneLine": "The idea that doing something good makes you more likely to behave badly afterwards.",
+    "explanation": "The claim is that a good deed earns a kind of credit that people then spend on a lapse. Monin and Miller (2001) reported it for prejudiced remarks. A meta-analysis by Blanken, van de Ven and Zeelenberg (2015) of 91 studies and 7,397 participants found an average effect of d = 0.31. Published studies showed larger effects than unpublished ones, and the authors said samples need to be much larger. A database of replications lists one related original (Sachdeva 2009) as not replicated, and another database lists a failed replication from 2024. The average effect is small and probably overstated, and it varies with context.",
+    "example": "After a week of recycling carefully, someone feels entitled to a long flight. The effect, if real, is small and depends on the situation.",
+    "evidence": {
+      "status": "mixed",
+      "note": "A meta-analysis of 91 studies found d = 0.31 with larger effects in published studies, and one related original did not replicate.",
+      "findingId": "moral-licensing"
+    },
+    "related": [
+      "moral-identity",
+      "self-perception-theory",
+      "publication-bias",
+      "effect-size"
+    ],
+    "lessons": []
+  },
+  {
+    "id": "watching-eyes",
+    "name": "Watching eyes effect",
+    "kind": "effect",
+    "category": "social-influence",
+    "oneLine": "The claim that pictures of eyes make people behave more generously and honestly.",
+    "explanation": "The claim is that a cue of being watched, such as an image of a pair of eyes, makes people more cooperative. Bateson, Nettle and Roberts (2006) reported it in a real-world setting, though the library did not record their sample size. Later work, including Northover and colleagues (2017) on artificial surveillance cues, found no reliable effect once bias was corrected for. Meta-analyses find no robust effect of watching-eyes images on generosity. The library carries the status forward from an earlier file and records that it could not read some of the underlying sources.",
+    "example": "A cafe puts a poster of staring eyes above the honesty box, expecting more coins. The pooled evidence says the poster would make little difference.",
+    "evidence": {
+      "status": "failed",
+      "note": "Meta-analyses find no robust effect of eye images on generosity after correcting for bias.",
+      "findingId": "watching-eyes"
+    },
+    "related": [
+      "behavioural-priming",
+      "nudge",
+      "publication-bias",
+      "social-desirability-bias"
+    ],
+    "lessons": []
+  },
+  {
+    "id": "microdosing-psychedelics",
+    "name": "Microdosing psychedelics",
+    "kind": "technique",
+    "category": "mental-health",
+    "oneLine": "The claim that taking tiny doses of psychedelic drugs improves mood and thinking.",
+    "explanation": "The claim is that doses too small to cause a trip can lift mood and sharpen cognition. Anderson and colleagues (2019) catalogued users' reported benefits and challenges. Szigeti and colleagues (2021) ran the largest placebo-controlled microdosing trial to date, using a self-blinding method with 191 people who completed it. Improvements did occur, but they were similar on placebo, so expectation explains them. The library did not read the rest of the abstract. A self-blinded placebo-controlled study found the benefits match what people expect, so the claim is rated failed.",
+    "example": "A friend says a tiny dose made her month more creative. In the self-blinded trial, people on a placebo reported much the same improvement.",
+    "evidence": {
+      "status": "failed",
+      "note": "A self-blinded placebo-controlled trial of 191 people found improvements on placebo were similar, so expectation explains them.",
+      "findingId": "microdosing-psychedelics"
+    },
+    "related": [
+      "placebo-effect",
+      "placebo-control",
+      "psilocybin-depression",
+      "double-blind-placebo-controlled-trial"
+    ],
+    "lessons": []
+  },
+  {
+    "id": "face-valence-dominance",
+    "name": "Valence-dominance model of faces",
+    "kind": "model",
+    "category": "social-perception",
+    "oneLine": "The model that our snap judgements of faces boil down to two dimensions, valence and dominance.",
+    "explanation": "The claim is that when people judge faces, the judgements reduce to two dimensions, valence and dominance. Oosterhof and Todorov (2008) proposed the model. Jones and colleagues (2021) tested it with 11,570 participants in 41 countries across 11 world regions. With the original orthogonal analysis, which treats the two dimensions as unrelated, the model generalised across regions. With an alternative method that allows the dimensions to correlate, it generalised much less. The model describes how faces are judged, not whether those judgements are accurate.",
+    "example": "You see a stranger's photo and instantly feel she is friendly and not very forceful. The model says such impressions boil down to two scores.",
+    "evidence": {
+      "status": "mixed",
+      "note": "The model generalised across 11 world regions with the original analysis but much less when the dimensions were allowed to correlate.",
+      "findingId": "face-valence-dominance"
+    },
+    "related": [
+      "first-impressions-from-faces",
+      "thin-slice-judgments",
+      "face-competence-and-elections",
+      "stereotype"
+    ],
+    "lessons": []
+  },
+  {
+    "id": "bouba-kiki",
+    "name": "Bouba/kiki effect",
+    "kind": "effect",
+    "category": "attention-perception",
+    "oneLine": "People link the made-up word bouba with round shapes and kiki with spiky ones.",
+    "explanation": "The claim is that speech sounds map onto visual shape, so most people call a rounded blob bouba and a jagged star kiki. The idea goes back to Kohler (1929) and was popularised by Ramachandran and Hubbard (2001). Cwiek and colleagues (2022) tested it online with speakers of 25 languages from nine language families and 10 writing systems. The library did not record the total sample size. Bouba produced more round responses than kiki across almost all the languages, and the effect was largely independent of writing system. It looks like a real link between speech sounds and visual shape.",
+    "example": "Shown a round cloud and a spiky star, you are told one is called bouba and one kiki, and you match the round one to bouba without hesitating.",
+    "evidence": {
+      "status": "replicated",
+      "note": "A test with speakers of 25 languages found the round-bouba, spiky-kiki link almost everywhere, largely independent of writing system.",
+      "findingId": "bouba-kiki"
+    },
+    "related": [
+      "grounded-cognition",
+      "linguistic-relativity",
+      "perception-as-inference"
+    ],
+    "lessons": []
+  },
+  {
+    "id": "backpack-hill-slant",
+    "name": "Backpack and hill slant",
+    "kind": "effect",
+    "category": "attention-perception",
+    "oneLine": "The claim that hills look steeper when you wear a heavy backpack.",
+    "explanation": "The claim is that the effort of an action changes what we see, so a hill looks steeper to someone carrying a load or feeling tired. Bhalla and Proffitt (1999) reported it, though the library did not record the sample size. Firestone and Scholl (2016) reviewed claimed top-down effects on perception, including effort and slant. They identified recurring pitfalls such as demand characteristics and measuring judgement rather than perception, and argued that no convincing top-down effect has yet passed their checklist. Critics argue participants are reporting what they think the researcher wants, not what they see.",
+    "example": "A hiker with a heavy pack says the final slope looks steeper. The critics ask whether she is describing what she sees or what she guesses you expect.",
+    "evidence": {
+      "status": "disputed",
+      "note": "A review of claimed top-down effects argues that demand characteristics and judgement, not perception, may explain such results.",
+      "findingId": "backpack-hill-slant"
+    },
+    "related": [
+      "grounded-cognition",
+      "perception-as-inference",
+      "demand-characteristics",
+      "behavioural-priming"
+    ],
+    "lessons": []
+  },
+  {
+    "id": "red-attractiveness",
+    "name": "Red and attractiveness",
+    "kind": "effect",
+    "category": "social-perception",
+    "oneLine": "The claim that the colour red makes men rate women as more attractive.",
+    "explanation": "The claim is that red clothing or backgrounds raise attractiveness ratings. Elliot and Niesta (2008) reported it, with an effect of d = 1.11 in Experiment 1 (n = 42). Peperkoorn, Roberts and Pollet (2016) tested 830 people and found no red advantage (d about -0.12 to 0, with one study favouring white). Pazda and colleagues (2021) found small to medium effects (d 0.16 to 0.75) in samples of 116, 230 and 230. A large replication found nothing while others found smaller effects, so the effect, if real, is much smaller than first reported.",
+    "example": "A woman wonders whether a red dress will make her more attractive to a date. The best evidence suggests any effect is far smaller than the first study claimed.",
+    "evidence": {
+      "status": "mixed",
+      "note": "One large replication found no red advantage while another found small to medium effects, much smaller than the original d = 1.11.",
+      "findingId": "red-attractiveness"
+    },
+    "related": [
+      "colour-constancy",
+      "similarity-attraction",
+      "bridge-arousal-attraction",
+      "behavioural-priming"
+    ],
+    "lessons": []
+  },
+  {
+    "id": "red-cognitive-performance",
+    "name": "Red impairs performance",
+    "kind": "effect",
+    "category": "attention-perception",
+    "oneLine": "The claim that seeing the colour red before a test makes people do worse.",
+    "explanation": "The claim is that red signals danger and failure, so seeing it before an exam impairs performance. Elliot and colleagues (2007) reported it in six experiments with 282 participants in total, with effects between d = -0.51 and -1.14. Gnambs (2020) pooled 67 effect sizes from 22 studies and 38 samples and found an effect of about d = -0.06 to -0.04, close to zero. One database lists the row as mixed, but the library kept failed because the pooled estimate is close to no effect. Small early studies said red hurts test performance, and pooled later data show nothing much.",
+    "example": "A teacher worries that a red-covered exam paper will lower her pupils' marks. The pooled data say it would barely matter.",
+    "evidence": {
+      "status": "failed",
+      "note": "A meta-analysis of 22 studies found a pooled effect near zero, against large effects in the original six experiments.",
+      "findingId": "red-cognitive-performance"
+    },
+    "related": [
+      "red-attractiveness",
+      "behavioural-priming",
+      "effect-size",
+      "replication-crisis"
+    ],
+    "lessons": []
+  },
+  {
+    "id": "chimeric-faces-left-bias",
+    "name": "Left-side bias in chimeric faces",
+    "kind": "effect",
+    "category": "attention-perception",
+    "oneLine": "People judging a face's emotion lean toward the side that appears on their left.",
+    "explanation": "The claim is that when we look at a face made of two different halves, the half on the viewer's left carries more weight. Levy, Heller, Banich and Burton (1983) reported it, with 111 people in each of two samples. Dyson (2023) ran a replication with 551 people in three samples and found Hedges g of 0.321, 0.317 and 0.171, with a combined g of 0.262. The original effects were about d = 0.30 to 0.69. When people choose which of two chimeric faces looks happier, they lean toward the face whose emotion is on the left of the picture, and the effect is somewhat smaller than first reported.",
+    "example": "Shown two faces, each half smiling and half neutral, you pick the one that looks happier and usually choose the one with the smile on the left of the picture.",
+    "evidence": {
+      "status": "replicated",
+      "note": "A 551-person replication found the left-side bias with a somewhat smaller effect than the original.",
+      "findingId": "chimeric-faces-left-bias"
+    },
+    "related": [
+      "first-impressions-from-faces",
+      "perception-as-inference",
+      "effect-size",
+      "face-valence-dominance"
+    ],
+    "lessons": []
+  },
+  {
+    "id": "unethical-brightness",
+    "name": "Unethical acts and brightness",
+    "kind": "effect",
+    "category": "attention-perception",
+    "oneLine": "The claim that recalling an unethical act makes a room look darker.",
+    "explanation": "The claim is that a moral stain changes how bright the world looks. Banerjee, Chatterjee and Sinha (2012) reported it in studies with 40 and 74 people and an effect of about d = 0.65. Brandt and colleagues (2014) ran four well-powered replications, with 475 and 482 people online and 100 and 121 in the lab. Firestone and Scholl (2013) ran two more with 89 and 91 people. A meta-analysis of 11 studies found no reliable brightness effect. The claim did not hold up in large replications, and it is an example of morality effects on perception that rested on small early samples.",
+    "example": "After remembering a time you cheated, you glance round and wonder whether the room seems gloomier. The large replications say it does not.",
+    "evidence": {
+      "status": "failed",
+      "note": "Four well-powered replications and a meta-analysis of 11 studies found no reliable brightness effect.",
+      "findingId": "unethical-brightness"
+    },
+    "related": [
+      "macbeth-effect",
+      "backpack-hill-slant",
+      "grounded-cognition",
+      "replication-crisis"
+    ],
+    "lessons": []
+  },
+  {
+    "id": "targeted-memory-reactivation",
+    "name": "Targeted memory reactivation",
+    "kind": "technique",
+    "category": "memory-learning",
+    "oneLine": "Replaying a cue linked to something you learned while you sleep slightly strengthens that memory.",
+    "explanation": "The idea is that a smell or sound linked to learning, replayed during deep sleep, helps the brain consolidate the memory. Rasch, Buchel, Gais and Born (2007) reported it with an odour cue. A meta-analysis by Hu and colleagues (2020) pooled 91 experiments, 212 effect sizes and 2,004 people. The overall effect was Hedges g = 0.29, with g = 0.32 for non-REM stage 2 sleep and 0.27 for slow-wave sleep, and benefits were seen for both declarative and skill memory. Cueing a memory while someone sleeps gives a small but consistent boost to later recall, mainly in non-REM sleep.",
+    "example": "A student learns word pairs while a rose scent is in the room, and the scent is released again while she sleeps. She recalls a few more pairs the next day.",
+    "evidence": {
+      "status": "replicated",
+      "note": "A meta-analysis of 91 experiments (2,004 people) found a small but consistent benefit, g = 0.29.",
+      "findingId": "targeted-memory-reactivation"
+    },
+    "related": [
+      "sleep-memory-consolidation",
+      "sleep-stages-and-cycles",
+      "context-dependent-memory",
+      "retrieval-practice"
+    ],
+    "lessons": []
+  },
+  {
+    "id": "cbt-insomnia",
+    "name": "Cognitive behavioural therapy for insomnia",
+    "kind": "technique",
+    "category": "mental-health",
+    "oneLine": "A structured talking and habit-changing treatment that improves sleep without drugs.",
+    "explanation": "CBT for insomnia is the consensus first treatment for chronic insomnia, so the library has no single original study. A review by Trauer and colleagues (2015) pooled 20 studies with 1,162 participants. After treatment, the time taken to fall asleep improved by 19.0 minutes, time awake after falling asleep by 26.0 minutes and sleep efficiency by 9.9 percentage points. Total sleep time rose by 7.6 minutes, which was not significant. The benefits seemed to last and no adverse outcomes were reported. It shortens the time to fall asleep and reduces night waking, though it adds little total sleep time.",
+    "example": "A man who lies awake for an hour each night follows a course of CBT for insomnia. He falls asleep faster and wakes less, though he does not sleep much longer.",
+    "evidence": {
+      "status": "replicated",
+      "note": "A review of 20 studies (1,162 people) found clear improvements in falling asleep and night waking, with little gain in total sleep time.",
+      "findingId": "cbt-insomnia"
+    },
+    "related": [
+      "sleep-need-recommendations",
+      "sleep-stages-and-cycles",
+      "evening-screen-light-effect",
+      "circadian-rhythm"
+    ],
+    "lessons": []
+  },
+  {
+    "id": "blue-light-glasses-sleep",
+    "name": "Blue-light glasses for sleep",
+    "kind": "technique",
+    "category": "brain-body",
+    "oneLine": "The claim that glasses that block blue light help you sleep better.",
+    "explanation": "The claim is that blue light from screens delays sleep and that glasses filtering it out can fix this. The library found no single original study, only marketing and small trial claims. A Cochrane review (2023 update) of blue-light filtering lenses found that the randomised-trial evidence is of low certainty and mixed. It found no trial evidence on several outcomes, such as macular health and melatonin, and said better trials are needed. The library did not read the individual trial counts. The idea that the glasses clearly help is not established.",
+    "example": "You buy tinted glasses to wear before bed on the strength of an advert. The best review says the evidence that they work is weak and mixed.",
+    "evidence": {
+      "status": "mixed",
+      "note": "A Cochrane review found low-certainty, mixed trial evidence, so the benefit is not established.",
+      "findingId": "blue-light-glasses-sleep"
+    },
+    "related": [
+      "evening-screen-light-effect",
+      "circadian-rhythm",
+      "screen-time-and-teen-wellbeing",
+      "cbt-insomnia"
+    ],
+    "lessons": []
+  },
+  {
+    "id": "sleep-learning-hypnopaedia",
+    "name": "Sleep learning",
+    "kind": "technique",
+    "category": "memory-learning",
+    "oneLine": "The claim that you can learn new information by listening to it while asleep.",
+    "explanation": "The claim is that sleep can be used for learning, for example by playing recordings at night. Leshan (1942) reported breaking a habit by suggestion during sleep, with 40 participants (40% against 0% broke a nail-biting habit). Reviews since then, including Aarons (1976) of 11 studies and Wood and colleagues (1992), are inconclusive. Arzi and colleagues (2012), with 55 people after exclusions, found that sleepers learned tone and odour associations, with a sniff effect of about d = 1.39. Simple associations can form during sleep, but there is no good evidence that you can memorise facts or languages by listening while asleep.",
+    "example": "A man plays a French course under his pillow all night and hopes to wake up fluent. Only simple associations, such as a tone paired with a smell, have been shown to form.",
+    "evidence": {
+      "status": "mixed",
+      "note": "Simple tone and odour associations can form in sleep, but reviews are inconclusive and there is no good evidence for learning facts or languages.",
+      "findingId": "sleep-learning-hypnopaedia"
+    },
+    "related": [
+      "sleep-memory-consolidation",
+      "targeted-memory-reactivation",
+      "sleep-stages-and-cycles",
+      "procedural-memory"
+    ],
+    "lessons": []
+  },
+  {
+    "id": "psilocybin-depression",
+    "name": "Psilocybin for depression",
+    "kind": "technique",
+    "category": "mental-health",
+    "oneLine": "The claim that psilocybin, given with psychological support, treats depression that has not responded to other treatment.",
+    "explanation": "The claim is that a supervised dose of psilocybin can relieve treatment-resistant depression. Carhart-Harris and colleagues (2016) reported an open-label feasibility study, with an effect of Hedges g about 2. Goodwin and colleagues (2022) ran a randomised single-dose trial. A 25 mg dose, but not 10 mg, reduced depression scores significantly more than 1 mg over three weeks, with adverse effects, and the authors called for larger and longer trials. An open-label pilot looked very promising, and the randomised trial found a smaller, shorter-lived benefit at the higher dose only. Evidence is early and blinding is hard.",
+    "example": "A patient who has tried several drugs hears about psilocybin therapy. The early evidence is encouraging but small, and it is hard to hide from people who have taken it.",
+    "evidence": {
+      "status": "mixed",
+      "note": "An open-label pilot looked very promising, but a randomised single-dose trial found a smaller benefit at the higher dose only.",
+      "findingId": "psilocybin-depression"
+    },
+    "related": [
+      "antidepressant-efficacy",
+      "placebo-effect",
+      "microdosing-psychedelics",
+      "double-blind-placebo-controlled-trial"
+    ],
+    "lessons": []
+  },
+  {
+    "id": "maoa-maltreatment",
+    "name": "MAOA and maltreatment interaction",
+    "kind": "effect",
+    "category": "brain-body",
+    "oneLine": "The claim that a gene variant affects how childhood maltreatment shapes later antisocial behaviour.",
+    "explanation": "The claim is that a variant of the MAOA gene changes how strongly childhood maltreatment leads to antisocial behaviour, an example of a gene-by-environment interaction. Caspi and colleagues (2002) reported it. Byrd and Manuck (2014) tested it in a meta-analysis and found that common regulatory variation in MAOA moderated the effect of maltreatment on antisocial behaviour in males, confirming the original finding. The pattern was weaker and less consistent in females. Unlike most candidate-gene findings, this interaction held up, so it is one of the few gene-by-environment claims that survived.",
+    "example": "Two boys suffer the same harsh upbringing, and the one with a particular MAOA variant is more likely to show antisocial behaviour later. The result applies on average, not to individuals.",
+    "evidence": {
+      "status": "replicated",
+      "note": "A meta-analysis confirmed the interaction in males, with a weaker and less consistent pattern in females.",
+      "findingId": "maoa-maltreatment"
+    },
+    "related": [
+      "gene-environment-interaction",
+      "candidate-gene-hypothesis",
+      "iq-candidate-genes",
+      "gene-environment-correlation"
+    ],
+    "lessons": []
+  },
+  {
+    "id": "iq-candidate-genes",
+    "name": "Candidate genes for intelligence",
+    "kind": "effect",
+    "category": "brain-body",
+    "oneLine": "The claim that individual genes explain differences in general intelligence.",
+    "explanation": "The claim is that single gene variants, such as COMT, BDNF and DRD2, account for differences in intelligence. The library records many such reports, with no single original study. Chabris and colleagues (2012) tested 12 published variants in three cohorts of 5,571, 1,759 and 2,441 people. Of 32 independent tests, only one was nominally significant, against 10 to 15 expected if the claims were true. Positive controls, such as Alzheimer's disease and body mass, did replicate. Intelligence is still substantially heritable, with common variants jointly explaining about half the variance in g, but through many small effects.",
+    "example": "A news story says a single gene makes people clever. The large tests found the published single-gene links mostly did not hold.",
+    "evidence": {
+      "status": "failed",
+      "note": "Of 32 independent tests of 12 published variants, only one was nominally significant, against 10 to 15 expected.",
+      "findingId": "iq-candidate-genes"
+    },
+    "related": [
+      "candidate-gene-hypothesis",
+      "heritability",
+      "general-intelligence-g",
+      "missing-heritability"
+    ],
+    "lessons": []
+  },
+  {
+    "id": "planning-fallacy",
+    "name": "Planning fallacy",
+    "kind": "fallacy",
+    "category": "judgment-probability",
+    "oneLine": "The tendency to underestimate how long a task will take.",
+    "explanation": "The claim is that people predict they will finish tasks sooner than they do. Buehler, Griffin and Ross (1994) explored it in their paper on why people underestimate task completion times. Halkjelsvik and Jorgensen (2012) reviewed later studies and found that underestimation was reported more often than overestimation in engineering and management studies, but not in the psychology literature. Their review also challenged earlier claims about task size and experience. Underestimating task time is common in applied settings but is not universal in psychology experiments, and several supposed moderators did not hold.",
+    "example": "You say a report will take two hours and it takes five. Software teams do this often, though psychology experiments do not always find it.",
+    "evidence": {
+      "status": "mixed",
+      "note": "A review found underestimation common in engineering and management studies but not in psychology experiments, and several supposed moderators did not hold.",
+      "findingId": "planning-fallacy"
+    },
+    "related": [
+      "overconfidence",
+      "hindsight-bias",
+      "superforecasting",
+      "expert-intuition-conditions"
+    ],
+    "lessons": []
+  },
+  {
+    "id": "inner-crowd",
+    "name": "Crowd within",
+    "kind": "technique",
+    "category": "judgment-probability",
+    "oneLine": "Averaging two guesses of your own, made from different angles, can be more accurate than either guess alone.",
+    "explanation": "The idea is that one mind can act like a small crowd. Vul and Pashler (2008) introduced the idea as measuring the crowd within. Herzog and Hertwig (2009) showed that averaging a first estimate with a second, based on different knowledge, reduces error, and that the benefit goes beyond mere gains in reliability. They derived the conditions for this and showed them empirically. Averaging a first guess with a second guess made from a different angle can reduce error. This is a way to simulate a small crowd inside one head.",
+    "example": "You estimate the height of a building, then deliberately ask yourself how it might look if your first answer were wrong, and average the two answers.",
+    "evidence": {
+      "status": "replicated",
+      "note": "Averaging a first estimate with a second based on different knowledge reduces error, beyond what reliability alone would give.",
+      "findingId": "inner-crowd"
+    },
+    "related": [
+      "wisdom-of-crowds",
+      "superforecasting",
+      "debiasing",
+      "overconfidence"
+    ],
+    "lessons": []
+  },
+  {
+    "id": "swearing-pain",
+    "name": "Swearing and pain tolerance",
+    "kind": "effect",
+    "category": "brain-body",
+    "oneLine": "The claim that swearing helps you tolerate pain for longer.",
+    "explanation": "The claim is that repeating a swear word raises pain tolerance. Stephens, Atkins and Kingston (2009) reported it in a small repeated-measures laboratory study, with cold water as the source of pain. A preregistered extension (a 2019 preprint by Stephens and colleagues, N = 92) tested a swear word, two invented words and a neutral word on cold-pressor outcomes. The library did not read the results in the part it retrieved, so the strength of replication is unconfirmed. The status is therefore mixed.",
+    "example": "You slam your thumb with a hammer and let out a string of swear words, and you may be able to bear the pain for a bit longer.",
+    "evidence": {
+      "status": "mixed",
+      "note": "A small lab study found swearing raised cold-water tolerance, and a preregistered extension with 92 people tested invented swear words. Its results were not read, so replication strength is unconfirmed.",
+      "findingId": "swearing-pain"
+    },
+    "related": [
+      "placebo-analgesia",
+      "pain-signature-fmri",
+      "social-pain-overlap-hypothesis",
+      "mindfulness-and-chronic-pain"
+    ],
+    "lessons": []
+  },
+  {
+    "id": "open-label-placebo-ibs-back-pain",
+    "name": "Open-label placebo",
+    "kind": "technique",
+    "category": "mental-health",
+    "oneLine": "The idea that placebo pills help some pain and bowel problems even when people are told they are placebos.",
+    "explanation": "The claim is that a placebo can help even without deception. Kaptchuk and colleagues (2010) ran a randomised trial of open-label placebo in irritable bowel syndrome. Carvalho and colleagues (2016) tested it in chronic low back pain with 97 people randomised and 83 completing. Open-label placebo added to usual care reduced pain more than usual care alone, a moderate to large effect (a composite reduction of 1.5 points, 95% interval 1.0 to 2.0). A longer follow-up (Kleine-Bording 2022) found no long-term effects of a three-week course, though the abstract was not read. Expectation and lack of blinding remain open concerns.",
+    "example": "A patient with back pain is told honestly that her pills contain no drug, and she still reports less pain over the next weeks.",
+    "evidence": {
+      "status": "mixed",
+      "note": "Small unblinded trials found short-term improvement, but a follow-up found no lasting effect, and expectation is an open concern.",
+      "findingId": "open-label-placebo-ibs-back-pain"
+    },
+    "related": [
+      "placebo-effect",
+      "placebo-analgesia",
+      "open-label-placebo",
+      "placebo-control"
+    ],
+    "lessons": []
+  },
+  {
+    "id": "placebo-empathy-analgesia",
+    "name": "Placebo and empathy for pain",
+    "kind": "effect",
+    "category": "brain-body",
+    "oneLine": "The claim that a placebo which eases your own pain also dulls your empathy for other people's pain.",
+    "explanation": "The claim is that empathy for pain is grounded in our own pain, so reducing one reduces the other. Rutgen and colleagues (2015) reported it, with an effect of d = 0.44 in 102 people. Hartmann and colleagues (2021, 2022) ran two follow-ups with 45 and 90 people and found partial eta-squared near zero (below .001 to .002) for unpleasantness ratings. The original effect was not replicated. A striking claim that a placebo that eases your own pain also dulls empathy for others' pain did not replicate in two follow-ups.",
+    "example": "After taking a placebo cream for a painful shock, you are asked how unpleasant it is to watch someone else get one. The follow-ups found your answer would not change.",
+    "evidence": {
+      "status": "failed",
+      "note": "Two follow-ups with 45 and 90 people found effects near zero, so the original d = 0.44 was not replicated.",
+      "findingId": "placebo-empathy-analgesia"
+    },
+    "related": [
+      "placebo-analgesia",
+      "cognitive-vs-affective-empathy",
+      "social-pain-overlap-hypothesis",
+      "placebo-effect"
+    ],
+    "lessons": []
+  },
+  {
+    "id": "future-tense-savings",
+    "name": "Future tense and saving",
+    "kind": "effect",
+    "category": "thinking-language",
+    "oneLine": "The claim that speaking a language with a grammatical future makes people save less.",
+    "explanation": "The claim is that languages that mark the future grammatically make the future feel more distant, so their speakers save less. Chen (2013) reported the link using savings rates, health behaviours and retirement assets. Roberts, Winters and Chen (2015) re-examined it and found the correlation was weaker once the geographic and historical relatedness of languages was controlled. Under the strictest tests, with non-aggregated data, it was not significant, though it stayed reasonably robust under several other tests. The authors recommend experiments or case studies. The link weakens when related languages are not treated as independent.",
+    "example": "A study notes that speakers of one language save more than speakers of another. Before blaming grammar, you would check whether the languages are simply related.",
+    "evidence": {
+      "status": "disputed",
+      "note": "The link weakens when related languages are not treated as independent, and is not significant under the strictest tests.",
+      "findingId": "future-tense-savings"
+    },
+    "related": [
+      "linguistic-relativity",
+      "delay-discounting",
+      "sampling-bias",
+      "effect-size"
+    ],
+    "lessons": []
+  },
+  {
+    "id": "grammatical-aspect-intentionality",
+    "name": "Grammatical aspect and intent",
+    "kind": "effect",
+    "category": "thinking-language",
+    "oneLine": "The claim that describing an action as in progress (\"was doing\") makes it seem more intentional.",
+    "explanation": "The claim is that wording such as \"was hitting\", rather than \"hit\", leads people to see more intent behind past actions. Hart and Albarracin (2011) reported it, with effects of d = 0.67 to 0.77 for intentionality and 0.73 for imagery. A Registered Replication Report (Eerland 2016) ran 12 direct replications. It found no effect of grammatical aspect on judged intentionality (d between 0 and -0.24) or on imagery (d = -0.08). The idea that \"was doing\" wording makes people see more intent did not replicate across 12 labs.",
+    "example": "A juror reads that a man \"was punching\" someone rather than \"punched\" him. The replications found this wording does not make jurors judge the act as more deliberate.",
+    "evidence": {
+      "status": "failed",
+      "note": "A registered replication report with 12 direct replications found no effect on judged intentionality or imagery.",
+      "findingId": "grammatical-aspect-intentionality"
+    },
+    "related": [
+      "linguistic-relativity",
+      "attribution",
+      "behavioural-priming",
+      "registered-replication-report"
+    ],
+    "lessons": []
+  },
+  {
+    "id": "action-sentence-compatibility",
+    "name": "Action-sentence compatibility effect",
+    "kind": "effect",
+    "category": "thinking-language",
+    "oneLine": "The claim that understanding a sentence about an action activates the matching physical movement.",
+    "explanation": "The claim is that understanding language uses the brain's motor systems, so a sentence about moving something towards you speeds up a matching movement. Glenberg and Kaschak (2002) reported the effect, called ACE. Morey and colleagues (2022) ran a preregistered multi-lab non-replication with 18 labs. None of the 18 labs observed a reliable ACE, and the meta-analytic estimate was essentially zero. This was a preregistered replication run across many labs, so it was a fair test of the original task. A classic embodied-language effect vanished in 18 labs, so the sentence-to-action link in that task is not supported.",
+    "example": "A volunteer reads \"open the drawer\" and pulls a lever towards herself, expecting to be quicker. The 18-lab study found no such speed-up.",
+    "evidence": {
+      "status": "failed",
+      "note": "None of 18 labs found a reliable effect and the meta-analytic estimate was essentially zero.",
+      "findingId": "action-sentence-compatibility"
+    },
+    "related": [
+      "grounded-cognition",
+      "mental-simulation-language",
+      "broca-area-and-language",
+      "registered-replication-report"
+    ],
+    "lessons": []
+  },
+  {
+    "id": "mental-simulation-language",
+    "name": "Mental simulation in reading",
+    "kind": "effect",
+    "category": "thinking-language",
+    "oneLine": "The idea that readers form a mental picture of an object's shape, orientation and colour as they read.",
+    "explanation": "The claim is that understanding a sentence involves simulating what it describes. Stanfield and Zwaan (2001), Zwaan, Stanfield and Yaxley (2002) and Connell (2007) used sentence and picture verification tasks. Zwaan and Pecher (2012) ran six web-based attempts, two each for orientation, shape and colour. Participants were faster to respond to pictures matching the implied orientation or shape, replicating the originals, with a stronger effect for shape than for orientation. For colour, the match advantage reversed to a mismatch advantage. Reading seems to involve some perceptual simulation, with details varying by property.",
+    "example": "You read \"the eagle in the sky\" and are then quicker to recognise a picture of an eagle with its wings spread than one with its wings folded.",
+    "evidence": {
+      "status": "mixed",
+      "note": "Shape and orientation matching replicated in six web-based attempts, but the colour result reversed.",
+      "findingId": "mental-simulation-language"
+    },
+    "related": [
+      "grounded-cognition",
+      "action-sentence-compatibility",
+      "semantic-priming",
+      "bouba-kiki"
+    ],
+    "lessons": []
+  },
+  {
+    "id": "knobe-side-effect",
+    "name": "Knobe effect",
+    "kind": "effect",
+    "category": "ethics-living",
+    "oneLine": "People judge a harmful side effect as intentional more readily than a helpful one.",
+    "explanation": "The claim is that whether a side effect is good or bad changes whether people say it was done intentionally. Knobe (2003) reported it, though the library did not record the sample size. Many Labs 2 (Klein 2018) tested it with 7,982 people across 36 countries. The harm condition was rated as more intentional than the help condition, with d = 1.75 (95% interval 1.70 to 1.80), somewhat stronger than the original. Thousands of people judged a side effect that harms as more intentional than one that helps.",
+    "example": "A manager says he does not care about the environment, and his plan harms it. People say he harmed it intentionally. Told his plan helps it, they say he did not help it intentionally.",
+    "evidence": {
+      "status": "replicated",
+      "note": "Many Labs 2, with 7,982 people in 36 countries, found the effect and a larger size than the original.",
+      "findingId": "knobe-side-effect"
+    },
+    "related": [
+      "nichols-knobe-folk-intuitions",
+      "dual-process-model-of-moral-judgment",
+      "moral-foundations-theory",
+      "fake-barn-case"
+    ],
+    "lessons": []
+  },
+  {
+    "id": "fake-barn-age",
+    "name": "Age and fake-barn knowledge judgements",
+    "kind": "effect",
+    "category": "logic-knowledge",
+    "oneLine": "The claim that older people are less willing to say someone knows something in fake-barn cases.",
+    "explanation": "In a fake-barn case, a man sees a real barn in a district full of fakes, and people are asked whether he knows it is a barn. Colaco, Buckwalter, Stich and Machery (2014) reported that older participants were less likely to attribute knowledge, with r = -0.32 and 85 people in the analysis. Bergenholtz and colleagues (2021) tested 348 participants and found no significant age effect. The library records no effect size for that result. The claim that knowledge intuitions in fake-barn cases change with age did not replicate.",
+    "example": "An older and a younger reader are asked whether Henry really knows he is looking at a barn among fakes. The replication found their answers did not differ by age.",
+    "evidence": {
+      "status": "failed",
+      "note": "A replication with 348 participants found no significant age effect, against r = -0.32 in the original.",
+      "findingId": "fake-barn-age"
+    },
+    "related": [
+      "fake-barn-case",
+      "gettier-case",
+      "gettier-intuitions-across-cultures",
+      "stakes-knowledge-attribution"
+    ],
+    "lessons": []
+  },
+  {
+    "id": "stakes-knowledge-attribution",
+    "name": "Stakes and knowledge attribution",
+    "kind": "effect",
+    "category": "logic-knowledge",
+    "oneLine": "The claim that higher stakes change whether people say someone knows something.",
+    "explanation": "The claim is that people are less willing to credit someone with knowing a fact when more is at stake. May, Sinnott-Armstrong, Hull and Zimmerman (2010) tested this, with 241 people and small mean differences (5.07 against 5.33 on a 7-point scale). Sripada and Stanley (2012) tested 300 people. They found stakes effects of d = 0.34 and 0.36 in two vignettes but 0.03 in the basic vignette. Whether stakes change knowledge attributions depends on the vignette, as two scenarios showed small effects and one showed none.",
+    "example": "Two people check a bank's opening hours before a trip. When a missed deposit would be costly, observers are somewhat less willing to say the checker knows the answer.",
+    "evidence": {
+      "status": "mixed",
+      "note": "Stakes effects of about d = 0.35 appeared in two vignettes but not in the basic one.",
+      "findingId": "stakes-knowledge-attribution"
+    },
+    "related": [
+      "fake-barn-age",
+      "gettier-case",
+      "fake-barn-case",
+      "nichols-knobe-folk-intuitions"
+    ],
+    "lessons": []
+  },
+  {
+    "id": "false-consensus",
+    "name": "False consensus effect",
+    "kind": "bias",
+    "category": "social-perception",
+    "oneLine": "People overestimate how many others share their own choices and opinions.",
+    "explanation": "The claim is that we treat our own choices as more common than they really are. Ross, Greene and House (1977) reported this egocentric bias in social perception. Many Labs 2 (Klein 2018) tested a supermarket scenario with 7,205 people. Those who chose the first option estimated that 69.2% of others would choose it, against 43.4% for those who chose the second. The effect was d = 1.18 (95% interval 1.13 to 1.23), larger than the original d = 0.79 in the pooled scenario results. It was one of the clearest Many Labs 2 successes.",
+    "example": "You choose to wait for the bus and assume most people would wait. Your friend, who chose to walk, assumes most people would walk.",
+    "evidence": {
+      "status": "replicated",
+      "note": "Many Labs 2 with 7,205 people found a large effect, larger than the original.",
+      "findingId": "false-consensus"
+    },
+    "related": [
+      "self-serving-bias",
+      "truth-bias",
+      "myside-bias",
+      "overconfidence"
+    ],
+    "lessons": []
+  },
+  {
+    "id": "chess-skill-cognitive-ability",
+    "name": "Chess skill and cognitive ability",
+    "kind": "effect",
+    "category": "thinking-language",
+    "oneLine": "The claim that chess expertise comes from practice alone and does not depend on cognitive ability.",
+    "explanation": "The claim, associated with Ericsson, Krampe and Tesch-Romer (1993) on deliberate practice, is that practice explains expert performance. Burgoyne and colleagues (2016) reviewed how chess skill relates to cognitive ability. Chess skill correlated with fluid reasoning (r = .24), comprehension-knowledge (.22), short-term memory (.25) and processing speed (.24). The links were stronger in youth (fluid reasoning r = .32) than in adults (.11), and in unranked players (.32) than in ranked ones (.14). Numerical ability gave r = .35. Chess ability is related to cognitive abilities, so practice alone is not the whole story, though effects are modest.",
+    "example": "Two players put in the same thousand hours of study, yet one improves faster. Cognitive ability is one possible reason, especially for young or lower-rated players.",
+    "evidence": {
+      "status": "failed",
+      "note": "A meta-analysis found modest links between chess skill and several cognitive abilities, so practice alone is not the whole story.",
+      "findingId": "chess-skill-cognitive-ability"
+    },
+    "related": [
+      "deliberate-practice",
+      "expert-intuition-conditions",
+      "general-intelligence-g",
+      "expert-problem-representation"
+    ],
+    "lessons": []
+  },
+  {
+    "id": "economic-insecurity-pain",
+    "name": "Economic insecurity and pain",
+    "kind": "effect",
+    "category": "brain-body",
+    "oneLine": "The claim that worrying about money makes physical pain feel worse.",
+    "explanation": "The claim is that economic insecurity increases how much pain people feel. Chou, Parmar and Galinsky (2016) reported it, with r = .155 in Study 3 (n = 231). O'Donnell and colleagues (2021) replicated it with 603 people and found r = .209. The replication found a slightly larger link than the original study did. Thinking about economic insecurity increased reported pain in the original studies and in the replication, with effects of about r = .2, so this is one of the findings that held up when others tried it again.",
+    "example": "After being asked to think about whether you could pay next month's bills, you rate a standard painful test as more painful than you otherwise would.",
+    "evidence": {
+      "status": "replicated",
+      "note": "A 603-person replication found r = .209, against r = .155 in the original Study 3.",
+      "findingId": "economic-insecurity-pain"
+    },
+    "related": [
+      "pain-signature-fmri",
+      "social-pain-overlap-hypothesis",
+      "scarcity-mindset",
+      "placebo-analgesia"
+    ],
+    "lessons": []
   }
 ]

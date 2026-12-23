@@ -2,6 +2,9 @@ import type { ReactNode } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { StatusBadge } from "@/components/findings";
+import { artVars, ArtScope } from "@/components/art/kit";
+import { handbookCovers } from "@/components/art/covers/handbook";
+import { KIND_HUE, kindSpots } from "@/components/art/spots/kinds";
 import { categoryColour, KIND_LABEL } from "@/components/handbook/meta";
 import {
   getCategoryNeighbours,
@@ -51,6 +54,8 @@ export default async function HandbookEntryPage({ params }: Props) {
 
   const category = getHandbookCategory(entry.category);
   const hue = category?.hue ?? 0;
+  const Cover = category ? (handbookCovers[category.id] ?? null) : null;
+  const KindSpot = kindSpots[entry.kind] ?? null;
   const finding = getFinding(entry.evidence.findingId);
   const lessons = resolveLessons(entry.lessons);
   const related = entry.related.map((r) => getHandbookEntry(r)).filter((r) => r !== null);
@@ -63,7 +68,35 @@ export default async function HandbookEntryPage({ params }: Props) {
         <Link href="/handbook" className="text-sm text-muted hover:text-foreground">
           ← Handbook
         </Link>
-        <p className="mt-4 flex flex-wrap items-center gap-x-2 text-sm">
+        {category && Cover && (
+          <ArtScope
+            hue={hue}
+            className="mt-4 overflow-hidden rounded-2xl border border-line bg-[var(--art-wash)] sm:flex sm:items-center"
+          >
+            <Cover className="block h-auto w-full sm:w-60 sm:shrink-0" />
+            <div className="px-5 py-4 sm:pl-2">
+              <p className="text-xs font-medium uppercase tracking-wide text-muted">Handbook group</p>
+              <Link
+                href={`/handbook#cat-${category.id}`}
+                className="mt-1 inline-block text-lg font-semibold leading-snug hover:underline"
+                style={{ color: categoryColour(hue, "text") }}
+              >
+                {category.name}
+              </Link>
+              <p className="mt-1 text-sm leading-snug text-muted">{category.description}</p>
+            </div>
+          </ArtScope>
+        )}
+        <p className="mt-5 flex flex-wrap items-center gap-x-2 text-sm">
+          {KindSpot && (
+            <span
+              style={artVars(KIND_HUE[entry.kind] ?? 220)}
+              className="inline-block h-8 w-8 shrink-0 overflow-hidden rounded-full border border-line"
+              aria-hidden="true"
+            >
+              <KindSpot className="block h-full w-full" />
+            </span>
+          )}
           <span className="font-medium">{KIND_LABEL[entry.kind]}</span>
           <span className="text-muted">in</span>
           {category ? (
@@ -157,6 +190,19 @@ export default async function HandbookEntryPage({ params }: Props) {
             ))}
           </ul>
         </section>
+      )}
+
+      {lessons.length === 0 && (
+        <p className="rounded-xl border border-line bg-card px-5 py-4 text-sm text-muted">
+          This idea is not taught in a lesson.{" "}
+          {finding ? (
+            <Link href={`/evidence#finding-${finding.id}`} className="text-accent underline underline-offset-2">
+              See its row on the Evidence page
+            </Link>
+          ) : (
+            "It is listed here for reference."
+          )}
+        </p>
       )}
 
       {related.length > 0 && (

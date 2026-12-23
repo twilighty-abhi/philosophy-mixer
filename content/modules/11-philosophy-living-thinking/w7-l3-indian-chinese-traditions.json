@@ -42,11 +42,11 @@
       "options": [
         "Every infant tested prefers the helper, so babies have a full moral sense",
         "The original study has been shown to be fraudulent",
-        "Infants show no preference at all",
-        "About two in three infants choose the helper, but publication bias suggests the true effect is smaller"
+        "Large replications have confirmed a strong preference in almost every infant",
+        "The largest preregistered replication found infants choosing at chance, though earlier smaller studies had found a helper preference"
       ],
       "answer": 3,
-      "explain": "Margoni and Surian's 2018 meta-analysis estimated about two in three infants prefer the prosocial character, with signs of publication bias. The status is mixed, and other explanations than a moral sense exist."
+      "explain": "A 2025 preregistered test across 37 labs (ManyBabies 4) found 49.34% of 567 infants chose the helper, no different from chance. Earlier studies and Margoni and Surian's 2018 meta-analysis had found a preference, with signs of publication bias. The status is failed, and other explanations than a moral sense existed anyway."
     },
     {
       "id": "q5",
@@ -74,7 +74,7 @@
     { "id": "c6", "front": "What is wu-wei?", "back": "Effortless, unforced action in tune with the situation, not doing nothing." },
     { "id": "c7", "front": "Who is Cook Ding?", "back": "A character in the Zhuangzi who carves an ox so skilfully that his knife never dulls: a picture of wu-wei." },
     { "id": "c8", "front": "What does WEIRD stand for?", "back": "Western, educated, industrialised, rich, democratic." },
-    { "id": "c9", "front": "What did Hamlin, Wynn and Bloom (2007) find?", "back": "Infants aged 6 and 10 months preferred a helper character to a hinderer. Replication status: mixed." }
+    { "id": "c9", "front": "What did Hamlin, Wynn and Bloom (2007) find?", "back": "Infants aged 6 and 10 months preferred a helper character to a hinderer. Replication status: failed in the largest preregistered test (ManyBabies 4, 2025)." }
   ],
   "reflection": "Go back to your ten \"I am ...\" answers. How many were traits and how many were roles or relationships? Which of the traditions in this lesson describes your own sense of self best, and which challenges it most?",
   "deeper": [

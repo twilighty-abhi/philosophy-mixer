@@ -44,7 +44,7 @@ Verified: false sources: Lichtenstein 1978 (DOI matched by title and authors; no
 |---|---|---|---|---|---|
 | w1-l1 | Tversky and Kahneman 1974 anchoring wheel, medians | about 25 vs 45 (recalled) | 25 and 45 for anchors 10 and 65; accuracy payoffs did not reduce anchoring | Science paper text, NCSU/UW-hosted PDF (primary) | confirmed |
 | w1-l1 | Many Labs 1 anchoring | "robust, large effect" (no numbers) | weighted d 2.42, 2.23, 1.79, 1.17 vs original 0.93; 100% of 36 samples significant; N 6,344 over all 13 effects | ML1 Table 2 (primary) | confirmed, numbers added |
-| w1-l1 | Incidental anchors (new, from klein2018) | not in lesson | ML2: n = 6,826, d = 0.04 [0.01, 0.09] vs original d = 0.30 (n = 207); not replicated | ML2 preprint (primary) | added |
+| w1-l1 | Incidental anchors (new, from klein2018) | not in lesson | ML2: n = 6,826, d = 0.04 [-0.01, 0.09] (interval corrected 2026-12-24 against the published paper via the FORRT row) vs original d = 0.30 (n = 207); not replicated | ML2 preprint (primary) | added |
 | w1-l1 | Availability (1973) status mixed, "no large preregistered replication confirmed" | caveat | no replication found; kept as mixed/not-tested caveat | searches only | still unconfirmed |
 | w1-l1 | RS anchoring = replicated | replicated | replicated for numeric anchors, matches RS | RS plus ML1 read | confirmed (no disagreement) |
 | w1-l2 | Linda problem figure | about 85% of one student group; n recalled | 85% chose "bank teller and feminist" over "bank teller" in a test with 142 UBC undergraduates; separate 88-undergraduate ranking group: 85% showed the representativeness order | Tversky and Kahneman 1983 PDF text (primary) | confirmed, n added |

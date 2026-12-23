@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What does the overjustification hypothesis say?",
+      "options": [
+        "Praising people too much makes them arrogant",
+        "When an outside reason for an activity is made obvious, people may stop seeing it as something they do because they like it",
+        "People who think too hard about a task perform worse",
+        "Rewards are quickly forgotten once they stop"
+      ],
+      "answer": 1,
+      "explain": "A salient external reason, such as a promised prize, shifts the explanation from 'I like this' to 'I do it for the prize'. When the prize goes, interest drops."
+    },
+    {
+      "id": "q2",
+      "q": "In Lepper, Greene and Nisbett's (1973) nursery study, which group later spent less of its free time drawing?",
+      "options": [
+        "The children who got a surprise certificate",
+        "The children who got nothing",
+        "All three groups equally",
+        "The children who were promised a certificate in advance"
+      ],
+      "answer": 3,
+      "explain": "Only the expected-award group showed the drop. The surprise award did not undermine interest, which suggests the problem is drawing in order to get a prize."
+    },
+    {
+      "id": "q3",
+      "q": "In Deci, Koestner and Ryan's (1999) meta-analysis of 128 studies, what did positive verbal feedback do to free-choice intrinsic motivation?",
+      "options": [
+        "Raised it (d = 0.33)",
+        "Lowered it about as much as money did",
+        "Had no effect",
+        "Lowered it only in children"
+      ],
+      "answer": 0,
+      "explain": "Praise worked the opposite way to tangible expected rewards, which lowered free-choice motivation (d = -0.40, -0.36 and -0.28)."
+    },
+    {
+      "id": "q4",
+      "q": "A company pays per item for data entry and also wants creative ideas from the same staff. What does Cerasoli and colleagues' (2014) meta-analysis suggest?",
+      "options": [
+        "Pay should be removed entirely to protect motivation",
+        "Pay per item suits the quantity task, while the creative task leans more on interest, and tying pay directly to it may crowd interest out",
+        "Pay works equally well for both tasks",
+        "Interest is irrelevant for both tasks"
+      ],
+      "answer": 1,
+      "explain": "Incentives worked well for quantity. Intrinsic motivation mattered more for quality, and directly tying incentives to performance showed a crowding-out pattern."
+    },
+    {
+      "id": "q5",
+      "q": "Which is the best description of self-efficacy?",
+      "options": [
+        "A general feeling of self-worth",
+        "Being efficient with your time",
+        "Belief that you can carry out a specific action, built mainly through experiences of succeeding at it",
+        "Not needing help from others"
+      ],
+      "answer": 2,
+      "explain": "Self-efficacy is task-specific and is mostly built from mastery experiences. It is different from general self-esteem."
+    }
+  ],
+  "written": {
+    "prompt": "A company pays its staff per item for data entry, and also wants them to come up with creative ideas for improving the service. Using what you learned about rewards and intrinsic motivation, explain how its incentives might differ for the two tasks.",
+    "guidance": "A good answer says that pay per item suits a simple quantity task, where incentives predict performance well, and that the creative task depends more on interest. It notes Cerasoli and colleagues' crowding-out pattern when incentives are tied directly to performance, and the undermining effect for expected tangible rewards for enjoyable activities. It might suggest indirect incentives, autonomy and genuine feedback or praise for the creative work, since positive feedback raised intrinsic motivation in Deci and colleagues' meta-analysis."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the undermining (overjustification) effect?", "back": "An expected, tangible reward for an already enjoyed activity lowers later free-choice interest in it." },
+    { "id": "c2", "front": "What did Lepper, Greene and Nisbett (1973) test?", "back": "Whether promising preschoolers a certificate for drawing reduced how much they later drew in free play. It did; a surprise certificate did not." },
+    { "id": "c3", "front": "How many studies were in Deci, Koestner and Ryan's (1999) meta-analysis?", "back": "128." },
+    { "id": "c4", "front": "What was the effect of engagement-contingent rewards on free-choice intrinsic motivation (Deci and colleagues 1999)?", "back": "d = -0.40 (it lowered it)." },
+    { "id": "c5", "front": "What was the effect of positive feedback on free-choice intrinsic motivation (Deci and colleagues 1999)?", "back": "d = 0.33 (it raised it)." },
+    { "id": "c6", "front": "How big was Cerasoli and colleagues' (2014) meta-analysis?", "back": "183 samples, 212,468 people." },
+    { "id": "c7", "front": "What kind of goals does goal-setting theory recommend?", "back": "Specific and difficult goals, with commitment and feedback, rather than 'do your best'." },
+    { "id": "c8", "front": "Who proposed self-efficacy, and when?", "back": "Albert Bandura, 1977." },
+    { "id": "c9", "front": "What are the four sources of self-efficacy usually attributed to Bandura?", "back": "Mastery experiences (strongest), watching similar others succeed, verbal persuasion, physiological states." }
+  ],
+  "reflection": "Think of something you once loved doing that turned into an obligation, perhaps once it was paid, graded or tracked. Did your interest change? Now pick one goal you have at the moment: how could you make it more specific, and where could you get a small mastery experience this week?",
+  "deeper": [
+    { "kind": "Paper", "title": "Deci, Koestner and Ryan (1999), A meta-analytic review of experiments examining the effects of extrinsic rewards on intrinsic motivation", "url": "https://doi.org/10.1037/0033-2909.125.6.627", "why": "A thorough meta-analysis, and the source of the effect sizes in this lesson." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 10", "url": "https://openstax.org/books/psychology-2e/pages/10-introduction", "why": "A free textbook chapter on motivation. No free lecture on the overjustification effect, goal setting or self-efficacy was found." }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What is a typicality effect?",
+      "options": [
+        "All members of a category are equally good examples",
+        "Every category has a strict definition",
+        "Some members are judged better examples than others, and those are verified faster",
+        "The basic level of a category is chosen at random"
+      ],
+      "answer": 2,
+      "explain": "Rosch found that people agree some members (robin) are better examples than others (penguin), and that typicality predicts verification speed, listing order and reasoning."
+    },
+    {
+      "id": "q2",
+      "q": "What does an exemplar theory say you store for a category?",
+      "options": [
+        "Individual remembered examples, with new items classified by similarity to them",
+        "One summary average per category",
+        "A list of necessary and sufficient features",
+        "Nothing: categories are built from scratch each time"
+      ],
+      "answer": 0,
+      "explain": "Exemplar models (Medin and Schaffer 1978; Nosofsky 1986) store the examples themselves. A prototype theory is the one that stores a single summary."
+    },
+    {
+      "id": "q3",
+      "q": "\"Things to take out of a burning house\" is an example of which kind of category?",
+      "options": [
+        "A classical category with a definition",
+        "A basic-level category",
+        "A family-resemblance category",
+        "An ad hoc category built for a goal"
+      ],
+      "answer": 3,
+      "explain": "The members (children, pets, photos) share no features. They belong together only because of a goal, which is what Barsalou meant by an ad hoc category."
+    },
+    {
+      "id": "q4",
+      "q": "What did Kornell and Bjork (2008) find about learning painters' styles?",
+      "options": [
+        "Studying one artist at a time worked best, as learners expected",
+        "Interleaving artists improved classification of new paintings, even though most learners thought blocking was as good or better",
+        "There was no difference between the two schedules",
+        "Interleaving only helped people who were already art experts"
+      ],
+      "answer": 1,
+      "explain": "Interleaving gave 61% versus 35% correct in Experiment 1a, yet 78% of those participants said massing was as good or better. Learners' impressions were wrong."
+    },
+    {
+      "id": "q5",
+      "q": "People rate 3 as a better example of an odd number than 447. What does this show?",
+      "options": [
+        "Typicality effects can occur even in categories with a clear definition, so they cannot by themselves prove that concepts lack definitions",
+        "People do not really know what an odd number is",
+        "Odd numbers are a fuzzy category",
+        "The prototype view has been disproved"
+      ],
+      "answer": 0,
+      "explain": "Armstrong, Gleitman and Gleitman (1983) found typicality ratings for well-defined categories. People can hold a definition and a sense of typical members at the same time."
+    }
+  ],
+  "written": {
+    "prompt": "Explain one finding that is hard for the classical (definition) view of concepts, and say which alternative view explains it best and why.",
+    "guidance": "A good answer picks a specific finding: graded typicality that predicts verification speed (Rosch 1975), people changing their own answers on borderline cases (McCloskey and Glucksberg 1978), or ad hoc categories with no shared features (Barsalou 1983). It explains why the classical view predicts the opposite (all-or-none membership, all members equal). It then links the finding to an alternative: family resemblance and prototypes for typicality; exemplars for sensitivity to variability or specific cases; the theory-based view for goal-derived categories. A strong answer notes the Armstrong and colleagues caution that typicality alone does not rule out definitions."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the difference between a concept and a category?", "back": "A concept is a mental representation of a kind of thing; a category is the set of things in the world it applies to." },
+    { "id": "c2", "front": "What does the classical view of concepts claim?", "back": "A concept is a definition: a set of necessary and sufficient features. Membership is all-or-none and all members are equally good." },
+    { "id": "c3", "front": "What is family resemblance?", "back": "Members share overlapping features, but no single feature is shared by all (Rosch and Mervis 1975)." },
+    { "id": "c4", "front": "What is a prototype?", "back": "A summary of a category's central tendency, which may match no real example." },
+    { "id": "c5", "front": "What does an exemplar model store?", "back": "Individual remembered examples; new items are classified by similarity to them." },
+    { "id": "c6", "front": "What is the basic level?", "back": "The most informative, distinct level of abstraction, such as \"dog\" or \"chair\". Learned first and named fastest. Expertise can shift it." },
+    { "id": "c7", "front": "What is an ad hoc category?", "back": "A category built on the fly to serve a goal, such as \"things to take out of a burning house\"." },
+    { "id": "c8", "front": "What did Kornell and Bjork (2008) find for painting styles?", "back": "Interleaved study beat massed study (61% vs 35% in Exp 1a), yet 78% thought massing was as good or better." },
+    { "id": "c9", "front": "What did the Brunmair and Richter (2019) meta-analysis find about interleaving?", "back": "An overall benefit (g = 0.42), larger for paintings (g = 0.67), negative for word-based materials. It depends on category similarity." }
+  ],
+  "reflection": "Pick something you are trying to learn to tell apart: wine grapes, bird species, chess openings, types of code bug. Are you studying the examples in blocks or mixed together? How could you rearrange your practice so that the different kinds sit side by side?",
+  "deeper": [
+    { "kind": "Paper", "title": "Kornell and Bjork (2008), Learning concepts and categories: is spacing the \"enemy of induction\"?", "url": "https://doi.org/10.1111/j.1467-9280.2008.02127.x", "why": "Short and readable, and directly useful for how you study." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, 7.1 What is cognition?", "url": "https://openstax.org/books/psychology-2e/pages/7-1-what-is-cognition", "why": "A free beginner's account of concepts and prototypes." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, Concepts", "url": "https://plato.stanford.edu/entries/concepts/", "why": "The philosophical side of the debate, in more depth." },
+    { "kind": "Lecture", "title": "MIT 9.85 Infant and Early Childhood Cognition, Lecture 9: Concepts (Laura Schulz)", "url": "https://ocw.mit.edu/courses/9-85-infant-and-early-childhood-cognition-fall-2012/pages/lecture-notes/", "why": "Lecture notes only; a video was not confirmed. It follows the same definitions, features and theories sequence as this lesson." }
+  ]
+}

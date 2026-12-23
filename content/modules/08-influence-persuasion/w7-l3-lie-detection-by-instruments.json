@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What does a polygraph actually record?",
+      "options": [
+        "Whether a statement is a lie",
+        "Brain activity linked to deception",
+        "Physiological arousal, such as heart rate, breathing and skin conductance",
+        "Facial microexpressions"
+      ],
+      "answer": 2,
+      "explain": "It records arousal. Arousal has many causes, including fear of being falsely accused, so it is not a direct measure of lying."
+    },
+    {
+      "id": "q2",
+      "q": "Why do critics say the comparison question technique can mislead in the case of an innocent suspect?",
+      "options": [
+        "Innocent people may react more strongly to the relevant questions because those carry the real stakes",
+        "Innocent people never react to any question",
+        "The comparison questions are too easy",
+        "The machine cannot record breathing"
+      ],
+      "answer": 0,
+      "explain": "The technique reads a stronger reaction to relevant questions as deception, but an innocent person facing a serious accusation may react strongly to exactly those questions."
+    },
+    {
+      "id": "q3",
+      "q": "The National Research Council (2003) concluded that polygraph testing about a specific incident:",
+      "options": [
+        "Is accurate enough for routine use",
+        "Works at chance level only",
+        "Is about 90% accurate in the field",
+        "Is well above chance but well below perfection, with low-quality research and probably lower accuracy in real use"
+      ],
+      "answer": 3,
+      "explain": "Above chance but well below perfect. The committee also judged the research quality low and thought field accuracy was almost certainly lower than laboratory figures."
+    },
+    {
+      "id": "q4",
+      "q": "In Porter and ten Brinke (2008), how common were full microexpressions?",
+      "options": [
+        "Present in most expressions",
+        "Rare: about 2% of expressions",
+        "Absent altogether",
+        "Present only when people lied"
+      ],
+      "answer": 1,
+      "explain": "They appeared in about 2% of 697 expressions. Partial, inconsistent expressions were common, and untrained observers were only slightly above chance."
+    },
+    {
+      "id": "q5",
+      "q": "In Vrij, Fisher and Blank's (2017) meta-analysis, the cognitive approach reached 71% accuracy against 56% for standard methods. Why is this classed as disputed?",
+      "options": [
+        "A published critique questioned the control conditions and whether the approach generalises",
+        "The study was retracted",
+        "Later studies showed it works at 100%",
+        "It used brain scans that were faulty"
+      ],
+      "answer": 0,
+      "explain": "Levine, Blair and Carpenter (2017) re-examined the meta-analysis and challenged its comparison conditions and generality. The approach is promising but contested."
+    }
+  ],
+  "written": {
+    "prompt": "An employer proposes giving every new applicant a lie-detector test, pointing out that the test is \"well above chance\". In four or five sentences, explain why a test that is better than chance may still be unsuitable for screening.",
+    "guidance": "A good answer explains false positives and false negatives; uses the base-rate idea that when very few applicants are lying, even a small false-positive rate applied to many honest people produces more false alarms than true hits, so most people flagged would be innocent; notes that the National Research Council found screening evidence extremely limited and expected screening accuracy to be lower than laboratory figures; mentions that the polygraph measures arousal, not lying; and points to the cost to honest applicants who are wrongly flagged."
+  },
+  "cards": [
+    { "id": "c1", "front": "What does a polygraph measure?", "back": "Physiological arousal: heart rate, breathing and skin conductance. Not lies." },
+    { "id": "c2", "front": "What is the comparison question technique?", "back": "A polygraph format comparing reactions to crime-relevant questions with reactions to questions about general misdeeds." },
+    { "id": "c3", "front": "Main conclusion of the National Research Council (2003) on polygraphs?", "back": "Specific-incident testing is well above chance but well below perfect; research quality is low; screening evidence is extremely limited." },
+    { "id": "c4", "front": "What is the concealed information test?", "back": "A test of recognition: it presents details only the culprit would know and looks for signs of recognising them." },
+    { "id": "c5", "front": "What is the cognitive load approach to lie detection?", "back": "Making interviews more demanding (reverse order, unexpected questions, more detail), because lying is harder than telling the truth." },
+    { "id": "c6", "front": "How common were full microexpressions in Porter and ten Brinke (2008)?", "back": "Rare: about 2% of 697 expressions." },
+    { "id": "c7", "front": "State of fMRI lie detection (Farah and colleagues 2014)?", "back": "No evidence of accuracy in realistic conditions; serious challenges for legal use; caution advised." },
+    { "id": "c8", "front": "What is the base-rate problem in screening?", "back": "When the thing you look for is rare, even a fairly accurate test flags more innocent people than guilty ones." },
+    { "id": "c9", "front": "False positive versus false negative?", "back": "False positive: an honest person flagged. False negative: a liar cleared." }
+  ],
+  "reflection": "Think of a test, check or alarm in your own life that flags things: a spam filter, a fraud alert on a bank card, a smoke alarm. How rare is the thing it looks for, and how many of its alerts turn out to be false? Does the base-rate idea change how you read its warnings?",
+  "deeper": [
+    { "kind": "Paper", "title": "Iacono and Ben-Shakhar (2019), Current status of forensic lie detection with the comparison question technique", "url": "https://doi.org/10.1037/lhb0000307", "why": "An update of the 2003 report, concluding its main findings still stand." },
+    { "kind": "Chapter", "title": "National Research Council (2003), The Polygraph and Lie Detection, executive summary", "url": "https://www.nationalacademies.org/read/10420", "why": "The committee's own summary, listed as free to read online; the site may need a normal browser. No free recorded lecture on instrument-based lie detection could be confirmed." }
+  ]
+}

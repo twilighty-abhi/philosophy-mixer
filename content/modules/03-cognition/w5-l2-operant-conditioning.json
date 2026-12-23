@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Your flatmate stops nagging the moment you wash up, and you start washing up sooner. What is this?",
+      "options": [
+        "Positive punishment",
+        "Negative punishment",
+        "Positive reinforcement",
+        "Negative reinforcement"
+      ],
+      "answer": 3,
+      "explain": "Something unpleasant (the nagging) is removed, and the behaviour (washing up) increases. Removing something unpleasant to raise behaviour is negative reinforcement."
+    },
+    {
+      "id": "q2",
+      "q": "Which schedule produces the most persistent responding after rewards stop?",
+      "options": [
+        "Variable ratio",
+        "Continuous reinforcement (every response rewarded)",
+        "Fixed interval",
+        "Fixed ratio"
+      ],
+      "answer": 0,
+      "explain": "Variable ratio is described as the most resistant to extinction. When rewards have always come after an unpredictable number of responses, a long run without reward does not look like a change."
+    },
+    {
+      "id": "q3",
+      "q": "On a fixed interval schedule, what pattern of responding is typical?",
+      "options": [
+        "High and perfectly steady",
+        "Slow just after a reward, speeding up as the time for the next one approaches",
+        "No responding at all",
+        "Fast bursts of a set number of responses, then a pause"
+      ],
+      "answer": 1,
+      "explain": "Because only the first response after the set time pays off, responding slows after each reward and speeds up near the time, giving the scalloped record. Bursts and pauses are typical of fixed ratio."
+    },
+    {
+      "id": "q4",
+      "q": "What is shaping?",
+      "options": [
+        "Punishing every mistake until the right behaviour appears",
+        "Removing rewards to make behaviour fade",
+        "Rewarding closer and closer approximations to a target behaviour",
+        "Pairing a neutral signal with food"
+      ],
+      "answer": 2,
+      "explain": "Shaping builds complex behaviour step by step by rewarding successive approximations. Removing rewards is extinction; pairing a signal with food is classical conditioning."
+    },
+    {
+      "id": "q5",
+      "q": "According to Schultz, Dayan and Montague (1997), what does the output of dopamine neurons appear to signal?",
+      "options": [
+        "The amount of pleasure an animal feels",
+        "Errors in predictions of future reward",
+        "How hungry the animal is",
+        "Whether a punishment is coming"
+      ],
+      "answer": 1,
+      "explain": "Their summary says dopamine output appears to signal changes or errors in reward prediction. That links the brain to the prediction-error idea in learning theory, and is why dopamine is better described as a learning signal than a pleasure chemical."
+    }
+  ],
+  "written": {
+    "prompt": "Describe how an app's notification system could use a variable schedule of reinforcement, and explain why that would make checking the app persistent. Then say how certain this explanation is, based on this lesson.",
+    "guidance": "A good answer explains that if checking the app sometimes brings something rewarding (a message, a like) and sometimes nothing, unpredictably, checking is on a variable schedule (variable ratio if it depends on the number of checks, variable interval if it depends on time); that variable schedules, especially variable ratio, produce high, steady responding that is slow to extinguish, because a run of empty checks looks normal; it may connect this to prediction error; and it notes that applying schedule research to apps is a plausible inference, not something tested in the studies this lesson relies on."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is operant conditioning?", "back": "Learning from the consequences of your own actions: rewarded behaviour becomes more likely, punished behaviour less likely." },
+    { "id": "c2", "front": "What is the law of effect?", "back": "Behaviour followed by satisfying outcomes becomes more likely (Thorndike, 1898)." },
+    { "id": "c3", "front": "In operant conditioning, what do 'positive' and 'negative' mean?", "back": "Adding and removing, not good and bad." },
+    { "id": "c4", "front": "What is negative reinforcement?", "back": "Removing something unpleasant after a behaviour, which makes the behaviour more likely." },
+    { "id": "c5", "front": "What is negative punishment?", "back": "Removing something wanted after a behaviour, which makes the behaviour less likely." },
+    { "id": "c6", "front": "What is a variable ratio schedule?", "back": "Reward after an unpredictable number of responses. High, steady responding; the most resistant to extinction." },
+    { "id": "c7", "front": "What is a fixed interval schedule, and what pattern does it produce?", "back": "Reward for the first response after a set time. Slow after reward, speeding up near the time: a scallop." },
+    { "id": "c8", "front": "What is shaping?", "back": "Rewarding closer and closer approximations to a target behaviour." },
+    { "id": "c9", "front": "What is dopamine better described as, if not a pleasure chemical?", "back": "A learning and prediction signal: its output appears to signal errors in reward prediction." }
+  ],
+  "reflection": "Pick one habit you would like to break or build. What reinforces it now, on what schedule, and how predictably? What could you change about the consequence or its timing?",
+  "deeper": [
+    { "kind": "Paper", "title": "Schultz, Dayan and Montague (1997), A neural substrate of prediction and reward", "url": "https://doi.org/10.1126/science.275.5306.1593", "why": "The paper linking dopamine neurons to prediction error." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 6: Learning", "url": "https://openstax.org/books/psychology-2e/pages/6-introduction", "why": "A free textbook chapter covering reinforcement, punishment and schedules." },
+    { "kind": "Lecture", "title": "Open Yale PSYC 110, Lecture 4: Foundations: Skinner", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-4", "why": "Covers the law of effect, shaping, reinforcement and punishment, schedules, the slot-machine example and criticisms." }
+  ]
+}

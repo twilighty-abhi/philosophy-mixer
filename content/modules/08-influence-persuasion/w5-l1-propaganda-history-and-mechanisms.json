@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What does the illusory truth effect describe?",
+      "options": [
+        "People believe what they see with their own eyes over what they are told",
+        "Repeated statements are rated as more likely to be true, whether or not they are",
+        "Confident speakers are believed more than hesitant ones",
+        "Claims from experts are believed more than claims from strangers"
+      ],
+      "answer": 1,
+      "explain": "The effect is about repetition: a statement seen before is rated truer than a new one. The other options describe different influences on belief."
+    },
+    {
+      "id": "q2",
+      "q": "What did Fazio and colleagues (2015) add to the illusory truth research?",
+      "options": [
+        "Repetition only works on people who know nothing about the topic",
+        "Repetition can raise truth ratings even for statements people know are false",
+        "Knowledge always cancels the effect of repetition",
+        "The effect disappears after one week"
+      ],
+      "answer": 1,
+      "explain": "Their participants' own knowledge test showed they knew better, yet repetition still raised truth ratings. Knowledge sometimes fails to protect; it is not that it never helps."
+    },
+    {
+      "id": "q3",
+      "q": "Why do researchers studying propaganda's effects rely on natural experiments?",
+      "options": [
+        "Exposure varies for reasons unrelated to people's views, which mimics random assignment",
+        "They are cheaper than surveys",
+        "Laboratory studies of persuasion are not allowed",
+        "They avoid the need for statistics"
+      ],
+      "answer": 0,
+      "explain": "Nobody can randomly assign a country's radio signal. Terrain or the timing of a cable roll-out decides exposure for reasons that have nothing to do with what people already believe."
+    },
+    {
+      "id": "q4",
+      "q": "According to Adena and colleagues (2015), where was Nazi radio propaganda most effective?",
+      "options": [
+        "Everywhere equally, once the Nazis controlled the radio",
+        "In big cities with many newspapers",
+        "Where anti-Semitism had historically been high; it backfired where it had been low",
+        "Only before Hitler became chancellor"
+      ],
+      "answer": 2,
+      "explain": "The same broadcasts helped in some places and backfired in others. Propaganda worked best where it matched existing attitudes."
+    },
+    {
+      "id": "q5",
+      "q": "What kind of evidence is the \"firehose of falsehood\" report by Paul and Matthews (2016)?",
+      "options": [
+        "A randomised experiment showing that high-volume messaging changes votes",
+        "A natural experiment using cable roll-out",
+        "A meta-analysis of propaganda studies",
+        "An analytic description, built on repetition research, that does not itself test effects"
+      ],
+      "answer": 3,
+      "explain": "The report describes a style (high volume, many channels, low consistency) and argues from psychological research why it might confuse audiences. It is not a test of whether it does."
+    }
+  ],
+  "written": {
+    "prompt": "Explain in four or five sentences why it is hard to measure the effect of a national propaganda campaign, and how researchers have tried to get around the problem.",
+    "guidance": "A good answer says that people who choose to consume a source may already differ from those who do not, so simple comparisons confuse cause and selection; that randomised experiments are not possible at national scale; that natural experiments use exposure set by things like terrain or cable roll-out timing; and that even then results depend on context, for example closed versus competitive information environments, and single studies have not been replicated."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the illusory truth effect?", "back": "Repeated statements are rated as more likely to be true, whether or not they are." },
+    { "id": "c2", "front": "What is the usual explanation for the illusory truth effect?", "back": "Processing fluency: a familiar statement is easier to process, and that ease is mistaken for truth." },
+    { "id": "c3", "front": "Who first reported the illusory truth effect, and when?", "back": "Hasher, Goldstein and Toppino, in 1977." },
+    { "id": "c4", "front": "What is a natural experiment?", "back": "A real-world situation where exposure varies for reasons unrelated to the outcome, such as terrain blocking a radio signal." },
+    { "id": "c5", "front": "What is card stacking?", "back": "A propaganda device that presents only the facts favouring one side. It can be built from true statements." },
+    { "id": "c6", "front": "Is the Institute for Propaganda Analysis list of devices a tested scientific taxonomy?", "back": "No. It is a 1930s teaching list, useful for recognition." },
+    { "id": "c7", "front": "What is the \"firehose of falsehood\"?", "back": "Paul and Matthews' (2016) description of high-volume, multi-channel, rapid messaging with little commitment to consistency or truth." },
+    { "id": "c8", "front": "What did Bail and colleagues (2020) find about Russian IRA accounts on Twitter?", "back": "No evidence that interacting with them substantially changed six political attitude and behaviour measures over a month (1,239 US users)." },
+    { "id": "c9", "front": "How many perpetrators does Yanagizawa-Drott (2014) attribute to Rwandan hate radio?", "back": "About 51,000, roughly one tenth of the total violence." }
+  ],
+  "reflection": "Think of a claim about the world that feels obviously true to you. Can you remember where you first heard it, and how many times since? What would it take for you to check it?",
+  "deeper": [
+    { "kind": "Paper", "title": "Fazio, Brashier, Payne and Marsh (2015), Knowledge does not protect against illusory truth", "url": "https://doi.org/10.1037/xge0000098", "why": "Shows that repetition can beat prior knowledge." },
+    { "kind": "Chapter", "title": "Stanley (2015), How Propaganda Works, introduction (Princeton University Press)", "why": "A philosophical account of propaganda in democracies. No free recorded lecture on this topic was found; this introduction is the suggested substitute." }
+  ]
+}

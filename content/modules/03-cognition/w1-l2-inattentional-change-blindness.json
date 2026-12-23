@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which is the best definition of inattentional blindness?",
+      "options": [
+        "Not seeing things at the edge of your vision",
+        "Forgetting an object you saw yesterday",
+        "Missing an unexpected, fully visible object because attention is busy elsewhere",
+        "A temporary loss of vision after a bright flash"
+      ],
+      "answer": 2,
+      "explain": "It is about attention and awareness, not about the eyes or about later memory. The object is in plain view; what is missing is awareness of it."
+    },
+    {
+      "id": "q2",
+      "q": "In the flicker task, what makes a large change so hard to spot?",
+      "options": [
+        "The blank flash removes the flicker of motion that would normally draw attention to the change",
+        "The changes are very small",
+        "The pictures are blurred on purpose",
+        "Each picture is shown for less than a tenth of a second"
+      ],
+      "answer": 0,
+      "explain": "Without the blank, the change creates a motion signal that grabs attention for free. The blank wipes that signal out, so you have to find the change by checking items one at a time."
+    },
+    {
+      "id": "q3",
+      "q": "In Simons and Chabris's study, which factor raised the chance that observers noticed the unexpected event?",
+      "options": [
+        "The event passing close to where they were looking",
+        "The event looking similar to the players they were tracking",
+        "A harder counting task",
+        "Watching the see-through version of the video"
+      ],
+      "answer": 1,
+      "explain": "Similarity to the attended items mattered; distance from the attended area did not. A harder count and the see-through video both reduced noticing."
+    },
+    {
+      "id": "q4",
+      "q": "What did the radiologist study (Drew, Vo and Wolfe 2013) add to the gorilla findings?",
+      "options": [
+        "That experts never miss unexpected objects in their own field",
+        "That radiologists have worse eyesight than other people",
+        "That the gorilla was too small to see on a scan",
+        "That skilled observers doing their own job can miss a large unexpected object, even while looking at it"
+      ],
+      "answer": 3,
+      "explain": "83% of the 24 radiologists missed a gorilla 48 times the size of a typical nodule, and most of those who missed it had looked straight at it."
+    },
+    {
+      "id": "q5",
+      "q": "A friend says the gorilla study proves people are terrible observers in everyday life. What is the most accurate reply?",
+      "options": [
+        "Yes, it shows people miss almost everything around them",
+        "It shows that focused attention can filter out unexpected things; people still notice much that is relevant to them",
+        "No, it was a single study that has never been repeated",
+        "It only applies to videos, not real life"
+      ],
+      "answer": 1,
+      "explain": "The finding is specific: concentrating on one task makes unexpected things easier to miss. It does not show general incompetence, and noticing rises when the object is relevant or similar to what you are looking for."
+    }
+  ],
+  "written": {
+    "prompt": "You feel as if you see a rich, detailed scene in front of you, yet people miss gorillas and fail to notice large changes. Explain in four or five sentences how both of these can be true.",
+    "guidance": "A good answer explains that the mind does not store a complete detailed picture of the scene; that it gets details on demand by moving the eyes and attention, which is so fast that the scene feels fully present (the 'grand illusion'); that anything not attended may never reach awareness or memory; and that this is why a change during a blank flash, or an unexpected object during a demanding task, can be missed. A strong answer uses one of the studies as an example."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is inattentional blindness?", "back": "Failing to notice an unexpected, visible object while attention is on something else." },
+    { "id": "c2", "front": "What is change blindness?", "back": "Failing to notice a large change in a scene when it happens during a disruption such as a blink, a cut or a flash." },
+    { "id": "c3", "front": "What is the flicker task?", "back": "An original and a changed picture alternate, with a blank flash between them, until the viewer finds the change." },
+    { "id": "c4", "front": "In Simons and Chabris (1999), what share of observers missed the unexpected event overall?", "back": "46% of 192 observers. The gorilla was noticed by 44%, the umbrella woman by 65%." },
+    { "id": "c5", "front": "In Simons and Chabris, did it matter how close the unexpected object came to where people were looking?", "back": "No. Similarity to the tracked items and task difficulty mattered; distance did not." },
+    { "id": "c6", "front": "What happened in Simons and Levin's door study?", "back": "A person asking for directions was swapped behind a passing door. Only 7 of 15 pedestrians noticed in the first experiment." },
+    { "id": "c7", "front": "What share of radiologists missed the gorilla on a lung scan in Drew, Vo and Wolfe (2013)?", "back": "83% of 24, and most of them had looked right at it." },
+    { "id": "c8", "front": "What is the 'grand illusion' of seeing?", "back": "The feeling of seeing a full, rich scene, when the mind keeps only the details it attends to and fetches the rest on demand." }
+  ],
+  "reflection": "Think of a time you missed something obvious, such as a sign, a message or a friend waving at you. What were you concentrating on at the time? How does this lesson change how you would explain what happened?",
+  "deeper": [
+    { "kind": "Paper", "title": "Simons and Chabris (1999), Gorillas in our midst", "url": "https://doi.org/10.1068/p281059", "why": "The original gorilla study, with all 16 conditions." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 5: Sensation and perception", "url": "https://openstax.org/books/psychology-2e/pages/5-introduction", "why": "A free textbook chapter on perception." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC, Lecture 7: Attention", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/attention/", "why": "The nearest free lecture: it covers the limits of attention and visual search, but does not mention change blindness. No free lecture dedicated to these effects was found." }
+  ]
+}

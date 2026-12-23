@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which of these is a top-down influence on perception?",
+      "options": [
+        "Light hitting the retina",
+        "Photoreceptors adapting to a steady light",
+        "Expectations from past experience",
+        "The size of the image on the retina"
+      ],
+      "answer": 2,
+      "explain": "Top-down processing uses knowledge, expectations and context. Light arriving at the retina, its size there and receptor adaptation are all part of the bottom-up signal."
+    },
+    {
+      "id": "q2",
+      "q": "Which of these is NOT a Gestalt grouping principle?",
+      "options": [
+        "Proximity",
+        "Spaced repetition",
+        "Closure",
+        "Similarity"
+      ],
+      "answer": 1,
+      "explain": "Spaced repetition is a study technique from the orientation module. Proximity, closure and similarity are all Gestalt rules for deciding which parts of a scene belong together."
+    },
+    {
+      "id": "q3",
+      "q": "In Ernst and Banks's experiment, what happened when the visual display was made noisier?",
+      "options": [
+        "People ignored touch and relied on vision anyway",
+        "People averaged the two senses equally, whatever their reliability",
+        "People could no longer judge height at all",
+        "Touch got more weight in the combined judgement"
+      ],
+      "answer": 3,
+      "explain": "People weighted each sense by how reliable it was, much like a statistically optimal observer. When vision became less reliable, touch took over more of the judgement."
+    },
+    {
+      "id": "q4",
+      "q": "What is the best current explanation for why people disagreed about the dress?",
+      "options": [
+        "Different assumptions about the lighting in the photo",
+        "Different screens showing different pixels",
+        "Colour blindness in about half the population",
+        "Damage to the retina from screen use"
+      ],
+      "answer": 0,
+      "explain": "Lafer-Sousa and colleagues proposed that people assume different lighting, cool daylight or warm indoor light, and correct for it differently. Adding clear lighting cues flipped what people saw. It is a well-supported hypothesis, not a settled fact."
+    },
+    {
+      "id": "q5",
+      "q": "What did Segall, Campbell and Herskovits (1963) find across 15 societies?",
+      "options": [
+        "Everyone was fooled by geometric illusions to exactly the same degree",
+        "Only people in Western countries saw any illusion",
+        "Susceptibility to geometric illusions differed substantially between societies",
+        "Illusions disappeared in people with more education"
+      ],
+      "answer": 2,
+      "explain": "They found substantial differences between societies and suggested people learn different habits of perceptual inference. What causes the differences is still disputed."
+    }
+  ],
+  "written": {
+    "prompt": "Why does the cross-cultural evidence on the Müller-Lyer illusion matter for how psychologists choose who to study? Answer in four or five sentences, and say what remains uncertain.",
+    "guidance": "A good answer explains that the illusion's strength varied substantially across 15 societies, suggesting that even basic perception can be shaped by experience. It connects this to the WEIRD argument of Henrich and colleagues: if most research uses Western, educated, industrialised, rich, democratic people, results may not describe humans in general. It concludes that psychologists should test diverse samples before claiming universality. For uncertainty, it notes that the cause of the differences (a carpentered environment, or age, education or testing method) is still disputed."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is bottom-up processing?", "back": "Perception driven by the incoming signal from the senses." },
+    { "id": "c2", "front": "What is top-down processing?", "back": "Perception shaped by expectations, knowledge, experience and context." },
+    { "id": "c3", "front": "What did Helmholtz mean by unconscious inference?", "back": "The brain reaches conclusions about what caused its sensory input without you being aware of reasoning." },
+    { "id": "c4", "front": "Name four Gestalt grouping principles.", "back": "Any four of: proximity, similarity, continuity, closure, common fate, figure and ground." },
+    { "id": "c5", "front": "What is perceptual constancy?", "back": "Seeing size, shape, brightness and colour as stable despite changes in viewing conditions." },
+    { "id": "c6", "front": "What is the carpentered-world hypothesis?", "back": "Growing up among rectangular buildings teaches people to read corner-like shapes as depth cues, making them more susceptible to the Müller-Lyer illusion." },
+    { "id": "c7", "front": "How do people combine two senses that disagree (Ernst and Banks 2002)?", "back": "They weight each sense by its reliability, close to a statistically optimal observer." },
+    { "id": "c8", "front": "What does WEIRD stand for?", "back": "Western, educated, industrialised, rich, democratic." },
+    { "id": "c9", "front": "How many people answered the dress survey in Lafer-Sousa and colleagues (2015)?", "back": "1,401." }
+  ],
+  "reflection": "Think of a time you were sure you saw or heard something, and later found out you were wrong. What assumption or expectation might your brain have filled in? Would you call it an error, or a reasonable guess in the wrong situation?",
+  "deeper": [
+    { "kind": "Paper", "title": "Ernst and Banks (2002), Humans integrate visual and haptic information in a statistically optimal fashion", "url": "https://doi.org/10.1038/415429a", "why": "The classic demonstration of optimal cue combination." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 5: Sensation and Perception (perception sections)", "url": "https://openstax.org/books/psychology-2e/pages/5-introduction", "why": "Free beginner-level coverage of perception, Gestalt and illusions." },
+    { "kind": "Lecture", "title": "Open Yale Courses PSYC 110, guest lecture: Brain and Perception (Marvin Chun)", "url": "https://oyc.yale.edu/psychology/psyc-110/guest-lecture-1", "why": "An introductory lecture on perception and the brain. No free lecture specifically on cue combination or the dress was found." }
+  ]
+}

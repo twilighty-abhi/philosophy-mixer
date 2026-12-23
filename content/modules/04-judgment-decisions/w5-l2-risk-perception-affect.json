@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "In the psychometric paradigm, which two factors are usually said to summarise how people perceive hazards?",
+      "options": [
+        "Gains and losses",
+        "Dread risk and unknown risk",
+        "Probability and cost",
+        "Fast and slow thinking"
+      ],
+      "answer": 1,
+      "explain": "Dread risk covers hazards that feel uncontrollable, catastrophic and involuntary; unknown risk covers hazards that are new, hard to observe and slow to show effects."
+    },
+    {
+      "id": "q2",
+      "q": "According to the affect heuristic, a technology that people feel good about will tend to be judged:",
+      "options": [
+        "High in risk and high in benefit",
+        "High in risk and low in benefit",
+        "Low in risk and high in benefit",
+        "Exactly as risky as the statistics say"
+      ],
+      "answer": 2,
+      "explain": "A good feeling pulls both judgements in the favourable direction: low risk and high benefit. A bad feeling does the reverse."
+    },
+    {
+      "id": "q3",
+      "q": "In the world, how are the risks and benefits of activities and technologies often related?",
+      "options": [
+        "Positively: things with big benefits often carry real risks",
+        "Negatively: beneficial things are usually safer",
+        "Not at all",
+        "They are always equal"
+      ],
+      "answer": 0,
+      "explain": "In reality, risk and benefit often go together. The negative link appears in people's judgements, which is what makes it a sign of the affect heuristic."
+    },
+    {
+      "id": "q4",
+      "q": "Why do experts and the public so often disagree about which hazards are most serious?",
+      "options": [
+        "Because experts are always right and the public is irrational",
+        "Because the public ignores all risks",
+        "Because experts hide the real data",
+        "Because they define risk differently: expected harm versus a wider set of concerns such as control, dread and fairness"
+      ],
+      "answer": 3,
+      "explain": "Experts usually count expected harm. The public also weighs control, catastrophe, fairness and trust. Each side can be right on its own terms and still wrong on particular facts."
+    },
+    {
+      "id": "q5",
+      "q": "Lichtenstein and colleagues (1978) asked 660 adults how often people die from various causes. What did they find?",
+      "options": [
+        "Judgements were accurate for all causes",
+        "Rare causes were overestimated and common ones underestimated",
+        "Common causes were overestimated and rare ones underestimated",
+        "People could easily correct their errors when told about them"
+      ],
+      "answer": 1,
+      "explain": "Small frequencies were overestimated and larger ones underestimated. The authors linked this to exposure, memorability and imaginability, and people could not correct for it when told to."
+    }
+  ],
+  "written": {
+    "prompt": "Give an example of dread risk influencing a decision, and explain in four or five sentences which statistical risk it might raise and why the decision still feels sensible to the person making it.",
+    "guidance": "A good answer describes a case such as avoiding flying after a terrorist attack and driving instead; explains that the attack is a dread risk (sudden, catastrophic, uncontrollable, involuntary) while driving feels familiar and controllable; notes that the switch can raise exposure to a larger statistical risk, as in Gigerenzer's (2004) analysis of road deaths in the three months after September 11; and explains that the decision feels sensible because feelings of dread and control, not death counts, drive the judgement."
+  },
+  "cards": [
+    { "id": "c1", "front": "How do experts usually define risk?", "back": "As expected harm: probability times the size of the consequences." },
+    { "id": "c2", "front": "What is the psychometric paradigm?", "back": "Having people rate many hazards on qualitative scales, then using factor analysis to find the main dimensions." },
+    { "id": "c3", "front": "What is dread risk?", "back": "Hazards that feel uncontrollable, catastrophic, fatal and involuntary." },
+    { "id": "c4", "front": "What is unknown risk?", "back": "Hazards that are new, hard to observe and slow to show their effects." },
+    { "id": "c5", "front": "What is the affect heuristic?", "back": "Using a quick good-or-bad feeling as a guide to judgements, for example of risk and benefit." },
+    { "id": "c6", "front": "What does the affect heuristic do to risk and benefit judgements?", "back": "Ties them together in opposite directions: liked things seem safe and beneficial, disliked things risky and useless." },
+    { "id": "c7", "front": "What did Gigerenzer (2004) conclude about the three months after September 11?", "back": "More Americans probably died on the road by avoiding flying than the passengers killed on the four fatal flights." },
+    { "id": "c8", "front": "Which causes of death did people overestimate in Lichtenstein and colleagues (1978)?", "back": "Rare ones. Common causes were underestimated." }
+  ],
+  "reflection": "Pick a risk you worry about more than the numbers seem to justify, and one you worry about less. For each, which features (control, dread, familiarity, how you feel about it) might be shaping your judgement?",
+  "deeper": [
+    { "kind": "Paper", "title": "Slovic (1987), Perception of risk", "url": "https://doi.org/10.1126/science.3563507", "why": "The classic review that introduced most readers to the psychometric study of risk." },
+    { "kind": "Paper", "title": "Slovic, Finucane, Peters and MacGregor (2007), The affect heuristic", "url": "https://doi.org/10.1016/j.ejor.2005.04.006", "why": "A review of how feelings shape judgement, by the researchers who developed the idea." },
+    { "kind": "Lecture", "title": "Yale PSYC 110, Lecture 10", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-10", "why": "Covers availability bias with a shark-attack example. No lecture devoted to risk perception was found." }
+  ]
+}

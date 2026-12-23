@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What was Popper's main criticism of psychoanalysis?",
+      "options": [
+        "It took too long and cost too much",
+        "Any result could be explained by it, so no observation could show it to be wrong",
+        "It ignored childhood",
+        "It relied on brain scans that were not yet accurate"
+      ],
+      "answer": 1,
+      "explain": "Popper argued a scientific theory must forbid some outcomes. Psychoanalysis could explain hating your father and loving him, so it forbade nothing."
+    },
+    {
+      "id": "q2",
+      "q": "What does Kihlstrom's \"cognitive unconscious\" mainly refer to?",
+      "options": [
+        "Threatening wishes kept out of awareness",
+        "A specific brain region",
+        "Automatic mental processing that happens outside awareness",
+        "Hypnosis and nothing else"
+      ],
+      "answer": 2,
+      "explain": "It covers things like automatic skills and implicit memory. It is mostly routine processing, which is why evidence for it does not confirm Freud's version of the unconscious."
+    },
+    {
+      "id": "q3",
+      "q": "Which Freudian idea has the weakest evidence?",
+      "options": [
+        "That a lot of mental processing happens outside awareness",
+        "That people use strategies to reduce anxiety",
+        "That childhood experience helps shape adult personality in some way",
+        "That adult character is fixed by the oral, anal and phallic stages"
+      ],
+      "answer": 3,
+      "explain": "The psychosexual stages are the weakest part. The broader ideas in the other options have heirs in modern research, though defences are still debated."
+    },
+    {
+      "id": "q4",
+      "q": "Why might the large effect sizes reported for psychodynamic therapy overstate its benefit?",
+      "options": [
+        "Because they are measured within one group, and people can improve over time without the therapy causing it",
+        "Because psychodynamic therapy has never been studied",
+        "Because effect sizes are always too large",
+        "Because the patients were all children"
+      ],
+      "answer": 0,
+      "explain": "Critics point out that within-group improvement does not show what would have happened without treatment. A comparison group is needed for that."
+    },
+    {
+      "id": "q5",
+      "q": "In Freud's model, what are the id, ego and superego?",
+      "options": [
+        "Three regions of the brain",
+        "Three stages of childhood",
+        "Interpretive parts of the mind: drives, reality-testing and compromise, and internalised rules",
+        "Three types of therapy"
+      ],
+      "answer": 2,
+      "explain": "They are constructs for interpreting behaviour, proposed in The Ego and the Id (1923). They are not brain areas."
+    }
+  ],
+  "written": {
+    "prompt": "Explain in your own words what makes a theory falsifiable. Then give one example of a testable claim about the mind and one untestable claim, and say why each is which.",
+    "guidance": "A good answer says a falsifiable theory forbids some outcomes, so that a possible observation would count against it. The testable example should name a result that would show it wrong (for example, a predicted difference between two groups that might fail to appear). The untestable example should be one that can explain any result, such as a claim that every dream fulfils a wish, sometimes disguised as its opposite. Strong answers note that being falsifiable is not the same as being false, and mention that Grünbaum disputed whether Popper's verdict on Freud was fair."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is psychoanalysis?", "back": "Freud's theory of the mind and a talking treatment based on free association, dreams and slips." },
+    { "id": "c2", "front": "What are the id, ego and superego?", "back": "Freud's three parts of the mind (1923): drives; reality-testing and compromise; internalised rules. Constructs, not brain regions." },
+    { "id": "c3", "front": "What is repression?", "back": "Pushing threatening thoughts or memories out of awareness." },
+    { "id": "c4", "front": "What is a defence mechanism? Give two examples.", "back": "A mental strategy that reduces anxiety, such as denial or projection." },
+    { "id": "c5", "front": "What is falsifiability?", "back": "A theory is falsifiable if it forbids some outcomes, so that evidence could show it wrong (Popper)." },
+    { "id": "c6", "front": "Who argued that Freudian theory is in fact falsifiable?", "back": "The philosopher Adolf Grünbaum, against Popper." },
+    { "id": "c7", "front": "What is the cognitive unconscious?", "back": "Automatic mental processes outside awareness, studied by experiment (Kihlstrom 1987). Not the same as Freud's store of hidden wishes." },
+    { "id": "c8", "front": "Which parts of Freud's theory have the weakest evidence?", "back": "The psychosexual stages, a universal Oedipus complex, and dream symbols as a fixed code." }
+  ],
+  "reflection": "Think of an explanation you have heard for someone's behaviour, perhaps your own, that could explain anything (\"he's just insecure\" when he is quiet and when he is loud). What result would actually count against it?",
+  "deeper": [
+    { "kind": "Paper", "title": "Westen (1998), The scientific legacy of Sigmund Freud", "url": "https://doi.org/10.1037/0033-2909.124.3.333", "why": "A balanced attempt to sort what survives in Freud's legacy." },
+    { "kind": "Text", "title": "Internet Encyclopedia of Philosophy: Freud, Sigmund", "url": "https://iep.utm.edu/freud/", "why": "Free. Covers dreams, the 1923 structural model, defence mechanisms, and Popper's falsifiability critique." },
+    { "kind": "Lecture", "title": "Open Yale PSYC 110, lecture 3: Foundations: Freud", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-3", "why": "Freud in context, the structure of the mind, the stages, defences, dreams, and the criticisms, including Popper." }
+  ]
+}

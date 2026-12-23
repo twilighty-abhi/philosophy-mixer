@@ -1,0 +1,81 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "A sign says \"Most people in this building recycle.\" What kind of norm is it?",
+      "options": ["An injunctive norm", "A descriptive norm", "A legal norm", "A personal norm"],
+      "answer": 1,
+      "explain": "It describes what most people do, so it is descriptive. An injunctive norm would say what most people approve of."
+    },
+    {
+      "id": "q2",
+      "q": "In the energy-bill study by Schultz and colleagues (2007), what did adding a smiley face do?",
+      "options": [
+        "Removed the boomerang, so low users did not increase their use",
+        "Made everyone use more energy",
+        "Had no measurable effect",
+        "Made only high users cut their use"
+      ],
+      "answer": 0,
+      "explain": "Low users who learned they were below average tended to use more. A smiley face signalling approval removed that boomerang. Above-average users cut their use."
+    },
+    {
+      "id": "q3",
+      "q": "What happened when the hotel towel study was directly repeated in two German hotels?",
+      "options": [
+        "The same-room norm worked even better than in the original",
+        "Norm messages were no better than the standard environmental message",
+        "Guests stopped reusing towels altogether",
+        "The study could not be run"
+      ],
+      "answer": 1,
+      "explain": "Bohner and Schlüter (2014) found descriptive-norm messages no more effective than the standard message, and in their first study the same-room norm did worse than the general guest norm."
+    },
+    {
+      "id": "q4",
+      "q": "Why is Milgram's obedience research not a simple demonstration of the authority principle?",
+      "options": [
+        "Nobody in the studies obeyed the experimenter",
+        "Later work suggests people obeyed when they identified with the study's scientific goal",
+        "The studies were about advertising",
+        "The experimenter wore no uniform"
+      ],
+      "answer": 1,
+      "explain": "Reanalyses suggest identification with the experimenter's scientific purpose mattered, so the result is not just deference to orders. Its interpretation is still disputed."
+    },
+    {
+      "id": "q5",
+      "q": "What did the 2021 audit of scarcity-mindset studies (O'Donnell and colleagues) conclude?",
+      "options": [
+        "All 20 studies replicated",
+        "None of the studies replicated",
+        "Results varied a lot, with some strong successes and some clear failures",
+        "Only studies of wealthy people replicated"
+      ],
+      "answer": 2,
+      "explain": "The audit found considerable variability across the 20 replications and declined to give an overall replication rate."
+    }
+  ],
+  "written": {
+    "prompt": "Find (or imagine) a product listing that says \"Only 2 left!\" and \"Best-seller\". Identify the principles being used, explain how each works, say how strong the evidence is for each, and describe how you would check whether the claims are true before deciding.",
+    "guidance": "A good answer names scarcity and social proof and explains each mechanism (rarity raises perceived value; others' choices are used as a guide). It notes the evidence: the cookie-jar study has no direct replication, and the towel study failed a direct replication while large-scale energy reports showed a real but small average effect of about 2%. It suggests practical checks, such as returning later to see whether the stock count changes, asking who the buyers were, and asking whether you would want the item at the normal price and time."
+  },
+  "cards": [
+    { "id": "c1", "front": "Descriptive versus injunctive norm?", "back": "Descriptive: what most people do. Injunctive: what most people approve of." },
+    { "id": "c2", "front": "What was the boomerang effect in the energy-bill study?", "back": "Households already using less than average increased their use after learning the neighbourhood average." },
+    { "id": "c3", "front": "What removed the boomerang?", "back": "A smiley face signalling approval (an injunctive message)." },
+    { "id": "c4", "front": "Original towel-reuse figures, experiment 1?", "back": "44.1% reuse with the descriptive-norm card against 35.1% with the standard environmental card." },
+    { "id": "c5", "front": "How big was the average effect of neighbour-comparison energy reports at scale (Allcott 2011)?", "back": "About a 2.0% cut across 600,000 households; 6.3% in the highest-use tenth, 0.3% in the lowest." },
+    { "id": "c6", "front": "What did Burger and colleagues (2004) find about incidental similarity?", "back": "Sharing a birthday, first name or fingerprint pattern raised compliance, unless the similarity was described as common or belonged to someone else." },
+    { "id": "c7", "front": "Who ran the cookie-jar scarcity study, and what did it find?", "back": "Worchel, Lee and Adewole (1975): cookies from a jar of 2 were rated more desirable than from a jar of 10." },
+    { "id": "c8", "front": "What did Bond and Smith (1996) find about conformity?", "back": "Across 133 studies from 17 countries, conformity declined in US studies since the 1950s and was higher in more collectivist countries." },
+    { "id": "c9", "front": "A resistance question for scarcity?", "back": "Would I want this at the normal price and the normal time?" }
+  ],
+  "reflection": "Which of the four principles in this lesson do you think works best on you personally: social proof, authority, liking or scarcity? Think of a recent example, and of one small habit that would help you notice it next time.",
+  "deeper": [
+    { "kind": "Paper", "title": "Schultz and colleagues (2007), The constructive, destructive, and reconstructive power of social norms", "url": "https://doi.org/10.1111/j.1467-9280.2007.01917.x", "why": "A clean field experiment with a surprising twist, the boomerang." },
+    { "kind": "Book", "title": "Cialdini (2021), Influence, New and Expanded, chapter on social proof", "url": "https://openlibrary.org/works/OL24348752W", "why": "Broad practical examples. No free legal copy was confirmed." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC, Social Psychology I", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/social-psychology-i/", "why": "Free video covering conformity, compliance, obedience and the Milgram studies." },
+    { "kind": "Lecture", "title": "Yale PSYC 110, Lecture 16: Self and Other, Part I", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-16", "why": "Transcript, audio and slides (no video) on why we like others: proximity, mere exposure, similarity and attractiveness." }
+  ]
+}

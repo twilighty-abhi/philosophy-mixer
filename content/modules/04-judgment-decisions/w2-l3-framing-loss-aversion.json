@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What is a framing effect?",
+      "options": [
+        "Different outcomes leading to different choices",
+        "Different but logically equivalent descriptions of the same options leading to different choices",
+        "An irrelevant number pulling an estimate towards it",
+        "Feeling after the event that you knew the outcome all along"
+      ],
+      "answer": 1,
+      "explain": "The outcomes stay the same; only the wording changes. That breaks the principle of invariance."
+    },
+    {
+      "id": "q2",
+      "q": "According to prospect theory, why do people gamble in the \"die\" version of the disease problem?",
+      "options": [
+        "The gamble has a higher expected number of survivors",
+        "People do not read the numbers carefully",
+        "The wording sets the reference point at \"nobody dies\", so deaths are losses, and people seek risk to avoid a sure loss",
+        "People always prefer gambles"
+      ],
+      "answer": 2,
+      "explain": "Both programmes have the same expected outcome. The wording moves the reference point, which moves the decision onto the loss side of the value curve."
+    },
+    {
+      "id": "q3",
+      "q": "How did the framing effect fare in Many Labs 1?",
+      "options": [
+        "It failed to replicate",
+        "It replicated at about the original size",
+        "It replicated only in the United States",
+        "It replicated, but smaller: d = 0.60 against 1.13 in the original"
+      ],
+      "answer": 3,
+      "explain": "86% of the 36 samples showed a significant effect, but the weighted effect was about half the original."
+    },
+    {
+      "id": "q4",
+      "q": "In the Simon Fraser mug experiment, choosers (given no mug, choosing between a mug and money) valued the mug at a median of $3.12, close to buyers ($2.87) and far below sellers ($7.12). Why does this matter?",
+      "options": [
+        "It shows the extra value appears only with ownership, not from reluctance to spend cash",
+        "It shows that mugs are worth about $3",
+        "It shows that buyers were confused by the procedure",
+        "It shows that loss aversion does not exist"
+      ],
+      "answer": 0,
+      "explain": "Choosers do not have to hand over cash, yet they valued the mug like buyers. Only owners put a much higher price on it."
+    },
+    {
+      "id": "q5",
+      "q": "What did Plott and Zeiler (2005) find when they used modified procedures with extensive training?",
+      "options": [
+        "The gap between selling and buying prices doubled",
+        "No gap between what owners would accept and what buyers would pay",
+        "The gap appeared only for lotteries",
+        "Owners refused to sell at any price"
+      ],
+      "answer": 1,
+      "explain": "They concluded the gap may reflect participants' misconceptions about the procedure rather than loss aversion. Others find the gap persists, so the point is disputed."
+    }
+  ],
+  "written": {
+    "prompt": "Give one reason the endowment effect might appear in a laboratory experiment but not in a real market, and one reason it might still matter in everyday life.",
+    "guidance": "A good answer explains the endowment effect; gives a lab-versus-market reason, such as Plott and Zeiler's finding that the gap disappeared when participants were trained on the pricing procedure, suggesting misconceptions, or that experienced traders understand the procedure and hold goods in order to trade them; and gives an everyday case where it might still matter, such as reluctance to sell possessions or switch away from what you already have (status quo bias). A strong answer notes that the effect's status is mixed and that loss aversion is only one proposed explanation."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is a framing effect?", "back": "Different wording of the same options changes the choice." },
+    { "id": "c2", "front": "What is the principle of invariance?", "back": "Logically equivalent descriptions of a choice should lead to the same decision." },
+    { "id": "c3", "front": "In the 1981 disease problem, what share chose the sure programme in the \"saved\" wording, and the gamble in the \"die\" wording?", "back": "72% (of 152) chose the sure programme; 78% (of 155) chose the gamble." },
+    { "id": "c4", "front": "How big was the framing effect in Many Labs 1 compared with the original?", "back": "d = 0.60 against 1.13: replicated, at about half the size." },
+    { "id": "c5", "front": "What is the difference between risky-choice and attribute framing?", "back": "Risky-choice framing re-describes a sure option and a gamble; attribute framing describes one feature positively or negatively (\"75% lean\" or \"25% fat\")." },
+    { "id": "c6", "front": "What mean loss-aversion coefficient did the 2024 meta-analysis of 607 estimates find?", "back": "1.955 (95% interval 1.820 to 2.102)." },
+    { "id": "c7", "front": "What is the endowment effect?", "back": "Valuing something more once you own it." },
+    { "id": "c8", "front": "How many trades happened in the four Cornell mug markets, against how many predicted?", "back": "4, 1, 2 and 2, against 11 predicted in each." },
+    { "id": "c9", "front": "What is Gal and Rucker's (2018) claim?", "back": "The evidence does not support a general principle that losses loom larger than gains." }
+  ],
+  "reflection": "Find a choice you face this week that could be described in two ways, as a gain or as a loss (a discount or a surcharge, a chance of success or of failure). Write both versions down. Does one of them pull you more than the other?",
+  "deeper": [
+    { "kind": "Paper", "title": "Tversky and Kahneman (1981), The framing of decisions and the psychology of choice", "url": "https://doi.org/10.1126/science.7455683", "why": "The original framing paper, including the disease problem." },
+    { "kind": "Chapter", "title": "Kahneman, Knetsch and Thaler (1991), Anomalies: the endowment effect, loss aversion, and status quo bias", "url": "https://doi.org/10.1257/jep.5.1.193", "why": "A short, readable account of the mug studies by their authors." },
+    { "kind": "Lecture", "title": "Yale PSYC 110, Lecture 10", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-10", "why": "Chapter 5 covers framing with the disease problem and the endowment effect." },
+    { "kind": "Lecture", "title": "Daniel Kahneman, Nobel lecture: Maps of bounded rationality", "url": "https://www.nobelprize.org/prizes/economic-sciences/2002/kahneman/lecture/", "why": "Kahneman discusses framing in his own words." }
+  ]
+}

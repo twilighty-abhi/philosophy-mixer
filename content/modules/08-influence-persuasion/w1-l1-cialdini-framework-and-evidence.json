@@ -1,0 +1,71 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which of these is NOT one of Cialdini's original six principles of influence?",
+      "options": ["Reciprocity", "Scarcity", "Fear appeal", "Authority"],
+      "answer": 2,
+      "explain": "Fear appeals come from research on persuasive messages (week 2). Reciprocity, scarcity and authority are all on Cialdini's original list."
+    },
+    {
+      "id": "q2",
+      "q": "A claim that a technique works, based on a salesperson's account of their own career, is best described as:",
+      "options": ["A lab effect", "A practitioner anecdote", "A field effect", "A meta-analysis"],
+      "answer": 1,
+      "explain": "Lab effects, field effects and meta-analyses all involve measured, comparable data. A story from someone who uses the technique is an anecdote: it can suggest ideas but nobody counted the failures."
+    },
+    {
+      "id": "q3",
+      "q": "Why do influence techniques work at all, according to the heuristic account?",
+      "options": [
+        "People are generally gullible and rarely think",
+        "People rely on quick rules of thumb that are usually right, and techniques trigger them where they mislead",
+        "Techniques work only on people with low intelligence",
+        "Techniques bypass the brain's decision systems completely"
+      ],
+      "answer": 1,
+      "explain": "Heuristics such as \"experts are usually right\" exist because they usually work. Influence techniques exploit them by setting them off in situations where the rule does not fit."
+    },
+    {
+      "id": "q4",
+      "q": "Why is a field experiment usually stronger evidence than a lab study for an influence technique?",
+      "options": [
+        "Field experiments always find bigger effects",
+        "Field experiments do not need ethics review",
+        "Field experiments measure real behaviour in its real setting",
+        "Field experiments always have more participants"
+      ],
+      "answer": 2,
+      "explain": "The question you care about is whether the technique changes real behaviour. Field experiments measure exactly that. Their effects are not guaranteed to be bigger, their samples are not always larger, and they still need ethics review."
+    },
+    {
+      "id": "q5",
+      "q": "In the Open Science Collaboration's 2015 project, roughly how did the replication effects compare with the original effects?",
+      "options": ["About the same size", "About half the size", "About twice the size", "Almost exactly zero in every case"],
+      "answer": 1,
+      "explain": "Replication effects averaged about half the size of the originals, and 36% of replications were significant against 97% of originals. Effects shrank a lot, but not every effect vanished."
+    }
+  ],
+  "written": {
+    "prompt": "Pick a persuasive message you saw this week (an advert, an email, a sign in a shop). Name the principle it mainly uses, then apply the four-question evidence check to the idea that this kind of message works. What would you still need to know?",
+    "guidance": "A good answer names one principle and explains which mental shortcut it triggers. It then goes through the four questions: whether field evidence with real behaviour exists, whether independent teams have replicated it, how big the effect is and for whom, and whether it still works when people know about it. It ends by saying honestly what is unknown, and notes one way to recognise and resist the message."
+  },
+  "cards": [
+    { "id": "c1", "front": "What are the seven principles in the 2021 edition of Influence?", "back": "Reciprocity, commitment and consistency, social proof, authority, liking, scarcity and unity." },
+    { "id": "c2", "front": "Where was the unity principle first proposed?", "back": "In Cialdini's book Pre-Suasion (2016). It became a full chapter in the 2021 edition of Influence." },
+    { "id": "c3", "front": "What is a heuristic?", "back": "A quick rule of thumb that is usually right but can be exploited." },
+    { "id": "c4", "front": "What is the difference between a lab effect and a field effect?", "back": "A lab effect is measured in a controlled setting; a field effect is measured on real behaviour in the world." },
+    { "id": "c5", "front": "What is publication bias?", "back": "Positive results are more likely to be published, which inflates the apparent size of effects in the literature." },
+    { "id": "c6", "front": "What did the Open Science Collaboration (2015) find?", "back": "97% of 100 original studies were significant, against 36% of the replications; replication effects were about half the original size." },
+    { "id": "c7", "front": "What are the four questions of the evidence check?", "back": "Field data? Replicated independently? How big, and for whom? Does it still work when the target knows?" },
+    { "id": "c8", "front": "What method, besides lab experiments, did Cialdini use to find his principles?", "back": "Participant observation: training informally with salespeople, fundraisers and advertisers to see what they did." },
+    { "id": "c9", "front": "Are Cialdini's principles a tested theory?", "back": "No. They are a classification of tactics, not a single theory with exact predictions." }
+  ],
+  "reflection": "Think of the last time you agreed to something quickly and later wished you had not. Which mental shortcut fired in that moment, and what was it about the situation that made the shortcut misleading?",
+  "deeper": [
+    { "kind": "Paper", "title": "Cialdini (2009), We have to break up", "url": "https://doi.org/10.1111/j.1745-6924.2009.01091.x", "why": "The author's own case for why influence research needs more field studies." },
+    { "kind": "Book", "title": "Cialdini (2021), Influence, New and Expanded, introduction and chapter 1", "url": "https://openlibrary.org/works/OL24348752W", "why": "The source of the framework. No free legal copy was confirmed; use a library or buy it." },
+    { "kind": "Text", "title": "Noba Project, Persuasion: So Easily Fooled (Robert Levine)", "url": "https://nobaproject.com/modules/persuasion-so-easily-fooled", "why": "A free, neutral overview covering trigger features, heuristics, reciprocity, social proof, commitment and scarcity." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC, Social Psychology I", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/social-psychology-i/", "why": "Free video on conformity, compliance and obedience. No free lecture on Cialdini's framework itself was found." }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "In Mischel, Ebbesen and Zeiss's (1972) experiments, what helped preschoolers wait longest?",
+      "options": [
+        "Looking closely at the treats to stay focused on the prize",
+        "Thinking about how tasty the rewards would be",
+        "Distracting themselves or thinking about fun things",
+        "Thinking sad thoughts"
+      ],
+      "answer": 2,
+      "explain": "Distraction from the rewards helped, and thinking 'fun things' helped. Making the rewards more noticeable, or thinking about them or about sad things, shortened waits."
+    },
+    {
+      "id": "q2",
+      "q": "What did Watts, Duncan and Quan (2018) find about the link between waiting at age 4 and achievement at 15?",
+      "options": [
+        "It was larger than in the original studies",
+        "It was about half the original size and fell by about two thirds after controlling for background and early ability",
+        "It was exactly zero",
+        "It reversed, so children who waited did worse"
+      ],
+      "answer": 1,
+      "explain": "A link remained but was much weaker, and most of it was explained by family background, early cognitive ability and home environment."
+    },
+    {
+      "id": "q3",
+      "q": "Kidd, Palmeri and Aslin (2013) found that children waited much less after an experimenter had broken a promise. What does this suggest?",
+      "options": [
+        "Waiting partly reflects whether a child believes the later reward will really come",
+        "Children who do not wait lack intelligence",
+        "The marshmallow test measures only self-control",
+        "Promises have no effect on young children"
+      ],
+      "answer": 0,
+      "explain": "The authors called it rational snacking: if the promise seems unreliable, eating now is a sensible choice. Trust, not only self-control, shapes waiting."
+    },
+    {
+      "id": "q4",
+      "q": "Which of these is an implementation intention?",
+      "options": [
+        "I will be healthier this year",
+        "I really want to stop snacking",
+        "I will try my hardest to exercise",
+        "If I arrive home from work, then I will change straight into my gym clothes"
+      ],
+      "answer": 3,
+      "explain": "An implementation intention links a specific cue (arriving home) to a specific action (changing into gym clothes) in if-then form. The others state goals with no trigger."
+    },
+    {
+      "id": "q5",
+      "q": "What did Gollwitzer and Sheeran's (2006) meta-analysis report about if-then plans?",
+      "options": [
+        "No effect on goal attainment",
+        "A medium-to-large positive effect, d = .65, across 94 independent tests",
+        "A small negative effect",
+        "A huge effect that is the same in every setting"
+      ],
+      "answer": 1,
+      "explain": "The pooled effect was d = .65 across 94 tests. Effects are reported to be smaller in real-world health settings, so it is a strong tool but not a guarantee."
+    }
+  ],
+  "written": {
+    "prompt": "Write an if-then plan for a goal of your own. Then explain why it is likely to work better than a vague promise such as 'I'll try harder'.",
+    "guidance": "A good answer gives a plan in if-then form with a specific, frequent cue (a time, place or preceding action) and a small, concrete action. It explains that the plan links the cue to the response in advance, so the situation triggers the action and no fresh decision is needed, much like building a habit on purpose. It cites the meta-analysis of 94 tests (d = .65) and notes that 'I'll try harder' names no cue, so nothing in daily life sets it off. A strong answer adds that effects are smaller in real-world settings and that the plan only helps if you are committed to the goal."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is delay of gratification?", "back": "Giving up a smaller reward now for a larger one later." },
+    { "id": "c2", "front": "What did Mischel and colleagues (1972) find helps children wait?", "back": "Distraction from the rewards and thinking about fun things. Thinking about the rewards shortened waits." },
+    { "id": "c3", "front": "What did Watts, Duncan and Quan (2018) find?", "back": "A link about half the original size, cut by about two thirds after controlling for background and early ability. 918 children." },
+    { "id": "c4", "front": "What is a conceptual replication?", "back": "A new study testing the same idea with different methods or a different sample." },
+    { "id": "c5", "front": "What did Kidd and colleagues (2013) manipulate?", "back": "Whether the experimenter had just kept or broken a promise. Children waited far less after a broken promise." },
+    { "id": "c6", "front": "What is an implementation intention?", "back": "An if-then plan linking a specific cue to a specific action." },
+    { "id": "c7", "front": "Who proposed implementation intentions?", "back": "Peter Gollwitzer (1999)." },
+    { "id": "c8", "front": "What effect size did Gollwitzer and Sheeran (2006) report for if-then plans?", "back": "d = .65, medium-to-large, across 94 independent tests." },
+    { "id": "c9", "front": "Why is waiting not just willpower?", "back": "It also depends on trust that the reward will come, on strategy, and on circumstances such as poverty and opportunity." }
+  ],
+  "reflection": "Think of a goal you keep meaning to act on. What is a moment in your day that could serve as its cue? Write the if-then plan, and notice whether anything in your environment would make the old behaviour easier than the new one.",
+  "deeper": [
+    { "kind": "Paper", "title": "Watts, Duncan and Quan (2018), Revisiting the marshmallow test", "url": "https://doi.org/10.1177/0956797618761661", "why": "A clear example of how a classic finding gets re-tested with a bigger, more diverse sample." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 10", "url": "https://openstax.org/books/psychology-2e/pages/10-introduction", "why": "A free textbook chapter on motivation for background." },
+    { "kind": "Lecture", "title": "Open Yale PHIL 181, Lecture 11: Weakness of the will and procrastination (Tamar Gendler)", "url": "https://oyc.yale.edu/philosophy/phil-181/lecture-11", "why": "Covers Mischel's marshmallow work and self-regulation strategies. Recorded around 2011, it presents the strong early correlation, so watch it before reading Watts and colleagues (2018)." }
+  ]
+}

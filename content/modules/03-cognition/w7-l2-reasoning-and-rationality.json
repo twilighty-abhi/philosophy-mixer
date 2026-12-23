@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Cards show E, K, 4 and 7. Rule: \"If a card has a vowel on one side, it has an even number on the other.\" Which cards must be turned?",
+      "options": [
+        "E and 4",
+        "K and 4",
+        "E and 7",
+        "4 and 7"
+      ],
+      "answer": 2,
+      "explain": "E could hide an odd number and 7 could hide a vowel: either would break the rule. The 4 cannot break it, because the rule does not say even numbers must have vowels."
+    },
+    {
+      "id": "q2",
+      "q": "Griggs and Cox (1982) found that performance on the selection task improved greatly when:",
+      "options": [
+        "The rule was a familiar permission rule about drinking age",
+        "The rule was made longer and more detailed",
+        "Participants were given more time",
+        "The cards showed numbers only"
+      ],
+      "answer": 0,
+      "explain": "A familiar permission rule made the task much easier, though the logic was identical. Simply making content realistic does not reliably help; it seems to need a rule about permission or obligation."
+    },
+    {
+      "id": "q3",
+      "q": "What is belief bias?",
+      "options": [
+        "Refusing to accept any argument at all",
+        "Remembering only arguments you agree with",
+        "Believing that logic is always right",
+        "Judging whether an argument is valid by how believable its conclusion is"
+      ],
+      "answer": 3,
+      "explain": "In Evans, Barston and Pollard's data, invalid but believable conclusions were accepted 71% of the time, and valid but unbelievable ones only 56%."
+    },
+    {
+      "id": "q4",
+      "q": "According to Oaksford and Chater (1994), why do people often pick the E and 4 cards?",
+      "options": [
+        "They pick cards at random",
+        "If the properties a rule mentions are rare in the world, checking confirming cases can be the most informative strategy",
+        "They follow classical logic exactly",
+        "They are trying to choose the least informative cards"
+      ],
+      "answer": 1,
+      "explain": "Their rational analysis treats the task as information-seeking under a rarity assumption. On this view the \"error\" is a sensible strategy for a different problem from the one the experimenter set."
+    },
+    {
+      "id": "q5",
+      "q": "Dube, Rotello and Heit (2010) reanalysed belief bias using confidence ratings. What did they argue, and is it settled?",
+      "options": [
+        "That belief bias does not exist at all; yes, it is settled",
+        "That belief bias is larger than first thought; yes, it is settled",
+        "That belief bias is mainly a shift in willingness to say \"valid\" rather than worse reasoning; no, Klauer and Kellen (2011) disputed the analysis",
+        "That belief bias only occurs in children; no, it is disputed"
+      ],
+      "answer": 2,
+      "explain": "The signal-detection reanalysis says belief mostly changes response bias. A published reply disputed that analysis, so the interpretation remains open."
+    }
+  ],
+  "written": {
+    "prompt": "Explain how the argumentative theory of reasoning (Mercier and Sperber 2011) accounts for confirmation bias, and describe one reason to be cautious about the theory.",
+    "guidance": "A good answer states the theory: reasoning evolved mainly to produce persuasive arguments and to evaluate others' arguments, not to find truth alone. It explains that if reasoning's job is to argue a case, searching for support for your own view (confirmation) is what you would expect, while being sharp at spotting flaws in others' arguments is also predicted; it may mention that groups arguing together can do better than individuals. For caution, it notes that the target article drew many critical commentaries and the theory is not settled, or that other accounts (for example Oaksford and Chater's information-seeking view) also explain confirmation-like choices."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is deductive reasoning?", "back": "Drawing conclusions that must be true if the premises are true." },
+    { "id": "c2", "front": "What is inductive reasoning?", "back": "Drawing conclusions that are probably, but not certainly, true." },
+    { "id": "c3", "front": "In the Wason task with \"if P then Q\", which cards must be turned?", "back": "P (the vowel) and not-Q (the odd number). Most people pick P and Q instead." },
+    { "id": "c4", "front": "Roughly how many people solve the abstract Wason task?", "back": "Fewer than one in ten, according to reviews." },
+    { "id": "c5", "front": "What did Griggs and Cox (1982) change in the selection task?", "back": "They used a familiar drinking-age rule, which greatly improved performance with the same logic." },
+    { "id": "c6", "front": "What is a mental model, in Johnson-Laird's theory?", "back": "A small internal representation of a possible situation, used to check whether a conclusion holds. Working memory limits how many can be held." },
+    { "id": "c7", "front": "What is belief bias?", "back": "Judging an argument's validity by how believable its conclusion is." },
+    { "id": "c8", "front": "What does the argumentative theory claim?", "back": "Reasoning evolved mainly to produce and evaluate arguments in social settings, not to find truth alone." },
+    { "id": "c9", "front": "Why is checking confirming cases not always a mistake?", "back": "When the cases a rule mentions are rare, checking them can be the most informative strategy (Oaksford and Chater 1994)." }
+  ],
+  "reflection": "Think of an argument you heard recently whose conclusion you already agreed with. Did you check its logic as carefully as you would have if you disagreed? Try stating the strongest argument against your own view on that topic.",
+  "deeper": [
+    { "kind": "Paper", "title": "Mercier and Sperber (2011), Why do humans reason? Arguments for an argumentative theory", "url": "https://doi.org/10.1017/S0140525X10000968", "why": "Long, with many commentaries; read the target article first." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, 7.1 What is cognition?", "url": "https://openstax.org/books/psychology-2e/pages/7-1-what-is-cognition", "why": "A free introduction to problem solving and reasoning." },
+    { "kind": "Lecture", "title": "Open Yale PSYC 110, Lecture 10: Evolution, Emotion, and Reason: Evolution and Rationality", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-10", "why": "A lecture on evolution and rationality. It has not been checked whether it covers the Wason task." }
+  ]
+}

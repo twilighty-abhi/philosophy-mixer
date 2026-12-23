@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "In Ebbinghaus's savings method, what shows that some memory survived even when nothing could be recalled?",
+      "options": [
+        "He could recite the list perfectly after a week",
+        "Relearning the list took less effort than learning it the first time",
+        "He recognised the syllables when he saw them again",
+        "He forgot the list at a steady rate"
+      ],
+      "answer": 1,
+      "explain": "Savings is the reduction in effort needed to relearn. If relearning is quicker, something of the first learning remained, even if it could not be recalled."
+    },
+    {
+      "id": "q2",
+      "q": "Why is decay theory hard to test?",
+      "options": [
+        "Memories never fade",
+        "Nobody has measured forgetting over time",
+        "Time always passes alongside other events, so you cannot tell whether the time itself or what happened during it caused the forgetting",
+        "Decay only happens in animals"
+      ],
+      "answer": 2,
+      "explain": "Time is never empty. Any delay also contains new experiences that could interfere. That is why experiments that hold time fixed and change the activity, such as sleep versus waking, are so useful."
+    },
+    {
+      "id": "q3",
+      "q": "You change your PIN. For weeks afterwards, you keep typing the old one. Which kind of forgetting problem is this?",
+      "options": [
+        "Proactive interference: old learning disrupting new learning",
+        "Retroactive interference: new learning disrupting old learning",
+        "Decay of the new PIN",
+        "Retrieval-induced forgetting"
+      ],
+      "answer": 0,
+      "explain": "The old PIN is disrupting the new one. Old reaching forward is proactive. If, months later, you could not recall the old PIN because of the new one, that would be retroactive."
+    },
+    {
+      "id": "q4",
+      "q": "In a retrieval-induced forgetting experiment, people study fruit and drink words, then practise only some fruits. Which items are recalled worst at the final test?",
+      "options": [
+        "The practised fruits",
+        "The drinks, because they were never practised",
+        "The unpractised fruits",
+        "All unpractised items equally"
+      ],
+      "answer": 2,
+      "explain": "The unpractised fruits fall below the drinks, even though neither was practised. Practising some members of a category made the other members harder to recall."
+    },
+    {
+      "id": "q5",
+      "q": "What is the current status of the explanation for retrieval-induced forgetting?",
+      "options": [
+        "Settled: it is active inhibition of competing memories",
+        "Disputed: a meta-analysis largely supported inhibition, but some evidence challenges it and results vary with how the effect is measured",
+        "Abandoned: the effect itself failed to replicate",
+        "Settled: it is simple decay"
+      ],
+      "answer": 1,
+      "explain": "The effect is reliable. Its cause is still argued about. Murayama and colleagues' 2014 meta-analysis leaned towards inhibition but found challenging evidence."
+    }
+  ],
+  "written": {
+    "prompt": "A friend says: \"I couldn't remember my old teacher's name at all yesterday, so that memory must be gone for good.\" In four or five sentences, explain why failing to recall something is not proof that the memory is gone, using at least two ideas from this lesson.",
+    "guidance": "A good answer distinguishes storage from access; mentions retrieval failure and tip-of-the-tongue states, where memories return with a better cue or later; uses Ebbinghaus's savings method as evidence that unrecallable material can still be partly retained; may mention encoding specificity (the right cue matters) or interference from other names; and suggests a way to test it, such as trying different cues or seeing whether the name is recognised or quickly relearned."
+  },
+  "cards": [
+    { "id": "c1", "front": "Who first measured forgetting systematically, and how?", "back": "Hermann Ebbinghaus (1885), testing himself on lists of nonsense syllables." },
+    { "id": "c2", "front": "What is the savings method?", "back": "Measuring how much less effort it takes to relearn something than to learn it the first time." },
+    { "id": "c3", "front": "What shape is the forgetting curve?", "back": "Fast loss soon after learning, then levelling off." },
+    { "id": "c4", "front": "Was Ebbinghaus's forgetting curve replicated?", "back": "Yes, by Murre and Dros (2015): one participant, 70 hours of learning, a similar curve, with a possible bump at 24 hours." },
+    { "id": "c5", "front": "What is proactive interference?", "back": "Old learning disrupting new learning (your old address keeps coming out)." },
+    { "id": "c6", "front": "What is retroactive interference?", "back": "New learning disrupting old memories (the new address crowds out the old)." },
+    { "id": "c7", "front": "What is retrieval failure?", "back": "The memory is still stored, but the cue you have does not reach it, as in tip-of-the-tongue states." },
+    { "id": "c8", "front": "What is retrieval-induced forgetting?", "back": "Practising retrieval of some items makes related, unpractised items harder to recall later (Anderson, Bjork and Bjork 1994)." },
+    { "id": "c9", "front": "What are the two main explanations of retrieval-induced forgetting?", "back": "Active inhibition of competing items, or competition from strengthened items without inhibition. Still debated." }
+  ],
+  "reflection": "Think of something you once knew well and now struggle to recall: a language, a skill, a set of names. Which explanation fits best: time, interference from something newer, or missing cues? What cue might bring it back?",
+  "deeper": [
+    { "kind": "Paper", "title": "Murre and Dros (2015), Replication and analysis of Ebbinghaus' forgetting curve", "url": "https://doi.org/10.1371/journal.pone.0120644", "why": "The modern single-subject repeat of Ebbinghaus's work. Open access." },
+    { "kind": "Chapter", "title": "Noba Project, Forgetting and amnesia", "url": "https://nobaproject.com/modules/forgetting-and-amnesia", "why": "A free, readable textbook chapter on why we forget." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC, Memory I", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/memory-i/", "why": "A general memory lecture with a section on proactive and retroactive interference and Ebbinghaus's forgetting curve." }
+  ]
+}

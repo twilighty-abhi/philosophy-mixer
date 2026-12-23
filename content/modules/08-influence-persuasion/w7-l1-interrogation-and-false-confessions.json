@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "A woman knows she is innocent, but after a long interrogation she signs a confession because she has been led to believe she will be allowed home if she does. What type of false confession is this?",
+      "options": [
+        "Internalised",
+        "Voluntary",
+        "Compliant",
+        "It is not a false confession, because she signed it"
+      ],
+      "answer": 2,
+      "explain": "Compliant. She knows she is innocent and goes along to end the pressure or gain something. Internalised would mean she came to believe she did it; voluntary would mean no police pressure at all."
+    },
+    {
+      "id": "q2",
+      "q": "Russano and colleagues (2005) found that minimisation and an offer of a deal:",
+      "options": [
+        "Raised both true and false confessions, so a confession told you less about guilt",
+        "Raised true confessions only",
+        "Lowered false confessions",
+        "Had no effect on confession rates"
+      ],
+      "answer": 0,
+      "explain": "Both kinds went up. That lowers the diagnostic value of a confession: it no longer separates guilty from innocent as well."
+    },
+    {
+      "id": "q3",
+      "q": "In 38 of the 40 false confessions Garrett identified among DNA exonerations, the statement contained accurate crime details. What does Garrett say explains this?",
+      "options": [
+        "The people were in fact partly guilty",
+        "Contamination: the details came from the investigation",
+        "Lucky guesses",
+        "The DNA tests were wrong"
+      ],
+      "answer": 1,
+      "explain": "Garrett attributes the details to contamination. Facts known to investigators found their way into the statement, which then looked like inside knowledge."
+    },
+    {
+      "id": "q4",
+      "q": "Why can the exoneration figures (40 of 250, or 15 to 25 percent of wrongful convictions) not tell us how common false confessions are overall?",
+      "options": [
+        "Because the samples are too small",
+        "Because exonerations are made up",
+        "Because they come only from cases already known to be wrong, and the truth is rarely known in other cases",
+        "Because confessions are never false outside the US"
+      ],
+      "answer": 2,
+      "explain": "These are counts within known errors. For most confessions there is no independent ground truth, so the overall false-confession rate is unknown."
+    },
+    {
+      "id": "q5",
+      "q": "According to the meta-analysis by Meissner and colleagues (2014), as summarised, what did information-gathering methods do in experimental studies?",
+      "options": [
+        "Raised both true and false confessions, like accusatorial methods",
+        "Produced no confessions at all",
+        "Raised false confessions but not true ones",
+        "Kept or raised true confessions while reducing false ones"
+      ],
+      "answer": 3,
+      "explain": "In experiments, information-gathering methods maintained or increased true confessions and reduced false ones. Accusatorial methods raised both. The authors note that independent samples are few."
+    }
+  ],
+  "written": {
+    "prompt": "Kassin and Kiechel's computer-crash study had very low stakes: nobody was going to prison. In four or five sentences, explain why a study like this can still tell us something useful about real false confessions, and what its limits are.",
+    "guidance": "A good answer says that real accusations cannot ethically be staged, so analogues isolate specific factors (such as a false witness) under control; that even with low stakes, people signed, came to believe they were guilty and invented details, which shows how powerful the social pressure is; that the factors identified in the lab (false evidence, minimisation, pressure) match patterns found in real exoneration cases; and that the limit is that real interrogations involve fear of prison and much longer sessions, so the size of the effect may differ."
+  },
+  "cards": [
+    { "id": "c1", "front": "What are the three types of false confession?", "back": "Voluntary (no pressure), compliant (knows they are innocent but goes along), internalised (comes to believe they did it)." },
+    { "id": "c2", "front": "What was the Kassin and Kiechel (1996) paradigm?", "back": "Participants were falsely accused of crashing a computer by pressing a forbidden key; a confederate sometimes claimed to have seen them do it." },
+    { "id": "c3", "front": "What is minimisation in interrogation?", "back": "Suggesting the offence is minor or understandable, which implies confessing will lead to a better outcome." },
+    { "id": "c4", "front": "Why is presenting false evidence risky?", "back": "It can make an innocent person doubt their own memory, which feeds internalised confessions." },
+    { "id": "c5", "front": "What does diagnostic value mean for a confession?", "back": "How well a confession separates guilty from innocent people. Tactics that raise both true and false confessions lower it." },
+    { "id": "c6", "front": "Accusatorial versus information-gathering interviewing?", "back": "Accusatorial: assume guilt, confront, minimise. Information-gathering: open questions and rapport, for example the PEACE model in England and Wales." },
+    { "id": "c7", "front": "Of the first 250 US DNA exonerations, how many involved false confessions (Garrett 2011)?", "back": "40, or 16 percent. In 38 of the 40, the confession contained accurate crime details, attributed to contamination." },
+    { "id": "c8", "front": "What is the main reform recommended by Kassin and colleagues (2010)?", "back": "Mandatory electronic recording of the full interrogation." },
+    { "id": "c9", "front": "Why can't researchers state the overall false confession rate?", "back": "The truth is rarely established independently, so known cases are only those later proved wrong." }
+  ],
+  "reflection": "Think of a time you agreed to something, or admitted to something, mainly to make an uncomfortable conversation end. What made the short-term relief feel more important than the longer-term cost, and what would have helped you hold your ground?",
+  "deeper": [
+    { "kind": "Paper", "title": "Kassin and colleagues (2010), Police-induced confessions: Risk factors and recommendations", "url": "https://doi.org/10.1007/s10979-009-9188-6", "why": "The full review with risk factors and recommendations, including recording." },
+    { "kind": "Chapter", "title": "Garrett (2011), Convicting the Innocent: Where Criminal Prosecutions Go Wrong, chapter on false confessions", "why": "The analysis of DNA exoneration cases behind the 40 of 250 figure. Harvard University Press. No free lecture on false confessions could be confirmed." }
+  ]
+}

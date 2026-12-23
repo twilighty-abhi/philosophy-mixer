@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which best describes cohort-style word recognition?",
+      "options": [
+        "A word is recognised only after the speaker has finished saying it",
+        "Many candidate words are active as the sounds arrive, and they are pruned until one is left",
+        "Only the most common word starting with that sound is ever considered",
+        "The meaning of a word is checked before its sound is processed"
+      ],
+      "answer": 1,
+      "explain": "Cohort models say that every word matching the first sounds is briefly active, and candidates drop out as more sound arrives. Recognition often happens before the word ends, near its uniqueness point."
+    },
+    {
+      "id": "q2",
+      "q": "In a garden-path sentence, why does the reader slow down at a particular word?",
+      "options": [
+        "The structure chosen for the earlier words turns out to be wrong and has to be revised",
+        "The sentence breaks the rules of grammar",
+        "The word is unusual or rare",
+        "Readers cannot find the subject of any long sentence"
+      ],
+      "answer": 0,
+      "explain": "Garden-path sentences are usually perfectly grammatical and use ordinary words. The slowdown is the cost of undoing the first structure and building a new one."
+    },
+    {
+      "id": "q3",
+      "q": "A person hears the sound \"ba\" while watching lips say \"ga\", and reports hearing \"da\". What does this show?",
+      "options": [
+        "Lips are more reliable than ears",
+        "The person has a hearing problem",
+        "Speech is not sorted into sound categories",
+        "Vision and hearing are combined into one percept during speech perception"
+      ],
+      "answer": 3,
+      "explain": "The reported sound matches neither the lips nor the audio. The brain has merged the two sources. Note that how strongly people experience the McGurk effect varies a lot between individuals."
+    },
+    {
+      "id": "q4",
+      "q": "Which summary of language and the brain fits current models best?",
+      "options": [
+        "A single speech centre in the left frontal lobe",
+        "Language is mainly handled by the right hemisphere",
+        "Distributed, mostly left-sided networks with at least two processing streams",
+        "Broca's area for understanding and Wernicke's area for speaking"
+      ],
+      "answer": 2,
+      "explain": "Dual-stream models describe a ventral stream (sound to meaning) and a dorsal stream (sound to articulation), linked by white-matter pathways. The left-hemisphere emphasis survives; the idea of two tidy centres does not."
+    },
+    {
+      "id": "q5",
+      "q": "The nine-lab replication by Nieuwland and colleagues (2018) found that:",
+      "options": [
+        "Neither the noun effect nor the article effect could be found",
+        "The noun effect replicated, but the \"a\" versus \"an\" effect that would show prediction of a specific word did not",
+        "Both effects replicated at full strength",
+        "Prediction plays no role at all in understanding language"
+      ],
+      "answer": 1,
+      "explain": "Brain responses still scaled with how predictable a noun was. The article effect, the evidence for pre-activating a specific word form, did not replicate and seems far smaller than first reported. That limits the strongest prediction claims without ruling out prediction altogether."
+    }
+  ],
+  "written": {
+    "prompt": "In your own words, explain why eye-tracking evidence from the visual-world method challenges the idea that grammar is processed first and meaning later.",
+    "guidance": "A good answer describes the method (eye movements recorded while people look at real objects and follow spoken instructions); says that the eyes move to the likely object before the sentence finishes; says that the objects in view changed how an ambiguous phrase was parsed, early in the sentence; and concludes that if visual context can shape the grammar choice that fast, grammar and meaning are not processed in a strict sequence, which supports interactive processing. A strong answer notes that defenders of two-stage models offer other readings of these results."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is phonology?", "back": "The sound patterns of a language: which sounds it uses and how they combine." },
+    { "id": "c2", "front": "What is a phoneme?", "back": "The smallest sound category that distinguishes one word from another in a language, as in \"bat\" versus \"pat\"." },
+    { "id": "c3", "front": "What is a garden-path sentence?", "back": "A sentence that tempts the reader into a wrong structure that must be revised, such as \"The horse raced past the barn fell\"." },
+    { "id": "c4", "front": "What is the McGurk effect?", "back": "Hearing a syllable different from the audio because the lip movements show another one, for example audio \"ba\" with lips \"ga\" heard as \"da\"." },
+    { "id": "c5", "front": "What is a word's uniqueness point?", "back": "The point in a spoken word where it stops matching any other word. Listeners recognise words close to it." },
+    { "id": "c6", "front": "What does the visual-world method measure?", "back": "Where the eyes look while a person listens to speech about objects in view, as a moment-by-moment window on comprehension." },
+    { "id": "c7", "front": "Name the two streams in dual-stream models of speech.", "back": "Ventral stream: sound to meaning. Dorsal stream: sound to articulation." },
+    { "id": "c8", "front": "Does Broca's area handle only speech production?", "back": "No. That is a simplification: language uses distributed networks, and Broca's area also contributes to other functions." },
+    { "id": "c9", "front": "What did the nine-lab replication (Nieuwland and colleagues 2018, N = 334) find about prediction?", "back": "The noun-predictability effect replicated; the \"a\" versus \"an\" effect, evidence for predicting specific word forms, did not." }
+  ],
+  "reflection": "Think of a time you misheard a song lyric or misread a headline and only realised later. Using the ideas from this lesson (cohorts, parsing, context), what do you think your brain guessed, and what made it guess that way?",
+  "deeper": [
+    { "kind": "Paper", "title": "Tanenhaus and colleagues (1995), Integration of visual and linguistic information in spoken language comprehension", "url": "https://doi.org/10.1126/science.7777863", "why": "The founding study of the visual-world method." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, 7.2 Language", "url": "https://openstax.org/books/psychology-2e/pages/7-2-language", "why": "A free, beginner-friendly textbook section on language." },
+    { "kind": "Lecture", "title": "MIT 9.13 The Human Brain, Lecture 18: Language I (Nancy Kanwisher)", "url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/resources/lecture-18-language-i/", "why": "Fits the brain-basis part of this lesson best." },
+    { "kind": "Lecture", "title": "Open Yale PSYC 110, Lecture 6: How Do We Communicate?", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-6", "why": "A gentler introduction to language. It has not been checked whether it covers parsing or the visual-world method." }
+  ]
+}

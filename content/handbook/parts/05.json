@@ -1,0 +1,1344 @@
+[
+  {
+    "id": "james-lange-theory",
+    "name": "James-Lange theory",
+    "aka": [
+      "body first theory of emotion"
+    ],
+    "kind": "theory",
+    "category": "emotion-motivation",
+    "oneLine": "The feeling of an emotion is the brain's reading of bodily changes, so we feel afraid because we run.",
+    "explanation": "William James argued against the common-sense order of meeting a bear, feeling fear, then running. In his view, perceiving the event sets off bodily changes first, such as a racing heart, trembling and the urge to flee. The felt emotion is then your awareness of those changes. Carl Lange argued something similar about changes in the blood vessels. The theory matters because it puts the body at the start of the chain. Later critics said it was too simple, but modern work on interoception (sensing the inner state of the body) has brought back a James-like emphasis on bodily signals.",
+    "example": "You almost step on a stick that looks like a snake. Your heart pounds and you jump back, and only then do you feel the fear.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is an argument, not an experiment, so the library records no replication test. Parts of it, such as bodily feedback contributing to feeling, are back in fashion."
+    },
+    "watchFor": "Notice whether a bodily sign (tight chest, shaky hands) seems to arrive before you can name the feeling.",
+    "origin": "William James, 1884, in the paper 'What is an emotion?'",
+    "related": [
+      "cannon-bard-theory",
+      "two-factor-theory",
+      "theory-of-constructed-emotion"
+    ],
+    "seeAlso": [
+      "interoception",
+      "facial feedback"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w1-l1-classic-theories-of-emotion",
+      "05-emotion-motivation/w3-l3-facial-feedback-and-regulatory-flexibility"
+    ]
+  },
+  {
+    "id": "cannon-bard-theory",
+    "name": "Cannon-Bard theory",
+    "aka": [
+      "Cannon's critique of James-Lange",
+      "thalamic theory of emotion"
+    ],
+    "kind": "theory",
+    "category": "emotion-motivation",
+    "oneLine": "A stimulus triggers the feeling and the bodily response at the same time, both driven by the brain.",
+    "explanation": "Walter Cannon criticised the James-Lange theory in 1927. He said bodily responses are too slow to explain how fast emotions arrive, and that they look much the same across different emotions: fear and rage both raise the heart rate. He also pointed to animals whose internal organs were cut off from the brain but still seemed to show emotion. His alternative put the key action in the brain, the thalamus as he saw it. A stimulus triggers the feeling and the body response in parallel. Modern readers think some of his objections were overstated, and that body signals are richer than he allowed.",
+    "example": "A car swerves at you. In this view, your fear and your pounding heart both start together, rather than one causing the other.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a theoretical critique, not an empirical finding. The library says Cannon did not disprove James, because parts of James's view have returned."
+    },
+    "origin": "Walter Cannon, 1927",
+    "related": [
+      "james-lange-theory",
+      "two-factor-theory"
+    ],
+    "seeAlso": [
+      "homeostasis"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w1-l1-classic-theories-of-emotion"
+    ]
+  },
+  {
+    "id": "two-factor-theory",
+    "name": "Two-factor theory of emotion",
+    "aka": [
+      "Schachter-Singer theory",
+      "adrenaline study",
+      "Schachter and Singer experiment"
+    ],
+    "kind": "theory",
+    "category": "emotion-motivation",
+    "oneLine": "Emotion needs two ingredients: general bodily arousal, and a mental label for what the arousal means.",
+    "explanation": "Stanley Schachter and Jerome Singer proposed that arousal, a general state of bodily activation, is necessary but non-specific. The person then uses the situation to decide what it means. The same racing heart could be fear, anger or excitement. In their 1962 experiment, male students were told they were testing a vitamin injection. Some got adrenaline, others a placebo, and a confederate (an actor) behaved euphorically or angrily nearby. The textbook story is stronger than the data. The paper's own tables show modest differences, with 22 to 26 men per group and several exclusions. A weaker version, that arousal can intensify emotion, survives.",
+    "example": "You feel jittery after too much coffee, then see a friend who seems very excited, and you decide you are excited too.",
+    "evidence": {
+      "status": "mixed",
+      "note": "The library follows its replication file: the original is not well replicated, though a weaker version survives. The status was not confirmed from a source the researcher could read.",
+      "findingId": "two-factor-emotion"
+    },
+    "watchFor": "Be wary of textbook claims that this study proved emotion is just labelling.",
+    "origin": "Stanley Schachter and Jerome Singer, 1962",
+    "related": [
+      "misattribution-of-arousal",
+      "james-lange-theory",
+      "appraisal-theory"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w1-l1-classic-theories-of-emotion"
+    ]
+  },
+  {
+    "id": "misattribution-of-arousal",
+    "name": "Misattribution of arousal",
+    "aka": [],
+    "kind": "effect",
+    "category": "emotion-motivation",
+    "oneLine": "You may credit your bodily arousal to a nearby cause instead of its real cause.",
+    "explanation": "Arousal means how activated your body and mind are, from calm to excited. If you feel aroused and do not know why, you may blame whatever is nearby. The idea comes out of Schachter and Singer's two-factor theory and survives in many later theories, even though the original experiment is shaky. The famous suspension bridge study is a test of it. The concept is a general idea about how people explain their own bodily states, not one single measured result.",
+    "example": "After a near-miss in traffic you still feel shaky, and you decide the pleasant stranger you meet next is unusually attractive.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library treats this as a lasting idea rather than a tested finding. The best-known test, the bridge study, is weakly supported."
+    },
+    "watchFor": "When you feel strongly about someone or something, ask whether something else just raised your arousal.",
+    "related": [
+      "two-factor-theory",
+      "bridge-arousal-attraction",
+      "appraisal-theory"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w1-l1-classic-theories-of-emotion"
+    ]
+  },
+  {
+    "id": "bridge-arousal-attraction",
+    "name": "Suspension bridge study",
+    "aka": [
+      "Dutton and Aron bridge study",
+      "fear and attraction on a bridge"
+    ],
+    "kind": "effect",
+    "category": "emotion-motivation",
+    "oneLine": "Men on a high, wobbly bridge seemed more attracted to an interviewer, possibly because fear arousal was misread as attraction.",
+    "explanation": "In Dutton and Aron's 1974 field experiment, men crossed either a high, wobbly suspension bridge or a low sturdy one. A female interviewer then approached them and gave her number. Men from the high bridge were more likely to call and wrote more sexual imagery in a story task. The proposed reason is that fear-driven arousal was misread as attraction. The design could not rule out that the two groups differed in who chose to cross. Study 1 is reported, from a secondary source, as 85 male visitors aged 18 to 35.",
+    "example": "A person meets someone new on a rickety rope bridge and later remembers the thrill as chemistry.",
+    "evidence": {
+      "status": "failed",
+      "note": "Four 1979 studies in other fear-producing settings failed to reproduce the effect, and no direct modern replication of the bridge itself was found. Treat the effect as weakly supported.",
+      "findingId": "bridge-arousal-attraction"
+    },
+    "watchFor": "Be sceptical when a story says a thrill proves attraction.",
+    "origin": "Dutton and Aron, 1974",
+    "related": [
+      "misattribution-of-arousal",
+      "two-factor-theory"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w1-l1-classic-theories-of-emotion"
+    ]
+  },
+  {
+    "id": "basic-emotions-theory",
+    "name": "Basic emotions theory",
+    "aka": [
+      "universal facial expressions",
+      "six basic emotions",
+      "Ekman and Friesen 1971 Fore study"
+    ],
+    "kind": "theory",
+    "category": "emotion-motivation",
+    "oneLine": "A small set of emotions are built in, shared across cultures, and each has its own facial display.",
+    "explanation": "Charles Darwin argued in 1872 that expressions are evolved signals. Paul Ekman built on this: a few emotions, commonly anger, fear, disgust, happiness, sadness and surprise (contempt is often added), are biologically built in, each with a face, body pattern and neural program. Ekman and Friesen (1971) showed posed faces to the Fore people of Papua New Guinea, who matched faces to short stories well above chance. Critics note the forced-choice design: picking from a short list prompts the answer. Free sorting by the Himba in Namibia (Gendron and colleagues, 2014) did not follow the Western pattern. Some vocal sounds do seem recognised across cultures (Sauter and colleagues, 2010).",
+    "example": "A tourist assumes a scowling stranger is angry, when the person may be concentrating or squinting at the sun.",
+    "evidence": {
+      "status": "disputed",
+      "note": "People can match posed faces to labels, but recent reviews say expressions depend on context. The strong six-faces-six-emotions claim is actively debated.",
+      "findingId": "basic-emotions-universal-faces"
+    },
+    "watchFor": "Treat claims that you can read someone's true feeling from their face with caution.",
+    "counter": "Look at the situation, voice and what the person says, not the face alone.",
+    "origin": "Darwin, 1872; developed by Paul Ekman, with Ekman and Friesen's cross-cultural study in 1971",
+    "related": [
+      "panksepp-emotional-systems",
+      "emotion-categories-27",
+      "psychological-constructionism",
+      "locationism"
+    ],
+    "seeAlso": [
+      "reading emotions from faces",
+      "display rules"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w1-l2-basic-emotions-debate",
+      "05-emotion-motivation/w1-l3-appraisal-and-constructed-emotion"
+    ]
+  },
+  {
+    "id": "panksepp-emotional-systems",
+    "name": "Panksepp's primary-process emotional systems",
+    "aka": [
+      "affective neuroscience",
+      "SEEKING RAGE FEAR PLAY systems"
+    ],
+    "kind": "theory",
+    "category": "emotion-motivation",
+    "oneLine": "Mammals have several built-in emotional systems deep in the brain, such as SEEKING, RAGE, FEAR and PLAY.",
+    "explanation": "Jaak Panksepp proposed that mammals share a few subcortical (deep, below the cortex) emotional systems, drawn from animal brain-stimulation work. Examples are SEEKING, RAGE, FEAR and PLAY. This is a different line of reasoning from Ekman's, because it starts from brain circuits rather than faces. It is still a kind of basic-emotions view, and it is also contested. The library confirmed the book exists but did not re-read its content, so the details here are limited. Because the library did not re-read the book, treat these system names as a pointer to the idea rather than a full account.",
+    "example": "A rat that presses a lever for brain stimulation is said to show the SEEKING system at work.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library records no replication test, and describes this approach as contested."
+    },
+    "origin": "Jaak Panksepp, Affective Neuroscience, 1998",
+    "related": [
+      "basic-emotions-theory",
+      "psychological-constructionism"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w1-l2-basic-emotions-debate"
+    ]
+  },
+  {
+    "id": "emotion-categories-27",
+    "name": "27 emotion categories",
+    "aka": [
+      "Cowen and Keltner emotion map",
+      "emotion gradients"
+    ],
+    "kind": "theory",
+    "category": "emotion-motivation",
+    "oneLine": "People report about 27 kinds of emotional experience, blending into each other smoothly rather than sitting in sharp boxes.",
+    "explanation": "Cowen and Keltner (2017) used 2,185 short videos and reports from many participants. They found 27 reported categories of experience, including amusement, awe, aesthetic appreciation, anxiety and fear, joined by smooth gradients. Categorical labels such as amusement captured reports better than the two axes of valence (pleasant to unpleasant) and arousal. The result challenges both a strict six-emotion list and a purely two-dimensional picture. It is based on self-report, so it describes how people say they feel. The authors present this as a middle path between a short fixed list of emotions and a simple two-axis map.",
+    "example": "Watching a clip, you might report something between awe and amusement rather than picking one of six boxes.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library records no replication of this study."
+    },
+    "origin": "Cowen and Keltner, 2017",
+    "related": [
+      "basic-emotions-theory",
+      "circumplex-model-of-affect"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w1-l2-basic-emotions-debate"
+    ]
+  },
+  {
+    "id": "appraisal-theory",
+    "name": "Appraisal theory",
+    "aka": [
+      "appraisal theories of emotion"
+    ],
+    "kind": "theory",
+    "category": "emotion-motivation",
+    "oneLine": "An emotion comes from how you evaluate an event in relation to your goals.",
+    "explanation": "Appraisal theories, from Lazarus, Scherer, Frijda and others, say that an emotion follows from an evaluation of what an event means for you. Is it relevant? Good or bad for me? Can I cope? Who is responsible? Different patterns of answers produce different emotions. This explains why two people can get the same email and feel dread or curiosity. Most theories agree that appraisals cause emotions, but disagree on whether appraisal must be conscious and which dimensions matter. Many appraisals are fast and automatic, not careful reasoning.",
+    "example": "Two people receive 'Can we talk tomorrow?' One reads it as a threat and feels dread, the other reads it as an opportunity and feels curiosity.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library treats this as a family of theories, summarised in a review by Moors and colleagues (2013), not as one tested finding."
+    },
+    "watchFor": "Notice how the meaning you give an event shapes the feeling.",
+    "related": [
+      "cognitive-reappraisal",
+      "theory-of-constructed-emotion",
+      "two-factor-theory"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w1-l3-appraisal-and-constructed-emotion",
+      "05-emotion-motivation/w3-l1-process-model-of-emotion-regulation"
+    ]
+  },
+  {
+    "id": "circumplex-model-of-affect",
+    "name": "Circumplex model of affect",
+    "aka": [
+      "valence and arousal model",
+      "core affect"
+    ],
+    "kind": "model",
+    "category": "emotion-motivation",
+    "oneLine": "Feelings can be placed on a circle defined by how pleasant they are and how activated they are.",
+    "explanation": "Russell's 1980 circumplex model arranges feelings around two axes. Valence runs from pleasant to unpleasant. Arousal runs from calm to activated. Excitement is pleasant and high in arousal. Serenity is pleasant and low in arousal. Many researchers treat this basic feeling, called core affect, as the raw material of felt emotion. People sorted and rated emotion words, and scaling showed a circular layout. Whether two dimensions capture everything is disputed: Cowen and Keltner found that categories such as amusement explained reports better.",
+    "example": "Boredom sits at unpleasant and low arousal, while panic sits at unpleasant and high arousal.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The library carries over a 'replicated' status for the circular layout as a descriptive structure. It did not read a replication source, and Russell's sample size was not confirmed."
+    },
+    "related": [
+      "emotion-categories-27",
+      "theory-of-constructed-emotion"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w1-l3-appraisal-and-constructed-emotion"
+    ]
+  },
+  {
+    "id": "locationism",
+    "name": "Locationism",
+    "aka": [
+      "locationist view of emotion"
+    ],
+    "kind": "theory",
+    "category": "emotion-motivation",
+    "oneLine": "The view that each emotion has its own dedicated place or circuit in the brain.",
+    "explanation": "The locationist view says that fear, anger, disgust and other emotions each live in their own brain region or circuit. Lindquist and colleagues (2012) reviewed neuroimaging studies and found little evidence of consistent, specific regions for discrete emotions. Instead, networks that also support attention, memory and body regulation were active across emotions. This fits psychological constructionism. The finding is itself disputed, and lesion and animal evidence for particular roles, such as the amygdala in threat, remains. So the library treats location claims as weaker than popular stories suggest, not as ruled out.",
+    "example": "A headline says 'the brain's fear centre lights up', implying one spot is responsible for one emotion.",
+    "evidence": {
+      "status": "disputed",
+      "note": "Lindquist and colleagues' meta-analysis found little consistent one-to-one mapping, but the library labels this conclusion disputed."
+    },
+    "watchFor": "Be careful with 'the brain's centre for X' headlines.",
+    "related": [
+      "psychological-constructionism",
+      "amygdala-fear-recognition",
+      "basic-emotions-theory"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w1-l3-appraisal-and-constructed-emotion",
+      "05-emotion-motivation/w2-l1-amygdala-and-fear"
+    ]
+  },
+  {
+    "id": "psychological-constructionism",
+    "name": "Psychological constructionism",
+    "aka": [
+      "constructionist view of emotion"
+    ],
+    "kind": "theory",
+    "category": "emotion-motivation",
+    "oneLine": "Emotions are assembled from general psychological ingredients, not produced by dedicated emotion circuits.",
+    "explanation": "Constructionist views say an emotion is built from more general parts, such as basic feelings of pleasantness and activation, attention, memory, body signals and concepts. They are used to explain variation across cultures and situations. The library's fair comparison is that basic-emotion views explain apparently universal expressions and animal parallels, while constructionist views explain variability. Appraisal theory sits between them, and many researchers now use mixed views. All sides agree emotions involve the body, the brain and context. The theory of constructed emotion is the best-known version of this view.",
+    "example": "The same racing heart becomes 'nerves' before a speech and 'excitement' before a roller coaster.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a broad view, not a single tested finding. The library notes Lindquist's brain-imaging review as supporting evidence that is itself disputed."
+    },
+    "related": [
+      "theory-of-constructed-emotion",
+      "locationism",
+      "basic-emotions-theory",
+      "appraisal-theory"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w1-l3-appraisal-and-constructed-emotion",
+      "05-emotion-motivation/w1-l2-basic-emotions-debate"
+    ]
+  },
+  {
+    "id": "theory-of-constructed-emotion",
+    "name": "Theory of constructed emotion",
+    "aka": [
+      "Barrett's constructed emotion theory"
+    ],
+    "kind": "theory",
+    "category": "emotion-motivation",
+    "oneLine": "The brain predicts and categorises ambiguous body signals, using past experience and context, to build an emotion.",
+    "explanation": "Lisa Feldman Barrett's theory says the brain runs a predictive model of the body and world. Sensations from inside the body, called interoception, are ambiguous. So the brain uses past experience to guess what they mean and categorises them as an emotion that fits the situation. Emotion words and concepts are tools for this categorisation. It is related to predictive processing. 'Constructed' does not mean fake: the feeling is real, built by the brain from parts. Open questions are whether the theory makes predictions that clearly differ from other views, or can absorb any result.",
+    "example": "A tight stomach before an exam is categorised as 'anxiety'. The same sensation after a long run is categorised as 'hunger'.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library describes it as a theory with some supporting and some contrary evidence, and records no replication test."
+    },
+    "origin": "Lisa Feldman Barrett, paper published in 2017",
+    "related": [
+      "psychological-constructionism",
+      "emotional-granularity",
+      "james-lange-theory",
+      "appraisal-theory"
+    ],
+    "seeAlso": [
+      "predictive processing",
+      "interoception"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w1-l3-appraisal-and-constructed-emotion"
+    ]
+  },
+  {
+    "id": "emotional-granularity",
+    "name": "Emotional granularity",
+    "aka": [
+      "emotion differentiation"
+    ],
+    "kind": "effect",
+    "category": "emotion-motivation",
+    "oneLine": "Some people separate similar feelings finely, such as anxious, irritated and disappointed, while others just feel 'bad'.",
+    "explanation": "Emotional granularity is how precisely a person tells similar feelings apart. Someone with high granularity can separate 'anxious', 'irritated' and 'disappointed'. Someone with low granularity just feels 'bad'. Kashdan, Barrett and McKnight (2015) review evidence that finer differentiation goes with better handling of negative emotion and fewer maladaptive responses. They note that the evidence is mostly correlational. It is not clear whether learning more emotion words improves regulation, or whether people with high granularity simply differ in other ways. It is a person-level trait, so it is usually measured by how differently someone rates their feelings.",
+    "example": "After a bad meeting, one person says 'I feel awful', while another says 'I feel embarrassed, and a bit angry at myself'.",
+    "evidence": {
+      "status": "mixed",
+      "note": "The library marks this as mixed, but could not confirm the status from a source it read. The reviewed evidence is mostly correlational."
+    },
+    "watchFor": "Notice how many different words you use for your feelings across a week.",
+    "related": [
+      "theory-of-constructed-emotion",
+      "affect-labeling"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w1-l3-appraisal-and-constructed-emotion"
+    ]
+  },
+  {
+    "id": "fear-conditioning",
+    "name": "Fear conditioning",
+    "aka": [
+      "conditioned fear",
+      "conditioned stimulus"
+    ],
+    "kind": "principle",
+    "category": "memory-learning",
+    "oneLine": "A neutral cue paired with something frightening becomes a trigger for defensive responses.",
+    "explanation": "In classical conditioning, a neutral cue such as a tone is paired with a shock. The cue becomes a conditioned stimulus, which means a neutral cue that comes to predict something important. It then triggers defensive responses, such as freezing in rats or sweating in humans. The shock itself is the unconditioned stimulus. Fear conditioning is the best-studied route into emotion research because it can be controlled and measured in animals and humans. It is one pathway to fear, not the way all phobias form: many people with phobias recall no frightening event.",
+    "example": "A dog bark startles you once, and afterwards the sound of a distant bark makes your heart race.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library describes this as a standard method and records no replication test for it."
+    },
+    "related": [
+      "amygdala-fear-recognition",
+      "low-road-hypothesis",
+      "two-system-framework-of-fear"
+    ],
+    "seeAlso": [
+      "classical conditioning",
+      "Little Albert"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w2-l1-amygdala-and-fear"
+    ]
+  },
+  {
+    "id": "low-road-hypothesis",
+    "name": "Low road and high road",
+    "aka": [
+      "thalamus-to-amygdala route"
+    ],
+    "kind": "theory",
+    "category": "emotion-motivation",
+    "oneLine": "A fast route from the thalamus straight to the amygdala may give rough threat detection before slower cortical processing.",
+    "explanation": "LeDoux proposed a quick path from the thalamus directly to the amygdala, the 'low road', alongside a slower route through the cortex that adds detail. The idea would explain why you jump at a snake-shaped stick before you know what it is. The library flags this part as coming from the LeDoux literature and general knowledge, not from abstracts it read. It also says modern work complicates the picture: in primates the picture is more distributed, and the low road in humans is debated. It is a hypothesis with mixed evidence, not an established fact in humans.",
+    "example": "You flinch at a rustle in the grass, and only a moment later realise it was the wind.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library calls this a hypothesis with mixed evidence and could not confirm its details from sources it read, so it gives no replication status."
+    },
+    "watchFor": "Treat claims that the low road is proven in humans as overstated.",
+    "related": [
+      "two-system-framework-of-fear",
+      "fear-conditioning",
+      "amygdala-fear-recognition"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w2-l1-amygdala-and-fear"
+    ]
+  },
+  {
+    "id": "two-system-framework-of-fear",
+    "name": "Two-system framework of fear",
+    "aka": [
+      "survival circuits",
+      "LeDoux and Pine two-system view"
+    ],
+    "kind": "theory",
+    "category": "emotion-motivation",
+    "oneLine": "Defensive survival circuits, including the amygdala, are separate from the networks behind the conscious feeling of fear.",
+    "explanation": "LeDoux and Pine (2016) argue that survival circuits control behaviour and bodily responses to threat. These include the amygdala. The conscious feeling of fear, they say, depends on other networks, such as cortical areas involved in awareness and memory. So calling the amygdala 'the fear centre' blurs two things. The distinction may matter for treating anxiety, because therapy or drugs might change defence responses without changing feelings, or the reverse. It can also explain mismatches between how afraid someone says they are and how their body reacts.",
+    "example": "A person's heart races at a spider while they say they are not scared, or they report intense fear with little bodily reaction.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library treats this as an argument paper, a framework, with no replication test recorded."
+    },
+    "origin": "Joseph LeDoux and Daniel Pine, 2016",
+    "related": [
+      "amygdala-fear-recognition",
+      "low-road-hypothesis",
+      "fear-conditioning",
+      "locationism"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w2-l1-amygdala-and-fear"
+    ]
+  },
+  {
+    "id": "amygdala-fear-recognition",
+    "name": "Amygdala damage and fear (patient SM)",
+    "aka": [
+      "patient SM",
+      "Adolphs 1994",
+      "amygdala as fear centre"
+    ],
+    "kind": "effect",
+    "category": "brain-body",
+    "oneLine": "A rare patient with amygdala damage had trouble recognising fear in faces and felt little fear, yet could still feel fear under other conditions.",
+    "explanation": "Patient SM has rare bilateral amygdala damage from Urbach-Wiethe disease. Adolphs and colleagues (1994) reported she was impaired at recognising fear in faces. A later study found this came from not looking at the eyes, and her recognition was normal when told to look at them. Feinstein and colleagues (2011) exposed her to live snakes and spiders, a haunted house and scary films, and she showed no fear. However, when three patients with similar damage inhaled 35% CO2, they felt fear and panic. So the amygdala is critical for detecting threats and emotional learning, but it is not simply 'the fear centre'. Only one or very few patients were studied, so conclusions are tentative.",
+    "example": "SM walked calmly through a haunted house where most people would be frightened.",
+    "evidence": {
+      "status": "mixed",
+      "note": "The library rates the 1994 finding mixed because later work changed the explanation. Direct replication is hard because such patients are very rare."
+    },
+    "watchFor": "Be careful when popular articles call the amygdala the fear centre.",
+    "origin": "Adolphs, Tranel, Damasio and Damasio, 1994",
+    "related": [
+      "two-system-framework-of-fear",
+      "fear-conditioning",
+      "locationism"
+    ],
+    "seeAlso": [
+      "amygdala"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w2-l1-amygdala-and-fear",
+      "05-emotion-motivation/w1-l3-appraisal-and-constructed-emotion"
+    ]
+  },
+  {
+    "id": "brain-self-stimulation",
+    "name": "Brain self-stimulation",
+    "aka": [
+      "Olds and Milner pleasure centre",
+      "septal self-stimulation"
+    ],
+    "kind": "effect",
+    "category": "brain-body",
+    "oneLine": "Rats pressed a lever for electrical stimulation of certain brain regions, which was first read as finding a pleasure centre.",
+    "explanation": "Olds and Milner (1954) found that rats with implanted electrodes would press a lever to stimulate certain brain areas, including the septal area. It was read as the discovery of a pleasure centre. Later work says the story is more complex. Berridge and Kringelbach (2015) say the classic pleasure electrodes and the mesolimbic dopamine system may not generate pleasure after all. The rats may have been 'wanting' more rather than 'liking' more. The library could not confirm the study's sample size.",
+    "example": "A rat ignores food to keep pressing a lever, which looks like craving more than enjoyment.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The library says self-stimulation has been shown many times, from general knowledge with no replication source read. The 'pleasure' interpretation is disputed."
+    },
+    "origin": "James Olds and Peter Milner, 1954",
+    "related": [
+      "wanting-versus-liking",
+      "dopamine-pleasure-myth",
+      "reward-prediction-error"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w2-l2-reward-prediction-error-wanting-liking",
+      "05-emotion-motivation/w2-l3-dopamine-myths"
+    ]
+  },
+  {
+    "id": "reward-prediction-error",
+    "name": "Reward prediction error",
+    "aka": [
+      "dopamine prediction error",
+      "temporal-difference learning"
+    ],
+    "kind": "theory",
+    "category": "brain-body",
+    "oneLine": "Dopamine neurons seem to signal whether an outcome was better or worse than expected.",
+    "explanation": "Schultz, Dayan and Montague (1997) summarised recordings of dopamine neurons in monkeys. An unexpected reward makes the neurons fire a burst. Once a cue predicts the reward, the burst moves to the cue, and the expected reward itself triggers little. If an expected reward is left out, firing dips below baseline. This 'better or worse than predicted' signal matches a learning rule from computer science called temporal-difference learning. Example numbers: expect 5 points of pleasure and get 7, the error is +2 and the cue's value rises. Hamid and colleagues (2016) suggest one signal serves both learning and motivation.",
+    "example": "A café's coffee is better than you expected, so you are drawn back. When it is merely as good as usual, you learn nothing new.",
+    "evidence": {
+      "status": "replicated",
+      "note": "Widely replicated in animals and humans, though the library notes the human evidence it cites is a neuroimaging meta-analysis. Details and exceptions are debated.",
+      "findingId": "dopamine-reward-prediction-error"
+    },
+    "origin": "Wolfram Schultz, Peter Dayan and Read Montague, 1997 (summary of monkey recordings)",
+    "related": [
+      "wanting-versus-liking",
+      "dopamine-effort-motivation-view",
+      "dopamine-pleasure-myth"
+    ],
+    "seeAlso": [
+      "reinforcement learning",
+      "prediction error"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w2-l2-reward-prediction-error-wanting-liking",
+      "05-emotion-motivation/w2-l3-dopamine-myths"
+    ]
+  },
+  {
+    "id": "wanting-versus-liking",
+    "name": "Wanting versus liking",
+    "aka": [
+      "incentive salience",
+      "Berridge and Robinson wanting liking"
+    ],
+    "kind": "theory",
+    "category": "emotion-motivation",
+    "oneLine": "Wanting a reward (the pull toward it) and liking it (the pleasure) are separate brain processes.",
+    "explanation": "Berridge and Robinson argue that dopamine is not mainly about pleasure, which they call liking, and which depends on a smaller set of hedonic hot spots in limbic circuits. Dopamine is more about incentive salience, the motivational pull that makes cues and rewards attractive, called wanting. In rats, depleting dopamine by up to 99 percent in the nucleus accumbens and neostriatum left the pleasure-related taste reactions intact, though the animals no longer sought rewards as before. Amphetamine in the accumbens raised wanting without raising liking (Wyvell and Berridge, 2000).",
+    "example": "You crave a snack, eat it, and feel oddly flat afterwards.",
+    "evidence": {
+      "status": "mixed",
+      "note": "The library labels Berridge and Robinson's 1998 work mixed, while their 2016 paper reports growing support. The extension to human pleasure remains debated."
+    },
+    "origin": "Kent Berridge and Terry Robinson, 1998 and 2016",
+    "related": [
+      "incentive-sensitization-theory",
+      "dopamine-pleasure-myth",
+      "reward-prediction-error",
+      "brain-self-stimulation"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w2-l2-reward-prediction-error-wanting-liking",
+      "05-emotion-motivation/w2-l3-dopamine-myths"
+    ]
+  },
+  {
+    "id": "incentive-sensitization-theory",
+    "name": "Incentive-sensitisation theory of addiction",
+    "aka": [
+      "incentive sensitization"
+    ],
+    "kind": "theory",
+    "category": "mental-health",
+    "oneLine": "Repeated drug use can amplify the wanting system, so cues trigger craving even when the drug is no longer much enjoyed.",
+    "explanation": "This theory comes from the wanting versus liking research. It says that repeated drug use can sensitise the brain's wanting system, so that cues trigger intense craving. At the same time liking may stay the same or fall. The result is compulsion without much pleasure. It helps explain why addiction is not simply 'too much pleasure'. The library describes it from a review by Berridge and Robinson (2016), which says evidence for the theory has continued to grow. This is educational background, not clinical advice.",
+    "example": "A person feels a strong pull when they see a familiar cue for their habit, even though using no longer feels enjoyable.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library records no replication test for this theory. A 2016 review reports growing evidence."
+    },
+    "origin": "Berridge and Robinson, reviewed in 2016",
+    "related": [
+      "wanting-versus-liking",
+      "dopamine-pleasure-myth"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w2-l2-reward-prediction-error-wanting-liking"
+    ]
+  },
+  {
+    "id": "dopamine-pleasure-myth",
+    "name": "Dopamine as the pleasure chemical",
+    "aka": [
+      "dopamine hit",
+      "dopamine addiction myth"
+    ],
+    "kind": "theory",
+    "category": "brain-body",
+    "oneLine": "The popular claim that dopamine is the brain's pleasure chemical is wrong or far too simple.",
+    "explanation": "Early work, such as Olds and Milner and findings that blocking dopamine dampens motivation in animals, led to a tidy story that dopamine equals pleasure. Pop culture simplified it further into 'dopamine hits'. The library says it fails. Rats with up to 99 percent of accumbens and neostriatum dopamine removed still showed normal pleasure reactions, though they did not seek rewards as before. Salamone and Correa (2012) say calling dopamine neurons 'reward neurons' is an overgeneralisation. Dopamine is involved in effort, approach, learning and movement, and even aversive motivation. 'X is the Y chemical' statements are nearly always wrong.",
+    "example": "Someone says their phone gives them a dopamine hit when they check it, as if dopamine were a dose of enjoyment.",
+    "evidence": {
+      "status": "disputed",
+      "note": "The library finds the claim unsupported on the evidence it read, but its replication file has no matching entry, so the status is not formally tested."
+    },
+    "watchFor": "Notice 'dopamine hit' or 'dopamine addiction' used as a casual explanation for behaviour.",
+    "counter": "Think in terms of wanting, expectation and prediction error rather than a dose of pleasure.",
+    "related": [
+      "wanting-versus-liking",
+      "reward-prediction-error",
+      "dopamine-effort-motivation-view",
+      "dopamine-detox"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w2-l3-dopamine-myths",
+      "05-emotion-motivation/w2-l2-reward-prediction-error-wanting-liking"
+    ]
+  },
+  {
+    "id": "dopamine-effort-motivation-view",
+    "name": "Dopamine and effort",
+    "aka": [
+      "mesolimbic dopamine signals the value of work",
+      "effort-related choice"
+    ],
+    "kind": "theory",
+    "category": "brain-body",
+    "oneLine": "Dopamine helps drive effort, vigour and approach, not just reward.",
+    "explanation": "Salamone and Correa (2012) argue that accumbens dopamine does not mediate primary food motivation or appetite. It is involved in behavioural activation, exertion of effort, approach, sustained task engagement, Pavlovian and instrumental learning, and aversive as well as appetitive motivation. Hamid and colleagues (2016) measured dopamine in rats. Over minutes it tracked reward rate and vigour. Over seconds it tracked an estimate of future reward and prediction errors. Altering dopamine changed willingness to work. The library says the effort-related choice finding, where depleted rats pick easy low rewards, is from the body of the review and was not re-checked. Loss of dopamine neurons also causes the movement problems of Parkinson's disease.",
+    "example": "A person with low motivation may still enjoy a treat but struggle to start the effort needed to get it.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The status is the earlier draft's judgement for rodent effort findings, with Hamid and colleagues supporting its direction. Human parallels are less certain."
+    },
+    "origin": "Salamone and Correa, 2012",
+    "related": [
+      "reward-prediction-error",
+      "dopamine-pleasure-myth",
+      "wanting-versus-liking"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w2-l3-dopamine-myths",
+      "05-emotion-motivation/w2-l2-reward-prediction-error-wanting-liking"
+    ]
+  },
+  {
+    "id": "dopamine-detox",
+    "name": "Dopamine detox",
+    "aka": [
+      "dopamine fasting"
+    ],
+    "kind": "technique",
+    "category": "emotion-motivation",
+    "oneLine": "A popular practice of avoiding screens and other stimulation for a time, wrongly described as resetting dopamine.",
+    "explanation": "Dopamine detox, or dopamine fasting, means avoiding things like screens, food or social contact for a period. It borrows the language of neurochemistry. The library found no peer-reviewed study showing it lowers dopamine or resets a reward system. It was popularised by Cameron Sepah, a clinical professor at the University of California, San Francisco, in a 2019 online guide. A Harvard Health Publishing article says he made it as a cognitive-behavioural-therapy-based method to reduce dependence on constant notifications, and said the title was not literal. Any benefit likely comes from fewer habit cues, not a dopamine reset.",
+    "example": "Someone spends a weekend without their phone and says they have 'reset their dopamine'.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library found no study of the practice, so there is no trial evidence either way."
+    },
+    "watchFor": "Claims that you can run out of dopamine by scrolling, or reset the brain with a break.",
+    "counter": "If cutting back helps, the likely mechanism is fewer cues for habits, so plan breaks and reduce cue exposure.",
+    "origin": "Popularised by Cameron Sepah in a 2019 online guide",
+    "related": [
+      "dopamine-pleasure-myth",
+      "habit"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w2-l3-dopamine-myths"
+    ]
+  },
+  {
+    "id": "process-model-of-emotion-regulation",
+    "name": "Process model of emotion regulation",
+    "aka": [
+      "Gross model",
+      "modal model of emotion",
+      "emotion regulation strategies"
+    ],
+    "kind": "model",
+    "category": "emotion-motivation",
+    "oneLine": "Emotions unfold over time, and you can regulate them at five points, from choosing situations to changing your response.",
+    "explanation": "Emotion regulation, as James Gross defined it, covers the processes by which people influence which emotions they have, when, and how they feel and express them. The process model says an emotion unfolds in order: situation, attention, appraisal, response. Five families of strategy act along that timeline. Situation selection means approaching or avoiding something. Situation modification changes it once you are in it. Attentional deployment is where you look and think. Cognitive change alters what it means. Response modulation changes the response once begun. The first four are antecedent-focused. Webb and colleagues (2012) analysed 306 comparisons and found large differences within families.",
+    "example": "Before a hard meeting you avoid a coworker (selection), ask a friend to join you (modification), think about lunch (attention), see it as practice (cognitive change), or breathe slowly (response).",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a framework rather than a single finding. Its parts have been tested in many studies, and Webb and colleagues' meta-analysis reports effect sizes for the families."
+    },
+    "origin": "James Gross, 1998",
+    "related": [
+      "cognitive-reappraisal",
+      "expressive-suppression",
+      "regulatory-flexibility",
+      "affect-labeling"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w3-l1-process-model-of-emotion-regulation",
+      "05-emotion-motivation/w3-l2-reappraisal-suppression-affect-labeling"
+    ]
+  },
+  {
+    "id": "cognitive-reappraisal",
+    "name": "Cognitive reappraisal",
+    "aka": [
+      "reappraisal",
+      "cognitive change"
+    ],
+    "kind": "technique",
+    "category": "emotion-motivation",
+    "oneLine": "Reinterpreting what a situation means so that it feels different.",
+    "explanation": "Reappraisal is reinterpreting a situation, before or while an emotion unfolds. An example is seeing a rejection letter as information about fit rather than worth. In Gross's model it is cognitive change. It means finding a more accurate or helpful meaning, not forced positive thinking. Ochsner and colleagues (2002) scanned 15 women reappraising negative pictures and found less reported negative feeling, more prefrontal activity and less amygdala activity. A Registered Report by Wang and colleagues (2021; 21,644 people in 87 countries and regions) found brief reappraisal exercises raised mood, but did not change intentions to practise preventive health behaviours. This is educational, not clinical advice.",
+    "example": "Before a talk you tell yourself 'this is practice, not a verdict' instead of 'this will go badly'.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The library's replication file rates the mood benefit as replicated in a 21,644-person, 87-country Registered Report. That tests behaviour, not the prefrontal-amygdala brain pattern, whose status is unconfirmed.",
+      "findingId": "reappraisal-covid-psa"
+    },
+    "watchFor": "Forced positivity that feels false is not what reappraisal means.",
+    "related": [
+      "expressive-suppression",
+      "process-model-of-emotion-regulation",
+      "appraisal-theory",
+      "affect-labeling"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w3-l2-reappraisal-suppression-affect-labeling",
+      "05-emotion-motivation/w3-l1-process-model-of-emotion-regulation"
+    ]
+  },
+  {
+    "id": "expressive-suppression",
+    "name": "Suppression",
+    "aka": [
+      "expressive suppression",
+      "hiding emotion"
+    ],
+    "kind": "technique",
+    "category": "emotion-motivation",
+    "oneLine": "Holding back the outward expression of an emotion while still feeling it.",
+    "explanation": "Suppression reduces visible expression, but in many studies it leaves the inner feeling unchanged or raises physiological arousal. Gross and John (2003) linked habitual suppression to worse relationships and less positive emotion, but those are correlations. Webb and colleagues (2012) found suppressing expression moderately effective (0.32), while suppressing the experience (about -0.04) or the thought (about -0.12) was not. So 'reappraisal good, suppression bad' is too crude. Suppression can help when you must stay professional, and costs depend on context and person. Aldao and colleagues (2010) found suppression had a medium-to-large link with symptoms in correlational data.",
+    "example": "You keep a calm face during a tense customer call, though you are angry inside.",
+    "evidence": {
+      "status": "mixed",
+      "note": "The library's meta-analytic figures differ by what is suppressed (expression, experience or thought). Most links to wellbeing come from correlational designs."
+    },
+    "related": [
+      "cognitive-reappraisal",
+      "process-model-of-emotion-regulation",
+      "regulatory-flexibility"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w3-l2-reappraisal-suppression-affect-labeling",
+      "05-emotion-motivation/w3-l1-process-model-of-emotion-regulation"
+    ]
+  },
+  {
+    "id": "affect-labeling",
+    "name": "Affect labeling",
+    "aka": [
+      "putting feelings into words",
+      "implicit emotion regulation"
+    ],
+    "kind": "technique",
+    "category": "emotion-motivation",
+    "oneLine": "Naming a feeling in words can reduce how strongly you react to it.",
+    "explanation": "Affect labeling means putting a feeling into words, such as 'I'm feeling anxious'. Lieberman and colleagues (2007) found that labelling emotional faces with words, compared with other tasks, reduced amygdala responses and increased right ventrolateral prefrontal activity. Torre and Lieberman (2018) describe it as implicit regulation, because it can work without trying to feel better. The sample was 30 participants, so effects may vary. Effects in studies are modest, and naming a feeling does not make it vanish. Whether it matches the best outcomes in real life is still under study.",
+    "example": "During a stressful week, you write 'I feel overwhelmed and a little afraid' and notice the feeling loosen slightly.",
+    "evidence": {
+      "status": "mixed",
+      "note": "The library marks this mixed. The claim of replication in several labs rests on a review by the original lab, which it could not retrieve."
+    },
+    "related": [
+      "cognitive-reappraisal",
+      "emotional-granularity",
+      "process-model-of-emotion-regulation"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w3-l2-reappraisal-suppression-affect-labeling"
+    ]
+  },
+  {
+    "id": "regulatory-flexibility",
+    "name": "Regulatory flexibility",
+    "aka": [
+      "fallacy of uniform efficacy"
+    ],
+    "kind": "principle",
+    "category": "emotion-motivation",
+    "oneLine": "Adaptive people are those who match and switch strategies to fit the situation, not those who always use one 'good' strategy.",
+    "explanation": "Bonanno and Burton (2013) argue that no single regulation strategy is best in every setting, an error they call the fallacy of uniform efficacy. Flexibility has three components: sensitivity to context, a diverse repertoire of strategies, and responsiveness to feedback. For instance, suppression may help in a short, high-stakes social setting and cost you when applied to every feeling. The review also notes that flexibility is hard to measure. Aldao and colleagues (2010) support the idea that links between strategies and symptoms depend on context.",
+    "example": "You hold back tears in a work meeting, then talk the feeling through with a friend afterwards.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library treats this as an unified framework without a direct test. The claim that parts are supported by diary and lab studies was not re-checked."
+    },
+    "counter": "Ask what you need (less expression, less feeling, less rumination), then pick a strategy, try it and check whether it is working.",
+    "origin": "George Bonanno and Charles Burton, 2013",
+    "related": [
+      "process-model-of-emotion-regulation",
+      "expressive-suppression",
+      "cognitive-reappraisal"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w3-l3-facial-feedback-and-regulatory-flexibility"
+    ]
+  },
+  {
+    "id": "facial-feedback-hypothesis",
+    "name": "Facial feedback hypothesis",
+    "aka": [
+      "pen-in-mouth study",
+      "Strack 1988",
+      "Many Smiles Collaboration"
+    ],
+    "kind": "theory",
+    "category": "emotion-motivation",
+    "oneLine": "The positions of your facial muscles can influence how you feel.",
+    "explanation": "The idea descends from James. The strong version says expressions cause emotions, and the weak version says they modulate existing feelings. Strack, Martin and Stepper (1988) had people hold a pen between their teeth, forcing a smile-like shape, or between their lips while rating cartoons. The teeth group rated them funnier. A 17-lab Registered Replication Report (Wagenmakers and colleagues, 2016; 1,894 participants) found a difference of 0.03 rating units versus 0.82 in the original. The original author raised procedural objections. A later multi-lab study (Coles and colleagues, 2022; 3,878 participants, 19 countries) found small effects for deliberate expressions but less conclusive evidence for the pen task.",
+    "example": "Holding a pen in your teeth while reading jokes, in the hope of finding them funnier.",
+    "evidence": {
+      "status": "mixed",
+      "note": "The pen-in-mouth result failed in a registered replication, but a later bigger study found a small real effect of deliberate facial expressions on feelings.",
+      "findingId": "facial-feedback"
+    },
+    "watchFor": "'Smile to feel happy' advice presented as proven.",
+    "counter": "Ask exactly which version was replicated: a failed version does not make a narrower version false.",
+    "origin": "Strack, Martin and Stepper, 1988",
+    "related": [
+      "james-lange-theory",
+      "regulatory-flexibility",
+      "registered-replication-report"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w3-l3-facial-feedback-and-regulatory-flexibility"
+    ]
+  },
+  {
+    "id": "registered-replication-report",
+    "name": "Registered replication report",
+    "aka": [
+      "preregistered replication",
+      "Registered Report"
+    ],
+    "kind": "technique",
+    "category": "research-methods",
+    "oneLine": "A replication whose method and analysis are fixed publicly before any data are collected.",
+    "explanation": "In a preregistered replication, the method and analysis plan are fixed in public before data collection. Many labs often follow one agreed protocol. This stops researchers from changing the analysis after seeing results. The module uses several: 17 labs for the pen-in-mouth study, 23 and 36 labs for ego depletion, and a 21,644-person Registered Report on reappraisal. The library lets learners see how a famous finding can shrink under such a test while a narrower version survives. It also shows why asking 'what exactly was replicated?' matters.",
+    "example": "Seventeen labs agree on one pen-in-mouth procedure in advance and publish whatever they find.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a research method, not an empirical finding."
+    },
+    "related": [
+      "adversarial-collaboration",
+      "facial-feedback-hypothesis",
+      "ego-depletion"
+    ],
+    "seeAlso": [
+      "preregistration",
+      "replication crisis"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w3-l3-facial-feedback-and-regulatory-flexibility",
+      "05-emotion-motivation/w5-l2-ego-depletion-and-willpower",
+      "05-emotion-motivation/w3-l2-reappraisal-suppression-affect-labeling"
+    ]
+  },
+  {
+    "id": "adversarial-collaboration",
+    "name": "Adversarial collaboration",
+    "aka": [
+      "Many Smiles Collaboration design"
+    ],
+    "kind": "technique",
+    "category": "research-methods",
+    "oneLine": "A study designed jointly by researchers who disagree, so both sides accept the result.",
+    "explanation": "In an adversarial collaboration, researchers who hold opposing views design a study together. The aim is that the result will be accepted by both sides, because both agreed the test was fair beforehand. The library's example is the Many Smiles Collaboration (Coles and colleagues, 2022), which tested the facial feedback hypothesis with 3,878 participants in 19 countries. It found small effects for deliberate expressions, and less conclusive evidence for the unobtrusive pen-in-mouth task. The approach is useful when a debate has run for years and each side blames the other's method for results it dislikes.",
+    "example": "Two research groups with opposite predictions about smiling agree on one procedure and one analysis plan before starting.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a research method, not an empirical finding."
+    },
+    "related": [
+      "registered-replication-report",
+      "facial-feedback-hypothesis"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w3-l3-facial-feedback-and-regulatory-flexibility"
+    ]
+  },
+  {
+    "id": "homeostasis",
+    "name": "Homeostasis",
+    "aka": [
+      "set point"
+    ],
+    "kind": "principle",
+    "category": "brain-body",
+    "oneLine": "The body keeps internal conditions such as temperature and blood sugar within a narrow range.",
+    "explanation": "Walter Cannon described how the body keeps internal conditions, such as temperature, blood sugar and fluid, near a set point. When a value drifts off, the body corrects it through physiology and behaviour. Thirst and hunger are the behaviour part. This idea underlies drive theories of motivation, in which a bodily need creates tension that pushes behaviour. The library notes that the homeostasis summary is general knowledge, not a re-reading of Cannon's 1932 book The Wisdom of the Body. It is a good starting point for understanding why hunger and thirst count as motivation.",
+    "example": "You shiver and put on a jumper when your body temperature starts to drop.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a concept, not an empirical finding tested in the library."
+    },
+    "origin": "Walter Cannon, The Wisdom of the Body, 1932",
+    "related": [
+      "drive-reduction-theory",
+      "maslows-hierarchy-of-needs"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w4-l1-drives-homeostasis-needs"
+    ]
+  },
+  {
+    "id": "drive-reduction-theory",
+    "name": "Drive-reduction theory",
+    "aka": [
+      "Hull's drive theory",
+      "drive theory"
+    ],
+    "kind": "theory",
+    "category": "emotion-motivation",
+    "oneLine": "A bodily need creates an inner tension called a drive, and behaviour that reduces it is reinforced.",
+    "explanation": "Clark Hull proposed that a bodily need creates an internal tension, a drive, and that behaviour that reduces the drive gets reinforced. This gave learning theory a motivation engine. Its limits are that people seek stimulation, such as curiosity, play and roller coasters, eat when not hungry and work for no bodily reward. Even monkeys solved mechanical puzzles with no food reward (Harlow, Harlow and Meyer, 1950, though the library could not confirm that finding's description). Later theories added optimal arousal, a preference for moderate stimulation, and incentive motivation, being pulled by attractive goals.",
+    "example": "You eat because hunger tension builds, and eating relieves it. But you also read a puzzle book purely out of curiosity.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library records no replication test and treats the theory as limited rather than disproved."
+    },
+    "origin": "Clark Hull, Principles of Behavior, 1943",
+    "related": [
+      "homeostasis",
+      "maslows-hierarchy-of-needs",
+      "intrinsic-and-extrinsic-motivation"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w4-l1-drives-homeostasis-needs"
+    ]
+  },
+  {
+    "id": "maslows-hierarchy-of-needs",
+    "name": "Maslow's hierarchy of needs",
+    "aka": [
+      "pyramid of needs"
+    ],
+    "kind": "theory",
+    "category": "emotion-motivation",
+    "oneLine": "Human needs can be ordered by priority, from basic bodily needs to self-actualisation.",
+    "explanation": "Maslow (1943) proposed that needs can be arranged by priority: physiological, safety, belonging and love, esteem and self-actualisation. Lower needs, he suggested, must be mostly met before higher ones dominate behaviour. The triangle picture is not in Maslow's own work. Bridgman, Cummings and Ballard (2019) searched his writings and archive and found no pyramid, though the library did not read their full text. Tay and Diener (2011) used data from 123 countries and found need fulfilment linked to wellbeing across regions, but specific needs were largely independent of whether others were met. That sits badly with a strict sequence.",
+    "example": "A manager uses a pyramid slide to say staff must have security before they can care about creative work.",
+    "evidence": {
+      "status": "mixed",
+      "note": "The library says the broad needs are supported but the strict ordering is not. It comes from one cross-national dataset that was not directly replicated."
+    },
+    "watchFor": "Presenting the pyramid as proven science.",
+    "origin": "Abraham Maslow, 1943",
+    "related": [
+      "drive-reduction-theory",
+      "self-determination-theory",
+      "homeostasis"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w4-l1-drives-homeostasis-needs",
+      "05-emotion-motivation/w4-l2-self-determination-theory"
+    ]
+  },
+  {
+    "id": "self-determination-theory",
+    "name": "Self-determination theory",
+    "aka": [
+      "SDT",
+      "basic psychological needs",
+      "autonomy competence relatedness"
+    ],
+    "kind": "theory",
+    "category": "emotion-motivation",
+    "oneLine": "The quality of motivation matters, and it depends on meeting three needs: autonomy, competence and relatedness.",
+    "explanation": "Edward Deci and Richard Ryan's theory says the type of motivation matters as much as its strength. Extrinsic motivation runs from controlled to autonomous: external regulation (rewards, punishments), introjected (guilt, pride), identified (I value this goal) and integrated (it fits who I am). Amotivation means no intent to act. Three basic needs are autonomy (feeling you choose and endorse your actions), competence (feeling effective) and relatedness (feeling connected). Autonomy here does not mean independence. Ng and colleagues (2012) meta-analysed 184 datasets from health contexts. Most data are correlational and self-reported, and some critics say the theory can explain almost anything afterwards.",
+    "example": "A teacher explains why a task matters and offers choices, rather than using pressure and controlling language.",
+    "evidence": {
+      "status": "mixed",
+      "note": "The library says core links are replicated broadly in correlational and some experimental work, but direct preregistered tests are limited and most data are Western."
+    },
+    "watchFor": "Controlling language and pressure, which the theory says undermine motivation.",
+    "counter": "Give choices, explain reasons and acknowledge feelings.",
+    "origin": "Edward Deci and Richard Ryan; overview published in 2000",
+    "related": [
+      "intrinsic-and-extrinsic-motivation",
+      "overjustification-effect",
+      "maslows-hierarchy-of-needs",
+      "self-efficacy"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w4-l2-self-determination-theory",
+      "05-emotion-motivation/w4-l3-rewards-goals-self-efficacy"
+    ]
+  },
+  {
+    "id": "intrinsic-and-extrinsic-motivation",
+    "name": "Intrinsic and extrinsic motivation",
+    "aka": [
+      "intrinsic motivation",
+      "extrinsic motivation"
+    ],
+    "kind": "principle",
+    "category": "emotion-motivation",
+    "oneLine": "Doing something for its own interest differs from doing it for an outcome separate from the activity.",
+    "explanation": "Intrinsic motivation is doing something for its own interest and satisfaction. Extrinsic motivation is doing it for an outcome separate from the activity, such as pay or a prize. Self-determination theory says extrinsic motivation is not all alike: identified and integrated forms can be strongly autonomous. So 'intrinsic is good, extrinsic is bad' is a misconception. Cerasoli, Nicklin and Ford (2014) analysed 183 samples (212,468 people) and found intrinsic motivation predicted performance, with correlations of about 0.21 to 0.45. Incentives mattered more for quantity tasks, and directly performance-linked incentives showed a crowding-out pattern.",
+    "example": "One person plays guitar because it is fun, while another practises only to pass a grade.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a distinction used by the theory, not one tested finding. The library cites a large meta-analysis of how it relates to performance."
+    },
+    "related": [
+      "self-determination-theory",
+      "overjustification-effect",
+      "goal-setting-theory"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w4-l2-self-determination-theory",
+      "05-emotion-motivation/w4-l3-rewards-goals-self-efficacy"
+    ]
+  },
+  {
+    "id": "overjustification-effect",
+    "name": "Overjustification effect",
+    "aka": [
+      "undermining effect",
+      "rewards undermine intrinsic motivation",
+      "Lepper Greene and Nisbett 1973"
+    ],
+    "kind": "effect",
+    "category": "emotion-motivation",
+    "oneLine": "Adding a prominent outside reward to an activity you enjoy can lower your interest in it.",
+    "explanation": "Deci (1971) found that paying people for an activity they enjoyed reduced how much they did it freely afterwards. Lepper, Greene and Nisbett (1973) found something similar in preschoolers. In the final sample of 51 children aged 40 to 64 months, those promised a 'Good Player' certificate for drawing later spent a smaller share of free-play time drawing. The explanation is that when an outside reason is salient, people shift from 'I like this' to 'I do this for the prize'. Deci, Koestner and Ryan (1999) combined 128 studies. Tangible, expected rewards reduced later intrinsic motivation, while verbal praise raised it. Effects were bigger for children.",
+    "example": "A child who loves drawing is promised a sticker for each picture, and later draws less on their own.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The library's replication file rates this replicated and says it depends on how the reward is framed. Other meta-analysts dispute the size, and those rival analyses were not read.",
+      "findingId": "overjustification"
+    },
+    "watchFor": "Rewards that are tangible, expected and tied to an activity someone already enjoys.",
+    "counter": "Praise and unexpected rewards did not have the same undermining effect.",
+    "origin": "Deci, 1971; Lepper, Greene and Nisbett, 1973",
+    "related": [
+      "intrinsic-and-extrinsic-motivation",
+      "self-determination-theory",
+      "goal-setting-theory"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w4-l3-rewards-goals-self-efficacy",
+      "05-emotion-motivation/w4-l2-self-determination-theory"
+    ]
+  },
+  {
+    "id": "goal-setting-theory",
+    "name": "Goal-setting theory",
+    "aka": [
+      "specific difficult goals"
+    ],
+    "kind": "theory",
+    "category": "emotion-motivation",
+    "oneLine": "Specific, challenging goals lead to better performance than 'do your best' goals, given feedback and commitment.",
+    "explanation": "Locke and Latham (2002) summarise 35 years of research. Specific, difficult goals produce better performance than 'do your best' or easy goals, provided people have the ability, commitment and feedback and are not overloaded. Goals work by focusing attention, raising effort and persistence and promoting strategy use. The problems are that goals can narrow attention, encourage cheating, or hurt on complex new tasks where learning goals may work better. The authors wrote the review themselves, so it is one-sided, and the library did not re-check the listed conditions.",
+    "example": "'Write 500 words before lunch' tends to work better than 'try to write a lot'.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The library says it is replicated in many field and lab studies per the theory's authors' review, with possible publication bias."
+    },
+    "watchFor": "Goals that encourage cheating or hurt learning on complex tasks.",
+    "origin": "Edwin Locke and Gary Latham, review published in 2002",
+    "related": [
+      "self-efficacy",
+      "implementation-intentions",
+      "overjustification-effect"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w4-l3-rewards-goals-self-efficacy"
+    ]
+  },
+  {
+    "id": "self-efficacy",
+    "name": "Self-efficacy",
+    "aka": [
+      "Bandura self-efficacy theory"
+    ],
+    "kind": "theory",
+    "category": "emotion-motivation",
+    "oneLine": "Your belief in your ability to carry out a specific action shapes whether you try and how long you persist.",
+    "explanation": "Bandura (1977) proposed that belief in your ability to carry out a specific action affects whether you try, how hard you persist and how you cope with setbacks. The sources he named are mastery experiences, the strongest, watching similar others succeed, verbal persuasion and physiological states. Self-efficacy is specific: confidence in public speaking is not confidence in everything. It is close to the need for competence in self-determination theory. The library could not retrieve the abstract, so these sources are general knowledge of the paper and were not re-checked.",
+    "example": "You feel sure you can cook a simple meal but not give a speech, and you act accordingly.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library says the concept is broadly supported but causal claims are debated. It did not confirm this from a source it read."
+    },
+    "origin": "Albert Bandura, 1977",
+    "related": [
+      "goal-setting-theory",
+      "self-determination-theory"
+    ],
+    "seeAlso": [
+      "growth mindset"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w4-l3-rewards-goals-self-efficacy"
+    ]
+  },
+  {
+    "id": "habit",
+    "name": "Habit formation model",
+    "aka": [
+      "habits",
+      "habit-goal interface",
+      "context-response habit"
+    ],
+    "kind": "model",
+    "category": "emotion-motivation",
+    "oneLine": "A habit is a learned link between a context and a response that runs without a deliberate decision.",
+    "explanation": "Wood and Neal (2007) describe a habit as a learned association between a context (place, time, preceding action, people) and a response. After enough repetition in a stable context, the context triggers the response without a conscious decision or active goal. Goals still matter: they motivate repetition, steer exposure to cues and show up in what we do habitually. In two diary studies of Texas A&M undergraduates, Wood, Quinn and Kashy (2002) found habits were 35 percent of reported behaviours in Study 1 (70 students) and 43 percent in Study 2 (209 students). To change a habit, change or avoid the cue, add friction or replace the response, rather than rely on willpower in the moment.",
+    "example": "You reach for your phone the moment you sit on the sofa, without deciding to.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library says the model is not tested as one package, but is supported by many experiments on context-dependent responding. The diary studies used student samples only."
+    },
+    "watchFor": "Behaviour you do while thinking about something else, in the same place each day.",
+    "counter": "Keep the cue stable for a new habit, make it easy to start, or change the cue, add friction or swap the response to break one. These are inferences, not tested rules.",
+    "origin": "Wendy Wood and David Neal, 2007",
+    "related": [
+      "habit-formation-time",
+      "implementation-intentions",
+      "intention-behaviour-gap",
+      "dopamine-detox"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w5-l1-how-habits-form"
+    ]
+  },
+  {
+    "id": "habit-formation-time",
+    "name": "How long habits take to form",
+    "aka": [
+      "66 days",
+      "21 days to form a habit"
+    ],
+    "kind": "effect",
+    "category": "emotion-motivation",
+    "oneLine": "Habits take a very variable time to form: the often-quoted 66 days is an average, and 21 days has no research basis.",
+    "explanation": "Lally and colleagues (2010) had 96 volunteers pick a new eating, drinking or activity behaviour to do daily for 12 weeks. For the 62 whose data fitted the model, time to reach 95 percent of their own plateau of automaticity ranged from 18 to 254 days. The 66-day figure is the average time, according to the lead author, and 254 days was an extrapolation beyond the 84-day study. Missing a single opportunity did not materially affect formation. The 21-day claim traces to Maxwell Maltz's 1960 book Psycho-Cybernetics, which was about adjusting to change, not habits.",
+    "example": "One person's daily walk feels automatic within weeks, while another's takes several months.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library found no close replication of Lally and colleagues, and notes a small sample of self-selected volunteers."
+    },
+    "watchFor": "Rules such as 'it takes exactly 21 days' or 'miss a day and start over'.",
+    "origin": "Lally and colleagues, 2010",
+    "related": [
+      "habit",
+      "implementation-intentions"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w5-l1-how-habits-form"
+    ]
+  },
+  {
+    "id": "intention-behaviour-gap",
+    "name": "Intention-behaviour gap",
+    "aka": [
+      "habits versus goals conflict"
+    ],
+    "kind": "effect",
+    "category": "emotion-motivation",
+    "oneLine": "What people intend to do and what they actually do often differ, especially when habits point the other way.",
+    "explanation": "Habits form slowly and do not shift when goals change a little. So habits and goals can conflict, which the library calls the intention-behaviour gap. You may intend to eat better and still reach for the usual snack when the usual cue appears. Wood and Neal's model says habits run without an active goal, which is both their point and their risk. If-then plans such as implementation intentions are one tool for narrowing the gap, because they link a cue to a response.",
+    "example": "You decide to stop checking email at night, but your hand reaches for the phone anyway.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library names the idea but records no replication test for it."
+    },
+    "related": [
+      "habit",
+      "implementation-intentions"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w5-l1-how-habits-form"
+    ]
+  },
+  {
+    "id": "ego-depletion",
+    "name": "Ego depletion",
+    "aka": [
+      "strength model of self-control",
+      "willpower as a muscle",
+      "limited resource model"
+    ],
+    "kind": "effect",
+    "category": "emotion-motivation",
+    "oneLine": "The claim that using self-control leaves you temporarily worse at later self-control, like a tired muscle.",
+    "explanation": "Baumeister and colleagues (1998) proposed that acts of self-control draw on a shared limited resource. After using it, later self-control is worse. In Experiment 1 (67 students), people who forced themselves to eat radishes with chocolates in front of them quit faster on an unsolvable puzzle. Hundreds of follow-ups used other tasks. Hagger and colleagues (2010) analysed 83 studies and found a significant effect, but Carter and colleagues (2015) found very little evidence for a real effect. Two large preregistered studies found almost nothing: 23 labs and 2,141 people (d = 0.04, 95 percent CI -0.07 to 0.15), and 36 labs and 3,531 people (d = 0.06). People do still feel mentally tired.",
+    "example": "After a hard day of resisting temptations you give in to dessert, and blame 'running out of willpower'.",
+    "evidence": {
+      "status": "failed",
+      "note": "Two large preregistered multi-lab studies found almost no sign of the effect. Whether some form of depletion exists is still argued, but the classic effect is not reliable.",
+      "findingId": "ego-depletion"
+    },
+    "watchFor": "Claims that willpower is a tank that runs dry.",
+    "origin": "Baumeister, Bratslavsky, Muraven and Tice, 1998",
+    "related": [
+      "glucose-willpower-claim",
+      "process-model-of-ego-depletion",
+      "registered-replication-report"
+    ],
+    "seeAlso": [
+      "replication crisis"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w5-l2-ego-depletion-and-willpower",
+      "05-emotion-motivation/w5-l3-self-control-tools-and-the-marshmallow-test"
+    ]
+  },
+  {
+    "id": "glucose-willpower-claim",
+    "name": "Glucose and willpower",
+    "aka": [
+      "sugar restores self-control"
+    ],
+    "kind": "theory",
+    "category": "emotion-motivation",
+    "oneLine": "The claim that self-control uses up blood glucose and a sugary drink restores it is not well supported.",
+    "explanation": "Gailliot and colleagues (2007) reported that self-control tasks lowered blood glucose and that a glucose drink removed the impairment. This became the fuel story for ego depletion. Vadillo, Gold and Osman (2016) ran a p-curve analysis of the glucose experiments and found possible publication or reporting bias and weak evidential value. They concluded that people should refrain from drawing conclusions about glucose and self-control. A reanalysis of Many Labs 3 data (more than 2,000 participants) found no evidence that a Stroop depleting task reduced later anagram persistence.",
+    "example": "Someone says they need a sugary snack to 'refill' their willpower before a hard task.",
+    "evidence": {
+      "status": "failed",
+      "note": "Re-analyses found the sugar and self-control claim is not supported once publication bias is considered.",
+      "findingId": "glucose-willpower"
+    },
+    "watchFor": "Advice that sugar boosts willpower.",
+    "related": [
+      "ego-depletion",
+      "process-model-of-ego-depletion"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w5-l2-ego-depletion-and-willpower"
+    ]
+  },
+  {
+    "id": "process-model-of-ego-depletion",
+    "name": "Process model of ego depletion",
+    "aka": [
+      "Inzlicht and Schmeichel account",
+      "motivation shift account"
+    ],
+    "kind": "theory",
+    "category": "emotion-motivation",
+    "oneLine": "After effort, motivation and attention shift away from effortful goals toward rewards, rather than a fuel tank running dry.",
+    "explanation": "Inzlicht and Schmeichel (2012) proposed a process account of what looks like ego depletion. After effort, motivation and attention move away from effortful goals and toward rewards. It does not claim a resource has run out. This reframing is influential, but the library says its direct evidence is limited. What survives from the original debate is that people do feel mentally tired and motivation does fluctuate. What is not supported is a general-purpose depletable resource that explains performance drops after minor self-control tasks.",
+    "example": "After a long study session your attention drifts toward your phone, not because willpower is empty but because rewards look more appealing.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library describes this as an alternative account without direct large tests."
+    },
+    "origin": "Michael Inzlicht and Brandon Schmeichel, 2012",
+    "related": [
+      "ego-depletion",
+      "glucose-willpower-claim"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w5-l2-ego-depletion-and-willpower"
+    ]
+  },
+  {
+    "id": "marshmallow-test",
+    "name": "Marshmallow test",
+    "aka": [
+      "delay of gratification",
+      "Mischel marshmallow studies"
+    ],
+    "kind": "effect",
+    "category": "emotion-motivation",
+    "oneLine": "Preschoolers' ability to wait for a bigger treat was said to predict later success, but the link is much weaker than the legend.",
+    "explanation": "Mischel, Ebbesen and Zeiss (1972) studied which mental strategies help young children wait for a reward, across 3 experiments with 92 children aged 3 to 5. Distraction and thinking 'fun things' helped, while thinking about the rewards or sad thoughts shortened waits. Later follow-ups linked waiting time to later outcomes. Watts, Duncan and Quan (2018) used 918 children. An extra minute waited predicted about a tenth of a standard deviation more achievement at 15. This was about half the original size and fell by two thirds after controlling for family background, early cognitive ability and home environment. Kidd, Palmeri and Aslin (2013, 28 children) found that children who had met an unreliable experimenter waited far less, so waiting may reflect trust.",
+    "example": "A parent worries their four-year-old who eats the marshmallow right away is doomed to do badly in life.",
+    "evidence": {
+      "status": "mixed",
+      "note": "Waiting at age 4 predicts some later outcomes, but far less than the legend says, and much of the link is explained by family background and thinking skills.",
+      "findingId": "marshmallow-test"
+    },
+    "watchFor": "Treating waiting as pure character, when poverty, trust and opportunity also shape it.",
+    "origin": "Walter Mischel and colleagues, 1972",
+    "related": [
+      "implementation-intentions",
+      "ego-depletion",
+      "habit"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w5-l3-self-control-tools-and-the-marshmallow-test"
+    ]
+  },
+  {
+    "id": "implementation-intentions",
+    "name": "Implementation intentions",
+    "aka": [
+      "if-then plans"
+    ],
+    "kind": "technique",
+    "category": "emotion-motivation",
+    "oneLine": "A specific if-then plan links a cue to an action so the situation triggers what you meant to do.",
+    "explanation": "Gollwitzer (1999) proposed forming specific plans of the form 'If it is 7 a.m. and I have finished my coffee, then I will put on my running shoes'. The plan links a cue to a response so that action is triggered by the situation, a bit like building a habit on purpose. Gollwitzer and Sheeran (2006) meta-analysed 94 independent tests and reported a medium-to-large positive effect on goal attainment, d = .65. The abstract also reports help with starting, shielding goals from unwanted influences, disengaging from failing courses of action and conserving capability. Real-life effects vary and plans need commitment.",
+    "example": "'If I see the biscuit tin at 3 p.m., then I will fill my water bottle instead.'",
+    "evidence": {
+      "status": "replicated",
+      "note": "If-then plans help people follow through across many studies. The replication file says effects are smaller in real-world health settings, and later meta-analyses were not read.",
+      "findingId": "implementation-intentions"
+    },
+    "counter": "Make the plan specific, with a clear cue and a response you can do.",
+    "origin": "Peter Gollwitzer, 1999",
+    "related": [
+      "habit",
+      "intention-behaviour-gap",
+      "goal-setting-theory",
+      "marshmallow-test"
+    ],
+    "lessons": [
+      "05-emotion-motivation/w5-l3-self-control-tools-and-the-marshmallow-test",
+      "05-emotion-motivation/w5-l1-how-habits-form"
+    ]
+  }
+]

@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What does diffusion of responsibility mean?",
+      "options": [
+        "Each person feels less personally responsible for acting when others could act too",
+        "People cannot tell whether an event is an emergency",
+        "Victims feel responsible for what happened to them",
+        "People worry about looking foolish in front of others"
+      ],
+      "answer": 0,
+      "explain": "Diffusion of responsibility is about who feels it is their job to act. Misreading the event is pluralistic ignorance, and the fear of looking foolish is evaluation apprehension."
+    },
+    {
+      "id": "q2",
+      "q": "What did Manning, Levine and Collins (2007) conclude about the Kitty Genovese case?",
+      "options": [
+        "The newspaper account was accurate in every detail",
+        "There is no evidence for 38 witnesses who saw the murder and did nothing, though the full sequence of events is still uncertain",
+        "It has now been proven exactly who called the police and when",
+        "The murder never happened"
+      ],
+      "answer": 1,
+      "explain": "The archive and trial record did not support the 38 passive witnesses story. A later account says a neighbour phoned the police and went to her, but the authors treat such later accounts as not conclusive."
+    },
+    {
+      "id": "q3",
+      "q": "According to the Fischer and colleagues (2011) meta-analysis, when is the bystander effect weaker?",
+      "options": [
+        "When the situation is ambiguous and nobody is sure it is an emergency",
+        "When all the bystanders are strangers",
+        "When the situation is dangerous and a perpetrator is present",
+        "When the bystanders are passive actors"
+      ],
+      "answer": 2,
+      "explain": "The effect shrank in dangerous situations, with a perpetrator present and with physical costs. Ambiguity, strangers and passive actors are the conditions where it tends to be stronger."
+    },
+    {
+      "id": "q4",
+      "q": "The intercom study found that fewer people reported the seizure as the group grew. The CCTV study found more help with more bystanders. What is the best way to reconcile them?",
+      "options": [
+        "One of the two studies must be wrong",
+        "People are kinder in the street than in a laboratory",
+        "Larger groups always produce more help",
+        "One measured whether each individual acted; the other measured whether anyone acted, and those can move in opposite directions"
+      ],
+      "answer": 3,
+      "explain": "Each person's chance of acting can fall while the chance that at least one of many people acts still rises. The studies also differ in setting and in what counts as helping, which is why both caveats matter."
+    },
+    {
+      "id": "q5",
+      "q": "A meta-analysis of sexual-assault bystander programmes for adolescents and college students (14 studies, 7,881 participants) found:",
+      "options": [
+        "An effect on bystander intervention, but none on self-reported perpetration",
+        "No effect on anything",
+        "Large effects on both intervention and perpetration",
+        "That bystander training works equally well in every domain"
+      ],
+      "answer": 0,
+      "explain": "There was a significant effect on bystander intervention and none on perpetration. It covers one kind of programme, so it does not show that bystander training works everywhere."
+    }
+  ],
+  "written": {
+    "prompt": "You are on a crowded train when a passenger slumps over and does not respond. Using the five-step model, explain where the presence of the other passengers could stop you or anyone else from helping, and say what the CCTV evidence suggests about how such situations usually end.",
+    "guidance": "A good answer walks through the steps (notice, interpret as an emergency, take responsibility, decide how to help, act) and links pluralistic ignorance to the interpret step and diffusion of responsibility to the responsibility step, with evaluation apprehension as a possible barrier to acting. It then notes that in real public conflicts someone stepped in about 9 times in 10 and that more bystanders went with more help, while pointing out that this study was of conflicts, was correlational and used a broad definition of intervention."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the bystander effect?", "back": "An individual is less likely to help when other people are present." },
+    { "id": "c2", "front": "What is diffusion of responsibility?", "back": "The sense that responsibility is shared among everyone present, so each person feels it is less their job to act." },
+    { "id": "c3", "front": "What is pluralistic ignorance in an emergency?", "back": "Everyone looks to others, sees them calm, and concludes it is not an emergency, even though each is privately unsure." },
+    { "id": "c4", "front": "What are the five steps of Latané and Darley's helping model?", "back": "Notice the event, interpret it as an emergency, take responsibility, decide how to help, act." },
+    { "id": "c5", "front": "Darley and Latané (1968): reporting rates by how many listeners participants believed were present?", "back": "85% alone with the victim, 62% with one other, 31% with four others (figures from secondary summaries)." },
+    { "id": "c6", "front": "What part of the Kitty Genovese story does the record not support?", "back": "That 38 witnesses watched the murder and did nothing." },
+    { "id": "c7", "front": "Fischer and colleagues (2011): overall size of the bystander effect, and when is it weaker?", "back": "g = -0.35. Weaker in dangerous situations, with a perpetrator present, and when helping has physical costs." },
+    { "id": "c8", "front": "Philpot and colleagues (2020): what did CCTV of 219 public conflicts show?", "back": "At least one bystander intervened in 9 of 10, and more bystanders went with a higher chance of help." },
+    { "id": "c9", "front": "Levine and colleagues (2005): who got more help?", "back": "An injured stranger wearing the participant's own team's shirt, compared with a rival or plain shirt." }
+  ],
+  "reflection": "Think of a time you saw something that might have needed help and you did not act, or acted late. Which of the five steps was the sticking point for you, and did the other people around you make it easier or harder?",
+  "deeper": [
+    { "kind": "Paper", "title": "Philpot and colleagues (2020), Would I be helped? Cross-national CCTV footage shows that intervention is the norm in public conflicts", "url": "https://doi.org/10.1037/amp0000469", "why": "The real-world video study that complicates the classic picture." },
+    { "kind": "Chapter", "title": "Noba, Helping and Prosocial Behavior (Poepsel and Schroeder)", "url": "https://nobaproject.com/modules/helping-and-prosocial-behavior", "why": "A free textbook chapter covering bystander intervention, diffusion of responsibility and pluralistic ignorance. It does not cover the Genovese case." },
+    { "kind": "Book", "title": "Latané and Darley (1970), The Unresponsive Bystander", "url": "https://openlibrary.org/search?q=the+unresponsive+bystander", "why": "The classic book on the research programme. No free copy was checked." }
+  ]
+}

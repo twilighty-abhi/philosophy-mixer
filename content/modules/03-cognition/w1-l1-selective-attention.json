@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "In a shadowing task, what is the listener asked to do?",
+      "options": [
+        "Write down the ignored message once it has finished",
+        "Count the tones that play in each ear",
+        "Repeat the attended message aloud as it plays",
+        "Ignore both messages and listen for their name"
+      ],
+      "answer": 2,
+      "explain": "Shadowing means repeating one message word by word as it is heard. It keeps attention locked on that ear, so researchers can ask what got through from the other one."
+    },
+    {
+      "id": "q2",
+      "q": "Which finding caused the most trouble for Broadbent's early filter model?",
+      "options": [
+        "Some people notice their own name in the ignored ear",
+        "Shadowing a message is hard work",
+        "People notice when the ignored voice changes from male to female",
+        "People cannot report the words of the ignored message"
+      ],
+      "answer": 0,
+      "explain": "A name is a meaning, and the early filter was supposed to block meaning. A change of voice is a physical feature, which the filter lets through, and losing the words is exactly what the filter predicts."
+    },
+    {
+      "id": "q3",
+      "q": "How does Treisman's attenuation model describe the ignored message?",
+      "options": [
+        "Fully blocked before any analysis",
+        "Turned down, so that only very familiar or important words can break through",
+        "Processed fully, with selection only at the point of response",
+        "Stored in memory and replayed later"
+      ],
+      "answer": 1,
+      "explain": "Attenuation means weakening, not removal. Words with a low threshold, such as your name, can still reach awareness. Full blocking is Broadbent's model, and full processing is late selection."
+    },
+    {
+      "id": "q4",
+      "q": "According to load theory, distracting items are least likely to be processed when:",
+      "options": [
+        "The main task is very easy",
+        "You are holding a lot of information in working memory",
+        "The distractor is louder than the main message",
+        "The main task places a high load on perception"
+      ],
+      "answer": 3,
+      "explain": "High perceptual load uses up the capacity that distractors would otherwise get. An easy task leaves spare capacity that spills over, and working memory load makes distraction worse by weakening control."
+    },
+    {
+      "id": "q5",
+      "q": "Conway, Cowan and Bunting found that the people who noticed their name in the ignored ear tended to have:",
+      "options": [
+        "Higher working memory capacity",
+        "Lower working memory capacity",
+        "Better hearing in the ignored ear",
+        "More experience with shadowing"
+      ],
+      "answer": 1,
+      "explain": "Lower capacity, on average. The suggested reason is that keeping irrelevant input out takes active control, and people with more working memory capacity are better at exercising it."
+    }
+  ],
+  "written": {
+    "prompt": "Explain in your own words why hearing your own name in an ignored message is a problem for a pure early-selection filter, and how Treisman's attenuation model deals with it. Then say what Conway, Cowan and Bunting's finding adds to the picture.",
+    "guidance": "A good answer says that an early filter blocks unattended input on physical features before meaning is analysed, so a meaningful word like your name should never get through; that attenuation turns the ignored message down instead of off, and that words with a low threshold, such as your name, can still break through; and that the people who caught their name tended to have lower working memory capacity, which suggests blocking distraction takes active control. A strong answer notes that only about a third of listeners noticed their name."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the cocktail party problem?", "back": "The puzzle of how we follow one voice among many competing sounds." },
+    { "id": "c2", "front": "What is dichotic listening?", "back": "Playing a different message into each ear at the same time." },
+    { "id": "c3", "front": "What is shadowing?", "back": "Repeating one message aloud, word by word, as it is heard." },
+    { "id": "c4", "front": "What did Cherry's listeners notice about the ignored message?", "back": "Physical features (a switch from a male to a female voice, a tone), but not its words or a switch of language." },
+    { "id": "c5", "front": "What did Broadbent's filter model propose?", "back": "A filter that selects on physical features, such as ear or pitch, before meaning is analysed." },
+    { "id": "c6", "front": "What does attenuation mean in Treisman's model?", "back": "The ignored message is turned down, not off, so important words can still break through." },
+    { "id": "c7", "front": "Roughly what share of listeners noticed their own name in the ignored ear?", "back": "About a third (33%, across Moray 1959 and Wood and Cowan 1995)." },
+    { "id": "c8", "front": "What does load theory say happens to distractors under high perceptual load?", "back": "They get less processing, because the main task uses up the spare capacity." },
+    { "id": "c9", "front": "What does working memory load do to distraction, according to Lavie and colleagues (2004)?", "back": "It increases distractor interference, because control over goals is weakened." }
+  ],
+  "reflection": "Think of a place where you often get distracted. Is the work you do there perceptually easy (leaving spare capacity) or does it ask you to hold a lot in mind (weakening control)? What would you change, based on load theory?",
+  "deeper": [
+    { "kind": "Paper", "title": "Lavie (1995), Perceptual load as a necessary condition for selective attention", "url": "https://doi.org/10.1037/0096-1523.21.3.451", "why": "The key statement of load theory." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 5: Sensation and perception", "url": "https://openstax.org/books/psychology-2e/pages/5-introduction", "why": "A free textbook chapter that touches on attention as part of perception." },
+    { "kind": "Chapter", "title": "Noba Project: Attention", "url": "https://nobaproject.com/modules/attention", "why": "A free, readable module on attention." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC, Lecture 7: Attention", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/attention/", "why": "Covers the limits of attention and lists the cocktail party effect. A partial fit: it does not teach dichotic listening or load theory in depth." }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What is the difference between prosocial behaviour and altruism?",
+      "options": [
+        "Prosocial behaviour helps strangers; altruism helps relatives",
+        "Prosocial behaviour is any voluntary action that benefits others; altruism is helping motivated by concern for the other person rather than your own gain",
+        "They are two names for the same thing",
+        "Altruism is any helping that costs money"
+      ],
+      "answer": 1,
+      "explain": "The two can look identical from outside. Altruism is defined by the motive behind the help, not by the act."
+    },
+    {
+      "id": "q2",
+      "q": "In Batson's escape experiments, what result would support the empathy-altruism hypothesis over negative-state relief?",
+      "options": [
+        "People high in empathic concern leave as soon as escape is easy",
+        "Nobody helps when escape is difficult",
+        "People high in empathic concern help even when escape is easy",
+        "People low in empathy help more than people high in empathy"
+      ],
+      "answer": 2,
+      "explain": "If helping only relieved your own distress, leaving would work just as well when it is easy. Helping anyway suggests concern for the other person. A secondary summary reports this pattern for the Toi and Batson study."
+    },
+    {
+      "id": "q3",
+      "q": "Why should the Good Samaritan study be treated as suggestive rather than conclusive?",
+      "options": [
+        "It was carried out with actors instead of real students",
+        "The slumped man was clearly not in need",
+        "The hurry effect has been shown to be fake",
+        "It had 67 students split over several conditions, and the talk-topic finding is a null result"
+      ],
+      "answer": 3,
+      "explain": "Small groups make estimates uncertain, and failing to find an effect of the talk topic in a small study does not show the effect is zero. No direct replication was found."
+    },
+    {
+      "id": "q4",
+      "q": "In Fehr and Gächter's (2002) public goods games, what happened to cooperation when punishment was ruled out?",
+      "options": [
+        "It broke down",
+        "It stayed high",
+        "It rose steadily",
+        "It was the same as with punishment"
+      ],
+      "answer": 0,
+      "explain": "Cooperation flourished when players could pay to punish free-riders and broke down when they could not."
+    },
+    {
+      "id": "q5",
+      "q": "Herrmann and colleagues (2008) ran punishment games in 16 participant pools. What did antisocial punishment do where it was strong?",
+      "options": [
+        "It made cooperation rise faster than ordinary punishment",
+        "It removed the cooperation-boosting effect of punishment",
+        "It only happened in societies with strong rule of law",
+        "It targeted free-riders more harshly"
+      ],
+      "answer": 1,
+      "explain": "Antisocial punishment hits high contributors. Where it was strong, punishment no longer raised cooperation. It was predicted by weak civic norms and weak rule of law."
+    }
+  ],
+  "written": {
+    "prompt": "A friend says: \"Nobody is ever really unselfish. People only help because it makes them feel good.\" Using one study or experimental design from this lesson, explain how researchers have tried to test this claim and how far the evidence answers it.",
+    "guidance": "A good answer separates prosocial behaviour from altruism, names an egoistic explanation such as negative-state relief, and explains the logic of Batson's escape manipulation: if helping only relieves your own distress, easy escape should reduce it. It reports that high-empathy participants reportedly helped even when escape was easy, notes that this description comes from a secondary summary, and says that Cialdini and colleagues offered an egoistic reading based on self-other overlap, so the debate is not fully settled."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is prosocial behaviour?", "back": "Any voluntary action intended to benefit someone else." },
+    { "id": "c2", "front": "What is altruism?", "back": "Helping motivated by concern for the other person's welfare, not your own gain." },
+    { "id": "c3", "front": "What is negative-state relief?", "back": "Helping in order to ease your own distress at someone else's suffering." },
+    { "id": "c4", "front": "What does the empathy-altruism hypothesis say?", "back": "Empathic concern (sympathy and tenderness for someone in need) produces genuinely other-directed motivation to help. Proposed by Daniel Batson." },
+    { "id": "c5", "front": "Good Samaritan study (Darley and Batson 1973): helping rates?", "back": "63% of low-hurry students helped, 10% of high-hurry students. The talk topic made no significant difference." },
+    { "id": "c6", "front": "What is a public goods game?", "back": "Players choose how much to put into a shared pot that is multiplied and split equally, so each player is tempted to free-ride on others." },
+    { "id": "c7", "front": "What is altruistic punishment?", "back": "Paying a personal cost to punish someone who did not cooperate, with no direct gain to yourself." },
+    { "id": "c8", "front": "What is antisocial punishment?", "back": "Punishing high contributors rather than free-riders. Where it was strong, it removed the benefit of punishment for cooperation." },
+    { "id": "c9", "front": "What claim in Rand and Nowak (2013) is listed as failed in the replication-status file?", "back": "That quick, intuitive responses favour cooperation (a 21-lab registered report did not support it)." }
+  ],
+  "reflection": "Think of the last time you helped someone at a cost to yourself. Which motives from this lesson were at work: empathy, relief of your own discomfort, guilt, reputation? And think of a group you belong to: how does it handle people who take without contributing?",
+  "deeper": [
+    { "kind": "Paper", "title": "Fehr and Gächter (2002), Altruistic punishment in humans", "url": "https://doi.org/10.1038/415137a", "why": "The classic short paper showing how punishment sustains cooperation in public goods games." },
+    { "kind": "Chapter", "title": "Noba, Helping and Prosocial Behavior (Poepsel and Schroeder)", "url": "https://nobaproject.com/modules/helping-and-prosocial-behavior", "why": "A free textbook chapter covering negative-state relief, cost-reward ideas and Batson's empathy-altruism model." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, Empirical Approaches to Altruism", "url": "https://plato.stanford.edu/entries/altruism-empirical/", "why": "A careful reading on the evidence for and against genuine altruism. No free lecture on the topic was found." }
+  ]
+}

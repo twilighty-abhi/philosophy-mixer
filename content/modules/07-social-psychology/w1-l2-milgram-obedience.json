@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "A documentary says \"Milgram proved 65% of people will obey authority.\" What is the best correction?",
+      "options": [
+        "The real figure was 100%",
+        "65% comes from one condition; across 21 analysable conditions it was 43.6%, and some versions were far lower",
+        "Nobody actually obeyed, because the shocks were fake",
+        "The figure is right, and it was the same in every version"
+      ],
+      "answer": 1,
+      "explain": "26 of 40 (65%) went to 450 volts in the first published study. The 2014 synthesis of 740 participants across 21 conditions gives 43.6%, and rates ranged down to 1 of 40."
+    },
+    {
+      "id": "q2",
+      "q": "Why did Burger's 2009 replication stop at 150 volts?",
+      "options": [
+        "The equipment could not go higher",
+        "Most people stopped there anyway",
+        "For ethical reasons: in Milgram's data, 79% of those who went past 150 volts continued to the end, so it was a reasonable point to estimate from",
+        "Because Milgram's original machine only went to 150 volts"
+      ],
+      "answer": 2,
+      "explain": "Full replications are blocked by ethics rules. Because most people who passed 150 volts in Milgram's studies went on to the end, stopping there let Burger estimate obedience without putting participants through the rest."
+    },
+    {
+      "id": "q3",
+      "q": "In Burger's data as cited by Haslam and colleagues, which prod was least effective at getting people to continue?",
+      "options": [
+        "\"You have no other choice, you must go on\"",
+        "\"Please continue\"",
+        "\"The experiment requires that you continue\"",
+        "\"It is absolutely essential that you continue\""
+      ],
+      "answer": 0,
+      "explain": "Nobody continued after the fourth prod, the only one that is a direct order. This is the starting point for the engaged-followership reinterpretation."
+    },
+    {
+      "id": "q4",
+      "q": "What does the engaged-followership view say kept Milgram's participants going?",
+      "options": [
+        "Fear of being punished by the experimenter",
+        "Enjoyment of hurting others",
+        "Not noticing the learner's protests",
+        "Identifying with the scientific project and trusting the person running it"
+      ],
+      "answer": 3,
+      "explain": "Haslam, Reicher and colleagues argue people carried on because they saw themselves as helping worthwhile science, not because they surrendered to orders. Many were visibly distressed, which rules out simple indifference."
+    },
+    {
+      "id": "q5",
+      "q": "Which condition produced the lowest rate of going to 450 volts?",
+      "options": [
+        "The learner was physically close",
+        "Teachers could choose any shock level they liked",
+        "The experimenter was absent",
+        "The first published study"
+      ],
+      "answer": 1,
+      "explain": "Only 1 of 40 went to the top when free to choose. Left to themselves, almost no one chose the maximum, which shows how much the pressure of the situation mattered."
+    }
+  ],
+  "written": {
+    "prompt": "Give two reasons why the figure \"65% obeyed\" should not be quoted without caveats, and say in one or two sentences what you think can still safely be concluded from Milgram's work.",
+    "guidance": "A good answer notes that 65% is one condition and the overall rate across 21 conditions was 43.6%, with some conditions as low as 1 of 40; that the direct-order prod was the least effective, which challenges 'obedience to orders' as the explanation; that recordings show negotiation and departures from the script, and archival work suggests some doubted the shocks. It concludes that ordinary people in a step-by-step situation can be led to harm others, but that the amount depends heavily on the set-up and the reasons are still debated."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is obedience, in social psychology?", "back": "Carrying out an instruction from someone seen as an authority." },
+    { "id": "c2", "front": "Milgram 1963: how many of 40 went to 450 volts?", "back": "26 of 40 (65%). The other 14 defied the experimenter at some point." },
+    { "id": "c3", "front": "Overall obedience across Milgram's 21 analysable conditions?", "back": "43.6%, with 740 participants (Haslam, Loughnan and Perry 2014)." },
+    { "id": "c4", "front": "Were real shocks delivered in Milgram's studies?", "back": "No. The learner was a confederate and his protests were acted." },
+    { "id": "c5", "front": "Why did Burger (2009) stop at 150 volts?", "back": "Ethics. In Milgram's data 79% of those who passed 150 volts went to the end, so it was a fair point to estimate from." },
+    { "id": "c6", "front": "What is engaged followership?", "back": "The view that people follow leaders they identify with and see as pursuing a worthy cause, rather than obeying orders as such." },
+    { "id": "c7", "front": "Name three conditions that lowered obedience sharply.", "back": "Learner close (16/40), experimenter absent (9/40), other teachers refusing (4/40). Free choice of shock level: 1/40." },
+    { "id": "c8", "front": "What did Gibson's analysis of the audio recordings find?", "back": "Participants negotiated with the experimenter, leading to large departures from the script; the fourth prod was ineffective." },
+    { "id": "c9", "front": "Who wrote Behind the Shock Machine?", "back": "Gina Perry, a journalist and psychologist, from Milgram's archive and interviews." }
+  ],
+  "reflection": "Think of a time you went along with something at work, school or in a group that you were uneasy about. Were you following an order, or were you going along because you trusted the purpose or the person? What would have made it easier to stop?",
+  "deeper": [
+    {"kind": "Paper", "title": "Milgram (1963), Behavioral study of obedience", "url": "https://doi.org/10.1037/h0040525", "why": "The original report. Short and readable, though behind a paywall."},
+    {"kind": "Chapter", "title": "Noba: Conformity and Obedience, by Jerry M. Burger", "url": "https://nobaproject.com/modules/conformity-and-obedience", "why": "A free chapter by the author of the 2009 replication."}
+  ]
+}

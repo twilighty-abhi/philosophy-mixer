@@ -1,0 +1,80 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which of these is not one of the three basic psychological needs in self-determination theory?",
+      "options": ["Autonomy", "Competence", "Relatedness", "Status"],
+      "answer": 3,
+      "explain": "SDT names autonomy, competence and relatedness. Status and wealth are not on its list of basic needs."
+    },
+    {
+      "id": "q2",
+      "q": "Sam revises for exams because he genuinely wants to become a doctor, although he finds revising dull. Which type of motivation is this?",
+      "options": [
+        "Intrinsic motivation",
+        "Identified regulation",
+        "Introjected regulation",
+        "External regulation"
+      ],
+      "answer": 1,
+      "explain": "He does it for an outcome (so it is extrinsic, not intrinsic), but it is an outcome he personally values. That is identified regulation, one of the autonomous forms. Introjected would be revising to avoid guilt or shame."
+    },
+    {
+      "id": "q3",
+      "q": "In SDT, what does autonomy mean?",
+      "options": [
+        "Acting with a sense of volition and ownership, which can include following rules you agree with",
+        "Being independent and not relying on anyone",
+        "Doing whatever you want, free of rules",
+        "Being the leader of a group"
+      ],
+      "answer": 0,
+      "explain": "Autonomy in SDT is about feeling that your actions are your own. It is not independence or freedom from rules."
+    },
+    {
+      "id": "q4",
+      "q": "Ng and colleagues (2012) pooled 184 health datasets. What is the main limit on what their results can show?",
+      "options": [
+        "The sample was too small to find anything",
+        "It only included students",
+        "Most of the data were correlational, so they show links rather than cause and effect",
+        "It found that SDT variables were unrelated to health"
+      ],
+      "answer": 2,
+      "explain": "The expected links appeared, but most data were correlational and self-reported, and publication bias was not ruled out. That limits causal conclusions."
+    },
+    {
+      "id": "q5",
+      "q": "Which of these is a criticism made of self-determination theory?",
+      "options": [
+        "It has never been tested in any study",
+        "It may be flexible enough to explain almost any result after the fact, and its data are mostly from Western samples",
+        "It was disproved by a large replication",
+        "It only applies to animals"
+      ],
+      "answer": 1,
+      "explain": "SDT has a large evidence base, but critics argue its many sub-theories make it hard to falsify, and question how far its Western-heavy data generalise."
+    }
+  ],
+  "written": {
+    "prompt": "Describe how a teacher could support students' autonomy without removing structure such as deadlines and rules. Use at least two of SDT's ideas in your answer.",
+    "guidance": "A good answer keeps the deadline or rule but changes how it is delivered: explaining why it matters, offering choices within it (which task first, which topic, how to present), acknowledging that students may find it hard or boring, and avoiding controlling language and threats. It links this to autonomy meaning volition rather than freedom from rules, and to the continuum: the aim is to help students move from external or introjected reasons towards identified ones. It might also mention competence (tasks pitched so students can succeed) or relatedness (a teacher who cares)."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is intrinsic motivation?", "back": "Doing something for its own interest and satisfaction." },
+    { "id": "c2", "front": "What is extrinsic motivation?", "back": "Doing something for an outcome separate from the activity itself." },
+    { "id": "c3", "front": "What are the three basic psychological needs in SDT?", "back": "Autonomy, competence and relatedness." },
+    { "id": "c4", "front": "What is introjected regulation?", "back": "Acting from inner pressure: guilt, shame, pride or ego." },
+    { "id": "c5", "front": "What is identified regulation?", "back": "Acting because you personally value the outcome. Extrinsic, but autonomous." },
+    { "id": "c6", "front": "Does autonomy in SDT mean independence?", "back": "No. It means acting with a sense of volition, which can include following rules you endorse." },
+    { "id": "c7", "front": "What did Ng and colleagues (2012) find across 184 health datasets?", "back": "Need satisfaction and autonomous motivation went with better mental and physical health outcomes. Mostly correlational." },
+    { "id": "c8", "front": "Name two main criticisms of SDT.", "back": "It may be too flexible to falsify, and most of its data come from Western samples." },
+    { "id": "c9", "front": "Who developed self-determination theory?", "back": "Edward Deci and Richard Ryan." }
+  ],
+  "reflection": "Pick one thing you do regularly and find hard to keep up. Where does your main reason sit on the continuum, and which of the three needs is weakest in that part of your life? What is one small change that might move it?",
+  "deeper": [
+    { "kind": "Paper", "title": "Ryan and Deci (2000), Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being", "url": "https://doi.org/10.1037/0003-066X.55.1.68", "why": "The classic overview of the theory by its founders." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 10", "url": "https://openstax.org/books/psychology-2e/pages/10-introduction", "why": "A free textbook chapter on motivation for background." },
+    { "kind": "Text", "title": "Center for Self-Determination Theory: the theory", "url": "https://selfdeterminationtheory.org/theory/", "why": "An overview of the theory from its research centre, naming the three needs. No free lecture on SDT was found." }
+  ]
+}

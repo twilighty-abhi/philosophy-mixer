@@ -1,0 +1,61 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which part of a neuron usually receives most of its incoming signals?",
+      "options": ["The axon terminals", "The dendrites and their spines", "The myelin", "The nucleus"],
+      "answer": 1,
+      "explain": "Dendrites, and the spines on them, are the receiving end. Terminals are the sending end, myelin is insulation made by other cells, and the nucleus stores the cell's DNA."
+    },
+    {
+      "id": "q2",
+      "q": "Which part of the brain holds most of its neurons?",
+      "options": ["The cerebral cortex", "The hippocampus", "The thalamus", "The cerebellum"],
+      "answer": 3,
+      "explain": "The cerebellum holds about 69 billion of the roughly 86 billion neurons, about 80 percent, despite being only about 10 percent of brain mass. The cortex is much larger but has about 16 billion."
+    },
+    {
+      "id": "q3",
+      "q": "What did whole-brain counts find about the ratio of non-neuronal cells (mostly glia) to neurons?",
+      "options": ["About one per neuron overall", "About ten per neuron", "None in the cortex", "About two per neuron"],
+      "answer": 0,
+      "explain": "About 85 billion non-neuronal cells for about 86 billion neurons: roughly one to one. The ratio varies by region, but the ten-to-one figure never came from counts."
+    },
+    {
+      "id": "q4",
+      "q": "Which cells act as the brain's immune cells?",
+      "options": ["Astrocytes", "Oligodendrocytes", "Microglia", "Schwann cells"],
+      "answer": 2,
+      "explain": "Microglia. Astrocytes manage the chemical environment and blood supply; oligodendrocytes and Schwann cells wrap axons in myelin."
+    },
+    {
+      "id": "q5",
+      "q": "Why should the 86 billion figure be treated as a good estimate rather than an exact number?",
+      "options": ["Because it was calculated from brain size, not counted", "Because it comes from one laboratory counting four brains, with a spread of about 8 billion", "Because other laboratories have found very different totals", "Because neurons divide throughout life, so the number keeps changing"],
+      "answer": 1,
+      "explain": "The cells were really counted, but only in four brains from older men, all by the same group. No independent whole-brain count exists yet, so nobody has found a different total either."
+    }
+  ],
+  "written": {
+    "prompt": "A popular science book says: \"Your brain contains 100 billion neurons and ten times as many glial cells.\" In four or five sentences, explain what is wrong with this sentence and how researchers arrived at better numbers.",
+    "guidance": "A good answer says that both figures were round numbers repeated without direct counts; describes the isotropic fractionator (dissolving tissue into an even suspension of nuclei and counting samples); gives the result of about 86 billion neurons and about 85 billion other cells, so roughly one to one; notes that older section counts had also pointed to about one to one (von Bartheld 2016); and mentions the limits: four brains, one laboratory, a spread of several billion."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the neuron doctrine?", "back": "The idea, argued by Cajal, that the nervous system is made of separate cells that touch, not one continuous web." },
+    { "id": "c2", "front": "What does a dendrite do?", "back": "It is a branching extension that receives input from other neurons, mostly on small spines." },
+    { "id": "c3", "front": "Where does a neuron 'decide' whether to fire?", "back": "Mostly at the axon initial segment, the start of the axon, where inputs are summed." },
+    { "id": "c4", "front": "About how many neurons are in the adult human brain?", "back": "About 86 billion (86.1 plus or minus 8.1 billion; Azevedo and colleagues 2009, four brains)." },
+    { "id": "c5", "front": "What share of the brain's neurons are in the cerebellum?", "back": "About 80 percent: about 69 of 86 billion, in about 10 percent of brain mass." },
+    { "id": "c6", "front": "What do oligodendrocytes do?", "back": "Wrap axons in myelin inside the brain and spinal cord. (Schwann cells do this elsewhere in the body.)" },
+    { "id": "c7", "front": "What are microglia?", "back": "The brain's own immune cells." },
+    { "id": "c8", "front": "What is the isotropic fractionator?", "back": "A counting method that dissolves brain tissue into an evenly mixed suspension of cell nuclei, counts samples, and scales up." },
+    { "id": "c9", "front": "What share of body weight is the brain, and what share of energy does it use?", "back": "About 2 percent of body weight; about 20 percent of the body's oxygen and energy (rounded figures)." }
+  ],
+  "reflection": "Think of a number about the brain or the mind that you have heard repeated, perhaps in a talk, an advert or a self-help book. Do you know who measured it, and how? What would you need to know before trusting it?",
+  "deeper": [
+    { "kind": "Paper", "title": "Herculano-Houzel (2009), The human brain in numbers: a linearly scaled-up primate brain", "url": "https://doi.org/10.3389/neuro.09.031.2009", "why": "Open access, and the clearest account of how the counting was done." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, 3.2 Cells of the Nervous System", "url": "https://openstax.org/books/psychology-2e/pages/3-2-cells-of-the-nervous-system", "why": "Free and beginner level. It still says about 100 billion neurons, so read it alongside this lesson." },
+    { "kind": "Lecture", "title": "Sapolsky, Stanford Human Behavioral Biology, lecture 10: Introduction to Neuroscience I", "url": "https://www.youtube.com/watch?v=5031rWXgdYo", "why": "A long, lively general lecture on the nervous system. Its exact topics were not checked for this course." },
+    { "kind": "Lecture", "title": "MIT 9.00SC Introduction to Psychology, Lecture 3: Brain I", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/brain-i/", "why": "An alternative overview covering historical viewpoints, neurons and gross anatomy." }
+  ]
+}

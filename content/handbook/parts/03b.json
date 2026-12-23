@@ -1,0 +1,3163 @@
+[
+  {
+    "id": "mcgurk-effect",
+    "name": "McGurk effect",
+    "aka": [
+      "McGurk and MacDonald 1976"
+    ],
+    "kind": "effect",
+    "category": "attention-perception",
+    "oneLine": "What you hear changes when you watch a mouth that is making a different sound.",
+    "explanation": "In the classic demonstration, a person watches a video of someone mouthing one syllable while the audio plays a different one. For example, the audio says \"ba\" while the lips show \"ga\". Many listeners report hearing a third sound, such as \"da\". The effect shows that the brain combines what it sees with what it hears when it works out speech. It does not show that eyes beat ears. Both senses feed into one judgement. How strongly people experience the illusion varies a lot between people and between recordings.",
+    "example": "In a noisy cafe you find a friend easier to understand when you can see their lips move.",
+    "evidence": {
+      "status": "replicated",
+      "note": "Many labs have reproduced the illusion, but susceptibility varies widely and the original stimuli no longer exist. The library did not confirm the original sample or response rates."
+    },
+    "watchFor": "Notice how much harder speech is to follow on a bad phone line or with a mask, when the mouth is hidden.",
+    "origin": "Described by McGurk and MacDonald in 1976, in a paper called \"Hearing lips and seeing voices\".",
+    "related": [
+      "cohort-model",
+      "dual-stream-model"
+    ],
+    "seeAlso": [
+      "multisensory integration"
+    ],
+    "lessons": [
+      "03-cognition/w6-l1-how-language-is-understood"
+    ]
+  },
+  {
+    "id": "cohort-model",
+    "name": "Cohort model of word recognition",
+    "aka": [
+      "cohort-style models"
+    ],
+    "kind": "model",
+    "category": "thinking-language",
+    "oneLine": "As you hear the start of a word, every word that fits is briefly active, and wrong ones drop out as more sound arrives.",
+    "explanation": "Speech comes as a continuous stream, yet listeners recognise words very quickly. Cohort-style models say that as soon as the first sounds of a word arrive, all words beginning with those sounds become active at once. This group is the cohort. As more sound arrives, candidates that no longer fit drop out. A word is recognised near its uniqueness point, the moment when only one candidate is left. This is why people often know the word before the speaker has finished saying it. The idea of parallel candidates and step-by-step narrowing is kept by later models.",
+    "example": "Hearing \"cap\" could still become captain, capital or captive. Once you hear \"capt\" and then \"ai\", only captain remains.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The brief says the core incremental logic has held up in later models, but it names no single formal replication project."
+    },
+    "origin": "Evidence from Marslen-Wilson in 1987.",
+    "related": [
+      "garden-path-sentence",
+      "visual-world-method"
+    ],
+    "seeAlso": [
+      "spoken word recognition"
+    ],
+    "lessons": [
+      "03-cognition/w6-l1-how-language-is-understood"
+    ]
+  },
+  {
+    "id": "garden-path-sentence",
+    "name": "Garden-path sentence",
+    "aka": [
+      "garden-path effect",
+      "temporary ambiguity in parsing"
+    ],
+    "kind": "effect",
+    "category": "thinking-language",
+    "oneLine": "A sentence that tempts you into the wrong reading, so you have to stop and rebuild it.",
+    "explanation": "Readers build a grammatical structure for a sentence as each word arrives. This is called parsing. In a garden-path sentence, the first structure you pick turns out to be wrong. \"The horse raced past the barn fell\" is the standard example. Eye tracking shows the snag as longer looks and look-backs to earlier words. The effect shows that comprehension happens on the fly and involves guessing ahead. Researchers disagree about why the first guess is chosen. One camp says the simplest structure is built first. Another says many information sources interact at once.",
+    "example": "\"The old man the boats.\" Most people read \"man\" as a noun, get stuck, and reread it with \"man\" as a verb.",
+    "evidence": {
+      "status": "replicated",
+      "note": "Reading slowdowns at the point of difficulty recur across later work. The explanation for why people pick the first structure is still disputed."
+    },
+    "watchFor": "A sudden feeling of confusion halfway through a sentence usually means your first parse failed.",
+    "origin": "Frazier and Rayner studied it with eye tracking in 1982.",
+    "related": [
+      "visual-world-method",
+      "cohort-model"
+    ],
+    "seeAlso": [
+      "parsing"
+    ],
+    "lessons": [
+      "03-cognition/w6-l1-how-language-is-understood"
+    ]
+  },
+  {
+    "id": "visual-world-method",
+    "name": "Visual-world method",
+    "aka": [
+      "Tanenhaus eye-tracking study"
+    ],
+    "kind": "technique",
+    "category": "thinking-language",
+    "oneLine": "A way of studying listening by tracking where people look while they hear instructions about objects in front of them.",
+    "explanation": "Listeners wear an eye tracker while looking at real objects and hearing a spoken instruction. Their eyes jump to the object being talked about before the sentence has finished. The scene in front of them can also change how an unclear phrase is understood. This was an important result because it shows that context acts very early. That argues against a strict view in which grammar is processed first and meaning only later. It supports interactive views, in which sound, grammar, meaning and the scene all work together. Defenders of two-stage models offer other readings of the data.",
+    "example": "Told to \"put the apple on the towel in the box\", a listener looking at a scene with two apples glances at the apple that is already on a towel.",
+    "evidence": {
+      "status": "replicated",
+      "note": "A large later literature uses the method, though the library records no formal replication project. The library did not confirm the sample size of the first study."
+    },
+    "origin": "Introduced by Tanenhaus and colleagues in 1995.",
+    "related": [
+      "garden-path-sentence",
+      "cohort-model"
+    ],
+    "lessons": [
+      "03-cognition/w6-l1-how-language-is-understood"
+    ]
+  },
+  {
+    "id": "dual-stream-model",
+    "name": "Dual-stream model of speech processing",
+    "aka": [
+      "ventral and dorsal streams for language"
+    ],
+    "kind": "model",
+    "category": "brain-body",
+    "oneLine": "Speech is handled by two brain routes, one from sound to meaning and one from sound to the movements of speaking.",
+    "explanation": "The old textbook picture puts speech production in Broca's area and comprehension in Wernicke's area. It is a useful first sketch but too simple. Modern models keep the left-hemisphere emphasis but describe a ventral stream, which links sound to meaning, and a dorsal stream, which links sound to articulation. White-matter pathways connect frontal and temporal regions. Damage produces patterns of lost abilities, not neat losses of a single speech centre. Broca's area also contributes to other functions. Where grammar lives in the brain is still unresolved.",
+    "example": "Repeating a new word you have just heard leans on the dorsal route. Understanding what a familiar word means leans on the ventral route.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is an influential model, not a single experimental claim, so the library records no replication test."
+    },
+    "origin": "Proposed by Hickok and Poeppel in 2007.",
+    "related": [
+      "mcgurk-effect"
+    ],
+    "seeAlso": [
+      "Broca's area",
+      "Wernicke's area"
+    ],
+    "lessons": [
+      "03-cognition/w6-l1-how-language-is-understood"
+    ]
+  },
+  {
+    "id": "universal-grammar",
+    "name": "Universal grammar",
+    "aka": [
+      "nativist view of language",
+      "Chomskyan nativism"
+    ],
+    "kind": "theory",
+    "category": "thinking-language",
+    "oneLine": "The proposal that humans are born with a built-in capacity that limits which grammars children can learn.",
+    "explanation": "Children hear a limited and messy sample of speech, yet they end up with the same grammar as the people around them. They say sentences they have never heard. The nativist answer is that some of the knowledge is already in the mind. Chomsky's 1959 review of Skinner's book argued that reward and imitation alone cannot explain how speakers make and understand new sentences. The built-in capacity was later called universal grammar. Chomskyan linguists point to the speed and uniformity of learning. Critics point to the gradual, item-by-item way children actually progress and to the variety of the world's languages.",
+    "example": "A four-year-old says \"I goed\", a form no adult ever modelled, which suggests she is applying a rule.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a theory about the mind, not a single empirical finding. The library says Chomsky's critique of pure imitation stands, while the existence of a specific grammar module is the live question."
+    },
+    "origin": "Chomsky's 1959 review of Skinner's Verbal Behavior; Pinker's The Language Instinct gave the popular version.",
+    "related": [
+      "usage-based-account",
+      "statistical-learning",
+      "recursion"
+    ],
+    "seeAlso": [
+      "behaviourism"
+    ],
+    "lessons": [
+      "03-cognition/w6-l2-how-children-learn-language"
+    ]
+  },
+  {
+    "id": "usage-based-account",
+    "name": "Usage-based account of language learning",
+    "aka": [
+      "Tomasello's view"
+    ],
+    "kind": "theory",
+    "category": "thinking-language",
+    "oneLine": "The view that children build grammar bit by bit from patterns in the language they hear, using general learning skills.",
+    "explanation": "On this view there is no special grammar module. Children read other people's intentions and look for patterns. They start with concrete phrases tied to particular words and gradually generalise from them. Social skills and general learning abilities do the work. Supporters point to the gradual, item-by-item pattern that children really show and to the diversity of languages across cultures. Nativists reply that learning is too fast and too uniform for this to be enough. How much is built in and how much is learned is still an open question.",
+    "example": "A toddler says \"more milk\" and \"more juice\" as separate phrases long before using \"more\" as a general rule.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is an explanatory theory, not a single finding. The library presents it as a live rival to the nativist view."
+    },
+    "origin": "Associated with Tomasello (2003).",
+    "related": [
+      "universal-grammar",
+      "statistical-learning"
+    ],
+    "lessons": [
+      "03-cognition/w6-l2-how-children-learn-language"
+    ]
+  },
+  {
+    "id": "statistical-learning",
+    "name": "Statistical learning in infants",
+    "aka": [
+      "Saffran, Aslin and Newport study",
+      "word segmentation from statistics"
+    ],
+    "kind": "effect",
+    "category": "thinking-language",
+    "oneLine": "Babies can find word boundaries just by noticing which sounds tend to follow each other.",
+    "explanation": "Inside a word, one syllable strongly predicts the next. Across a word boundary, the link is weak. Infants track these likelihoods. In the classic study, 8-month-olds heard two minutes of a continuous stream of nonsense syllables built from four three-syllable \"words\". Afterwards they treated the words differently from part-words that straddled a boundary. That shows they used only the statistics of the sound stream, with no pauses, meanings or corrections. It is one example of how learning from exposure alone can help children begin on language.",
+    "example": "A baby who hears \"pretty baby\" often learns that \"pre\" is nearly always followed by \"tty\", but \"tty\" is followed by many different things.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The library says many labs have reproduced infant statistical learning, but it did not find a formal replication project, so treat the status as a judgement. The sample size of the 1996 study was not confirmed."
+    },
+    "origin": "Saffran, Aslin and Newport, 1996.",
+    "related": [
+      "perceptual-narrowing",
+      "usage-based-account",
+      "universal-grammar"
+    ],
+    "seeAlso": [
+      "implicit learning"
+    ],
+    "lessons": [
+      "03-cognition/w6-l2-how-children-learn-language"
+    ]
+  },
+  {
+    "id": "perceptual-narrowing",
+    "name": "Perceptual narrowing",
+    "aka": [
+      "Werker and Tees study",
+      "loss of non-native speech contrasts"
+    ],
+    "kind": "effect",
+    "category": "development-personality",
+    "oneLine": "In the first year, babies lose the ability to hear sound differences their own language does not use.",
+    "explanation": "Young infants can tell apart speech sounds from many languages. By the end of the first year they get worse at contrasts that their language does not use and better at the ones it does. In the classic work, English-learning babies aged 6 to 8 months could tell apart Hindi and Salish contrasts, but most 10 to 12-month-olds could not. This is learning by pruning: the brain specialises to the speech it hears. A 2003 study found that nine-month-olds kept a Mandarin contrast after live Mandarin sessions, but not after the same speech on video or audio. No independent replication of that study was found.",
+    "example": "An adult English speaker may struggle to hear a sound difference that is obvious to a Hindi speaker, because the difference was pruned in infancy.",
+    "evidence": {
+      "status": "replicated",
+      "note": "Later work extended the age pattern to other contrasts, with timing varying by contrast. This is a judgement, as no formal replication project was found. The Kuhl 2003 live-versus-video result is recorded as not tested."
+    },
+    "origin": "Werker and Tees, 1984.",
+    "related": [
+      "statistical-learning",
+      "critical-period-for-language"
+    ],
+    "lessons": [
+      "03-cognition/w6-l2-how-children-learn-language"
+    ]
+  },
+  {
+    "id": "critical-period-for-language",
+    "name": "Critical period for language",
+    "aka": [
+      "critical period hypothesis",
+      "sensitive period for grammar"
+    ],
+    "kind": "theory",
+    "category": "thinking-language",
+    "oneLine": "The idea that the ability to learn language well fades after a window in development.",
+    "explanation": "Johnson and Newport tested 46 Korean and Chinese speakers who arrived in the US at ages 3 to 39. Grammar scores fell steadily with later arrival up to puberty, then stayed low and varied. In 2018, Hartshorne, Tenenbaum and Pinker analysed 669,498 online participants. They estimated that grammar-learning ability is preserved until about 17.4 years and then declines, much later than puberty. The authors call this a sharply defined period. Other analyses call the decline gradual. Whether it reflects a biological window or changing circumstances such as schooling and immersion is still argued.",
+    "example": "A child who moves abroad at age 6 usually ends up sounding native, while someone who moves at 40 rarely does.",
+    "evidence": {
+      "status": "mixed",
+      "note": "The library's replication file lists the decline as gradual and later than first claimed. The largest study describes a sharp period with late offset, and the cause of the decline is still disputed.",
+      "findingId": "critical-period-language"
+    },
+    "watchFor": "Be wary of claims of a hard age cut-off at puberty or at age 3. The best estimate is later and individuals vary a lot.",
+    "origin": "Johnson and Newport (1989); Hartshorne, Tenenbaum and Pinker (2018).",
+    "related": [
+      "perceptual-narrowing",
+      "universal-grammar"
+    ],
+    "seeAlso": [
+      "second language learning"
+    ],
+    "lessons": [
+      "03-cognition/w6-l2-how-children-learn-language"
+    ]
+  },
+  {
+    "id": "recursion",
+    "name": "Recursion",
+    "aka": [
+      "embedding"
+    ],
+    "kind": "principle",
+    "category": "thinking-language",
+    "oneLine": "Putting a structure inside another structure of the same kind, as in \"the cat that the dog chased ran\".",
+    "explanation": "Recursion means building a piece of language inside another piece of the same type. A clause can sit inside a clause, which can sit inside another. It lets speakers make endless new sentences from a limited stock of words and rules. Hauser, Chomsky and Fitch proposed in 2002 that only this recursive core of the faculty of language is uniquely human, while other parts are shared with animals. Evans and Levinson (2009) argued that supposed language universals are less universal than assumed. Whether recursion is the key human ingredient is still debated.",
+    "example": "\"The cat that the dog chased ran\" has the clause \"the dog chased\" nested inside the main sentence.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a concept and a proposal about what is special to humans, not a single empirical finding."
+    },
+    "origin": "Hauser, Chomsky and Fitch, 2002.",
+    "related": [
+      "universal-grammar",
+      "ape-language-claim"
+    ],
+    "lessons": [
+      "03-cognition/w6-l2-how-children-learn-language"
+    ]
+  },
+  {
+    "id": "ape-language-claim",
+    "name": "Ape language claim",
+    "aka": [
+      "Nim Chimpsky study",
+      "Terrace 1979"
+    ],
+    "kind": "theory",
+    "category": "thinking-language",
+    "oneLine": "The claim that apes taught sign language can use real sentences, which a close look at one chimp's signing did not support.",
+    "explanation": "Apes have been taught dozens or hundreds of signs or symbols. The question is whether they use grammar. Terrace re-examined videotapes of the chimpanzee Nim Chimpsky. He analysed more than 19,000 multi-sign utterances and found little structure beyond imitation, with most of Nim's utterances prompted by the teacher's preceding utterance. He concluded that Nim mostly imitated or responded to cues. The broad view that no ape has shown human-like syntax is a judgement in the general literature. The library did not check claims that other apes, such as the bonobo Kanzi, do better.",
+    "example": "A chimp signs \"give orange\" right after the teacher signs something similar, which may be copying and not building a sentence.",
+    "evidence": {
+      "status": "disputed",
+      "note": "Terrace's core finding was confirmed from the abstract. Whether any ape shows more than this is disputed, and the Kanzi claim was not checked."
+    },
+    "watchFor": "When a headline says an animal \"talks\", ask whether the signs were prompted or copied.",
+    "origin": "Terrace, 1979.",
+    "related": [
+      "recursion",
+      "universal-grammar"
+    ],
+    "lessons": [
+      "03-cognition/w6-l2-how-children-learn-language"
+    ]
+  },
+  {
+    "id": "word-gap",
+    "name": "The 30-million-word gap",
+    "aka": [
+      "Hart and Risley word gap"
+    ],
+    "kind": "effect",
+    "category": "development-personality",
+    "oneLine": "The claim that children from poorer families hear 30 million fewer words by age 3, which later work did not support.",
+    "explanation": "Hart and Risley (1995) reported large differences in the number of words heard by children from different income groups. This was popularised as a 30-million-word gap. Sperry, Sperry and Miller (2019) observed 42 children aged 18 to 48 months in five American communities across the income range. They did not support the 30-million-word claim and saw large variation within each income group. They argued that counting only speech aimed at the child, and ignoring other caregivers and overheard talk, understates what low-income children hear. Golinkoff and colleagues replied that the gap should not be abandoned, because speech aimed at the child is what helps learning.",
+    "example": "A news story says poor toddlers have heard 30 million fewer words, and an education programme is designed around the figure.",
+    "evidence": {
+      "status": "failed",
+      "note": "The library's file records the specific figure as failed and widely seen as overstated. Whether smaller income-related differences in child-directed speech exist remains disputed.",
+      "findingId": "hart-risley-word-gap"
+    },
+    "watchFor": "Treat a single dramatic figure about whole groups of families with caution, especially if it came from a small original sample.",
+    "origin": "Hart and Risley, 1995.",
+    "related": [
+      "statistical-learning"
+    ],
+    "seeAlso": [
+      "child-directed speech"
+    ],
+    "lessons": [
+      "03-cognition/w6-l2-how-children-learn-language"
+    ]
+  },
+  {
+    "id": "linguistic-relativity",
+    "name": "Linguistic relativity",
+    "aka": [
+      "Sapir-Whorf hypothesis",
+      "linguistic influence",
+      "Whorfian hypothesis"
+    ],
+    "kind": "theory",
+    "category": "thinking-language",
+    "oneLine": "The idea that the language you speak influences how you think.",
+    "explanation": "Linguistic relativity says that the language you speak shapes your thinking. It comes in two strengths. The weak form says language nudges attention, memory or categorisation, especially when words are available to help. The strong form is linguistic determinism, below. Colour is the main test case. Language does seem to matter for colour memory and judgement, but others note that perception has a universal structure that language modulates. Regier and Kay (2009) summarised this as \"Whorf was half right\". The current view is that labels, when active, bias attention and memory. Effects are usually real but small, and they depend on the task.",
+    "example": "Russian speakers, who have separate words for light blue and dark blue, may sort those shades slightly faster than English speakers.",
+    "evidence": {
+      "status": "mixed",
+      "note": "The replication file marks the colour version as mixed. The weak form has some support with small effects, while the strong form has been disproved.",
+      "findingId": "linguistic-relativity-color"
+    },
+    "watchFor": "Be sceptical of claims that a language \"rewires\" thought or that speakers cannot think a thought for lack of a word.",
+    "related": [
+      "linguistic-determinism",
+      "russian-blues-effect",
+      "mandarin-time-metaphor-effect",
+      "number-words-as-cognitive-technology"
+    ],
+    "lessons": [
+      "03-cognition/w6-l3-does-language-shape-thought"
+    ]
+  },
+  {
+    "id": "linguistic-determinism",
+    "name": "Linguistic determinism",
+    "aka": [
+      "strong Sapir-Whorf hypothesis"
+    ],
+    "kind": "theory",
+    "category": "thinking-language",
+    "oneLine": "The strong claim that language fixes or limits what a person can think.",
+    "explanation": "Linguistic determinism is the strong version of linguistic relativity. It says that without a word for something, you cannot think about it. The library says this claim fails. People without a word for a concept can still perceive and reason about it. Infants, who have no language, already tell many categories apart. Speakers of languages without a certain word can learn the concept. So the strong form has been disproved, while the weaker idea that language nudges thought has some support.",
+    "example": "The idea that someone who has no word for a feeling cannot have that feeling is a determinist claim.",
+    "evidence": {
+      "status": "failed",
+      "note": "The library says the strong form has been disproved, based on people who think about things they have no single word for. It is a conceptual claim, not tied to one study."
+    },
+    "watchFor": "Claims that a language makes speakers unable to grasp something are usually the strong form.",
+    "related": [
+      "linguistic-relativity",
+      "eskimo-snow-words-claim"
+    ],
+    "lessons": [
+      "03-cognition/w6-l3-does-language-shape-thought"
+    ]
+  },
+  {
+    "id": "russian-blues-effect",
+    "name": "Russian blues effect",
+    "aka": [
+      "Winawer study",
+      "colour naming and discrimination"
+    ],
+    "kind": "effect",
+    "category": "thinking-language",
+    "oneLine": "Russian speakers discriminate light and dark blues faster across their word boundary, but only when their language system is free.",
+    "explanation": "Russian has separate basic words for lighter blue (goluboy) and darker blue (siniy). Winawer and colleagues tested 26 Russian and 24 English speakers on speeded colour discrimination. Russian speakers were faster across the boundary than within a category, and English speakers showed no such advantage. The effect was removed by a verbal task, such as rehearsing digits, but not by a spatial task. That pattern fits a role for an online verbal label, not a permanent change in how colours look. An independent re-test later found no speed advantage at that boundary.",
+    "example": "Asked which of two blue squares differs from a third, a Russian speaker is quicker when the squares fall either side of the goluboy/siniy line.",
+    "evidence": {
+      "status": "mixed",
+      "note": "The replication file lists the colour findings as mixed. An independent re-test (Martinovic 2020) found no speed advantage at the Russian boundary.",
+      "findingId": "linguistic-relativity-color"
+    },
+    "origin": "Winawer et al., 2007.",
+    "related": [
+      "linguistic-relativity"
+    ],
+    "lessons": [
+      "03-cognition/w6-l3-does-language-shape-thought"
+    ]
+  },
+  {
+    "id": "mandarin-time-metaphor-effect",
+    "name": "Mandarin vertical time effect",
+    "aka": [
+      "Boroditsky time study",
+      "language and time metaphors"
+    ],
+    "kind": "effect",
+    "category": "thinking-language",
+    "oneLine": "The claim that Mandarin speakers think about time vertically, which independent attempts failed to reproduce.",
+    "explanation": "Boroditsky (2001) reported that Mandarin speakers, whose language uses vertical metaphors for time, responded faster to time statements after vertical spatial primes than English speakers did. The finding became famous as evidence that language shapes thought. Chen (2007) reported four unsuccessful attempts to replicate the experiments and found that Chinese speakers use horizontal time metaphors more often than vertical ones. The library did not read any reply from the original author, so it does not say whether the issue is closed.",
+    "example": "A popular article claims speakers of different languages literally picture time in different directions.",
+    "evidence": {
+      "status": "failed",
+      "note": "Chen (2007) reports four unsuccessful replications. The library did not read any reply from the original author."
+    },
+    "watchFor": "Be cautious about famous single-study claims that language rewires thought.",
+    "origin": "Boroditsky, 2001; challenged by Chen, 2007.",
+    "related": [
+      "linguistic-relativity"
+    ],
+    "lessons": [
+      "03-cognition/w6-l3-does-language-shape-thought"
+    ]
+  },
+  {
+    "id": "number-words-as-cognitive-technology",
+    "name": "Number words as a cognitive technology",
+    "aka": [
+      "Pirahã number studies",
+      "numerical cognition without words"
+    ],
+    "kind": "theory",
+    "category": "thinking-language",
+    "oneLine": "The idea that number words work like a tool that helps people hold exact amounts in mind.",
+    "explanation": "Pirahã, an Amazonian language, has no exact number words. Gordon (2004) found speakers could not reliably handle exact quantities above about three. Frank and colleagues (2008) refined this. Pirahã speakers matched large sets of objects exactly when the objects stayed in view, but were inaccurate when memory was involved. That fits the idea that number words are a cognitive technology: a cultural tool that extends what the mind can do, rather than a requirement for perceiving amounts at all. The results are mixed between the two studies, and whether this is about language or about culture and education is argued.",
+    "example": "Without counting words, you could still match one cup to each person at the table, but hold \"seven\" in mind while walking to another room only roughly.",
+    "evidence": {
+      "status": "mixed",
+      "note": "Frank et al. found exact matching with objects in view, a more favourable result than Gordon's. Another paper is reported to have reproduced Gordon's results, but this was not read. The sample sizes were not confirmed."
+    },
+    "origin": "Gordon, 2004; Frank, Everett, Fedorenko and Gibson, 2008.",
+    "related": [
+      "linguistic-relativity"
+    ],
+    "seeAlso": [
+      "cognitive technology"
+    ],
+    "lessons": [
+      "03-cognition/w6-l3-does-language-shape-thought"
+    ]
+  },
+  {
+    "id": "eskimo-snow-words-claim",
+    "name": "Eskimo snow words claim",
+    "aka": [
+      "hundreds of words for snow"
+    ],
+    "kind": "theory",
+    "category": "thinking-language",
+    "oneLine": "The popular claim that Eskimo languages have hundreds of words for snow, which is exaggerated.",
+    "explanation": "This claim is often used as an example of language shaping thought. The library says it is exaggerated and rests on loose counting. Martin (1986) traced how the claim grew. Pullum (1991) argued that Eskimoan languages have about as many snow roots as English once the counting is done evenly. Estimates for Yupik and Inuit-Inupiaq range from a couple of words to roughly a dozen. The library confirmed this through secondary summaries of those two works, not by reading them.",
+    "example": "A trivia post says Arctic peoples have 100 words for snow, as proof that language changes perception.",
+    "evidence": {
+      "status": "failed",
+      "note": "Two works traced and criticised the claim as exaggerated. The library confirmed this through secondary summaries only."
+    },
+    "watchFor": "Check the counting when a claim says a language has dozens or hundreds of words for something.",
+    "origin": "Traced by Martin (1986) and criticised by Pullum (1991).",
+    "related": [
+      "linguistic-relativity",
+      "linguistic-determinism"
+    ],
+    "lessons": [
+      "03-cognition/w6-l3-does-language-shape-thought"
+    ]
+  },
+  {
+    "id": "classical-view-of-concepts",
+    "name": "Classical view of concepts",
+    "aka": [
+      "definitional view"
+    ],
+    "kind": "theory",
+    "category": "thinking-language",
+    "oneLine": "The oldest theory of concepts: each concept is a definition made of necessary and sufficient features.",
+    "explanation": "A concept is a mental representation of a kind of thing. The category is the set of things in the world it applies to. The classical view says a concept is a definition, such as \"bachelor means unmarried adult male\". It predicts that membership is all-or-none and that every member is an equally good example. Both predictions fail for most everyday categories. People rate some members as better examples than others, and they disagree about borderline cases. Philosophers have long noticed that words like \"game\" resist definition.",
+    "example": "\"Bird\" does not fit well: a robin feels like a bird more than a penguin does, though both count.",
+    "evidence": {
+      "status": "failed",
+      "note": "The library says the predictions of the classical view fail for most everyday categories, though this is an argument built from many findings, not one study. Armstrong and colleagues showed typicality gradients can appear even for well-defined categories."
+    },
+    "related": [
+      "typicality-effect",
+      "prototype-theory",
+      "family-resemblance"
+    ],
+    "lessons": [
+      "03-cognition/w7-l1-concepts-and-categories"
+    ]
+  },
+  {
+    "id": "typicality-effect",
+    "name": "Typicality effect",
+    "aka": [
+      "graded category structure",
+      "fuzzy category boundaries"
+    ],
+    "kind": "effect",
+    "category": "thinking-language",
+    "oneLine": "People consistently judge some members of a category to be better examples than others.",
+    "explanation": "Rosch (1975) showed that people rate a robin as a better example of a bird than a penguin. Typicality predicts how quickly people verify that an item belongs to a category, the order in which they list members, and how strongly they draw conclusions about the whole category. McCloskey and Glucksberg (1978) found that people disagree about borderline items and even change their own answers when asked again later. That points to categories that are graded and not sharply bounded. Armstrong, Gleitman and Gleitman added a twist: even \"odd number\" shows typicality ratings, so typicality alone does not prove that concepts lack definitions. Typicality does not mean truth: a penguin is still a bird.",
+    "example": "Asked \"Is a robin a bird?\" you answer faster than \"Is a penguin a bird?\".",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library found no formal replication project. The paradigm is widely reused. The exact percentages and sample of the McCloskey and Glucksberg study could not be confirmed."
+    },
+    "origin": "Rosch, 1975.",
+    "related": [
+      "prototype-theory",
+      "family-resemblance",
+      "classical-view-of-concepts"
+    ],
+    "lessons": [
+      "03-cognition/w7-l1-concepts-and-categories"
+    ]
+  },
+  {
+    "id": "family-resemblance",
+    "name": "Family resemblance",
+    "aka": [
+      "Rosch and Mervis 1975"
+    ],
+    "kind": "principle",
+    "category": "thinking-language",
+    "oneLine": "Category members overlap in many features, but no single feature need be shared by all of them.",
+    "explanation": "Rosch and Mervis (1975) explained typicality with family resemblance. A typical member shares many features with other members of its category and few with other categories. No one feature has to be shared by all members, just as family members may share a nose or eye colour without all sharing the same one. The more overlap a member has, the more typical it feels. This helps explain why categories without definitions can still hang together. The idea also explains why people rate some members as better examples than others, and why everyday categories are so hard to define.",
+    "example": "Chairs vary in legs, backs and arms, yet they look alike enough to count as a group.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library found no replication project. The idea has been extended conceptually by later work."
+    },
+    "origin": "Rosch and Mervis, 1975.",
+    "related": [
+      "typicality-effect",
+      "prototype-theory"
+    ],
+    "lessons": [
+      "03-cognition/w7-l1-concepts-and-categories"
+    ]
+  },
+  {
+    "id": "prototype-theory",
+    "name": "Prototype theory",
+    "aka": [
+      "prototype view of concepts"
+    ],
+    "kind": "theory",
+    "category": "thinking-language",
+    "oneLine": "You store a summary of the typical member of a category and compare new items to it.",
+    "explanation": "A prototype theory says that you keep a summary of the central tendency of a category, an average or typical case, and judge new things by how close they are to it. A prototype is a summary and not a real example, so it may match no real instance. Exemplar theories give a rival account. Newer models blend both ideas. Ashby and Maddox (2005) review evidence that different brain systems support rule-based and similarity-based category learning. The theory fits the typicality results, because items close to the summary are judged faster and rated as better examples. Its main rival says we store individual cases instead.",
+    "example": "Your idea of a \"typical dog\" is a blend that may not match any single dog you have met.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a concept (or model), not a single empirical finding, and the library records no replication test."
+    },
+    "related": [
+      "exemplar-theory",
+      "typicality-effect",
+      "family-resemblance"
+    ],
+    "lessons": [
+      "03-cognition/w7-l1-concepts-and-categories"
+    ]
+  },
+  {
+    "id": "exemplar-theory",
+    "name": "Exemplar theory",
+    "aka": [
+      "exemplar models of classification"
+    ],
+    "kind": "theory",
+    "category": "thinking-language",
+    "oneLine": "You store individual remembered cases and classify new things by how similar they are to them.",
+    "explanation": "An exemplar theory says that concepts are made of remembered individual examples, not summaries. When you meet something new, you compare it with the cases you remember and classify it by similarity. Exemplar models can capture sensitivity to variability and to specific unusual cases that prototype models cannot, and they fit a lot of laboratory data. Newer models blend prototypes and exemplars. Researchers disagree about whether separate brain systems are needed for rules and for similarity. The two theories differ on variability. A prototype keeps only the average, while stored examples also keep information about how much members differ from one another.",
+    "example": "You decide a strange small animal is a dog because it resembles a particular neighbour's dog you remember.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The library says the models fit many datasets, so it counts them as replicated as models. They are not tested as single experiments."
+    },
+    "origin": "Medin and Schaffer (1978); Nosofsky (1986).",
+    "related": [
+      "prototype-theory",
+      "typicality-effect"
+    ],
+    "lessons": [
+      "03-cognition/w7-l1-concepts-and-categories"
+    ]
+  },
+  {
+    "id": "basic-level-effect",
+    "name": "Basic level of categorisation",
+    "aka": [
+      "basic-level categories",
+      "Rosch 1976"
+    ],
+    "kind": "effect",
+    "category": "thinking-language",
+    "oneLine": "There is a middle level of category, such as \"dog\" or \"chair\", that is the most useful and the first one learned.",
+    "explanation": "Rosch and colleagues (1976) argued that categories have a level of abstraction at which they are most informative and distinct. \"Chair\", \"dog\" and \"car\" sit at that level, in contrast to the broader \"furniture\" or the narrower \"kitchen chair\". Basic-level names are learned first, produced fastest and tied to shared shape and action. The basic level is not the same for everyone. Experts treat finer distinctions as basic. An ornithologist uses \"robin\" or \"sparrow\" where most people say \"bird\". Basic-level names also tend to go with a shared shape and shared actions, which makes the category easy to picture and use.",
+    "example": "You say \"dog\" when you see a dog, and not \"animal\" or \"golden retriever\" unless there is a reason.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library found no formal replication project. The note about experts comes from later literature that was not checked against a specific paper."
+    },
+    "origin": "Rosch, Mervis, Gray, Johnson and Boyes-Braem, 1976.",
+    "related": [
+      "typicality-effect",
+      "prototype-theory"
+    ],
+    "lessons": [
+      "03-cognition/w7-l1-concepts-and-categories"
+    ]
+  },
+  {
+    "id": "ad-hoc-category",
+    "name": "Ad hoc category",
+    "aka": [
+      "goal-derived category"
+    ],
+    "kind": "principle",
+    "category": "thinking-language",
+    "oneLine": "A category made up on the spot to serve a goal, such as \"things to take from a burning house\".",
+    "explanation": "Some categories have no shared features, yet they hang together. \"Things to take out of a burning house\" is coherent because of the goal it serves. People build such categories on the fly. This supports the idea of Murphy and Medin (1985) that categories hang together because of our theories about the world, not just similarity. It shows that concepts are flexible and tied to purpose. Such groups show that similarity alone cannot explain categories, since the members may look nothing alike. Goals can build a category in the moment.",
+    "example": "\"Things to pack for a camping trip\" includes a tent, a torch and a sandwich, with nothing in common but the trip.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a concept (or model), not a single empirical finding, and the library records no replication test."
+    },
+    "origin": "Named by Barsalou in 1983.",
+    "related": [
+      "prototype-theory",
+      "grounded-cognition"
+    ],
+    "lessons": [
+      "03-cognition/w7-l1-concepts-and-categories"
+    ]
+  },
+  {
+    "id": "grounded-cognition",
+    "name": "Grounded cognition",
+    "aka": [
+      "embodied concepts",
+      "grounded concepts"
+    ],
+    "kind": "theory",
+    "category": "thinking-language",
+    "oneLine": "The idea that concepts are reactivations of sensory, motor and emotional states, not abstract symbols.",
+    "explanation": "Barsalou (1999) argued that concepts reuse the states of the body and senses that were active when we met the things in question. Thinking of a lemon would partly reactivate how it looks, feels and tastes. The view is influential but debated. Critics argue that abstract concepts and amodal knowledge cannot be fully reduced to sensory reactivation. It matters because it challenges an older picture in which the mind works with abstract symbols, like words in a dictionary. On the grounded view, understanding a concept partly means re-running the sensory, motor and emotional states linked to it. The debate is about how far this can go for abstract ideas such as justice.",
+    "example": "Thinking about a hammer may partly activate the brain areas used when you grip and swing one.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a debated theory. The library records no replication test for it."
+    },
+    "origin": "Barsalou, 1999.",
+    "related": [
+      "ad-hoc-category",
+      "prototype-theory"
+    ],
+    "seeAlso": [
+      "embodied cognition"
+    ],
+    "lessons": [
+      "03-cognition/w7-l1-concepts-and-categories"
+    ]
+  },
+  {
+    "id": "doing-without-concepts",
+    "name": "Doing without concepts",
+    "aka": [
+      "Machery's eliminativism"
+    ],
+    "kind": "theory",
+    "category": "thinking-language",
+    "oneLine": "The minority view that \"concept\" hides several different kinds of knowledge that should be studied separately.",
+    "explanation": "Machery (2009) argues in his book Doing Without Concepts that what we call concepts is really a mixture of different kinds of knowledge, such as prototypes, exemplars and theories. On his view these should be studied separately and not lumped under one word. It is a minority but serious position. The library confirmed the book's existence and central claim through reviews and the author's summary, but did not read the book. If he is right, asking whether people use prototypes or exemplars is a false choice, because they may use both for different purposes. Most researchers still treat concepts as a single topic.",
+    "example": "Your knowledge of \"dog\" may include a typical image, some remembered dogs and a theory about animals, all stored differently.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical argument, not an empirical finding."
+    },
+    "origin": "Machery, 2009 (Oxford University Press).",
+    "related": [
+      "prototype-theory",
+      "exemplar-theory"
+    ],
+    "lessons": [
+      "03-cognition/w7-l1-concepts-and-categories"
+    ]
+  },
+  {
+    "id": "interleaving-effect",
+    "name": "Interleaving effect",
+    "aka": [
+      "interleaved study",
+      "spacing is the friend of induction",
+      "Kornell and Bjork 2008"
+    ],
+    "kind": "effect",
+    "category": "memory-learning",
+    "oneLine": "Mixing examples of different categories while you study helps you tell them apart later, even though it feels worse.",
+    "explanation": "Kornell and Bjork (2008) had people study paintings by 12 artists, either grouped by artist or mixed together. Later, people classified new paintings by the same artists better after mixed study: 61 percent versus 35 percent correct in one experiment, and 59 versus 36 percent in another. Yet 78 percent of participants in the first experiment said grouping was as good as or better. A meta-analysis found an overall benefit (g = 0.42), larger for paintings (0.67) and negative for word-based materials. The benefit depends on how similar the categories are.",
+    "example": "When learning bird species, shuffle the pictures of different species together instead of studying all the finches first.",
+    "evidence": {
+      "status": "replicated",
+      "note": "A meta-analysis by Brunmair and Richter found an overall positive effect, but with a negative effect for word-based materials. The library read an author manuscript, whose figures may differ slightly from the published version."
+    },
+    "watchFor": "Study methods that feel smooth, such as blocking, can feel better than they work.",
+    "counter": "Mix examples of different categories when you study, and test yourself on new examples.",
+    "origin": "Kornell and Bjork, 2008.",
+    "related": [
+      "illusion-of-competence"
+    ],
+    "seeAlso": [
+      "spacing effect",
+      "desirable difficulties"
+    ],
+    "lessons": [
+      "03-cognition/w7-l1-concepts-and-categories"
+    ]
+  },
+  {
+    "id": "deductive-reasoning",
+    "name": "Deductive reasoning",
+    "aka": [
+      "deduction"
+    ],
+    "kind": "principle",
+    "category": "logic-knowledge",
+    "oneLine": "Drawing conclusions that must be true if the starting statements are true.",
+    "explanation": "Deductive reasoning starts from premises, which are the starting statements, and draws a conclusion that has to be true if the premises are true. If all birds have feathers and a robin is a bird, then a robin has feathers. Inductive reasoning, in contrast, reaches conclusions that are only probably true. Everyday thinking mixes both. Psychologists study how people actually perform on deductive tasks and find that content, beliefs and goals strongly affect performance. A famous test of deduction is the Wason selection task. Another is the study of belief bias in syllogisms. In both, performance falls well short of what logic would allow, which is why psychologists study them.",
+    "example": "All the shops close at 6 and it is 7, so this shop is closed.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a concept, not an empirical finding."
+    },
+    "related": [
+      "inductive-reasoning",
+      "belief-bias",
+      "wason-selection-task"
+    ],
+    "seeAlso": [
+      "validity and soundness"
+    ],
+    "lessons": [
+      "03-cognition/w7-l2-reasoning-and-rationality"
+    ]
+  },
+  {
+    "id": "inductive-reasoning",
+    "name": "Inductive reasoning",
+    "aka": [
+      "induction"
+    ],
+    "kind": "principle",
+    "category": "logic-knowledge",
+    "oneLine": "Drawing conclusions that are probably true from evidence.",
+    "explanation": "Inductive reasoning moves from particular observations to a general conclusion that is likely but not certain. Having seen many white swans you might conclude that all swans are white. Everyday thinking mixes induction with deduction. Category knowledge supports induction: if you know something is a dog, you can predict that it probably barks. Typicality also affects how strongly people draw such conclusions about members of a category. Unlike deduction, induction can never guarantee the conclusion, however much evidence you have. The strength of an inductive conclusion depends on how much and how varied the evidence is.",
+    "example": "Every time you have eaten at a restaurant it has been good, so you expect tonight's meal to be good.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a concept, not an empirical finding."
+    },
+    "related": [
+      "deductive-reasoning",
+      "typicality-effect"
+    ],
+    "lessons": [
+      "03-cognition/w7-l2-reasoning-and-rationality"
+    ]
+  },
+  {
+    "id": "wason-selection-task",
+    "name": "Wason selection task",
+    "aka": [
+      "four-card task",
+      "Wason 1968"
+    ],
+    "kind": "effect",
+    "category": "thinking-language",
+    "oneLine": "A card puzzle in which most people check for confirming cases and miss the card that could break the rule.",
+    "explanation": "Four cards show E, K, 4 and 7. Each has a letter on one side and a number on the other. The rule is that every card with a vowel on one side has an even number on the other. The correct choice is E and 7: E could have an odd number on the back, and 7 could have a vowel on the back. K is irrelevant, and 4 is a trap, because a consonant on its back would not break the rule. In the abstract version, reviews put correct choices below 10 percent. Many people pick E and 4, seeking confirmation and not counterexamples. The library did not confirm Wason's own sample size.",
+    "example": "Told \"if a package is marked fragile, it goes on the top shelf\", people check fragile packages and top-shelf items, but forget to check packages on lower shelves.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The abstract-task failure recurs throughout later literature, according to reviews. This is a judgement, as no formal replication project was located."
+    },
+    "watchFor": "Notice when you only look for evidence that would confirm your idea.",
+    "origin": "Wason, 1968.",
+    "related": [
+      "thematic-materials-effect",
+      "cheater-detection-theory",
+      "rational-analysis-of-the-selection-task"
+    ],
+    "seeAlso": [
+      "confirmation bias",
+      "falsifiability"
+    ],
+    "lessons": [
+      "03-cognition/w7-l2-reasoning-and-rationality"
+    ]
+  },
+  {
+    "id": "thematic-materials-effect",
+    "name": "Thematic materials effect",
+    "aka": [
+      "drinking-age version of the Wason task",
+      "content effect",
+      "Griggs and Cox 1982"
+    ],
+    "kind": "effect",
+    "category": "thinking-language",
+    "oneLine": "People do much better on the card task when the rule is a familiar one about permission, such as drinking age.",
+    "explanation": "Griggs and Cox (1982) used a rule about drinking: \"If a person is drinking beer, they must be over the legal age\". With cards for beer, cola, an older and a younger drinker, about three-quarters of participants chose correctly. The logic is the same as in the abstract task, but performance is much better. The effect needs familiar rules about permission or obligation. Random realistic content does not reliably help. Why it works is disputed. This result showed that the card task is not simply a test of whether people can reason. Familiar content changes what people do with the same logical structure.",
+    "example": "Checking who is drinking beer and what the underage person is drinking is easy, though the same logic with letters and numbers is hard.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The content effect recurs in later work, which is a secondary judgement. The roughly three-quarters figure could not be confirmed, and the interpretation is disputed."
+    },
+    "origin": "Griggs and Cox, 1982.",
+    "related": [
+      "wason-selection-task",
+      "cheater-detection-theory"
+    ],
+    "lessons": [
+      "03-cognition/w7-l2-reasoning-and-rationality"
+    ]
+  },
+  {
+    "id": "cheater-detection-theory",
+    "name": "Cheater detection theory",
+    "aka": [
+      "social contract theory",
+      "Cosmides 1989"
+    ],
+    "kind": "theory",
+    "category": "thinking-language",
+    "oneLine": "The proposal that humans have an evolved mechanism for spotting people who take a benefit without paying the cost.",
+    "explanation": "Cosmides (1989) argued that people do well on the card task when the rule has the form of a social exchange, such as \"if you take the benefit, you must pay the cost\", because of an evolved mechanism for detecting cheaters. Rival explanations say we simply reason well about permissions and obligations, or about familiar, high-stakes situations. The data fit more than one account, so the evolutionary interpretation is contested. It is one of several explanations of why familiar rules help, alongside the idea that people reason well about permissions and obligations. Evolutionary psychologists and pragmatic-schema theorists disagree about which is right.",
+    "example": "\"If you borrow the car, you must fill the tank\" is easy to check for a violation.",
+    "evidence": {
+      "status": "mixed",
+      "note": "The effect of rule content recurs. The evolutionary interpretation is contested. This is the library's judgement of the debate, which it did not re-read."
+    },
+    "origin": "Cosmides, 1989.",
+    "related": [
+      "thematic-materials-effect",
+      "wason-selection-task"
+    ],
+    "seeAlso": [
+      "evolutionary psychology"
+    ],
+    "lessons": [
+      "03-cognition/w7-l2-reasoning-and-rationality"
+    ]
+  },
+  {
+    "id": "rational-analysis-of-the-selection-task",
+    "name": "Rational analysis of the selection task",
+    "aka": [
+      "Oaksford and Chater 1994",
+      "reasoning as probability"
+    ],
+    "kind": "theory",
+    "category": "thinking-language",
+    "oneLine": "The view that picking confirming cards is a sensible way to seek information when the rule's items are rare.",
+    "explanation": "Oaksford and Chater (1994) argued that people are not poor logicians but good information-seekers. If the events named in a rule, such as vowels or even numbers, are rare, then picking the confirming cards is the most informative choice. On this view the \"error\" is a sensible strategy for a different problem than the one the experimenter set. Others defend classical logic as the right standard, with extra assumptions. Whether logic, probability or something else is the right standard is still argued.",
+    "example": "If few things are ravens, checking ravens for the colour black tells you more than checking everything else.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is an influential theory that is still debated. The library records no replication test."
+    },
+    "origin": "Oaksford and Chater, 1994.",
+    "related": [
+      "wason-selection-task",
+      "belief-bias"
+    ],
+    "lessons": [
+      "03-cognition/w7-l2-reasoning-and-rationality"
+    ]
+  },
+  {
+    "id": "mental-models-theory",
+    "name": "Mental models theory",
+    "aka": [
+      "mental models",
+      "Johnson-Laird"
+    ],
+    "kind": "theory",
+    "category": "thinking-language",
+    "oneLine": "People reason by building small internal models of possible situations and checking whether a conclusion holds in them.",
+    "explanation": "Johnson-Laird (2010) proposed that reasoning works by constructing mental models, which are small representations of possible situations, and checking whether a conclusion holds in them. Errors arise because working memory limits how many possibilities can be held in mind. People then consider only the most obvious ones. This gives an account of why reasoning goes wrong without assuming that people have no logic at all. On this view, problems that need you to hold many possibilities in mind at once are harder, because working memory is limited. The theory gives an account of reasoning errors without assuming that people have no logic at all.",
+    "example": "To check \"if it rains the match is off\", you picture a rainy day and a cancelled match, and may forget the case where it does not rain.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library gives no replication status for this theory."
+    },
+    "origin": "Described by Johnson-Laird in 2010.",
+    "related": [
+      "wason-selection-task",
+      "belief-bias"
+    ],
+    "lessons": [
+      "03-cognition/w7-l2-reasoning-and-rationality"
+    ]
+  },
+  {
+    "id": "belief-bias",
+    "name": "Belief bias",
+    "aka": [
+      "logic-versus-belief conflict",
+      "Evans, Barston and Pollard 1983"
+    ],
+    "kind": "bias",
+    "category": "logic-knowledge",
+    "oneLine": "Judging an argument by whether its conclusion sounds believable, not by whether it follows logically.",
+    "explanation": "Evans, Barston and Pollard (1983) gave syllogisms whose conclusions were valid or invalid and believable or unbelievable. People accepted believable conclusions much more readily, even when invalid, and rejected unbelievable ones even when valid. In the commonly cited table, believable conclusions were accepted 89 percent of the time when valid and 71 percent when invalid. Unbelievable ones were accepted 56 percent when valid and only 10 percent when invalid. Some researchers argue that the effect is mainly a response bias, not a difference in reasoning accuracy. A reply disputes that analysis.",
+    "example": "You wave through a weak argument because you already agree with where it ends, and reject a sound one because its conclusion sounds absurd.",
+    "evidence": {
+      "status": "replicated",
+      "note": "Many later studies found belief bias. The interpretation is disputed: Dube and colleagues argue it is mostly response bias, and Klauer and Kellen disputed that. The cell percentages come from a secondary table."
+    },
+    "watchFor": "Check the argument's structure separately from whether you like the conclusion.",
+    "origin": "Evans, Barston and Pollard, 1983.",
+    "related": [
+      "deductive-reasoning",
+      "mental-models-theory",
+      "wason-selection-task"
+    ],
+    "seeAlso": [
+      "confirmation bias",
+      "motivated reasoning"
+    ],
+    "lessons": [
+      "03-cognition/w7-l2-reasoning-and-rationality"
+    ]
+  },
+  {
+    "id": "argumentative-theory-of-reasoning",
+    "name": "Argumentative theory of reasoning",
+    "aka": [
+      "Mercier and Sperber"
+    ],
+    "kind": "theory",
+    "category": "thinking-language",
+    "oneLine": "The proposal that reasoning evolved mainly to make and judge arguments in social settings, not to find truth alone.",
+    "explanation": "Mercier and Sperber (2011) proposed that reasoning evolved mainly to produce arguments that persuade others and to evaluate other people's arguments. This would explain why we are biased when defending our own view and better when judging a stranger's. It would also explain why reasoning in groups can work better than reasoning alone. The target article drew many critical commentaries, and the theory is influential but not settled. If the theory is right, reasoning is better understood as a social tool than as a private search for truth. That would help explain why people defend their own views with great energy.",
+    "example": "You can easily spot the weak point in a colleague's plan but find your own plan convincing.",
+    "evidence": {
+      "status": "disputed",
+      "note": "The library says the target article drew many critical commentaries."
+    },
+    "origin": "Mercier and Sperber, 2011.",
+    "related": [
+      "belief-bias",
+      "wason-selection-task"
+    ],
+    "seeAlso": [
+      "confirmation bias"
+    ],
+    "lessons": [
+      "03-cognition/w7-l2-reasoning-and-rationality"
+    ]
+  },
+  {
+    "id": "problem-space",
+    "name": "Problem space",
+    "aka": [
+      "Newell and Simon problem-solving model"
+    ],
+    "kind": "model",
+    "category": "thinking-language",
+    "oneLine": "The set of all states you can reach from the start of a problem by legal moves.",
+    "explanation": "Newell and Simon (1972) described problem solving as search through a problem space. A problem has a start, a goal and obstacles. The problem space is all the states reachable by legal moves. People rarely search blindly and use heuristics, which are rules of thumb. Two classic ones are hill climbing and means-ends analysis. The framework is foundational in the study of problem solving. The idea made it possible to describe puzzles such as the Tower of Hanoi precisely, and to ask which search strategies people use through them. It is the basis for later work on heuristics.",
+    "example": "In the Tower of Hanoi puzzle every arrangement of the disks is one state in the problem space.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a concept (or model), not a single empirical finding, and the library records no replication test."
+    },
+    "origin": "Newell and Simon, 1972 (book Human Problem Solving).",
+    "related": [
+      "hill-climbing",
+      "means-ends-analysis",
+      "problem-isomorphs-effect"
+    ],
+    "lessons": [
+      "03-cognition/w7-l3-problem-solving-and-insight"
+    ]
+  },
+  {
+    "id": "hill-climbing",
+    "name": "Hill climbing",
+    "aka": [
+      "hill-climbing heuristic"
+    ],
+    "kind": "heuristic",
+    "category": "thinking-language",
+    "oneLine": "Always picking the move that seems to bring you closer to the goal.",
+    "explanation": "Hill climbing is a problem-solving heuristic: at each step, choose the move that appears to reduce the distance to the goal. It is quick and simple, but it fails when you must temporarily move away from the goal. In puzzles such as the Tower of Hanoi, some correct moves look like going backwards, and people find these harder. It is a heuristic, which means a rule of thumb that is usually helpful but can fail. A person using it can get stuck at a point that looks good locally but is not on the best route to the goal. Puzzles that need a step backwards expose the weakness.",
+    "example": "Walking straight toward a lake across a field, you get stuck at a fence and must walk away from the lake to find the gate.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library records no replication test for this idea."
+    },
+    "related": [
+      "means-ends-analysis",
+      "problem-space"
+    ],
+    "lessons": [
+      "03-cognition/w7-l3-problem-solving-and-insight"
+    ]
+  },
+  {
+    "id": "means-ends-analysis",
+    "name": "Means-ends analysis",
+    "aka": [
+      "difference reduction"
+    ],
+    "kind": "heuristic",
+    "category": "thinking-language",
+    "oneLine": "Finding the biggest gap between where you are and your goal, then picking an action that reduces it.",
+    "explanation": "Means-ends analysis is a heuristic from Newell and Simon's work. You compare your current state with the goal, find the biggest difference between them, and pick an action that reduces that difference. If you cannot do that action yet, setting up for it becomes a sub-goal. It is more flexible than pure hill climbing. It works in a loop: compare the current state with the goal, pick the biggest difference, act to reduce it, then compare again. The method often handles puzzles in which a direct move is not yet possible. It is another of the search heuristics Newell and Simon described for moving through a problem space.",
+    "example": "To get to a meeting in another city, you note that distance is the biggest gap, so you book a train, which creates a sub-goal of reaching the station.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library records no replication test for this idea."
+    },
+    "origin": "Part of Newell and Simon's 1972 framework.",
+    "related": [
+      "hill-climbing",
+      "problem-space"
+    ],
+    "lessons": [
+      "03-cognition/w7-l3-problem-solving-and-insight"
+    ]
+  },
+  {
+    "id": "problem-isomorphs-effect",
+    "name": "Problem isomorph effect",
+    "aka": [
+      "Tower of Hanoi isomorphs",
+      "Kotovsky, Hayes and Simon 1985"
+    ],
+    "kind": "effect",
+    "category": "thinking-language",
+    "oneLine": "Puzzles with the same structure but different cover stories can differ a lot in difficulty.",
+    "explanation": "An isomorph is a problem with the same structure as another but a different surface story. Kotovsky, Hayes and Simon (1985) built isomorphs of the Tower of Hanoi, for example monsters passing globes versus a version where objects change size. The difficulty differed substantially between them. This showed that the rules a solver must hold in memory, and not only the abstract structure, determine how hard a problem is. The library could not confirm the size of the difference. The result matters because it means that how hard a problem feels depends on its wording and rules as much as on its logic. Changing the cover story can make a puzzle easier without changing its structure.",
+    "example": "Two logic puzzles built on the same rules, one about monsters and one about sizes, can differ a lot in how long they take.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library found no formal replication. The size of the difference was not confirmed."
+    },
+    "origin": "Kotovsky, Hayes and Simon, 1985.",
+    "related": [
+      "problem-space",
+      "mental-set"
+    ],
+    "lessons": [
+      "03-cognition/w7-l3-problem-solving-and-insight"
+    ]
+  },
+  {
+    "id": "mental-set",
+    "name": "Mental set",
+    "aka": [
+      "problem-solving set"
+    ],
+    "kind": "effect",
+    "category": "thinking-language",
+    "oneLine": "The habit of reusing a method that worked before, even when a better one exists.",
+    "explanation": "A mental set is a habit of applying a method that worked before. It saves effort, but it can stop you seeing a simpler or different route. The two-string problem and similar puzzles are classic cases. Related ideas are functional fixedness and the Einstellung effect, in which a familiar solution blocks a better one. Hints that change how the problem is represented can break the set. Mental sets are useful most of the time, which is why they form. The cost appears when the situation has changed and the old method no longer fits.",
+    "example": "Having solved several puzzles with the same long method, you apply it again to a puzzle that has a one-step answer.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library found no formal replication for the Maier two-string study behind this idea."
+    },
+    "watchFor": "If you keep trying the same approach and it is not working, ask whether you are in a rut.",
+    "counter": "Hints that shift how the problem is represented, drawing diagrams and changing the wording can help.",
+    "origin": "Classic two-string problem by Maier (1931).",
+    "related": [
+      "functional-fixedness",
+      "einstellung-effect",
+      "insight"
+    ],
+    "lessons": [
+      "03-cognition/w7-l3-problem-solving-and-insight"
+    ]
+  },
+  {
+    "id": "functional-fixedness",
+    "name": "Functional fixedness",
+    "aka": [
+      "candle problem",
+      "two-string problem"
+    ],
+    "kind": "effect",
+    "category": "thinking-language",
+    "oneLine": "Seeing an object only in its usual role and so missing another use for it.",
+    "explanation": "Functional fixedness is seeing an object only in its usual role. In the candle problem you must mount a candle on a wall using a box of tacks, and people often fail to see the box as a platform. German and Defeyter (2000) tested children aged 5, 6 and 7. Six- and seven-year-olds were slower to use a box as a support after its container use had been shown, while five-year-olds were immune. This suggests the fixedness develops with experience. It is a by-product of having useful knowledge about objects, not a sign of stupidity.",
+    "example": "You search for a screwdriver and ignore the coin in your pocket that would turn the screw.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library found no formal replication. The sample size of the child study was not confirmed."
+    },
+    "watchFor": "When stuck, list what each object could do besides its normal job.",
+    "origin": "Duncker's candle problem; Maier (1931); German and Defeyter (2000).",
+    "related": [
+      "mental-set",
+      "einstellung-effect",
+      "insight"
+    ],
+    "lessons": [
+      "03-cognition/w7-l3-problem-solving-and-insight"
+    ]
+  },
+  {
+    "id": "insight",
+    "name": "Insight (aha experience)",
+    "aka": [
+      "insight problem",
+      "aha moment",
+      "Metcalfe and Wiebe 1987"
+    ],
+    "kind": "effect",
+    "category": "thinking-language",
+    "oneLine": "Reaching a solution suddenly after being stuck, often with an \"aha\" feeling.",
+    "explanation": "An insight problem is one where the solver reaches an impasse and then reaches the solution suddenly. Metcalfe and Wiebe (1987) had people rate how close they felt every 15 seconds. For insight problems, felt closeness stayed low and then jumped, while for routine problems it climbed steadily. Jung-Beeman and colleagues (2004) used word problems and reported a burst of high-frequency EEG activity and activation in the right anterior superior temporal gyrus just before an insight solution. These samples were small (18 and 19 people). Researchers disagree whether insight is a special process involving restructuring, or uses the same processes as other problems, with the aha feeling a by-product.",
+    "example": "You stare at a riddle for ten minutes and then the answer pops into your head all at once.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library found no replication of Metcalfe and Wiebe, and says the brain findings are suggestive, not decisive. The special-process versus business-as-usual debate is unresolved."
+    },
+    "watchFor": "The aha feeling may reflect a quick, confident solution, not a special route to it.",
+    "related": [
+      "incubation-effect",
+      "mental-set",
+      "functional-fixedness"
+    ],
+    "lessons": [
+      "03-cognition/w7-l3-problem-solving-and-insight",
+      "03-cognition/w9-l1-creativity"
+    ]
+  },
+  {
+    "id": "chunking",
+    "name": "Chunking in expertise",
+    "aka": [
+      "chunk",
+      "chess recall studies",
+      "Chase and Simon 1973"
+    ],
+    "kind": "theory",
+    "category": "thinking-language",
+    "oneLine": "Experts remember meaningful groups of items as single units, which is why they recall real positions so well.",
+    "explanation": "Chase and Simon (1973) showed that chess masters recalled real game positions far better than novices but were no better on random arrangements of pieces. They proposed that experts hold tens of thousands of chunks, which are familiar piece configurations, in long-term memory. Each chunk takes one slot in working memory. Expertise is therefore largely pattern knowledge, not a bigger memory span. Later work found a small but real expert advantage on random positions too. The advantage is specific to the expert's own domain.",
+    "example": "A chess master sees a familiar group of pieces as \"a castled king\", not as five separate pieces.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The real-versus-random pattern recurs in later work, though a small expert advantage with random positions has also been reported. This is a secondary judgement, and the original sample (a master, a Class A player and a beginner) comes from a secondary summary."
+    },
+    "origin": "Chase and Simon, 1973.",
+    "related": [
+      "expert-problem-representation",
+      "deliberate-practice",
+      "einstellung-effect"
+    ],
+    "seeAlso": [
+      "working memory",
+      "Miller's magical number seven"
+    ],
+    "lessons": [
+      "03-cognition/w8-l1-expertise-and-deliberate-practice"
+    ]
+  },
+  {
+    "id": "expert-problem-representation",
+    "name": "Expert problem representation",
+    "aka": [
+      "deep versus surface structure sorting",
+      "Chi, Feltovich and Glaser 1981"
+    ],
+    "kind": "effect",
+    "category": "thinking-language",
+    "oneLine": "Experts group problems by underlying principle, while novices group them by surface features.",
+    "explanation": "Chi, Feltovich and Glaser (1981) asked physics experts and novices to sort problems. Novices grouped them by surface features, such as both involving inclined planes. Experts grouped them by the principle needed, such as conservation of energy. Experts see deep structure. Together with the chunking work, this suggests that expertise is organised, domain-specific knowledge. The study used small groups, and the library could not confirm the size of the expert group. It also suggests why experts solve problems faster: they start from the principle that applies, not from the surface details.",
+    "example": "A novice mechanic sorts faults by which part looks damaged, while an expert sorts them by what caused them.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library found no formal replication. The contrast has been reused in many later studies, which is a secondary judgement."
+    },
+    "origin": "Chi, Feltovich and Glaser, 1981.",
+    "related": [
+      "chunking",
+      "deliberate-practice"
+    ],
+    "lessons": [
+      "03-cognition/w8-l1-expertise-and-deliberate-practice"
+    ]
+  },
+  {
+    "id": "deliberate-practice",
+    "name": "Deliberate practice",
+    "aka": [
+      "10,000-hour rule",
+      "Ericsson, Krampe and Tesch-Romer 1993"
+    ],
+    "kind": "theory",
+    "category": "thinking-language",
+    "oneLine": "Structured, effortful training aimed at specific weaknesses with feedback, proposed as the route to expert skill.",
+    "explanation": "Ericsson and colleagues (1993) studied three groups of 10 violin students in Berlin and reported that the best group had accumulated more solitary practice by age 18, about 7,410 hours against about 5,301 for the good group. The famous \"10,000 hours\" rule is a later popularisation that the library could not trace to a result in the paper. A meta-analysis found that deliberate practice explained about 26 percent of the variance in performance in games, 21 percent in music, 18 percent in sports, 4 percent in education and under 1 percent in professions. A 2019 replication with 39 violinists did not reproduce the core finding. Ericsson disputes how the critics define deliberate practice.",
+    "example": "A pianist who repeats only the hardest bars with a teacher's feedback is practising deliberately, while playing through familiar pieces is not.",
+    "evidence": {
+      "status": "mixed",
+      "note": "The replication file marks the 10,000-hour claim as mixed. The 2019 replication found a substantial but considerably smaller effect than the original.",
+      "findingId": "deliberate-practice-10000"
+    },
+    "watchFor": "Be sceptical of any single number of hours that is said to guarantee expertise.",
+    "origin": "Ericsson, Krampe and Tesch-Romer, 1993.",
+    "related": [
+      "chunking",
+      "expert-intuition-conditions",
+      "einstellung-effect"
+    ],
+    "lessons": [
+      "03-cognition/w8-l1-expertise-and-deliberate-practice"
+    ]
+  },
+  {
+    "id": "expert-intuition-conditions",
+    "name": "Conditions for trustworthy expert intuition",
+    "aka": [
+      "Kahneman and Klein 2009",
+      "failure to disagree"
+    ],
+    "kind": "principle",
+    "category": "thinking-language",
+    "oneLine": "Expert gut judgement is more reliable when the environment is regular and the expert got fast, clear feedback.",
+    "explanation": "Kahneman and Klein (2009) are a sceptic and a believer in expert intuition. They agreed that intuitive judgement is more likely to be reliable when the environment is regular enough to be predictable and the person has had a long chance to learn its regularities through fast, clear feedback. Chess, firefighting and anaesthesiology often qualify. Long-term political or stock forecasting often does not. So experience does not always improve judgement. The paper is notable because the two authors began as opponents on the value of expert intuition. Their agreement is on the conditions for it, not on whether intuition is always good.",
+    "example": "A firefighter's gut feeling about a collapsing floor can be trusted more than a pundit's gut feeling about next year's election.",
+    "evidence": {
+      "status": "mixed",
+      "note": "The replication file marks this as mixed.",
+      "findingId": "expert-intuition-conditions"
+    },
+    "watchFor": "Ask whether the expert works in a field with regular patterns and quick feedback.",
+    "origin": "Kahneman and Klein, 2009.",
+    "related": [
+      "deliberate-practice",
+      "chunking"
+    ],
+    "seeAlso": [
+      "overconfidence"
+    ],
+    "lessons": [
+      "03-cognition/w8-l1-expertise-and-deliberate-practice"
+    ]
+  },
+  {
+    "id": "einstellung-effect",
+    "name": "Einstellung effect",
+    "aka": [
+      "Bilalic, McLeod and Gobet 2008"
+    ],
+    "kind": "effect",
+    "category": "thinking-language",
+    "oneLine": "A familiar solution stops you noticing a better one.",
+    "explanation": "Bilalic, McLeod and Gobet (2008) showed that chess players who found a familiar solution kept looking at it and missed a shorter, better one, even though they believed they were searching for alternatives. Eye tracking showed that attention stayed on the familiar pattern. This is the Einstellung effect. It is a cost of expertise: strong pattern knowledge can also lock thinking onto the first pattern that fits. It is closely related to mental set. It matters for expertise because the same strong pattern knowledge that helps experts solve most problems can block a better solution in the rare problem where the pattern misleads.",
+    "example": "You always take the same route to work and do not notice that a side street is faster.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "An additional study by the same group exists, but the library found no independent replication."
+    },
+    "watchFor": "When you feel sure you have checked all the options, check whether your eyes and attention have stayed on the first answer.",
+    "origin": "Bilalic, McLeod and Gobet, 2008.",
+    "related": [
+      "mental-set",
+      "functional-fixedness",
+      "chunking"
+    ],
+    "lessons": [
+      "03-cognition/w8-l1-expertise-and-deliberate-practice",
+      "03-cognition/w7-l3-problem-solving-and-insight"
+    ]
+  },
+  {
+    "id": "positive-manifold",
+    "name": "Positive manifold",
+    "aka": [
+      "Spearman 1904"
+    ],
+    "kind": "effect",
+    "category": "thinking-language",
+    "oneLine": "Scores on different mental tests tend to correlate positively with each other.",
+    "explanation": "Spearman (1904) noticed that people who do well on one kind of mental test tend to do well on others. This pattern is called the positive manifold. It is one of the most replicated findings in psychology. It led Spearman to propose a common factor, g, plus test-specific skills. What causes the positive manifold is still debated. Without this pattern there would be nothing for g to summarise. The pattern holds across many datasets and many kinds of test. It is a statistical pattern in scores, not a claim about a single organ in the brain.",
+    "example": "A child who is good at vocabulary tests is also, on average, a bit better at number puzzles.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The library calls it one of the most replicated results in psychology. The interpretation of g is disputed."
+    },
+    "origin": "Spearman, 1904.",
+    "related": [
+      "general-intelligence-g",
+      "chc-model"
+    ],
+    "lessons": [
+      "03-cognition/w8-l2-measuring-intelligence"
+    ]
+  },
+  {
+    "id": "general-intelligence-g",
+    "name": "General intelligence (g)",
+    "aka": [
+      "g factor",
+      "Spearman's g"
+    ],
+    "kind": "theory",
+    "category": "thinking-language",
+    "oneLine": "A statistical factor behind the positive correlations among all mental tests.",
+    "explanation": "g is a statistical factor that sits behind the positive correlations among cognitive tests. It is not a single organ or a measured amount of brain. Whether g is one cause or an emergent statistic from many interacting processes is debated. Possible views are a single process such as mental speed, a mixture of many overlapping processes, or a network effect. Carroll (1993) placed g at the top of a three-stratum hierarchy of abilities. IQ tests combine many subtests so that their combined score reflects this shared factor. Test-specific skills add to each individual subtest on top.",
+    "example": "A person's overall IQ score is a rough estimate of their position on g relative to a norm group.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The positive manifold that g summarises is replicated. What g actually is remains debated."
+    },
+    "watchFor": "Be wary of claims that treat g as a single thing in the brain.",
+    "origin": "Proposed by Spearman in 1904.",
+    "related": [
+      "positive-manifold",
+      "chc-model",
+      "fluid-and-crystallised-intelligence"
+    ],
+    "lessons": [
+      "03-cognition/w8-l2-measuring-intelligence"
+    ]
+  },
+  {
+    "id": "fluid-and-crystallised-intelligence",
+    "name": "Fluid and crystallised intelligence",
+    "aka": [
+      "Gf and Gc",
+      "Cattell-Horn theory"
+    ],
+    "kind": "theory",
+    "category": "thinking-language",
+    "oneLine": "Fluid intelligence is reasoning on new problems, and crystallised intelligence is accumulated knowledge and skill.",
+    "explanation": "Fluid intelligence (Gf) is reasoning with new problems, independent of specific knowledge. Crystallised intelligence (Gc) is accumulated knowledge and skills. The distinction comes from Cattell and Horn. It is built into the Cattell-Horn-Carroll model. Researchers still ask whether they are truly separate abilities or two faces of g. Flynn-effect data show larger gains for fluid reasoning than for crystallised knowledge. Carroll's hierarchy places both among the broad abilities in its middle layer. Flynn-effect data show larger gains for fluid reasoning than for crystallised knowledge. Whether the two are separate abilities or two faces of g is still argued.",
+    "example": "Solving a brand-new pattern puzzle uses fluid ability, while knowing the meaning of rare words draws on crystallised ability.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library records no replication test for this distinction as such. Whether the two are separate abilities remains an open question."
+    },
+    "related": [
+      "chc-model",
+      "general-intelligence-g"
+    ],
+    "lessons": [
+      "03-cognition/w8-l2-measuring-intelligence"
+    ]
+  },
+  {
+    "id": "chc-model",
+    "name": "Cattell-Horn-Carroll (CHC) model",
+    "aka": [
+      "three-stratum model",
+      "Carroll 1993"
+    ],
+    "kind": "model",
+    "category": "thinking-language",
+    "oneLine": "A hierarchy of abilities with g at the top, about eight broad abilities beneath it and many narrow skills below.",
+    "explanation": "Carroll (1993) reanalysed hundreds of datasets and proposed a three-stratum model. At the top is g. In the middle are around eight broad abilities, such as fluid reasoning, crystallised knowledge, memory and processing speed. Many narrow skills sit below. The Cattell-Horn-Carroll model merges this structure with the Cattell-Horn distinction between fluid and crystallised intelligence. The broad structure is widely supported. The model keeps g but also gives names to the broad abilities beneath it. Researchers still ask whether fluid and crystallised ability are really separate or two faces of g.",
+    "example": "A test battery with separate scores for reasoning, memory and speed reflects the middle level of this hierarchy.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The library says the broad structure is widely supported."
+    },
+    "origin": "Carroll, 1993.",
+    "related": [
+      "general-intelligence-g",
+      "fluid-and-crystallised-intelligence",
+      "positive-manifold"
+    ],
+    "lessons": [
+      "03-cognition/w8-l2-measuring-intelligence"
+    ]
+  },
+  {
+    "id": "reliability",
+    "name": "Reliability",
+    "aka": [
+      "test reliability"
+    ],
+    "kind": "principle",
+    "category": "research-methods",
+    "oneLine": "How consistent a measure is: the same person gets similar scores when retested, and the items hang together.",
+    "explanation": "A test is reliable if it gives consistent results. A person who is tested twice should score similarly, and the items on one test should agree with each other. Full-scale scores on well-made modern IQ tests are highly reliable. Very short tests or single puzzles are not. Reliability is necessary but not enough: a measure can be consistent and still not measure what it claims to measure. The library notes that very short tests or single puzzles are not reliable, which is why full-scale scores from many subtests are used. A test also needs validity before its scores mean anything.",
+    "example": "A bathroom scale that gives 70 kg, then 70.1 kg, then 69.9 kg is reliable. One that gives 60, 75, then 68 is not.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a measurement concept, not an empirical finding."
+    },
+    "related": [
+      "validity",
+      "predictive-validity"
+    ],
+    "lessons": [
+      "03-cognition/w8-l2-measuring-intelligence"
+    ]
+  },
+  {
+    "id": "validity",
+    "name": "Validity",
+    "aka": [
+      "test validity"
+    ],
+    "kind": "principle",
+    "category": "research-methods",
+    "oneLine": "Whether a test measures what it claims to and predicts what it should.",
+    "explanation": "A test is valid if it measures what it claims to measure and predicts what it should. A reliable test can still be invalid. A norm group is the reference sample against which scores are compared. An IQ score is a relative position in that group, conventionally with a mean of 100 and a standard deviation of 15. An IQ of 130 is roughly the top 2 percent. Predictive validity is one kind of validity, described separately. Researchers check validity by asking whether scores relate to things they should, and whether they predict later outcomes. A good test needs to be both reliable and valid.",
+    "example": "A thermometer can give very consistent readings and still be miscalibrated, so it is reliable but not valid.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a measurement concept, not an empirical finding."
+    },
+    "related": [
+      "reliability",
+      "predictive-validity",
+      "range-restriction"
+    ],
+    "lessons": [
+      "03-cognition/w8-l2-measuring-intelligence"
+    ]
+  },
+  {
+    "id": "predictive-validity",
+    "name": "Predictive validity of IQ",
+    "aka": [
+      "IQ and life outcomes"
+    ],
+    "kind": "effect",
+    "category": "thinking-language",
+    "oneLine": "IQ test scores predict later school, job and life outcomes, though how strongly is debated for some outcomes.",
+    "explanation": "Predictive validity is the correlation between a test score and a later outcome. Deary and colleagues (2007) followed over 70,000 English children and reported a correlation of .81 (latent) between general ability at 11 and exam results at 16. Strenze (2007) found corrected correlations of .56 with education, .43 with occupation and .20 with income across all studies. Schmidt and Hunter (1998) estimated about .51 for job performance. Sackett and colleagues (2022) argued older corrections were too large and revised the general cognitive ability figure to .31. These are averages with wide scatter.",
+    "example": "Two applicants with different test scores are, on average, expected to differ somewhat in job performance, but many individuals will not fit.",
+    "evidence": {
+      "status": "mixed",
+      "note": "Broad prediction of education and work has been found by several meta-analyses. The size of the job-performance validity is disputed after the 2022 revision, and the library found no formal replication project."
+    },
+    "watchFor": "A correlation is an average. It does not tell you the outcome for one person.",
+    "origin": "Strenze (2007); Schmidt and Hunter (1998); Sackett et al. (2022).",
+    "related": [
+      "validity",
+      "range-restriction",
+      "reliability"
+    ],
+    "lessons": [
+      "03-cognition/w8-l2-measuring-intelligence"
+    ]
+  },
+  {
+    "id": "range-restriction",
+    "name": "Range restriction",
+    "aka": [
+      "restricted range"
+    ],
+    "kind": "principle",
+    "category": "research-methods",
+    "oneLine": "A sample covering only part of a variable's range makes correlations look smaller than they are.",
+    "explanation": "Range restriction is a statistical problem. If a sample covers only part of the range of a variable, for example only people who were already hired, the correlation between that variable and an outcome shrinks. Researchers apply corrections for it. Sackett and colleagues (2022) argued that the corrections used in older meta-analyses of job selection were too large, which is why revised validity estimates are lower. It also shows why a correlation measured in a narrow group can understate how strong a relationship really is in the wider population. The disagreement is over how much to correct, not whether the problem exists.",
+    "example": "If a company only hires people with high test scores, the test will seem to predict job performance poorly among those hired.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a statistical concept. How large the corrections should be is disputed."
+    },
+    "related": [
+      "predictive-validity",
+      "validity"
+    ],
+    "lessons": [
+      "03-cognition/w8-l2-measuring-intelligence"
+    ]
+  },
+  {
+    "id": "heritability",
+    "name": "Heritability",
+    "aka": [
+      "heritability of intelligence"
+    ],
+    "kind": "principle",
+    "category": "brain-body",
+    "oneLine": "The share of differences between people in one population that is linked to genetic differences.",
+    "explanation": "Heritability is the share of the differences between people in a particular population, in a particular environment, that is associated with genetic differences. It is not the share of one person's trait caused by genes. It is not fixed. It says nothing about how much a trait can be changed by the environment. High heritability within a group does not explain differences between groups. Plomin and Deary (2015) report that heritability of intelligence rises with age and that much environmental influence is not shared by siblings.",
+    "example": "Height is highly heritable, yet average height has risen over generations as nutrition improved.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a concept and a statistic. Empirical results about it vary by study and population."
+    },
+    "watchFor": "Be wary when \"heritable\" is used to mean \"fixed\" or \"cannot be changed\".",
+    "related": [
+      "rising-heritability-of-iq-with-age",
+      "gene-by-environment-interaction",
+      "polygenic-score",
+      "flynn-effect"
+    ],
+    "seeAlso": [
+      "twin studies"
+    ],
+    "lessons": [
+      "03-cognition/w8-l3-origins-and-controversies-of-intelligence"
+    ]
+  },
+  {
+    "id": "rising-heritability-of-iq-with-age",
+    "name": "Rising heritability of IQ with age",
+    "aka": [
+      "Plomin and Deary 2015"
+    ],
+    "kind": "effect",
+    "category": "brain-body",
+    "oneLine": "Estimated heritability of intelligence is lower in infancy and higher in later adulthood.",
+    "explanation": "Plomin and Deary (2015) summarise five findings. One is that the heritability of intelligence rises with age, from about 20 percent in infancy to perhaps 80 percent in later adulthood, according to their abstract. Estimates vary by study. Another is that much of the environmental influence is not shared by siblings in the same family. This can seem surprising, but heritability is a statement about a population at one time, not about how fixed a trait is. This pattern also helps explain how high heritability and large environmental change can both be true. The Flynn effect shows environments pushing scores upward across generations even though heritability within a generation is high.",
+    "example": "Twins are more alike in IQ at 60 than at 6 months, according to the pattern the library reports.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The replication file records this as replicated.",
+      "findingId": "iq-heritability-age"
+    },
+    "related": [
+      "heritability",
+      "gene-by-environment-interaction"
+    ],
+    "lessons": [
+      "03-cognition/w8-l3-origins-and-controversies-of-intelligence"
+    ]
+  },
+  {
+    "id": "gwas",
+    "name": "Genome-wide association study (GWAS)",
+    "aka": [
+      "GWAS"
+    ],
+    "kind": "technique",
+    "category": "brain-body",
+    "oneLine": "A method that scans many genetic variants across many people to find links to a trait.",
+    "explanation": "A genome-wide association study scans many genetic variants for links to a trait. For intelligence, a large study of 269,867 people (Savage et al. 2018) identified 205 associated regions, 190 of them new, and 1,016 genes. Each variant has a tiny effect, so intelligence is highly polygenic, meaning influenced by very many genes. The library notes that single candidate genes for intelligence have failed to hold up. The library notes that these studies found many variants, each of tiny effect, which is why explanations of intelligence based on single genes failed. A later score that adds up many variants is called a polygenic score.",
+    "example": "Researchers compare genetic data from hundreds of thousands of people with their test scores to find variants that go with higher scores.",
+    "evidence": {
+      "status": "replicated",
+      "note": "Polygenicity is consistent across large studies, which is the library's judgement. Single candidate genes for IQ failed to hold up."
+    },
+    "origin": "Savage et al., 2018 (intelligence GWAS).",
+    "related": [
+      "polygenic-score",
+      "heritability"
+    ],
+    "seeAlso": [
+      "candidate gene studies"
+    ],
+    "lessons": [
+      "03-cognition/w8-l3-origins-and-controversies-of-intelligence"
+    ]
+  },
+  {
+    "id": "polygenic-score",
+    "name": "Polygenic score",
+    "aka": [
+      "polygenic index"
+    ],
+    "kind": "technique",
+    "category": "brain-body",
+    "oneLine": "A sum of many small genetic effects used to predict a trait.",
+    "explanation": "A polygenic score adds up the small effects of many genetic variants to predict a trait. For intelligence the library reports that such a score explains only a few percent of the differences, up to 5.2 percent, which is far below twin-based heritability estimates. That gap is only partly understood. Scores are population-specific and predictive power for individuals is modest. The library notes that twin-based estimates of heritability are higher than what polygenic scores explain. This puzzle, often called missing heritability, is only partly understood.",
+    "example": "A score built from thousands of variants gives only a rough prediction of a person's educational attainment.",
+    "evidence": {
+      "status": "mixed",
+      "note": "The replication file marks genetic scores for educational attainment as mixed. The 5.2 percent figure for intelligence comes from a secondary source.",
+      "findingId": "education-gwas-polygenic"
+    },
+    "related": [
+      "gwas",
+      "heritability"
+    ],
+    "lessons": [
+      "03-cognition/w8-l3-origins-and-controversies-of-intelligence"
+    ]
+  },
+  {
+    "id": "gene-by-environment-interaction",
+    "name": "Gene-by-environment interaction",
+    "aka": [
+      "gene by socioeconomic status interaction",
+      "Turkheimer 2003"
+    ],
+    "kind": "effect",
+    "category": "brain-body",
+    "oneLine": "The effect of genes on a trait can differ between environments.",
+    "explanation": "Turkheimer and colleagues (2003) reported in a US twin sample that heritability of IQ was lower in poorer families. A meta-analysis (Tucker-Drob and Bates 2016) found moderately sized gene-by-socioeconomic-status effects in US studies but zero or reversed effects in Western Europe and Australia, where social policies make schooling and health care more uniform. So the same trait can show different heritability in different societies. The finding warns against treating a heritability figure as a fixed property of a trait. It depends on the society and conditions in which it is measured.",
+    "example": "The same genetic tendency for high reading skill may show up more strongly in a country where every child has good schooling.",
+    "evidence": {
+      "status": "mixed",
+      "note": "The effect replicates in the US but not consistently elsewhere, according to the 2016 meta-analysis."
+    },
+    "related": [
+      "heritability",
+      "flynn-effect"
+    ],
+    "lessons": [
+      "03-cognition/w8-l3-origins-and-controversies-of-intelligence"
+    ]
+  },
+  {
+    "id": "flynn-effect",
+    "name": "Flynn effect",
+    "aka": [
+      "rising IQ scores",
+      "Flynn 1987"
+    ],
+    "kind": "effect",
+    "category": "thinking-language",
+    "oneLine": "IQ test scores rose steadily from one generation to the next across the 20th century.",
+    "explanation": "Flynn (1987) documented large IQ gains over generations in 14 nations. A meta-analysis of 271 samples, almost 4 million people and 31 countries (1909 to 2013) found average gains of about 0.28 full-scale IQ points per year. Gains were larger for fluid reasoning (0.41) and spatial ability (0.30) than for crystallised knowledge (0.21), larger for adults than children, and smaller in recent decades. In several countries gains have slowed or reversed. Norwegian data show that both the rise and the decline happen within families, so the cause is environmental.",
+    "example": "A person who scored 100 on a test in 1950 would score well above 100 on a modern norm if tested today.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The replication file records it as replicated, and the 271-sample meta-analysis supports it.",
+      "findingId": "flynn-effect"
+    },
+    "origin": "Flynn, 1987; Pietschnig and Voracek, 2015; Bratsberg and Rogeberg, 2018.",
+    "related": [
+      "heritability",
+      "gene-by-environment-interaction"
+    ],
+    "lessons": [
+      "03-cognition/w8-l3-origins-and-controversies-of-intelligence"
+    ]
+  },
+  {
+    "id": "stereotype-threat",
+    "name": "Stereotype threat",
+    "aka": [
+      "Steele and Aronson 1995"
+    ],
+    "kind": "effect",
+    "category": "social-perception",
+    "oneLine": "Worry about confirming a negative stereotype may lower test performance.",
+    "explanation": "Steele and Aronson (1995) reported that Black students scored lower on a verbal test when it was presented as diagnostic of ability, with differences shrinking when it was not. The idea spread widely. Flore and Wicherts (2015) meta-analysed 47 effect sizes for girls and maths and found a mean effect of -0.22 plus signs of publication bias, and called for a large replication. The library says effects are real in some lab settings but much smaller than early papers suggested, and the size, conditions and generality are still debated.",
+    "example": "A student told that a test shows whether girls are good at maths feels extra pressure and scores a little lower.",
+    "evidence": {
+      "status": "mixed",
+      "note": "The replication file says the effect is real in some lab settings but smaller than early papers suggested and probably inflated by publication bias.",
+      "findingId": "stereotype-threat"
+    },
+    "watchFor": "Be careful of claims that a single brief message changes test scores by large amounts.",
+    "origin": "Steele and Aronson, 1995.",
+    "related": [
+      "publication-bias",
+      "predictive-validity"
+    ],
+    "seeAlso": [
+      "stereotyping"
+    ],
+    "lessons": [
+      "03-cognition/w8-l3-origins-and-controversies-of-intelligence"
+    ]
+  },
+  {
+    "id": "multiple-intelligences",
+    "name": "Multiple intelligences",
+    "aka": [
+      "Gardner's theory"
+    ],
+    "kind": "theory",
+    "category": "thinking-language",
+    "oneLine": "Gardner's proposal that there are several independent kinds of intelligence, such as musical and interpersonal.",
+    "explanation": "Gardner (1983) proposed several independent intelligences, such as musical, bodily-kinaesthetic and interpersonal. The idea is popular in education. Waterhouse (2006) argued in a critical review that it lacks empirical support: the proposed intelligences correlate with each other, which suggests g, and there is no good test showing they are independent. They may be better thought of as talents. The library says neither multiple intelligences nor learning styles is well supported as a basis for teaching. Because the theory is so popular in schools, the gap between its popularity and its evidence is often pointed out. The library treats the proposed intelligences as talents, not as independent kinds of intelligence.",
+    "example": "A teacher plans lessons around each pupil's \"type\" of intelligence.",
+    "evidence": {
+      "status": "disputed",
+      "note": "Waterhouse's review is critical, not a replication, and the library did not read it in full."
+    },
+    "origin": "Gardner, 1983.",
+    "related": [
+      "general-intelligence-g",
+      "learning-styles"
+    ],
+    "lessons": [
+      "03-cognition/w8-l3-origins-and-controversies-of-intelligence"
+    ]
+  },
+  {
+    "id": "learning-styles",
+    "name": "Learning styles",
+    "aka": [
+      "learning styles matching"
+    ],
+    "kind": "theory",
+    "category": "memory-learning",
+    "oneLine": "The idea that teaching to a person's preferred style, such as visual or auditory, improves learning.",
+    "explanation": "The learning styles idea says that people learn better when material is matched to their preferred style. The library lists this as a popular misconception. Neither learning styles nor multiple intelligences is well supported as a basis for teaching. Better-supported methods, such as practice testing and spaced practice, work for most learners. The library lists the idea next to multiple intelligences as a claim that many people believe but that has little support. People may have preferences, but matching teaching to them has not been shown to help.",
+    "example": "A school labels a child as a visual learner and gives only diagrams.",
+    "evidence": {
+      "status": "failed",
+      "note": "The replication file records that teaching to a person's learning style does not improve learning.",
+      "findingId": "learning-styles"
+    },
+    "watchFor": "Be sceptical of any programme that sorts learners into types and teaches each differently.",
+    "related": [
+      "multiple-intelligences"
+    ],
+    "seeAlso": [
+      "retrieval practice",
+      "spacing effect"
+    ],
+    "lessons": [
+      "03-cognition/w8-l3-origins-and-controversies-of-intelligence"
+    ]
+  },
+  {
+    "id": "brain-training-transfer",
+    "name": "Brain training and far transfer",
+    "aka": [
+      "working-memory training",
+      "far transfer"
+    ],
+    "kind": "effect",
+    "category": "memory-learning",
+    "oneLine": "People improve at the trained tasks, but there is little convincing evidence that brain-training games improve everyday thinking.",
+    "explanation": "Simons and colleagues (2016) reviewed the evidence for commercial brain-training programs. People get better at the trained tasks, but there is little convincing evidence of improvement in everyday cognition. Far transfer means improvement on tasks quite different from the trained ones. A meta-analysis of working-memory training (Melby-Lervag, Redick and Hulme 2016) found no convincing improvement in far-transfer measures such as non-verbal ability or reading. The distinction matters: getting better at a puzzle is not the same as getting generally smarter. The library says this is consistent with null results for far transfer across several reviews.",
+    "example": "After weeks of a phone memory game you are quicker at that game, but no better at remembering names.",
+    "evidence": {
+      "status": "failed",
+      "note": "The replication file records that working-memory training does not raise general intelligence.",
+      "findingId": "brain-training-transfer"
+    },
+    "watchFor": "Check whether an advert measures improvement on the trained game only.",
+    "origin": "Simons et al., 2016.",
+    "related": [
+      "learning-styles",
+      "multiple-intelligences"
+    ],
+    "lessons": [
+      "03-cognition/w8-l3-origins-and-controversies-of-intelligence"
+    ]
+  },
+  {
+    "id": "education-and-iq",
+    "name": "Education raises IQ scores",
+    "aka": [
+      "Ritchie and Tucker-Drob 2018"
+    ],
+    "kind": "effect",
+    "category": "thinking-language",
+    "oneLine": "Each extra year of schooling appears to raise IQ-type scores by a few points.",
+    "explanation": "A meta-analysis of quasi-experimental studies (142 effect sizes from 42 datasets and over 600,000 participants) found that each extra year of education increases IQ-type scores by roughly 1 to 5 points. This is evidence that IQ is not simply fixed. The designs vary, so the effect is plausible but moderate and uncertain in size. Evidence for lasting effects on everyday cognition is less clear. It sits alongside the Flynn effect as evidence for environmental influence on IQ, and against the idea that scores are fixed at birth. IQ is stable in rank order across life, but it can shift with education, health and environment.",
+    "example": "Pupils who stay in school an extra year score slightly higher on a reasoning test than similar pupils who left.",
+    "evidence": {
+      "status": "mixed",
+      "note": "The library calls it mixed because the quasi-experimental designs vary."
+    },
+    "origin": "Ritchie and Tucker-Drob, 2018.",
+    "related": [
+      "flynn-effect",
+      "heritability"
+    ],
+    "lessons": [
+      "03-cognition/w8-l2-measuring-intelligence"
+    ]
+  },
+  {
+    "id": "publication-bias",
+    "name": "Publication bias",
+    "aka": [
+      "file-drawer problem"
+    ],
+    "kind": "bias",
+    "category": "research-methods",
+    "oneLine": "Significant results are published more often than null ones, which makes the published record look stronger than it is.",
+    "explanation": "Publication bias is the tendency for studies with significant results to be published more than studies with null results. It makes effects look larger and more certain. In the intelligence lessons it appears in the stereotype threat literature, where Flore and Wicherts found signs of it in a meta-analysis of 47 effect sizes. The replication file records that almost all published psychology studies report positive results. One consequence is that a literature can contain many positive results for an effect that is small or absent. Flore and Wicherts called for a large replication of stereotype threat for this reason.",
+    "example": "Ten labs test an idea and only the two that found an effect publish.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The replication file records that almost all published psychology studies find positive results.",
+      "findingId": "publication-bias-positive-results"
+    },
+    "watchFor": "Be careful with an effect that rests on small studies with only positive results.",
+    "related": [
+      "stereotype-threat"
+    ],
+    "seeAlso": [
+      "p-hacking",
+      "replication crisis"
+    ],
+    "lessons": [
+      "03-cognition/w8-l3-origins-and-controversies-of-intelligence"
+    ]
+  },
+  {
+    "id": "divergent-thinking",
+    "name": "Divergent thinking",
+    "aka": [
+      "Guilford's divergent thinking"
+    ],
+    "kind": "principle",
+    "category": "thinking-language",
+    "oneLine": "Generating many possible answers to an open question.",
+    "explanation": "Guilford (1950) called for the scientific study of creativity and separated divergent thinking from convergent thinking. Divergent thinking means generating many possible answers to an open question. Tasks such as the Alternate Uses Task score it for fluency, flexibility and originality. Real creative work uses both kinds, alternating between generating and evaluating. Divergent-thinking scores correlate only modestly with real-world creative achievement, so researchers question whether it is the right measure. Because fluency inflates other scores, researchers who just count ideas can be misled. Silvia and colleagues showed that having raters judge each person's best two ideas gives more reliable and valid scores.",
+    "example": "Listing as many things as you can do with a paperclip.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a concept. Silvia and colleagues showed that how the tests are scored matters."
+    },
+    "origin": "Guilford, 1950.",
+    "related": [
+      "convergent-thinking",
+      "alternate-uses-task",
+      "remote-associates-test"
+    ],
+    "lessons": [
+      "03-cognition/w9-l1-creativity"
+    ]
+  },
+  {
+    "id": "convergent-thinking",
+    "name": "Convergent thinking",
+    "kind": "principle",
+    "category": "thinking-language",
+    "oneLine": "Finding the single best answer to a problem.",
+    "explanation": "Convergent thinking means narrowing down to the single best answer, as when you solve a puzzle that has one solution. It contrasts with divergent thinking, which opens up many possible answers. Real creative work alternates between the two: generating ideas, then evaluating them. The Remote Associates Test is a convergent task. In the Remote Associates Test, for example, there is one linking word to find. Creativity researchers treat convergent and divergent thinking as two halves of a cycle. The goal is to evaluate and select, not to produce many options.",
+    "example": "Working out which word links \"cottage\", \"swiss\" and \"cake\".",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a concept, not an empirical finding."
+    },
+    "related": [
+      "divergent-thinking",
+      "remote-associates-test"
+    ],
+    "lessons": [
+      "03-cognition/w9-l1-creativity"
+    ]
+  },
+  {
+    "id": "alternate-uses-task",
+    "name": "Alternate Uses Task",
+    "aka": [
+      "Unusual Uses Task",
+      "fluency, flexibility and originality"
+    ],
+    "kind": "technique",
+    "category": "thinking-language",
+    "oneLine": "A test that asks for as many uses as possible for an everyday object.",
+    "explanation": "The Alternate Uses Task asks people to think of as many uses as possible for an object such as a brick. Answers are scored for fluency (how many), flexibility (how many categories) and originality (how rare). Silvia and colleagues (2008) showed that having raters judge each person's best two ideas gives more reliable and valid scores than just counting, because fluency inflates other scores. The library could not confirm the study's sample size. Counting ideas alone rewards people who write a lot, which is why raters look at the quality of each person's best answers instead.",
+    "example": "How many ways can you use a newspaper?",
+    "evidence": {
+      "status": "replicated",
+      "note": "The library says top-two scoring is widely used in later studies, which is a secondary judgement."
+    },
+    "origin": "Scoring work by Silvia et al., 2008.",
+    "related": [
+      "divergent-thinking",
+      "remote-associates-test"
+    ],
+    "lessons": [
+      "03-cognition/w9-l1-creativity"
+    ]
+  },
+  {
+    "id": "remote-associates-test",
+    "name": "Remote Associates Test",
+    "aka": [
+      "RAT"
+    ],
+    "kind": "technique",
+    "category": "thinking-language",
+    "oneLine": "A test where you find a fourth word that links three given words.",
+    "explanation": "Mednick (1962) proposed that creative thinking involves linking remote ideas. The Remote Associates Test gives three words, for example \"cottage, swiss, cake\", and asks for a fourth word that links them, here \"cheese\". It tests convergent associative thinking and is easy to score. Jung-Beeman and colleagues used compound versions of it to study insight. Mednick's idea was that creative people are better at linking ideas that are far apart in meaning. The test turns that idea into a puzzle with one correct answer.",
+    "example": "\"Pine, crab, sauce\": the linking word is \"apple\".",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a test, not an empirical finding."
+    },
+    "origin": "Mednick, 1962.",
+    "related": [
+      "convergent-thinking",
+      "divergent-thinking",
+      "insight"
+    ],
+    "lessons": [
+      "03-cognition/w9-l1-creativity"
+    ]
+  },
+  {
+    "id": "four-c-model",
+    "name": "Four C model of creativity",
+    "aka": [
+      "mini-c, little-c, Pro-c, Big-C"
+    ],
+    "kind": "model",
+    "category": "thinking-language",
+    "oneLine": "Creativity comes at four levels: personal insight, everyday, professional and eminent.",
+    "explanation": "Kaufman and Beghetto (2009) proposed four levels. Mini-c is personal insight in learning. Little-c is everyday creativity. Pro-c is professional-level creativity. Big-C is eminent, historical creativity. Most research uses little-c, and conclusions may not transfer to Big-C. The four levels remind us that results from laboratory tasks measuring little-c creativity, such as listing uses for a brick, may not tell us how eminent work in science or art comes about. They also let researchers count everyday and learning-related creativity as real creativity.",
+    "example": "Inventing a new recipe is little-c, while changing how a field works is Big-C.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a concept (or model), not a single empirical finding, and the library records no replication test."
+    },
+    "origin": "Kaufman and Beghetto, 2009.",
+    "related": [
+      "divergent-thinking",
+      "creativity-crisis"
+    ],
+    "lessons": [
+      "03-cognition/w9-l1-creativity"
+    ]
+  },
+  {
+    "id": "wallas-four-stage-model",
+    "name": "Wallas four-stage model of creativity",
+    "aka": [
+      "preparation, incubation, illumination, verification"
+    ],
+    "kind": "model",
+    "category": "thinking-language",
+    "oneLine": "A model in which creative work moves through preparation, incubation, illumination and verification.",
+    "explanation": "Wallas (1926) proposed four stages. In preparation you work on the problem. In incubation you set it aside. In illumination the idea arrives. In verification you check it. The model fits the idea that sudden insights follow preparation and often benefit from time away. The library treats the incubation stage as having mixed evidence. It is a descriptive model from 1926 and has not been tested as one claim. Later research has tested parts of it, especially the incubation stage, with mixed results. The four labels remain a common way to talk about creative work.",
+    "example": "A writer researches a chapter, takes a walk, suddenly sees how it should open, then rewrites to test it.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a concept (or model), not a single empirical finding, and the library records no replication test."
+    },
+    "origin": "Wallas, 1926.",
+    "related": [
+      "incubation-effect",
+      "insight"
+    ],
+    "lessons": [
+      "03-cognition/w9-l1-creativity"
+    ]
+  },
+  {
+    "id": "incubation-effect",
+    "name": "Incubation effect",
+    "aka": [
+      "taking a break from a problem",
+      "Sio and Ormerod 2009"
+    ],
+    "kind": "effect",
+    "category": "thinking-language",
+    "oneLine": "A break from a problem may help you solve it later, depending on the kind of break and problem.",
+    "explanation": "Sio and Ormerod (2009) meta-analysed experiments on incubation and found a positive effect on problem solving. It was larger for divergent-thinking tasks than for insight tasks, larger with longer preparation, and smaller when the break was mentally demanding. Baird and colleagues (2012, 145 participants) found that an undemanding break task improved uniqueness scores on problems seen before, while demanding tasks, rest or no break did not, and nothing helped on new problems. Researchers disagree whether incubation involves unconscious processing or simply lets you forget misleading approaches and refresh attention.",
+    "example": "You stop working on a puzzle, do the washing up, and the answer comes to you later.",
+    "evidence": {
+      "status": "mixed",
+      "note": "The library calls the meta-analysis mixed because the experiments disagree. Baird et al. is recorded as not tested, with no replication found."
+    },
+    "counter": "An undemanding task during a break seemed to help most in the library's evidence.",
+    "origin": "Stages described by Wallas (1926); reviewed by Sio and Ormerod (2009).",
+    "related": [
+      "insight",
+      "wallas-four-stage-model"
+    ],
+    "seeAlso": [
+      "mind wandering"
+    ],
+    "lessons": [
+      "03-cognition/w9-l1-creativity",
+      "03-cognition/w7-l3-problem-solving-and-insight"
+    ]
+  },
+  {
+    "id": "production-blocking",
+    "name": "Production blocking in brainstorming",
+    "aka": [
+      "brainstorming productivity loss",
+      "nominal group"
+    ],
+    "kind": "effect",
+    "category": "social-influence",
+    "oneLine": "In a group only one person can talk at a time, so groups produce fewer ideas than the same people working alone.",
+    "explanation": "Group brainstorming is widely believed to boost creativity. Diehl and Stroebe (1987) found that people brainstorming alone produced more ideas than the same number in a group, partly because only one person can speak at a time. This is production blocking. A meta-analysis by Mullen, Johnson and Salas (1991) confirmed that real groups produce less in both quantity and quality than a nominal group, which is the same number of individuals working alone. Brainstorming alone first and then sharing works better.",
+    "example": "In a meeting, you forget your idea while waiting for someone else to finish speaking.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The library calls the group brainstorming deficit one of the most consistent findings in group psychology, supported by Mullen et al. and Diehl and Stroebe."
+    },
+    "counter": "Have people generate ideas alone first, then share and evaluate together.",
+    "origin": "Diehl and Stroebe, 1987; Mullen, Johnson and Salas, 1991.",
+    "related": [
+      "divergent-thinking",
+      "four-c-model"
+    ],
+    "seeAlso": [
+      "social loafing",
+      "groupthink"
+    ],
+    "lessons": [
+      "03-cognition/w9-l1-creativity"
+    ]
+  },
+  {
+    "id": "threshold-hypothesis",
+    "name": "Threshold hypothesis",
+    "aka": [
+      "IQ 120 threshold for creativity"
+    ],
+    "kind": "theory",
+    "category": "thinking-language",
+    "oneLine": "The idea that intelligence matters for creativity only up to a point, often put at IQ 120.",
+    "explanation": "The threshold hypothesis says that intelligence matters for creativity up to about IQ 120, and matters less after that. Jauk and colleagues (2013, 297 participants) found a threshold for creative potential, around 100 IQ points for a lenient originality criterion and around 120 for a demanding one, but none for creative achievement, which kept gaining from higher intelligence. A later study by Weiss and colleagues (2020, samples of 456 and 438) found no evidence of a threshold and argued the hypothesis should be abandoned.",
+    "example": "The claim that anyone above IQ 120 is no more creative than anyone else above 120 is a threshold claim.",
+    "evidence": {
+      "status": "disputed",
+      "note": "The library says one study found thresholds only for creative potential and a later two-sample study found none."
+    },
+    "related": [
+      "divergent-thinking",
+      "creativity-crisis"
+    ],
+    "lessons": [
+      "03-cognition/w9-l1-creativity"
+    ]
+  },
+  {
+    "id": "creativity-crisis",
+    "name": "Creativity crisis",
+    "aka": [
+      "Kim 2011",
+      "decline in Torrance scores"
+    ],
+    "kind": "effect",
+    "category": "thinking-language",
+    "oneLine": "The claim that scores on creative-thinking tests have fallen since 1990, which critics dispute.",
+    "explanation": "Kim (2011) analysed six normative samples of the Torrance Tests (272,599 people) and reported that creative-thinking scores had stayed static or fallen from sixth grade. They had fallen significantly since 1990 even as IQ scores rose, with the largest decline among children from kindergarten to third grade. Kim used raw subscale scores because she judged the published standard scores not comparable across norming samples. The claim is widely cited, but Baer (2011) challenged the validity of the Torrance Tests. The library read his short reply but not a re-analysis.",
+    "example": "A news story says children are less creative than their parents were.",
+    "evidence": {
+      "status": "disputed",
+      "note": "Baer (2011) challenges the validity of the Torrance Tests. The library did not read a re-analysis of the norming samples."
+    },
+    "origin": "Kim, 2011.",
+    "related": [
+      "threshold-hypothesis",
+      "four-c-model"
+    ],
+    "lessons": [
+      "03-cognition/w9-l1-creativity"
+    ]
+  },
+  {
+    "id": "intrinsic-motivation-principle-of-creativity",
+    "name": "Intrinsic motivation and creativity",
+    "aka": [
+      "Amabile 1985"
+    ],
+    "kind": "principle",
+    "category": "emotion-motivation",
+    "oneLine": "Focusing on external rewards can reduce creativity, though not under every condition.",
+    "explanation": "Amabile (1985) reported that undergraduate writers who were prompted to focus on extrinsic reasons for writing wrote less creative poems than those who focused on intrinsic reasons. Hennessey and Amabile (2010) review the broader literature, in which extrinsic rewards can undermine creativity under some conditions but not all. The idea is related to the overjustification effect, in which rewards can undermine intrinsic motivation. The library says the effect on creativity depends on conditions, so it should not be taken as a universal law.",
+    "example": "A writer paid per word starts producing more but duller work.",
+    "evidence": {
+      "status": "mixed",
+      "note": "The library says the evidence is mixed, based on the Hennessey and Amabile review."
+    },
+    "origin": "Amabile, 1985.",
+    "related": [
+      "divergent-thinking"
+    ],
+    "seeAlso": [
+      "overjustification effect"
+    ],
+    "lessons": [
+      "03-cognition/w9-l1-creativity"
+    ]
+  },
+  {
+    "id": "cognitive-unconscious",
+    "name": "Cognitive unconscious",
+    "aka": [
+      "unconscious processing",
+      "Kihlstrom 1987"
+    ],
+    "kind": "theory",
+    "category": "self-knowledge",
+    "oneLine": "Much mental processing, such as parsing speech or recognising faces, happens outside awareness.",
+    "explanation": "Freud's unconscious holds repressed wishes and conflicts, and its empirical status is weak. The cognitive unconscious is more modest and better supported. A large amount of mental processing, such as parsing speech, recognising faces and learning statistical regularities, occurs outside awareness, and only the results reach consciousness. The evidence supports a large backstage of perception, memory retrieval, grammar and habit. It does not support stronger claims that the unconscious reasons better than conscious thought, or that hidden words steer behaviour powerfully. Kouider and Dehaene take a cautious view of its richness, while Hassin argues for a more expansive one.",
+    "example": "You understand a spoken sentence instantly without being aware of the grammar work your brain did.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a broad framework. Individual claims inside it vary: blindsight and implicit learning are replicated, while the unconscious thought advantage failed."
+    },
+    "origin": "Described by Kihlstrom in 1987.",
+    "related": [
+      "blindsight",
+      "subliminal-priming",
+      "implicit-learning",
+      "unconscious-thought-advantage"
+    ],
+    "seeAlso": [
+      "Freud's unconscious"
+    ],
+    "lessons": [
+      "03-cognition/w9-l2-what-the-unconscious-can-and-cannot-do"
+    ]
+  },
+  {
+    "id": "blindsight",
+    "name": "Blindsight",
+    "aka": [
+      "Weiskrantz 1974",
+      "patient D.B."
+    ],
+    "kind": "effect",
+    "category": "attention-perception",
+    "oneLine": "Some people with visual cortex damage report seeing nothing in part of their view yet can still point to things there.",
+    "explanation": "Weiskrantz and colleagues (1974) described a patient with damage to primary visual cortex who denied seeing in part of his visual field but could point to and discriminate stimuli there above chance. Later work reported the same in other patients. The effect is real. What is debated is whether such patients have no conscious vision at all or only a degraded, hard-to-report one. It does not mean people see without seeing. It means they can respond to stimuli they report not seeing.",
+    "example": "Asked to guess whether a light was on the left or right of the blind area, the patient is right far more often than chance.",
+    "evidence": {
+      "status": "replicated",
+      "note": "Blindsight has been reported in other patients, which is a general-literature judgement the library did not check against specific papers. The degree of awareness is disputed."
+    },
+    "related": [
+      "cognitive-unconscious",
+      "subliminal-priming"
+    ],
+    "lessons": [
+      "03-cognition/w9-l2-what-the-unconscious-can-and-cannot-do"
+    ]
+  },
+  {
+    "id": "subliminal-priming",
+    "name": "Subliminal priming",
+    "aka": [
+      "masked priming",
+      "masking"
+    ],
+    "kind": "effect",
+    "category": "self-knowledge",
+    "oneLine": "A stimulus presented below the threshold of awareness can still speed up responses to related items.",
+    "explanation": "In masking experiments, a word is flashed briefly and covered by another stimulus so that the viewer cannot report it. It can still speed responses to related words. Kouider and Dehaene (2007) reviewed the evidence and concluded that a masked word or digit can influence perceptual, lexical and semantic processing, but that brain activation is often attenuated compared with conscious presentation. Reaching consciousness needs both enough stimulus strength and top-down attention. Newell and Shanks (2014) argued that many claims of unconscious influence on decisions fail to rule out conscious awareness. Proving a stimulus was truly unseen is hard, because subjective and objective measures give different answers.",
+    "example": "A word flashed for a fraction of a second and then hidden makes you faster to recognise a related word, though you could not say what the first word was.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library treats the Kouider and Dehaene review as a review, not a single claim. Stronger real-world claims about subliminal influence are weak (see subliminal advertising)."
+    },
+    "related": [
+      "cognitive-unconscious",
+      "subliminal-advertising",
+      "elderly-priming-effect"
+    ],
+    "lessons": [
+      "03-cognition/w9-l2-what-the-unconscious-can-and-cannot-do"
+    ]
+  },
+  {
+    "id": "subliminal-advertising",
+    "name": "Subliminal advertising",
+    "aka": [
+      "subliminal messages"
+    ],
+    "kind": "effect",
+    "category": "persuasion-manipulation",
+    "oneLine": "The claim that hidden messages can steer what people buy, which the evidence does not support.",
+    "explanation": "A common belief is that hidden messages in adverts control purchases. The library says the evidence is weak, and effects where they occur are small and brief. Subliminal priming in the laboratory is real, but it does not scale to controlling what people buy. The replication file records that subliminal messages do not manipulate consumer behaviour. The belief is old and common, but the lab effects that do exist concern very fast, tiny shifts in responses to related words. They are not commands that bend choices. Careful reviews found that many claims of unconscious influence on decisions do not rule out conscious awareness.",
+    "example": "A rumour says a film flashed a single frame telling people to buy a drink and sales soared.",
+    "evidence": {
+      "status": "failed",
+      "note": "The replication file records that subliminal messages do not manipulate consumer behaviour.",
+      "findingId": "subliminal-advertising"
+    },
+    "watchFor": "Be sceptical of any story where a hidden cue moves behaviour a lot.",
+    "related": [
+      "subliminal-priming",
+      "elderly-priming-effect"
+    ],
+    "lessons": [
+      "03-cognition/w9-l2-what-the-unconscious-can-and-cannot-do"
+    ]
+  },
+  {
+    "id": "implicit-learning",
+    "name": "Implicit learning",
+    "aka": [
+      "artificial grammar learning",
+      "Reber 1967"
+    ],
+    "kind": "effect",
+    "category": "memory-learning",
+    "oneLine": "People pick up patterns without being able to say what the rules are.",
+    "explanation": "Reber (1967) showed that people exposed to strings of letters generated by an artificial grammar later classified new strings as grammatical or not at above-chance rates, without being able to state the rules. Whether the knowledge is truly unconscious, or just hard to put into words, is still argued. The learning itself is robust. Here, implicit means learned without awareness of what was learned. The strings in the experiments followed a hidden rule system. Participants could sense which new strings fitted without being able to describe any rule, which is why the result is often cited in work on the cognitive unconscious.",
+    "example": "You sense that a sentence in a language you speak \"sounds wrong\" without being able to name the rule.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The library says many studies reproduce implicit learning, while the degree of unawareness is disputed."
+    },
+    "origin": "Reber, 1967.",
+    "related": [
+      "cognitive-unconscious",
+      "subliminal-priming"
+    ],
+    "seeAlso": [
+      "statistical learning"
+    ],
+    "lessons": [
+      "03-cognition/w9-l2-what-the-unconscious-can-and-cannot-do"
+    ]
+  },
+  {
+    "id": "unconscious-thought-advantage",
+    "name": "Unconscious thought advantage",
+    "aka": [
+      "Dijksterhuis and Nordgren 2006",
+      "deliberation-without-attention"
+    ],
+    "kind": "effect",
+    "category": "decision-choice",
+    "oneLine": "The claim that distraction improves complex decisions because the unconscious weighs the options, which did not replicate.",
+    "explanation": "Dijksterhuis and Nordgren (2006) proposed that for complex decisions with many options, a period of distraction lets unconscious thought weigh the options better than deliberate thought does. It was popular for a few years. A meta-analysis combined with a large replication attempt (N = 399) found no reliable advantage, and found that earlier positive reports came from underpowered studies. The claim is not supported. Gut decisions on complex choices are not shown to beat deliberate thinking. The failure is a good example of how a popular idea can rest on small studies. The meta-analysis found that earlier positive reports were confined to underpowered studies, which are studies with too few participants to give reliable results.",
+    "example": "The advice \"sleep on it and let your unconscious choose the best flat\" rests on this claim.",
+    "evidence": {
+      "status": "failed",
+      "note": "Nieuwenstein and colleagues (2015) found no reliable advantage in a meta-analysis and a replication using conditions judged optimal for the effect. This idea is not in the library's replication file."
+    },
+    "watchFor": "Be cautious of advice to trust a gut feel on complicated multi-factor decisions.",
+    "origin": "Dijksterhuis and Nordgren, 2006.",
+    "related": [
+      "cognitive-unconscious"
+    ],
+    "seeAlso": [
+      "decision making"
+    ],
+    "lessons": [
+      "03-cognition/w9-l2-what-the-unconscious-can-and-cannot-do"
+    ]
+  },
+  {
+    "id": "elderly-priming-effect",
+    "name": "Elderly priming effect",
+    "aka": [
+      "Bargh elderly-words study",
+      "behavioural priming"
+    ],
+    "kind": "effect",
+    "category": "self-knowledge",
+    "oneLine": "The claim that reading words about old age makes people walk slower, which a careful replication did not find.",
+    "explanation": "In 1996, Bargh and colleagues reported that people primed with words related to the elderly walked more slowly. Doyen and colleagues (2012) tried to replicate it with automated timing and a larger sample, and did not find the effect. They found a slowdown only when experimenters had been led to expect it, which suggests expectancy effects. The replication file says the original effect looks like experimenter expectation and not a real priming effect. It became a landmark in the replication debate.",
+    "example": "A textbook says that unscrambling sentences about old age makes students leave the lab more slowly.",
+    "evidence": {
+      "status": "failed",
+      "note": "The replication file records that the walking-speed effect did not hold up when timing was done by sensors.",
+      "findingId": "bargh1996-elderly-priming"
+    },
+    "watchFor": "Be sceptical of claims that a subtle word or image changes behaviour a lot.",
+    "origin": "Bargh et al., 1996; replication attempt by Doyen et al., 2012.",
+    "related": [
+      "subliminal-priming",
+      "subliminal-advertising",
+      "cognitive-unconscious"
+    ],
+    "seeAlso": [
+      "social priming",
+      "demand characteristics"
+    ],
+    "lessons": [
+      "03-cognition/w9-l2-what-the-unconscious-can-and-cannot-do"
+    ]
+  },
+  {
+    "id": "introspection",
+    "name": "Introspection",
+    "aka": [
+      "telling more than we can know",
+      "Nisbett and Wilson 1977"
+    ],
+    "kind": "technique",
+    "category": "self-knowledge",
+    "oneLine": "Looking inward and reporting on your own mental states, which is good for current contents but poor for causes.",
+    "explanation": "Introspection means looking inward and reporting on your mental states. Wundt relied on trained introspection, and behaviourists later rejected it. Nisbett and Wilson (1977) reviewed experiments in which people's explanations of their own behaviour were wrong or missing. In one study, shoppers chose among four identical items and picked the right-most item far more often, yet none mentioned position and they denied it when asked. Later researchers said this overstated the case. Today's accepted view is that introspection is reasonably good for current contents, such as what you are thinking about or feeling, and poor for the causes and processes behind your behaviour. Treat self-explanations as hypotheses, not facts.",
+    "example": "You can say that you feel nervous now, but your explanation of why you chose one job over another may be a story.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library records no replication test for the Nisbett and Wilson claims. The sample size was not confirmed."
+    },
+    "watchFor": "When you explain why you did something, ask whether you actually saw the cause or constructed a plausible one.",
+    "counter": "Use behaviour, experiments and measurement alongside reports.",
+    "origin": "Nisbett and Wilson, 1977.",
+    "related": [
+      "confabulation",
+      "choice-blindness"
+    ],
+    "seeAlso": [
+      "behaviourism"
+    ],
+    "lessons": [
+      "03-cognition/w9-l3-introspection-and-its-limits"
+    ]
+  },
+  {
+    "id": "confabulation",
+    "name": "Confabulation",
+    "aka": [
+      "post hoc explanation"
+    ],
+    "kind": "effect",
+    "category": "self-knowledge",
+    "oneLine": "Sincerely giving a made-up explanation for your own behaviour.",
+    "explanation": "Confabulation is sincerely giving an explanation for your behaviour that is made up, without knowing it. It is not lying: participants really believe their explanations. In the stockings study described by Nisbett and Wilson, people picked the right-most item but gave reasons about quality. Choice blindness studies show people justifying a choice they did not make. The library describes this as people building explanations from general theories, not from access to the real causes. The mistake is not lying or foolishness. It shows that people do not always have access to the processes that produce their choices, and that they build their explanations from general theories instead.",
+    "example": "A shopper says the fabric felt softer, when the real driver was position on the table.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library records no replication test for this as a general claim. Choice blindness is a related result with conceptual replications."
+    },
+    "watchFor": "Be alert to fluent, confident explanations of your own reasons. Sincerity does not make them correct.",
+    "origin": "Nisbett and Wilson, 1977; Johansson et al., 2005.",
+    "related": [
+      "introspection",
+      "choice-blindness"
+    ],
+    "lessons": [
+      "03-cognition/w9-l3-introspection-and-its-limits"
+    ]
+  },
+  {
+    "id": "choice-blindness",
+    "name": "Choice blindness",
+    "aka": [
+      "Johansson 2005",
+      "face swap study"
+    ],
+    "kind": "effect",
+    "category": "self-knowledge",
+    "oneLine": "People often fail to notice that their choice was secretly swapped, and then justify the one they did not pick.",
+    "explanation": "Johansson and colleagues (2005) showed participants pairs of face photos, had them pick the more attractive one, then used sleight of hand to hand them the other photo and asked why they chose it. In most manipulated trials the swap went unnoticed, and participants gave detailed reasons for the face they had not chosen. A secondary description reports 120 participants and 15 face pairs, and that no more than about a third of swaps were detected. Authors read this as showing that stated reasons can be constructed after the fact. Some critics suggest the faces may be easily confused, and the authors disagree.",
+    "example": "A friend is handed the wrong photo and confidently explains why they \"preferred\" it.",
+    "evidence": {
+      "status": "replicated",
+      "note": "Other labs have reproduced it conceptually (Sauerland et al. 2016; Wang et al. 2017). The library found no formal replication project, and the idea is not in the replication file."
+    },
+    "origin": "Johansson et al., 2005.",
+    "related": [
+      "confabulation",
+      "introspection",
+      "change-blindness"
+    ],
+    "lessons": [
+      "03-cognition/w9-l3-introspection-and-its-limits"
+    ]
+  },
+  {
+    "id": "inattentional-blindness",
+    "name": "Inattentional blindness",
+    "aka": [
+      "invisible gorilla",
+      "Simons and Chabris 1999"
+    ],
+    "kind": "effect",
+    "category": "attention-perception",
+    "oneLine": "You can fail to see an obvious thing in plain view when your attention is on something else.",
+    "explanation": "Simons and Chabris (1999) had people watch a video of two teams passing basketballs and count the passes by one team. About half did not notice a person in a gorilla suit walking through the scene and beating their chest. Seeing needs attention, not just open eyes. Drew, Vo and Wolfe (2013) found that 83 percent of 24 radiologists searching for lung nodules missed a gorilla image about 48 times the size of an average nodule, and eye tracking showed most of those who missed it had looked straight at it. The sample sizes come from secondary descriptions for the first study.",
+    "example": "You drive past a cyclist you swear was not there because you were looking for a road sign.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The replication file records it as replicated, but also marks the evidence as not read. The radiologist study is a single expert sample with no independent replication found.",
+      "findingId": "inattentional-blindness"
+    },
+    "watchFor": "Remember that being sure you would have noticed is not evidence you would have.",
+    "origin": "Simons and Chabris, 1999.",
+    "related": [
+      "change-blindness",
+      "attentional-blink"
+    ],
+    "seeAlso": [
+      "selective attention"
+    ],
+    "lessons": [
+      "03-cognition/w9-l3-introspection-and-its-limits"
+    ]
+  },
+  {
+    "id": "change-blindness",
+    "name": "Change blindness",
+    "aka": [
+      "flicker method",
+      "Rensink, O'Regan and Clark 1997"
+    ],
+    "kind": "effect",
+    "category": "attention-perception",
+    "oneLine": "People often fail to notice large changes in a scene, especially when attention is elsewhere.",
+    "explanation": "Rensink, O'Regan and Clark (1997) used a flicker method in which an original scene and a changed version alternate with brief blank screens. Observers often needed many cycles to spot obvious changes, especially when the change was not of central interest. We do not store a detailed photo-like copy of the scene. We sample what we attend to, and we report a sense of richness that detailed tests do not support. People are surprised how much they miss. Together with inattentional blindness, it shows that we are poor at knowing what we are not noticing. This is one reason the library links these results to metacognition, the topic of week 10.",
+    "example": "A film continuity error, such as a prop changing between shots, goes unnoticed by most viewers.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The replication file records it as replicated, and the library calls the paradigm robust.",
+      "findingId": "change-blindness"
+    },
+    "related": [
+      "inattentional-blindness",
+      "choice-blindness"
+    ],
+    "lessons": [
+      "03-cognition/w9-l3-introspection-and-its-limits"
+    ]
+  },
+  {
+    "id": "access-and-phenomenal-consciousness",
+    "name": "Access and phenomenal consciousness",
+    "aka": [
+      "access consciousness",
+      "phenomenal consciousness"
+    ],
+    "kind": "theory",
+    "category": "philosophy-of-mind",
+    "oneLine": "Access consciousness is information available for report and action, while phenomenal consciousness is what an experience is like.",
+    "explanation": "Philosophers distinguish access consciousness from phenomenal consciousness. Access consciousness means information is available for reasoning, report and control of action. Phenomenal consciousness is what it is like to have the experience. Whether the two can come apart is a live debate and drives many of the disagreements in consciousness science. Different theories answer differently. Global workspace theory ties experience to broad availability of information, while recurrent processing theory separates experience from access. The distinction matters because it decides what a theory must explain. If experience and access always go together, explaining access is enough. If they can come apart, a theory of experience needs something more.",
+    "example": "You may have a visual experience of a whole room but be able to report only a few objects in it.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a conceptual distinction, not an empirical finding."
+    },
+    "related": [
+      "neural-correlates-of-consciousness",
+      "global-neuronal-workspace-theory",
+      "recurrent-processing-theory"
+    ],
+    "seeAlso": [
+      "hard problem of consciousness"
+    ],
+    "lessons": [
+      "03-cognition/w10-l1-the-science-of-consciousness"
+    ]
+  },
+  {
+    "id": "contrastive-method",
+    "name": "Contrastive method",
+    "aka": [
+      "masking, binocular rivalry and the attentional blink"
+    ],
+    "kind": "technique",
+    "category": "research-methods",
+    "oneLine": "Comparing the same stimulus when it is consciously seen and when it is not, to find what differs in the brain.",
+    "explanation": "Experience cannot be measured directly. So scientists compare situations where the same stimulus is consciously perceived or not, then ask what differs in the brain. Examples are masking, in which a flashed picture is hidden by a following pattern; binocular rivalry, in which different images to each eye make perception alternate; and the attentional blink, in which a second target is missed if it follows the first closely. A difficulty is that reports confound experience with the act of reporting. No-report designs try to separate them.",
+    "example": "Showing the same picture to someone twice, once visible and once masked, and comparing brain scans.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a research method, not an empirical finding."
+    },
+    "related": [
+      "binocular-rivalry",
+      "attentional-blink",
+      "neural-correlates-of-consciousness"
+    ],
+    "lessons": [
+      "03-cognition/w10-l1-the-science-of-consciousness"
+    ]
+  },
+  {
+    "id": "binocular-rivalry",
+    "name": "Binocular rivalry",
+    "kind": "effect",
+    "category": "attention-perception",
+    "oneLine": "When each eye sees a different image, what you perceive flips back and forth between them.",
+    "explanation": "In binocular rivalry, a different image is shown to each eye. You do not see a blend. Perception alternates between the two images although the stimulus stays the same. Because experience changes while the input does not, it is a useful tool for studying consciousness in the contrastive method. Researchers can track which image a person sees at each moment and look for brain activity that follows the experience instead of the stimulus. This is the logic of the contrastive method, which asks what differs when the same input is seen or unseen.",
+    "example": "Wearing special glasses that show a face to one eye and a house to the other, you see the face, then the house, then the face again.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library describes it as a tool and records no replication test."
+    },
+    "related": [
+      "contrastive-method",
+      "attentional-blink"
+    ],
+    "lessons": [
+      "03-cognition/w10-l1-the-science-of-consciousness"
+    ]
+  },
+  {
+    "id": "attentional-blink",
+    "name": "Attentional blink",
+    "kind": "effect",
+    "category": "attention-perception",
+    "oneLine": "You often miss a second target that appears just after a first one.",
+    "explanation": "In the attentional blink, a second target is missed if it follows the first one closely in a fast stream of items. Researchers use it to study consciousness. Sergent and Dehaene (2004) found that during the blink people used a visibility scale in an all-or-none way, which supports the idea that perception ignites suddenly. Overgaard and colleagues (2006) compared report methods and argued for a more graded account. Researchers use it to ask whether visibility is graded or all-or-none, and the library notes that the answer depends on how visibility is measured.",
+    "example": "In a rapid stream of letters, you spot a red one and then miss the next letter that appears a moment later.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library records no replication test for the blink itself. The all-or-none interpretation is mixed."
+    },
+    "related": [
+      "contrastive-method",
+      "all-or-none-awareness",
+      "binocular-rivalry"
+    ],
+    "lessons": [
+      "03-cognition/w10-l1-the-science-of-consciousness"
+    ]
+  },
+  {
+    "id": "all-or-none-awareness",
+    "name": "All-or-none awareness",
+    "aka": [
+      "Sergent and Dehaene 2004",
+      "graded versus all-or-none consciousness"
+    ],
+    "kind": "effect",
+    "category": "philosophy-of-mind",
+    "oneLine": "The claim that a stimulus is either fully seen or not seen, with few in-between states.",
+    "explanation": "Sergent and Dehaene (2004) found that, during the attentional blink, people used a visibility scale in an all-or-none way. A word was either seen or not, with few intermediate ratings. This supports theories in which perception ignites suddenly. Overgaard and colleagues (2006) compared report methods and argued for a more graded account. The result seems to depend on how visibility is measured, so the question is open. If perception is all-or-none, theories with a sudden ignition, such as global neuronal workspace theory, gain support. If awareness is graded, they need revising. The disagreement is partly about method.",
+    "example": "You either notice a word flash by or you do not, and rarely feel you half saw it.",
+    "evidence": {
+      "status": "mixed",
+      "note": "Overgaard et al. (2006) compared report methods and favoured a more graded account."
+    },
+    "origin": "Sergent and Dehaene, 2004.",
+    "related": [
+      "attentional-blink",
+      "global-neuronal-workspace-theory"
+    ],
+    "lessons": [
+      "03-cognition/w10-l1-the-science-of-consciousness"
+    ]
+  },
+  {
+    "id": "neural-correlates-of-consciousness",
+    "name": "Neural correlates of consciousness (NCC)",
+    "aka": [
+      "NCC",
+      "posterior hot zone"
+    ],
+    "kind": "theory",
+    "category": "philosophy-of-mind",
+    "oneLine": "The minimal brain mechanism that is enough for a particular conscious experience.",
+    "explanation": "Koch and colleagues (2016) define a neural correlate of consciousness as the minimal neural mechanism jointly sufficient for a specific conscious experience. They review evidence pointing to the back of the cerebral cortex, called the posterior hot zone, as important for experiences. The prefrontal cortex may matter more for reporting them. This remains contested because reports confound experience with the act of reporting. No-report designs try to separate them. Some say consciousness is the prefrontal cortex, which the library says is a misconception.",
+    "example": "Finding the brain activity that appears whenever you see a face, and not when the face is masked.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a research programme, not a single empirical claim. The role of frontal and posterior regions is still contested."
+    },
+    "origin": "Definition from Koch et al., 2016.",
+    "related": [
+      "contrastive-method",
+      "global-neuronal-workspace-theory",
+      "integrated-information-theory"
+    ],
+    "lessons": [
+      "03-cognition/w10-l1-the-science-of-consciousness"
+    ]
+  },
+  {
+    "id": "global-neuronal-workspace-theory",
+    "name": "Global neuronal workspace theory",
+    "aka": [
+      "GNW",
+      "ignition",
+      "global workspace theory"
+    ],
+    "kind": "theory",
+    "category": "philosophy-of-mind",
+    "oneLine": "Consciousness is information broadcast widely across the brain in a sudden burst of activity called ignition.",
+    "explanation": "Dehaene and Changeux (2011) propose that a stimulus becomes conscious when its information is broadcast across a network of neurons, especially in the frontal and parietal cortex, in a sudden, self-sustaining ignition about a third of a second after it appears. On this view consciousness is information made globally available to many brain systems. Baars proposed the earlier psychological version in 1988. In the 2025 adversarial test with 256 participants, the results fit some predictions of each theory and substantially challenged key claims of both.",
+    "example": "A word you notice can be spoken, remembered and used in a decision, because it has been broadcast to many systems.",
+    "evidence": {
+      "status": "disputed",
+      "note": "The replication file marks the competing predictions of this theory and integrated information theory as disputed. The 2025 Cogitate test partly supported and partly challenged it.",
+      "findingId": "global-workspace-vs-iit"
+    },
+    "origin": "Dehaene and Changeux, 2011; earlier version by Baars in 1988.",
+    "related": [
+      "integrated-information-theory",
+      "recurrent-processing-theory",
+      "adversarial-collaboration"
+    ],
+    "lessons": [
+      "03-cognition/w10-l1-the-science-of-consciousness"
+    ]
+  },
+  {
+    "id": "recurrent-processing-theory",
+    "name": "Recurrent processing theory",
+    "aka": [
+      "Lamme's theory"
+    ],
+    "kind": "theory",
+    "category": "philosophy-of-mind",
+    "oneLine": "Consciousness arises when sensory brain areas pass feedback signals back and forth, even without frontal broadcast.",
+    "explanation": "Lamme (2006) proposes that consciousness arises when sensory areas engage in recurrent processing, which means feedback loops, even if the information is not broadcast to the frontal cortex. This separates experience from access. It is one of many theories, along with higher-order theories. There is no consensus theory of consciousness. On this theory a stimulus can be experienced when early sensory areas keep talking to each other, even if the frontal areas that support report are not involved. It contrasts with global neuronal workspace theory, which ties experience to broad broadcast.",
+    "example": "On this view you might have a visual experience of a scene before you are able to report any of it.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library records no replication test for this theory."
+    },
+    "origin": "Lamme, 2006.",
+    "related": [
+      "global-neuronal-workspace-theory",
+      "integrated-information-theory"
+    ],
+    "lessons": [
+      "03-cognition/w10-l1-the-science-of-consciousness"
+    ]
+  },
+  {
+    "id": "integrated-information-theory",
+    "name": "Integrated information theory (IIT)",
+    "aka": [
+      "IIT",
+      "phi"
+    ],
+    "kind": "theory",
+    "category": "philosophy-of-mind",
+    "oneLine": "Consciousness corresponds to the amount of integrated cause-effect structure in a physical system.",
+    "explanation": "Tononi and colleagues (2016) start from axioms about experience and propose that consciousness corresponds to the amount and structure of integrated cause-effect information in a physical system, measured as phi. IIT predicts that the posterior cortex supports consciousness and that some simple, highly integrated systems could be conscious. It is very controversial. A public letter posted on PsyArXiv in September 2023 and signed by more than 100 scholars labelled it pseudoscience, and others, including Seth, objected to that label. Some regard it as ambitious, others as untestable. The 2025 test substantially challenged some key claims of IIT.",
+    "example": "IIT says a system with rich feedback connections could be more conscious than a larger system with none.",
+    "evidence": {
+      "status": "disputed",
+      "note": "The replication file marks the competing predictions of this theory and global workspace theory as disputed. The 2025 Cogitate test challenged key claims of both.",
+      "findingId": "global-workspace-vs-iit"
+    },
+    "origin": "Tononi et al., 2016.",
+    "related": [
+      "global-neuronal-workspace-theory",
+      "recurrent-processing-theory",
+      "adversarial-collaboration"
+    ],
+    "lessons": [
+      "03-cognition/w10-l1-the-science-of-consciousness"
+    ]
+  },
+  {
+    "id": "adversarial-collaboration",
+    "name": "Adversarial collaboration",
+    "aka": [
+      "Cogitate consortium"
+    ],
+    "kind": "technique",
+    "category": "research-methods",
+    "oneLine": "Rival researchers agree in advance on a test whose results would count against each of their theories.",
+    "explanation": "Melloni and colleagues (2021) describe a method in which proponents of rival theories agree beforehand on predictions that would count against each theory. The first large test, by the Cogitate consortium (2025), preregistered contrasting predictions of global workspace theory and integrated information theory. It used 256 participants with fMRI, MEG and intracranial EEG. The results partly supported each theory and substantially challenged key claims of both, so neither was eliminated. The aim is to stop each camp from reading the data its own way afterwards. The first large test did not crown either theory.",
+    "example": "Two labs that disagree decide together, before collecting data, what result would prove each of them wrong.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a methodological proposal. Its first large application, the Cogitate test, is recorded as not tested because it is a first-of-its-kind study."
+    },
+    "origin": "Melloni et al., 2021.",
+    "related": [
+      "global-neuronal-workspace-theory",
+      "integrated-information-theory"
+    ],
+    "lessons": [
+      "03-cognition/w10-l1-the-science-of-consciousness"
+    ]
+  },
+  {
+    "id": "covert-awareness-in-unresponsive-patients",
+    "name": "Covert awareness in unresponsive patients",
+    "aka": [
+      "Owen tennis study",
+      "Monti 2010",
+      "vegetative state"
+    ],
+    "kind": "effect",
+    "category": "brain-body",
+    "oneLine": "Some patients who cannot respond in behaviour show brain activity that follows mental commands.",
+    "explanation": "Owen and colleagues (2006) reported a patient in a vegetative state, awake but without behavioural signs of awareness, who showed brain activity like healthy volunteers when asked to imagine playing tennis or walking through her home. Monti and colleagues (2010) tested 54 patients with disorders of consciousness. Five could willfully modulate their brain activity on request. In three of these, bedside testing then showed some sign of awareness, but in two no voluntary behaviour could be detected. A minority of behaviourally unresponsive patients show signs of command-following in scans.",
+    "example": "A patient who cannot move or speak shows the same brain pattern as a healthy volunteer imagining a game of tennis when asked.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The first report was a single patient, and a later study of 54 patients found similar results in others."
+    },
+    "watchFor": "Unresponsive does not always mean unaware.",
+    "origin": "Owen et al., 2006; Monti et al., 2010.",
+    "related": [
+      "perturbational-complexity-index",
+      "neural-correlates-of-consciousness"
+    ],
+    "lessons": [
+      "03-cognition/w10-l1-the-science-of-consciousness"
+    ]
+  },
+  {
+    "id": "perturbational-complexity-index",
+    "name": "Perturbational complexity index (PCI)",
+    "aka": [
+      "PCI",
+      "Casali 2013"
+    ],
+    "kind": "technique",
+    "category": "brain-body",
+    "oneLine": "A measure of how complex the brain's response is to a magnetic pulse, used to tell conscious from unconscious states.",
+    "explanation": "Casali and colleagues (2013) developed the perturbational complexity index. A pulse of magnetic stimulation is applied to the cortex and the complexity of the EEG response is computed. The index discriminated levels of consciousness in single individuals during wakefulness, sleep and anaesthesia, and in patients who had emerged from coma. An independent group (Sinitsyn et al. 2020, 24 patients) reported that the index again separated patients in different states of consciousness. It is notable because it does not depend on the patient doing anything. The measure uses the brain's own response to a pulse, so it can be applied to people who cannot move or speak.",
+    "example": "A brain that responds to a pulse with rich, widespread activity is likelier to be conscious than one that gives a simple local response.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The library records it as replicated in an independent sample of 24 patients. It did not read the full paper or look for other independent studies."
+    },
+    "origin": "Casali et al., 2013.",
+    "related": [
+      "covert-awareness-in-unresponsive-patients",
+      "neural-correlates-of-consciousness"
+    ],
+    "lessons": [
+      "03-cognition/w10-l1-the-science-of-consciousness"
+    ]
+  },
+  {
+    "id": "metacognition",
+    "name": "Metacognition",
+    "aka": [
+      "metamemory",
+      "cognition about cognition"
+    ],
+    "kind": "principle",
+    "category": "self-knowledge",
+    "oneLine": "Thinking about, monitoring and controlling your own thinking.",
+    "explanation": "Metacognition is cognition about cognition: knowing about, monitoring and controlling your own thinking. Flavell (1979) popularised the term and distinguished metacognitive knowledge, which means beliefs about how memory and thinking work, metacognitive experiences, such as feelings of confusion or confidence, and goals and strategies. Metacognitive ability seems partly separate from task ability and differs between people. Fleming and colleagues (2010) found that this variation correlated with grey-matter volume in anterior prefrontal cortex. The sample was reported as 32 people in a secondary description, so treat brain findings with caution.",
+    "example": "Realising mid-exam that you are guessing, and deciding to skip the question and come back.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a conceptual article. The brain correlation of Fleming et al. is recorded as not tested, with no direct replication found."
+    },
+    "origin": "Flavell, 1979.",
+    "related": [
+      "monitoring-and-control-model",
+      "calibration",
+      "judgment-of-learning"
+    ],
+    "lessons": [
+      "03-cognition/w10-l2-metacognition"
+    ]
+  },
+  {
+    "id": "monitoring-and-control-model",
+    "name": "Monitoring and control model",
+    "aka": [
+      "Nelson and Narens 1990",
+      "object level and meta level"
+    ],
+    "kind": "model",
+    "category": "self-knowledge",
+    "oneLine": "A model with a thinking level and a meta level above it, linked by monitoring up and control down.",
+    "explanation": "Nelson and Narens (1990) framed metacognition as two levels. The object level does the thinking, such as remembering or solving. The meta level holds a model of the object level. Information flows up as monitoring, which are judgements such as \"I know this\". It flows down as control, which are decisions such as \"keep studying\", \"give up\" or \"switch strategy\". The framework guides a large literature. A student who feels unsure (monitoring) may choose to study more (control). A person who feels falsely sure will stop early. The model shows why inaccurate monitoring produces poor control and so poor learning.",
+    "example": "You feel you do not know the answer yet (monitoring) and so decide to keep studying that chapter (control).",
+    "evidence": {
+      "status": "replicated",
+      "note": "The library says it works as a framework that guides a large literature, not as a single experiment."
+    },
+    "origin": "Nelson and Narens, 1990.",
+    "related": [
+      "metacognition",
+      "judgment-of-learning",
+      "feeling-of-knowing"
+    ],
+    "lessons": [
+      "03-cognition/w10-l2-metacognition"
+    ]
+  },
+  {
+    "id": "judgment-of-learning",
+    "name": "Judgment of learning (JOL)",
+    "aka": [
+      "JOL"
+    ],
+    "kind": "principle",
+    "category": "self-knowledge",
+    "oneLine": "A prediction made while studying about whether you will remember something later.",
+    "explanation": "A judgment of learning is a prediction during study about whether you will remember an item later. Koriat (1997) proposed a cue-utilisation account: we do not read out memory strength directly. We infer how well we know something from cues such as how easy it felt to process, how familiar the topic is and what we believe about memory. These cues are often valid but can mislead. For study, the library advises delaying your judgments of learning, rating your knowledge after a gap and not immediately.",
+    "example": "After reading a page you feel you will remember it, so you stop studying it.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The library says Koriat's account holds broadly."
+    },
+    "counter": "Delay your judgements: rate your knowledge after a gap, and compare your confidence with results on practice tests.",
+    "origin": "Koriat, 1997 (cue-utilisation account).",
+    "related": [
+      "illusion-of-competence",
+      "feeling-of-knowing",
+      "monitoring-and-control-model"
+    ],
+    "lessons": [
+      "03-cognition/w10-l2-metacognition"
+    ]
+  },
+  {
+    "id": "feeling-of-knowing",
+    "name": "Feeling of knowing (FOK)",
+    "aka": [
+      "FOK"
+    ],
+    "kind": "principle",
+    "category": "self-knowledge",
+    "oneLine": "A sense that you could recall or recognise something that you cannot retrieve right now.",
+    "explanation": "A feeling of knowing is a judgement of whether you could recognise or recall something you cannot currently retrieve. Like other metacognitive judgements, it is inferred from cues such as familiarity and fluency, not read directly from memory. The tip-of-the-tongue state is a strong feeling of knowing. Feelings of knowing are often useful but fallible. They can be raised by familiarity alone, so you may feel you know something you could not actually produce. Cue-based accounts say we infer these feelings. Other accounts propose more direct access.",
+    "example": "You cannot recall an actor's name, but you are sure you would recognise it in a list.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library records no separate replication test for this judgement."
+    },
+    "related": [
+      "tip-of-the-tongue-state",
+      "judgment-of-learning",
+      "monitoring-and-control-model"
+    ],
+    "lessons": [
+      "03-cognition/w10-l2-metacognition"
+    ]
+  },
+  {
+    "id": "tip-of-the-tongue-state",
+    "name": "Tip-of-the-tongue state",
+    "aka": [
+      "TOT",
+      "Brown and McNeill 1966"
+    ],
+    "kind": "effect",
+    "category": "memory-learning",
+    "oneLine": "You feel sure you know a word but cannot quite retrieve it, though you may recall its first letter or sound.",
+    "explanation": "The tip-of-the-tongue state is a strong feeling of knowing in which partial information is available but the word is not. Brown and McNeill (1966) gave participants definitions of rare words. Those in the state reported partial information, such as first letters, that was often accurate. TOT states are well documented. The state is a useful window on metacognition because you are certain of knowing even though retrieval fails. People in the state often report correct partial information, which shows the feeling is not random. It is a strong example of a feeling of knowing.",
+    "example": "You know it begins with \"M\" and has three syllables but cannot say the word.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The library says TOT states are well documented."
+    },
+    "origin": "Brown and McNeill, 1966.",
+    "related": [
+      "feeling-of-knowing",
+      "judgment-of-learning"
+    ],
+    "lessons": [
+      "03-cognition/w10-l2-metacognition"
+    ]
+  },
+  {
+    "id": "illusion-of-competence",
+    "name": "Illusion of competence",
+    "aka": [
+      "foresight bias",
+      "Koriat and Bjork 2005"
+    ],
+    "kind": "bias",
+    "category": "self-knowledge",
+    "oneLine": "Feeling you know material when you do not, often because it feels familiar or fluent.",
+    "explanation": "Koriat and Bjork (2005) showed that when the answer is visible at study, as on a flashcard turned over, learners overestimate their future ability to produce it, because they forget the answer was available. Rereading creates familiarity and fluency that is mistaken for knowing. Bjork, Dunlosky and Kornell (2013) review how this leads students to prefer less effective strategies, such as massed rereading, over more effective ones, such as retrieval practice and spacing, because the effective ones feel harder. The library stresses that things which feel hard, such as retrieval practice and spacing, often produce better retention. A feeling of ease can mean a method is not working.",
+    "example": "You reread your notes three times, feel confident, and then blank in the exam.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The library says it is replicated conceptually, and notes there is no formal replication project."
+    },
+    "watchFor": "Treat a smooth feeling of ease as a warning, not as proof you know it.",
+    "counter": "Test yourself instead of rereading, delay your judgements of learning, and compare confidence with practice test results.",
+    "origin": "Koriat and Bjork, 2005.",
+    "related": [
+      "judgment-of-learning",
+      "interleaving-effect",
+      "calibration"
+    ],
+    "seeAlso": [
+      "retrieval practice",
+      "spacing effect"
+    ],
+    "lessons": [
+      "03-cognition/w10-l2-metacognition"
+    ]
+  },
+  {
+    "id": "calibration",
+    "name": "Calibration",
+    "aka": [
+      "absolute accuracy",
+      "confidence calibration"
+    ],
+    "kind": "principle",
+    "category": "self-knowledge",
+    "oneLine": "How closely your confidence matches how often you are actually right.",
+    "explanation": "Calibration, or absolute accuracy, asks whether stated confidence matches actual accuracy. Of the answers you rate as 80 percent sure, about 80 percent should be correct. Well-calibrated people are right about 70 percent of the time when they say they are 70 percent sure. Most people are not. Resolution is a related but separate measure. The library suggests habits for better calibration: write down your confidence and score it, explain concepts step by step, take practice tests, ask what would change your mind, and use ranges, such as an interval you are 90 percent sure contains the answer.",
+    "example": "If you say you are 90 percent sure on ten answers and only five are right, you are overconfident.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a measurement concept. Overconfidence itself is replicated (see overconfidence)."
+    },
+    "counter": "Make explicit predictions, score them, and take practice tests under exam-like conditions.",
+    "related": [
+      "resolution-metacognitive-sensitivity",
+      "overconfidence",
+      "brier-score"
+    ],
+    "lessons": [
+      "03-cognition/w10-l2-metacognition",
+      "03-cognition/w10-l3-calibration-overconfidence-and-dunning-kruger"
+    ]
+  },
+  {
+    "id": "resolution-metacognitive-sensitivity",
+    "name": "Resolution (metacognitive sensitivity)",
+    "aka": [
+      "relative accuracy",
+      "discrimination",
+      "meta-d'"
+    ],
+    "kind": "principle",
+    "category": "self-knowledge",
+    "oneLine": "How well your confidence separates your correct answers from your wrong ones.",
+    "explanation": "Resolution, or relative accuracy, asks whether confidence is higher for correct answers than for incorrect ones. Fleming and Lau (2014) review ways to separate metacognitive sensitivity from task performance, because a person who is better at a task will show better confidence discrimination for trivial reasons. The meta-d' measure (Maniscalco and Lau 2012) expresses how well confidence tracks accuracy in units of task sensitivity. It is widely used. Resolution is separate from calibration. A person can be well calibrated on average yet unable to tell which of their answers are right, or the reverse. Researchers see that metacognitive ability seems partly separate from task ability.",
+    "example": "You are very confident on the questions you get right and unsure on the ones you get wrong.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a measurement method, and the library records no replication test."
+    },
+    "origin": "meta-d' from Maniscalco and Lau, 2012.",
+    "related": [
+      "calibration",
+      "metacognition"
+    ],
+    "lessons": [
+      "03-cognition/w10-l2-metacognition"
+    ]
+  },
+  {
+    "id": "overconfidence",
+    "name": "Overconfidence effect",
+    "aka": [
+      "overconfidence in general knowledge",
+      "Fischhoff, Slovic and Lichtenstein 1977"
+    ],
+    "kind": "bias",
+    "category": "self-knowledge",
+    "oneLine": "People are more sure of their answers than their accuracy justifies.",
+    "explanation": "Fischhoff, Slovic and Lichtenstein (1977) asked people for answers and their confidence. When people said they were certain, they were wrong far more often than 0 percent of the time, and confidence at the top of the scale outran accuracy. Overconfidence in general-knowledge questions is one of the most reliable findings in judgement research. Experts show it too, particularly in uncertain domains. Confidence is not a fixed trait: it varies by task and can be trained to be better calibrated.",
+    "example": "You are \"certain\" about a quiz answer and are wrong.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The library calls it one of the most reliable findings in judgement research."
+    },
+    "watchFor": "Notice the gap between how sure you feel and how often you have been right.",
+    "counter": "Make explicit predictions, score them, and use ranges you check against results.",
+    "origin": "Fischhoff, Slovic and Lichtenstein, 1977.",
+    "related": [
+      "three-kinds-of-overconfidence",
+      "calibration",
+      "dunning-kruger-effect"
+    ],
+    "seeAlso": [
+      "planning fallacy"
+    ],
+    "lessons": [
+      "03-cognition/w10-l3-calibration-overconfidence-and-dunning-kruger"
+    ]
+  },
+  {
+    "id": "three-kinds-of-overconfidence",
+    "name": "Overestimation, overplacement and overprecision",
+    "aka": [
+      "Moore and Healy 2008"
+    ],
+    "kind": "model",
+    "category": "self-knowledge",
+    "oneLine": "Three different ways of being overconfident: about your score, your rank and the exactness of your estimate.",
+    "explanation": "Moore and Healy (2008) separate three kinds of overconfidence. Overestimation is thinking your own performance is better than it is. Overplacement is thinking you are better than others. Overprecision is being too sure that your estimate is exactly right, giving ranges that are too narrow. Their model explains why they can reverse. On hard tasks people tend to overestimate but underplace themselves, and on easy tasks they underestimate but overplace themselves, because they know their own performance better than others'.",
+    "example": "You think you scored 80 when you scored 60 (overestimation), but also think most others did even better on a hard test (underplacement).",
+    "evidence": {
+      "status": "replicated",
+      "note": "The library says it holds in broad terms, as a model with supportive evidence."
+    },
+    "origin": "Moore and Healy, 2008.",
+    "related": [
+      "overconfidence",
+      "dunning-kruger-effect",
+      "calibration"
+    ],
+    "lessons": [
+      "03-cognition/w10-l3-calibration-overconfidence-and-dunning-kruger"
+    ]
+  },
+  {
+    "id": "dunning-kruger-effect",
+    "name": "Dunning-Kruger effect",
+    "aka": [
+      "unskilled and unaware",
+      "Kruger and Dunning 1999"
+    ],
+    "kind": "effect",
+    "category": "self-knowledge",
+    "oneLine": "Low performers tend to overestimate their ability more than high performers, though much of the pattern may be statistical.",
+    "explanation": "Kruger and Dunning (1999) tested students on humour, grammar and logic, then asked them to estimate their performance and rank. Across four studies (65, 45, 84 and 140 Cornell undergraduates), the lowest-scoring quarter greatly overestimated their rank, scoring at the 12th percentile but estimating the 62nd. The highest scorers slightly underestimated theirs. Critics say regression to the mean plus a general belief of being above average can produce the same graph. Gignac and Zajenkowski (2020, N = 929) argued it is mostly a statistical artefact. Jansen and colleagues (2021) found, in large replications, support for low performers also judging correctness less well. Low performers usually rank themselves around or a bit above average, not at the top.",
+    "example": "A beginner at chess thinks they are better than most players, while a strong player thinks they are only slightly above average.",
+    "evidence": {
+      "status": "disputed",
+      "note": "The replication file says self-estimates correlate weakly with performance and noise and regression can produce the pattern. Some effect survives in some analyses.",
+      "findingId": "dunning-kruger"
+    },
+    "watchFor": "Treat claims that stupid people think they are geniuses with suspicion. The famous Mount Stupid graph is not from the paper.",
+    "counter": "Compare your confidence with practice test results and ask what would change your mind.",
+    "origin": "Kruger and Dunning, 1999.",
+    "related": [
+      "regression-to-the-mean",
+      "mount-stupid-graph",
+      "overconfidence",
+      "illusion-of-explanatory-depth"
+    ],
+    "seeAlso": [
+      "better-than-average effect"
+    ],
+    "lessons": [
+      "03-cognition/w10-l3-calibration-overconfidence-and-dunning-kruger"
+    ]
+  },
+  {
+    "id": "regression-to-the-mean",
+    "name": "Regression to the mean",
+    "kind": "principle",
+    "category": "research-methods",
+    "oneLine": "When two measures are imperfectly related, extreme scores on one tend to be less extreme on the other.",
+    "explanation": "When two measures are imperfectly related, such as skill and a self-estimate, the lowest scorers will on average estimate higher than they scored, and the highest scorers will estimate lower. This statistical pattern is called regression to the mean. Together with the common belief of being above average, it can produce the classic Dunning-Kruger graph even if everyone's self-assessment is equally accurate. It is not a causal force. It is a property of imperfect measurement and chance, and it appears whenever groups are picked for extreme scores.",
+    "example": "Players who had an unusually good week are, on average, less good the next week.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a statistical principle, not an empirical finding."
+    },
+    "watchFor": "When something extreme is followed by something less extreme, ask whether that is just regression.",
+    "related": [
+      "dunning-kruger-effect"
+    ],
+    "seeAlso": [
+      "p-hacking",
+      "correlation and causation"
+    ],
+    "lessons": [
+      "03-cognition/w10-l3-calibration-overconfidence-and-dunning-kruger"
+    ]
+  },
+  {
+    "id": "mount-stupid-graph",
+    "name": "Mount Stupid graph",
+    "aka": [
+      "valley of despair graph"
+    ],
+    "kind": "effect",
+    "category": "self-knowledge",
+    "oneLine": "A popular graph of confidence rising to a peak, crashing and recovering, that is an internet creation, not a finding.",
+    "explanation": "The popular graph shows confidence plunging from \"Mount Stupid\" to a \"valley of despair\" and then slowly rising. It is not a result from Kruger and Dunning's paper. It is an internet creation. The library says not to use it as evidence for the Dunning-Kruger effect. The graph is attractive because it gives a neat story, but the original studies showed something different. Low performers overestimated their rank, usually landing around or a little above average, not at the top.",
+    "example": "A meme shows a curve labelled \"Mount Stupid\" and credits it to Dunning and Kruger.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library says it is not a result from the original paper, so it was never an empirical finding."
+    },
+    "watchFor": "If a chart is attributed to a paper, check the paper.",
+    "related": [
+      "dunning-kruger-effect"
+    ],
+    "lessons": [
+      "03-cognition/w10-l3-calibration-overconfidence-and-dunning-kruger"
+    ]
+  },
+  {
+    "id": "illusion-of-explanatory-depth",
+    "name": "Illusion of explanatory depth",
+    "aka": [
+      "IOED",
+      "Rozenblit and Keil 2002"
+    ],
+    "kind": "bias",
+    "category": "self-knowledge",
+    "oneLine": "You think you understand how things work in detail until you try to explain them.",
+    "explanation": "Rozenblit and Keil (2002) asked people to rate how well they understood everyday devices such as zips, toilets and locks, then to write detailed explanations, then to re-rate. Ratings fell after explaining. People mistake familiarity for understanding. Crawford and Ruscio (2021) found the drop in self-rated understanding again in replications. Explaining step by step is a useful check: look for the gaps. The task works because explaining forces you to supply the missing steps. A sense of familiarity can feel like understanding right up to the moment you try to produce the detail. A related claim about political views did not hold up.",
+    "example": "You say you know how a bicycle works until you try to explain how the gears connect.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The drop in self-rated understanding was found again in Crawford and Ruscio (2021). The library did not verify a formal replication project for the original studies."
+    },
+    "watchFor": "Before claiming you understand something, try explaining it step by step.",
+    "counter": "Explain the concept in your own words, step by step, and look for gaps.",
+    "origin": "Rozenblit and Keil, 2002.",
+    "related": [
+      "political-moderation-by-explanation",
+      "dunning-kruger-effect",
+      "illusion-of-competence"
+    ],
+    "lessons": [
+      "03-cognition/w10-l3-calibration-overconfidence-and-dunning-kruger"
+    ]
+  },
+  {
+    "id": "political-moderation-by-explanation",
+    "name": "Political moderation by explanation",
+    "aka": [
+      "Fernbach 2013",
+      "illusion of understanding and extremism"
+    ],
+    "kind": "effect",
+    "category": "social-perception",
+    "oneLine": "The claim that explaining how a policy works makes people hold more moderate views, which did not replicate.",
+    "explanation": "Fernbach and colleagues (2013) reported that asking people to explain how a policy would work, rather than to give reasons for their view, reduced self-rated understanding and made their political views more moderate. In three preregistered close replications (N = 306, 405 and 343), the political-moderation part failed. The drop in felt understanding did replicate. The pair of results is a good example of why replications matter. One part of a famous paper held up and one did not. The library therefore records the felt-understanding drop as replicated and the political effect as failed.",
+    "example": "A person asked to explain how a tax would work admits they are less sure, but does not change their position.",
+    "evidence": {
+      "status": "failed",
+      "note": "The political-moderation effect failed in three preregistered close replications, while the drop in felt understanding replicated."
+    },
+    "origin": "Fernbach et al., 2013; replications by Crawford and Ruscio, 2021.",
+    "related": [
+      "illusion-of-explanatory-depth"
+    ],
+    "lessons": [
+      "03-cognition/w10-l3-calibration-overconfidence-and-dunning-kruger"
+    ]
+  },
+  {
+    "id": "brier-score",
+    "name": "Brier score",
+    "kind": "technique",
+    "category": "judgment-probability",
+    "oneLine": "A score for probability forecasts: the average squared error between your forecast and what happened, where lower is better.",
+    "explanation": "The Brier score is the mean squared error between probability forecasts and outcomes. Lower is better. It lets you score your predictions over time and see whether your stated confidence matches reality. Making explicit predictions and scoring them is one of the library's habits for better calibration. Squaring the error means confident wrong forecasts are punished hard, while cautious ones lose little. The score therefore rewards honest probabilities. It is one tool for checking calibration over many forecasts, not only one.",
+    "example": "You forecast 80 percent chance of rain on ten days. The score rewards you for rain on about eight of them.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a scoring method, not an empirical finding."
+    },
+    "counter": "Write down probabilities for your predictions and score them.",
+    "related": [
+      "calibration",
+      "overconfidence"
+    ],
+    "seeAlso": [
+      "superforecasting"
+    ],
+    "lessons": [
+      "03-cognition/w10-l3-calibration-overconfidence-and-dunning-kruger"
+    ]
+  }
+]

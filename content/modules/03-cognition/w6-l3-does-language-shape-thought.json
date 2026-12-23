@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What is the difference between linguistic determinism and linguistic influence?",
+      "options": [
+        "There is no real difference; they are two names for one idea",
+        "Determinism says language limits or fixes what you can think; influence says it nudges attention, memory or categorisation",
+        "Influence says language has no effect on thought",
+        "Determinism is only about grammar, influence only about vocabulary"
+      ],
+      "answer": 1,
+      "explain": "They are the strong and weak versions of linguistic relativity. The strong version has failed. The weak version has some support, with small, task-dependent effects."
+    },
+    {
+      "id": "q2",
+      "q": "In Winawer and colleagues' Russian blues study, what removed the Russian speakers' speed advantage across the goluboy/siniy boundary?",
+      "options": [
+        "A spatial memory task",
+        "Using darker shades of blue",
+        "Rehearsing digits (a verbal task)",
+        "Testing English speakers instead"
+      ],
+      "answer": 2,
+      "explain": "The verbal task removed most of the advantage (a drop of about 189 ms on close colours). The spatial task did not, which suggests the colour words were being used live during the task."
+    },
+    {
+      "id": "q3",
+      "q": "What is the best-supported status of Boroditsky's (2001) Mandarin vertical-time result?",
+      "options": [
+        "It failed to replicate: Chen (2007) reported four unsuccessful attempts",
+        "It has been reliably replicated many times",
+        "It has never been tested again",
+        "It was confirmed by the Pirahã number studies"
+      ],
+      "answer": 0,
+      "explain": "Chen reported four failed replication attempts and found that Chinese speakers actually use horizontal time words more often than vertical ones. The Pirahã studies are about number, not time."
+    },
+    {
+      "id": "q4",
+      "q": "Pirahã speakers matched large sets exactly when the objects stayed in view, but were inaccurate when they had to remember a quantity. What does this suggest about number words?",
+      "options": [
+        "They are needed to perceive any quantity at all",
+        "They act as a tool that helps hold exact amounts in memory",
+        "They are irrelevant to how people handle quantities",
+        "They are innate and do not need to be learned"
+      ],
+      "answer": 1,
+      "explain": "Frank and colleagues (2008) read this as number words being a cognitive technology. Exact matching was possible without them when the objects were visible; remembering an exact amount was where they seemed to matter."
+    },
+    {
+      "id": "q5",
+      "q": "Which statement best matches the current view of linguistic relativity?",
+      "options": [
+        "Language determines what people can perceive",
+        "Language has been shown to have no effect on thinking",
+        "Different languages produce entirely different ways of seeing the world",
+        "Words, when active, can bias attention, memory and even perception, but the effects are usually small and task-specific"
+      ],
+      "answer": 3,
+      "explain": "The strong claim fails, and the claim of no effect goes too far the other way. Most researchers now accept small effects that depend on the task and on whether words are active."
+    }
+  ],
+  "written": {
+    "prompt": "Argue for or against the claim that \"language has no effect on thought\". Use two specific studies from this lesson, and say how sure the evidence from each one is.",
+    "guidance": "A good answer rejects both extremes. It might use the Russian blues study (faster cross-boundary discrimination, removed by verbal but not spatial interference, but an independent re-test in 2020 did not find the advantage, so the status is mixed) and the Pirahã number studies (exact matching possible with objects in view, inaccurate from memory, supporting number words as a cognitive technology; status mixed between Gordon and Frank). It could note the failed Mandarin time study as a warning. A strong answer separates the strong and weak versions of the hypothesis and points out that the effects are small and task-specific."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is linguistic relativity (the Sapir-Whorf hypothesis)?", "back": "The idea that the language you speak influences how you think." },
+    { "id": "c2", "front": "Strong versus weak linguistic relativity?", "back": "Strong (determinism): language fixes or limits thought. Weak (influence): language nudges attention, memory or categorisation." },
+    { "id": "c3", "front": "What did the Russian blues study (Winawer and colleagues 2007) test?", "back": "Speed of colour discrimination across versus within the light/dark blue (goluboy/siniy) boundary, in 26 Russian and 24 English speakers." },
+    { "id": "c4", "front": "What did verbal interference do in the Russian blues study?", "back": "It removed most of the Russian speakers' cross-boundary advantage; a spatial task did not. This implies the word was used live during the task." },
+    { "id": "c5", "front": "What happened when the Russian blues study was re-tested independently?", "back": "Martinovic and colleagues (2020) did not find a speed advantage at the boundary. Status: mixed." },
+    { "id": "c6", "front": "What is the status of Boroditsky's Mandarin time study?", "back": "Not reproduced in four attempts by Chen (2007), who also found horizontal time metaphors more common in Chinese. Treat the original as not holding up." },
+    { "id": "c7", "front": "What is Pirahã known for in this debate?", "back": "It has no exact number words. Speakers can match sets exactly when objects are in view but are inaccurate when remembering a quantity." },
+    { "id": "c8", "front": "What does \"cognitive technology\" mean here?", "back": "A cultural tool, such as number words, that extends what the mind can do, for example holding an exact quantity in memory." },
+    { "id": "c9", "front": "How many words for snow do Eskimoan languages have?", "back": "Far fewer than the popular \"hundreds\" claim: estimates range from a couple to roughly a dozen, depending on how you count." }
+  ],
+  "reflection": "Think of a word in another language, or a specialist term from a hobby or job, that names something English (or your first language) does not name neatly. Did learning that word change what you notice? Is that more like the strong or the weak version of the hypothesis?",
+  "deeper": [
+    { "kind": "Paper", "title": "Winawer and colleagues (2007), Russian blues reveal effects of language on color discrimination", "url": "https://doi.org/10.1073/pnas.0701644104", "why": "The most careful of the colour studies, and the source of the interference logic." },
+    { "kind": "Paper", "title": "Regier and Kay (2009), Language, thought, and color: Whorf was half right", "url": "https://doi.org/10.1016/j.tics.2009.07.001", "why": "A short review of where the colour evidence lands." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, 7.2 Language", "url": "https://openstax.org/books/psychology-2e/pages/7-2-language", "why": "Free textbook section with a short treatment of linguistic relativity." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC, Language session", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/language-1/", "why": "No free lecture specifically on linguistic relativity was found. This is the closest confirmed option; it has not been checked whether it covers the colour, time or number studies." }
+  ]
+}

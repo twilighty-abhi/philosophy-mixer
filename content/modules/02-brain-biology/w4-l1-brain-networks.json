@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Two brain regions are reported to be \"functionally connected\". What does that tell you?",
+      "options": [
+        "A thick bundle of axons runs directly between them",
+        "Their activity tends to rise and fall together over time",
+        "They release the same neurotransmitter",
+        "Damage to one will always damage the other"
+      ],
+      "answer": 1,
+      "explain": "Functional connectivity is a correlation between activity time courses. It can come from a direct wire, a shared input or noise. Mapping the physical wires is structural connectivity."
+    },
+    {
+      "id": "q2",
+      "q": "Which regions are at the core of the default mode network?",
+      "options": [
+        "The occipital pole and primary visual cortex",
+        "The cerebellum and brainstem",
+        "Medial prefrontal cortex, posterior cingulate cortex and precuneus",
+        "The primary motor strip"
+      ],
+      "answer": 2,
+      "explain": "The DMN centres on midline regions at the front (medial prefrontal) and back (posterior cingulate and precuneus), plus parts of lateral parietal and temporal cortex."
+    },
+    {
+      "id": "q3",
+      "q": "What is the salience network proposed to do?",
+      "options": [
+        "Detect what is important right now and help switch between the default network and task networks",
+        "Store long-term memories of places",
+        "Keep the heart beating and breathing steady",
+        "Process smells before they reach awareness"
+      ],
+      "answer": 0,
+      "explain": "Seeley and colleagues and later Menon proposed that this network, anchored in the dorsal anterior cingulate and frontoinsular cortex, flags what matters and helps the brain switch. The switching role is a proposal, not settled fact."
+    },
+    {
+      "id": "q4",
+      "q": "Why are the negative correlations between the default network and task-positive regions debated?",
+      "options": [
+        "They were only ever found in one person",
+        "A common analysis step, global signal regression, can create negative correlations by itself",
+        "Negative correlations are physically impossible in the brain",
+        "They are caused by the heartbeat"
+      ],
+      "answer": 1,
+      "explain": "Murphy and colleagues (2009) showed that global signal regression forces correlations to sum to a negative value, and concluded it is most likely the cause of the anticorrelations. The argument is about the analysis."
+    },
+    {
+      "id": "q5",
+      "q": "A news story says scientists have \"mapped the complete wiring of the human brain\" from MRI scans. What is the best response?",
+      "options": [
+        "Plausible: diffusion MRI traces every axon",
+        "Overstated: human connectomes are indirect estimates, and complete cell-level maps exist only for very small nervous systems such as the worm and the fruit fly",
+        "Plausible: functional connectivity shows the wires",
+        "Impossible: the brain has no wiring between regions"
+      ],
+      "answer": 1,
+      "explain": "Diffusion MRI estimates wiring indirectly and makes errors, for example at crossing fibres. Cell-by-cell connectomes exist for C. elegans, a fruit fly larva and, since 2024, the adult fruit fly brain."
+    }
+  ],
+  "written": {
+    "prompt": "A friend says: \"The default mode network is just what your brain does when it is switched off.\" In four or five sentences, explain why this is misleading.",
+    "guidance": "A good answer says that the network was found because these regions consistently decrease during goal-directed tasks compared with rest, not because they are idle; that the regions are metabolically busy; that the network is linked to self-generated thought such as remembering your past, imagining the future and thinking about other people's perspectives, and commonly to mind-wandering; that 'rest' in a scanner is not a neutral state; and, for extra credit, that what the network is for is still debated."
+  },
+  "cards": [
+    { "id": "c1", "front": "In network science, what are nodes and edges?", "back": "Nodes are the things in the network (in the brain, usually regions). Edges are the links between them." },
+    { "id": "c2", "front": "What is a connectome?", "back": "A map of the brain's connections. The term was used by Sporns, Tononi and Kotter in 2005." },
+    { "id": "c3", "front": "What is the difference between structural and functional connectivity?", "back": "Structural: the physical wiring (white matter tracts). Functional: correlation between regions' activity over time." },
+    { "id": "c4", "front": "Name two things besides a direct wire that can make two regions' activity correlate.", "back": "A shared input from a third region, and head movement in the scanner (also analysis choices)." },
+    { "id": "c5", "front": "Name the core regions of the default mode network.", "back": "Medial prefrontal cortex, posterior cingulate cortex and precuneus, plus parts of lateral parietal and temporal cortex." },
+    { "id": "c6", "front": "What kinds of thought are linked to the default mode network?", "back": "Self-generated thought: remembering your own past, imagining the future, thinking about others' perspectives, and mind-wandering." },
+    { "id": "c7", "front": "Where is the salience network anchored, according to Seeley and colleagues (2007)?", "back": "In the dorsal anterior cingulate cortex and the (orbital) frontoinsular cortex." },
+    { "id": "c8", "front": "What did Yeo and colleagues (2011) produce?", "back": "A map of the cortex split into 7 (or 17) networks, from resting-state scans of 1,000 young adults." },
+    { "id": "c9", "front": "Why is a resting-state scan not a neutral baseline?", "back": "People mind-wander, fidget or doze during rest, and those differences show up in the data." },
+    { "id": "c10", "front": "What does the triple network model propose, and how established is it?", "back": "That disturbed interaction between the default, salience and control networks contributes to psychiatric conditions. It is a hypothesis (Menon 2011), not a tested causal account." }
+  ],
+  "reflection": "Think of a time today when your mind drifted to the past, to a plan for tomorrow, or to what someone else was thinking. What pulled you back to the task in front of you? How does the idea of networks trading off match, or not match, how that felt?",
+  "deeper": [
+    { "kind": "Paper", "title": "Raichle and colleagues (2001), A default mode of brain function", "url": "https://doi.org/10.1073/pnas.98.2.676", "why": "The paper that named the default mode. Open access." },
+    { "kind": "Paper", "title": "Bassett and Sporns (2017), Network neuroscience", "url": "https://doi.org/10.1038/nn.4502", "why": "An overview of the methods and findings of network neuroscience. Not a beginner text; no free beginner textbook section on brain networks was found." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.13 The Human Brain (Kanwisher), Lecture 21: Brain Networks", "url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/resources/lecture-21-brain-networks/", "why": "A university lecture on brain networks, free to watch." }
+  ]
+}

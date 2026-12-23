@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which feature of a task tends to make cross-cultural face recognition look stronger?",
+      "options": [
+        "Letting people describe the face freely in their own words",
+        "Using spontaneous, unposed faces",
+        "Giving people a short fixed list of emotion words or stories to choose from",
+        "Testing people with very little Western media exposure"
+      ],
+      "answer": 2,
+      "explain": "A forced choice from a short list prompts and limits the answer, so agreement rises. Free labelling and testing people with little Western exposure tend to lower it."
+    },
+    {
+      "id": "q2",
+      "q": "Jack and colleagues (2012) found that East Asian observers' mental pictures of the six expressions were:",
+      "options": [
+        "Less distinct from one another than Westerners', with more reliance on the eyes to show intensity",
+        "Identical to Western observers' pictures",
+        "Completely random",
+        "Based mainly on vocal sounds"
+      ],
+      "answer": 0,
+      "explain": "Westerners built a distinct set of movements for each emotion. East Asian observers' versions overlapped more, and used eye activity to signal intensity."
+    },
+    {
+      "id": "q3",
+      "q": "In Gendron and colleagues' (2014) study, what happened when Himba participants sorted faces without being given emotion words?",
+      "options": [
+        "They sorted them into the same six piles as US participants",
+        "Their sorting did not follow the Western six-emotion pattern",
+        "They refused to sort the faces",
+        "They sorted them by age and sex only"
+      ],
+      "answer": 1,
+      "explain": "Without words, the sorting did not match the Western pattern. Adding words moved it closer, though cultural differences remained, which suggests emotion concepts shape perception."
+    },
+    {
+      "id": "q4",
+      "q": "Which is the fairest summary of the debate?",
+      "options": [
+        "Six basic emotions with universal faces have been proven",
+        "Emotions are not real, so faces mean nothing",
+        "Faces cannot be studied scientifically",
+        "Some signals may be widely shared, but the strict idea that six faces map one-to-one onto six universal emotions is not well supported"
+      ],
+      "answer": 3,
+      "explain": "Vocal sounds for several emotions were recognised across cultures, so some sharing is likely. But face-to-emotion mapping varies by culture, situation and person."
+    },
+    {
+      "id": "q5",
+      "q": "Cowen and Keltner (2017) asked people to report their experiences of 2,185 short videos. What did they find?",
+      "options": [
+        "Exactly six categories with sharp borders",
+        "Two dimensions, pleasant-unpleasant and calm-aroused, explained everything",
+        "27 reported categories joined by smooth gradients",
+        "No consistent categories at all"
+      ],
+      "answer": 2,
+      "explain": "They found 27 categories, such as amusement, awe and anxiety, blending into each other. Category words captured the reports better than the two simple scales did."
+    }
+  ],
+  "written": {
+    "prompt": "A company claims its software can tell how job candidates really feel by analysing their faces on video. Using what you learned in this lesson, explain in four or five sentences why you would be sceptical, and what evidence would change your mind.",
+    "guidance": "A good answer notes that the strong one-face-one-emotion claim is not well supported; that expressions vary across cultures, situations and individuals (Barrett and colleagues 2019); that similar facial movements can express several emotions and scowls often mean something other than an emotion; and that the classic evidence leaned on forced-choice tasks. It might say that evidence from free labelling, from many cultures and real situations, showing that the software's readings match people's own reports, would be needed."
+  },
+  "cards": [
+    { "id": "c1", "front": "Who argued, long before Ekman, that facial expressions are evolved signals?", "back": "Charles Darwin, in The Expression of the Emotions in Man and Animals (1872)." },
+    { "id": "c2", "front": "Which six emotions are usually listed as basic?", "back": "Anger, fear, disgust, happiness, sadness and surprise (contempt is often added)." },
+    { "id": "c3", "front": "What is a forced-choice task?", "back": "One in which the participant picks from a short list of options instead of answering freely." },
+    { "id": "c4", "front": "What did Gendron and colleagues (2014) show?", "back": "Himba participants sorted faces differently from the Western pattern when no emotion words were given." },
+    { "id": "c5", "front": "What did Sauter and colleagues (2010) test, and what did they find?", "back": "Cross-cultural recognition of nonverbal vocal sounds. Six emotions were recognised in both directions; most positive emotions were culture-specific." },
+    { "id": "c6", "front": "Against which criteria did Barrett and colleagues (2019) test the common view of facial expressions?", "back": "Reliability, specificity, generalisability and validity." },
+    { "id": "c7", "front": "How many emotion categories did Cowen and Keltner (2017) report?", "back": "27, joined by smooth gradients." },
+    { "id": "c8", "front": "How does Panksepp's approach to basic emotions differ from Ekman's?", "back": "It starts from subcortical brain systems in animals, not from faces." }
+  ],
+  "reflection": "Think of a time you were sure you knew what someone felt from their face, and you turned out to be wrong. What was the expression, and what did it actually mean? What in the situation could have told you?",
+  "deeper": [
+    { "kind": "Paper", "title": "Barrett and colleagues (2019), Emotional expressions reconsidered", "url": "https://doi.org/10.1177/1529100619832930", "why": "A long, balanced review of the evidence on reading emotions from faces." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 10: Emotion and motivation", "url": "https://openstax.org/books/psychology-2e/pages/10-introduction", "why": "Free textbook chapter that covers emotional expression and culture." },
+    { "kind": "Lecture", "title": "Open Yale PSYC 110, Lecture 11: Emotions, Part I (Paul Bloom)", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-11", "why": "Covers facial expressions and Ekman's work. Recorded in 2007, so it presents the Ekman side without the later critiques." },
+    { "kind": "Video", "title": "Lisa Feldman Barrett, You aren't at the mercy of your emotions: your brain creates them (TED)", "url": "https://www.ted.com/talks/lisa_feldman_barrett_you_aren_t_at_the_mercy_of_your_emotions_your_brain_creates_them", "why": "The constructionist counter-view, to pair with the Yale lecture." }
+  ]
+}

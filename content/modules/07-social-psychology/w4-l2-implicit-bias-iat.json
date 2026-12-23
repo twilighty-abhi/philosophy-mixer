@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What does the IAT actually measure?",
+      "options": [
+        "Hidden thoughts, read directly from the brain",
+        "Differences in sorting speed when categories share a response key in different pairings",
+        "How people rate groups on a questionnaire",
+        "How often people choose to sit next to members of another group"
+      ],
+      "answer": 1,
+      "explain": "The IAT records response times. An attitude is inferred from the speed difference between pairings, which is why it is called an implicit measure rather than a direct reading of thoughts."
+    },
+    {
+      "id": "q2",
+      "q": "Gawronski and colleagues (2017) found implicit measures had a test-retest correlation of about .54 against .75 for explicit measures. What is the most important practical consequence?",
+      "options": [
+        "Implicit measures are useless for research",
+        "Implicit measures are inconsistent within a single sitting",
+        "A single person's score can shift a lot between occasions, so individual feedback is shaky",
+        "Explicit measures are always more valid"
+      ],
+      "answer": 2,
+      "explain": "The problem is stability over time, not consistency within one sitting, which was comparable. Averages over many people can still be useful, but one person's single score is a noisy reading."
+    },
+    {
+      "id": "q3",
+      "q": "Why do the two big meta-analyses give different averages for Black-White IATs (.236 against .148)?",
+      "options": [
+        "One used reaction times and the other used questionnaires",
+        "One was conducted only outside the United States",
+        "One team made a calculation error that was later corrected",
+        "According to Greenwald, Banaji and Nosek, mainly because they included different sets of correlations"
+      ],
+      "answer": 3,
+      "explain": "Greenwald, Banaji and Nosek (2015) attribute most of the gap to inclusion rules: Oswald and colleagues included many correlations with no theoretical expectation of prediction. Critics dispute that this explains it away."
+    },
+    {
+      "id": "q4",
+      "q": "What did Forscher and colleagues (2019) find across 492 studies of procedures to change implicit measures?",
+      "options": [
+        "Small, mostly short-term changes in the measures, and no clear evidence that behaviour changed",
+        "Large and lasting reductions in bias",
+        "Training increased bias",
+        "Implicit measures could not be changed at all"
+      ],
+      "answer": 0,
+      "explain": "Scores could be moved a little (|d| below .30), mostly short-term, and behaviour effects were weaker still. Changing the measure did not reliably change what people did."
+    },
+    {
+      "id": "q5",
+      "q": "Which of these claims is best supported by the evidence in this lesson?",
+      "options": [
+        "One IAT score can identify whether a person is prejudiced",
+        "The sorting-speed effect is real and repeatable, but its link to an individual's behaviour is weak",
+        "The IAT measures nothing at all",
+        "Implicit bias training reliably removes bias"
+      ],
+      "answer": 1,
+      "explain": "The basic effect replicates well, and group-level patterns may be informative. Diagnosing individuals and promising that training removes bias are the claims that are not well supported."
+    }
+  ],
+  "written": {
+    "prompt": "An organisation proposes using applicants' individual IAT scores to help make hiring decisions. In four or five sentences, argue for or against the proposal, using the evidence on reliability and prediction.",
+    "guidance": "A good answer notes that implicit measures are less stable over time than questionnaires (about .54 against .75 in Gawronski and colleagues), so one applicant's score could change on retesting; that the correlations with behaviour are small (about .15 to .27 in the two meta-analyses, which account for only a few per cent of the variation) and disputed; that Schimmack questions whether the IAT measures a distinct construct at all; and that the case for using it to judge individuals is therefore weak. It may add that if the aim is fairer hiring, changing the process (standard criteria, blind review) is a more direct approach, while noting that this lesson did not test that evidence."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is an implicit measure?", "back": "A task that infers an attitude from performance, such as response speed, instead of self-report." },
+    { "id": "c2", "front": "What is the logic of the IAT?", "back": "If two concepts are strongly associated, sorting them with the same key is faster than sorting them with different keys." },
+    { "id": "c3", "front": "What is the D-score?", "back": "The standardised IAT difference score, an improved scoring method from Greenwald, Nosek and Banaji (2003)." },
+    { "id": "c4", "front": "What is test-retest reliability?", "back": "How similar a person's scores are when they take the same test on two occasions." },
+    { "id": "c5", "front": "Test-retest stability: implicit against explicit measures (Gawronski and colleagues 2017)?", "back": "About r = .54 for implicit measures against r = .75 for explicit ones, across two longitudinal studies." },
+    { "id": "c6", "front": "Greenwald 2009 against Oswald 2013: the Black-White IAT-behaviour averages?", "back": "r = .236 (Greenwald and colleagues) against r = .148 (Oswald and colleagues). The teams disagree about which correlations to include." },
+    { "id": "c7", "front": "What did Forscher and colleagues (2019) find about changing implicit measures?", "back": "Weak, mostly short-term changes in the measures and no clear evidence that behaviour changed." },
+    { "id": "c8", "front": "What is Schimmack's (2021) critique of the IAT?", "back": "Little evidence of discriminant validity: it may not measure an implicit attitude distinct from explicit ones. He estimates about 20% of race IAT variance reflects racial preferences." },
+    { "id": "c9", "front": "What does \"implicit\" refer to in \"implicit measure\"?", "back": "How the attitude is measured (through performance), not proof that the attitude is unconscious." }
+  ],
+  "reflection": "Have you ever been told something about yourself by a quick test or quiz, whether a personality type, a learning style or a bias score? How much did you believe it, and would your view change if you learned it gave a different answer the second time?",
+  "deeper": [
+    { "kind": "Paper", "title": "Forscher and colleagues (2019), A meta-analysis of procedures to change implicit measures", "url": "https://doi.org/10.1037/pspa0000160", "why": "The largest synthesis of attempts to change implicit bias, and what they did and did not achieve." },
+    { "kind": "Chapter", "title": "Noba, Prejudice, Discrimination, and Stereotyping", "url": "https://nobaproject.com/modules/prejudice-discrimination-and-stereotyping", "why": "A free textbook chapter that places implicit measures in the wider topic." },
+    { "kind": "Lecture", "title": "Open Yale PSYC 110, Lecture 17: Self and Other, Part II", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-17", "why": "Covers implicit attitudes and the IAT. It was recorded in 2007, before the main criticisms, so watch it alongside this lesson." },
+    { "kind": "Text", "title": "Project Implicit, Frequently asked questions", "url": "https://implicit.harvard.edu/implicit/faqs.html", "why": "Project Implicit's own answers to common questions about the test and its scores." }
+  ]
+}

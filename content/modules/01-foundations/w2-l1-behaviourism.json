@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What is the core claim of behaviourism as Watson set it out in 1913?",
+      "options": [
+        "Psychology should study observable behaviour, aiming at its prediction and control",
+        "Psychology should study the unconscious through dreams",
+        "Psychology should break experience into elements by introspection",
+        "Psychology should study only the brain"
+      ],
+      "answer": 0,
+      "explain": "Watson rejected introspection because no one else can check it, and set the goal as predicting and controlling behaviour."
+    },
+    {
+      "id": "q2",
+      "q": "A child is given a sticker each time she tidies her room, and she starts tidying more. This is an example of:",
+      "options": [
+        "Classical conditioning",
+        "Negative reinforcement",
+        "Positive reinforcement",
+        "Punishment"
+      ],
+      "answer": 2,
+      "explain": "Something good is added after the behaviour, and the behaviour increases. Negative reinforcement would remove something unpleasant; punishment would make the behaviour less likely."
+    },
+    {
+      "id": "q3",
+      "q": "What did Garcia and Koelling's experiments show?",
+      "options": [
+        "Any stimulus can be linked with any outcome equally easily",
+        "Rats cannot learn to avoid things",
+        "Biology makes some associations, like taste with illness, much easier to learn than others",
+        "Light and sound are linked with illness more easily than taste is"
+      ],
+      "answer": 2,
+      "explain": "Rats linked taste with illness and light-and-sound with shock, but not the reverse. Not all pairings are equally learnable."
+    },
+    {
+      "id": "q4",
+      "q": "Why is the Little Albert study weak evidence that fears are conditioned?",
+      "options": [
+        "It used adults instead of children",
+        "It had one participant, no control group, and fear judged by observation",
+        "It was never published",
+        "It used a dog instead of a rat"
+      ],
+      "answer": 1,
+      "explain": "A single child with no comparison child cannot show how fears generally arise. Its retellings were also exaggerated, and the child's identity is disputed."
+    },
+    {
+      "id": "q5",
+      "q": "Which finding showed trained animals slipping back toward species-typical behaviour?",
+      "options": [
+        "Tolman's cognitive maps",
+        "Chomsky's review of Verbal Behavior",
+        "Instinctive drift, reported by Breland and Breland",
+        "Thorndike's law of effect"
+      ],
+      "answer": 2,
+      "explain": "The Brelands reported that animals trained with food rewards drifted back toward natural behaviours, such as a raccoon rubbing coins together."
+    }
+  ],
+  "written": {
+    "prompt": "Explain the difference between classical and operant conditioning, with one everyday example of each. Then say which finding from this lesson you think did most damage to strict behaviourism, and why.",
+    "guidance": "A good answer says classical conditioning is learning that a signal predicts something (a neutral stimulus paired with one that triggers a response comes to trigger a response itself), while operant conditioning is learning from the consequences of an action (reinforcement increases it, punishment decreases it). The examples should match: a sound or smell that comes to trigger a feeling, versus a behaviour that becomes more frequent after a reward. For the second part, any of Chomsky on language, instinctive drift, taste aversion or cognitive maps is fine if the answer explains how it shows learning is not just pairing plus reward."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is behaviourism?", "back": "The view that psychology should study observable behaviour and its environment, not inner experience (Watson 1913)." },
+    { "id": "c2", "front": "What is classical conditioning?", "back": "Learning to respond to a neutral stimulus because it has been paired with one that naturally triggers a response." },
+    { "id": "c3", "front": "In Pavlov's work, name the US, UR, CS and CR.", "back": "US: food. UR: drooling at food. CS: the metronome. CR: drooling at the metronome." },
+    { "id": "c4", "front": "What was Pavlov's 1904 Nobel Prize for?", "back": "The physiology of digestion, not conditioning." },
+    { "id": "c5", "front": "What is the law of effect?", "back": "Behaviours followed by satisfying results become more likely; those followed by discomfort less likely (Thorndike)." },
+    { "id": "c6", "front": "Positive versus negative reinforcement?", "back": "Adding something good versus removing something unpleasant. Both increase the behaviour." },
+    { "id": "c7", "front": "What is extinction in classical conditioning?", "back": "The conditioned response fades when the conditioned stimulus keeps appearing without the unconditioned stimulus." },
+    { "id": "c8", "front": "What is instinctive drift?", "back": "Trained animals drifting back to species-typical behaviours (Breland and Breland 1961)." },
+    { "id": "c9", "front": "What did Garcia and Koelling (1966) show?", "back": "Rats linked taste with illness and light-and-sound with shock, but not the reverse: biology constrains learning." },
+    { "id": "c10", "front": "Why is Little Albert questioned?", "back": "One child, no control group, exaggerated retellings, ethical problems and a disputed identity." }
+  ],
+  "reflection": "Pick one habit of yours, good or bad. What signal sets it off, and what consequence keeps it going? Which part of it would a behaviourist explain well, and which part would they leave out?",
+  "deeper": [
+    { "kind": "Paper", "title": "Watson (1913), Psychology as the behaviorist views it", "url": "https://psychclassics.yorku.ca/Watson/views.htm", "why": "Short and readable: the programme in its own voice." },
+    { "kind": "Book", "title": "Pavlov (1927), Conditioned Reflexes", "url": "https://psychclassics.yorku.ca/Pavlov/", "why": "The primary source for the concepts of classical conditioning. Free." },
+    { "kind": "Lecture", "title": "Open Yale PSYC 110, lecture 4: Foundations: Skinner", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-4", "why": "Pavlov and Little Albert, Thorndike's law of effect, then the criticisms: Tolman, the Garcia effect and Chomsky." }
+  ]
+}

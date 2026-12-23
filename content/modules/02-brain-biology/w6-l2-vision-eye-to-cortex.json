@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which cells give you sharp colour vision in bright light?",
+      "options": [
+        "Rods",
+        "Cones",
+        "Hair cells",
+        "The fibres of the optic nerve"
+      ],
+      "answer": 1,
+      "explain": "Cones work in bright light and give colour and fine detail; they are packed into the fovea. Rods work in dim light and give no colour. Hair cells are in the ear."
+    },
+    {
+      "id": "q2",
+      "q": "Why is there a blind spot in each eye?",
+      "options": [
+        "Rods are too sparse there to detect light",
+        "That part of the retina only works in dim light",
+        "The optic nerve leaves the eye there, so there are no photoreceptors",
+        "The fovea blocks light from reaching it"
+      ],
+      "answer": 2,
+      "explain": "The optic nerve exits the retina at that spot, leaving no room for rods or cones. The brain fills in the gap from the surrounding scene."
+    },
+    {
+      "id": "q3",
+      "q": "After staring at a red and green pattern, you look at a white wall and see the colours swapped. Which theory explains this best?",
+      "options": [
+        "Opponent-process theory",
+        "Trichromatic theory",
+        "Signal detection theory",
+        "The two-streams idea"
+      ],
+      "answer": 0,
+      "explain": "Opponent-process theory says later cells code colour as opposites such as red against green, which is why afterimages show the opposite colour. Trichromacy explains why there are three cone types, the first stage of colour vision."
+    },
+    {
+      "id": "q4",
+      "q": "Hubel and Wiesel's recordings from cat visual cortex found cells that responded best to:",
+      "options": [
+        "Faces",
+        "Colours only",
+        "Any light at all, in any shape",
+        "Bars or edges at a particular orientation"
+      ],
+      "answer": 3,
+      "explain": "Many V1 cells were tuned to orientation: they fired most to a bar or edge at one angle. Simple cells also needed it in one place; complex cells responded to it anywhere in a small region."
+    },
+    {
+      "id": "q5",
+      "q": "Patient DF could not say how a slot was oriented, but could post a card through it correctly. What did Goodale and Milner take this to show?",
+      "options": [
+        "Her eyes were damaged but her cortex was intact",
+        "Vision for recognising things and vision for guiding action can be separated",
+        "She was guessing, and got lucky",
+        "The blind spot had grown to cover the slot"
+      ],
+      "answer": 1,
+      "explain": "Her damage affected the ventral stream, used for perceiving and identifying objects, while her dorsal stream could still use the slot's orientation to guide her hand. This was key evidence for separate streams for perception and action, though how separate they are is still debated."
+    }
+  ],
+  "written": {
+    "prompt": "A patient can match a slot's orientation with her hand but cannot report what orientation it is. In four or five sentences, explain what this suggests about the visual system, and give one reason to be cautious about drawing a strong conclusion from it.",
+    "guidance": "A good answer explains that beyond V1 there are two broad streams: a ventral stream into the temporal lobe used for recognising and reporting what things are, and a dorsal stream into the parietal lobe used to guide action. It says that the patient's ventral stream was damaged while the dorsal stream still worked, so the brain could use visual information for action without conscious perception of it. For caution, it notes that much of the evidence comes from individual patients, that the streams interact heavily, and that the strong form of the separation is contested."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the fovea?", "back": "A small pit in the retina packed with cones and no rods, giving sharp central vision over only a few degrees." },
+    { "id": "c2", "front": "What do rods do, and what do cones do?", "back": "Rods work in dim light and give no colour. Cones work in bright light and give colour and fine detail." },
+    { "id": "c3", "front": "About how many rods and cones are in one human eye, according to Curcio and colleagues (1990)?", "back": "About 92 million rods and 4.6 million cones on average. Older textbooks say about 120 million and 6 million." },
+    { "id": "c4", "front": "Why is there a blind spot, and why do you not notice it?", "back": "The optic nerve leaves the eye there, so there are no photoreceptors. The brain fills in the gap." },
+    { "id": "c5", "front": "What does trichromatic theory say?", "back": "Colour starts with three types of cone, tuned to short, medium and long wavelengths." },
+    { "id": "c6", "front": "What does opponent-process theory say?", "back": "Later cells code colour as opposites: red against green, blue against yellow, light against dark." },
+    { "id": "c7", "front": "Where does information from the left half of what you see end up?", "back": "In the right hemisphere's visual cortex, from both eyes." },
+    { "id": "c8", "front": "What did Hubel and Wiesel find in cat V1?", "back": "Neurons tuned to edges or bars at particular orientations (simple and complex cells), arranged in columns." },
+    { "id": "c9", "front": "What are the ventral and dorsal streams for?", "back": "Ventral (to the temporal lobe): recognising what things are. Dorsal (to the parietal lobe): guiding action, where and how. They interact heavily." }
+  ],
+  "reflection": "Next time you read a page of text, notice that only the word you are looking at is truly sharp. How does it change your sense of \"seeing the whole page\" to know that your eyes are jumping around and your brain is filling in the rest?",
+  "deeper": [
+    { "kind": "Paper", "title": "Hubel and Wiesel (1962), Receptive fields, binocular interaction and functional architecture in the cat's visual cortex", "url": "https://doi.org/10.1113/jphysiol.1962.sp006837", "why": "A Nobel-winning landmark in how the brain codes what we see." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 5: Sensation and Perception (sections on vision)", "url": "https://openstax.org/books/psychology-2e/pages/5-introduction", "why": "Free and pitched at beginners." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC, Vision I", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/vision-i/", "why": "The eye, retina and visual cortex at an introductory level." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC, Vision II", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/vision-ii/", "why": "Continues the introduction to visual processing." }
+  ]
+}

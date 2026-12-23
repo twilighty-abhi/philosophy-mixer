@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "In Pavlov's experiment, after training, what is the bell?",
+      "options": [
+        "The unconditioned stimulus",
+        "The conditioned response",
+        "The conditioned stimulus",
+        "The unconditioned response"
+      ],
+      "answer": 2,
+      "explain": "The bell was neutral and came to trigger salivation through learning, so it is the conditioned stimulus. The food is the unconditioned stimulus; salivating to the bell is the conditioned response."
+    },
+    {
+      "id": "q2",
+      "q": "After extinction, a rested animal partly salivates to the bell again. What does this spontaneous recovery suggest?",
+      "options": [
+        "Extinction erased the learning, and the animal relearned it during the rest",
+        "Extinction added new learning that suppresses the original association, which survived",
+        "The bell has become an unconditioned stimulus",
+        "The animal was never conditioned in the first place"
+      ],
+      "answer": 1,
+      "explain": "If the original learning had been erased, there would be nothing to recover. Bouton's review concludes that extinction creates new, context-dependent learning on top of the old."
+    },
+    {
+      "id": "q3",
+      "q": "According to Rescorla's 1968 contingency finding, what decides whether a tone becomes a fear signal?",
+      "options": [
+        "How well the tone predicts the shock",
+        "Only the number of times tone and shock occur together",
+        "How loud the tone is",
+        "Whether the rat can see the experimenter"
+      ],
+      "answer": 0,
+      "explain": "When shock was as likely without the tone as with it, the tone produced no fear despite many pairings. Contingency, not mere pairing, drives learning."
+    },
+    {
+      "id": "q4",
+      "q": "Garcia and Koelling found that rats readily linked taste with illness but not with shock. What does this show?",
+      "options": [
+        "Rats cannot taste",
+        "Extinction is faster for tastes",
+        "Organisms are prepared to learn some associations more easily than others",
+        "Any stimulus can be linked equally well to any outcome"
+      ],
+      "answer": 2,
+      "explain": "This is biological preparedness: taste goes readily with illness, and sights and sounds go readily with pain, but not the other way round."
+    },
+    {
+      "id": "q5",
+      "q": "In the Rescorla-Wagner model, when is learning fastest?",
+      "options": [
+        "When the outcome is fully expected",
+        "When the outcome is most surprising, so the prediction error is large",
+        "Only after a rest",
+        "When the CS and US are presented at different times of day"
+      ],
+      "answer": 1,
+      "explain": "The change in learning is proportional to the gap between what happened and what was expected. Big surprises mean big changes; as predictions improve, learning slows."
+    }
+  ],
+  "written": {
+    "prompt": "Little Albert appears in almost every introductory textbook. Give at least three reasons it is considered weak evidence that fears are learned by conditioning, and say what it can still fairly be used for.",
+    "guidance": "A good answer mentions that it was one infant; that the procedure was informal and loosely run; that the evidence of clear or lasting fear is thin; that it raises serious ethical problems; that no replication exists; and that even the child's identity is disputed (Douglas Merritte versus Albert Barger). It concludes that the study can illustrate the idea that fears might be learned, but is not strong evidence, and notes that later work shows fear learning is shaped by preparedness and cognition."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is classical conditioning?", "back": "Learning that one stimulus predicts another, so the first comes to trigger a response." },
+    { "id": "c2", "front": "What is an unconditioned stimulus (US)?", "back": "A stimulus that triggers a response without learning, such as food." },
+    { "id": "c3", "front": "What is a conditioned stimulus (CS)?", "back": "A once-neutral stimulus that comes to trigger a response through learning, such as Pavlov's bell." },
+    { "id": "c4", "front": "What is extinction?", "back": "Weakening of the conditioned response when the CS keeps appearing without the US." },
+    { "id": "c5", "front": "What is spontaneous recovery, and what does it suggest?", "back": "Partial return of an extinguished response after a rest. It suggests extinction is new learning, not erasure." },
+    { "id": "c6", "front": "What did Rescorla (1968) show?", "back": "Contingency matters, not pairing alone: if shock is as likely without the tone, the tone gains no fear." },
+    { "id": "c7", "front": "What is a prediction error?", "back": "The gap between what happened and what was expected. In the Rescorla-Wagner model it drives learning." },
+    { "id": "c8", "front": "What did Garcia and Koelling (1966) show?", "back": "Rats linked taste with illness, and sights and sounds with shock, but not the reverse: biological preparedness." },
+    { "id": "c9", "front": "Why is Little Albert weak evidence?", "back": "One infant, loose methods, unclear fear, serious ethical problems, no replication." }
+  ],
+  "reflection": "Think of an automatic reaction you have to a sound, a smell or a place. Can you identify the conditioned stimulus and what it once predicted? Has the reaction ever faded and then come back?",
+  "deeper": [
+    { "kind": "Paper", "title": "Rescorla (1968), Probability of shock in the presence and absence of CS in fear conditioning", "url": "https://doi.org/10.1037/h0025984", "why": "The classic contingency experiment." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 6: Learning", "url": "https://openstax.org/books/psychology-2e/pages/6-introduction", "why": "A free textbook chapter on classical and operant conditioning." },
+    { "kind": "Lecture", "title": "Open Yale PSYC 110, Lecture 4: Foundations: Skinner", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-4", "why": "Covers Pavlov's dogs, extinction and spontaneous recovery, Little Albert and the Garcia effect." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC, Learning", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/learning/", "why": "Chapters on Pavlov and conditioning, Thorndike's cat and Little Albert." }
+  ]
+}

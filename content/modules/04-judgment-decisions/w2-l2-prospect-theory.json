@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "In prospect theory, outcomes are judged as:",
+      "options": [
+        "Changes in total wealth",
+        "Gains and losses relative to a reference point",
+        "Percentages of income",
+        "Ranks compared with other people"
+      ],
+      "answer": 1,
+      "explain": "Reference dependence is the first big idea. Expected utility theory, by contrast, judges outcomes by final wealth."
+    },
+    {
+      "id": "q2",
+      "q": "A person takes a sure $3,000 over an 80% chance of $4,000, but gambles on an 80% chance of losing $4,000 rather than accept a sure loss of $3,000. This pattern is called:",
+      "options": [
+        "The certainty effect only",
+        "Anchoring",
+        "The description-experience gap",
+        "The reflection effect"
+      ],
+      "answer": 3,
+      "explain": "Risk attitude reverses, or reflects, between gains (avoid risk) and losses (seek risk). The S-shaped value function produces it."
+    },
+    {
+      "id": "q3",
+      "q": "What does prospect theory say explains why the same person buys both lottery tickets and insurance?",
+      "options": [
+        "Small probabilities are overweighted, so both a tiny chance of a big win and a tiny chance of a big loss loom large",
+        "People calculate expected value carefully",
+        "People are simply irrational about money",
+        "Losses do not matter to people who buy lottery tickets"
+      ],
+      "answer": 0,
+      "explain": "These are the two low-probability cells of the fourfold pattern: risk-seeking for unlikely gains, risk-avoiding for unlikely losses. Both come from overweighting small chances."
+    },
+    {
+      "id": "q4",
+      "q": "What did the 2020 replication across 19 countries find?",
+      "options": [
+        "Almost nothing replicated",
+        "The patterns held only in the United States",
+        "94% of items and 12 of 13 theoretical contrasts replicated, some with weaker effects",
+        "The opposite of the original patterns"
+      ],
+      "answer": 2,
+      "explain": "Ruggeri and colleagues tested 4,098 people in 13 languages. The core patterns held up well."
+    },
+    {
+      "id": "q5",
+      "q": "The 1992 estimate of loss aversion was about 2.25. What did a 2024 meta-analysis of 607 estimates find?",
+      "options": [
+        "A mean of 1.955, lower than 2.25 but still above 1",
+        "A mean of exactly 2.25",
+        "No loss aversion at all, a mean of 1",
+        "A mean above 3"
+      ],
+      "answer": 0,
+      "explain": "Brown and colleagues found a mean of 1.955 (95% interval 1.820 to 2.102). Losses still outweigh gains on average, but by less than the famous figure."
+    }
+  ],
+  "written": {
+    "prompt": "Describe the fourfold pattern of risk attitudes, giving one everyday example for each of the four cells, and say which part of prospect theory explains each row.",
+    "guidance": "A good answer covers: high-probability gains, avoid risk (take a sure settlement); high-probability losses, seek risk (gamble to avoid a sure loss, such as refusing a settlement and going to trial); low-probability gains, seek risk (lottery tickets); low-probability losses, avoid risk (insurance). It says the high-probability row follows mainly from the S-shaped value function and the reflection effect, and the low-probability row from overweighting small probabilities in the inverse-S weighting curve."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is a reference point in prospect theory?", "back": "The baseline, often the status quo or an expectation, from which outcomes are judged as gains or losses." },
+    { "id": "c2", "front": "What is diminishing sensitivity?", "back": "Each extra unit of gain or loss matters less the further you are from the reference point, giving the value curve its S shape." },
+    { "id": "c3", "front": "What is loss aversion?", "back": "Losses weigh more than equal-sized gains; the value curve is steeper for losses." },
+    { "id": "c4", "front": "What shape is the probability weighting curve, and what does it mean?", "back": "Inverse-S: small probabilities are overweighted, moderate and large ones underweighted." },
+    { "id": "c5", "front": "What is the certainty effect?", "back": "Moving from 99% to 100% matters much more than an equal step in the middle, such as 50% to 51%." },
+    { "id": "c6", "front": "What is the reflection effect?", "back": "Risk attitudes reverse between gains (risk-averse) and losses (risk-seeking)." },
+    { "id": "c7", "front": "What were the widely quoted 1992 cumulative prospect theory estimates?", "back": "Curvature about 0.88, loss aversion about 2.25, weighting about 0.61 (gains) and 0.69 (losses), from one small sample." },
+    { "id": "c8", "front": "What is the description-experience gap?", "back": "Rare events are overweighted when described but tend to be underweighted when people learn the odds by experience." },
+    { "id": "c9", "front": "What happened to the \"kisses versus money\" probability-weighting study in Many Labs 2?", "back": "It failed: 47% against 51% with 7,218 people, against 70% and 35% in the original 40." }
+  ],
+  "reflection": "Think of a time you took a risk to avoid a loss you could have accepted, such as holding on to a falling investment, refusing a compromise, or going double or nothing. Would you have taken the same risk if the same outcomes had been described as gains?",
+  "deeper": [
+    { "kind": "Paper", "title": "Kahneman and Tversky (1979), Prospect theory: an analysis of decision under risk", "url": "https://doi.org/10.2307/1914185", "why": "The original paper. Dense, but the choice problems at the start are easy to follow." },
+    { "kind": "Book", "title": "Kahneman (2011), Thinking, Fast and Slow, Part IV", "why": "A readable account of prospect theory and its uses by one of its authors. No free legal copy is known." },
+    { "kind": "Lecture", "title": "Daniel Kahneman, Nobel lecture: Maps of bounded rationality", "url": "https://www.nobelprize.org/prizes/economic-sciences/2002/kahneman/lecture/", "why": "Covers choice, framing and prospect theory. A video is offered on the Nobel site." }
+  ]
+}

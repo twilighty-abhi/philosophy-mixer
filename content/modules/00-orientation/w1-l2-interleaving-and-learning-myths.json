@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What is interleaved practice?",
+      "options": [
+        "Practising one skill until it is perfect before moving on",
+        "Practising only the items you find hardest",
+        "Mixing several skills or problem types within one session",
+        "Practising in a different place each time"
+      ],
+      "answer": 2,
+      "explain": "Interleaving means mixing types (A, C, B, A...). Practising one type until done is blocked practice, the opposite."
+    },
+    {
+      "id": "q2",
+      "q": "In Kornell and Bjork's painting study, what did most participants believe about the two schedules?",
+      "options": [
+        "That massing (grouping by artist) worked as well as or better than mixing, even though most did better with mixing",
+        "That mixing was better, which matched their scores",
+        "That both schedules were equally useless",
+        "They were not asked"
+      ],
+      "answer": 0,
+      "explain": "In experiment 1a, 78% did better with the mixed schedule, yet 78% said massing was as good or better. That is the fluency illusion: smooth study feels like learning."
+    },
+    {
+      "id": "q3",
+      "q": "In the Brunmair and Richter (2019) meta-analysis, for which kind of material did blocking beat interleaving?",
+      "options": [
+        "Paintings",
+        "Word learning",
+        "Maths problems",
+        "None: interleaving always won"
+      ],
+      "answer": 1,
+      "explain": "Word learning showed g = -0.39, meaning blocking did better. Paintings (0.67) and maths (0.34) favoured interleaving. The benefit depends on needing to tell similar categories apart."
+    },
+    {
+      "id": "q4",
+      "q": "What does the meshing hypothesis claim?",
+      "options": [
+        "That people have preferred ways of taking in information",
+        "That mixing topics helps learning",
+        "That active classes beat lectures",
+        "That matching teaching to a person's preferred style makes them learn better"
+      ],
+      "answer": 3,
+      "explain": "Preferences alone are not the hypothesis; most people do have them. The testable claim is that matching teaching to the preference improves learning, and the evidence does not support it."
+    },
+    {
+      "id": "q5",
+      "q": "Why is reading a textbook far above your level not a desirable difficulty?",
+      "options": [
+        "Because it is too easy",
+        "Because desirable difficulties must be ones you can overcome, and that make you retrieve or compare",
+        "Because only spacing counts as a desirable difficulty",
+        "Because reading never helps memory"
+      ],
+      "answer": 1,
+      "explain": "A desirable difficulty slows practice but improves long-term learning. A difficulty you lack the background to overcome does not lead to that payoff; it is just a difficulty."
+    }
+  ],
+  "written": {
+    "prompt": "You need to learn three similar statistics tests over one week. Design a short study plan that uses interleaving, and say what could go wrong with it.",
+    "guidance": "A good answer first learns each test briefly on its own, then mixes practice problems from all three so each problem starts with deciding which test fits; spreads sessions over the week; and checks answers after each problem. It notes that mixing will feel slower and more confusing, that this feeling is not a sign of failure, that interleaving helps most when the items are similar (as these are), and that without feedback the confusion may not get resolved."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is blocked practice?", "back": "Finishing one topic or problem type before moving on to the next (AAAA, BBBB)." },
+    { "id": "c2", "front": "What is interleaved practice?", "back": "Mixing topics or problem types within one session (A, C, B, A, D)." },
+    { "id": "c3", "front": "What are the two main explanations for why interleaving helps?", "back": "Comparison (differences between categories stand out) and retrieval (each switch makes you recall the right method)." },
+    { "id": "c4", "front": "What overall effect did Brunmair and Richter (2019) find for interleaving?", "back": "A moderate average benefit, Hedges' g = 0.42, largest for paintings (0.67), reversed for word learning (-0.39)." },
+    { "id": "c5", "front": "What is a desirable difficulty?", "back": "A study obstacle you can overcome that slows practice but improves long-term memory and transfer (Bjork and Bjork)." },
+    { "id": "c6", "front": "What is the fluency illusion?", "back": "Mistaking the ease or smoothness of study for evidence that you are learning." },
+    { "id": "c7", "front": "What is the meshing hypothesis?", "back": "The claim that teaching matched to a learner's preferred style improves learning." },
+    { "id": "c8", "front": "What design would properly test learning styles?", "back": "Randomly assign people of different styles to different teaching methods, then show the best method differs by style." },
+    { "id": "c9", "front": "What did Deslauriers and colleagues (2019) find about active classes?", "back": "Students learned more from active classes but felt they learned less than from a polished lecture." }
+  ],
+  "reflection": "Think of a skill you have tried to learn by repeating one thing many times in a row, such as one kind of maths problem, one chord, or one serve. How could you mix it with related skills, and how would you remind yourself that the extra confusion is part of the point?",
+  "deeper": [
+    { "kind": "Paper", "title": "Pashler, McDaniel, Rohrer and Bjork (2008), Learning styles: Concepts and evidence", "url": "https://doi.org/10.1111/j.1539-6053.2009.01038.x", "why": "The review that set out how learning styles should be tested, and found the evidence lacking. Paywalled." },
+    { "kind": "Chapter", "title": "Bjork and Bjork (2011), Making things hard on yourself, but in a good way", "url": "https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/04/EBjork_RBjork_2011.pdf", "why": "A short, readable chapter on desirable difficulties by the researchers who named them. Free PDF. No free lecture on interleaving or learning styles was confirmed." }
+  ]
+}

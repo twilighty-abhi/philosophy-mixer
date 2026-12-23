@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What is the gambler's fallacy?",
+      "options": [
+        "The belief that a streak will continue",
+        "The belief that after a streak of independent events, the opposite outcome is due",
+        "The belief that a coin can be biased",
+        "The habit of betting more after a win"
+      ],
+      "answer": 1,
+      "explain": "The gambler's fallacy expects a reversal, as if chance balances itself out in the short run. The first option describes the hot-hand belief, the opposite expectation."
+    },
+    {
+      "id": "q2",
+      "q": "What did Miller and Sanjurjo (2018) show about the 1985 hot-hand study?",
+      "options": [
+        "That basketball players never get hot",
+        "That the 1985 data had been recorded wrongly",
+        "That the measure used was biased against finding a hot hand, and correcting it reverses the conclusion",
+        "That coin flips are not really random"
+      ],
+      "answer": 2,
+      "explain": "Looking at what follows streaks in short sequences gives a downward-biased estimate. Corrected, the 1985 shooting data show a positive difference of about 13 percentage points."
+    },
+    {
+      "id": "q3",
+      "q": "You flip a fair coin four times, record the share of flips after a head that are heads, and average this over many sets of four. What do you expect?",
+      "options": [
+        "Exactly 50%",
+        "About 75%",
+        "About 40.5% (17/42)",
+        "About 25%"
+      ],
+      "answer": 2,
+      "explain": "The exact answer is 17/42, about 40.5%. For three flips it is 5/12, about 41.7%. Each flip is still independent; the bias comes from how the shares are selected and averaged."
+    },
+    {
+      "id": "q4",
+      "q": "What is the \"law of small numbers\"?",
+      "options": [
+        "A mistaken belief that small samples should closely resemble the population they come from",
+        "A real statistical law about small samples",
+        "The rule that memory holds about seven items",
+        "A finding that small groups make better decisions"
+      ],
+      "answer": 0,
+      "explain": "The name is a joke on the real law of large numbers. Large samples do tend to resemble the population; the mistake is expecting small ones to as well."
+    },
+    {
+      "id": "q5",
+      "q": "Which is the best current conclusion about the hot hand in basketball shooting?",
+      "options": [
+        "It is a pure illusion, as shown in 1985",
+        "It is large and present in every sport",
+        "A small real hot hand probably exists in at least some settings, but its size is uncertain",
+        "Nobody has studied it since 1985"
+      ],
+      "answer": 2,
+      "explain": "After correcting the bias, estimates range from about +4 to +13 percentage points in controlled shooting. How big it is, and where it holds, is still disputed."
+    }
+  ],
+  "written": {
+    "prompt": "In four or five sentences, explain why the share of heads after a head, averaged across short sequences of fair coin flips, comes out below 50% even though every flip is independent. Then say why this matters for the 1985 hot-hand study.",
+    "guidance": "A good answer says that the bias comes from selecting flips that follow a head within a short, fixed-length sequence and then averaging one share per sequence; that sequences where a head is followed by a tail have few such flips, so a single tail pulls their share right down, and each sequence counts equally in the average; that a head in the last position has no following flip; that the result is 17/42 for four flips and 5/12 for three; and that a player with no hot hand would therefore be expected to show a lower hit rate after hits, so finding no drop in the 1985 data is actually evidence for a small hot hand."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the gambler's fallacy?", "back": "Believing that after a streak of independent events, the opposite outcome is due." },
+    { "id": "c2", "front": "What is the law of small numbers (Tversky and Kahneman 1971)?", "back": "The mistaken belief that small samples should closely resemble the population, as large samples do." },
+    { "id": "c3", "front": "How do people's made-up random sequences differ from real ones?", "back": "They switch too often and avoid long runs. Real randomness is streakier." },
+    { "id": "c4", "front": "What is the hot-hand belief?", "back": "That a player who has just scored is more likely than usual to score again." },
+    { "id": "c5", "front": "What did Gilovich, Vallone and Tversky (1985) conclude?", "back": "That the hot hand was a cognitive illusion: no evidence that a hit made the next hit more likely." },
+    { "id": "c6", "front": "Expected share of heads after a head in sequences of 4 fair flips? Of 3?", "back": "4 flips: 17/42, about 40.5%. 3 flips: 5/12, about 41.7%." },
+    { "id": "c7", "front": "After correcting the bias, what hot-hand effect do the 1985 shooting data show?", "back": "About +13 percentage points (from about +3 uncorrected); 19 of 25 players positive. Miller and Sanjurjo's own study: about +4." },
+    { "id": "c8", "front": "What did Chen, Moskowitz and Shue (2016) find in asylum judges, loan officers and umpires?", "back": "Slight tendency to decide against their previous decisions, unrelated to case merits: a real-world gambler's fallacy." },
+    { "id": "c9", "front": "What is the wider moral of the hot-hand story?", "back": "Published findings that people are biased can themselves contain errors and need rechecking." }
+  ],
+  "reflection": "Think of a time you felt something was \"due\", such as a win after several losses, good weather after a week of rain, or a turn of luck. Were the events actually independent? And think of a time you felt someone was \"on a roll\": what might make that real in that setting, and what might make it an illusion?",
+  "deeper": [
+    { "kind": "Paper", "title": "Miller and Sanjurjo (2018), Surprised by the hot hand fallacy? A truth in the law of small numbers", "url": "https://doi.org/10.3982/ECTA14943", "why": "The reanalysis that overturned the classic conclusion, with the proof of the streak-selection bias." },
+    { "kind": "Paper", "title": "Tversky and Kahneman (1971), Belief in the law of small numbers", "url": "https://doi.org/10.1037/h0031322", "why": "The short classic paper that named the mistaken belief about small samples. No free lecture on randomness intuitions was found." }
+  ]
+}

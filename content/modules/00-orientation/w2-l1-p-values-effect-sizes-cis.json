@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which is the best description of a p-value?",
+      "options": [
+        "The probability that the null hypothesis is true",
+        "How often data at least this extreme would turn up if the null hypothesis were true",
+        "The size of the effect",
+        "The probability that the result will replicate"
+      ],
+      "answer": 1,
+      "explain": "A p-value assumes no effect and asks how surprising the data would be. It is not the chance the null is true, the effect size or the chance of replication."
+    },
+    {
+      "id": "q2",
+      "q": "Cohen's d expresses a difference between two groups in which unit?",
+      "options": [
+        "Percentages",
+        "The original units of the test",
+        "p-values",
+        "Standard deviations"
+      ],
+      "answer": 3,
+      "explain": "d is the difference between the averages divided by the standard deviation, so d = 0.5 means the averages are half a standard deviation apart."
+    },
+    {
+      "id": "q3",
+      "q": "What does the '95%' in a 95% confidence interval describe?",
+      "options": [
+        "The method: across many repeats of the study, 95% of intervals made this way would contain the true value",
+        "A 95% chance that this particular interval contains the true value",
+        "That 95% of the participants' scores fall inside the interval",
+        "That p = .95"
+      ],
+      "answer": 0,
+      "explain": "The 95% is a property of the procedure in the long run. Hoekstra and colleagues found that researchers and students alike often endorse the tempting 'this interval' reading."
+    },
+    {
+      "id": "q4",
+      "q": "What are the two main problems with low statistical power?",
+      "options": [
+        "Results are always false positives, and intervals are too narrow",
+        "There are no problems if the result is significant",
+        "Real effects are often missed, and the significant results that do appear tend to overestimate the effect",
+        "Studies take longer and cost more"
+      ],
+      "answer": 2,
+      "explain": "With little power you usually miss a real effect, and when you do reach significance it is mostly because luck pushed the estimate up: the winner's curse."
+    },
+    {
+      "id": "q5",
+      "q": "A treatment gives p = .03 in younger adults and p = .20 in older adults. What can you conclude?",
+      "options": [
+        "It works in younger adults and not in older ones",
+        "Nothing yet about a difference between the groups: that needs its own test",
+        "It works equally in both groups",
+        "The older group must have been measured wrongly"
+      ],
+      "answer": 1,
+      "explain": "The difference between significant and not significant is not itself significant. To claim the groups differ you must test the difference directly. Nieuwenhuis and colleagues found about half of relevant papers in top neuroscience journals got this wrong."
+    }
+  ],
+  "written": {
+    "prompt": "A study of 20,000 people reports a significant effect, p < .001, with an effect size of d = 0.03. In four or five sentences, explain what you would conclude and what else you would want to know.",
+    "guidance": "A good answer says the tiny p-value mainly reflects the huge sample, not a big effect; that d = 0.03 means the groups differ by three hundredths of a standard deviation, so they overlap almost completely; that whether this matters depends on context (a tiny effect across millions of people might matter, one person would never notice it); and asks for a confidence interval, whether the analysis was planned in advance, and whether the effect has been replicated."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the null hypothesis?", "back": "The default claim that there is no effect or no difference." },
+    { "id": "c2", "front": "What does a p-value measure?", "back": "How often data at least this extreme would occur if the null hypothesis (and the test's assumptions) were true." },
+    { "id": "c3", "front": "Name three things a p-value does not tell you.", "back": "The chance the null is true; the chance the result is a fluke; how big or important the effect is." },
+    { "id": "c4", "front": "What is Cohen's d?", "back": "The difference between two group averages, measured in standard deviations." },
+    { "id": "c5", "front": "What is a 95% confidence interval?", "back": "A range from a method that would contain the true value in 95% of repeated studies. Read it as a plausible range that also shows precision." },
+    { "id": "c6", "front": "What is statistical power?", "back": "The probability that a study detects a real effect of a given size." },
+    { "id": "c7", "front": "Why do significant results from small studies tend to overestimate effects?", "back": "Only the estimates pushed up by luck clear the significance bar (the winner's curse)." },
+    { "id": "c8", "front": "What median power did Button and colleagues (2013) estimate for neuroscience studies?", "back": "21% (18% without seven outlying meta-analyses)." },
+    { "id": "c9", "front": "What four things should you ask for with any result?", "back": "The effect size, a confidence interval, the sample size, and whether the analysis was planned." }
+  ],
+  "reflection": "Think of a health or psychology headline you have read that said a study 'found a link' or 'proved' something. Which of the four things (effect size, confidence interval, sample size, planned analysis) did the article give you? Which were missing?",
+  "deeper": [
+    { "kind": "Paper", "title": "Wasserstein and Lazar (2016), The ASA statement on p-values", "url": "https://doi.org/10.1080/00031305.2016.1154108", "why": "The American Statistical Association's open-access statement on what p-values can and cannot show." },
+    { "kind": "Text", "title": "Lakens, Improving Your Statistical Inferences", "url": "https://lakens.github.io/statistical_inferences/", "why": "A free online book with chapters on p-values, effect sizes and confidence intervals. No free lecture on this topic was confirmed for the course." }
+  ]
+}

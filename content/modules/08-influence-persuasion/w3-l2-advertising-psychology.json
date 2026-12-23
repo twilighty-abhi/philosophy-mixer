@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What is the mere exposure effect?",
+      "options": [
+        "Seeing something repeatedly tends to increase liking for it, even without remembering the exposures",
+        "People dislike anything they see more than twice",
+        "Ads only work if people consciously remember them",
+        "Brief exposures always make people buy the product"
+      ],
+      "answer": 0,
+      "explain": "Zajonc (1968) reported that repetition alone raises liking, and Bornstein's 1989 meta-analysis found the effect reliable. It does not guarantee purchase, and it levels off with many repetitions."
+    },
+    {
+      "id": "q2",
+      "q": "What did Karremans, Stroebe and Claus (2006) find when they flashed \"Lipton Ice\" too fast to see?",
+      "options": [
+        "Everyone chose Lipton Ice afterwards",
+        "Nothing at all, confirming that subliminal effects do not exist",
+        "Choice of and intention to drink Lipton Ice rose, but only in people who were already thirsty",
+        "People became thirsty because of the hidden message"
+      ],
+      "answer": 2,
+      "explain": "The effect appeared only in thirsty participants. A hidden cue may tip a choice someone was already inclined to make; it does not create the want."
+    },
+    {
+      "id": "q3",
+      "q": "Why did Lewis and Rao (2015) conclude that measuring advertising returns is so hard?",
+      "options": [
+        "Companies refuse to share their sales data",
+        "Ads have no effect, so there is nothing to measure",
+        "Customers lie about which ads they saw",
+        "Individual sales are so noisy that a small true effect needs enormous samples to detect"
+      ],
+      "answer": 3,
+      "explain": "With a coefficient of variation of about 10, informative experiments can need more than 10 million person-weeks, and the median confidence interval on return on investment was over 100 percentage points wide."
+    },
+    {
+      "id": "q4",
+      "q": "Kalla and Broockman (2018) found that campaign contact had about zero persuasive effect in general elections. Which conclusion goes too far?",
+      "options": [
+        "Early contact can have effects that fade by election day",
+        "Advertising of every kind is useless",
+        "Heavy targeting of an unusually unpopular position was one exception",
+        "Their result comes from 49 field experiments"
+      ],
+      "answer": 1,
+      "explain": "Their paper is about campaign contact, mostly personal contact such as canvassing, in general elections. It does not show that all advertising fails."
+    },
+    {
+      "id": "q5",
+      "q": "How strong is the evidence that a higher stated price makes wine taste better in the brain (Plassmann and colleagues 2008)?",
+      "options": [
+        "Suggestive: the finding is interesting, but the sample size was not confirmed and no direct replication was found",
+        "Settled: dozens of replications agree",
+        "Disproved: a large replication found nothing",
+        "Fabricated, like the Vicary story"
+      ],
+      "answer": 0,
+      "explain": "The abstract supports the finding, but without a confirmed sample size or direct replication, and with brain-imaging results often fragile, it is best treated as suggestive."
+    }
+  ],
+  "written": {
+    "prompt": "Choose an ad you remember well. Explain which mechanism from this lesson it relies on (mere exposure, borrowed feeling, label or price cue), how strong the evidence for that mechanism is, and what kind of evidence would show that this particular ad actually changed what people buy.",
+    "guidance": "A good answer names a mechanism and describes how the ad uses it; gives an honest strength rating (mere exposure is well replicated, label effects from brain studies are suggestive, subliminal effects are weak and narrow); and says that showing the ad worked would need a randomised field experiment comparing people who saw it with people who did not, with a very large sample because sales are noisy, as Lewis and Rao showed."
+  },
+  "cards": [
+    { "id": "c1", "front": "Who first reported the mere exposure effect, and when?", "back": "Robert Zajonc, 1968." },
+    { "id": "c2", "front": "What shape does liking take over many exposures?", "back": "An inverted U: it rises, then levels off or declines (a 2017 meta-analysis of 268 exposure curves)." },
+    { "id": "c3", "front": "What is evaluative conditioning?", "back": "Pairing a brand with something that already brings a good feeling, so the brand starts to bring the feeling too." },
+    { "id": "c4", "front": "What happened to Vicary's 1957 cinema claim?", "back": "It is widely regarded as a hoax; he reportedly admitted the data were not real." },
+    { "id": "c5", "front": "Karremans and colleagues (2006): who was affected by the subliminal brand name?", "back": "Only people who were already thirsty." },
+    { "id": "c6", "front": "Why is advertising return so hard to measure?", "back": "Individual sales are very noisy (coefficient of variation about 10), so small true effects need huge samples, often more than 10 million person-weeks." },
+    { "id": "c7", "front": "Kalla and Broockman (2018) on campaign contact in general elections?", "back": "Average persuasive effect about zero across 49 field experiments, with narrow exceptions." },
+    { "id": "c8", "front": "A simple defence against label and price effects?", "back": "Compare blind, without seeing the brand or price." }
+  ],
+  "reflection": "Think of a brand you feel warmly about. List what you actually know about its quality compared with a rival. How much of your liking can you trace to facts, and how much to familiarity or borrowed feelings?",
+  "deeper": [
+    { "kind": "Paper", "title": "Lewis and Rao (2015), The unfavorable economics of measuring the returns to advertising", "url": "https://doi.org/10.1093/qje/qjv023", "why": "Shows how hard it is to measure whether ads work at all." },
+    { "kind": "Text", "title": "Noba Project, Persuasion: So Easily Fooled", "url": "https://nobaproject.com/modules/persuasion-so-easily-fooled", "why": "Free plain-language background on persuasion in general. No free book chapter on advertising was confirmed." },
+    { "kind": "Lecture", "title": "Yale PSYC 123, Lecture 16: Everyone but Me: The Pervasive Reach and Powerful Influence of Food Marketing on Food Choices (Kelly Brownell)", "url": "https://oyc.yale.edu/psychology/psyc-123/lecture-16", "why": "Real marketing examples, focused on food marketing rather than advertising in general. Its specific studies were not checked for this course." },
+    { "kind": "Lecture", "title": "Yale PSYC 110, Lecture 16", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-16", "why": "Covers mere exposure among the reasons we come to like other people." }
+  ]
+}

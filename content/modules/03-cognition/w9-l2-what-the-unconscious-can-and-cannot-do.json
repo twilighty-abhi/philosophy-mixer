@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What does the cognitive unconscious refer to?",
+      "options": [
+        "Repressed wishes and conflicts pushing on behaviour",
+        "Mental processing that happens outside awareness, such as perception and learning patterns",
+        "Only what happens in dreams",
+        "A hidden reserve of unused brain capacity"
+      ],
+      "answer": 1,
+      "explain": "Kihlstrom's cognitive unconscious is the modest, well-supported idea that much ordinary processing runs outside awareness and only its results reach consciousness. Repressed wishes describe Freud's version."
+    },
+    {
+      "id": "q2",
+      "q": "A blindsight patient points correctly, well above chance, to lights in the region he says is blind. What is still debated?",
+      "options": [
+        "Whether the above-chance responding is real",
+        "Whether the patient has brain damage",
+        "Whether he has no visual experience there at all, or a degraded one that is hard to report",
+        "Whether he can see in the rest of his visual field"
+      ],
+      "answer": 2,
+      "explain": "The effect itself is accepted. The open question is whether awareness in the blind region is absent or merely faint and hard to describe."
+    },
+    {
+      "id": "q3",
+      "q": "In a masked priming study, a participant says they never saw the flashed words, but when forced to choose between two words they pick the flashed one 70% of the time. What is the best conclusion?",
+      "options": [
+        "The primes were clearly unconscious, because the participant said so",
+        "Some information about the primes reached the participant, so calling them unconscious is doubtful",
+        "The participant was lying",
+        "Masking does not work at all"
+      ],
+      "answer": 1,
+      "explain": "Subjective reports (\"I saw nothing\") and objective tests (above-chance choice) can disagree. Above-chance choice suggests something got through, which is why proving a stimulus was unconscious is hard."
+    },
+    {
+      "id": "q4",
+      "q": "What did Nieuwenstein and colleagues (2015) find about the unconscious thought advantage?",
+      "options": [
+        "It was confirmed in a large replication",
+        "It works only for simple decisions",
+        "No reliable advantage in a replication with 399 people; earlier positive reports came from underpowered studies",
+        "It works only if the distraction is long"
+      ],
+      "answer": 2,
+      "explain": "Their large replication, run under conditions judged best for the effect, found nothing, and the meta-analysis showed positive results were confined to small studies."
+    },
+    {
+      "id": "q5",
+      "q": "In Doyen and colleagues' 2012 repeat of the elderly-priming study, when did slower walking appear?",
+      "options": [
+        "Only when experimenters expected it and timed walking by hand",
+        "Whenever participants read words about old age",
+        "Only among older participants",
+        "Never, under any condition"
+      ],
+      "answer": 0,
+      "explain": "With automatic timing there was no effect. A slowdown appeared only with experimenters who expected one and timed manually, which points to expectancy effects rather than the prime."
+    }
+  ],
+  "written": {
+    "prompt": "A friend reads that \"words flashed too fast to see change how people behave\". Explain why researchers must show that a stimulus was truly unconscious before claiming an unconscious effect, how they can check, and what else you would want to know before believing the claim.",
+    "guidance": "A good answer explains that if people were partly aware of the stimulus, the effect could be an ordinary conscious one; that a subjective report (\"I saw nothing\") is not enough on its own and should be backed by an objective test such as forced choice between two words, where chance performance supports unawareness; that the two kinds of measure can disagree; and that one should also ask whether the effect has been replicated with large samples and automatic measurement, giving the unconscious thought advantage or the elderly-priming study as examples that did not hold up."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the cognitive unconscious?", "back": "Mental processing outside awareness, such as perception, memory retrieval and learning patterns; only the results reach consciousness." },
+    { "id": "c2", "front": "What is blindsight?", "back": "Responding above chance to stimuli in a part of the visual field where the person reports seeing nothing." },
+    { "id": "c3", "front": "What is masking?", "back": "Covering a very briefly flashed stimulus with another pattern so it cannot be reported." },
+    { "id": "c4", "front": "What is priming?", "back": "A first stimulus (the prime) changing how you respond to a later one, such as \"doctor\" speeding recognition of \"nurse\"." },
+    { "id": "c5", "front": "What is implicit learning, and which classic study showed it?", "back": "Picking up regularities you cannot state. Reber (1967): people classified artificial-grammar letter strings above chance without knowing the rules." },
+    { "id": "c6", "front": "What is the unconscious thought advantage, and its status?", "back": "The claim that distraction improves complex decisions through unconscious thought. Failed: no reliable effect in a 399-person replication (Nieuwenstein and colleagues 2015)." },
+    { "id": "c7", "front": "What did Doyen and colleagues (2012) find about elderly priming?", "back": "No slower walking with automatic timing; a slowdown appeared only when experimenters expected it and timed by hand." },
+    { "id": "c8", "front": "What is the difference between subjective and objective measures of awareness?", "back": "Subjective: the person's report of what they saw. Objective: their ability to choose or guess above chance. They often disagree." }
+  ],
+  "reflection": "Think of a habit or judgement you make without thinking, such as recognising a voice or knowing a sentence sounds wrong. Then think of a popular claim you have heard about the unconscious controlling people. Which of the two is closer to what the evidence supports, and why?",
+  "deeper": [
+    { "kind": "Paper", "title": "Doyen and colleagues (2012), Behavioral priming: it's all in the mind, but whose mind?", "url": "https://doi.org/10.1371/journal.pone.0029081", "why": "A short, open-access paper that shows how an expectancy effect can masquerade as priming." },
+    { "kind": "Book", "title": "Dehaene (2014), Consciousness and the Brain", "url": "https://openlibrary.org/works/OL19363118W", "why": "The chapters on unconscious processing explain masking research from the inside." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, Consciousness and neuroscience", "url": "https://plato.stanford.edu/entries/consciousness-neuroscience/", "why": "A careful overview of how researchers separate conscious from unconscious processing." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC, Consciousness session", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/consciousness/", "why": "The closest free option found. No free lecture specifically on the cognitive unconscious was found, and how much this one covers priming or blindsight was not checked." }
+  ]
+}

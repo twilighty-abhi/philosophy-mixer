@@ -1,0 +1,1841 @@
+[
+ {
+  "id": "psychosis-continuum",
+  "name": "Psychosis continuum",
+  "aka": [
+   "continuum view of psychosis"
+  ],
+  "kind": "theory",
+  "category": "mental-health",
+  "oneLine": "The view that psychotic experiences run from common and mild to rare and severe, not just present or absent.",
+  "explanation": "Surveys of people who never become patients find that brief voice-like or paranoid-like experiences are fairly common. A systematic review found a median prevalence of about 5 percent, and a British survey of 8,580 adults found 5.5 percent endorsed at least one psychotic-symptom item. Follow-up data suggest roughly 75 to 90 percent of such experiences are transitory. On this view, what turns an experience into a disorder is distress, frequency, persistence and loss of function, not strangeness alone. Some researchers disagree and think clinical schizophrenia has causes beyond a stretched version of normal experience.",
+  "example": "Hearing your name called as you fall asleep, then shrugging it off, sits at the mild end of the range.",
+  "evidence": {
+   "status": "replicated",
+   "note": "Population surveys broadly agree that mild psychotic experiences are common. How to interpret that (one continuum or separate categories) is still disputed."
+  },
+  "watchFor": "Notice that an odd experience on its own is not a sign of illness; the library points to distress, persistence and impairment instead.",
+  "origin": "Argued by researchers such as Jim van Os; the key review is van Os and colleagues, 2009.",
+  "related": [
+   "positive-and-negative-symptoms",
+   "conditioned-hallucinations",
+   "dimensional-model-of-personality-disorder"
+  ],
+  "seeAlso": [
+   "hallucination",
+   "signal detection theory"
+  ],
+  "lessons": [
+   "09-mental-health/w5-l1-what-psychosis-is"
+  ]
+ },
+ {
+  "id": "rosenhan-pseudopatient-study",
+  "name": "Rosenhan pseudopatient study",
+  "aka": [
+   "On being sane in insane places",
+   "Rosenhan experiment"
+  ],
+  "kind": "effect",
+  "category": "mental-health",
+  "oneLine": "A 1973 study in which healthy people reported hearing voices, were admitted to psychiatric hospitals, and were said to go undetected.",
+  "explanation": "David Rosenhan reported that eight people with no mental illness, called pseudopatients, went to 12 psychiatric hospitals saying they heard voices, then behaved normally. All were admitted and staff did not detect them, although some fellow patients did. It became a famous attack on psychiatric diagnosis. The library treats it as a weak basis for that claim. Spitzer argued the result says little about how reliable diagnosis is, since the pseudopatients were discharged as schizophrenia in remission. A 2019 book by Susannah Cahalan raised doubts about the study's data and whether some pseudopatients existed. The book is journalism, not peer reviewed.",
+  "example": "A textbook says 'doctors cannot tell sane from insane', citing Rosenhan; this entry shows why that is too strong.",
+  "evidence": {
+   "status": "disputed",
+   "note": "Later archival reporting raised serious doubts about the data and honesty. The critique of diagnostic reliability has to rest on other evidence.",
+   "findingId": "rosenhan-sane-insane"
+  },
+  "watchFor": "Be wary when a single small, dramatic study is used to prove a sweeping claim about a whole field.",
+  "origin": "Rosenhan, 1973; critiqued by Spitzer in 1976 and by Cahalan in 2019.",
+  "related": [
+   "psychosis-continuum"
+  ],
+  "seeAlso": [
+   "publication bias",
+   "demand characteristics"
+  ],
+  "lessons": [
+   "09-mental-health/w5-l1-what-psychosis-is"
+  ]
+ },
+ {
+  "id": "positive-and-negative-symptoms",
+  "name": "Positive and negative symptoms",
+  "aka": [
+   "positive symptoms",
+   "negative symptoms",
+   "cognitive symptoms"
+  ],
+  "kind": "model",
+  "category": "mental-health",
+  "oneLine": "A way of sorting psychosis symptoms into things added to experience, things taken away, and measurable thinking difficulties.",
+  "explanation": "Positive symptoms are experiences added to normal life, such as hallucinations (perceptions with no outside source) and delusions (fixed beliefs that hold despite strong contrary evidence). 'Positive' means present, not good. Negative symptoms are things taken away: flat emotional expression, little speech, lost motivation and social withdrawal. Disorganised thinking and behaviour covers speech that drifts and actions that do not hang together. Cognitive symptoms are measurable difficulties with attention, memory and planning. The library notes that negative and cognitive symptoms are often more disabling over time and respond less well to drugs.",
+  "example": "Hearing a commenting voice is a positive symptom; losing interest in seeing friends is a negative one.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "This is a descriptive grouping, not an empirical finding; the library records no replication test."
+  },
+  "related": [
+   "psychosis-continuum",
+   "dopamine-hypothesis",
+   "antipsychotic-treatment"
+  ],
+  "seeAlso": [
+   "hallucination",
+   "delusion"
+  ],
+  "lessons": [
+   "09-mental-health/w5-l1-what-psychosis-is",
+   "09-mental-health/w5-l2-causes-and-treatment-of-schizophrenia"
+  ]
+ },
+ {
+  "id": "conditioned-hallucinations",
+  "name": "Conditioned hallucinations",
+  "aka": [
+   "Powers tone and pattern experiment"
+  ],
+  "kind": "effect",
+  "category": "attention-perception",
+  "oneLine": "A lab effect in which a tone paired with a visual pattern comes to be heard even when no tone plays.",
+  "explanation": "Powers and colleagues (2017) paired a tone with a visual pattern until people reported hearing the tone when it was absent. People who hear voices were more prone to this. It fits the idea that strong expectations can generate perceptions, which the course uses to model how voices might arise. The library read only the abstract: there were four groups differing in voice-hearing and treatment-seeking, and sample sizes were not checked. It is used as the model for the week-5 signal detection lab.",
+  "example": "After many trials where a light flashes with a beep, you start 'hearing' a beep when only the light appears.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "The library records no replication beyond the original groups."
+  },
+  "watchFor": "Notice how expectation can fill in a perception that is not really there.",
+  "origin": "Powers and colleagues, 2017.",
+  "related": [
+   "psychosis-continuum"
+  ],
+  "seeAlso": [
+   "signal detection theory",
+   "top-down processing"
+  ],
+  "lessons": [
+   "09-mental-health/w5-l1-what-psychosis-is"
+  ]
+ },
+ {
+  "id": "stress-vulnerability-model",
+  "name": "Stress-vulnerability model",
+  "aka": [
+   "diathesis-stress model"
+  ],
+  "kind": "model",
+  "category": "mental-health",
+  "oneLine": "The idea that inherited and early-life vulnerability combines with later stress to decide whether illness appears.",
+  "explanation": "Researchers use this picture for schizophrenia. Genes and early-life factors set a level of vulnerability. Later stressors or exposures, such as city living, trauma or heavy cannabis use, then decide whether illness appears. No single cause is necessary or sufficient. The model explains why identical twins do not always share the diagnosis: in four identical-twin samples, agreement was 38.6 percent when neither parent had a psychotic disorder and 62.5 percent when one did. It is a framework for thinking, not a tested equation.",
+  "example": "Two people carry similar risk genes; only the one who then faces severe childhood adversity and heavy cannabis use becomes ill.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "This is a framework, not a single tested claim; the library records no replication test."
+  },
+  "related": [
+   "heritability",
+   "schizophrenia-polygenic-risk",
+   "cannabis-psychosis-link"
+  ],
+  "seeAlso": [
+   "diathesis-stress model",
+   "gene-environment interaction"
+  ],
+  "lessons": [
+   "09-mental-health/w5-l2-causes-and-treatment-of-schizophrenia"
+  ]
+ },
+ {
+  "id": "heritability",
+  "name": "Heritability",
+  "aka": [
+   "twin-study heritability"
+  ],
+  "kind": "principle",
+  "category": "brain-body",
+  "oneLine": "The share of variation between people in a population that tracks genetic differences, not a person's own chance of being 'genetic'.",
+  "explanation": "Heritability describes a population at a specific time, not an individual. Twin studies put schizophrenia heritability around 80 percent (81 percent, 95% CI 73 to 90, from a meta-analysis of 12 twin studies); a 2022 genome-wide paper summarises it as 60 to 80 percent. A high figure is not destiny: identical twins often disagree on the diagnosis, so non-genetic factors matter. Heritability measured from genotyped markers is lower. That is a known 'missing heritability' gap, but the library could not confirm a figure for it.",
+  "example": "If one identical twin has schizophrenia, the other does not always, even though they share nearly all genes.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "This is a concept; the twin figure itself was consistent with later work, but the library records no formal replication test."
+  },
+  "watchFor": "Be cautious when 'heritability of 80 percent' is read as 'an 80 percent chance for me'.",
+  "origin": "Twin meta-analysis by Sullivan, Kendler and Neale, 2003.",
+  "related": [
+   "stress-vulnerability-model",
+   "schizophrenia-polygenic-risk",
+   "candidate-gene-hypothesis"
+  ],
+  "seeAlso": [
+   "heritability",
+   "twin studies",
+   "missing heritability"
+  ],
+  "lessons": [
+   "09-mental-health/w5-l1-what-psychosis-is",
+   "09-mental-health/w5-l2-causes-and-treatment-of-schizophrenia"
+  ]
+ },
+ {
+  "id": "schizophrenia-polygenic-risk",
+  "name": "Polygenic risk in schizophrenia",
+  "aka": [
+   "many genes of small effect",
+   "genome-wide association study of schizophrenia"
+  ],
+  "kind": "theory",
+  "category": "brain-body",
+  "oneLine": "Schizophrenia risk comes from thousands of common genetic variants, each adding a tiny amount, not from one gene.",
+  "explanation": "A genome-wide association study (GWAS) scans many people's genomes for variants linked to a condition. The largest one for schizophrenia (2022) compared 76,755 people with the diagnosis with 243,649 controls. It found 287 associated regions, and pointed to genes active in neurons and at synapses. The pattern held from 3,322 cases in 2009 to much larger studies by 2022. So there is no 'schizophrenia gene'. Each variant adds a sliver of risk, and genes alone do not decide who becomes ill.",
+  "example": "A news story says 'scientists find the schizophrenia gene'; the research actually points to a very large number of small contributors.",
+  "evidence": {
+   "status": "replicated",
+   "note": "Consistently found as sample sizes grew, from 3,322 cases in 2009 to much larger studies by 2022.",
+   "findingId": "schizophrenia-polygenic"
+  },
+  "origin": "Largest GWAS: Trubetskoy and colleagues, 2022.",
+  "related": [
+   "candidate-gene-hypothesis",
+   "c4-synaptic-pruning-hypothesis",
+   "heritability"
+  ],
+  "seeAlso": [
+   "GWAS",
+   "polygenic score"
+  ],
+  "lessons": [
+   "09-mental-health/w5-l2-causes-and-treatment-of-schizophrenia"
+  ]
+ },
+ {
+  "id": "candidate-gene-hypothesis",
+  "name": "Candidate gene hypothesis",
+  "aka": [
+   "single-gene explanation",
+   "COMT claim"
+  ],
+  "kind": "theory",
+  "category": "brain-body",
+  "oneLine": "The old idea that one gene chosen for biological plausibility, such as COMT, drives schizophrenia risk.",
+  "explanation": "Before genome-wide studies, researchers picked genes that seemed biologically plausible and tested whether they predicted schizophrenia. The library notes these genes were no better predictors than random genes. Large studies instead found many variants of tiny effect. The lesson is about method as well as genetics: a plausible story about a single gene is not evidence, and small early studies can mislead.",
+  "example": "A headline says a single gene 'causes' a mental illness because the gene seemed to fit a theory.",
+  "evidence": {
+   "status": "failed",
+   "note": "Genes picked in the pre-GWAS era for biological plausibility were no better predictors than random genes.",
+   "findingId": "schizophrenia-candidate-genes"
+  },
+  "related": [
+   "schizophrenia-polygenic-risk",
+   "heritability"
+  ],
+  "seeAlso": [
+   "candidate gene studies"
+  ],
+  "lessons": [
+   "09-mental-health/w5-l2-causes-and-treatment-of-schizophrenia"
+  ]
+ },
+ {
+  "id": "c4-synaptic-pruning-hypothesis",
+  "name": "C4 and synaptic pruning hypothesis",
+  "aka": [
+   "complement component 4",
+   "C4 finding"
+  ],
+  "kind": "theory",
+  "category": "brain-body",
+  "oneLine": "The proposal that variants of the C4 gene change how synapses are pruned in adolescence and slightly raise schizophrenia risk.",
+  "explanation": "Complement component 4 (C4) is a gene that affects how synapses (the contacts between nerve cells) are trimmed during adolescence. Sekar and colleagues (2016) linked variation in C4 to schizophrenia risk, with mouse work on synapse elimination. It is notable because it connects a genetic finding to a biological process. It explains only a small part of risk. The association has replicated, but the size of C4's role in humans and the pruning mechanism are still being studied.",
+  "example": "A fixed difference in how much 'pruning' happens in teenage brains could be one small route to higher risk.",
+  "evidence": {
+   "status": "mixed",
+   "note": "The association replicated, but the size of the role in humans and the mechanism remain under study; the library did not independently verify this status."
+  },
+  "origin": "Sekar and colleagues, 2016.",
+  "related": [
+   "schizophrenia-polygenic-risk",
+   "stress-vulnerability-model"
+  ],
+  "seeAlso": [
+   "synaptic pruning"
+  ],
+  "lessons": [
+   "09-mental-health/w5-l2-causes-and-treatment-of-schizophrenia"
+  ]
+ },
+ {
+  "id": "dopamine-hypothesis",
+  "name": "Dopamine hypothesis of schizophrenia",
+  "aka": [
+   "dopamine hypothesis version III",
+   "salience hypothesis"
+  ],
+  "kind": "theory",
+  "category": "mental-health",
+  "oneLine": "The idea that over-active dopamine signalling in the striatum makes ordinary events feel unusually significant and drives psychotic symptoms.",
+  "explanation": "The early version said too much dopamine causes psychosis, because drugs that block dopamine D2 receptors reduce positive symptoms and dopamine-releasing drugs can cause psychotic symptoms. Howes and Kapur's 'version III' (2009) says the final common pathway is over-activity of dopamine synthesis and release in the striatum, with many upstream causes such as genes, stress and drugs feeding in. It explains positive symptoms better than negative and cognitive ones, which probably involve other systems such as reduced prefrontal activity and glutamate. Whether dopamine changes are a cause or a consequence of illness is still open.",
+  "example": "A neutral noise feels strangely meaningful, and a belief forms around it.",
+  "evidence": {
+   "status": "mixed",
+   "note": "Striatal dopamine elevation is supported by imaging meta-analyses but explains positive symptoms better than negative ones."
+  },
+  "origin": "Version III by Howes and Kapur, 2009.",
+  "related": [
+   "antipsychotic-treatment",
+   "positive-and-negative-symptoms",
+   "stress-vulnerability-model"
+  ],
+  "seeAlso": [
+   "dopamine",
+   "reward prediction error"
+  ],
+  "lessons": [
+   "09-mental-health/w5-l2-causes-and-treatment-of-schizophrenia"
+  ]
+ },
+ {
+  "id": "cannabis-psychosis-link",
+  "name": "Cannabis and psychosis risk",
+  "aka": [
+   "EU-GEI cannabis study"
+  ],
+  "kind": "effect",
+  "category": "mental-health",
+  "oneLine": "Daily and high-potency cannabis use is linked to higher odds of a first psychotic disorder, though how much is causal is debated.",
+  "explanation": "A study across 11 sites in Europe and Brazil (901 patients, 1,237 controls) found daily use had an adjusted odds ratio of 3.2 and daily use of high-potency types 4.8. A 2007 meta-analysis of 35 longitudinal studies found a pooled odds ratio of 1.41 for ever using and 2.09 for the most frequent users, with a dose-response pattern. The association has replicated. The causal size is debated because people at risk may also use more cannabis. The authors' estimate that 12.2 percent of first-episode cases could be prevented assumes causation.",
+  "example": "Two people with the same genes differ in risk largely because one started daily high-potency use young.",
+  "evidence": {
+   "status": "mixed",
+   "note": "The association replicated across studies; the causal interpretation is debated because confounding was present."
+  },
+  "origin": "Di Forti and colleagues, 2019; Moore and colleagues, 2007.",
+  "related": [
+   "stress-vulnerability-model",
+   "schizophrenia-polygenic-risk"
+  ],
+  "seeAlso": [
+   "confounding"
+  ],
+  "lessons": [
+   "09-mental-health/w5-l2-causes-and-treatment-of-schizophrenia"
+  ]
+ },
+ {
+  "id": "antipsychotic-treatment",
+  "name": "Antipsychotic medication",
+  "aka": [
+   "antipsychotics",
+   "D2 receptor blockers"
+  ],
+  "kind": "technique",
+  "category": "mental-health",
+  "oneLine": "A class of drugs, usually blocking dopamine D2 receptors, that reduces psychotic symptoms more than placebo, with real side effects.",
+  "explanation": "A 2019 network meta-analysis (a method comparing many treatments across many trials) of 402 trials with 53,463 participants found all studied drugs reduced overall symptoms more than placebo, though not significantly for six drugs. Standardised effects ranged from 0.89 for clozapine to 0.03 for levomepromazine. It covered acute multi-episode illness and excluded treatment-resistant and first-episode patients. Side effects include weight gain and metabolic problems, movement problems, sedation and raised prolactin. Relapse is more likely after stopping, but the long-term balance of benefit and harm is debated. Educational summary only; medication decisions belong with a prescriber.",
+  "example": "A trial reports a drug beat placebo, yet some people stop it because of weight gain.",
+  "evidence": {
+   "status": "replicated",
+   "note": "An earlier network meta-analysis of 212 trials also found all 15 drugs beat placebo, with clozapine highest."
+  },
+  "related": [
+   "clozapine-for-treatment-resistant-schizophrenia",
+   "dopamine-hypothesis",
+   "cbt-for-psychosis"
+  ],
+  "seeAlso": [
+   "network meta-analysis"
+  ],
+  "lessons": [
+   "09-mental-health/w5-l2-causes-and-treatment-of-schizophrenia"
+  ]
+ },
+ {
+  "id": "clozapine-for-treatment-resistant-schizophrenia",
+  "name": "Clozapine for treatment-resistant schizophrenia",
+  "aka": [
+   "clozapine"
+  ],
+  "kind": "technique",
+  "category": "mental-health",
+  "oneLine": "An antipsychotic with the best evidence when other antipsychotics have not worked, used with special safety monitoring.",
+  "explanation": "For treatment-resistant illness, clozapine beat other antipsychotics in a meta-analysis of 21 papers (number needed to treat 9). In the original 1988 trial, 30 percent of clozapine-treated patients responded versus 4 percent on chlorpromazine. It needs special safety monitoring. This is an educational summary of the evidence, not treatment advice.",
+  "example": "A review ranks clozapine first only in people whose illness did not respond to other drugs.",
+  "evidence": {
+   "status": "replicated",
+   "note": "Two separate sources (a 1988 trial and a 2016 meta-analysis) agree on its advantage."
+  },
+  "origin": "Kane and colleagues, 1988.",
+  "related": [
+   "antipsychotic-treatment"
+  ],
+  "lessons": [
+   "09-mental-health/w5-l2-causes-and-treatment-of-schizophrenia"
+  ]
+ },
+ {
+  "id": "cbt-for-psychosis",
+  "name": "CBT for psychosis",
+  "aka": [
+   "CBTp"
+  ],
+  "kind": "technique",
+  "category": "mental-health",
+  "oneLine": "A talking therapy that helps people examine and cope with voices and beliefs, with small average effects.",
+  "explanation": "Cognitive behavioural therapy for psychosis (CBTp) helps people look at their voices and beliefs and find ways to cope. The pooled effect size for overall symptoms was -0.33, with -0.25 for positive and -0.13 for negative symptoms. Effects were smaller in trials with masked assessors (-0.15 versus -0.62 for overall symptoms). Family work, supported employment and social skills training have good evidence for everyday function, though the library did not check this itself.",
+  "example": "Someone learns to test the belief that a neighbour is broadcasting their thoughts, alongside any medication.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "The library gives effect sizes but no replication status; effects shrink when assessors are masked."
+  },
+  "related": [
+   "antipsychotic-treatment",
+   "cognitive-behavioural-therapy",
+   "coordinated-specialty-care"
+  ],
+  "seeAlso": [
+   "cognitive behavioural therapy"
+  ],
+  "lessons": [
+   "09-mental-health/w5-l2-causes-and-treatment-of-schizophrenia"
+  ]
+ },
+ {
+  "id": "coordinated-specialty-care",
+  "name": "Coordinated specialty care",
+  "aka": [
+   "early intervention for first-episode psychosis",
+   "RAISE-ETP"
+  ],
+  "kind": "technique",
+  "category": "mental-health",
+  "oneLine": "A first-episode package of therapy, low-dose medication, family support and help with work or study.",
+  "explanation": "In the US RAISE-ETP trial, 404 participants at 34 clinics were followed for two years or more. Those in coordinated specialty care (223) did better on quality of life than those in usual community care (181). Shorter delays before treatment predict better outcomes. The library records this single trial and does not give a replication status.",
+  "example": "A young person with a first episode is offered therapy, support for their family and help getting back to study.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "The library records one large trial and no replication test."
+  },
+  "origin": "Kane and colleagues, 2016.",
+  "related": [
+   "cbt-for-psychosis",
+   "clinical-vs-personal-recovery"
+  ],
+  "lessons": [
+   "09-mental-health/w5-l2-causes-and-treatment-of-schizophrenia"
+  ]
+ },
+ {
+  "id": "clinical-vs-personal-recovery",
+  "name": "Clinical versus personal recovery",
+  "aka": [
+   "recovery model"
+  ],
+  "kind": "principle",
+  "category": "mental-health",
+  "oneLine": "Clinical recovery means fewer symptoms and restored function; personal recovery means a satisfying life whatever the symptoms.",
+  "explanation": "A systematic review of 50 studies found a median of 13.5 percent met strict recovery criteria (about 1 in 7), combining clinical and social improvement lasting two years. The proportion had not risen over decades, and was higher in studies from poorer countries. So the 'inevitable decline' story is wrong, yet the strict figure is sobering. Personal recovery is a different measure: living a life you find worthwhile, even with symptoms. A Dutch trial found higher recovery at seven years with reduced or stopped medication (40.4 versus 17.6 percent), but relapse was more likely early and the design had limits.",
+  "example": "Someone still hears voices but works, has friends and feels their life is worthwhile.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "This is a distinction between two meanings, not a single test; the recovery figures come from a systematic review."
+  },
+  "related": [
+   "coordinated-specialty-care",
+   "antipsychotic-treatment"
+  ],
+  "lessons": [
+   "09-mental-health/w5-l2-causes-and-treatment-of-schizophrenia"
+  ]
+ },
+ {
+  "id": "open-dialogue",
+  "name": "Open Dialogue",
+  "kind": "technique",
+  "category": "mental-health",
+  "oneLine": "A Finnish, network-based crisis approach in which the person and their circle meet together with clinicians.",
+  "explanation": "The library names Open Dialogue only as an open question: observational Finnish reports are encouraging, but it has not been tested in randomised trials. It is not shown to work better than other approaches.",
+  "example": "A family and clinicians meet repeatedly to talk through a crisis together.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "Observational Finnish reports only; the library records no randomised test."
+  },
+  "related": [
+   "coordinated-specialty-care"
+  ],
+  "lessons": [
+   "09-mental-health/w5-l2-causes-and-treatment-of-schizophrenia"
+  ]
+ },
+ {
+  "id": "schizophrenogenic-mother-theory",
+  "name": "Schizophrenogenic mother theory",
+  "aka": [
+   "bad parenting theory of schizophrenia"
+  ],
+  "kind": "theory",
+  "category": "mental-health",
+  "oneLine": "An old idea that cold or controlling mothers cause schizophrenia, which the library says has no support.",
+  "explanation": "This older view blamed parenting, especially mothers. The library states plainly that the idea has no support. Family environment is one factor among many in a stress-vulnerability picture, but blaming parents is unsupported.",
+  "example": "A relative is told the illness is their parenting fault; the evidence does not back that.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "The library records no formal replication test; it simply states there is no support."
+  },
+  "related": [
+   "stress-vulnerability-model"
+  ],
+  "lessons": [
+   "09-mental-health/w5-l2-causes-and-treatment-of-schizophrenia"
+  ]
+ },
+ {
+  "id": "personality-disorder-clusters",
+  "name": "Personality disorder clusters (A, B, C)",
+  "aka": [
+   "Cluster A, B and C"
+  ],
+  "kind": "model",
+  "category": "mental-health",
+  "oneLine": "DSM-5 groups its ten personality disorders as odd or eccentric (A), dramatic or erratic (B), and anxious or fearful (C).",
+  "explanation": "A personality disorder is an enduring, rigid pattern that departs markedly from cultural expectations, starts by adolescence or early adulthood, and causes distress or impairment. DSM-5 lists ten and sorts them into three clusters. Cluster A is paranoid, schizoid and schizotypal. Cluster B is antisocial, borderline, histrionic and narcissistic. Cluster C is avoidant, dependent and obsessive-compulsive. The clusters are descriptive groupings, not validated causes. Many people meet criteria for several at once, and cut-offs such as five of nine criteria are conventions.",
+  "example": "Two people with the same label may share only one or two features.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "These are classification conventions, and the library notes the DSM details were not checked against the manual."
+  },
+  "related": [
+   "dimensional-model-of-personality-disorder",
+   "hitop"
+  ],
+  "seeAlso": [
+   "DSM-5",
+   "Big Five"
+  ],
+  "lessons": [
+   "09-mental-health/w5-l3-personality-disorders"
+  ]
+ },
+ {
+  "id": "dimensional-model-of-personality-disorder",
+  "name": "Dimensional model of personality disorder",
+  "aka": [
+   "DSM-5 alternative model",
+   "ICD-11 severity approach"
+  ],
+  "kind": "model",
+  "category": "mental-health",
+  "oneLine": "Describing personality problems by degree on traits and level of impairment rather than as separate categories.",
+  "explanation": "Traits like emotional instability vary smoothly in the population, so research finds little sign of sharp boundaries. The DSM-5 alternative model (Section III) asks for impairment in self functioning (identity, self-direction) and interpersonal functioning (empathy, intimacy), plus trait domains: negative affect, detachment, antagonism, disinhibition and psychoticism. ICD-11 dropped separate categories, so clinicians rate severity as mild, moderate or severe and may add trait qualifiers. The two systems now differ, and the field is mid-transition.",
+  "example": "Instead of 'has borderline personality disorder: yes or no', a clinician rates how severe the difficulties are and which traits stand out.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "This is a proposed classification, not an experiment; the library notes it is still being evaluated."
+  },
+  "related": [
+   "personality-disorder-clusters",
+   "hitop"
+  ],
+  "seeAlso": [
+   "Big Five",
+   "HiTOP"
+  ],
+  "lessons": [
+   "09-mental-health/w5-l3-personality-disorders"
+  ]
+ },
+ {
+  "id": "hitop",
+  "name": "HiTOP",
+  "aka": [
+   "Hierarchical Taxonomy of Psychopathology"
+  ],
+  "kind": "model",
+  "category": "mental-health",
+  "oneLine": "A research proposal that arranges mental health problems along dimensions in a hierarchy, from narrow traits up to broad spectra.",
+  "explanation": "HiTOP is a consortium proposal. It ranks symptoms from narrow traits up to broad spectra: internalising, externalising, thought disorder, detachment and somatoform. It treats the DSM boundary between personality disorders and other disorders as artificial. It is a research system, still being tested, and critics say it needs evidence of clinical usefulness.",
+  "example": "Instead of separate diagnoses for anxiety and depression, both sit on a shared internalising dimension.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "A proposal paper; the model is still being evaluated."
+  },
+  "origin": "Kotov and colleagues, 2017.",
+  "related": [
+   "dimensional-model-of-personality-disorder",
+   "personality-disorder-clusters"
+  ],
+  "seeAlso": [
+   "Big Five"
+  ],
+  "lessons": [
+   "09-mental-health/w5-l3-personality-disorders"
+  ]
+ },
+ {
+  "id": "invalidating-environment",
+  "name": "Invalidating environment",
+  "aka": [
+   "biosocial theory of borderline personality disorder"
+  ],
+  "kind": "theory",
+  "category": "mental-health",
+  "oneLine": "The idea that a setting which dismisses or punishes a person's emotions, combined with emotional sensitivity, helps produce borderline difficulties.",
+  "explanation": "The best-supported account of borderline personality disorder in the library is a mix of temperament and an invalidating environment (neglect, abuse, dismissal of emotions). A twin study of 5,496 adults estimated that genes explain 42 percent of variation in self-reported borderline features, and unique environment the other 58 percent. That is about features measured by questionnaire, not diagnosis. Trauma is common but not universal, so 'it is just trauma' is too simple.",
+  "example": "A child whose distress is repeatedly told to 'stop making a fuss' learns fewer ways to manage strong feelings.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "A framework; the library gives one twin study of features and no replication test."
+  },
+  "related": [
+   "dialectical-behaviour-therapy",
+   "personality-disorder-clusters"
+  ],
+  "seeAlso": [
+   "diathesis-stress model"
+  ],
+  "lessons": [
+   "09-mental-health/w5-l3-personality-disorders"
+  ]
+ },
+ {
+  "id": "dialectical-behaviour-therapy",
+  "name": "Dialectical behaviour therapy (DBT)",
+  "aka": [
+   "DBT"
+  ],
+  "kind": "technique",
+  "category": "mental-health",
+  "oneLine": "Marsha Linehan's therapy that balances acceptance with change and teaches four skill sets.",
+  "explanation": "Dialectical behaviour therapy was built for people with intense emotions and self-harm. It combines skills training (mindfulness, distress tolerance, emotion regulation and interpersonal effectiveness) with individual therapy and phone coaching. The 'dialectic' is the balance of acceptance and change. In the original 1991 randomised trial DBT led to fewer parasuicidal acts, fewer inpatient days and better retention than usual treatment. It showed no difference on depression, hopelessness or suicidal ideation. A Cochrane review of 28 trials (1,804 participants) found indications of benefit for several specialist therapies, with DBT the most studied, but judged that none has a very robust evidence base.",
+  "example": "A person learns a skill for riding out an intense urge instead of acting on it.",
+  "evidence": {
+   "status": "replicated",
+   "note": "Benefits appear in direction across trials, but effect sizes are uncertain."
+  },
+  "origin": "Developed by Marsha Linehan; first randomised trial published in 1991.",
+  "related": [
+   "invalidating-environment",
+   "mindfulness",
+   "third-wave-therapies"
+  ],
+  "seeAlso": [
+   "mentalization-based treatment",
+   "schema therapy"
+  ],
+  "lessons": [
+   "09-mental-health/w5-l3-personality-disorders",
+   "09-mental-health/w6-l3-third-wave-therapies"
+  ]
+ },
+ {
+  "id": "psychopathy-checklist-revised",
+  "name": "Psychopathy Checklist-Revised (PCL-R)",
+  "aka": [
+   "PCL-R",
+   "Hare checklist"
+  ],
+  "kind": "technique",
+  "category": "mental-health",
+  "oneLine": "Robert Hare's rater-scored 20-item checklist, the standard research and forensic tool for psychopathy.",
+  "explanation": "A trained rater scores 20 items from 0 to 2 using interview and file records, for a maximum of 40. A score of 30 is the most common cut-off, though some use 25. Factor analysis groups items into four facets: interpersonal, affective, lifestyle and antisocial. It is not a first-impression tool: psychopathy is assessed with structured interviews and file review, not manner. Estimates of prevalence vary with the measure: roughly 0.3 to 2 percent in the general population and 15 to 25 percent in offender samples.",
+  "example": "Two raters read a file and interview a prisoner, then score each item.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "This is a measurement tool; the library records no replication test."
+  },
+  "origin": "Developed by Robert Hare.",
+  "related": [
+   "dark-triad",
+   "cognitive-vs-affective-empathy"
+  ],
+  "seeAlso": [
+   "antisocial personality disorder"
+  ],
+  "lessons": [
+   "09-mental-health/w6-l1-psychopathy-and-the-dark-triad"
+  ]
+ },
+ {
+  "id": "cognitive-vs-affective-empathy",
+  "name": "Cognitive versus affective empathy",
+  "kind": "model",
+  "category": "social-perception",
+  "oneLine": "Cognitive empathy is understanding what someone feels; affective empathy is feeling it yourself.",
+  "explanation": "In the psychopathy research the library summarises, cognitive empathy appears relatively intact while affective empathy is reduced. That helps explain manipulation without remorse. The library says this summary was not checked against a specific paper, and brain findings are group averages with small samples and mixed replication.",
+  "example": "You can tell a friend is upset without feeling upset yourself.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "Summary statement; the library did not check it against a specific paper."
+  },
+  "related": [
+   "psychopathy-checklist-revised",
+   "dark-triad"
+  ],
+  "seeAlso": [
+   "empathy"
+  ],
+  "lessons": [
+   "09-mental-health/w6-l1-psychopathy-and-the-dark-triad"
+  ]
+ },
+ {
+  "id": "dark-triad",
+  "name": "Dark triad",
+  "aka": [
+   "narcissism, Machiavellianism and psychopathy"
+  ],
+  "kind": "model",
+  "category": "development-personality",
+  "oneLine": "Three overlapping traits, narcissism, Machiavellianism and subclinical psychopathy, proposed as a shared dark side of personality.",
+  "explanation": "Paulhus and Williams (2002) proposed narcissism (grandiosity, entitlement), Machiavellianism (cynical, strategic manipulation) and subclinical psychopathy (callousness, impulsivity in non-criminal people). In 245 undergraduates the three correlated between .25 and .50, and the only shared Big Five link was low agreeableness. Dark-trait scores relate modestly to cheating, aggression and some short-term mating success, with small to moderate effects based mainly on self-report. Whether the three are truly distinct is disputed, and they are dimensions everyone has some of.",
+  "example": "Someone scores high on a questionnaire about manipulating others; that is a degree, not a label of evil.",
+  "evidence": {
+   "status": "replicated",
+   "note": "A meta-analysis found the traits substantially intercorrelated; whether they are distinct remains disputed."
+  },
+  "origin": "Paulhus and Williams, 2002.",
+  "related": [
+   "d-factor",
+   "psychopathy-checklist-revised"
+  ],
+  "seeAlso": [
+   "Big Five",
+   "honesty-humility"
+  ],
+  "lessons": [
+   "09-mental-health/w6-l1-psychopathy-and-the-dark-triad"
+  ]
+ },
+ {
+  "id": "d-factor",
+  "name": "D factor",
+  "aka": [
+   "dark factor",
+   "dark core of personality"
+  ],
+  "kind": "theory",
+  "category": "development-personality",
+  "oneLine": "A proposed common core of many dark traits: putting your own interests above others while justifying harm.",
+  "explanation": "Moshagen and colleagues (2018; four studies, more than 2,500 participants) argued that traits such as egoism, spitefulness, moral disengagement and entitlement share a common core. They called it the D factor. It has been replicated in further samples by the same and other groups. There is debate over whether it adds beyond existing models. The library did not verify the reviews behind that status.",
+  "example": "A person high on spite also tends to be high on entitlement and ready to excuse harm.",
+  "evidence": {
+   "status": "mixed",
+   "note": "Replicated in further samples, but debate remains over whether it adds beyond existing models."
+  },
+  "origin": "Moshagen, Hilbig and Zettler, 2018.",
+  "related": [
+   "dark-triad"
+  ],
+  "seeAlso": [
+   "Big Five"
+  ],
+  "lessons": [
+   "09-mental-health/w6-l1-psychopathy-and-the-dark-triad"
+  ]
+ },
+ {
+  "id": "randomised-controlled-trial",
+  "name": "Randomised controlled trial (RCT)",
+  "aka": [
+   "RCT",
+   "waiting-list control"
+  ],
+  "kind": "technique",
+  "category": "research-methods",
+  "oneLine": "A study that assigns people to conditions by chance so the groups can be fairly compared.",
+  "explanation": "People are assigned by chance to a treatment or a comparison. The comparison matters: a waiting list (no treatment for now), usual care, an active control (an alternative therapy) or a placebo. Placebo is rare for talk therapy because patients know what they receive. Each choice changes what the result means. Randomisation protects against bias in who gets what. Trial quality (blinded assessors, active controls) affects how big effects appear.",
+  "example": "A therapy study randomly puts half the volunteers on a waiting list while the rest start treatment.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "This is a method, not a finding."
+  },
+  "related": [
+   "cohens-d",
+   "double-blind-placebo-controlled-trial",
+   "publication-bias"
+  ],
+  "seeAlso": [
+   "control group",
+   "randomisation"
+  ],
+  "lessons": [
+   "09-mental-health/w6-l2-do-psychotherapies-work"
+  ]
+ },
+ {
+  "id": "cohens-d",
+  "name": "Cohen's d",
+  "aka": [
+   "Hedges' g",
+   "effect size"
+  ],
+  "kind": "principle",
+  "category": "research-methods",
+  "oneLine": "An effect size: the difference between group averages divided by their spread, in standard deviation units.",
+  "explanation": "Rough labels are 0.2 small, 0.5 medium and 0.8 large, though Cohen himself said these are only conventions. Hedges' g is d with a small-sample correction. A d of 0.5 means the average treated person ends up about half a standard deviation better than the average control. That person then does better than about 69 percent of the control group (a standard conversion from the normal curve). It describes group averages, so a high effect size does not mean everyone improves.",
+  "example": "A therapy study reports g = 0.79 against waiting list, which is a larger gap than g = 0.06 between two therapies.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "This is a statistical concept, not an empirical finding."
+  },
+  "watchFor": "Check whether an effect size is compared with a waiting list or with another active treatment.",
+  "related": [
+   "randomised-controlled-trial",
+   "cognitive-behavioural-therapy"
+  ],
+  "seeAlso": [
+   "effect size"
+  ],
+  "lessons": [
+   "09-mental-health/w6-l2-do-psychotherapies-work",
+   "09-mental-health/w6-l3-third-wave-therapies"
+  ]
+ },
+ {
+  "id": "cognitive-behavioural-therapy",
+  "name": "Cognitive behavioural therapy (CBT)",
+  "aka": [
+   "CBT",
+   "cognitive therapy"
+  ],
+  "kind": "technique",
+  "category": "mental-health",
+  "oneLine": "A structured, short therapy that links situations, thoughts, feelings and actions and uses practice between sessions.",
+  "explanation": "CBT comes from Aaron Beck's cognitive therapy and earlier behaviour therapy. It teaches people to notice links between situations, thoughts, feelings and actions, to test unhelpful beliefs, and to change avoidance habits. It is often 8 to 20 sessions with homework. A review of 106 meta-analyses found the strongest support for anxiety disorders, somatoform disorders, bulimia, anger control problems and general stress. A 2023 meta-analysis of 409 trials in depression found CBT better than controls (g = 0.79) but only slightly better than other therapies (g = 0.06). Effects shrink in higher-quality trials. Educational summary, not treatment advice.",
+  "example": "A person who avoids something tests whether the feared outcome actually happens.",
+  "evidence": {
+   "status": "replicated",
+   "note": "Consistent benefits across many disorders, though effects shrink in higher-quality trials.",
+   "findingId": "cbt-efficacy"
+  },
+  "origin": "From Aaron Beck's cognitive therapy and earlier behaviour therapy.",
+  "related": [
+   "psychodynamic-therapy",
+   "common-factors",
+   "decline-effect",
+   "third-wave-therapies"
+  ],
+  "seeAlso": [
+   "behaviour therapy",
+   "exposure therapy"
+  ],
+  "lessons": [
+   "09-mental-health/w6-l2-do-psychotherapies-work",
+   "09-mental-health/w6-l3-third-wave-therapies"
+  ]
+ },
+ {
+  "id": "psychodynamic-therapy",
+  "name": "Psychodynamic therapy",
+  "aka": [
+   "psychoanalytic therapy"
+  ],
+  "kind": "technique",
+  "category": "mental-health",
+  "oneLine": "A therapy rooted in Freud's ideas that explores unconscious patterns and past relationships.",
+  "explanation": "Psychodynamic therapy aims to bring unconscious patterns and past relationships into awareness, using the therapist-patient relationship as a learning space. Shorter modern versions exist. Shedler (2010) argued its effect sizes match other therapies and may keep growing after therapy ends. A meta-analysis of 23 studies (1,053 patients) reported long-term psychodynamic therapy did better than shorter forms for complex problems. A later analysis of 11 randomised trials found equal recovery rates and called the evidence limited, and that analysis was in turn disputed. It has evidence, but fewer and often less rigorous trials than CBT.",
+  "example": "A person explores how an old relationship pattern repeats with the therapist.",
+  "evidence": {
+   "status": "disputed",
+   "note": "Supportive meta-analyses exist, but a later analysis of 11 trials found limited, conflicting evidence, which was then contested."
+  },
+  "related": [
+   "cognitive-behavioural-therapy",
+   "common-factors"
+  ],
+  "seeAlso": [
+   "Freud's psychoanalysis"
+  ],
+  "lessons": [
+   "09-mental-health/w6-l2-do-psychotherapies-work"
+  ]
+ },
+ {
+  "id": "common-factors",
+  "name": "Common factors",
+  "aka": [
+   "common factors theory"
+  ],
+  "kind": "theory",
+  "category": "mental-health",
+  "oneLine": "The idea that ingredients shared by all therapies, such as a warm relationship and expectation of improvement, explain most of the benefit.",
+  "explanation": "Wampold and colleagues argue that shared ingredients matter most: a warm relationship, a believable rationale, expectation of improvement and the therapist's skill. Saul Rosenzweig made an early version of the argument in 1936. Critics reply that specific techniques clearly matter for some problems, such as exposure therapy for phobias and OCD, and that treating all therapies as equal ignores this.",
+  "example": "Two quite different therapies both help because clients trust the therapist and expect to get better.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "The library records the argument and the critics' reply, but no replication test."
+  },
+  "origin": "Early version by Saul Rosenzweig, 1936; developed by Bruce Wampold and colleagues.",
+  "related": [
+   "dodo-bird-verdict",
+   "therapeutic-alliance"
+  ],
+  "seeAlso": [
+   "expectancy effect"
+  ],
+  "lessons": [
+   "09-mental-health/w6-l2-do-psychotherapies-work"
+  ]
+ },
+ {
+  "id": "dodo-bird-verdict",
+  "name": "Dodo bird verdict",
+  "aka": [
+   "everybody has won and all must have prizes"
+  ],
+  "kind": "theory",
+  "category": "mental-health",
+  "oneLine": "The claim that well-designed therapies work about equally well, borrowing the dodo's line from Alice in Wonderland.",
+  "explanation": "Rosenzweig borrowed the dodo's line 'everybody has won and all must have prizes' in 1936. Wampold and colleagues argue that when bona fide therapies (designed to heal and delivered by trained people) are compared head to head, differences are small. For example, a meta-analysis of direct comparisons in PTSD found no differences between bona fide therapies. Critics reply that for some conditions, such as OCD, phobias and PTSD, specific methods do better.",
+  "example": "A trial compares two sensible therapies and finds both about equally helpful on average.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "The library records the argument and one PTSD meta-analysis; critics dispute that it applies everywhere."
+  },
+  "origin": "Rosenzweig, 1936.",
+  "related": [
+   "common-factors",
+   "therapeutic-alliance"
+  ],
+  "lessons": [
+   "09-mental-health/w6-l2-do-psychotherapies-work"
+  ]
+ },
+ {
+  "id": "therapeutic-alliance",
+  "name": "Therapeutic alliance",
+  "aka": [
+   "working alliance"
+  ],
+  "kind": "principle",
+  "category": "mental-health",
+  "oneLine": "Agreement between client and therapist on goals and tasks, plus a bond between them.",
+  "explanation": "A meta-analysis of 295 studies covering more than 30,000 patients found a link of r = .278 between alliance and outcome (95% CI .256 to .299; equivalent d = .58) in face-to-face therapy, and about the same for Internet-based therapy. Correlation is not causation: patients who improve may rate the alliance better. Researchers use within-patient and lagged analyses to separate the direction, with mixed conclusions.",
+  "example": "A client who feels understood and agrees on goals tends to do better, but they may also feel closer because they are improving.",
+  "evidence": {
+   "status": "replicated",
+   "note": "Replicated as an association in a large meta-analysis; the causal direction is disputed."
+  },
+  "related": [
+   "common-factors",
+   "dodo-bird-verdict"
+  ],
+  "lessons": [
+   "09-mental-health/w6-l2-do-psychotherapies-work"
+  ]
+ },
+ {
+  "id": "research-allegiance",
+  "name": "Research allegiance",
+  "aka": [
+   "allegiance effect"
+  ],
+  "kind": "bias",
+  "category": "research-methods",
+  "oneLine": "Researchers' preference for their own therapy can influence what their studies find.",
+  "explanation": "The library flags that many ACT trials are small and come from groups connected to its developers, so allegiance effects are possible. The same concern applies to any therapy studied mainly by its creators. The library gives the idea briefly and no study measuring its size.",
+  "example": "A therapy's inventor runs the trial and reports a larger effect than independent teams do.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "The library records the concern but no replication test."
+  },
+  "watchFor": "Check whether independent groups, not only the developers, have tested a therapy.",
+  "related": [
+   "publication-bias",
+   "decline-effect"
+  ],
+  "seeAlso": [
+   "experimenter bias"
+  ],
+  "lessons": [
+   "09-mental-health/w6-l2-do-psychotherapies-work",
+   "09-mental-health/w6-l3-third-wave-therapies"
+  ]
+ },
+ {
+  "id": "decline-effect",
+  "name": "Decline effect (CBT in depression)",
+  "aka": [
+   "decline of CBT effects"
+  ],
+  "kind": "effect",
+  "category": "research-methods",
+  "oneLine": "Claimed shrinking of a treatment's measured effect in later studies.",
+  "explanation": "Johnsen and Friborg (2015; 70 studies from 1977 to 2014) found CBT's effect on depression declined steadily over decades. A reanalysis found the decline only between 1977 and 1995 (22 studies), none among the 48 studies after 1995. The original authors replied that the pattern held for the 34 studies using the Hamilton scale but not for the 67 using the Beck inventory. The large 2023 meta-analysis found no decline by year. So whether the decline is real is disputed.",
+  "example": "Early trials of a therapy look impressive, then later, larger trials show smaller effects.",
+  "evidence": {
+   "status": "disputed",
+   "note": "Different analyses of the same data gave different answers, and a larger 2023 analysis found no decline by year."
+  },
+  "origin": "Johnsen and Friborg, 2015.",
+  "related": [
+   "cognitive-behavioural-therapy",
+   "publication-bias"
+  ],
+  "seeAlso": [
+   "regression to the mean"
+  ],
+  "lessons": [
+   "09-mental-health/w6-l2-do-psychotherapies-work"
+  ]
+ },
+ {
+  "id": "publication-bias",
+  "name": "Publication bias",
+  "aka": [
+   "selective publication",
+   "file drawer problem"
+  ],
+  "kind": "bias",
+  "category": "research-methods",
+  "oneLine": "Studies with positive results are more likely to be published than those with negative results.",
+  "explanation": "Turner and colleagues (2008) compared FDA records with journals for 74 registered antidepressant trials of 12 drugs (12,564 patients). Thirty-one percent were unpublished. Thirty-seven of 38 positive trials were published, while negative or questionable ones were mostly unpublished (22) or published so they conveyed a positive outcome (11). Journals made 94 percent of trials look positive versus 51 percent in the FDA data, and effect sizes were inflated by 32 percent overall. The library also notes publication bias in therapy and wellbeing research.",
+  "example": "A drug looks strongly effective in print because the failed trials were never published.",
+  "evidence": {
+   "status": "replicated",
+   "note": "Journals publish mostly positive results; Registered Reports reveal a far lower rate.",
+   "findingId": "publication-bias-positive-results"
+  },
+  "watchFor": "Ask whether negative results might be missing from what you are reading.",
+  "related": [
+   "research-allegiance",
+   "decline-effect",
+   "double-blind-placebo-controlled-trial"
+  ],
+  "seeAlso": [
+   "p-hacking",
+   "Registered Reports"
+  ],
+  "lessons": [
+   "09-mental-health/w6-l2-do-psychotherapies-work",
+   "09-mental-health/w7-l1-medication-and-the-serotonin-debate"
+  ]
+ },
+ {
+  "id": "regression-to-the-mean",
+  "name": "Regression to the mean",
+  "kind": "effect",
+  "category": "research-methods",
+  "oneLine": "Extreme measurements tend to be less extreme when measured again.",
+  "explanation": "People often join a trial when their symptoms are at their worst. Extreme scores drift back toward average on re-measurement, even with no treatment. This is one reason improvement in a placebo group is not the same as a placebo effect. It, natural recovery, measurement noise and wanting to please the researcher can all create apparent improvement. That is why trials need a comparison group.",
+  "example": "You feel terrible, try a remedy, and feel better a few days later, when you would have recovered anyway.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "This is a statistical concept; the library records no replication test."
+  },
+  "watchFor": "Ask what the comparison group did before crediting a treatment.",
+  "related": [
+   "placebo-response",
+   "placebo-effect",
+   "double-blind-placebo-controlled-trial"
+  ],
+  "seeAlso": [
+   "regression to the mean"
+  ],
+  "lessons": [
+   "09-mental-health/w7-l1-medication-and-the-serotonin-debate",
+   "09-mental-health/w7-l2-the-placebo-effect"
+  ]
+ },
+ {
+  "id": "third-wave-therapies",
+  "name": "Third-wave therapies",
+  "aka": [
+   "third wave of CBT"
+  ],
+  "kind": "model",
+  "category": "mental-health",
+  "oneLine": "A label for therapies from the 1990s on that add acceptance, mindfulness and values to cognitive behavioural therapy.",
+  "explanation": "Writers describe a first wave (behaviour therapy, from 1950s learning theory), a second wave (cognitive therapy, 1960s and 70s, adding thoughts) and a third wave that adds acceptance, mindfulness and values. The library calls the label a marketing term more than a strict category, and some argue the differences from CBT are smaller than advertised. MBCT, ACT and DBT are usually placed here.",
+  "example": "A therapy that teaches you to notice a thought without arguing with it is a typical third-wave move.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "The label is a historical grouping, not a testable claim."
+  },
+  "related": [
+   "acceptance-and-commitment-therapy",
+   "mbct",
+   "dialectical-behaviour-therapy",
+   "mindfulness"
+  ],
+  "seeAlso": [
+   "behaviour therapy"
+  ],
+  "lessons": [
+   "09-mental-health/w6-l3-third-wave-therapies"
+  ]
+ },
+ {
+  "id": "mindfulness",
+  "name": "Mindfulness",
+  "aka": [
+   "mindfulness meditation"
+  ],
+  "kind": "technique",
+  "category": "mental-health",
+  "oneLine": "Paying attention to present experience, on purpose and without judging it.",
+  "explanation": "Mindfulness comes from Buddhist practice but is taught here as a secular skill. Van Dam and 14 colleagues (2018, 'Mind the hype') argued that mindfulness research suffers from definition difficulties, methodological weaknesses and too little attention to possible adverse effects. They did not say mindfulness is ineffective; they argued claims should match evidence. Commercial and cultural enthusiasm outruns the data.",
+  "example": "Noticing the feeling of your breath and letting thoughts pass without judging them.",
+  "evidence": {
+   "status": "mixed",
+   "note": "Moderate benefits for some conditions, but marketing and low-quality research exaggerate claims.",
+   "findingId": "mindfulness-meditation"
+  },
+  "watchFor": "Be careful where mindfulness claims sound larger than the research.",
+  "related": [
+   "mbsr",
+   "mbct",
+   "acceptance-and-commitment-therapy"
+  ],
+  "seeAlso": [
+   "meditation"
+  ],
+  "lessons": [
+   "09-mental-health/w6-l3-third-wave-therapies"
+  ]
+ },
+ {
+  "id": "mbsr",
+  "name": "Mindfulness-based stress reduction (MBSR)",
+  "aka": [
+   "MBSR"
+  ],
+  "kind": "technique",
+  "category": "mental-health",
+  "oneLine": "An 8-week group mindfulness course developed by Jon Kabat-Zinn.",
+  "explanation": "MBSR is a group course developed by Jon Kabat-Zinn. The library does not check the details of the course. Related findings: for chronic pain, randomised trials find a small benefit of low quality evidence, and the original 1982 programme was an uncontrolled study.",
+  "example": "A group meets weekly for eight weeks to practise mindfulness skills.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "The library gives no replication status for MBSR itself."
+  },
+  "origin": "Developed by Jon Kabat-Zinn.",
+  "related": [
+   "mindfulness",
+   "mbct"
+  ],
+  "lessons": [
+   "09-mental-health/w6-l3-third-wave-therapies"
+  ]
+ },
+ {
+  "id": "mbct",
+  "name": "Mindfulness-based cognitive therapy (MBCT)",
+  "aka": [
+   "MBCT"
+  ],
+  "kind": "technique",
+  "category": "mental-health",
+  "oneLine": "A programme blending mindfulness with CBT ideas to help prevent relapse of depression.",
+  "explanation": "Developed by Segal, Williams and Teasdale. The key idea: in people who have been depressed, a small dip in mood can trigger ruminative thinking that restarts depression, so they learn to see thoughts as passing events, not facts. In a trial of 145 people in remission, MBCT reduced relapse in those with three or more past episodes (77 percent of the sample) but not in those with two. A pooled analysis of nine trials and 1,258 patients found a lower risk of relapse (hazard ratio 0.69, 95% CI 0.58 to 0.82). The exact relapse percentages in the original trial were unconfirmed.",
+  "example": "Someone who has had several episodes of low mood learns to notice a dip without spiralling.",
+  "evidence": {
+   "status": "replicated",
+   "note": "A pooled analysis of nine trials found lower relapse risk, though effects are modest."
+  },
+  "origin": "Segal, Williams and Teasdale; trial by Teasdale and colleagues, 2000.",
+  "related": [
+   "mindfulness",
+   "mbsr",
+   "third-wave-therapies"
+  ],
+  "lessons": [
+   "09-mental-health/w6-l3-third-wave-therapies"
+  ]
+ },
+ {
+  "id": "acceptance-and-commitment-therapy",
+  "name": "Acceptance and commitment therapy (ACT)",
+  "aka": [
+   "ACT"
+  ],
+  "kind": "technique",
+  "category": "mental-health",
+  "oneLine": "Steven Hayes's therapy that aims at psychological flexibility rather than reducing unpleasant thoughts.",
+  "explanation": "ACT has six processes: acceptance, cognitive defusion, present-moment contact, self-as-context, values and committed action. Unlike classical CBT it does not try to reduce the content or frequency of unpleasant thoughts, but to change how much they run behaviour. A meta-analysis of 39 randomised trials (1,821 patients) found ACT better than control conditions overall (Hedges' g = 0.57), better than waiting list (0.82), usual care (0.64) and psychological placebo (0.51), and not significantly different from established CBT. The developers' own review says there are not enough well-controlled studies to say it beats other active treatments.",
+  "example": "Someone with anxious thoughts still acts on what matters to them, such as going to a social event.",
+  "evidence": {
+   "status": "replicated",
+   "note": "Better than waiting list and usual care across many trials; not clearly better than CBT."
+  },
+  "origin": "Developed by Steven Hayes.",
+  "related": [
+   "psychological-flexibility",
+   "cognitive-defusion",
+   "third-wave-therapies"
+  ],
+  "seeAlso": [
+   "CBT"
+  ],
+  "lessons": [
+   "09-mental-health/w6-l3-third-wave-therapies"
+  ]
+ },
+ {
+  "id": "psychological-flexibility",
+  "name": "Psychological flexibility",
+  "kind": "model",
+  "category": "mental-health",
+  "oneLine": "Staying in contact with the present and acting on your values while feeling difficult thoughts.",
+  "explanation": "Psychological flexibility is the central aim of ACT. It is made of six processes: acceptance (making room for feelings), cognitive defusion, present-moment contact, self-as-context, values and committed action. The library says process-outcome links are mixed and the model is not tested as a unified whole.",
+  "example": "You feel nervous before a talk, notice it, and give the talk anyway because it matters to you.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "The library records the model as untested as a whole; process-outcome links are mixed."
+  },
+  "related": [
+   "acceptance-and-commitment-therapy",
+   "cognitive-defusion"
+  ],
+  "lessons": [
+   "09-mental-health/w6-l3-third-wave-therapies"
+  ]
+ },
+ {
+  "id": "cognitive-defusion",
+  "name": "Cognitive defusion",
+  "aka": [
+   "defusion"
+  ],
+  "kind": "technique",
+  "category": "mental-health",
+  "oneLine": "Stepping back to see thoughts as thoughts, not as facts.",
+  "explanation": "Defusion is one of ACT's six processes. Rather than arguing with a thought or trying to remove it, you notice it as a mental event. The aim is to change how much the thought runs behaviour, not how often it appears.",
+  "example": "Instead of 'I am a failure', noticing 'I am having the thought that I am a failure'.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "The library records no replication test for this technique alone."
+  },
+  "related": [
+   "psychological-flexibility",
+   "acceptance-and-commitment-therapy"
+  ],
+  "lessons": [
+   "09-mental-health/w6-l3-third-wave-therapies"
+  ]
+ },
+ {
+  "id": "double-blind-placebo-controlled-trial",
+  "name": "Double-blind placebo-controlled trial",
+  "aka": [
+   "randomised double-blind trial"
+  ],
+  "kind": "technique",
+  "category": "research-methods",
+  "oneLine": "A trial where neither participants nor assessors know who got the drug and who got an inert pill.",
+  "explanation": "People are randomly assigned to the drug or an inert pill, and neither they nor the assessors know which. The drug effect is the difference between the groups, not the improvement of the drug group alone, because many people improve anyway through natural recovery, regression to the mean, expectation and extra care.",
+  "example": "A trial finds 60 percent improve on the drug, but 50 percent also improve on the pill; the drug effect is the gap.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "This is a method, not a finding."
+  },
+  "related": [
+   "placebo-response",
+   "regression-to-the-mean",
+   "randomised-controlled-trial"
+  ],
+  "seeAlso": [
+   "blinding"
+  ],
+  "lessons": [
+   "09-mental-health/w7-l1-medication-and-the-serotonin-debate"
+  ]
+ },
+ {
+  "id": "serotonin-hypothesis",
+  "name": "Serotonin hypothesis of depression",
+  "aka": [
+   "serotonin theory of depression",
+   "chemical imbalance"
+  ],
+  "kind": "theory",
+  "category": "mental-health",
+  "oneLine": "The idea that low serotonin activity causes depression, which an umbrella review found no consistent evidence for.",
+  "explanation": "The idea arose in the 1960s from how drugs act and from small studies. Researchers have long said the 'chemical imbalance' slogan was never proven. A 2022 umbrella review (a review of reviews; 17 studies) found no consistent evidence that depression is caused by lowered serotonin activity or concentrations. Examples: no association with 5-HIAA (largest n = 1,002), and no SERT gene association in the largest genetic study (n = 115,257). A published response argued serotonin is still relevant to mood but is neither necessary nor sufficient. Letters criticised the review's methods. Efficacy and mechanism are separate questions: drugs can help even if the theory is wrong.",
+  "example": "An advert says a pill 'corrects a chemical imbalance'; the evidence does not back that simple claim.",
+  "evidence": {
+   "status": "disputed",
+   "note": "The simple low-serotonin explanation lacks support in umbrella reviews, though the review itself drew published criticism.",
+   "findingId": "serotonin-depression"
+  },
+  "origin": "Moncrieff and colleagues, 2022 (review); the idea itself arose in the 1960s.",
+  "related": [
+   "antidepressant-efficacy",
+   "antidepressant-discontinuation-effects"
+  ],
+  "seeAlso": [
+   "monoamine hypothesis",
+   "neurotransmitter"
+  ],
+  "lessons": [
+   "09-mental-health/w7-l1-medication-and-the-serotonin-debate"
+  ]
+ },
+ {
+  "id": "antidepressant-efficacy",
+  "name": "Antidepressant efficacy",
+  "aka": [
+   "SSRI efficacy"
+  ],
+  "kind": "effect",
+  "category": "mental-health",
+  "oneLine": "On average antidepressants beat placebo, but the average difference is modest and varies a lot between people.",
+  "explanation": "A 2018 analysis pooled 522 trials with 116,477 people and 21 drugs. All drugs beat placebo (odds ratios from 2.13 for amitriptyline to 1.37 for reboxetine) with a summary standardised effect of 0.30 (95% credible interval 0.26 to 0.34). The authors rated certainty as moderate to very low. Whether 0.3 is clinically important is disputed. A small average can mean a few people respond strongly and many little, and we cannot yet predict who will respond. SSRIs (selective serotonin reuptake inhibitors) keep serotonin in the synapse longer, but effects take weeks.",
+  "example": "A trial shows a drug beats placebo, yet an individual cannot tell in advance if it will help them.",
+  "evidence": {
+   "status": "mixed",
+   "note": "Drugs beat placebo on average but effects are modest and vary; the size of the benefit is debated.",
+   "findingId": "antidepressant-efficacy"
+  },
+  "origin": "Cipriani and colleagues, 2018.",
+  "related": [
+   "antidepressant-severity-effect",
+   "serotonin-hypothesis",
+   "publication-bias"
+  ],
+  "seeAlso": [
+   "SSRI"
+  ],
+  "lessons": [
+   "09-mental-health/w7-l1-medication-and-the-serotonin-debate"
+  ]
+ },
+ {
+  "id": "antidepressant-severity-effect",
+  "name": "Antidepressant severity effect",
+  "kind": "effect",
+  "category": "mental-health",
+  "oneLine": "The extra benefit of antidepressants over placebo is small in mild to moderate depression and larger in very severe depression.",
+  "explanation": "Using FDA data from 35 trials (5,133 patients), the drug-placebo difference rose with baseline severity, from virtually none at moderate levels to a relatively small difference in very severe depression. The authors attribute the pattern to lower placebo response in very severe patients, not a bigger drug response. A later pooled analysis agreed. A reanalysis of six trials is also in the library.",
+  "example": "A very severely depressed group improves less on placebo, which makes the drug gap look larger.",
+  "evidence": {
+   "status": "replicated",
+   "note": "Two meta-analyses agree on the pattern; Kirsch attributes it to lower placebo response in severe cases.",
+   "findingId": "antidepressant-severity"
+  },
+  "origin": "Kirsch and colleagues, 2008.",
+  "related": [
+   "antidepressant-efficacy",
+   "placebo-response"
+  ],
+  "lessons": [
+   "09-mental-health/w7-l1-medication-and-the-serotonin-debate"
+  ]
+ },
+ {
+  "id": "star-d-remission-claim",
+  "name": "STAR*D cumulative remission claim",
+  "aka": [
+   "STAR*D"
+  ],
+  "kind": "effect",
+  "category": "mental-health",
+  "oneLine": "A large programme reported 67 percent cumulative remission over four steps; a reanalysis put it near 35 percent.",
+  "explanation": "In the large STAR*D programme, 36.8 percent of patients remitted on the first drug (citalopram). The investigators reported a cumulative remission rate of 67 percent over up to four steps. A reanalysis with the protocol-specified Hamilton scale and the original inclusion rules found 35 percent, about half the reported rate. This is a dispute about how outcomes were counted.",
+  "example": "A headline quotes the higher figure; the reanalysis shows the number depends on how remission is defined.",
+  "evidence": {
+   "status": "disputed",
+   "note": "The original figure was reanalysed to about half the size."
+  },
+  "origin": "Rush and colleagues, 2006.",
+  "related": [
+   "antidepressant-efficacy"
+  ],
+  "lessons": [
+   "09-mental-health/w7-l1-medication-and-the-serotonin-debate"
+  ]
+ },
+ {
+  "id": "antidepressant-discontinuation-effects",
+  "name": "Antidepressant discontinuation effects",
+  "aka": [
+   "withdrawal effects",
+   "discontinuation syndrome"
+  ],
+  "kind": "effect",
+  "category": "mental-health",
+  "oneLine": "Symptoms that can appear after stopping an antidepressant, sometimes mistaken for relapse.",
+  "explanation": "Stopping antidepressants, particularly quickly, can cause dizziness, anxiety, 'electric shock' sensations, insomnia and mood change. A systematic review of 24 studies found incidence from 27 to 86 percent (weighted average 56 percent); this is disputed. A 2024 review of 79 studies (21,002 patients) found 31 percent versus 17 percent on placebo discontinuation, a net of about 15 percent, with severe effects 2.8 versus 0.6 percent. Educational summary only. Decisions about medication belong with a prescriber.",
+  "example": "After stopping a drug, someone feels dizzy and anxious and wonders if their depression has returned.",
+  "evidence": {
+   "status": "disputed",
+   "note": "Incidence estimates differ widely between reviews."
+  },
+  "related": [
+   "serotonin-hypothesis",
+   "antidepressant-efficacy"
+  ],
+  "seeAlso": [
+   "tapering"
+  ],
+  "lessons": [
+   "09-mental-health/w7-l1-medication-and-the-serotonin-debate"
+  ]
+ },
+ {
+  "id": "placebo-effect",
+  "name": "Placebo effect",
+  "aka": [
+   "placebo treatment"
+  ],
+  "kind": "effect",
+  "category": "mental-health",
+  "oneLine": "The part of an improvement caused by the placebo treatment itself, through expectation, conditioning, ritual and attention.",
+  "explanation": "A placebo is an inert treatment. Strictly, the placebo effect is the part of improvement caused by receiving it. Most of what looks like a placebo effect is not. A large Cochrane review of 234 trials with a no-treatment arm (202 with data, 60 conditions, 8 percent at low risk of bias) found no clinically important effect in general. Placebos can influence patient-reported outcomes such as pain and nausea, but this is hard to separate from reporting bias. Responses are strengthened by past experience, the treating context (white coat, injection versus pill, cost, brand) and suggestion, and weaker when the condition does not depend on perception and belief, such as tumour size.",
+  "example": "A pill labelled as strong painkiller eases your headache more than an identical pill labelled as weak.",
+  "evidence": {
+   "status": "mixed",
+   "note": "Placebos can ease self-reported pain and nausea, but the large Cochrane review found no clinically important effect overall.",
+   "findingId": "placebo-effect-overall"
+  },
+  "watchFor": "Ask whether the outcome is subjective, and whether there was a no-treatment group.",
+  "origin": "The 'powerful placebo' claim goes back to Beecher, 1955.",
+  "related": [
+   "placebo-response",
+   "beecher-powerful-placebo-claim",
+   "nocebo-effect"
+  ],
+  "seeAlso": [
+   "expectancy effect",
+   "classical conditioning"
+  ],
+  "lessons": [
+   "09-mental-health/w7-l2-the-placebo-effect",
+   "09-mental-health/w7-l1-medication-and-the-serotonin-debate"
+  ]
+ },
+ {
+  "id": "placebo-response",
+  "name": "Placebo response",
+  "aka": [
+   "placebo response versus placebo effect"
+  ],
+  "kind": "principle",
+  "category": "research-methods",
+  "oneLine": "The improvement seen in the placebo group of a trial, most of which is not caused by the placebo itself.",
+  "explanation": "The placebo response includes natural recovery, regression to the mean, measurement noise and participants saying they feel better to please the researcher. The placebo effect is only the part caused by the placebo treatment. Placebo response is large in depression and pain trials, which is why drug effect sizes look small relative to total improvement.",
+  "example": "Patients in the pill group feel better in a trial, mostly because many people recover anyway.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "This is a conceptual distinction, not a finding."
+  },
+  "related": [
+   "placebo-effect",
+   "regression-to-the-mean"
+  ],
+  "lessons": [
+   "09-mental-health/w7-l2-the-placebo-effect",
+   "09-mental-health/w7-l1-medication-and-the-serotonin-debate"
+  ]
+ },
+ {
+  "id": "beecher-powerful-placebo-claim",
+  "name": "Beecher's powerful placebo claim",
+  "aka": [
+   "The powerful placebo",
+   "35 percent placebo response"
+  ],
+  "kind": "effect",
+  "category": "mental-health",
+  "oneLine": "Henry Beecher's 1955 claim that about a third of patients respond to placebo across conditions.",
+  "explanation": "Henry Beecher (1955) argued that about a third of patients respond to placebo. Kienle and Kiene (1997) reanalysed his 15 trials (1,082 patients) and found no evidence of any placebo effect in the studies he cited. Spontaneous improvement, symptom fluctuation, regression to the mean, extra treatments, scaling bias and polite answers could account for the improvements. So the figure measured something other than a placebo effect.",
+  "example": "A textbook says 'a third of people respond to placebos'; the original evidence did not show that.",
+  "evidence": {
+   "status": "failed",
+   "note": "A reanalysis found no evidence of any placebo effect in the cited trials."
+  },
+  "origin": "Beecher, 1955.",
+  "related": [
+   "placebo-effect",
+   "placebo-response",
+   "regression-to-the-mean"
+  ],
+  "lessons": [
+   "09-mental-health/w7-l2-the-placebo-effect"
+  ]
+ },
+ {
+  "id": "placebo-analgesia-opioid-mechanism",
+  "name": "Placebo analgesia via the opioid system",
+  "aka": [
+   "naloxone and placebo pain relief"
+  ],
+  "kind": "effect",
+  "category": "brain-body",
+  "oneLine": "Placebo pain relief appears to work partly by releasing the body's own opioids.",
+  "explanation": "Naloxone blocks opioid receptors. In a 1978 randomised double-blind study, it increased reported pain in placebo responders after dental surgery, consistent with endorphin release. A 2009 brain-imaging study also found naloxone reduced placebo pain relief. Expectation activates brain regions that regulate pain, including the prefrontal cortex. Two fMRI experiments (2004) found placebo analgesia related to decreased activity in pain-sensitive regions and increased prefrontal activity during anticipation of pain.",
+  "example": "Believing a cream will numb pain activates your brain's own pain control.",
+  "evidence": {
+   "status": "replicated",
+   "note": "Blocking opioid receptors reduced placebo pain relief in both a 1978 study and a 2009 imaging study.",
+   "findingId": "naloxone-placebo-analgesia"
+  },
+  "origin": "Levine and colleagues, 1978.",
+  "related": [
+   "placebo-effect",
+   "nocebo-effect"
+  ],
+  "seeAlso": [
+   "endorphins"
+  ],
+  "lessons": [
+   "09-mental-health/w7-l2-the-placebo-effect"
+  ]
+ },
+ {
+  "id": "open-label-placebo",
+  "name": "Open-label placebo",
+  "aka": [
+   "honest placebo"
+  ],
+  "kind": "technique",
+  "category": "mental-health",
+  "oneLine": "A placebo given while the patient knows it is a placebo.",
+  "explanation": "In a three-week trial, 80 patients with irritable bowel syndrome received pills honestly described as inert, or no treatment. Open-label placebo gave higher global-improvement scores at the 11-day midpoint (5.2 versus 4.0). A trial in 97 adults with chronic low back pain found a 1.5 point drop in pain on a 0 to 10 scale versus 0.2 with usual care alone. A meta-analysis of 11 trials found a pooled effect of 0.72 versus no treatment, with moderate risk of bias. Studies are small, unblinded and based on self-report, and a longer follow-up found no lasting effect.",
+  "example": "A patient is told 'this is a sugar pill, but it may help through mind-body processes'.",
+  "evidence": {
+   "status": "mixed",
+   "note": "Short-term self-reported improvements in small unblinded trials; a longer follow-up found no lasting effect.",
+   "findingId": "open-label-placebo"
+  },
+  "origin": "Kaptchuk and colleagues, 2010.",
+  "related": [
+   "placebo-effect",
+   "nocebo-effect"
+  ],
+  "seeAlso": [
+   "demand characteristics"
+  ],
+  "lessons": [
+   "09-mental-health/w7-l2-the-placebo-effect"
+  ]
+ },
+ {
+  "id": "nocebo-effect",
+  "name": "Nocebo effect",
+  "aka": [
+   "nocebo"
+  ],
+  "kind": "effect",
+  "category": "mental-health",
+  "oneLine": "Negative expectations causing negative symptoms.",
+  "explanation": "Patients told about side effects often report them even on inert pills. Nocebo explains many side effects in placebo arms of drug trials and can lead people to stop helpful treatment.",
+  "example": "Someone reads a long list of possible side effects and then notices several of them.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "The library records this as a concept with a review reference but no replication test."
+  },
+  "watchFor": "Notice how what you have been told to expect shapes what you notice.",
+  "origin": "Review by Colloca and Barsky, 2020.",
+  "related": [
+   "placebo-effect",
+   "treatment-label-effect"
+  ],
+  "seeAlso": [
+   "expectancy effect"
+  ],
+  "lessons": [
+   "09-mental-health/w7-l2-the-placebo-effect"
+  ]
+ },
+ {
+  "id": "treatment-label-effect",
+  "name": "Treatment label effect",
+  "aka": [
+   "labels change drug effects"
+  ],
+  "kind": "effect",
+  "category": "mental-health",
+  "oneLine": "The label on a pill changes how well both placebo and real drug appear to work.",
+  "explanation": "In a migraine study of 66 people (459 documented attacks), each person received placebo or Maxalt under labels ranging from negative to positive. Maxalt beat placebo, but as the label became more positive, effects of both increased. Maxalt labelled 'placebo' and placebo labelled 'Maxalt' worked about equally well, and open-label placebo beat no treatment.",
+  "example": "The same tablet seems to work better when the box looks reassuring.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "The library records a single study and no replication test."
+  },
+  "origin": "Kam-Hansen and colleagues, 2014.",
+  "related": [
+   "placebo-effect",
+   "nocebo-effect"
+  ],
+  "lessons": [
+   "09-mental-health/w7-l2-the-placebo-effect"
+  ]
+ },
+ {
+  "id": "positive-psychology",
+  "name": "Positive psychology",
+  "kind": "theory",
+  "category": "emotion-motivation",
+  "oneLine": "The science of what makes life go well, such as strengths, flourishing and meaning.",
+  "explanation": "Launched in 2000 by Martin Seligman and Mihaly Csikszentmihalyi. It arose because clinical psychology mostly studied what goes wrong. It covers measurement of wellbeing, money, relationships, mind wandering and interventions. The library flags open questions: whether findings from rich Western samples generalise, and where wellbeing science ends and self-help marketing begins.",
+  "example": "Studying what makes a good day, not only what causes a bad one.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "The library records no single replication test for the field."
+  },
+  "origin": "Seligman and Csikszentmihalyi, 2000.",
+  "related": [
+   "hedonic-vs-eudaimonic-wellbeing",
+   "positive-psychology-interventions"
+  ],
+  "seeAlso": [
+   "WEIRD samples"
+  ],
+  "lessons": [
+   "09-mental-health/w7-l3-wellbeing-and-positive-psychology"
+  ]
+ },
+ {
+  "id": "hedonic-vs-eudaimonic-wellbeing",
+  "name": "Hedonic and eudaimonic wellbeing",
+  "aka": [
+   "subjective wellbeing"
+  ],
+  "kind": "model",
+  "category": "emotion-motivation",
+  "oneLine": "Hedonic wellbeing is feeling good; eudaimonic wellbeing is functioning well, with purpose and growth.",
+  "explanation": "Hedonic wellbeing means frequent pleasant emotions, few unpleasant ones and satisfaction with life. Eudaimonic wellbeing, from Aristotle, means purpose, growth, autonomy and good relationships. Subjective wellbeing is the umbrella term for self-reported hedonic measures, usually a life-satisfaction question plus mood ratings. Life satisfaction is a single judgment, while experienced wellbeing is sampled in the moment, for example by phone prompts. The two can diverge, as the income debate shows.",
+  "example": "A parent may have a tiring day (low pleasure) yet feel life is meaningful.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "A conceptual distinction, not an empirical finding."
+  },
+  "related": [
+   "income-happiness-plateau",
+   "wellbeing-gene-expression-claim"
+  ],
+  "seeAlso": [
+   "eudaimonia",
+   "Aristotle"
+  ],
+  "lessons": [
+   "09-mental-health/w7-l3-wellbeing-and-positive-psychology"
+  ]
+ },
+ {
+  "id": "income-happiness-plateau",
+  "name": "Income and happiness plateau",
+  "aka": [
+   "$75,000 plateau"
+  ],
+  "kind": "effect",
+  "category": "emotion-motivation",
+  "oneLine": "The claim that emotional wellbeing stops rising with income above about $75,000, which later work contested.",
+  "explanation": "Kahneman and Deaton (2010) analysed more than 450,000 responses to a US Gallup survey. Life evaluation kept rising with log income, but day-to-day emotional wellbeing showed no further progress beyond about $75,000. Killingsworth (2021) used 1,725,994 in-the-moment reports from 33,391 employed US adults and found both experienced and evaluative wellbeing rose with log income, with no plateau. A joint adversarial collaboration was then run to reconcile the two.",
+  "example": "Two famous studies disagree on whether more money keeps making people happier.",
+  "evidence": {
+   "status": "mixed",
+   "note": "Later large moment-sampling data contradicted the plateau, then a joint project followed."
+  },
+  "origin": "Kahneman and Deaton, 2010; Killingsworth, 2021.",
+  "related": [
+   "adversarial-collaboration",
+   "hedonic-vs-eudaimonic-wellbeing"
+  ],
+  "lessons": [
+   "09-mental-health/w7-l3-wellbeing-and-positive-psychology"
+  ]
+ },
+ {
+  "id": "adversarial-collaboration",
+  "name": "Adversarial collaboration",
+  "kind": "technique",
+  "category": "research-methods",
+  "oneLine": "Rival researchers jointly design a study to settle a disagreement.",
+  "explanation": "In the income and happiness dispute, Killingsworth and Kahneman worked together on a joint study. The idea is that people who disagree agree in advance what result would change their minds. This reduces the chance that each side runs studies that favour its view.",
+  "example": "Two teams who disagree agree on one test before collecting any data.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "This is a method, not a finding."
+  },
+  "related": [
+   "income-happiness-plateau"
+  ],
+  "seeAlso": [
+   "adversarial collaboration"
+  ],
+  "lessons": [
+   "09-mental-health/w7-l3-wellbeing-and-positive-psychology"
+  ]
+ },
+ {
+  "id": "hedonic-adaptation",
+  "name": "Hedonic adaptation",
+  "aka": [
+   "hedonic treadmill",
+   "set-point theory"
+  ],
+  "kind": "effect",
+  "category": "emotion-motivation",
+  "oneLine": "People drift back toward their baseline happiness after life changes, but often only partly.",
+  "explanation": "Brickman, Coates and Janoff-Bulman (1978) compared 22 major lottery winners with 22 controls and 29 people paralysed in accidents. Winners were not happier than controls and took less pleasure from mundane events. The study was small and its comparison groups imperfect. In two national panel studies, people who acquired a long-term disability showed moderate to large drops in happiness (0.40 to 1.27 standard deviations) with little adaptation. So adaptation is partial and uneven, and the fixed set-point idea is overstated.",
+  "example": "A new house thrills you at first, then becomes ordinary.",
+  "evidence": {
+   "status": "mixed",
+   "note": "People adapt to many changes but not completely or to all events; a fixed set-point is too simple.",
+   "findingId": "hedonic-adaptation-lottery"
+  },
+  "origin": "Brickman, Coates and Janoff-Bulman, 1978.",
+  "related": [
+   "income-happiness-plateau",
+   "hedonic-vs-eudaimonic-wellbeing"
+  ],
+  "seeAlso": [
+   "set point"
+  ],
+  "lessons": [
+   "09-mental-health/w7-l3-wellbeing-and-positive-psychology"
+  ]
+ },
+ {
+  "id": "positivity-ratio",
+  "name": "Positivity ratio",
+  "aka": [
+   "Losada ratio",
+   "critical positivity ratio"
+  ],
+  "kind": "theory",
+  "category": "emotion-motivation",
+  "oneLine": "A discredited claim that a ratio of about 3 positive to 1 negative emotions marks flourishing.",
+  "explanation": "Fredrickson and Losada (2005) studied 188 people reporting emotions daily for 28 days and claimed flourishing people had a ratio above 2.9. The model implied an upper limit of about 11.6. It was built on borrowed equations from fluid dynamics. Brown, Sokal and Friedman (2013) showed the equations had no valid basis. The claim was partially withdrawn. Positive emotion matters, but no magic ratio exists.",
+  "example": "A self-help book says you need three positive moments for every negative one.",
+  "evidence": {
+   "status": "failed",
+   "note": "The mathematics behind the ratio was shown to be invalid and the claim was partially withdrawn.",
+   "findingId": "positivity-ratio"
+  },
+  "watchFor": "Be wary of precise-sounding numbers with no sound basis.",
+  "origin": "Fredrickson and Losada, 2005; refuted by Brown, Sokal and Friedman, 2013.",
+  "related": [
+   "positive-psychology",
+   "wellbeing-gene-expression-claim"
+  ],
+  "lessons": [
+   "09-mental-health/w7-l3-wellbeing-and-positive-psychology"
+  ]
+ },
+ {
+  "id": "wellbeing-gene-expression-claim",
+  "name": "Wellbeing gene-expression claim",
+  "aka": [
+   "hedonic and eudaimonic genomics"
+  ],
+  "kind": "effect",
+  "category": "brain-body",
+  "oneLine": "A claim that hedonic and eudaimonic wellbeing show opposite gene-expression patterns in immune cells.",
+  "explanation": "Fredrickson and colleagues (2013) reported that, in 80 healthy adults, hedonic wellbeing was linked to up-regulated and eudaimonic wellbeing to down-regulated expression of a stress-related inflammatory response. Brown and colleagues (2014) argued the factors used did not match the claimed dimensions. Their reanalyses, including regressions on random data, challenged the result.",
+  "example": "A headline says 'meaningful happiness is good for your genes'; reanalysis found the claim unreliable.",
+  "evidence": {
+   "status": "disputed",
+   "note": "Reanalyses argued the original factors did not match the claimed dimensions."
+  },
+  "origin": "Fredrickson and colleagues, 2013.",
+  "related": [
+   "positivity-ratio",
+   "hedonic-vs-eudaimonic-wellbeing"
+  ],
+  "lessons": [
+   "09-mental-health/w7-l3-wellbeing-and-positive-psychology"
+  ]
+ },
+ {
+  "id": "social-relationships-and-survival",
+  "name": "Social relationships and survival",
+  "kind": "effect",
+  "category": "brain-body",
+  "oneLine": "People with stronger social ties live longer.",
+  "explanation": "A meta-analysis of 148 studies with 308,849 participants found an odds ratio of 1.50 (95% CI 1.42 to 1.59), a 50 percent higher likelihood of survival for people with stronger relationships. The authors describe it as comparable with risks such as smoking and alcohol. Direction of cause is complicated, since illness also reduces social contact. The Harvard Study of Adult Development is often cited too, but its cohorts were men only and drawn from narrow settings.",
+  "example": "A person with close friends is more likely to be alive at the end of a study than one who is isolated.",
+  "evidence": {
+   "status": "replicated",
+   "note": "One of the most robust findings, though causal direction is complicated."
+  },
+  "origin": "Holt-Lunstad, Smith and Layton, 2010.",
+  "related": [
+   "positive-psychology"
+  ],
+  "seeAlso": [
+   "loneliness"
+  ],
+  "lessons": [
+   "09-mental-health/w7-l3-wellbeing-and-positive-psychology"
+  ]
+ },
+ {
+  "id": "mind-wandering-and-unhappiness",
+  "name": "Mind wandering and unhappiness",
+  "aka": [
+   "wandering mind is an unhappy mind"
+  ],
+  "kind": "effect",
+  "category": "attention-perception",
+  "oneLine": "People's minds wander a lot of the time, and they report being less happy when they do.",
+  "explanation": "Killingsworth and Gilbert (2010) sampled 2,250 adults (aged 18 to 88) with a phone app. Minds wandered in 46.9 percent of sampled moments (a figure from secondary reports; the abstract says 'almost as often' as people think about the present). People were less happy when wandering. Time-lag analyses suggested wandering came before unhappiness, but the design was observational, self-reported and drawn from app users, not a random sample.",
+  "example": "You catch your thoughts drifting during dinner and later rate the meal as less enjoyable.",
+  "evidence": {
+   "status": "mixed",
+   "note": "Observational, self-report and app-user data limit what it shows."
+  },
+  "origin": "Killingsworth and Gilbert, 2010.",
+  "related": [
+   "positive-psychology"
+  ],
+  "seeAlso": [
+   "mind wandering"
+  ],
+  "lessons": [
+   "09-mental-health/w7-l3-wellbeing-and-positive-psychology"
+  ]
+ },
+ {
+  "id": "prosocial-spending-effect",
+  "name": "Prosocial spending effect",
+  "aka": [
+   "spending on others"
+  ],
+  "kind": "effect",
+  "category": "emotion-motivation",
+  "oneLine": "Spending money on others raises happiness more than spending it on yourself.",
+  "explanation": "Dunn, Aknin and Norton (2008) found this in experiments and a survey. Later multi-country work found similar though smaller effects. The library says to treat the effect as small and context-dependent.",
+  "example": "Buying lunch for a friend lifts your mood more than buying yourself a coffee.",
+  "evidence": {
+   "status": "replicated",
+   "note": "Later multi-country work found similar though smaller effects."
+  },
+  "origin": "Dunn, Aknin and Norton, 2008.",
+  "related": [
+   "positive-psychology-interventions"
+  ],
+  "lessons": [
+   "09-mental-health/w7-l3-wellbeing-and-positive-psychology"
+  ]
+ },
+ {
+  "id": "positive-psychology-interventions",
+  "name": "Positive psychology interventions",
+  "aka": [
+   "gratitude exercises",
+   "three good things",
+   "gratitude letters"
+  ],
+  "kind": "technique",
+  "category": "emotion-motivation",
+  "oneLine": "Exercises such as gratitude letters, three good things, acts of kindness and strengths use, meant to raise wellbeing.",
+  "explanation": "A meta-analysis of 51 interventions (4,266 people) found mean correlations of r = .29 with wellbeing and r = .31 with fewer depressive symptoms. A later meta-analysis of 39 randomised studies (6,139 people) found smaller standardised effects: 0.34 for subjective wellbeing, 0.20 for psychological wellbeing and 0.23 for depression, with indications of publication bias. Effects are real but small, and these exercises are not a replacement for therapy.",
+  "example": "Writing down three good things each evening for a week.",
+  "evidence": {
+   "status": "mixed",
+   "note": "Effects are real but small, and some meta-analyses find bias.",
+   "findingId": "gratitude-interventions"
+  },
+  "related": [
+   "positive-psychology",
+   "prosocial-spending-effect",
+   "publication-bias"
+  ],
+  "lessons": [
+   "09-mental-health/w7-l3-wellbeing-and-positive-psychology"
+  ]
+ }
+]

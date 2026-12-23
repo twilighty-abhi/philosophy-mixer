@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What does the default-interventionist model say?",
+      "options": [
+        "Slow deliberate thinking produces every answer, and intuition only adds emotion",
+        "A fast process supplies a default answer, which a slow process may check and override, though often it does not",
+        "The two systems run in separate halves of the brain",
+        "Intuition and deliberation always reach the same answer"
+      ],
+      "answer": 1,
+      "explain": "The default comes first and fast. Deliberation can intervene, but because checking takes effort, the default often goes out unchanged."
+    },
+    {
+      "id": "q2",
+      "q": "What does a score on the Cognitive Reflection Test mainly capture?",
+      "options": [
+        "Memory for numbers",
+        "Creativity",
+        "How often a person stops to check an answer that pops into their head",
+        "How much risk a person likes to take"
+      ],
+      "answer": 2,
+      "explain": "Each item has a tempting wrong answer. Getting it right requires noticing the lure and checking it."
+    },
+    {
+      "id": "q3",
+      "q": "Why do Evans and Stanovich prefer \"Type 1 and Type 2 processes\" to \"System 1 and System 2\"?",
+      "options": [
+        "It avoids implying two separate machines in the head, and defines the types by whether they need working memory",
+        "It is easier to remember",
+        "It proves that there are exactly two brain systems",
+        "It drops the idea of intuition altogether"
+      ],
+      "answer": 0,
+      "explain": "Type 1 processes run without working memory; Type 2 processes need it. Features like speed are typical, not defining."
+    },
+    {
+      "id": "q4",
+      "q": "What is Melnikoff and Bargh's main criticism?",
+      "options": [
+        "The CRT is useless",
+        "Slow thinking is always faster than people think",
+        "Dual-process theory has been proven correct",
+        "The features said to define each type (fast, unintentional, uncontrollable and so on) do not reliably go together"
+      ],
+      "answer": 3,
+      "explain": "If the features do not cluster, it makes little sense to speak of two types defined by them. Defenders reply that a revised theory does not need them to cluster."
+    },
+    {
+      "id": "q5",
+      "q": "In Many Labs 2, what happened to the claim that a hard-to-read font makes people reason more analytically?",
+      "options": [
+        "It replicated with a larger effect",
+        "It failed: with 6,935 participants there was essentially no difference",
+        "It replicated only online",
+        "It was never tested"
+      ],
+      "answer": 1,
+      "explain": "The original (41 people) found 64% against 42% correct. The replication found an effect of about 0.03 standard deviations, slightly the wrong way."
+    }
+  ],
+  "written": {
+    "prompt": "Explain why \"10 cents\" feels right in the bat-and-ball puzzle and why it is wrong. Then say how the default-interventionist model explains the error, and one finding that challenges that explanation.",
+    "guidance": "A good answer says the quick answer comes from subtracting $1 from $1.10, replacing the relationship \"the bat costs $1 more than the ball\" with a simpler sum; shows that checking gives a $1.10 bat and a $1.20 total; explains that the model says a fast default is produced and slow checking often fails to intervene; and gives a challenge, such as Bago and De Neys finding that many correct responders were correct on their first, quick answer, or De Neys finding that people who answer wrongly still show signs of detecting the conflict."
+  },
+  "cards": [
+    { "id": "c1", "front": "What does System 1 mean in the popular picture?", "back": "Fast, automatic, low-effort thinking." },
+    { "id": "c2", "front": "What does System 2 mean in the popular picture?", "back": "Slow, deliberate, effortful thinking." },
+    { "id": "c3", "front": "What is the default-interventionist model?", "back": "Intuition supplies a default answer; deliberation may check and override it, but often does not." },
+    { "id": "c4", "front": "What is the Cognitive Reflection Test?", "back": "Three puzzles, each with a tempting wrong answer; it measures the tendency to check an intuitive answer (Frederick 2005)." },
+    { "id": "c5", "front": "How do Evans and Stanovich define Type 1 and Type 2 processes?", "back": "Type 1 runs without working memory (autonomous); Type 2 needs working memory and allows hypothetical thinking." },
+    { "id": "c6", "front": "What is the two-response method?", "back": "People give a quick answer under time pressure, then a considered one, so researchers can see where correct answers come from." },
+    { "id": "c7", "front": "What did Bago and De Neys (2017) find with the two-response method?", "back": "Many people who ended up correct were already correct on their quick first answer." },
+    { "id": "c8", "front": "What happened to the \"fast decisions are more cooperative\" finding?", "back": "It failed a 21-lab registered replication: -0.37 percentage points against 8.6 originally." }
+  ],
+  "reflection": "Think of a recent decision where your first answer felt obviously right. Did you check it? What kinds of question in your own life deserve a deliberate second look, and which are fine to leave to a quick answer?",
+  "deeper": [
+    { "kind": "Paper", "title": "Evans and Stanovich (2013), Dual-process theories of higher cognition: advancing the debate", "url": "https://doi.org/10.1177/1745691612460685", "why": "The theory's main architects respond to five common criticisms." },
+    { "kind": "Text", "title": "OpenStax Psychology 2e, 7.3 Problem solving", "url": "https://openstax.org/books/psychology-2e/pages/7-3-problem-solving", "why": "Free, plain-language background on problem solving and heuristics." },
+    { "kind": "Lecture", "title": "Daniel Kahneman, Thinking Fast and Slow (Long Now Foundation, 2013)", "url": "https://longnow.org/talks/02013-kahneman/", "why": "Kahneman explains System 1 and System 2 and when to distrust a quick answer. No lecture on the critiques was found." }
+  ]
+}

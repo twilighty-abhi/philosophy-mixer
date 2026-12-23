@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "A charity asks you to wear a ribbon for a day. A month later it asks you to run a stall at its fair. Which technique fits this pattern?",
+      "options": [
+        "Door-in-the-face",
+        "Low-ball",
+        "Foot-in-the-door",
+        "That's-not-all"
+      ],
+      "answer": 2,
+      "explain": "A small, easy request followed by a larger related one is foot-in-the-door. Door-in-the-face runs the other way, starting with a request that is meant to be refused."
+    },
+    {
+      "id": "q2",
+      "q": "What did Dillard, Hunter and Burgoon's (1984) meta-analysis conclude about foot-in-the-door and door-in-the-face?",
+      "options": [
+        "Both effects were small, even under good conditions, and needed a prosocial request",
+        "Both effects were large and worked for any kind of request",
+        "Foot-in-the-door worked but door-in-the-face did not exist",
+        "Both effects reversed when the requests were close together"
+      ],
+      "answer": 0,
+      "explain": "They found r = .17 and r = .15: small effects that required a prosocial request, with door-in-the-face also needing a brief delay between the two requests."
+    },
+    {
+      "id": "q3",
+      "q": "Feeley, Anker and Aloe (2012) split door-in-the-face results into saying yes and actually doing it. What did they find?",
+      "options": [
+        "A strong effect on both",
+        "No effect on saying yes, but a strong effect on behaviour",
+        "A significant effect on saying yes (r = .126), but a non-significant effect on behaviour (r = .052)",
+        "The same effect, r = .126, on both"
+      ],
+      "answer": 2,
+      "explain": "Verbal compliance rose significantly; behavioural compliance did not. A press release misquoted the behavioural figure as .126, but the abstract gives .052."
+    },
+    {
+      "id": "q4",
+      "q": "Which of the four techniques has the strongest support from a recent meta-analysis, according to this lesson's sources?",
+      "options": [
+        "That's-not-all",
+        "Low-ball",
+        "Door-in-the-face, for behaviour",
+        "All four are equally well supported"
+      ],
+      "answer": 1,
+      "explain": "Burger and Caputo's (2015) meta-analysis judged the low-ball a reliable way to raise compliance. That's-not-all has very few replications, and door-in-the-face has no significant average effect on behaviour."
+    },
+    {
+      "id": "q5",
+      "q": "Which single question defends against all four techniques?",
+      "options": [
+        "Is the person asking me friendly?",
+        "Have I already refused this person once?",
+        "Is this offer better than the last one I heard?",
+        "Would I agree to this request if it arrived alone, with its full cost visible?"
+      ],
+      "answer": 3,
+      "explain": "Each technique works by making you judge the target request against an earlier one. Judging it on its own removes that lever. Comparing with the last offer is exactly what door-in-the-face and that's-not-all rely on."
+    }
+  ],
+  "written": {
+    "prompt": "You agree to buy a car at a price you are happy with. The salesperson comes back from the manager's office and says the price was a mistake and is now higher, but you have already done the paperwork. Name the technique, explain why it tends to work, say how strong the evidence is, and write the two lines you would say to resist it.",
+    "guidance": "A good answer identifies the low-ball technique; explains that commitment to a decision tends to persist after the cost changes; notes that this is one of the better supported techniques (Burger and Caputo's 2015 meta-analysis found it reliable), unlike that's-not-all; and gives two polite lines that treat the new price as a fresh decision, for example saying that the deal you agreed to no longer exists and that you will consider the new price on its own merits, or walk away."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is a sequential compliance technique?", "back": "A strategy in which an earlier request changes the chance of agreement to a later (target) request." },
+    { "id": "c2", "front": "What is foot-in-the-door?", "back": "A small request first, then a larger related one." },
+    { "id": "c3", "front": "What is door-in-the-face?", "back": "A large request that will be refused, then a smaller one." },
+    { "id": "c4", "front": "What is the low-ball technique?", "back": "Get agreement first, then raise the cost." },
+    { "id": "c5", "front": "What is that's-not-all?", "back": "Improve the offer (lower price or extra item) before the person has answered." },
+    { "id": "c6", "front": "Average effect sizes for foot-in-the-door and door-in-the-face (Dillard and colleagues 1984)?", "back": "r = .17 and r = .15: small, and both needed a prosocial request." },
+    { "id": "c7", "front": "Door-in-the-face in Feeley and colleagues' 2012 meta-analysis: saying yes versus doing it?", "back": "Saying yes: r = .126 (78 studies), significant. Doing it: r = .052 (39 studies), not significant." },
+    { "id": "c8", "front": "Two proposed mechanisms for door-in-the-face?", "back": "Reciprocal concessions (they backed down, so I should) and perceptual contrast (the second ask looks small next to the first)." },
+    { "id": "c9", "front": "One defence that works against all four techniques?", "back": "Judge the target request on its own, as if it were the first and only one, with its full cost visible." }
+  ],
+  "reflection": "Think of a time you agreed to something after an earlier request: a subscription upgrade, a favour that grew, a price that changed after you said yes. Which technique was it closest to, and what would you do differently now?",
+  "deeper": [
+    { "kind": "Paper", "title": "Feeley, Anker and Aloe (2012), The door-in-the-face persuasive message strategy: a meta-analysis of the first 35 years", "url": "https://doi.org/10.1080/03637751.2012.697631", "why": "An honest measure of how big the effect really is, including the gap between saying and doing." },
+    { "kind": "Text", "title": "Noba Project, Persuasion: So Easily Fooled", "url": "https://nobaproject.com/modules/persuasion-so-easily-fooled", "why": "A free, plain-language walk-through of foot-in-the-door, door-in-the-face and that's-not-all." },
+    { "kind": "Video", "title": "MIT OpenCourseWare 9.00SC, Social Psychology I", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/social-psychology-i/", "why": "A free lecture on compliance in general. No lecture devoted to these specific techniques was found." },
+    { "kind": "Book", "title": "Cialdini, Influence (chapters on reciprocity and commitment)", "url": "https://openlibrary.org/works/OL24348752W", "why": "The practitioner's account of these techniques. No free legal copy was confirmed." }
+  ]
+}

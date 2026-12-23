@@ -1,0 +1,73 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What is the testing effect?",
+      "options": [
+        "Tests make students anxious, which hurts memory",
+        "Recalling information from memory strengthens later memory for it more than rereading does",
+        "Students who do well on practice tests do well on final tests",
+        "Frequent tests motivate students to study more"
+      ],
+      "answer": 1,
+      "explain": "The testing effect is about what retrieval does to the memory itself. It is not about motivation or about scores predicting scores."
+    },
+    {
+      "id": "q2",
+      "q": "In Roediger and Karpicke's 2006 experiment, what happened when the final test came five minutes after studying?",
+      "options": [
+        "The group that recalled did much better",
+        "Both groups scored the same",
+        "The group that restudied did slightly better",
+        "Neither group remembered anything"
+      ],
+      "answer": 2,
+      "explain": "Restudying was slightly ahead at five minutes (81% against 75%). The advantage reversed by two days. That short-term win is why rereading feels like it works."
+    },
+    {
+      "id": "q3",
+      "q": "Why do learners often rate rereading as more effective than recalling?",
+      "options": [
+        "Rereading is more effective for most people",
+        "Rereading feels smooth and familiar, and that feeling is mistaken for learning",
+        "Recalling takes more total time",
+        "Teachers recommend rereading"
+      ],
+      "answer": 1,
+      "explain": "This is the fluency illusion. Familiarity with the page feels like knowledge of the content. Recall feels harder, so it is judged as worse."
+    },
+    {
+      "id": "q4",
+      "q": "According to the large spacing experiment (Cepeda and colleagues 2008), how does the best gap between study sessions change as the final test moves further away?",
+      "options": [
+        "It gets longer in days, but smaller as a share of the wait",
+        "It stays fixed at one day",
+        "It gets shorter",
+        "It gets longer in days and larger as a share of the wait"
+      ],
+      "answer": 0,
+      "explain": "For a test a week away the best gap was about 20 to 40% of the wait. For a test a year away it was about 5 to 10%: longer in days, smaller as a proportion."
+    }
+  ],
+  "written": {
+    "prompt": "A friend says: \"I always reread my notes three times before an exam and it works, I pass.\" In four or five sentences, explain what the research says about their method and what you would suggest they change.",
+    "guidance": "A good answer says that rereading does help in the short term, which is why it produces a pass the next day; that it leaves little behind a week or a month later; that the confident feeling comes from familiarity with the page; and that replacing some rereading with closed-book recall plus checking, spread over several days, would give longer-lasting memory for the same time."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is retrieval practice?", "back": "Pulling information out of memory (a practice question, blank-page recall, a flashcard) instead of rereading it." },
+    { "id": "c2", "front": "What is the testing effect?", "back": "Retrieving information strengthens later memory for it more than restudying does." },
+    { "id": "c3", "front": "What is the spacing effect?", "back": "The same study time spread over several sessions produces longer-lasting memory than the same time in one session." },
+    { "id": "c4", "front": "In Roediger and Karpicke (2006), which group did better after 5 minutes, and which after 1 week?", "back": "After 5 minutes: the group that restudied (81% vs 75%). After 1 week: the group that practised recall (56% vs 42%)." },
+    { "id": "c5", "front": "What is fluency, and why is it a poor guide to learning?", "back": "The smooth, familiar feeling when processing material again. It reflects familiarity with the page, not ability to recall the content later." },
+    { "id": "c6", "front": "What is a metacognitive illusion?", "back": "A confident but wrong judgement about your own learning, such as believing rereading works better than recall." },
+    { "id": "c7", "front": "What shape is the forgetting curve, and who first measured it?", "back": "A fast drop at first, then a slower decline. Hermann Ebbinghaus, in experiments on himself published in 1885." },
+    { "id": "c8", "front": "How should the gap between reviews change the longer you need to remember something?", "back": "It should get longer. (As a share of the wait it gets smaller: about 20-40% for a one-week test, about 5-10% for a one-year test.)" },
+    { "id": "c9", "front": "What is a meta-analysis?", "back": "A study that pools the results of many earlier experiments to find the overall pattern." }
+  ],
+  "reflection": "Think of the last thing you studied seriously. Which methods did you use, and which of them were really rereading in disguise? What is one concrete change you will make for this course?",
+  "deeper": [
+    { "kind": "Paper", "title": "Roediger and Karpicke (2006), Test-enhanced learning", "url": "https://doi.org/10.1111/j.1467-9280.2006.01693.x", "why": "The classic experiments. The abstract is free; the full paper is behind a paywall." },
+    { "kind": "Chapter", "title": "Bjork and Bjork (2011), Making things hard on yourself, but in a good way", "url": "https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/04/EBjork_RBjork_2011.pdf", "why": "A short, readable overview of why effortful study works. Free PDF." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC, Memory I", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/memory-i/", "why": "A general lecture on memory. No free lecture devoted to retrieval practice and spacing was found." }
+  ]
+}

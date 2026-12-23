@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "In fear conditioning, a tone is paired with a shock until the tone alone causes freezing. Which is the conditioned stimulus?",
+      "options": [
+        "The shock",
+        "The freezing",
+        "The amygdala",
+        "The tone"
+      ],
+      "answer": 3,
+      "explain": "The tone starts neutral and comes to predict the shock, so it is the conditioned stimulus. The shock is the unconditioned stimulus and the freezing is the conditioned response."
+    },
+    {
+      "id": "q2",
+      "q": "What did Feinstein and colleagues (2011) find when they tried to frighten patient SM?",
+      "options": [
+        "She showed extreme fear of snakes and spiders",
+        "She showed no fear across a range of frightening situations, while other emotions were intact",
+        "She could no longer feel any emotion at all",
+        "She lost her memory of the haunted house"
+      ],
+      "answer": 1,
+      "explain": "Live snakes and spiders, a haunted house and scary films produced no fear, and she never reported more than minimal fear, but she still showed other basic emotions."
+    },
+    {
+      "id": "q3",
+      "q": "LeDoux and Pine's two-system view separates:",
+      "options": [
+        "Defensive survival circuits from the conscious feeling of fear",
+        "The left and right halves of the brain",
+        "Dopamine from serotonin",
+        "Sleep from waking"
+      ],
+      "answer": 0,
+      "explain": "Survival circuits, including the amygdala, control defensive behaviour and bodily responses; the feeling of fear depends on other networks. Blurring the two can mislead treatment research."
+    },
+    {
+      "id": "q4",
+      "q": "Which finding most directly challenges the idea that the amygdala is necessary for feeling fear?",
+      "options": [
+        "SM had trouble recognising fear in faces",
+        "Amygdala damage disrupts conditioned freezing in rats",
+        "Patients with amygdala damage on both sides felt fear and panic after inhaling 35% carbon dioxide",
+        "The amygdala sends outputs to the brainstem and hypothalamus"
+      ],
+      "answer": 2,
+      "explain": "If people without working amygdalae can still feel fear and panic, the amygdala cannot be required for fear. The authors distinguished fear triggered by outside threats from fear triggered inside the body."
+    },
+    {
+      "id": "q5",
+      "q": "Why should conclusions from patient SM be held tentatively?",
+      "options": [
+        "The studies were never published",
+        "They rest on one or a very few rare patients, so they cannot be directly replicated in the usual way",
+        "The studies used animals instead of people",
+        "SM was a young child at the time"
+      ],
+      "answer": 1,
+      "explain": "A single case can show that something is possible, but not how general it is. Patients with this kind of damage are very rare."
+    }
+  ],
+  "written": {
+    "prompt": "Explain why calling the amygdala \"the fear centre\" may be misleading. Use at least one piece of evidence from this lesson.",
+    "guidance": "A good answer says the amygdala is critical for detecting threats, linking cues to threat in conditioning and driving defensive responses (LeDoux 2000). It then gives evidence against the simple label: SM and two other patients with amygdala damage felt fear and panic under carbon dioxide (Feinstein and colleagues 2013); SM's face-recognition problem came from not looking at eyes (Adolphs and colleagues 2005); and the two-system view says the conscious feeling of fear depends on other networks (LeDoux and Pine 2016). It might add that brain imaging finds no one-region-per-emotion map (Lindquist and colleagues 2012)."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is a conditioned stimulus?", "back": "A neutral cue that comes to trigger a response because it predicts something important, such as a tone paired with a shock." },
+    { "id": "c2", "front": "Where is the amygdala?", "back": "Deep in the temporal lobe, one on each side of the brain." },
+    { "id": "c3", "front": "Through which structures does the amygdala drive freezing, heart rate and stress hormones?", "back": "Its outputs to the brainstem and hypothalamus." },
+    { "id": "c4", "front": "What is Urbach-Wiethe disease?", "back": "A rare condition that damaged patient SM's amygdala on both sides." },
+    { "id": "c5", "front": "What did Adolphs and colleagues (1994) report about SM, and what did the 2005 follow-up add?", "back": "Impaired recognition of fear in faces. In 2005: it came from not looking at the eyes, and was normal when she was told to look at them." },
+    { "id": "c6", "front": "What is the proposed \"low road\"?", "back": "LeDoux's hypothesised fast route from thalamus to amygdala for rough threat detection. Debated in humans." },
+    { "id": "c7", "front": "What do survival circuits control, in the two-system view?", "back": "Defensive behaviour and the body's responses to threat." },
+    { "id": "c8", "front": "What did Feinstein and colleagues (2013) find with carbon dioxide?", "back": "Inhaling 35% CO2 evoked fear and panic in three patients with amygdala damage on both sides." }
+  ],
+  "reflection": "Recall a time your body reacted strongly to something (a near-miss, a sudden noise) while you felt little, or a time you felt very afraid while your body stayed calm. What does that mismatch suggest about the difference between defending and feeling?",
+  "deeper": [
+    { "kind": "Paper", "title": "LeDoux and Pine (2016), Using neuroscience to help understand fear and anxiety: a two-system framework", "url": "https://doi.org/10.1176/appi.ajp.2016.16030353", "why": "The clearest statement of the two-system view." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 10: Emotion and motivation", "url": "https://openstax.org/books/psychology-2e/pages/10-introduction", "why": "A free overview. For more depth, see LeDoux's 1996 book The Emotional Brain." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC, Lecture 15: Emotion and motivation", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/emotion-motivation/", "why": "Includes the brain basis of emotion, fear conditioning and the amygdala. It dates from 2011." }
+  ]
+}

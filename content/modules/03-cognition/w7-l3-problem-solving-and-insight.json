@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What is means-ends analysis?",
+      "options": [
+        "Trying moves at random until something works",
+        "Finding the biggest difference between where you are and the goal, and choosing an action that reduces it",
+        "Waiting for an insight to arrive",
+        "Copying the method an expert would use"
+      ],
+      "answer": 1,
+      "explain": "Means-ends analysis is a heuristic that targets the largest gap between the current state and the goal. Random trial is blind search, not a heuristic."
+    },
+    {
+      "id": "q2",
+      "q": "A person cannot see that the pliers in the two-string problem could serve as a pendulum weight. This is an example of:",
+      "options": [
+        "Mental set",
+        "Hill climbing",
+        "Functional fixedness",
+        "Belief bias"
+      ],
+      "answer": 2,
+      "explain": "Functional fixedness is seeing an object only in its usual role. Mental set is close, but it refers to sticking with a method, not with an object's function."
+    },
+    {
+      "id": "q3",
+      "q": "Kotovsky, Hayes and Simon (1985) built versions of the Tower of Hanoi with the same structure but different cover stories. What did they find?",
+      "options": [
+        "The versions differed in difficulty despite identical structure",
+        "All versions were equally difficult",
+        "Nobody could solve any version",
+        "Only experts could solve the harder versions"
+      ],
+      "answer": 0,
+      "explain": "Difficulty differed between isomorphs. The exact size of the difference could not be confirmed, but the point is that the rules a solver must hold in memory matter, not just the abstract structure."
+    },
+    {
+      "id": "q4",
+      "q": "In German and Defeyter (2000), which children were NOT slowed down by first seeing a box used as a container?",
+      "options": [
+        "7-year-olds",
+        "6-year-olds",
+        "6- and 7-year-olds",
+        "5-year-olds"
+      ],
+      "answer": 3,
+      "explain": "The 5-year-olds were immune and did better than both older groups, suggesting that functional fixedness develops as children learn what objects are for."
+    },
+    {
+      "id": "q5",
+      "q": "Jung-Beeman and colleagues (2004) found a burst of gamma EEG activity about 0.3 seconds before insight solutions. What is the most careful conclusion?",
+      "options": [
+        "It proves insight is a separate cognitive process",
+        "It is a suggestive brain signature from small samples, and it could reflect the feeling of sudden confidence rather than a special route to the answer",
+        "It shows creative people are right-brained",
+        "It shows insight is entirely unconscious"
+      ],
+      "answer": 1,
+      "explain": "The samples were 18 and 19 people, and no independent replication was found. A signal that differs at the moment of insight does not by itself tell us whether the process is special."
+    }
+  ],
+  "written": {
+    "prompt": "Argue for or against the claim that insight is a distinct cognitive process. Use at least one specific finding, and say how strong that evidence is.",
+    "guidance": "A good answer sets out the two camps: special-process (restructuring the representation, partly without awareness) and business-as-usual (ordinary search and memory, with the aha feeling as a by-product). It uses evidence such as Metcalfe and Wiebe's warmth ratings (low then jump for insight, gradual for routine problems; a classic finding not confirmed here and not replicated), or Jung-Beeman and colleagues' right temporal activity and gamma burst 0.3 s before insight solutions (small samples of 18 and 19, no independent replication). It notes that a sudden feeling or brain signal at the end does not show the route was different, and concludes that the evidence does not settle the question."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is a problem space?", "back": "The set of all states reachable from the start by legal moves (Newell and Simon 1972)." },
+    { "id": "c2", "front": "What is a heuristic?", "back": "A rule of thumb that usually helps solve a problem but is not guaranteed to work." },
+    { "id": "c3", "front": "What is hill climbing, and when does it fail?", "back": "Always choosing the move that seems to bring you closer to the goal. It fails when you must temporarily move away from the goal." },
+    { "id": "c4", "front": "What is an isomorph of a problem?", "back": "A problem with the same structure but a different surface story." },
+    { "id": "c5", "front": "What is a mental set?", "back": "A habit of applying a method that worked before, even when the problem has changed." },
+    { "id": "c6", "front": "What is functional fixedness?", "back": "Seeing an object only in its usual role, such as pliers only as a gripping tool." },
+    { "id": "c7", "front": "What is an insight problem?", "back": "One where the solver reaches an impasse, then a sudden solution, often with an \"aha\" feeling." },
+    { "id": "c8", "front": "Which brain region was linked to insight solutions by Jung-Beeman and colleagues (2004)?", "back": "The right anterior superior temporal gyrus, plus a gamma EEG burst about 0.3 s before the solution. Small samples; suggestive only." }
+  ],
+  "reflection": "Think of the last time you were stuck on a problem at work or at home. Was it a mental set (sticking with a method) or functional fixedness (seeing something only one way)? What finally got you unstuck, and does it match anything in this lesson?",
+  "deeper": [
+    { "kind": "Paper", "title": "Kounios and Beeman (2014), The cognitive neuroscience of insight", "url": "https://doi.org/10.1146/annurev-psych-010213-115154", "why": "A review of the brain evidence on insight, from the researchers behind the main studies." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, 7.1 What is cognition?", "url": "https://openstax.org/books/psychology-2e/pages/7-1-what-is-cognition", "why": "Free beginner's coverage of problem-solving strategies and functional fixedness." },
+    { "kind": "Video", "title": "MIT OpenCourseWare 9.00SC, Thinking traps: functional fixedness, problem solving and creativity", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/resources/thinking-traps-functional-fixedness-problem-solving-and-creativity", "why": "Matches this lesson's topics by title; the video itself has not been watched to confirm its content." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC, Thinking session", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/thinking/", "why": "The course session that the thinking-traps video belongs to." }
+  ]
+}

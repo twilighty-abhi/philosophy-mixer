@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What did Hubel and Wiesel's kitten experiments show?",
+      "options": [
+        "Adult cats grow new neurons when one eye is closed",
+        "Closing one eye during a sensitive window early in life lastingly shifts the visual cortex towards the open eye",
+        "Kittens have no sensitive period for vision",
+        "Closing one eye has the same effect at any age"
+      ],
+      "answer": 1,
+      "explain": "Closure inside the window (starting near week 4, high to about weeks 6 to 8, gone by about 3 months) shifted cortical cells to the open eye. In adult cats, over a year of closure had no detectable effect."
+    },
+    {
+      "id": "q2",
+      "q": "Why do expert teams reach opposite conclusions about adult neurogenesis in the human hippocampus?",
+      "options": [
+        "One side has not examined human tissue",
+        "Tissue handling, imperfect markers, the rarity of the cells and different counting rules all affect the results",
+        "The question was settled in 1998 and later papers are errors",
+        "All studies actually agree once you read them closely"
+      ],
+      "answer": 1,
+      "explain": "The disagreement is mainly about method. Some problems could hide real neurons; others could make a study count cells that are not new neurons."
+    },
+    {
+      "id": "q3",
+      "q": "Someone practises a memory game daily for a month. Which result would count as far transfer?",
+      "options": [
+        "A higher score on the same game",
+        "A higher score on a slightly different version of the game",
+        "Better everyday memory, such as remembering appointments",
+        "Finishing each round faster"
+      ],
+      "answer": 2,
+      "explain": "Far transfer means gains on quite different, untrained abilities. Better scores on the game or close variants are the trained task and near transfer, which do replicate. Far transfer is where brain-training claims have failed."
+    },
+    {
+      "id": "q4",
+      "q": "How did Spalding and colleagues (2013) estimate when hippocampal neurons were born?",
+      "options": [
+        "By staining dividing cells in living volunteers",
+        "By measuring carbon-14 in neurons' DNA, using the carbon-14 released by Cold War nuclear tests as a date stamp",
+        "By measuring hippocampal volume with MRI",
+        "By recording brain waves with EEG"
+      ],
+      "answer": 1,
+      "explain": "Cells made after the bomb tests carry a distinctive amount of carbon-14. The method needs assumptions about how the cells are sorted and counted."
+    },
+    {
+      "id": "q5",
+      "q": "A 2018 review by Kempermann and colleagues argued that adult-born neurons do contribute to human brain function. How should you treat it?",
+      "options": [
+        "As the neutral, final verdict on the debate",
+        "As a defence of one side, best read alongside the papers that found no adult neurogenesis",
+        "As irrelevant, because reviews contain no evidence",
+        "As proof that Sorrells and colleagues made an error"
+      ],
+      "answer": 1,
+      "explain": "The review argues for persistence. That makes it useful, but it is a contribution to the debate, not an arbiter of it."
+    }
+  ],
+  "written": {
+    "prompt": "An advert says its app \"grows new brain cells and makes you smarter\". Give at least two reasons, drawn from this lesson, to be cautious about that claim. Answer in four or five sentences.",
+    "guidance": "A good answer notes that whether adult humans grow meaningful numbers of new hippocampal neurons is still disputed, with careful studies on both sides; that claims linking habits like exercise to new neurons rest mostly on rodent evidence; that a careful reader should ask whether the evidence comes from people or rodents and whether anyone actually counted new neurons; and that brain-training reviews (Simons and colleagues 2016) find gains on the trained task and close variants but little evidence of far transfer to general intelligence or everyday thinking, so 'makes you smarter' is the weakest part of the claim."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is neurogenesis?", "back": "The birth of new neurons." },
+    { "id": "c2", "front": "Where is adult neurogenesis best established in animals?", "back": "The dentate gyrus of the hippocampus, and the subventricular zone that supplies the olfactory bulb." },
+    { "id": "c3", "front": "What did Sorrells and colleagues (2018) report?", "back": "Young neurons in the human hippocampus fall sharply in the first year of life and were not detected in adults." },
+    { "id": "c4", "front": "What did Boldrini and colleagues (2018) report?", "back": "Precursor cells and immature neurons persist in healthy donors aged 14 to 79." },
+    { "id": "c5", "front": "Name two methodological reasons the human neurogenesis studies disagree.", "back": "Any two of: tissue handling after death affects staining; markers may label other cells; the cells are rare; labs use different criteria." },
+    { "id": "c6", "front": "What is a critical period?", "back": "A window when experience shapes brain wiring especially strongly." },
+    { "id": "c7", "front": "When was the kittens' sensitive window for eye closure, per Hubel and Wiesel (1970)?", "back": "Starting near the start of week 4, high until about weeks 6 to 8, gone by about 3 months." },
+    { "id": "c8", "front": "What is amblyopia?", "back": "Reduced vision caused by abnormal visual experience early in life." },
+    { "id": "c9", "front": "What is the difference between near and far transfer?", "back": "Near: gains on tasks very like the trained one. Far: gains on quite different abilities, such as everyday thinking." },
+    { "id": "c10", "front": "What did Simons and colleagues (2016) conclude about brain training?", "back": "Strong evidence of gains on trained tasks, less on related tasks, little on distant tasks or everyday thinking." }
+  ],
+  "reflection": "Think of a skill you wish you had started younger, such as a language or an instrument. Based on this lesson, how much of the difficulty is a closed window, and how much is time, practice and how you learn? What would you try now?",
+  "deeper": [
+    { "kind": "Paper", "title": "Kempermann and colleagues (2018), Human adult neurogenesis: evidence and remaining questions", "url": "https://doi.org/10.1016/j.stem.2018.04.004", "why": "A review of the human evidence. It argues for persistence, so read it next to Sorrells and colleagues (2018)." },
+    { "kind": "Paper", "title": "Simons and colleagues (2016), Do 'brain-training' programs work?", "url": "https://doi.org/10.1177/1529100616661983", "why": "A thorough, open-access review of the evidence behind brain-training products. No free beginner textbook section or lecture on these topics was found." }
+  ]
+}

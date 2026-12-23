@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "In Jones and Harris (1967), what did readers do when they knew the essay writer had been assigned their position?",
+      "options": [
+        "Ignored the essay completely when judging the writer",
+        "Assumed the writer held the opposite view",
+        "Still inferred that the writer partly held the position in the essay",
+        "Refused to make any judgement"
+      ],
+      "answer": 2,
+      "explain": "Even with an obvious situational cause, the assignment, readers read some of the essay's position into the writer. That is the correspondence bias."
+    },
+    {
+      "id": "q2",
+      "q": "Which statement best captures the fundamental attribution error?",
+      "options": [
+        "When explaining others, people give the situation less weight than it deserves and disposition more",
+        "Situations always matter more than personality",
+        "People blame themselves for everything that goes wrong",
+        "People explain their own behaviour by their traits"
+      ],
+      "answer": 0,
+      "explain": "The error is about the balance: observers underweight situations relative to how much they matter. It does not claim personality is irrelevant."
+    },
+    {
+      "id": "q3",
+      "q": "What did Malle's 2006 meta-analysis of 173 studies conclude about the actor-observer asymmetry?",
+      "options": [
+        "It is one of the strongest effects in psychology",
+        "It exists only in East Asian samples",
+        "It is strong for negative events and absent for positive ones",
+        "There is no general asymmetry; it appears only under specific conditions"
+      ],
+      "answer": 3,
+      "explain": "Average d was between -0.016 and 0.095, close to zero. The asymmetry showed up only in some conditions, and for positive events the reverse appeared."
+    },
+    {
+      "id": "q4",
+      "q": "You form an instant judgement that a waiter is lazy, then learn he is covering three sections alone. You adjust a little but still think he is somewhat lazy. Which of Gilbert and Malone's mechanisms does this illustrate best?",
+      "options": [
+        "Unrealistic expectations",
+        "Incomplete correction",
+        "Lack of awareness of the situation",
+        "Self-serving bias"
+      ],
+      "answer": 1,
+      "explain": "You made a quick trait inference, then tried to correct for the situation but did not go far enough. Lack of awareness would apply only before you learned about the three sections."
+    },
+    {
+      "id": "q5",
+      "q": "What is the difference between a dispositional and a situational attribution?",
+      "options": [
+        "Dispositional explains behaviour by the person's traits or attitudes; situational by their circumstances",
+        "Dispositional is about yourself; situational is about other people",
+        "Dispositional is always wrong; situational is always right",
+        "They are two names for the same thing"
+      ],
+      "answer": 0,
+      "explain": "Dispositional causes are inside the person, situational causes are outside. Either can be correct; the research is about whether people weigh them sensibly."
+    }
+  ],
+  "written": {
+    "prompt": "Describe a recent time you explained someone's behaviour by their character. Then write the situational explanation you missed, and say which of Gilbert and Malone's four mechanisms best explains why you reached for the character explanation first.",
+    "guidance": "A good answer gives a concrete example and a plausible situational cause; names one mechanism (lack of awareness, unrealistic expectations, inflated categorisation or incomplete correction) and explains why it fits; and acknowledges that the character explanation might still be partly right, since the error is about underweighting the situation, not about personality being irrelevant."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is attribution?", "back": "The process of explaining why something happened, especially why someone behaved as they did." },
+    { "id": "c2", "front": "Dispositional versus situational attribution?", "back": "Dispositional: caused by the person's traits or attitudes. Situational: caused by circumstances outside them." },
+    { "id": "c3", "front": "What did Heider (1958) call ordinary people explaining behaviour?", "back": "Naive psychologists." },
+    { "id": "c4", "front": "Who coined the term fundamental attribution error, and when?", "back": "Lee Ross, in 1977." },
+    { "id": "c5", "front": "What did Jones and Harris (1967) show?", "back": "Readers inferred an essay writer's attitude from the essay even when they knew the side had been assigned." },
+    { "id": "c6", "front": "Name Gilbert and Malone's four mechanisms behind the correspondence bias.", "back": "Lack of awareness of the situation, unrealistic expectations, inflated categorisations, incomplete corrections." },
+    { "id": "c7", "front": "What is the actor-observer asymmetry claim?", "back": "That we explain our own behaviour by situations and other people's by dispositions." },
+    { "id": "c8", "front": "What did Malle (2006) find about the actor-observer asymmetry?", "back": "No general effect across 173 studies (d between -0.016 and 0.095); it appeared only under specific conditions." },
+    { "id": "c9", "front": "What is the self-serving bias?", "back": "Crediting yourself for successes and blaming circumstances for failures." }
+  ],
+  "reflection": "Think of someone you find difficult at the moment. Write down the explanation you usually give for their behaviour, then three situational pressures that could also explain it. Does any of them change how you would respond?",
+  "deeper": [
+    { "kind": "Paper", "title": "Gilbert and Malone (1995), The correspondence bias", "url": "https://doi.org/10.1037/0033-2909.117.1.21", "why": "The standard review of why people make the error, with the four mechanisms." },
+    { "kind": "Book", "title": "Heider (1958), The Psychology of Interpersonal Relations", "url": "https://openlibrary.org/search?q=heider+psychology+of+interpersonal+relations", "why": "The classic book that started attribution research." },
+    { "kind": "Lecture", "title": "Open Yale PSYC 110, Lecture 16: Self and Other, Part I", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-16", "why": "Covers the fundamental attribution error with examples and cross-cultural comparisons. Recorded in 2007, before the Malle critique was widely taught." }
+  ]
+}

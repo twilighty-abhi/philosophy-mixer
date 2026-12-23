@@ -1,0 +1,60 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What is saltatory conduction?",
+      "options": ["A spike travelling backwards towards the cell body", "A spike effectively jumping from node to node along a myelinated axon", "The release of chemicals at the axon terminal", "Signalling between glial cells"],
+      "answer": 1,
+      "explain": "In a myelinated axon the spike is regenerated only at the nodes of Ranvier, so it appears to leap between them. The name comes from the Latin for leap."
+    },
+    {
+      "id": "q2",
+      "q": "Which cells make myelin inside the brain and spinal cord?",
+      "options": ["Schwann cells", "Astrocytes", "Microglia", "Oligodendrocytes"],
+      "answer": 3,
+      "explain": "Oligodendrocytes. Schwann cells do the same job in nerves outside the brain and spinal cord, which makes them the tempting wrong answer."
+    },
+    {
+      "id": "q3",
+      "q": "A light gets brighter. How does a neuron responding to it usually signal the change?",
+      "options": ["It fires more spikes per second", "Each spike gets bigger", "Each spike travels more slowly", "It switches to a different neurotransmitter"],
+      "answer": 0,
+      "explain": "Spike size is fixed by the all-or-none rule, so intensity is mostly carried by firing rate. This is rate coding."
+    },
+    {
+      "id": "q4",
+      "q": "What happens to conduction in an axon that has lost its myelin, as in multiple sclerosis?",
+      "options": ["It gets faster, because the signal is no longer held back", "It is unchanged; myelin is only structural", "It slows, or fails altogether", "It reverses direction"],
+      "answer": 2,
+      "explain": "Without insulation the spike can no longer leap between nodes. Conduction slows or is blocked, which is what produces symptoms such as vision problems, weakness and numbness."
+    },
+    {
+      "id": "q5",
+      "q": "Which pair of speed ranges is correct?",
+      "options": ["C fibres about 50 to 120 m/s; large myelinated fibres about 0.5 to 2 m/s", "C fibres about 0.5 to 2 m/s; large myelinated fibres roughly 50 to 120 m/s", "All fibres about 300,000 km/s", "C fibres about 3 to 30 m/s; large myelinated fibres about 3 to 30 m/s"],
+      "answer": 1,
+      "explain": "Thin unmyelinated C fibres are the slowest, at about 0.5 to 2 m/s. Large myelinated fibres reach roughly 50 to 120 m/s. A-delta fibres sit between, at about 3 to 30 m/s."
+    }
+  ],
+  "written": {
+    "prompt": "In four or five sentences, explain why myelin saves energy as well as time.",
+    "guidance": "A good answer explains that myelin is laid down in segments with bare nodes of Ranvier between them; that the nodes are packed with sodium channels and the spike is regenerated only there, jumping from node to node (saltatory conduction); that this makes conduction faster; and that because the spike happens only at the nodes rather than all along the axon, less energy is needed to restore the ion gradients afterwards. It might add that the alternative way to go fast, a very wide axon, costs a lot of space and energy."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is myelin?", "back": "Layers of fatty insulation wrapped around an axon, which speed conduction and save energy." },
+    { "id": "c2", "front": "What are nodes of Ranvier?", "back": "The bare gaps between myelin segments, packed with sodium channels, where the spike is regenerated." },
+    { "id": "c3", "front": "How fast do the fastest nerve fibres conduct?", "back": "Roughly 50 to 120 metres per second; 120 is an upper bound, not a typical speed." },
+    { "id": "c4", "front": "How fast do thin unmyelinated C fibres conduct?", "back": "About 0.5 to 2 metres per second." },
+    { "id": "c5", "front": "What disease attacks myelin in the brain and spinal cord?", "back": "Multiple sclerosis (MS), an autoimmune disease." },
+    { "id": "c6", "front": "Which cells myelinate nerves outside the brain and spinal cord?", "back": "Schwann cells." },
+    { "id": "c7", "front": "What is rate coding?", "back": "Representing stimulus intensity by the number of spikes per second." },
+    { "id": "c8", "front": "What is population coding?", "back": "Representing information in the pattern of activity across many neurons, not in a single cell." },
+    { "id": "c9", "front": "Why is white matter white?", "back": "Because of the myelin around its long-distance axons. Grey matter holds cell bodies and local connections." }
+  ],
+  "reflection": "Next time you touch something hot or stub a toe, notice whether you feel a sharp pain first and a dull one after. What does knowing about different fibre speeds change about how you experience it?",
+  "deeper": [
+    { "kind": "Paper", "title": "Hodgkin and Huxley (1952), A quantitative description of membrane current and its application to conduction and excitation in nerve", "url": "https://doi.org/10.1113/jphysiol.1952.sp004764", "why": "The cable and channel basics behind conduction speed." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, 3.2 Cells of the Nervous System", "url": "https://openstax.org/books/psychology-2e/pages/3-2-cells-of-the-nervous-system", "why": "Free and beginner level; covers myelin and the nodes of Ranvier." },
+    { "kind": "Lecture", "title": "Sapolsky, Stanford Human Behavioral Biology, lecture 10: Introduction to Neuroscience I", "url": "https://www.youtube.com/watch?v=5031rWXgdYo", "why": "A general neuroscience lecture. Not checked for whether it covers myelin or coding; no free lecture specific to those topics was found." }
+  ]
+}

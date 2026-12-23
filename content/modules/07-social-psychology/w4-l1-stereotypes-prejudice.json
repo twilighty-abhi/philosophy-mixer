@@ -1,0 +1,142 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "A manager believes older workers are slow with new software, feels mildly irritated by them, and gives the training place to a younger colleague. Which part of this is discrimination?",
+      "options": [
+        "The belief that older workers are slow",
+        "The irritation",
+        "Giving the training place to the younger colleague",
+        "All three are equally discrimination"
+      ],
+      "answer": 2,
+      "explain": "Discrimination is behaviour that treats people differently because of their group. The belief is a stereotype and the irritation is prejudice; they can exist without the behaviour."
+    },
+    {
+      "id": "q2",
+      "q": "In the stereotype content model, what predicts how competent a group is seen to be?",
+      "options": [
+        "How much it competes with other groups",
+        "Its perceived status",
+        "How large the group is",
+        "How familiar people are with it"
+      ],
+      "answer": 1,
+      "explain": "Fiske and colleagues found perceived status predicted perceived competence. Perceived competition predicted the other dimension: groups seen as competing were seen as less warm."
+    },
+    {
+      "id": "q3",
+      "q": "A group is seen as capable but cold. Which feeling does the stereotype content model link to this mixed stereotype?",
+      "options": [
+        "Envy",
+        "Pity",
+        "Indifference",
+        "Admiration"
+      ],
+      "answer": 0,
+      "explain": "High competence with low warmth is the mixed stereotype the model links to envy. The opposite mix, warm but not competent, is linked to pity."
+    },
+    {
+      "id": "q4",
+      "q": "What did Devine (1989) argue distinguishes low-prejudice people from high-prejudice people?",
+      "options": [
+        "Low-prejudice people do not know the stereotype",
+        "Low-prejudice people are never affected by the stereotype, even when it is primed below awareness",
+        "There is no difference between them",
+        "Low-prejudice people know it equally well but consciously inhibit it when they have the chance"
+      ],
+      "answer": 3,
+      "explain": "Both groups knew the stereotype, and both were affected when monitoring was blocked. The difference appeared in controlled, conscious thought, where only low-prejudice participants held it back."
+    },
+    {
+      "id": "q5",
+      "q": "Survey measures of open prejudice have declined. What did the meta-analysis of 28 hiring field experiments find for African American applicants?",
+      "options": [
+        "The call-back gap had closed",
+        "The gap had shrunk by about half",
+        "The gap showed no change over 25 years",
+        "Field experiments could not measure it"
+      ],
+      "answer": 2,
+      "explain": "Quillian and colleagues (2017) found white applicants received 36% more call-backs than African Americans since 1989, with no change over 25 years. Attitudes on surveys and behaviour in the field do not have to move together."
+    }
+  ],
+  "written": {
+    "prompt": "Explain how a self-fulfilling stereotype could operate in a job interview. Use the Snyder, Tanke and Berscheid study to describe the mechanism, and say where in the chain it could be interrupted.",
+    "guidance": "A good answer explains that the interviewer's expectation (for example that a candidate will be cold or weak) shapes how the interviewer behaves; that this behaviour draws out matching behaviour from the candidate; and that the result then seems to confirm the expectation. It links this to the Snyder study, where women believed to be attractive were heard by naive listeners as friendlier. It suggests at least one interruption point, such as becoming aware of the expectation, or using the same questions and criteria for every candidate, and it notes that the size of such effects in real life was not confirmed."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "front": "What is the difference between a stereotype and prejudice?",
+      "back": "A stereotype is a belief about a group's traits. Prejudice is an evaluative attitude (liking or disliking) toward the group."
+    },
+    {
+      "id": "c2",
+      "front": "What is discrimination?",
+      "back": "Behaviour that treats people differently because of their group membership."
+    },
+    {
+      "id": "c3",
+      "front": "What are the two dimensions of the stereotype content model?",
+      "back": "Warmth (friendly or hostile) and competence (capable or not)."
+    },
+    {
+      "id": "c4",
+      "front": "In the stereotype content model, what predicts perceived competence, and what predicts low warmth?",
+      "back": "Perceived status predicts competence. Perceived competition predicts low warmth."
+    },
+    {
+      "id": "c5",
+      "front": "Which mixed stereotypes go with pity and with envy?",
+      "back": "Pity: warm but not competent. Envy: competent but not warm."
+    },
+    {
+      "id": "c6",
+      "front": "What was Devine's (1989) main claim?",
+      "back": "Stereotype knowledge is shared and can be activated automatically; low-prejudice people differ in consciously inhibiting it."
+    },
+    {
+      "id": "c7",
+      "front": "What is a self-fulfilling prophecy?",
+      "back": "An expectation that shapes the behaviour it predicts, so it appears to confirm itself."
+    },
+    {
+      "id": "c8",
+      "front": "What is ambivalent sexism?",
+      "back": "A mix of hostile and apparently benevolent attitudes toward women."
+    },
+    {
+      "id": "c9",
+      "front": "In hiring field experiments since 1989, how many more call-backs did white applicants get than African American and Latino applicants?",
+      "back": "36% more than African Americans, 24% more than Latinos (Quillian and colleagues 2017, 28 experiments)."
+    }
+  ],
+  "reflection": "Pick one stereotype you know well but do not believe. Can you remember a moment when it came to mind automatically anyway? What did you do next, and what would Devine's account say was happening?",
+  "deeper": [
+    {
+      "kind": "Paper",
+      "title": "Fiske, Cuddy, Glick and Xu (2002), A model of (often mixed) stereotype content",
+      "url": "https://doi.org/10.1037/0022-3514.82.6.878",
+      "why": "The original warmth and competence paper."
+    },
+    {
+      "kind": "Chapter",
+      "title": "Noba, Prejudice, Discrimination, and Stereotyping",
+      "url": "https://nobaproject.com/modules/prejudice-discrimination-and-stereotyping",
+      "why": "A free, readable textbook chapter on the whole topic."
+    },
+    {
+      "kind": "Lecture",
+      "title": "Open Yale PSYC 110, Lecture 17: Self and Other, Part II",
+      "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-17",
+      "why": "Covers stereotypes, implicit attitudes, discrimination and self-fulfilling prophecies."
+    },
+    {
+      "kind": "Video",
+      "title": "Crash Course Psychology #39, Prejudice and Discrimination",
+      "url": "https://thecrashcourse.com/courses/prejudice-discrimination-crash-course-psychology-39/",
+      "why": "A short alternative to the lecture. The link comes from the course listing and was not opened when this lesson was researched."
+    }
+  ]
+}

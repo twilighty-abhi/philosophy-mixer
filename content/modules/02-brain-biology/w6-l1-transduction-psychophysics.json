@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What does transduction mean?",
+      "options": [
+        "Choosing which stimulus to pay attention to",
+        "Storing sensory information for a few seconds",
+        "Converting physical energy into neural signals",
+        "Combining several senses into one experience"
+      ],
+      "answer": 2,
+      "explain": "Transduction is the job of receptor cells: turning light, pressure, chemicals or heat into electrical signals. Choosing what to attend to is attention, brief storage is sensory memory, and combining senses is multisensory integration."
+    },
+    {
+      "id": "q2",
+      "q": "A guard says \"intruder!\" on 90% of real intrusions and also on 40% of quiet nights. Compared with a guard who says it on 70% and 10%, the first guard is mainly:",
+      "options": [
+        "More liberal in criterion",
+        "More sensitive",
+        "Hearing less well",
+        "Showing sensory adaptation"
+      ],
+      "answer": 0,
+      "explain": "The first guard's hit rate is higher, but the false-alarm rate rises much more. Working out d-prime from the z-scores gives about 1.5 for the first guard and about 1.8 for the second, so the first is slightly less sensitive and mainly more willing to say yes."
+    },
+    {
+      "id": "q3",
+      "q": "Weber's law says the just-noticeable difference:",
+      "options": [
+        "Is the same size at every intensity",
+        "Shrinks as the stimulus gets stronger",
+        "Disappears when attention is high",
+        "Grows in proportion to the starting intensity"
+      ],
+      "answer": 3,
+      "explain": "The smallest change you can notice is a roughly constant fraction of what was already there. One extra candle is obvious in a room lit by ten and invisible in a room lit by a thousand."
+    },
+    {
+      "id": "q4",
+      "q": "In a detection experiment, you start paying people 10 points for each hit and charging nothing for false alarms. According to signal detection theory, what mainly changes?",
+      "options": [
+        "Their d-prime, because they try harder",
+        "Their criterion: they say yes more readily",
+        "The amount of noise in their nervous system",
+        "The type of receptor that responds"
+      ],
+      "answer": 1,
+      "explain": "Payoffs change the decision rule, not the signal. With misses costly and false alarms free, the rational move is to lower the criterion and say yes more often. Hits and false alarms both rise."
+    },
+    {
+      "id": "q5",
+      "q": "What did Hecht, Shlaer and Pirenne's 1942 work suggest about a single rod cell?",
+      "options": [
+        "It can respond to a single quantum of light",
+        "It needs about 500 photons before it responds",
+        "It responds only to red light",
+        "It cannot work in total darkness"
+      ],
+      "answer": 0,
+      "explain": "Only about 5 to 14 quanta were absorbed at threshold, spread over roughly 500 rods, so each rod involved absorbed one quantum. A single rod can respond to a single particle of light."
+    }
+  ],
+  "written": {
+    "prompt": "Explain, in your own words, how two observers with exactly the same d-prime can have very different hit rates. Then describe one real situation where a person should deliberately move their criterion, and which way.",
+    "guidance": "A good answer says that d-prime measures how far apart the noise and signal distributions are, while the criterion is where the observer puts the cut-off for saying yes. Two observers can have the same separation but different cut-offs: the one with the lower criterion has more hits and also more false alarms. It then gives a real case, such as a radiologist screening for tumours (misses are costly, so lower the criterion and accept more false alarms) or a court deciding guilt (false alarms are costly, so raise it), and notes that moving the criterion does not make the observer more sensitive."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is transduction?", "back": "The conversion of physical energy (light, pressure, chemicals, heat) into electrical signals by receptor cells." },
+    { "id": "c2", "front": "Which receptors transduce light, sound and damaging stimuli?", "back": "Photoreceptors (light), hair cells in the inner ear (sound), nociceptors (damaging or near-damaging stimuli)." },
+    { "id": "c3", "front": "If every sense sends the same kind of spike, what makes a signal visual rather than auditory?", "back": "Which pathway it travels and which area of cortex it reaches." },
+    { "id": "c4", "front": "What does Weber's law state?", "back": "The just-noticeable difference is a roughly constant fraction of the starting intensity." },
+    { "id": "c5", "front": "What are the four outcomes of a yes/no detection trial?", "back": "Hit, miss, false alarm, correct rejection." },
+    { "id": "c6", "front": "What does d-prime measure?", "back": "Sensitivity: how far apart the noise and signal distributions are, independent of where the observer sets the criterion." },
+    { "id": "c7", "front": "What is the criterion in signal detection theory?", "back": "The observer's internal cut-off for saying yes. Low is liberal (more hits and false alarms), high is cautious." },
+    { "id": "c8", "front": "About how many quanta are absorbed by rods for a flash seen at threshold (Hecht and colleagues 1942)?", "back": "About 5 to 14 (from 54 to 148 arriving at the cornea), spread over roughly 500 rods." },
+    { "id": "c9", "front": "Why do you stop noticing a constant smell or the feel of your clothes?", "back": "Sensory adaptation: receptors respond most to change, and their response fades under constant stimulation." }
+  ],
+  "reflection": "Think of a time you were sure you heard your phone buzz or your name called, and nothing was there. Using signal detection theory, was that a failure of sensitivity or a shift in your criterion? What in that situation might have moved your criterion?",
+  "deeper": [
+    { "kind": "Paper", "title": "Hecht, Shlaer and Pirenne (1942), Energy, quanta, and vision", "url": "https://doi.org/10.1085/jgp.25.6.819", "why": "A classic and readable paper showing how careful quantitative thinking reveals the limits of the senses." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 5: Sensation and Perception", "url": "https://openstax.org/books/psychology-2e/pages/5-introduction", "why": "Free, beginner-level coverage of thresholds and signal detection." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC Introduction to Psychology, Vision I", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/vision-i/", "why": "Covers how the eye converts light into signals. No free lecture on signal detection theory itself was found." }
+  ]
+}

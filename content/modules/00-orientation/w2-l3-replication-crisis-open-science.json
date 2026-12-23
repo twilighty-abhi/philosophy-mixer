@@ -1,0 +1,87 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What is HARKing?",
+      "options": [
+        "Collecting more data after peeking at the results",
+        "Presenting a hypothesis formed after seeing the results as if it had been planned",
+        "Publishing only significant studies",
+        "Repeating a study with new participants"
+      ],
+      "answer": 1,
+      "explain": "HARKing stands for hypothesising after the results are known. Peeking and adding data is a form of p-hacking; publishing only significant studies is publication bias."
+    },
+    {
+      "id": "q2",
+      "q": "In the Open Science Collaboration's 100 replications (2015), what share of the replications had significant results?",
+      "options": [
+        "97%",
+        "68%",
+        "100%",
+        "36%"
+      ],
+      "answer": 3,
+      "explain": "36% of replications were significant, against 97% of the originals. The 68% figure is for original and replication data combined, which assumes the originals were unbiased."
+    },
+    {
+      "id": "q3",
+      "q": "Why does flexible analysis raise the false-positive rate even when nobody cheats?",
+      "options": [
+        "Because each extra analysis is another roughly 5% chance of a fluke, and choices made after seeing the data drift towards whichever one is significant",
+        "Because flexible analysis always uses the wrong statistical test",
+        "Because larger samples produce more false positives",
+        "It does not: each test still has a 5% false-positive rate"
+      ],
+      "answer": 0,
+      "explain": "Every test of a null effect has about a 5% chance of a false positive. Try several and report the one that works, and the overall chance climbs well above 5%, as the simulator shows."
+    },
+    {
+      "id": "q4",
+      "q": "What makes a Registered Report different from an ordinary paper?",
+      "options": [
+        "It is published without peer review",
+        "It must report a significant result",
+        "The journal accepts it on the strength of its question and method, before the results exist",
+        "It is a replication of an earlier study"
+      ],
+      "answer": 2,
+      "explain": "Because acceptance comes before the results, there is no reward for a significant outcome. That is why Registered Reports supported their first hypothesis far less often (44% against 96%)."
+    },
+    {
+      "id": "q5",
+      "q": "A well-known effect fails to replicate in one large study. What is the most reasonable conclusion?",
+      "options": [
+        "The original researchers committed fraud",
+        "Confidence in the effect should go down; it may be false, smaller than claimed, or dependent on conditions",
+        "The replication must have been done badly",
+        "The effect is now proven not to exist"
+      ],
+      "answer": 1,
+      "explain": "One failed replication lowers confidence but does not settle the matter. Several high-powered failures, as with ego depletion, are much stronger evidence."
+    }
+  ],
+  "written": {
+    "prompt": "Explain in four or five sentences why flexible data analysis inflates false positives, and describe two practices that reduce the problem.",
+    "guidance": "A good answer explains that when there is no real effect each test still has about a 5% chance of a false positive; that trying several outcomes, subgroups, exclusions or stopping points gives many chances, and reporting only the one that works pushes the real false-positive rate far above 5% (Simmons and colleagues reported about 61% for four combined flexibilities, according to summaries); and that this can happen without intent. It then describes preregistration (fixing the plan before data) and Registered Reports (acceptance before results), or open data and larger planned samples, and says how each removes the room for or the reward for flexible choices."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the difference between reproducibility and replicability?", "back": "Reproducibility: same data, same analysis, same numbers. Replicability: new data, same result." },
+    { "id": "c2", "front": "What is p-hacking?", "back": "Trying many analyses, outcomes, subgroups or stopping points until p < .05, and reporting only that one." },
+    { "id": "c3", "front": "What is the file-drawer problem?", "back": "Studies that find nothing stay unpublished, so the published record looks stronger than the full evidence." },
+    { "id": "c4", "front": "What did the Open Science Collaboration (2015) find?", "back": "97% of 100 original studies were significant against 36% of replications; replication effect sizes were about half." },
+    { "id": "c5", "front": "What did Many Labs 2 (2018) find about effect sizes?", "back": "The median effect size fell from d = 0.60 in the originals to 0.15 in the replications; 54% of 28 findings replicated." },
+    { "id": "c6", "front": "What happened to ego depletion in the 23-lab replication (Hagger and colleagues 2016)?", "back": "The combined effect was d = 0.04, with a confidence interval including zero." },
+    { "id": "c7", "front": "What is preregistration?", "back": "Writing down and time-stamping hypotheses, design and analysis plan before collecting data." },
+    { "id": "c8", "front": "What is a Registered Report?", "back": "A paper the journal accepts on the strength of its question and method, before the results exist." },
+    { "id": "c9", "front": "What are the course's five evidence badges?", "back": "Replicated, mixed, failed, disputed, not tested." },
+    { "id": "c10", "front": "What happened to Protzko and colleagues' (2023) 86% replication claim?", "back": "The paper was retracted in September 2024, so the figure is withdrawn." }
+  ],
+  "reflection": "Think of a psychology finding you have heard repeated in a book, talk or article, such as power posing or willpower 'running out'. Before this lesson, how confident were you in it? What would you now want to know before believing it?",
+  "deeper": [
+    { "kind": "Paper", "title": "Open Science Collaboration (2015), Estimating the reproducibility of psychological science", "url": "https://doi.org/10.1126/science.aac4716", "why": "The landmark project that repeated 100 psychology studies. An open copy is held by the University of Dundee: https://discovery.dundee.ac.uk/ws/files/7385883/RPP_SCIENCE_2015.pdf" },
+    { "kind": "Chapter", "title": "Nosek and colleagues (2022), a review of replicability, robustness and reproducibility", "url": "https://doi.org/10.1146/annurev-psych-020821-114157", "why": "A review of what has been learned since the crisis began, and of the terms." },
+    { "kind": "Video", "title": "Center for Open Science, Preregistration: Improve Research Rigor, Reduce Bias", "url": "https://www.youtube.com/watch?v=PboPpcg6ik4", "why": "A video on preregistration. Its title has been checked; its content has not been reviewed for this lesson. No full lecture on the replication crisis was confirmed." },
+    { "kind": "Video", "title": "Veritasium, Is Most Published Research Wrong?", "url": "https://www.youtube.com/watch?v=42QuXLucH3Q", "why": "A popular explainer. Its title has been checked; its content has not been reviewed for this lesson." }
+  ]
+}

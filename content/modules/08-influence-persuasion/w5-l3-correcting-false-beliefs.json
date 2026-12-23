@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What is the continued influence effect?",
+      "options": [
+        "People refuse to accept any correction",
+        "A retracted claim still shapes people's reasoning after they have read the correction",
+        "Corrections always make false beliefs stronger",
+        "People forget corrections faster than the original claim"
+      ],
+      "answer": 1,
+      "explain": "People often remember that a claim was corrected, yet still use it when drawing inferences. Refusing corrections, or corrections strengthening belief, are different and much less supported claims."
+    },
+    {
+      "id": "q2",
+      "q": "What best summarises the evidence on the backfire effect today?",
+      "options": [
+        "It is common, so corrections should be avoided",
+        "It reliably affects conservatives but not liberals",
+        "It has been proven across many large studies",
+        "It is rare in large studies; corrections usually move beliefs in the right direction"
+      ],
+      "answer": 3,
+      "explain": "Wood and Porter (2019) found no backfire across 52 issues and more than 10,100 people, and Swire-Thompson and colleagues (2020) concluded it is not a robust phenomenon."
+    },
+    {
+      "id": "q3",
+      "q": "According to the mental-model account, why does offering an alternative explanation help a correction work?",
+      "options": [
+        "It fills the gap the retracted cause leaves, so the old cause is no longer needed to explain what happened",
+        "It distracts people so they forget the myth",
+        "It makes the correction longer, and longer corrections are always better",
+        "It repeats the myth so people notice it"
+      ],
+      "answer": 0,
+      "explain": "A retraction removes a cause but leaves the effect needing an explanation. Without a replacement, the retracted cause keeps filling the hole."
+    },
+    {
+      "id": "q4",
+      "q": "In the Walter and colleagues (2020) meta-analysis, fact-checking effects were weaker when the fact-check:",
+      "options": [
+        "Gave a plain verdict",
+        "Refuted only part of a claim",
+        "Was aimed at people with no prior opinion",
+        "Was about a short claim"
+      ],
+      "answer": 1,
+      "explain": "Partial refutations, truth scales and campaign statements weakened the effect, and existing beliefs, ideology and knowledge reduced it substantially."
+    },
+    {
+      "id": "q5",
+      "q": "In Chan and colleagues' (2017) meta-analysis, what happened to misinformation after it was debunked?",
+      "options": [
+        "It disappeared completely",
+        "It became stronger than before",
+        "It persisted to a meaningful degree, more so when people had generated their own reasons for it",
+        "Its effect could not be measured"
+      ],
+      "answer": 2,
+      "explain": "Debunking had large effects, but persistence after debunking was still clear (ds of 0.75 to 1.06), and it was stronger when people had produced reasons supporting the false claim."
+    }
+  ],
+  "written": {
+    "prompt": "In four or five sentences, explain why replacing a retracted cause with an alternative explanation helps a correction, and describe how you would write a correction of a false rumour using the recommended structure.",
+    "guidance": "A good answer explains that people build a mental model of events, so retracting a cause leaves a gap that the old cause keeps filling; that Johnson and Seifert found the retracted cause persisted unless an alternative was supplied; and then sets out a correction that leads with the fact, warns before stating the myth once, explains why it is wrong, gives a coherent alternative, and avoids repeating the myth."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the continued influence effect?", "back": "A retracted claim still shapes people's inferences after a correction." },
+    { "id": "c2", "front": "Why does the continued influence effect occur, on the leading account?", "back": "A retraction leaves a gap in the person's mental model of events, and the old cause keeps filling it unless something replaces it." },
+    { "id": "c3", "front": "What was the backfire effect claimed to be?", "back": "A correction making people believe the false claim more strongly (Nyhan and Reifler 2010)." },
+    { "id": "c4", "front": "What did Wood and Porter (2019) find about backfire?", "back": "No backfire across five experiments, more than 10,100 people and 52 issues." },
+    { "id": "c5", "front": "Walter and Tukachinsky (2020): what is the pooled continued influence finding?", "back": "Across 32 studies (N = 6,527), corrections reduce but do not eliminate reliance on misinformation (r = -0.05)." },
+    { "id": "c6", "front": "Walter and colleagues (2020): overall effect of fact-checking on political beliefs?", "back": "d = 0.29 across 30 studies (N = 20,963): positive but modest." },
+    { "id": "c7", "front": "What is the recommended order for a correction?", "back": "Fact first, brief warning, the myth once, why it is wrong, then a coherent alternative." },
+    { "id": "c8", "front": "Name factors that make a correction less effective.", "back": "Misinformation from a credible source, misinformation repeated before the correction, a delay before correcting, and strong existing beliefs or ideology." }
+  ],
+  "reflection": "Think of something you once believed and later found out was false. Did anything replace it in your mind, or is there still a gap? Does the old belief ever creep back into how you think about the topic?",
+  "deeper": [
+    { "kind": "Paper", "title": "Lewandowsky and colleagues (2012), Misinformation and its correction: Continued influence and successful debiasing", "url": "https://doi.org/10.1177/1529100612451018", "why": "The major review of continued influence, and the basis for later practical guides to debunking." },
+    { "kind": "Paper", "title": "Ecker and colleagues (2022), The psychological drivers of misinformation belief and its resistance to correction. Nature Reviews Psychology", "url": "https://doi.org/10.1038/s44159-021-00006-y", "why": "An updated review of what drives belief in misinformation and what makes corrections work." },
+    { "kind": "Lecture", "title": "Stephan Lewandowsky, Microbiology Society hot topic lecture", "url": "https://microbiologysociety.org/resource/hot-topic-lecture-professor-stephan-lewandowsky.html", "why": "No free lecture specifically on corrections was found. This recorded lecture on misinformation is the closest, and its fit to this lesson is general." }
+  ]
+}

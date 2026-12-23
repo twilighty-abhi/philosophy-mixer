@@ -1,0 +1,60 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Why is a resting neuron negatively charged inside?",
+      "options": ["The sodium-potassium pump alone makes it negative", "Chloride flowing in makes it negative", "Potassium leaks out through open channels, leaving negative charge behind", "The myelin sheath stores negative charge"],
+      "answer": 2,
+      "explain": "Potassium leaking out carries positive charge away, and the large negative proteins inside cannot follow. The pump maintains the gradients over time but is not the main source of the resting voltage; myelin is insulation."
+    },
+    {
+      "id": "q2",
+      "q": "What causes the fast rising phase of a spike?",
+      "options": ["Sodium flowing in through voltage-gated sodium channels", "Potassium flowing in", "The pump running in reverse", "Chloride flowing out"],
+      "answer": 0,
+      "explain": "Threshold opens voltage-gated sodium channels, sodium floods in, and the rising voltage opens more of them. Potassium moves out, not in, and it does so in the falling phase."
+    },
+    {
+      "id": "q3",
+      "q": "A researcher doubles the strength of a stimulus that was already above threshold. What happens to each spike?",
+      "options": ["It roughly doubles in height", "It stays the same size, though spikes may come more often", "It travels twice as fast", "It lasts twice as long"],
+      "answer": 1,
+      "explain": "Spikes are all-or-none: once threshold is crossed, each spike has the same size and shape. A stronger input shows up as a higher firing rate."
+    },
+    {
+      "id": "q4",
+      "q": "Why does a spike travel forward along the axon and not back the way it came?",
+      "options": ["A one-way pump pushes it along", "Glial cells block the backward direction", "The axon is thicker at the far end", "The membrane just behind the spike is still refractory"],
+      "answer": 3,
+      "explain": "The patch that has just fired has inactivated sodium channels, so it cannot fire again for about a millisecond. The spike can only trigger the fresh membrane ahead of it."
+    },
+    {
+      "id": "q5",
+      "q": "Most neurons cannot fire anywhere near 1,000 spikes per second. What does that ceiling come from, and what is typical?",
+      "options": ["The refractory period sets the ceiling; typical neurons fire up to tens of spikes per second", "The pump sets the ceiling; typical neurons fire about 500 per second", "Myelin sets the ceiling; typical neurons fire about one per second", "There is no ceiling; neurons fire as fast as they are pushed"],
+      "answer": 0,
+      "explain": "Because a neuron cannot fire during its refractory period, there is a theoretical ceiling near 1,000 per second. In practice most neurons fire far more slowly."
+    }
+  ],
+  "written": {
+    "prompt": "In four or five sentences, explain why Hodgkin and Huxley studied the squid giant axon, what they measured, and what their 1952 model explained.",
+    "guidance": "A good answer says the giant axon (typically about 0.5 mm across, up to about 1.5 mm) was big enough for electrodes, a practical choice rather than a claim that squid neurons are typical; that the voltage clamp let them measure and separate the sodium and potassium currents; that their equations described how those currents change with voltage and time; and that running the equations reproduced the spike and its speed. It might add that the sodium basis of the spike was shown earlier by Hodgkin and Katz (1949), and that real neurons have many more channel types."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the typical resting potential of a neuron?", "back": "About -70 mV, inside compared with outside." },
+    { "id": "c2", "front": "What opens first when the membrane reaches threshold (about -55 mV)?", "back": "Voltage-gated sodium channels." },
+    { "id": "c3", "front": "What two events end a spike?", "back": "Sodium channels inactivate, and voltage-gated potassium channels open so potassium flows out." },
+    { "id": "c4", "front": "What does the sodium-potassium pump move on each cycle?", "back": "Three sodium ions out and two potassium ions in, using energy." },
+    { "id": "c5", "front": "What is the absolute refractory period?", "back": "A short time after a spike, about a millisecond, when no new spike can fire because the sodium channels are inactivated." },
+    { "id": "c6", "front": "Why did Hodgkin and Huxley use the squid?", "back": "Its giant axon (about 0.5 to 1.5 mm across) was large enough to insert electrodes." },
+    { "id": "c7", "front": "What is hyperpolarisation?", "back": "The voltage becoming more negative than rest." },
+    { "id": "c8", "front": "How is stimulus strength coded, if every spike is the same size?", "back": "Mainly by spike rate: stronger stimuli produce more frequent spikes." },
+    { "id": "c9", "front": "Roughly how fast do spikes travel along axons?", "back": "About 0.5 to 120 metres per second, far slower than electricity in a wire." }
+  ],
+  "reflection": "The neuron says \"more\" by firing more often, never by shouting louder. Can you think of a signal in your own life, at work, in a family, in a group, where how often something happens carries the message rather than how big it is?",
+  "deeper": [
+    { "kind": "Paper", "title": "Hodgkin and Huxley (1952), A quantitative description of membrane current and its application to conduction and excitation in nerve", "url": "https://doi.org/10.1113/jphysiol.1952.sp004764", "why": "The model paper itself. Dense; read the abstract and discussion." },
+    { "kind": "Chapter", "title": "Noba, Neurons", "url": "https://nobaproject.com/modules/neurons", "why": "A free, short introduction to neurons and their signals." },
+    { "kind": "Lecture", "title": "Sapolsky, Stanford Human Behavioral Biology, lecture 10: Introduction to Neuroscience I", "url": "https://www.youtube.com/watch?v=5031rWXgdYo", "why": "A general lecture on the nervous system. It was not checked whether it covers the action potential in detail." }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which description best fits homeostasis?",
+      "options": [
+        "Learning a new behaviour by watching someone else do it",
+        "Keeping internal conditions such as temperature and fluid levels within a stable range",
+        "Storing a memory so it can be recalled later",
+        "Catching an emotion from the people around you"
+      ],
+      "answer": 1,
+      "explain": "Homeostasis is the body keeping its internal conditions near a set point, correcting drift through physiology (such as shivering) and behaviour (such as drinking)."
+    },
+    {
+      "id": "q2",
+      "q": "Which of these does drive-reduction theory struggle most to explain?",
+      "options": [
+        "A starving person eating",
+        "Shivering in the cold",
+        "Children exploring and playing when they are fed, warm and rested",
+        "Drinking when thirsty"
+      ],
+      "answer": 2,
+      "explain": "The other three all reduce a bodily need. Curiosity and play happen with no bodily need to fix, and can even raise tension, which a pure drive-reduction account cannot easily handle."
+    },
+    {
+      "id": "q3",
+      "q": "What was the key finding of Tay and Diener's (2011) analysis of 123 countries?",
+      "options": [
+        "Only basic needs such as food were linked to well-being",
+        "Household income explained all the links between needs and well-being",
+        "Higher needs only mattered once lower needs were fully met",
+        "Each need was linked to well-being largely independently of whether the other needs were met"
+      ],
+      "answer": 3,
+      "explain": "The needs mostly contributed separately, and the pattern held after taking income into account. That fits the content of Maslow's list but not his strict ordering."
+    },
+    {
+      "id": "q4",
+      "q": "What kind of work was Maslow's 1943 paper?",
+      "options": [
+        "A theoretical paper built from clinical observation and reasoning",
+        "A large controlled experiment",
+        "A meta-analysis of earlier studies",
+        "A brain imaging study"
+      ],
+      "answer": 0,
+      "explain": "Maslow (1943) collected no data. It proposed a theory. The data that later tested it, such as Tay and Diener's survey analysis, came decades afterwards."
+    },
+    {
+      "id": "q5",
+      "q": "In a homeostasis loop, why does putting on a jumper count as part of the same system as shivering?",
+      "options": [
+        "Both are reflexes you cannot control",
+        "Both are corrections that push body temperature back towards its set point",
+        "Both raise your arousal to an optimal level",
+        "Both are rewarded with food"
+      ],
+      "answer": 1,
+      "explain": "Homeostasis uses two kinds of correction: built-in physiology and behaviour. Shivering is automatic and the jumper is chosen, but both cancel the same drift. That is negative feedback."
+    }
+  ],
+  "written": {
+    "prompt": "Give one example from everyday life that fits Maslow's idea that lower needs come first, and one example that contradicts a strict ordering. Then explain what Tay and Diener's findings suggest about which example is more typical.",
+    "guidance": "A good answer gives a fitting example (such as someone in danger or very hungry who stops caring about status), and a contradicting one (such as someone who goes without food or safety to stay with their group, or a struggling person whose friendships still lift their mood). It then says that Tay and Diener found each need was linked to well-being largely independently of the others across 123 countries, so the content of Maslow's list holds up better than the strict order, and that the hierarchy is a rough guide rather than a rule."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is homeostasis?", "back": "The body keeping internal conditions (temperature, blood sugar, fluid) near a set point, correcting any drift." },
+    { "id": "c2", "front": "What is negative feedback?", "back": "A change triggers a response that cancels the change, pushing a value back towards its set point, like a thermostat." },
+    { "id": "c3", "front": "In Hull's theory, what is a drive?", "back": "An internal tension created by a bodily need, which pushes you to act. Actions that reduce it are reinforced." },
+    { "id": "c4", "front": "What kind of behaviour is hardest for drive-reduction theory to explain?", "back": "Curiosity, play and thrill-seeking, which serve no bodily need and can raise tension." },
+    { "id": "c5", "front": "What is optimal arousal?", "back": "The idea that people seek a moderate level of stimulation, not the lowest possible." },
+    { "id": "c6", "front": "What is incentive motivation?", "back": "Being pulled by attractive goals in the world, not only pushed by inner needs." },
+    { "id": "c7", "front": "Name Maslow's five levels of need, bottom first.", "back": "Physiological, safety, belonging and love, esteem, self-actualisation." },
+    { "id": "c8", "front": "What did Tay and Diener (2011) analyse, and what did they find about the order of needs?", "back": "Need fulfilment and well-being in 123 countries. Each need's link to well-being was largely independent of the others, so a strict order is not supported." },
+    { "id": "c9", "front": "Did Maslow draw his hierarchy as a pyramid?", "back": "No. Bridgman and colleagues (2019) found no pyramid in his writings; it is a later illustration." }
+  ],
+  "reflection": "Think of a time you went without something basic, such as sleep, food or comfort, for the sake of friendship, respect or a goal you cared about. What does that tell you about how your own needs are ordered, if they are ordered at all?",
+  "deeper": [
+    { "kind": "Paper", "title": "Tay and Diener (2011), Needs and subjective well-being around the world", "url": "https://doi.org/10.1037/a0023779", "why": "A real test of Maslow-style needs with data from 123 countries." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 10", "url": "https://openstax.org/books/psychology-2e/pages/10-introduction", "why": "A free textbook chapter covering drives, arousal and Maslow." },
+    { "kind": "Lecture", "title": "Crash Course Psychology #17, The power of motivation", "url": "https://thecrashcourse.com/courses/the-power-of-motivation-crash-course-psychology-17/", "why": "A short general video on theories of motivation. The page says it covers four theories but does not name them, and a playable video could not be confirmed from the page. No university lecture on drives and Maslow was found." }
+  ]
+}

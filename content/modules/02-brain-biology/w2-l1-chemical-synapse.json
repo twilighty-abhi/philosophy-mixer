@@ -1,0 +1,60 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What directly triggers vesicles to release transmitter at the axon terminal?",
+      "options": ["Sodium entering the terminal", "Calcium entering the terminal", "Potassium leaving the terminal", "Glucose arriving from the blood"],
+      "answer": 1,
+      "explain": "The spike opens voltage-gated calcium channels, and calcium entry triggers vesicle fusion. Sodium drives the spike itself, which makes it the tempting wrong answer."
+    },
+    {
+      "id": "q2",
+      "q": "How is the chemical signal at a synapse ended?",
+      "options": ["The receptors are destroyed after each use", "Myelin absorbs the transmitter", "The transmitter simply drifts away and nothing else is needed", "The transmitter is taken back up or broken down by enzymes"],
+      "answer": 3,
+      "explain": "Reuptake into the terminal or nearby glia, or breakdown by enzymes, clears the transmitter. Drifting away contributes, but active removal is what reliably ends the message."
+    },
+    {
+      "id": "q3",
+      "q": "What is an IPSP?",
+      "options": ["A small voltage change that makes the receiving neuron less likely to fire", "A small voltage change that guarantees the receiving neuron will fire", "A full spike in the receiving neuron", "A vesicle full of inhibitory transmitter"],
+      "answer": 0,
+      "explain": "An inhibitory postsynaptic potential pushes the voltage away from threshold, often by letting chloride in or potassium out. It makes firing less likely, not impossible."
+    },
+    {
+      "id": "q4",
+      "q": "Why does a chemical synapse add a delay of around half a millisecond?",
+      "options": ["The cleft is very wide, so molecules take a long time to cross", "The axon terminal has no myelin", "Several steps are needed: calcium entry, vesicle fusion, diffusion and receptor binding", "Ions move slowly inside the terminal"],
+      "answer": 2,
+      "explain": "The cleft is only about 20 to 40 nanometres wide. The time goes on the chain of chemical steps between the spike arriving and the receptors responding."
+    },
+    {
+      "id": "q5",
+      "q": "Three excitatory inputs arrive one after another, 1.5 milliseconds apart, at the same synapse. Together they reach threshold, though none would alone. What is this called?",
+      "options": ["Spatial summation", "Temporal summation", "Quantal release", "Co-transmission"],
+      "answer": 1,
+      "explain": "Temporal summation: inputs arriving in quick succession add up before each has faded. Spatial summation is inputs at different places at the same time."
+    }
+  ],
+  "written": {
+    "prompt": "In four or five sentences, explain how a neuron can \"decide\" to fire without any single synapse being in charge.",
+    "guidance": "A good answer says that each synapse produces only a tiny EPSP or IPSP (typically well under a millivolt); that the neuron adds these up across its dendrites (spatial summation) and over short spans of time (temporal summation); that inputs far from the cell body fade more; that inhibitory inputs subtract from excitatory ones; and that the neuron fires only when the total at the axon initial segment reaches threshold. So the decision emerges from the pattern and timing of many inputs, not from one."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the synaptic cleft?", "back": "The gap between the presynaptic and postsynaptic cells at a chemical synapse, about 20 to 40 nanometres wide." },
+    { "id": "c2", "front": "What does calcium do at the axon terminal?", "back": "Its entry triggers vesicles to fuse with the membrane and release transmitter." },
+    { "id": "c3", "front": "What are quanta, in synaptic transmission?", "back": "Packets of transmitter, each the contents of one vesicle (Katz and colleagues)." },
+    { "id": "c4", "front": "What is reuptake?", "back": "Removal of transmitter from the cleft back into the terminal or nearby glia." },
+    { "id": "c5", "front": "What are EPSPs and IPSPs?", "back": "Small voltage changes in the receiving cell that push it towards (EPSP) or away from (IPSP) firing." },
+    { "id": "c6", "front": "What is temporal summation?", "back": "Inputs arriving in quick succession adding together before each has faded." },
+    { "id": "c7", "front": "What is an electrical synapse?", "back": "A direct link between cells through gap junctions (a gap of about 3.5 nm). Faster, good for synchrony, less flexible." },
+    { "id": "c8", "front": "Who showed chemical transmission with two frog hearts, and when?", "back": "Otto Loewi, 1921. Henry Dale identified the chemical as acetylcholine; they shared the 1936 Nobel Prize." },
+    { "id": "c9", "front": "About how long is the synaptic delay at the frog nerve-muscle junction?", "back": "About 0.5 milliseconds at 20 degrees Celsius (Katz and Miledi); it varies with temperature and synapse type." }
+  ],
+  "reflection": "A neuron fires only when enough small pushes arrive together, and inhibition can cancel them. Think of a decision you made recently. Was it one big reason, or many small pushes and pulls adding up until you crossed a line?",
+  "deeper": [
+    { "kind": "Paper", "title": "Lüscher and Malenka (2012), NMDA receptor-dependent long-term potentiation and long-term depression (LTP/LTD)", "url": "https://doi.org/10.1101/cshperspect.a005710", "why": "An open review of how synapses change strength. It returns in week 4." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, 3.2 Cells of the Nervous System", "url": "https://openstax.org/books/psychology-2e/pages/3-2-cells-of-the-nervous-system", "why": "Free and beginner level, with a section on the synapse and a table of neurotransmitters." },
+    { "kind": "Lecture", "title": "Sapolsky, Stanford Human Behavioral Biology, lecture 11: Introduction to Neuroscience II", "url": "https://www.youtube.com/watch?v=uqU9lmFztOU", "why": "A general neuroscience lecture. Not watched for this course, so how much it covers synapses is unchecked." }
+  ]
+}

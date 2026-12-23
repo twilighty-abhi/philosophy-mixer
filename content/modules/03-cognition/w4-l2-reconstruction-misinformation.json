@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What does it mean to say memory is reconstructive?",
+      "options": [
+        "Memories are exact copies that can be replayed",
+        "Memories are rebuilt from stored fragments, general knowledge and expectations each time you remember",
+        "Only emotional memories can change",
+        "Memories are rebuilt only after brain injury"
+      ],
+      "answer": 1,
+      "explain": "Remembering is putting an event together again from fragments plus knowledge. That makes memory efficient, and it is also how errors creep in."
+    },
+    {
+      "id": "q2",
+      "q": "In Bartlett's War of the Ghosts study, how did the story change as British participants retold it?",
+      "options": [
+        "It became longer and more detailed",
+        "It stayed almost exactly the same",
+        "It became shorter, more familiar and more consistent with their own culture",
+        "It became more unusual and foreign"
+      ],
+      "answer": 2,
+      "explain": "Retellings shrank and shifted towards what fitted the readers' schemas, their organised knowledge of how things usually go."
+    },
+    {
+      "id": "q3",
+      "q": "In Loftus and Palmer's second experiment, why was the broken-glass question more telling than the speed estimates?",
+      "options": [
+        "Because it showed the wording went along with people reporting a detail that was never in the film, a week later",
+        "Because broken glass is easier to remember than speed",
+        "Because the speed estimates were all the same",
+        "Because it was asked immediately after the film"
+      ],
+      "answer": 0,
+      "explain": "A speed estimate could simply be tuned to the wording of the question. Reporting non-existent broken glass a week later suggests the word affected what people believed they had seen."
+    },
+    {
+      "id": "q4",
+      "q": "In the DRM procedure, what is the critical lure?",
+      "options": [
+        "The first word on each list",
+        "An unrelated word added to the test to check attention",
+        "A word strongly related to every word on the list that was never shown",
+        "The word people remember best"
+      ],
+      "answer": 2,
+      "explain": "Each list is built from associates of one missing word, such as bed, rest, tired and dream for \"sleep\". Many people later recall or recognise the lure."
+    },
+    {
+      "id": "q5",
+      "q": "Which statement about the misinformation effect matches the evidence?",
+      "options": [
+        "Misinformation always overwrites the original memory",
+        "Warnings reliably cancel the effect",
+        "The original memory often survives alongside the misleading detail, though the question is not fully closed",
+        "The effect only works on children"
+      ],
+      "answer": 2,
+      "explain": "The evidence leans towards coexistence: originals often remain and can sometimes be recovered. Warnings help only in limited circumstances."
+    }
+  ],
+  "written": {
+    "prompt": "In the DRM test, many people say \"sleep\" was on the list, and some are sure of it. In four or five sentences, explain why someone might be highly confident about a false memory like this, using the ideas of reconstructive memory and source monitoring.",
+    "guidance": "A good answer explains that the lure is closely linked to every list word, so it is likely to be on the person's mind during study; that memory is rebuilt from what was active at the time, not replayed; that the error is mainly a failure of source monitoring, confusing something thought of with something seen; that because the lure really was mentally present, it can feel just as familiar and vivid as studied words, which is why confidence can be high; and that this happens to almost everyone, so it is not a sign of gullibility."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is reconstructive memory?", "back": "Remembering by rebuilding an event from stored fragments, general knowledge and expectations, not replaying a recording." },
+    { "id": "c2", "front": "What is a schema?", "back": "Organised background knowledge about how things usually go, which guides understanding and memory." },
+    { "id": "c3", "front": "What did Bartlett's War of the Ghosts retellings show?", "back": "The story became shorter, more familiar and more consistent with the readers' own culture." },
+    { "id": "c4", "front": "What is the misinformation effect?", "back": "Misleading information given after an event changes what people later report about it." },
+    { "id": "c5", "front": "Loftus and Palmer (1974): mean speed estimates for 'smashed' and 'contacted'?", "back": "40.8 mph and 31.8 mph (45 students). The verb effect did not replicate cleanly later; the general misinformation effect did." },
+    { "id": "c6", "front": "Loftus and Palmer (1974): who reported broken glass a week later?", "back": "16 of 50 in the 'smashed' group, 7 of 50 for 'hit', 6 of 50 with no speed question. There was no glass." },
+    { "id": "c7", "front": "What is the DRM procedure?", "back": "Studying lists of words related to one unshown word (the critical lure), then testing whether people recall or recognise the lure." },
+    { "id": "c8", "front": "What is source monitoring?", "back": "Judging where a memory came from: seen, heard, read, imagined or from a photo." },
+    { "id": "c9", "front": "Wade and colleagues (2002): what did a doctored balloon-ride photo do?", "back": "50% of 20 adults reported a complete or partial false memory of a childhood balloon ride that never happened." }
+  ],
+  "reflection": "Think of a family story you have heard retold many times. Do you remember the event itself, or the retellings, photos and other people's versions? How could you tell the difference?",
+  "deeper": [
+    { "kind": "Paper", "title": "Roediger and McDermott (1995), Creating false memories: remembering words not presented in lists", "url": "https://doi.org/10.1037/0278-7393.21.4.803", "why": "The paper that revived the DRM method." },
+    { "kind": "Chapter", "title": "Noba Project, Eyewitness testimony and memory biases", "url": "https://nobaproject.com/modules/eyewitness-testimony-and-memory-biases", "why": "A free, readable chapter on misinformation and memory errors." },
+    { "kind": "Video", "title": "Elizabeth Loftus, The fiction of memory (TEDGlobal 2013)", "url": "https://www.ted.com/talks/elizabeth_loftus_the_fiction_of_memory", "why": "A general-interest talk on false memories by the researcher behind the misinformation work. It is not a walkthrough of this lesson's studies." }
+  ]
+}

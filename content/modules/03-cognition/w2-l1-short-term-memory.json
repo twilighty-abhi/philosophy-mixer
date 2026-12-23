@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What are the three stores in Atkinson and Shiffrin's modal model?",
+      "options": [
+        "Encoding, storage and retrieval",
+        "Conscious, subconscious and unconscious",
+        "Sensory register, short-term store and long-term store",
+        "Visual, auditory and touch memory"
+      ],
+      "answer": 2,
+      "explain": "The modal model has a brief sensory register, a small short-term store and a long-term store. Encoding, storage and retrieval are processes, not stores."
+    },
+    {
+      "id": "q2",
+      "q": "In the Brown-Peterson task, why do people count backwards after seeing the letters?",
+      "options": [
+        "To stop them rehearsing the letters",
+        "To make the task more interesting",
+        "To test their arithmetic",
+        "To help the letters move into long-term memory"
+      ],
+      "answer": 0,
+      "explain": "Counting backwards fills the mind so the letters cannot be repeated. That shows how fast unrehearsed information is lost: recall fell to about .08 to .15 after 15 to 18 seconds."
+    },
+    {
+      "id": "q3",
+      "q": "What is a chunk?",
+      "options": [
+        "Exactly one digit or letter",
+        "Any group of seven items",
+        "A method of repeating information aloud",
+        "A meaningful unit that can bundle several items together"
+      ],
+      "answer": 3,
+      "explain": "A chunk is a meaningful unit, such as a familiar word, acronym or date. FBI is three letters but one chunk for someone who knows it."
+    },
+    {
+      "id": "q4",
+      "q": "Chess masters recalled real game positions far better than novices, but not random positions. What does this show?",
+      "options": [
+        "Masters have a larger short-term memory than other people",
+        "Their advantage comes from recognising familiar patterns, stored in long-term memory, as chunks",
+        "Random positions are harder for everyone to see",
+        "Novices did not try as hard"
+      ],
+      "answer": 1,
+      "explain": "With random boards all players recalled only about 3 or 4 pieces. The masters' edge depends on familiar patterns, which random boards do not contain."
+    },
+    {
+      "id": "q5",
+      "q": "Cowan put the capacity of short-term memory at about four chunks, lower than Miller's seven. What best explains the difference?",
+      "options": [
+        "Cowan tested younger people",
+        "Miller's figure included the help of rehearsal and chunking; Cowan looked at tasks where those were blocked",
+        "Cowan's studies used pictures instead of words",
+        "Miller made an arithmetic error"
+      ],
+      "answer": 1,
+      "explain": "The two estimates measure different things. Seven reflects everyday tasks with strategies; about four reflects the underlying limit once strategies are removed."
+    }
+  ],
+  "written": {
+    "prompt": "Miller said about seven, Cowan says about four. Explain in four or five sentences why both numbers can be real findings, and what the chess studies add to the story.",
+    "guidance": "A good answer says that Miller's figure came from a review of ordinary tasks where people use rehearsal and chunking; that Cowan looked at tasks where those strategies were blocked and found about three to five chunks; that the unit in both cases is the chunk, not the single item; and that the chess studies show chunk size depends on knowledge in long-term memory, since masters' advantage disappeared with random positions. A strong answer notes that Cowan called seven a rough estimate."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is short-term memory?", "back": "The temporary holding of a small amount of information over a few seconds." },
+    { "id": "c2", "front": "Who proposed the modal (multi-store) model, and when?", "back": "Atkinson and Shiffrin, 1968." },
+    { "id": "c3", "front": "What did the Brown-Peterson task show?", "back": "Without rehearsal, even three letters are mostly forgotten within about 18 seconds (about .08 to .15 correct at 15 to 18 seconds)." },
+    { "id": "c4", "front": "What is a chunk?", "back": "A meaningful unit that can bundle several items, such as a familiar acronym or date." },
+    { "id": "c5", "front": "What capacity did Cowan (2001) propose for short-term memory?", "back": "About three to five chunks, averaging about four, when rehearsal and chunking are blocked." },
+    { "id": "c6", "front": "How did chess masters do at recalling random piece placements?", "back": "No better than novices: about 3 or 4 pieces for every group." },
+    { "id": "c7", "front": "What is the primacy effect?", "back": "Better recall for the first items in a list." },
+    { "id": "c8", "front": "What is the recency effect?", "back": "Better recall for the last items in a list, usually linked to short-term holding." },
+    { "id": "c9", "front": "What are the two main explanations of short-term forgetting?", "back": "Decay (fading with time) and interference (similar items getting in the way). Which dominates is still argued." }
+  ],
+  "reflection": "Think of something you often have to hold in mind for a few seconds, such as a code, a name or a list of tasks. How could you turn it into fewer, bigger chunks using something you already know?",
+  "deeper": [
+    { "kind": "Paper", "title": "Cowan (2001), The magical number 4 in short-term memory", "url": "https://doi.org/10.1017/S0140525X01003922", "why": "The modern case for a limit of about four chunks." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 8: Memory", "url": "https://openstax.org/books/psychology-2e/pages/8-introduction", "why": "A free textbook chapter covering how memory functions." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC, Lecture 10: Memory I", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/memory-i/", "why": "A good fit: it covers short-term memory capacity and retention, long-term memory and interference." }
+  ]
+}

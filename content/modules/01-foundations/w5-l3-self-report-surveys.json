@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "In Loftus and Palmer's second experiment, what did the word 'smashed' change a week later?",
+      "options": [
+        "Nothing; the effect had worn off",
+        "People in the 'smashed' group were more likely to report seeing broken glass that was not in the film",
+        "People in the 'smashed' group remembered the film more accurately",
+        "People in the 'hit' group reported more broken glass"
+      ],
+      "answer": 1,
+      "explain": "16 of 50 in the 'smashed' group said yes to broken glass, against 7 of 50 for 'hit' and 6 of 50 in the control group. There was no broken glass in the film."
+    },
+    {
+      "id": "q2",
+      "q": "What is the fairest summary of the replication status of Loftus and Palmer's verb effect?",
+      "options": [
+        "Fully replicated many times with the same size of effect",
+        "Shown to be fraud",
+        "Mixed: misinformation effects in general are well established, but later attempts at this specific verb effect found much smaller effects",
+        "Never tested again"
+      ],
+      "answer": 2,
+      "explain": "Four later attempts found effects of d 0.07 to 0.22 against about 0.40 originally, with one reversed. The broader misinformation effect is still well supported."
+    },
+    {
+      "id": "q3",
+      "q": "A survey asks: 'Don't you agree that the new park has improved the neighbourhood?' What is wrong with it?",
+      "options": [
+        "It is a leading question that hints at the expected answer",
+        "It is double-barrelled",
+        "It uses a ratio scale",
+        "Nothing; it is a neutral question"
+      ],
+      "answer": 0,
+      "explain": "'Don't you agree...' pushes people towards yes. A neutral version would be: 'How, if at all, has the new park changed the neighbourhood?' with balanced options."
+    },
+    {
+      "id": "q4",
+      "q": "Someone answers 'agree' to both 'I am very organised' and 'I am often disorganised'. This most likely reflects:",
+      "options": [
+        "Social desirability",
+        "A wording effect",
+        "Strong introspective access",
+        "Acquiescence or careless responding"
+      ],
+      "answer": 3,
+      "explain": "Agreeing with two opposite statements suggests a habit of agreeing, or not reading carefully. Reverse-worded items like these are how questionnaires catch it."
+    },
+    {
+      "id": "q5",
+      "q": "What did Nisbett and Wilson (1977) argue?",
+      "options": [
+        "People deliberately lie about their reasons",
+        "People can always report the causes of their own behaviour accurately",
+        "People often cannot accurately report what caused their behaviour, and instead give plausible-sounding reasons",
+        "Self-report is useless for every purpose"
+      ],
+      "answer": 2,
+      "explain": "The argument is about limited access to causes, not about lying, and not about all self-report. People often report states and outcomes better than the causes behind them."
+    }
+  ],
+  "written": {
+    "prompt": "Rewrite this survey question so that it is neutral, and explain each change you made: \"Don't you agree that homework is a waste of time and causes stress?\"",
+    "guidance": "A good answer removes the leading 'Don't you agree', which pushes towards yes; splits the double-barrelled question into two (one about usefulness, one about stress), since someone may think homework is useful but stressful; uses neutral wording such as 'How useful, if at all, do you find homework?' and 'How much stress, if any, does homework cause you?'; and offers balanced, fully labelled answer options. A strong answer adds that the order of questions and the range of options could also shape the answers, so the survey should be piloted."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is self-report?", "back": "Data from people describing their own feelings, behaviour or experience, through questionnaires, interviews or diaries." },
+    { "id": "c2", "front": "Loftus and Palmer (1974): what did the verb do?", "back": "'Smashed' produced higher speed estimates (40.8 mph) than 'hit' (34.0 mph), and more false reports of broken glass a week later." },
+    { "id": "c3", "front": "Schwarz (1999): how do respondents treat a survey question?", "back": "As part of a conversation: they infer what is meant from the wording, response options, question order and what was asked before." },
+    { "id": "c4", "front": "What is social desirability bias?", "back": "Answering in ways that make you look good, especially on sensitive topics." },
+    { "id": "c5", "front": "What is acquiescence?", "back": "A tendency to agree with statements regardless of what they say." },
+    { "id": "c6", "front": "Why do questionnaires include reverse-worded items?", "back": "To catch acquiescence and careless responding: agreeing with two opposite statements is a warning sign." },
+    { "id": "c7", "front": "What did Nisbett and Wilson (1977) argue?", "back": "People often cannot accurately report the causes of their own behaviour; they give plausible reasons based on general beliefs." },
+    { "id": "c8", "front": "What is a double-barrelled question?", "back": "One question that asks about two things at once, such as 'Is your manager fair and supportive?'" },
+    { "id": "c9", "front": "What is experience sampling?", "back": "Prompting people at random times during the day to report what they are experiencing right then, to reduce memory distortion." }
+  ],
+  "reflection": "Think of a recent choice you made, such as something you bought or a plan you chose. Write down why you made it. Then ask: which of those reasons could you actually check, and which might be a plausible story you told yourself afterwards?",
+  "deeper": [
+    { "kind": "Paper", "title": "Schwarz (1999), Self-reports: how the questions shape the answers", "url": "https://doi.org/10.1037/0003-066X.54.2.93", "why": "A clear review of how wording, answer scales and question order change what people report." },
+    { "kind": "Text", "title": "Noba Project, Research designs", "url": "https://nobaproject.com/modules/research-designs", "why": "A free overview of research designs. Its survey sections were not confirmed." },
+    { "kind": "Video", "title": "Crash Course Psychology #2: Psychological Research", "url": "https://thecrashcourse.com/courses/psychological-research-crash-course-psychology-2/", "why": "Mentions surveys and interviews; a partial fit. No free lecture on self-report, survey wording or Nisbett and Wilson was found." }
+  ]
+}

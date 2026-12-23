@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which is the best definition of psychology?",
+      "options": [
+        "The study of mental illness and its treatment",
+        "The study of the brain and nervous system",
+        "The scientific study of mind and behaviour",
+        "The study of people's opinions about each other"
+      ],
+      "answer": 2,
+      "explain": "Psychology covers both mental processes and observable behaviour, and the key word is scientific: claims are tested against observation. Mental illness is one topic within it, and the brain alone is neuroscience."
+    },
+    {
+      "id": "q2",
+      "q": "What is the main weakness of folk psychology?",
+      "options": [
+        "It is usually wrong",
+        "Its explanations are not checked, so they can feel certain and still be wrong",
+        "It ignores beliefs and desires",
+        "It was invented by philosophers"
+      ],
+      "answer": 1,
+      "explain": "Folk psychology is often right and very useful. The problem is that nobody tests it, so confident explanations can be mistaken without anyone noticing."
+    },
+    {
+      "id": "q3",
+      "q": "Why did Helmholtz's 1850 measurement matter for psychology?",
+      "options": [
+        "It showed nerve signals take a finite, measurable time, so mental events could be timed",
+        "It proved that the mind is located in the brain",
+        "It gave the exact speed of thought, which is still used today",
+        "It showed that nerve signals are instant"
+      ],
+      "answer": 0,
+      "explain": "Many had assumed nerve signals were instant. Showing they take measurable time opened the door to timing mental processes. His actual figure (about 60 metres per second) was later revised to roughly 26 to 34."
+    },
+    {
+      "id": "q4",
+      "q": "In Donders's subtraction method, what is subtracted from what?",
+      "options": [
+        "Choice reaction time is subtracted from nerve conduction time",
+        "Simple reaction time is subtracted from choice reaction time, to estimate the time of a decision",
+        "The time to see a signal is subtracted from the time to hear it",
+        "Younger people's times are subtracted from older people's"
+      ],
+      "answer": 1,
+      "explain": "Both tasks include seeing and moving; only the choice task adds a decision. The difference is taken as the time that decision takes, which assumes the other steps stay the same."
+    },
+    {
+      "id": "q5",
+      "q": "Why does this lesson say to treat dates like 1879 as \"handles\"?",
+      "options": [
+        "Because historians have shown all early dates are wrong",
+        "Because history is often tidied up afterwards into neat founders and turning points",
+        "Because dates are not important in science",
+        "Because psychology has no history before 1950"
+      ],
+      "answer": 1,
+      "explain": "Dates help you remember, but textbook stories pick convenient milestones. Leahey's 1992 paper argues that the dramatic turning points are partly myths told in hindsight."
+    }
+  ],
+  "written": {
+    "prompt": "Pick a confident everyday belief about people (for example \"opposites attract\" or \"people who talk fast are lying\"). In four or five sentences, explain why such a belief might be wrong even if it feels obviously true, and describe how psychology could check it.",
+    "guidance": "A good answer names the belief as folk psychology: useful but unchecked. It notes that common sense often has an opposite saying, and that a belief can feel certain without being tested. It then describes a check that rests on observation, such as collecting data on many couples or recording real conversations, rather than on argument or personal examples. Strong answers say what result would show the belief was wrong."
+  },
+  "cards": [
+    { "id": "c1", "front": "Define psychology.", "back": "The scientific study of mind and behaviour." },
+    { "id": "c2", "front": "What is folk psychology?", "back": "The everyday theory that people act because of their beliefs and desires. Useful, often right, but unchecked." },
+    { "id": "c3", "front": "Psychiatrist versus clinical psychologist?", "back": "A psychiatrist is a medical doctor who can usually prescribe. A clinical psychologist is trained in psychological science and therapy, not medicine." },
+    { "id": "c4", "front": "What is the mind-body problem, and what was Descartes's answer?", "back": "How mental states relate to the physical body. Descartes (1600s) argued mind and body are different substances that interact." },
+    { "id": "c5", "front": "What did Helmholtz show in 1850?", "back": "Nerve signals have a finite, measurable speed (first estimate about 60 m/s in humans, later about 26 to 34 m/s)." },
+    { "id": "c6", "front": "What is psychophysics, and whose 1860 book is linked to it?", "back": "The measurement of how physical stimuli relate to the sensations they cause. Fechner's Elemente der Psychophysik." },
+    { "id": "c7", "front": "What is Donders's subtraction method (1868)?", "back": "Subtract simple reaction time from choice reaction time to estimate how long the added mental step (the decision) takes." },
+    { "id": "c8", "front": "About how fast is simple visual reaction time in adults, according to Woods and colleagues (2015)?", "back": "About 231 ms on average (about 213 ms after correcting for equipment delay), rising about 0.55 ms per year of age." },
+    { "id": "c9", "front": "Why be careful with neat \"revolution\" stories in psychology's history?", "back": "Tidy founders and turning points are often added in hindsight (Leahey 1992, \"The mythical revolutions of American psychology\")." }
+  ],
+  "reflection": "Think of one confident belief you hold about why people behave as they do, perhaps about yourself. Where did it come from: your own experience, a saying, a friend? What would you need to see to change your mind about it?",
+  "deeper": [
+    { "kind": "Paper", "title": "Woods and colleagues (2015), Factors influencing the latency of simple reaction time", "url": "https://doi.org/10.3389/fnhum.2015.00131", "why": "A modern, open-access look at the classic measurement you just tried on yourself." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 1: Introduction to psychology", "url": "https://openstax.org/books/psychology-2e/pages/1-introduction", "why": "A free, clear overview of what psychology is." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC, Science and Research (Gabrieli)", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/science-research/", "why": "Includes sections on folk psychology versus scientific psychology. No free lecture was found that covers Helmholtz, Fechner and Donders." },
+    { "kind": "Lecture", "title": "Open Yale PSYC 110, lecture 2: This Is Your Brain", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-2", "why": "Opens with the brain, the mind and dualism, the mind-body question from this lesson." }
+  ]
+}

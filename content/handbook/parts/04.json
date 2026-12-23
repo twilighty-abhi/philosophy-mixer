@@ -1,0 +1,2687 @@
+[
+ {
+  "id": "heuristic",
+  "name": "Heuristic",
+  "aka": [
+   "rule of thumb",
+   "mental shortcut"
+  ],
+  "kind": "heuristic",
+  "category": "judgment-probability",
+  "oneLine": "A mental rule of thumb that swaps a hard question for an easier one.",
+  "explanation": "A heuristic is a quick rule your mind uses when you cannot work something out in full. Instead of asking 'how likely is this?', you ask an easier question such as 'how similar is it to a typical case?' or 'how easily can I think of examples?'. The 1974 Tversky and Kahneman paper argued that people judge under uncertainty this way. Heuristics are fast, cheap and usually decent, which is why we keep using them. Their errors are systematic: because the shortcut leans on the same cue each time, the mistakes push in the same direction every time instead of cancelling out like random slips.",
+  "example": "Asked whether a stranger is more likely to be a nurse or a lawyer, you picture a typical nurse and a typical lawyer and go with whichever the stranger resembles.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "This is a general concept, not one finding. The evidence differs heuristic by heuristic, so see each entry."
+  },
+  "watchFor": "Notice when an answer arrives instantly and feels certain. Ask which easier question you may have answered instead.",
+  "origin": "Described in the 1974 paper by Tversky and Kahneman, 'Judgment under uncertainty: heuristics and biases'.",
+  "related": [
+   "heuristics-and-biases-programme",
+   "representativeness-heuristic",
+   "availability-heuristic",
+   "anchoring",
+   "fast-and-frugal-heuristics"
+  ],
+  "seeAlso": [
+   "attribute substitution"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w1-l1-three-shortcuts",
+   "04-judgment-decisions/w3-l1-bounded-rationality"
+  ]
+ },
+ {
+  "id": "heuristics-and-biases-programme",
+  "name": "Heuristics-and-biases programme",
+  "aka": [
+   "heuristics and biases approach"
+  ],
+  "kind": "theory",
+  "category": "judgment-probability",
+  "oneLine": "The research tradition that explains judgment errors as the predictable side effects of mental shortcuts, measured against a standard such as probability theory.",
+  "explanation": "This programme, started by Tversky and Kahneman, compares what people do with a norm, usually probability theory or logic. A departure from the norm is counted as a bias. The aim is not to call people stupid. The shortcuts are useful, but they leave a pattern of errors that reveals how the mind works. Critics, mainly Gigerenzer, argue that the norms are chosen too narrowly, that the shortcut labels are too vague to test, and that the format of a problem matters a lot. Both sides agree that judgment is often good but fallible and that presentation changes answers. They disagree on how much it matters and what theory explains it.",
+  "example": "A questionnaire asks which of two statements about a woman is more probable. Picking the one that breaks the rules of probability is recorded as a bias.",
+  "evidence": {
+   "status": "mixed",
+   "note": "The library treats the broad package as mixed. Some results hold up strongly, such as numeric anchoring, while others are disputed, such as the conjunction fallacy and base-rate neglect."
+  },
+  "counter": "Present problems in natural frequencies and check whether the standard used to mark an answer wrong really fits the task.",
+  "origin": "Tversky and Kahneman, 1974 paper in Science.",
+  "related": [
+   "heuristic",
+   "gigerenzers-critique",
+   "natural-frequencies",
+   "ecological-rationality"
+  ],
+  "seeAlso": [
+   "dual-process theory"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w1-l1-three-shortcuts",
+   "04-judgment-decisions/w1-l2-biases-catalogue",
+   "04-judgment-decisions/w1-l3-are-biases-real"
+  ]
+ },
+ {
+  "id": "representativeness-heuristic",
+  "name": "Representativeness heuristic",
+  "aka": [
+   "judging by similarity"
+  ],
+  "kind": "heuristic",
+  "category": "judgment-probability",
+  "oneLine": "Judging how likely something belongs to a category by how much it resembles a typical member.",
+  "explanation": "When you ask 'is Steve a librarian?', you may compare Steve with your picture of a typical librarian. He is shy and tidy, so he fits, and you say yes. The trap is that similarity ignores how many people are in each group. There are far more farmers than librarians, so a shy, tidy man is still more likely to be a farmer. The same habit leads people to expect small samples to look just like the population they came from. Representativeness is the usual explanation for base-rate neglect, the conjunction fallacy and the law of small numbers.",
+  "example": "A friend is quiet and loves books, so you guess she studies philosophy, even though far more students study business.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "The library gives the broad heuristics-and-biases package as mixed and records no separate replication test for this heuristic alone. Gigerenzer argues the label is too vague to predict anything."
+  },
+  "watchFor": "If you find yourself saying 'he seems like the type', stop and ask how common that type is.",
+  "counter": "Ask for the base rate first, and think in counts of people instead of in stories.",
+  "related": [
+   "base-rate-neglect",
+   "conjunction-fallacy",
+   "law-of-small-numbers",
+   "heuristic"
+  ],
+  "seeAlso": [
+   "stereotyping"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w1-l1-three-shortcuts",
+   "04-judgment-decisions/w1-l2-biases-catalogue",
+   "04-judgment-decisions/w1-l3-are-biases-real",
+   "04-judgment-decisions/w5-l3-randomness-hot-hand"
+  ]
+ },
+ {
+  "id": "availability-heuristic",
+  "name": "Availability heuristic",
+  "aka": [
+   "availability bias"
+  ],
+  "kind": "heuristic",
+  "category": "judgment-probability",
+  "oneLine": "Judging how common or likely something is by how easily examples come to mind.",
+  "explanation": "If examples of something come to mind quickly, you assume it must be common. Ease of recall is often a fair clue to frequency, which is why the shortcut survives. It fails when memory is shaped by drama or media coverage. Plane crashes feel common because they are vivid and heavily reported. In the 1973 letter study, most people said words starting with K are more common than words with K as the third letter, but the reverse is true, because starting-letter words are easier to retrieve. Later work shows the effect depends on whether people read the felt ease as informative, so a reason to distrust it weakens the effect.",
+  "example": "After a news story about a burglary on your street, you feel burglary is far more likely than the statistics suggest.",
+  "evidence": {
+   "status": "mixed",
+   "note": "The library marks this as mixed. The idea that ease of retrieval drives judgments has support, but it depends on how the ease is read, and no large preregistered replication was confirmed."
+  },
+  "watchFor": "Ask whether the examples in your head come from vivid stories rather than from counts.",
+  "counter": "Look up actual figures, and remember that ease of recall can be misleading when coverage is dramatic.",
+  "origin": "Tversky and Kahneman, 1973.",
+  "related": [
+   "affect-heuristic",
+   "representativeness-heuristic",
+   "overestimating-rare-causes-of-death",
+   "heuristic"
+  ],
+  "seeAlso": [
+   "recall fluency",
+   "media effects on risk perception"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w1-l1-three-shortcuts",
+   "04-judgment-decisions/w5-l2-risk-perception-affect"
+  ]
+ },
+ {
+  "id": "anchoring",
+  "name": "Anchoring",
+  "aka": [
+   "anchoring and adjustment",
+   "anchoring effect",
+   "rigged wheel experiment"
+  ],
+  "kind": "bias",
+  "category": "judgment-probability",
+  "oneLine": "Estimates get pulled toward a number you have just seen, even a random one.",
+  "explanation": "When you estimate a quantity, a number in your head acts like a starting post, and you adjust away from it, usually not far enough. In the classic wheel study, people who saw a wheel stop on 10 or 65 then estimated the percentage of African countries in the UN. Median answers were 25 and 45, and paying for accuracy did not remove the effect. Epley and Gilovich say that when you make up your own start point, you adjust but stop early. When someone else supplies the anchor, it may work by making anchor-consistent facts easier to think of. Current reviews treat anchoring as a family of mechanisms.",
+  "example": "A shop shows a jacket 'was 200, now 120', and 120 suddenly feels cheap, though you had no idea what it was worth.",
+  "evidence": {
+   "status": "replicated",
+   "note": "Many Labs 1 replicated four anchoring items in 36 samples, all in the expected direction, with weighted d from 1.17 to 2.42. Open questions concern the mechanism, not whether it happens.",
+   "findingId": "anchoring"
+  },
+  "watchFor": "Before you answer a number question, ask what figure you have just been shown and whether it has any real link to the answer.",
+  "counter": "Warnings did not remove the effect in the studies in the library. Generating your own estimate before seeing offers helps you notice the pull.",
+  "origin": "Tversky and Kahneman, 1974. Anchoring index by Jacowitz and Kahneman, 1995.",
+  "related": [
+   "incidental-anchoring",
+   "heuristic",
+   "availability-heuristic"
+  ],
+  "seeAlso": [
+   "priming",
+   "negotiation anchors"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w1-l1-three-shortcuts",
+   "04-judgment-decisions/w6-l2-boosts-debiasing"
+  ]
+ },
+ {
+  "id": "incidental-anchoring",
+  "name": "Incidental anchoring",
+  "aka": [
+   "environmental anchors"
+  ],
+  "kind": "effect",
+  "category": "judgment-probability",
+  "oneLine": "The claim that an irrelevant number in your surroundings, not given as a question, shifts your later estimates.",
+  "explanation": "Ordinary anchoring uses an explicit number put to the person as part of a question. Incidental anchoring says that numbers merely lying around, such as the digits in a phone model name, can bias later estimates too. Critcher and Gilovich reported this in 2008 with 207 participants (d = 0.30), using a phone called P97 versus P17. Many Labs 2 ran the test again with an aggregate of 6,826 people and found a tiny effect (d = 0.04, 95% CI 0.01 to 0.09). So strong evidence applies to explicit numeric anchors, not to numbers floating in the background.",
+  "example": "You glance at a street number, then guess the price of a sofa. The claim was that the number tugs your guess. The best test says it barely does.",
+  "evidence": {
+   "status": "failed",
+   "note": "Many Labs 2 did not reproduce the original phone-name anchor result (d = 0.04 against 0.30). The library gives no row for it in the replication file."
+  },
+  "related": [
+   "anchoring"
+  ],
+  "seeAlso": [
+   "priming effects",
+   "Many Labs"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w1-l1-three-shortcuts"
+  ]
+ },
+ {
+  "id": "base-rate-neglect",
+  "name": "Base-rate neglect",
+  "aka": [
+   "base-rate fallacy",
+   "cab problem"
+  ],
+  "kind": "fallacy",
+  "category": "judgment-probability",
+  "oneLine": "Letting vivid details of a case override how common the thing is in general.",
+  "explanation": "A base rate is how common something is in the relevant population before you look at the specific case. Base-rate neglect is ignoring it. In the cab problem, 85% of cabs are green and 15% blue. A witness who is right 80% of the time says the cab was blue. The true chance it was blue is about 41%, since out of 29 'blue' calls in a group of 100 cabs only 12 are right. People are reported to say about 80%, though the library did not confirm that figure. The error is smaller when the base rate seems causally relevant, and much smaller when information comes as natural frequencies.",
+  "example": "A test for a rare condition is '90% accurate'. You assume a positive result means you almost surely have it, forgetting that few people have it.",
+  "evidence": {
+   "status": "disputed",
+   "note": "Neglect shows up in classic word problems but shrinks with natural frequencies. The size of the bias is contested.",
+   "findingId": "base-rate-neglect"
+  },
+  "watchFor": "Whenever you hear 'the test is X% accurate', ask how many people actually have the condition.",
+  "counter": "Turn percentages into counts out of 100 or 1,000 people.",
+  "origin": "Kahneman and Tversky, 1973. Reviewed by Bar-Hillel, 1980.",
+  "related": [
+   "natural-frequencies",
+   "representativeness-heuristic",
+   "positive-predictive-value",
+   "bayes-rule"
+  ],
+  "seeAlso": [
+   "Bayes' theorem",
+   "prosecutor's fallacy"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w1-l1-three-shortcuts",
+   "04-judgment-decisions/w1-l2-biases-catalogue",
+   "04-judgment-decisions/w4-l1-bayes-from-scratch",
+   "04-judgment-decisions/w5-l1-natural-frequencies-medicine"
+  ]
+ },
+ {
+  "id": "conjunction-fallacy",
+  "name": "Conjunction fallacy",
+  "aka": [
+   "Linda problem"
+  ],
+  "kind": "fallacy",
+  "category": "judgment-probability",
+  "oneLine": "Judging that 'A and B' is more probable than A alone.",
+  "explanation": "Linda is 31, single, outspoken and studied philosophy. Which is more probable: she is a bank teller, or she is a bank teller active in the feminist movement? Most people pick the second, but every feminist bank teller is also a bank teller, so the chance of both can never exceed the chance of one. In the 1983 test, 85% of 142 UBC undergraduates chose the conjunction. The usual explanation is representativeness: the description fits the feminist story better. Critics note that many people read 'probable' conversationally, and wording such as 'how many of 100 people' cuts the error sharply.",
+  "example": "You say it is more likely that a man is a lawyer who plays golf than that he is a lawyer.",
+  "evidence": {
+   "status": "disputed",
+   "note": "The error is easy to produce in the classic wording. What it shows about reasoning is disputed, since wording changes and a 2021 replication found it shrinking under some conditions.",
+   "findingId": "conjunction-fallacy"
+  },
+  "watchFor": "Check whether a detailed story is being treated as more likely than a plainer one it contains.",
+  "counter": "Rephrase in frequencies: out of 100 people like this, how many are tellers, and how many of those are feminists?",
+  "origin": "Tversky and Kahneman, 1983.",
+  "related": [
+   "representativeness-heuristic",
+   "natural-frequencies",
+   "base-rate-neglect"
+  ],
+  "seeAlso": [
+   "narrative bias"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w1-l2-biases-catalogue",
+   "04-judgment-decisions/w1-l3-are-biases-real"
+  ]
+ },
+ {
+  "id": "overconfidence",
+  "name": "Overconfidence",
+  "aka": [
+   "three faces of overconfidence"
+  ],
+  "kind": "bias",
+  "category": "self-knowledge",
+  "oneLine": "Believing your judgments, skills or knowledge are better or more exact than they are.",
+  "explanation": "Moore and Healy (2008) argue that overconfidence is really three different things: overestimation, overplacement and overprecision. Overestimation is thinking you scored higher than you did. Overplacement is thinking you are better than others. Overprecision is giving too narrow a range for what you know. Overprecision is the most persistent, and overplacement flips to underplacement on hard tasks. Because they are separate, a person can show one without the others. In the library this idea reappears in forecasting, where good forecasters are those whose stated probabilities match what happens.",
+  "example": "You say you are 90% sure a meeting will finish by noon, but over many meetings that kind of statement comes true far less often.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "Moore and Healy's paper is a theory, and the library records no replication test of it. The patterns it explains are described as widely observed."
+  },
+  "watchFor": "Notice how often you say 'definitely' or give a tight range for something you could be wrong about.",
+  "counter": "Give 90% ranges for facts and check how many contain the truth; aim for about 9 of 10.",
+  "origin": "Moore and Healy, 2008.",
+  "related": [
+   "overestimation",
+   "overplacement",
+   "overprecision",
+   "calibration"
+  ],
+  "seeAlso": [
+   "Dunning-Kruger effect"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w1-l2-biases-catalogue",
+   "04-judgment-decisions/w6-l3-forecasting-expert-judgment"
+  ]
+ },
+ {
+  "id": "overestimation",
+  "name": "Overestimation",
+  "kind": "bias",
+  "category": "self-knowledge",
+  "oneLine": "Thinking you did or will do better than you really did.",
+  "explanation": "Overestimation is one of the three kinds of overconfidence. It means believing your actual score, performance or ability is higher than it is. It differs from overplacement, which compares you to other people, and from overprecision, which is about how wide your range of uncertainty is. Moore and Healy (2008) separate these because they can move in different directions. On hard tasks, people tend to overestimate their own score but still believe they are worse than others. It is one of the three separate faces of overconfidence, so a person can show it without the others.",
+  "example": "After a tough quiz you guess you got 14 right, but you got 9.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "Part of a theory paper. The library records no separate replication test."
+  },
+  "watchFor": "Compare guesses about your results with the real results afterwards.",
+  "related": [
+   "overconfidence",
+   "overplacement",
+   "overprecision"
+  ],
+  "seeAlso": [
+   "planning fallacy"
+  ],
+  "origin": "Moore and Healy, 2008.",
+  "lessons": [
+   "04-judgment-decisions/w1-l2-biases-catalogue"
+  ]
+ },
+ {
+  "id": "overplacement",
+  "name": "Overplacement",
+  "aka": [
+   "better-than-average effect"
+  ],
+  "kind": "bias",
+  "category": "self-knowledge",
+  "oneLine": "Believing you are better than other people at something.",
+  "explanation": "Overplacement is believing you rank above others, which is different from believing your score is high. Moore and Healy (2008) note that it flips to underplacement on hard tasks, when people overestimate their own score but still believe they do worse than others. This shows overconfidence is not one steady trait, since the same person can think they did well in absolute terms and badly in comparison. It is about ranking yourself against other people, so it can be wrong even when your estimate of your own score is right. That is why researchers keep it separate from the other two kinds.",
+  "example": "Most drivers in a room rate themselves as above-average drivers.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "The library describes this as a pattern explained by a theory paper and records no separate replication test."
+  },
+  "watchFor": "Be suspicious when you rank yourself above most people on easy tasks.",
+  "related": [
+   "overconfidence",
+   "overestimation",
+   "overprecision"
+  ],
+  "seeAlso": [
+   "better-than-average effect",
+   "Dunning-Kruger effect"
+  ],
+  "origin": "Moore and Healy, 2008.",
+  "lessons": [
+   "04-judgment-decisions/w1-l2-biases-catalogue"
+  ]
+ },
+ {
+  "id": "overprecision",
+  "name": "Overprecision",
+  "kind": "bias",
+  "category": "self-knowledge",
+  "oneLine": "Giving a range of possible answers that is too narrow for how much you really know.",
+  "explanation": "Overprecision means that when you give a range you are 90% sure contains the truth, it contains it much less often. It is the most persistent of the three kinds of overconfidence. It is shown by people of all kinds and is partly a feature of how we report uncertainty. A simple test is to give 90% ranges for ten facts and see how many contain the real answer. You should get about nine. Because the range is something you state, it is partly a feature of how we report uncertainty, not just arrogance.",
+  "example": "You say the Pacific Ocean covers between 30 and 40 million square miles and are 'sure' of it, and the true figure lies outside.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "The library records no separate replication test, but describes the pattern as widely observed."
+  },
+  "watchFor": "If you give a range and would be shocked to be wrong, widen it.",
+  "counter": "Check your 90% ranges against the truth over many questions to learn how wide they should be.",
+  "related": [
+   "overconfidence",
+   "calibration",
+   "overestimation"
+  ],
+  "origin": "Moore and Healy, 2008.",
+  "lessons": [
+   "04-judgment-decisions/w1-l2-biases-catalogue",
+   "04-judgment-decisions/w6-l3-forecasting-expert-judgment"
+  ]
+ },
+ {
+  "id": "hindsight-bias",
+  "name": "Hindsight bias",
+  "aka": [
+   "knew-it-all-along effect",
+   "creeping determinism"
+  ],
+  "kind": "bias",
+  "category": "judgment-probability",
+  "oneLine": "After learning an outcome, feeling that you knew it all along.",
+  "explanation": "Once you know how something turned out, the result seems obvious and you misremember your earlier forecast as closer to the truth. Fischhoff's 1975 study found that people told an outcome gave it a higher probability than people who were not told. It makes the past look more predictable than it was, which weakens learning from mistakes. It is not just a memory error: it also changes how plausible the outcome seems, even when memory is intact. Simple warnings do little, but considering reasons the outcome might have been different helps somewhat.",
+  "example": "After a team loses, you insist it was clear all week that they would.",
+  "evidence": {
+   "status": "replicated",
+   "note": "Hindsight bias is a very robust finding across many methods. It does not seem to vanish with awareness or expertise.",
+   "findingId": "hindsight-bias"
+  },
+  "watchFor": "Write your prediction down before the result so you cannot rewrite it later.",
+  "counter": "Think of reasons the outcome could have gone the other way.",
+  "origin": "Fischhoff, 1975.",
+  "related": [
+   "overconfidence",
+   "expert-political-judgment"
+  ],
+  "seeAlso": [
+   "outcome bias"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w1-l2-biases-catalogue",
+   "04-judgment-decisions/w6-l3-forecasting-expert-judgment"
+  ]
+ },
+ {
+  "id": "gigerenzers-critique",
+  "name": "Gigerenzer's critique of heuristics and biases",
+  "aka": [
+   "narrow norms and vague heuristics",
+   "how to make cognitive illusions disappear"
+  ],
+  "kind": "theory",
+  "category": "judgment-probability",
+  "oneLine": "The argument that lab 'biases' come from narrow standards, vague explanations and awkward problem formats.",
+  "explanation": "Gigerenzer (1991, 1996) made three points. First, narrow norms: one formal rule is applied without asking whether it fits the task. Second, vague heuristics: labels such as representativeness and availability can explain anything after the fact, so they are hard to test. Third, format: much of the evidence uses single-event probabilities, and errors shrink when information is given as frequencies. Kahneman and Tversky replied in 1996 that main errors survive many wording changes, that frequency judgments are also biased, and that the heuristics were process hypotheses later tested. Both sides agree that presentation matters and that people are sometimes poor with explicit probabilities.",
+  "example": "The same cancer-screening question is put in percentages, and most doctors fumble it. Put in counts, many get it right.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "This is an argument, not a single finding. Frequency formats consistently help Bayesian reasoning, but some conjunction and overconfidence effects persist."
+  },
+  "related": [
+   "heuristics-and-biases-programme",
+   "natural-frequencies",
+   "ecological-validity",
+   "ecological-rationality"
+  ],
+  "seeAlso": [
+   "Kahneman and Tversky reply"
+  ],
+  "origin": "Gigerenzer, 1991 and 1996; reply by Kahneman and Tversky, 1996.",
+  "lessons": [
+   "04-judgment-decisions/w1-l3-are-biases-real"
+  ]
+ },
+ {
+  "id": "ecological-validity",
+  "name": "Ecological validity",
+  "kind": "principle",
+  "category": "research-methods",
+  "oneLine": "Whether a result from a lab task carries over to the settings where people really decide.",
+  "explanation": "A bias seen on a questionnaire may not appear in life. Real settings often give feedback, stable cues and repeated practice, which can change which rule works. That is the main reason critics ask how much lab errors predict real-world mistakes. The library says evidence is thin for most biases. This does not make lab results useless. It means a result should be checked against the conditions in which people actually decide.",
+  "example": "People misjudge a one-off word problem, but a nurse who sees the same kind of case daily with quick feedback may judge it well.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "This is a concept used to judge studies, not an empirical finding."
+  },
+  "related": [
+   "gigerenzers-critique",
+   "ecological-rationality"
+  ],
+  "seeAlso": [
+   "external validity",
+   "WEIRD samples"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w1-l3-are-biases-real"
+  ]
+ },
+ {
+  "id": "natural-frequencies",
+  "name": "Natural frequencies",
+  "aka": [
+   "frequency formats",
+   "natural frequency format"
+  ],
+  "kind": "technique",
+  "category": "judgment-probability",
+  "oneLine": "Stating risks as counts of people, like 9 of 98, instead of percentages and conditional probabilities.",
+  "explanation": "Natural frequencies are counts you would get by sampling people, with the base rate built in. Out of 1,000 women, 10 have cancer and the test catches 9. Of the 990 without cancer, about 89 get a false alarm. So 98 test positive and 9 of them have cancer, about 9%. The same problem in conditional probabilities is far harder. Gigerenzer and Hoffrage argue the mind is better suited to counting cases. An alternative view, the nested-sets account, says the gain comes from making part and whole visible. Frequency formats help Bayesian reasoning a lot but do not remove anchoring or hindsight bias.",
+  "example": "A doctor says 'of 100 women like you with this result, about 10 have cancer' instead of quoting sensitivity and false-positive rates.",
+  "evidence": {
+   "status": "replicated",
+   "note": "McDowell and Jacobs (2017) meta-analysed 35 articles with 226 performance estimates and supported the facilitation effect, with short-menu and visual aids among the strongest moderators. The explanation for why it works is debated."
+  },
+  "counter": "Convert any percentage risk into counts out of 100 or 1,000 yourself.",
+  "origin": "Gigerenzer and Hoffrage, 1995. In their 60-student study, Bayesian answers were 46% and 50% in frequency formats against 16% and 28% in probability formats.",
+  "related": [
+   "base-rate-neglect",
+   "nested-sets-account",
+   "icon-array",
+   "positive-predictive-value",
+   "bayes-rule"
+  ],
+  "seeAlso": [
+   "risk literacy"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w1-l2-biases-catalogue",
+   "04-judgment-decisions/w1-l3-are-biases-real",
+   "04-judgment-decisions/w4-l1-bayes-from-scratch",
+   "04-judgment-decisions/w5-l1-natural-frequencies-medicine",
+   "04-judgment-decisions/w6-l2-boosts-debiasing"
+  ]
+ },
+ {
+  "id": "dual-process-theory",
+  "name": "Dual-process theory",
+  "aka": [
+   "System 1 and System 2",
+   "fast and slow thinking"
+  ],
+  "kind": "theory",
+  "category": "thinking-language",
+  "oneLine": "The view that thinking has fast, automatic operations and slow, deliberate ones.",
+  "explanation": "Dual-process theories say that some thinking is quick, automatic and low-effort, and some is slow, deliberate and effortful. The popular labels are System 1 and System 2, from Stanovich and West (2000) and popularised by Kahneman's 2011 book. The bat-and-ball puzzle shows it: 10 cents pops up and feels right, but the ball costs 5 cents. Critics say the labels mislead. They are not two brain regions, and System 1 is not simply bad. Intuition is often right and analysis can also go wrong. Whether there are two types, a continuum or many types is open.",
+  "example": "You blurt the quick answer to a puzzle, then pause and see it is wrong.",
+  "evidence": {
+   "status": "disputed",
+   "note": "The library marks Melnikoff and Bargh's critique as disputed. Evans and Stanovich defend a revised version, so what survives is a flexible idea that is hard to test."
+  },
+  "watchFor": "When an answer feels instant and certain, spend a moment checking it.",
+  "related": [
+   "default-interventionist-model",
+   "type-1-and-type-2-processes",
+   "cognitive-reflection-test",
+   "logical-intuitions"
+  ],
+  "seeAlso": [
+   "intuition",
+   "working memory"
+  ],
+  "origin": "Labels from Stanovich and West, 2000.",
+  "lessons": [
+   "04-judgment-decisions/w2-l1-system-1-system-2"
+  ]
+ },
+ {
+  "id": "default-interventionist-model",
+  "name": "Default-interventionist model",
+  "kind": "model",
+  "category": "thinking-language",
+  "oneLine": "Fast intuition supplies a default answer, and slow reasoning may check and override it.",
+  "explanation": "In this version of dual-process theory, the fast system gives an answer almost at once. The slow system may then inspect it and replace it if it fails. The slow system is lazy and often does not step in. Bago and De Neys (2017) challenged the picture with a two-response method. Many who ended up correct had already given the correct answer first, so correct reasoning does not always need slow override.",
+  "example": "On the bat-and-ball puzzle your first thought is 10 cents. If you stop to check, you override it.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "Bago and De Neys's finding that correct answers often come first has not been independently tested in the library's sources. The model itself is a framework."
+  },
+  "related": [
+   "dual-process-theory",
+   "two-response-paradigm",
+   "logical-intuitions"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w2-l1-system-1-system-2"
+  ]
+ },
+ {
+  "id": "type-1-and-type-2-processes",
+  "name": "Type 1 and Type 2 processes",
+  "kind": "model",
+  "category": "thinking-language",
+  "oneLine": "Evans and Stanovich's replacement for 'System 1 and System 2': Type 1 runs without working memory, Type 2 needs it.",
+  "explanation": "Evans and Stanovich (2013) argue that the neat 'two systems' language is misleading. They prefer Type 1 and Type 2 processes. Type 1 processes are autonomous: they run without working memory. Type 2 processes need working memory and allow hypothetical thinking. Features such as 'fast, unconscious, associative, error-prone' are typical but not defining. Melnikoff and Bargh answer that these features do not reliably go together, so the two types may be a convenient myth.",
+  "example": "Recognising a friend's face is Type 1. Working out a restaurant bill in your head, holding numbers in mind, is Type 2.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "A theory paper responding to criticisms. The library marks the wider dual-process claim as disputed."
+  },
+  "related": [
+   "dual-process-theory",
+   "default-interventionist-model"
+  ],
+  "origin": "Evans and Stanovich, 2013.",
+  "lessons": [
+   "04-judgment-decisions/w2-l1-system-1-system-2"
+  ]
+ },
+ {
+  "id": "cognitive-reflection-test",
+  "name": "Cognitive Reflection Test",
+  "aka": [
+   "CRT",
+   "bat and ball problem"
+  ],
+  "kind": "technique",
+  "category": "thinking-language",
+  "oneLine": "Three short puzzles with a tempting wrong answer, used to see whether someone stops to check an intuition.",
+  "explanation": "Frederick (2005) introduced three short puzzles where the intuitive answer is wrong. The bat and ball is one: together they cost $1.10 and the bat costs $1 more, so the ball costs 5 cents, not 10. Scores show how often a person stops to check a quick answer. Toplak, West and Stanovich (2011) found the CRT predicted performance on many heuristics-and-biases tasks beyond intelligence measures. Open questions: does it measure reflection, numeracy, or prior exposure? Item familiarity inflates scores in online samples.",
+  "example": "If you answered 10 cents to the bat and ball, you gave the typical intuitive answer.",
+  "evidence": {
+   "status": "replicated",
+   "note": "The library describes the CRT as widely used and the link to other tasks as replicated in direction. Frederick's sample sizes could not be confirmed, and familiarity inflates online scores."
+  },
+  "related": [
+   "dual-process-theory",
+   "default-interventionist-model"
+  ],
+  "origin": "Frederick, 2005.",
+  "lessons": [
+   "04-judgment-decisions/w2-l1-system-1-system-2"
+  ]
+ },
+ {
+  "id": "logical-intuitions",
+  "name": "Logical intuitions",
+  "aka": [
+   "bias and conflict"
+  ],
+  "kind": "theory",
+  "category": "thinking-language",
+  "oneLine": "The idea that even when people give a wrong intuitive answer, they sense a conflict with logic.",
+  "explanation": "De Neys (2012) argued that people who give the wrong gut answer often show signs of detecting that something is off. They are less confident and take longer. So fast intuition may carry some sense of logic. This challenges the picture in which intuition knows nothing and only slow reasoning is logical. Interpretation is debated.",
+  "example": "You answer 10 cents quickly but feel uneasy, though you cannot say why.",
+  "evidence": {
+   "status": "mixed",
+   "note": "Effects appear in many studies but interpretation is debated, according to the library."
+  },
+  "related": [
+   "dual-process-theory",
+   "two-response-paradigm"
+  ],
+  "origin": "De Neys, 2012.",
+  "lessons": [
+   "04-judgment-decisions/w2-l1-system-1-system-2"
+  ]
+ },
+ {
+  "id": "two-response-paradigm",
+  "name": "Two-response paradigm",
+  "kind": "technique",
+  "category": "research-methods",
+  "oneLine": "A research method where people give a quick first answer and then a slower, deliberate one.",
+  "explanation": "In the two-response paradigm, a person answers a reasoning problem fast, often under time pressure, and then answers again with unlimited time. Researchers compare the two. Bago and De Neys (2017) found that many people who ended up correct had already given the correct answer first. This challenges the idea that correct reasoning always needs slow override of a wrong intuition.",
+  "example": "A participant has 3 seconds to answer, then as long as they like to answer again.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "The library found no independent replication of Bago and De Neys's results."
+  },
+  "related": [
+   "default-interventionist-model",
+   "logical-intuitions"
+  ],
+  "origin": "Bago and De Neys, 2017.",
+  "lessons": [
+   "04-judgment-decisions/w2-l1-system-1-system-2"
+  ]
+ },
+ {
+  "id": "disfluency-effect",
+  "name": "Disfluency effect",
+  "aka": [
+   "metacognitive difficulty activates analytic reasoning"
+  ],
+  "kind": "effect",
+  "category": "thinking-language",
+  "oneLine": "The claim that a hard-to-read font switches on slower, more careful thinking.",
+  "explanation": "Alter and colleagues (2007) proposed that when something is hard to process, such as text in a hard font, people take it as a sign of difficulty and think more analytically. In the original study, 41 participants solved syllogisms and 64% were correct in the hard font against 42% in the easy font (d = 0.64). Many Labs 2 tested it with 6,935 participants and found no difference, about 0.03 of a standard deviation and slightly in the wrong direction.",
+  "example": "The idea was that printing a reasoning test in a blurry font would make people reason better.",
+  "evidence": {
+   "status": "failed",
+   "note": "Many Labs 2 did not replicate it. The library has no row for it in the replication file."
+  },
+  "related": [
+   "dual-process-theory",
+   "intuitive-cooperation"
+  ],
+  "seeAlso": [
+   "Many Labs 2"
+  ],
+  "origin": "Alter, Oppenheimer, Epley and Eyre, 2007.",
+  "lessons": [
+   "04-judgment-decisions/w2-l1-system-1-system-2"
+  ]
+ },
+ {
+  "id": "intuitive-cooperation",
+  "name": "Intuitive cooperation",
+  "aka": [
+   "fast means cooperative",
+   "Rand, Greene and Nowak"
+  ],
+  "kind": "effect",
+  "category": "social-influence",
+  "oneLine": "The claim that fast, intuitive decisions are more cooperative than slow ones.",
+  "explanation": "Rand, Greene and Nowak (2012) reported that people deciding quickly contributed more to a shared pot than people who deliberated, which fitted the idea that intuition is cooperative. A registered replication report by Bouwmeester and colleagues (2017) tested it in 21 preregistered replications. The difference in contributions was -0.37 percentage points, against 8.6 in the original. Time pressure mostly changed how many people complied with instructions, not generosity.",
+  "example": "The claim was that if you rush people, they will give more to a group fund.",
+  "evidence": {
+   "status": "failed",
+   "note": "A 21-lab report found no support for the idea.",
+   "findingId": "intuitive-cooperation"
+  },
+  "related": [
+   "dual-process-theory",
+   "disfluency-effect"
+  ],
+  "seeAlso": [
+   "social heuristics hypothesis",
+   "registered replication reports"
+  ],
+  "origin": "Rand, Greene and Nowak, 2012; replication by Bouwmeester and colleagues, 2017.",
+  "lessons": [
+   "04-judgment-decisions/w2-l1-system-1-system-2"
+  ]
+ },
+ {
+  "id": "expected-utility-theory",
+  "name": "Expected utility theory",
+  "kind": "theory",
+  "category": "decision-choice",
+  "oneLine": "The standard economic model: weigh each outcome by its probability and by how much it adds to your total wealth.",
+  "explanation": "Expected utility theory says people weigh each possible outcome by its probability and by how much it adds to their overall wealth. It predicts consistent attitudes to risk. Prospect theory was built as a descriptive rival that matches observed choices better, by using reference points, loss aversion and probability weighting. It is the standard economic model in the library, and it serves as the comparison point for prospect theory. It assumes the same person should show the same attitude to risk across situations, so a pattern such as taking a sure gain but gambling to avoid a sure loss does not fit it. Kahneman and Tversky built prospect theory to describe what people actually do.",
+  "example": "A 80% chance of 4,000 is worth 3,200 on average, so the theory says to prefer it to a sure 3,000. Most people take the sure thing.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "This is a theory used as the comparison point, not a single finding in the library."
+  },
+  "related": [
+   "prospect-theory",
+   "reference-dependence"
+  ],
+  "seeAlso": [
+   "rational choice theory"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w2-l2-prospect-theory"
+  ]
+ },
+ {
+  "id": "prospect-theory",
+  "name": "Prospect theory",
+  "kind": "theory",
+  "category": "decision-choice",
+  "oneLine": "A descriptive theory of choice under risk based on reference points, loss aversion and probability weighting.",
+  "explanation": "Kahneman and Tversky's 1979 theory describes how people really choose between risky options. Outcomes are judged as gains or losses from a reference point, not as final wealth. Each extra unit of gain or loss matters less as amounts grow. Losses weigh more than equal gains. Probabilities are not used as given: small ones are overweighted, moderate and large ones underweighted. It explains why people take a sure 3,000 over an 80% chance of 4,000, but gamble to avoid a sure loss of 3,000. Debates concern the reference point, the size of loss aversion and rival models.",
+  "example": "You prefer a sure gain to a gamble, but you gamble to avoid a sure loss of the same size.",
+  "evidence": {
+   "status": "replicated",
+   "note": "Ruggeri and colleagues (2020) replicated the 1979 items with 4,098 participants in 19 countries and 13 languages: 94% of items and 12 of 13 theoretical contrasts, with some attenuation."
+  },
+  "watchFor": "Notice whether you treat a sure loss as something to avoid at any risk.",
+  "origin": "Kahneman and Tversky, 1979.",
+  "related": [
+   "reference-dependence",
+   "diminishing-sensitivity",
+   "probability-weighting",
+   "loss-aversion",
+   "reflection-effect",
+   "cumulative-prospect-theory"
+  ],
+  "seeAlso": [
+   "expected utility theory"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w2-l2-prospect-theory",
+   "04-judgment-decisions/w2-l3-framing-loss-aversion"
+  ]
+ },
+ {
+  "id": "reference-dependence",
+  "name": "Reference dependence",
+  "aka": [
+   "reference point"
+  ],
+  "kind": "principle",
+  "category": "decision-choice",
+  "oneLine": "People judge outcomes as gains or losses relative to a baseline, not as final wealth.",
+  "explanation": "In prospect theory, the starting point matters. The reference point is often the status quo or an expectation. The same final result feels like a gain or a loss depending on it. Reference points shift, so the value function is an average of individual patterns. How the reference point is set is poorly understood: status quo, expectation or aspiration. Because the reference point can be the status quo, an expectation or an aspiration, two people can feel very differently about the same outcome. This is also why re-describing the same options, as in framing, can change which one people choose.",
+  "example": "A salary of 40,000 feels like a loss if you expected 45,000 and a win if you expected 35,000.",
+  "evidence": {
+   "status": "replicated",
+   "note": "Part of prospect theory, replicated in a 19-country study. The theory of how reference points are set is thin."
+  },
+  "related": [
+   "prospect-theory",
+   "framing-effect",
+   "loss-aversion"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w2-l2-prospect-theory",
+   "04-judgment-decisions/w2-l3-framing-loss-aversion"
+  ]
+ },
+ {
+  "id": "diminishing-sensitivity",
+  "name": "Diminishing sensitivity",
+  "kind": "principle",
+  "category": "decision-choice",
+  "oneLine": "Each extra unit of gain or loss matters less as the amount grows.",
+  "explanation": "The difference between 0 and 100 feels bigger than the difference between 1,000 and 1,100, for gains and for losses. This gives the value function in prospect theory its S shape: concave for gains and convex for losses. It helps explain why people avoid risk for gains and seek it for losses. The same logic works for losses, so the first loss of 100 hurts more than a further loss of 100 after you have already lost a lot. Together with a steeper slope for losses, this shapes the whole value function.",
+  "example": "Finding 100 on the street feels great. Finding another 100 after already holding 5,000 feels like much less.",
+  "evidence": {
+   "status": "replicated",
+   "note": "A component of prospect theory, supported by the 2020 multinational replication."
+  },
+  "related": [
+   "prospect-theory",
+   "value-function",
+   "reflection-effect"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w2-l2-prospect-theory"
+  ]
+ },
+ {
+  "id": "value-function",
+  "name": "Value function",
+  "aka": [
+   "S-shaped value curve"
+  ],
+  "kind": "model",
+  "category": "decision-choice",
+  "oneLine": "The S-shaped curve linking gains and losses to how much they feel worth.",
+  "explanation": "The value function in prospect theory plots felt value against gains and losses measured from a reference point. It is concave for gains and convex for losses, and steeper for losses than gains. The curve is an average of individual patterns, not a fixed curve. In cumulative prospect theory, widely quoted estimates were a curvature of about 0.88 and a loss-aversion coefficient of about 2.25, but these are one sample's estimates, not constants.",
+  "example": "Losing 50 hurts more than gaining 50 pleases, and the curve is steeper on the loss side.",
+  "evidence": {
+   "status": "mixed",
+   "note": "The qualitative shapes replicate, but parameter values differ between samples and tasks."
+  },
+  "related": [
+   "prospect-theory",
+   "diminishing-sensitivity",
+   "loss-aversion"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w2-l2-prospect-theory"
+  ]
+ },
+ {
+  "id": "probability-weighting",
+  "name": "Probability weighting",
+  "aka": [
+   "decision weights"
+  ],
+  "kind": "principle",
+  "category": "decision-choice",
+  "oneLine": "People treat probabilities as decision weights that differ from the true numbers.",
+  "explanation": "In prospect theory people do not use probabilities as given. Small probabilities are overweighted, which helps explain lottery tickets and insurance. Moderate-to-large probabilities are underweighted. The weighting curve has an inverse-S shape. One result is the certainty effect. Hertwig and colleagues (2004) found that when people learn probabilities by sampling, rare events tend to be underweighted, the opposite pattern. The result is a curve that bends in an inverse S. Small chances are lifted and middle and large chances are pushed down. This explains why the same person can buy a lottery ticket and insurance.",
+  "example": "A 1% chance of a big prize feels more than 1% worth the ticket price.",
+  "evidence": {
+   "status": "replicated",
+   "note": "Supported as part of prospect theory in the 19-country replication. Whether the curve is partly an artefact of description formats is open."
+  },
+  "related": [
+   "prospect-theory",
+   "certainty-effect",
+   "description-experience-gap",
+   "affect-rich-probability-weighting"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w2-l2-prospect-theory"
+  ]
+ },
+ {
+  "id": "certainty-effect",
+  "name": "Certainty effect",
+  "kind": "effect",
+  "category": "decision-choice",
+  "oneLine": "Going from 99% to 100% matters far more than going from 50% to 51%.",
+  "explanation": "People give extra weight to outcomes that are certain compared with outcomes that are merely very likely. A move from 99% to 100% feels bigger than one from 50% to 51%, though both are a single percentage point. It is shown in the 1979 prospect theory questionnaires and it comes from the way probabilities are weighted. It is one of the patterns Kahneman and Tversky reported in their 1979 questionnaires, and it follows from how probabilities are weighted. It helps explain why people pay a premium to remove the last bit of risk.",
+  "example": "You will pay a lot to remove the last 1% of risk, but much less to cut risk from 51% to 50%.",
+  "evidence": {
+   "status": "replicated",
+   "note": "One of the patterns replicated in the 2020 multinational test of prospect theory."
+  },
+  "related": [
+   "probability-weighting",
+   "prospect-theory",
+   "reflection-effect"
+  ],
+  "origin": "Kahneman and Tversky, 1979.",
+  "lessons": [
+   "04-judgment-decisions/w2-l2-prospect-theory"
+  ]
+ },
+ {
+  "id": "reflection-effect",
+  "name": "Reflection effect",
+  "kind": "effect",
+  "category": "decision-choice",
+  "oneLine": "Risk-averse for gains but risk-seeking for losses.",
+  "explanation": "Offered a sure 3,000 or an 80% chance of 4,000, most people take the sure thing though the gamble has a higher average of 3,200. Flip it to losses and most gamble. Preferences reflect around zero. Prospect theory explains this with diminishing sensitivity. It is easy to confuse with a general rule that people are risk-averse, but risk attitude depends on gains versus losses and on probability level.",
+  "example": "You would take a sure 50 over a coin flip for 100, but you would flip the coin to avoid a sure loss of 50.",
+  "evidence": {
+   "status": "replicated",
+   "note": "Part of the 1979 patterns replicated by Ruggeri and colleagues in 2020."
+  },
+  "related": [
+   "prospect-theory",
+   "fourfold-pattern",
+   "diminishing-sensitivity",
+   "certainty-effect"
+  ],
+  "origin": "Kahneman and Tversky, 1979.",
+  "lessons": [
+   "04-judgment-decisions/w2-l2-prospect-theory"
+  ]
+ },
+ {
+  "id": "fourfold-pattern",
+  "name": "Fourfold pattern of risk attitudes",
+  "kind": "effect",
+  "category": "decision-choice",
+  "oneLine": "People avoid or seek risk depending on whether the chance is high or low and the stake is a gain or a loss.",
+  "explanation": "For high-probability gains people avoid risk. For low-probability gains they seek it, as with lottery tickets. For high-probability losses they seek risk, gambling to avoid a sure loss. For low-probability losses they avoid risk, as with insurance. It combines the reflection effect with overweighting of small probabilities. The pattern shows that risk attitude is not a fixed trait. It depends on both the size of the probability and whether the stakes are gains or losses. Tversky and Kahneman described it in 1992.",
+  "example": "The same person buys a lottery ticket and also buys insurance.",
+  "evidence": {
+   "status": "mixed",
+   "note": "The library records the 1992 cumulative prospect theory paper as mixed: shapes replicate but parameters vary."
+  },
+  "related": [
+   "prospect-theory",
+   "reflection-effect",
+   "probability-weighting"
+  ],
+  "origin": "Tversky and Kahneman, 1992.",
+  "lessons": [
+   "04-judgment-decisions/w2-l2-prospect-theory"
+  ]
+ },
+ {
+  "id": "cumulative-prospect-theory",
+  "name": "Cumulative prospect theory",
+  "kind": "theory",
+  "category": "decision-choice",
+  "oneLine": "The 1992 version of prospect theory that handles many possible outcomes.",
+  "explanation": "Tversky and Kahneman (1992) extended prospect theory to many outcomes and fitted parameters to choices by a small group of graduate students. Widely quoted estimates are curvature about 0.88, loss aversion about 2.25 and weighting parameters near 0.61 for gains and 0.69 for losses, though the library could only confirm these from a secondary source and treats them as one sample's estimates. A meta-analysis of 607 loss-aversion estimates found a mean of 1.955, lower than 2.25.",
+  "example": "A model that predicts choices among gambles with several outcomes.",
+  "evidence": {
+   "status": "mixed",
+   "note": "Qualitative shapes replicate but parameter values differ between samples and tasks."
+  },
+  "related": [
+   "prospect-theory",
+   "value-function",
+   "loss-aversion"
+  ],
+  "origin": "Tversky and Kahneman, 1992.",
+  "lessons": [
+   "04-judgment-decisions/w2-l2-prospect-theory"
+  ]
+ },
+ {
+  "id": "description-experience-gap",
+  "name": "Description-experience gap",
+  "aka": [
+   "decisions from experience"
+  ],
+  "kind": "effect",
+  "category": "decision-choice",
+  "oneLine": "Rare events are overweighted when described but underweighted when learned by experience.",
+  "explanation": "Hertwig, Barron, Weber and Erev (2004) compared choices from described gambles with choices from experienced ones, where people sample outcomes. After experience, people chose as if underweighting rare events. The authors point to small samples and overweighting of recent samples as causes. When people learn probabilities by sampling instead of reading them, rare events tend to be underweighted, the opposite of the pattern in description studies. The authors point to small samples and overweighting of recent samples as causes. This raises the question whether the weighting curves in prospect theory partly reflect how information is presented.",
+  "example": "Reading that a drug has a 1% chance of a side effect makes people cautious, but trying it a few times without seeing the effect makes them forget it.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "The library found no replication project for this gap."
+  },
+  "related": [
+   "probability-weighting",
+   "prospect-theory"
+  ],
+  "origin": "Hertwig, Barron, Weber and Erev, 2004.",
+  "lessons": [
+   "04-judgment-decisions/w2-l2-prospect-theory"
+  ]
+ },
+ {
+  "id": "affect-rich-probability-weighting",
+  "name": "Probability insensitivity for affect-rich outcomes",
+  "aka": [
+   "money, kisses and electric shocks"
+  ],
+  "kind": "effect",
+  "category": "decision-choice",
+  "oneLine": "The claim that for emotional prizes, probability matters less than for plain money.",
+  "explanation": "Rottenstreich and Hsee (2001) argued that affect-rich outcomes, such as a kiss from a movie star, are weighted more in probability judgments than affect-poor ones, such as 50. In the original (40 participants), 70% preferred the kiss when its chance was 1%, but 35% when it was certain (d = 0.74). Many Labs 2 (n = 7,218) found 47% at 1% and 51% when certain, a small effect in the opposite direction (d about -0.08).",
+  "example": "A 1% chance of meeting a hero seemed more tempting than a 1% chance of 50 cash. The big replication did not find that.",
+  "evidence": {
+   "status": "failed",
+   "note": "Failed in Many Labs 2. The library has no row for it in the replication file."
+  },
+  "related": [
+   "probability-weighting",
+   "affect-heuristic"
+  ],
+  "origin": "Rottenstreich and Hsee, 2001.",
+  "lessons": [
+   "04-judgment-decisions/w2-l2-prospect-theory"
+  ]
+ },
+ {
+  "id": "loss-aversion",
+  "name": "Loss aversion",
+  "kind": "bias",
+  "category": "decision-choice",
+  "oneLine": "Losses weigh more heavily than equal gains.",
+  "explanation": "Loss aversion means a loss hurts more than an equivalent gain pleases, often estimated at roughly 2 to 1. It is a part of prospect theory and is cited as a cause of status quo bias and reluctance to trade. A meta-analysis of 607 estimates from 150 articles found a mean coefficient of 1.955 (95% interval 1.820 to 2.102). But Gal and Rucker (2018) argue the evidence does not support a general principle. Yechiam argues small losses are often not overweighted. Mrkva and colleagues reply that loss aversion has moderators but is real and that more domain knowledge went with less of it.",
+  "example": "You turn down a coin flip that wins 100 or loses 100, because the loss feels worse.",
+  "evidence": {
+   "status": "mixed",
+   "note": "Losses weigh more in many settings, but the size is context-dependent. A universal fixed multiplier is oversimplified.",
+   "findingId": "loss-aversion"
+  },
+  "watchFor": "Notice when you refuse an even-odds bet or hold on to a loser just to avoid the sting of a loss.",
+  "related": [
+   "prospect-theory",
+   "endowment-effect",
+   "status-quo-bias",
+   "reference-dependence"
+  ],
+  "seeAlso": [
+   "sunk cost fallacy"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w2-l2-prospect-theory",
+   "04-judgment-decisions/w2-l3-framing-loss-aversion"
+  ]
+ },
+ {
+  "id": "framing-effect",
+  "name": "Framing effect",
+  "aka": [
+   "Asian disease problem",
+   "risky-choice framing"
+  ],
+  "kind": "effect",
+  "category": "decision-choice",
+  "oneLine": "Choices change when the same options are redescribed as gains or as losses.",
+  "explanation": "In the Asian disease problem, 600 people are expected to die. Program A saves 200 for sure, or B has a 1/3 chance of saving all 600. In the loss frame, 400 die for sure, or there is a 1/3 chance nobody dies. In the original, 72% chose the sure option in the gain frame (n = 152) and 78% chose the gamble in the loss frame (n = 155). Prospect theory explains it with the reference point: the gain frame sets it at 600 dead, so outcomes are gains. It breaks the principle of invariance. Effects are robust but moderate, and many people are consistent across frames.",
+  "example": "A surgery described as '90% survive' is chosen more than the same surgery described as '10% die'.",
+  "evidence": {
+   "status": "replicated",
+   "note": "Many Labs 1 found a weighted d of 0.60 against 1.13 in the original, with 86% of samples significant. Kuhberger's meta-analysis of 136 papers found a reliable small to moderate effect.",
+   "findingId": "ml1-gain-loss-framing"
+  },
+  "watchFor": "Restate any risk in the opposite terms (lives lost instead of saved) before you decide.",
+  "counter": "Check invariance: would my choice stay the same if the same facts were worded the other way?",
+  "origin": "Tversky and Kahneman, 1981.",
+  "related": [
+   "invariance",
+   "attribute-framing",
+   "prospect-theory",
+   "reference-dependence",
+   "choosing-versus-rejecting-effect"
+  ],
+  "seeAlso": [
+   "reference point"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w2-l3-framing-loss-aversion"
+  ]
+ },
+ {
+  "id": "invariance",
+  "name": "Invariance",
+  "aka": [
+   "description invariance"
+  ],
+  "kind": "principle",
+  "category": "decision-choice",
+  "oneLine": "The rational-choice rule that equivalent descriptions of the same options should lead to the same choice.",
+  "explanation": "Invariance says that how you word an option should not alter what you choose if the facts are the same. Framing effects break this principle. It is a norm for judging choices, not a finding about behaviour. It sounds obvious, which is why framing effects were so striking. People treat 'saves 200' and 'lets 400 die' as different even when they describe the same result. Prospect theory explains this through the reference point.",
+  "example": "If 'saves 200 of 600' and '400 of 600 die' describe the same outcome, a consistent chooser picks the same program for both.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "This is a normative principle, not an empirical finding."
+  },
+  "related": [
+   "framing-effect"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w2-l3-framing-loss-aversion"
+  ]
+ },
+ {
+  "id": "attribute-framing",
+  "name": "Attribute framing",
+  "kind": "effect",
+  "category": "decision-choice",
+  "oneLine": "Describing one feature positively or negatively, such as '75% lean' versus '25% fat', changes how it is judged.",
+  "explanation": "Attribute framing is different from the gamble in the Asian disease problem. It is about how a single attribute of an item is described, such as beef that is 75% lean versus 25% fat. Levin and colleagues (1998) showed that its effects differ from risky-choice framing. The library only notes that attribute framing differs from risky-choice framing and that effects vary by kind of frame. It is a reminder that 'framing' covers more than one thing, and that the gamble in the Asian disease problem is just one version.",
+  "example": "A yoghurt feels healthier labelled '95% fat free' than '5% fat'.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "The library only notes that effects differ from risky-choice framing, with no replication row."
+  },
+  "related": [
+   "framing-effect"
+  ],
+  "origin": "Levin and colleagues, 1998.",
+  "lessons": [
+   "04-judgment-decisions/w2-l3-framing-loss-aversion"
+  ]
+ },
+ {
+  "id": "choosing-versus-rejecting-effect",
+  "name": "Choosing versus rejecting",
+  "kind": "effect",
+  "category": "decision-choice",
+  "oneLine": "The claim that people pick different options when asked which to choose than when asked which to reject.",
+  "explanation": "Shafir (1993) reported that the same set of options leads to different outcomes when people are asked to choose one rather than to reject one. The original used n = 170. Many Labs 2 tested it with n = 7,901 and found a small effect in the opposite direction. The result matters because it shows how a popular finding can shrink or reverse in a very large test across many labs.",
+  "example": "Asked which of two parents should get custody, the answers differ depending on whether you are asked who to give it to or who to deny it to.",
+  "evidence": {
+   "status": "failed",
+   "note": "Many Labs 2 found a small effect in the opposite direction. The library has no row for it in the replication file."
+  },
+  "related": [
+   "framing-effect"
+  ],
+  "origin": "Shafir, 1993.",
+  "lessons": [
+   "04-judgment-decisions/w2-l3-framing-loss-aversion"
+  ]
+ },
+ {
+  "id": "endowment-effect",
+  "name": "Endowment effect",
+  "aka": [
+   "mug experiments",
+   "WTA-WTP gap"
+  ],
+  "kind": "effect",
+  "category": "decision-choice",
+  "oneLine": "People value something more once they own it.",
+  "explanation": "In the Cornell mug experiments, the median owner would not sell for less than 5.25 while the median buyer would not pay more than 2.25 to 2.75. Mugs were handed out at random, so theory predicted 11 trades, but four markets gave 4, 1, 2 and 2. In a Simon Fraser experiment with 77 students, median prices were 7.12 for sellers, 3.12 for choosers and 2.87 for buyers. Because choosers behaved like buyers, the authors read low trading as owners' reluctance to give up what they have. Plott and Zeiler (2005) found no gap with modified procedures, so it may reflect subject misconceptions.",
+  "example": "You would not sell your old mug for 5, though you would never pay 5 for the same mug.",
+  "evidence": {
+   "status": "mixed",
+   "note": "The ownership gap appears in many experiments, but careful procedures can shrink it, and Ericson and Fuster note its robustness has been questioned.",
+   "findingId": "endowment-effect"
+  },
+  "watchFor": "Ask what you would pay for the item if you did not already own it.",
+  "related": [
+   "loss-aversion",
+   "status-quo-bias",
+   "reference-dependence"
+  ],
+  "seeAlso": [
+   "Coase theorem"
+  ],
+  "origin": "Kahneman, Knetsch and Thaler, 1990.",
+  "lessons": [
+   "04-judgment-decisions/w2-l3-framing-loss-aversion"
+  ]
+ },
+ {
+  "id": "status-quo-bias",
+  "name": "Status quo bias",
+  "kind": "bias",
+  "category": "decision-choice",
+  "oneLine": "A tendency to stick with what you already have or with the pre-set option.",
+  "explanation": "People tend to stay with the current or pre-set option. The library cites reasons: inertia, loss aversion, effort, and a sense that the default is a recommendation. Loss aversion is cited as a cause of status quo bias and reluctance to trade, and the same stickiness is why defaults work. It is not tested on its own in the library, but it appears in the explanation of why defaults work and in the list of market patterns attributed to loss aversion. Related ideas are the endowment effect and the default effect.",
+  "example": "You keep your phone plan for years without checking if a cheaper one exists.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "The library mentions it as an explanation rather than testing it directly."
+  },
+  "related": [
+   "default-effect",
+   "loss-aversion",
+   "endowment-effect"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w2-l3-framing-loss-aversion",
+   "04-judgment-decisions/w6-l1-nudges-evidence"
+  ]
+ },
+ {
+  "id": "bounded-rationality",
+  "name": "Bounded rationality",
+  "kind": "theory",
+  "category": "decision-choice",
+  "oneLine": "Real people reason and decide well enough given limits on information, time and computing power.",
+  "explanation": "Classical rationality assumes a decision maker with full information, unlimited time and the ability to compute the best option. Herbert Simon, from the 1950s, said real decision makers have limited information, time and mental capacity, so rational behaviour must be judged given those limits. It does not mean irrationality. There are two readings of the limits. One is optimisation under constraints, where search has costs. The other, from Gigerenzer and colleagues, treats simple heuristics as adaptive tools that fit particular environments. Both agree that humans do not optimise, but they differ on whether that is a problem.",
+  "example": "You do not read every flat listing in a new city. You stop when one is good enough.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "Simon's papers are theory, and the library records no replication test. Its influence is conceptual."
+  },
+  "related": [
+   "satisficing",
+   "ecological-rationality",
+   "scissors-metaphor",
+   "fast-and-frugal-heuristics"
+  ],
+  "origin": "Herbert Simon, from the 1950s (1955 and 1956 papers).",
+  "lessons": [
+   "04-judgment-decisions/w3-l1-bounded-rationality",
+   "04-judgment-decisions/w3-l2-fast-and-frugal"
+  ]
+ },
+ {
+  "id": "satisficing",
+  "name": "Satisficing",
+  "aka": [
+   "aspiration level"
+  ],
+  "kind": "heuristic",
+  "category": "decision-choice",
+  "oneLine": "Searching options one by one and stopping at the first that meets your standard.",
+  "explanation": "Satisficing blends 'satisfy' and 'suffice'. You set an aspiration level, the standard an option must meet to count as good enough, look at options in turn and stop at the first that meets it. If none does, you lower the standard. It needs far less information than maximising. In large or uncertain environments it can be more effective than exhaustive search, so it is not just laziness. Whether maximisers and satisficers differ in wellbeing is only mixed in the evidence.",
+  "example": "You rent the first flat that has a good location, a fair price and no damp, and stop looking.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "Simon's account is theory and the library records no replication test."
+  },
+  "related": [
+   "bounded-rationality",
+   "scissors-metaphor",
+   "fast-and-frugal-heuristics"
+  ],
+  "origin": "Introduced by Herbert Simon, 1956.",
+  "lessons": [
+   "04-judgment-decisions/w3-l1-bounded-rationality"
+  ]
+ },
+ {
+  "id": "scissors-metaphor",
+  "name": "Simon's scissors",
+  "aka": [
+   "scissors metaphor"
+  ],
+  "kind": "principle",
+  "category": "decision-choice",
+  "oneLine": "Rational behaviour is shaped by two blades: the structure of the environment and the mind's capacities.",
+  "explanation": "Simon (1990) used the image of a pair of scissors. One blade is the structure of the environment, the other is the cognitive capacities of the person. You cannot understand the cutting by looking at one blade. That is why the same shortcut can be good in one environment and poor in another, and why ecological rationality asks about fit. Simon used it in a 1990 review, and it is the reason the library moves from asking 'is this shortcut good?' to asking 'good where?'.",
+  "example": "Going with the name you recognise works for city sizes, where famous cities are big, but not where fame is unrelated to the answer.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "A conceptual image, not an empirical finding."
+  },
+  "related": [
+   "bounded-rationality",
+   "ecological-rationality"
+  ],
+  "origin": "Herbert Simon, 1990.",
+  "lessons": [
+   "04-judgment-decisions/w3-l1-bounded-rationality"
+  ]
+ },
+ {
+  "id": "ecological-rationality",
+  "name": "Ecological rationality",
+  "kind": "principle",
+  "category": "decision-choice",
+  "oneLine": "How well a strategy fits the structure of the environment where it is used.",
+  "explanation": "A strategy is ecologically rational when it matches the environment. Gigerenzer and colleagues study when a simple rule wins and when it loses. Simple heuristics tend to win when data are scarce and noisy. With plentiful data and a stable environment, complex models usually win. A hard open question is how to identify in advance which environments suit which rule. It is the main bridge between Simon's bounded rationality and the fast-and-frugal heuristics. The question is not whether a rule is rational in the abstract but where it works.",
+  "example": "Recognising a city name is a good guide to its size, because big cities are talked about more.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "A guiding principle for research, not one finding. The library notes no free lecture on it and its test cases are mixed."
+  },
+  "related": [
+   "bounded-rationality",
+   "fast-and-frugal-heuristics",
+   "recognition-heuristic",
+   "bias-variance-tradeoff"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w3-l1-bounded-rationality",
+   "04-judgment-decisions/w3-l2-fast-and-frugal"
+  ]
+ },
+ {
+  "id": "choice-overload",
+  "name": "Choice overload",
+  "aka": [
+   "too much choice",
+   "paradox of choice",
+   "jam study"
+  ],
+  "kind": "effect",
+  "category": "decision-choice",
+  "oneLine": "The idea that too many options reduce choosing or satisfaction.",
+  "explanation": "In Iyengar and Lepper's (2000) grocery store study, a tasting booth showed 6 or 24 jams. Of 249 shoppers analysed, 31 at the 6-jam display later bought a jar (nearly 30%), against 4 (3%) at the 24-jam display. The larger display drew more people to stop but fewer to buy. A meta-analysis of 63 conditions from 50 experiments (N = 5,036) found a mean effect of virtually zero with large variation, so the popular claim is overstated. It seems to occur under specific conditions, such as complex options without clear preferences.",
+  "example": "Facing a wall of 40 phone plans, you give up and buy nothing.",
+  "evidence": {
+   "status": "mixed",
+   "note": "The jam-jar result is not reliable overall. Scheibehenne and colleagues found a mean effect near zero with considerable variance.",
+   "findingId": "choice-overload"
+  },
+  "watchFor": "Notice when more options leave you more stuck or less happy with your pick.",
+  "counter": "Narrow the set with a short list before you compare.",
+  "origin": "Iyengar and Lepper, 2000.",
+  "related": [
+   "satisficing",
+   "bounded-rationality"
+  ],
+  "seeAlso": [
+   "maximisers and satisficers"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w3-l1-bounded-rationality"
+  ]
+ },
+ {
+  "id": "homo-heuristicus",
+  "name": "Homo heuristicus",
+  "aka": [
+   "why biased minds make better inferences"
+  ],
+  "kind": "theory",
+  "category": "decision-choice",
+  "oneLine": "The argument that minds rely on simple heuristics that can beat complex models in uncertain settings.",
+  "explanation": "Gigerenzer and Brighton (2009) argued that heuristics can outperform complex models in uncertain environments with small samples. The formal reason is the bias-variance trade-off: a slightly biased but stable rule can predict new cases better. It does not mean all biases are good. Simulation results hold, but critics say the conditions are narrower than claimed. The label suggests humans are heuristic users. Its strongest support is from simulations, and the library says critics see the conditions as narrower than claimed.",
+  "example": "An equal split of savings across funds can predict better than a fancy model fitted to little data.",
+  "evidence": {
+   "status": "mixed",
+   "note": "Simulation results hold but critics say the conditions are narrower than claimed."
+  },
+  "related": [
+   "bias-variance-tradeoff",
+   "less-is-more-effect",
+   "fast-and-frugal-heuristics",
+   "ecological-rationality"
+  ],
+  "origin": "Gigerenzer and Brighton, 2009.",
+  "lessons": [
+   "04-judgment-decisions/w3-l1-bounded-rationality",
+   "04-judgment-decisions/w3-l3-bias-variance-noise"
+  ]
+ },
+ {
+  "id": "fast-and-frugal-heuristics",
+  "name": "Fast-and-frugal heuristics",
+  "aka": [
+   "adaptive toolbox"
+  ],
+  "kind": "heuristic",
+  "category": "decision-choice",
+  "oneLine": "Simple decision rules that use little information and little computation, each suited to certain environments.",
+  "explanation": "Gigerenzer and colleagues call the collection of such rules the adaptive toolbox. Unlike 'representativeness', these heuristics are written as precise step-by-step rules, so they can be tested against data and against other models. They include the recognition heuristic, take-the-best, tallying and 1/N. In noisy environments with limited data, fitting many weights to the past overfits, so a rule with no fitted weights can predict new cases better. Heuristics do not always beat complex models: with plentiful data and stable environments the complex models usually win.",
+  "example": "Choosing the larger of two cities by picking the one you have heard of.",
+  "evidence": {
+   "status": "mixed",
+   "note": "Gigerenzer and Goldstein's simulations showed Take The Best matched or beat competitors, but later experiments show people use such rules only partly."
+  },
+  "related": [
+   "recognition-heuristic",
+   "take-the-best",
+   "tallying-heuristic",
+   "one-over-n-rule",
+   "ecological-rationality"
+  ],
+  "origin": "Gigerenzer and Goldstein, 1996.",
+  "lessons": [
+   "04-judgment-decisions/w3-l2-fast-and-frugal",
+   "04-judgment-decisions/w3-l3-bias-variance-noise"
+  ]
+ },
+ {
+  "id": "recognition-heuristic",
+  "name": "Recognition heuristic",
+  "kind": "heuristic",
+  "category": "decision-choice",
+  "oneLine": "If you recognise one option and not the other, infer the recognised one has the higher value.",
+  "explanation": "The rule says: when comparing two options on some criterion, such as city size or tennis ranking, and you recognise only one, pick it. It works when recognition correlates with the criterion, as it often does because big or successful things are talked about more. The study that made it famous found American students did slightly better on German cities, which they knew less. Reviews (Pohl 2006, Pachur and colleagues 2011) find people follow recognition often but not strictly, using other cues when they contradict it.",
+  "example": "Which is bigger, San Diego or San Antonio? You pick the one you have heard of.",
+  "evidence": {
+   "status": "mixed",
+   "note": "People often act in line with the heuristic but also use other cues, and use depends on the environment."
+  },
+  "watchFor": "Notice when you choose something just because the name is familiar.",
+  "related": [
+   "less-is-more-effect",
+   "fast-and-frugal-heuristics",
+   "take-the-best"
+  ],
+  "origin": "Goldstein and Gigerenzer, 2002.",
+  "lessons": [
+   "04-judgment-decisions/w3-l2-fast-and-frugal"
+  ]
+ },
+ {
+  "id": "less-is-more-effect",
+  "name": "Less-is-more effect",
+  "kind": "effect",
+  "category": "decision-choice",
+  "oneLine": "Knowing less can yield higher accuracy under specific conditions.",
+  "explanation": "A person who recognises only some options can beat someone who recognises all, because for the second person recognition no longer helps tell the options apart. It needs recognition to correlate with the criterion above chance and a sensible amount of knowledge. It is a specific condition, not a general rule that ignorance wins. In the 2002 study, 52 American students were slightly more accurate on German cities, where they recognised fewer names.",
+  "example": "A student who has heard of only half the cities can pick the bigger city more often than one who has heard of all of them.",
+  "evidence": {
+   "status": "mixed",
+   "note": "The library marks it mixed; the exact percentages in the original could not be confirmed so none are given."
+  },
+  "related": [
+   "recognition-heuristic",
+   "homo-heuristicus"
+  ],
+  "origin": "Goldstein and Gigerenzer, 2002.",
+  "lessons": [
+   "04-judgment-decisions/w3-l2-fast-and-frugal"
+  ]
+ },
+ {
+  "id": "take-the-best",
+  "name": "Take-the-best",
+  "aka": [
+   "TTB",
+   "non-compensatory rule"
+  ],
+  "kind": "heuristic",
+  "category": "decision-choice",
+  "oneLine": "Check cues one at a time in order of validity and decide on the first one that tells the options apart.",
+  "explanation": "To choose between two options, look at cues in order of how well each predicted in the past. Stop at the first cue that discriminates and choose the option it favours, ignoring all the other cues. It is non-compensatory: one good cue cannot be outvoted by several weaker ones. Gigerenzer and Goldstein's simulations found it matched or beat regression for inferring city size. But Newell and Shanks (2003) found people often looked at more information, and Bergert and Nosofsky (2007) found a mix of strategy users.",
+  "example": "To pick the larger of two cities, you check whether each has a football team, and if only one does, you stop.",
+  "evidence": {
+   "status": "mixed",
+   "note": "Strong in simulations and 20 data sets in later papers, but experiments show people do not always stop at the first discriminating cue."
+  },
+  "related": [
+   "fast-and-frugal-heuristics",
+   "tallying-heuristic",
+   "recognition-heuristic"
+  ],
+  "origin": "Gigerenzer and Goldstein, 1996.",
+  "lessons": [
+   "04-judgment-decisions/w3-l2-fast-and-frugal"
+  ]
+ },
+ {
+  "id": "tallying-heuristic",
+  "name": "Tallying",
+  "aka": [
+   "equal weighting"
+  ],
+  "kind": "heuristic",
+  "category": "decision-choice",
+  "oneLine": "Counting the positive cues with equal weights.",
+  "explanation": "Tallying adds up the number of positive cues for each option, giving every cue the same weight. It involves no fitted weights, so in noisy settings with little data it can predict new cases better than a fitted model. The same logic appears in Dana and Dawes (2004), who found simple equal-weighted methods often matched regression on small social-science data, though the library could not confirm that paper's abstract.",
+  "example": "Count how many of five checklist items each job offer meets and take the higher count.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "No replication project found."
+  },
+  "related": [
+   "take-the-best",
+   "one-over-n-rule",
+   "fast-and-frugal-heuristics"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w3-l2-fast-and-frugal",
+   "04-judgment-decisions/w3-l3-bias-variance-noise"
+  ]
+ },
+ {
+  "id": "one-over-n-rule",
+  "name": "1/N rule",
+  "aka": [
+   "equal split",
+   "naive diversification"
+  ],
+  "kind": "heuristic",
+  "category": "decision-choice",
+  "oneLine": "Divide your money equally across N options, ignoring estimates of future returns.",
+  "explanation": "The 1/N rule splits money equally across N options. DeMiguel, Garlappi and Uppal (2009) compared 14 models across seven datasets and found none consistently better than 1/N, because estimation error swamps the benefits. The authors estimate a sample-based mean-variance strategy needs about 3,000 months of data for a 25-asset portfolio. It is a heuristic in the sense that it uses almost no information: it ignores all estimates about future returns. It works because estimates from limited past data are too noisy to trust, which is the bias-variance idea.",
+  "example": "Putting one fifth of your savings in each of five funds.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "The library found no replication project for this result."
+  },
+  "related": [
+   "tallying-heuristic",
+   "fast-and-frugal-heuristics",
+   "bias-variance-tradeoff"
+  ],
+  "origin": "DeMiguel, Garlappi and Uppal, 2009.",
+  "lessons": [
+   "04-judgment-decisions/w3-l2-fast-and-frugal"
+  ]
+ },
+ {
+  "id": "bias-variance-tradeoff",
+  "name": "Bias-variance trade-off",
+  "aka": [
+   "bias/variance dilemma"
+  ],
+  "kind": "principle",
+  "category": "judgment-probability",
+  "oneLine": "Simple models risk bias, flexible ones risk variance, and the best lies in between.",
+  "explanation": "Prediction error can be split into bias (average miss in one direction), variance (how much predictions would change with different training data) and unavoidable randomness. Flexible models fit past data closely but chase accidental quirks, so variance is high. Simple models fit less closely but are stable. With little data in a noisy world, the stable, biased model often predicts new cases better. This gives a technical sense in which a biased mind can make better inferences.",
+  "example": "Four archers: one clusters tightly but off-centre (bias), another scatters around the centre (variance).",
+  "evidence": {
+   "status": "not-tested",
+   "note": "A mathematical result, not an empirical finding."
+  },
+  "related": [
+   "homo-heuristicus",
+   "noise",
+   "one-over-n-rule"
+  ],
+  "origin": "Geman, Bienenstock and Doursat, 1992.",
+  "lessons": [
+   "04-judgment-decisions/w3-l2-fast-and-frugal",
+   "04-judgment-decisions/w3-l3-bias-variance-noise"
+  ]
+ },
+ {
+  "id": "noise",
+  "name": "Noise",
+  "aka": [
+   "noise in judgment",
+   "unwanted variability"
+  ],
+  "kind": "effect",
+  "category": "judgment-probability",
+  "oneLine": "Unwanted variability in judgments that should be identical.",
+  "explanation": "Noise is scatter: two doctors diagnose the same patient differently, or the same judge sentences differently on different days. It is different from bias, which is a shared lean in one direction. In many organisations noise is as costly as bias and easier to measure. In an insurance audit, the median difference between underwriters' prices for identical policies was 55 percent, while 828 senior executives expected 10 percent. That figure comes from the authors' own article, not a peer-reviewed paper.",
+  "example": "Two underwriters price the same policy and differ by half.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "Reported in the book by Kahneman, Sibony and Sunstein, 2021; the library treats it as not tested as a peer-reviewed claim."
+  },
+  "watchFor": "Look for different people giving different answers to the same case.",
+  "counter": "Average independent judgments and use structured checklists and decision hygiene.",
+  "origin": "Kahneman, Sibony and Sunstein, 2021.",
+  "related": [
+   "noise-audit",
+   "decision-hygiene",
+   "bias-variance-tradeoff"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w3-l3-bias-variance-noise",
+   "04-judgment-decisions/w6-l2-boosts-debiasing"
+  ]
+ },
+ {
+  "id": "noise-audit",
+  "name": "Noise audit",
+  "kind": "technique",
+  "category": "judgment-probability",
+  "oneLine": "Giving several professionals the same cases and measuring how far their judgments differ.",
+  "explanation": "In a noise audit, several people judge the same cases independently and the differences are measured. In the insurance example, underwriters priced identical policies and the median difference was 55 percent, far above the 10 percent that executives expected. The audit makes hidden scatter visible. The idea is simple but revealing: leaders often assume their staff agree far more than they do. In the insurance example, the 55 percent gap was far larger than the 10 percent the executives expected.",
+  "example": "A court has ten judges sentence the same ten mock cases and compares the results.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "The library treats the figures as from the authors' own article, with the number of underwriters unconfirmed."
+  },
+  "related": [
+   "noise",
+   "decision-hygiene"
+  ],
+  "origin": "Kahneman, Sibony and Sunstein, 2021.",
+  "lessons": [
+   "04-judgment-decisions/w3-l3-bias-variance-noise"
+  ]
+ },
+ {
+  "id": "conditions-for-intuitive-expertise",
+  "name": "Conditions for intuitive expertise",
+  "aka": [
+   "failure to disagree"
+  ],
+  "kind": "principle",
+  "category": "thinking-language",
+  "oneLine": "Intuition can be trusted when the environment is regular and the person has had practice with clear feedback.",
+  "explanation": "Kahneman and Klein (2009), from two rival traditions, agreed on conditions. Intuition tends to be reliable when the environment is regular enough to predict and the person has had lots of practice with quick, clear feedback. Chess, firefighting and nursing can meet these. Stock picking and long-range political forecasting generally do not. Confidence is a poor guide, because the feeling of certainty does not track accuracy.",
+  "example": "A chess master's gut move is often good. A pundit's gut feeling about next decade's politics is not.",
+  "evidence": {
+   "status": "mixed",
+   "note": "Few direct empirical tests of the conditions exist, according to the library.",
+   "findingId": "expert-intuition-conditions"
+  },
+  "watchFor": "Ask whether the person has had regular practice with quick feedback before you trust their gut.",
+  "related": [
+   "noise",
+   "expert-political-judgment",
+   "clinical-vs-mechanical-prediction"
+  ],
+  "origin": "Kahneman and Klein, 2009.",
+  "lessons": [
+   "04-judgment-decisions/w3-l3-bias-variance-noise",
+   "04-judgment-decisions/w2-l1-system-1-system-2"
+  ]
+ },
+ {
+  "id": "bayes-rule",
+  "name": "Bayes' rule",
+  "aka": [
+   "Bayesian updating",
+   "prior, likelihood and posterior"
+  ],
+  "kind": "principle",
+  "category": "judgment-probability",
+  "oneLine": "The rule for updating a belief: the posterior is the prior times the likelihood, rescaled.",
+  "explanation": "In the Bayesian view, a probability is a degree of belief that can be updated. The prior is how likely a hypothesis was before new evidence. The likelihood is how likely the evidence is if the hypothesis is true. The posterior is the updated belief. Posterior is proportional to prior times likelihood. Of 1,000 people, if 10 have a condition and the test catches 9 of them while wrongly flagging 90 of the 990 without it, only 9 of 99 positives are real, about 9%. The prior is subjective, but the updating is mathematically constrained.",
+  "example": "A rustle in the grass at dusk: if snakes are rare here, you should be only a little worried.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "A mathematical rule. Whether people follow it is a separate empirical question."
+  },
+  "watchFor": "When someone quotes evidence strength, ask what the starting probability was.",
+  "related": [
+   "base-rate-neglect",
+   "natural-frequencies",
+   "precision-weighting",
+   "bayesian-brain-hypothesis"
+  ],
+  "seeAlso": [
+   "conditional probability"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w4-l1-bayes-from-scratch",
+   "04-judgment-decisions/w5-l1-natural-frequencies-medicine"
+  ]
+ },
+ {
+  "id": "precision-weighting",
+  "name": "Precision weighting",
+  "aka": [
+   "reliability weighting"
+  ],
+  "kind": "principle",
+  "category": "attention-perception",
+  "oneLine": "Giving more weight to signals that are more reliable, where reliability is the inverse of variance.",
+  "explanation": "If two independent noisy estimates of the same quantity have Gaussian noise, the best combined estimate is a weighted average, each weight proportional to reliability. The combined estimate is also more reliable than either alone. The same logic combines a prior belief with sensory data: when data are poor, lean on the prior, when sharp, on the data. In predictive processing, high-precision errors change beliefs more, and attention is described as turning up the precision on selected signals.",
+  "example": "In a fog you trust your hearing more than your sight.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "A mathematical principle. Evidence that people do it is in the cue combination entry."
+  },
+  "related": [
+   "bayes-rule",
+   "optimal-cue-combination",
+   "predictive-processing"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w4-l1-bayes-from-scratch",
+   "04-judgment-decisions/w4-l2-predictive-brain"
+  ]
+ },
+ {
+  "id": "optimal-cue-combination",
+  "name": "Optimal cue combination",
+  "aka": [
+   "multisensory integration",
+   "Ernst and Banks"
+  ],
+  "kind": "effect",
+  "category": "attention-perception",
+  "oneLine": "People combine vision and touch in proportion to how reliable each is.",
+  "explanation": "Ernst and Banks (2002) had four observers judge the height of a ridge using vision and touch while visual noise was varied (0, 67, 133 or 200% of a 3-cm depth step). Judgments matched weights set by each cue's reliability and the combined precision matched the optimal prediction. Not all cue combination is optimal, and the library found no replication project.",
+  "example": "When the picture is blurry, you rely more on touch to judge a size.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "No replication project found. Only four observers took part in the original."
+  },
+  "related": [
+   "precision-weighting",
+   "bayesian-brain-hypothesis",
+   "ideal-observer"
+  ],
+  "origin": "Ernst and Banks, 2002.",
+  "lessons": [
+   "04-judgment-decisions/w4-l1-bayes-from-scratch",
+   "04-judgment-decisions/w4-l3-bayesian-brain-critiques"
+  ]
+ },
+ {
+  "id": "bayesian-brain-hypothesis",
+  "name": "Bayesian brain hypothesis",
+  "aka": [
+   "Bayesian models of cognition"
+  ],
+  "kind": "theory",
+  "category": "philosophy-of-mind",
+  "oneLine": "The idea that the brain handles uncertainty roughly as Bayes' rule would.",
+  "explanation": "Bayesian models describe a task as inference: start from a prior, receive noisy data, and pick a response using Bayes' rule and a loss function. They fit results in perception, movement and learning, such as Koerding and Wolpert (2004), where people combined a learned prior with blurry feedback. Knill and Pouget proposed neural populations might represent probability distributions. Colombo and Series suggest reading the models as instrumentalist, not as claims about mechanism. Critics argue about evidence strength.",
+  "example": "People point a finger by combining where targets usually land with blurry visual feedback.",
+  "evidence": {
+   "status": "mixed",
+   "note": "Koerding and Wolpert is mixed: a pseudo-replication and a reanalysis exist. Neurophysiological data on Bayesian coding were described as almost non-existent."
+  },
+  "related": [
+   "bayes-rule",
+   "predictive-processing",
+   "bayesian-just-so-stories",
+   "bayesian-fundamentalism",
+   "ideal-observer"
+  ],
+  "origin": "Knill and Pouget, 2004 review.",
+  "lessons": [
+   "04-judgment-decisions/w4-l1-bayes-from-scratch",
+   "04-judgment-decisions/w4-l3-bayesian-brain-critiques"
+  ]
+ },
+ {
+  "id": "perception-as-inference",
+  "name": "Perception as inference",
+  "kind": "theory",
+  "category": "attention-perception",
+  "oneLine": "Perception is an inference from noisy sensory data to their probable causes, not a passive recording.",
+  "explanation": "Since Helmholtz in the 19th century, the idea has been that the brain infers what is out there from messy signals. Some authors use 'controlled hallucination' as a metaphor, but the claim is that perception is constrained by sensory evidence, not invented. It is the root of predictive processing and of Bayesian accounts of perception. In this view, vision is less like a camera and more like a best guess from messy data.",
+  "example": "A hollow mask seen from behind still looks like a normal face.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "A broad conceptual idea behind predictive processing."
+  },
+  "related": [
+   "predictive-processing",
+   "hollow-mask-illusion"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w4-l2-predictive-brain"
+  ]
+ },
+ {
+  "id": "hollow-mask-illusion",
+  "name": "Hollow mask illusion",
+  "aka": [
+   "hollow-face illusion"
+  ],
+  "kind": "effect",
+  "category": "attention-perception",
+  "oneLine": "The back of a hollow mask looks like a normal, outward-bulging face.",
+  "explanation": "If you look at the back of a hollow rubber mask, your visual system overrules the depth information and shows you a normal protruding face. Predictive processing explains it by saying strong prior beliefs about faces outweigh the depth cues. It is used as a hook for why a system built to see accurately can insist on a wrong view.",
+  "example": "You look at the inside of a hollow mask and it still looks like a normal face pointing at you.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "The library uses it as an illustration and gives no replication data."
+  },
+  "related": [
+   "predictive-processing",
+   "perception-as-inference"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w4-l2-predictive-brain"
+  ]
+ },
+ {
+  "id": "predictive-processing",
+  "name": "Predictive processing",
+  "aka": [
+   "predictive coding",
+   "prediction error minimisation"
+  ],
+  "kind": "theory",
+  "category": "attention-perception",
+  "oneLine": "The brain predicts incoming sensory signals and revises its model using the mismatch.",
+  "explanation": "The brain keeps a model of the world, predicts incoming signals and compares them with what arrives. The mismatch is prediction error, sent upward to revise the model. Higher levels predict slow, abstract causes such as 'a face', lower levels predict fine detail such as edges. In the original model, neurons carrying errors would respond strongly to unexpected input and weakly to expected input. It is a large family of models with mixed support, and the strongest parts are narrower than the grand claims. Hohwy and colleagues used it to explain binocular rivalry.",
+  "example": "You expect a step in the dark and a missing step gives a jolt of surprise.",
+  "evidence": {
+   "status": "mixed",
+   "note": "Walsh and colleagues (2020) find support for some predictions, such as suppressed responses to expected stimuli, but with alternative explanations."
+  },
+  "related": [
+   "prediction-error",
+   "precision-weighting",
+   "active-inference",
+   "free-energy-principle",
+   "perception-as-inference"
+  ],
+  "origin": "Rao and Ballard, 1999; Clark, 2013.",
+  "lessons": [
+   "04-judgment-decisions/w4-l2-predictive-brain"
+  ]
+ },
+ {
+  "id": "prediction-error",
+  "name": "Prediction error",
+  "kind": "principle",
+  "category": "attention-perception",
+  "oneLine": "The mismatch between predicted and actual sensory input, used to update the brain's model.",
+  "explanation": "In predictive processing, errors are sent upward to revise the model. High-precision errors change beliefs more, low-precision ones are discounted. Errors from the world keep predictions honest, so the brain does not simply ignore the world. In the original model, units that carry errors respond strongly to unexpected input and weakly to expected input. The error signal also tells the system how much to change its model, and how much depends on how reliable the signal is.",
+  "example": "A surprise when a stair is not where your foot expected it.",
+  "evidence": {
+   "status": "mixed",
+   "note": "Whether neurons really code prediction errors is disputed, according to the library."
+  },
+  "related": [
+   "predictive-processing",
+   "precision-weighting"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w4-l2-predictive-brain"
+  ]
+ },
+ {
+  "id": "active-inference",
+  "name": "Active inference",
+  "kind": "theory",
+  "category": "attention-perception",
+  "oneLine": "Acting to make the world match your predictions instead of revising them.",
+  "explanation": "The same logic that revises beliefs can drive action. Instead of changing the model to fit the world, a system can act so the world fits the prediction, for example by moving the eyes or reaching for a cup. So there are two ways to reduce prediction error: change the model, or change the world. Perception and action then become two sides of one process. The library says the wider framework is hard to test directly.",
+  "example": "Reaching for a cup is the body making a prediction come true.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "Part of a framework the library calls more a unifying idea than a single testable experiment."
+  },
+  "related": [
+   "predictive-processing",
+   "free-energy-principle"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w4-l2-predictive-brain"
+  ]
+ },
+ {
+  "id": "free-energy-principle",
+  "name": "Free-energy principle",
+  "kind": "theory",
+  "category": "brain-body",
+  "oneLine": "A broad proposal that living systems act to keep surprising states to a minimum.",
+  "explanation": "Friston (2010) proposed that living systems keep surprising states to a minimum, with prediction error minimisation as the proposed mechanism. It is more a unifying framework than a single testable experiment, and critics say it is hard to falsify. 'Free energy' here is a mathematical quantity from statistics, not the energy in the brain. The principle is wide and ambitious, which is the reason it is hard to test. The library cites it as a theoretical review, not a set of experiments.",
+  "example": "An animal stays near the conditions it expects, such as the right body temperature.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "Not tested as a whole; critics say it is hard to falsify."
+  },
+  "related": [
+   "predictive-processing",
+   "active-inference"
+  ],
+  "origin": "Friston, 2010.",
+  "lessons": [
+   "04-judgment-decisions/w4-l2-predictive-brain"
+  ]
+ },
+ {
+  "id": "predictive-coding-account-of-psychosis",
+  "name": "Predictive coding account of psychosis",
+  "kind": "theory",
+  "category": "mental-health",
+  "oneLine": "The hypothesis that hallucinations and delusions come from too much weight on priors or too little on prediction errors.",
+  "explanation": "Some researchers propose psychosis arises when the balance between prior beliefs and sensory error is off. Powers, Mathys and Corlett (2017) found voice-hearing people, clinical and non-clinical, were more prone to conditioned hallucinations, and modelling pointed to stronger reliance on priors. Sterzer and colleagues (2018) note that some studies show weakened priors and others stronger priors, so the direction is disputed. It remains a hypothesis under active research. This is educational, not clinical advice.",
+  "example": "A person hears a voice in noise because their expectation of a voice is too strong.",
+  "evidence": {
+   "status": "disputed",
+   "note": "The library marks the direction of the abnormality as disputed. Group sizes in Powers and colleagues were not confirmed."
+  },
+  "related": [
+   "predictive-processing",
+   "precision-weighting"
+  ],
+  "seeAlso": [
+   "psychosis",
+   "hallucinations"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w4-l2-predictive-brain"
+  ]
+ },
+ {
+  "id": "ideal-observer",
+  "name": "Ideal observer",
+  "aka": [
+   "optimality",
+   "Bayes-optimal behaviour"
+  ],
+  "kind": "model",
+  "category": "thinking-language",
+  "oneLine": "A model of the best possible performance given the information available.",
+  "explanation": "Bayesian studies compare people with an ideal observer that uses the information optimally. Matching it does not prove the brain runs Bayes' rule inside, since many procedures can approximate it. Rahnev and Denison (2018) reviewed eight classes of suboptimal perceptual decisions and argued that many demonstrations of optimality are hard to tell from other accounts.",
+  "example": "The ideal observer predicts exactly how much to trust touch over a blurry view.",
+  "evidence": {
+   "status": "disputed",
+   "note": "Rahnev and Denison's review is marked disputed in the library."
+  },
+  "related": [
+   "bayesian-brain-hypothesis",
+   "optimal-cue-combination",
+   "marrs-three-levels"
+  ],
+  "origin": "Rahnev and Denison, 2018, on suboptimality.",
+  "lessons": [
+   "04-judgment-decisions/w4-l3-bayesian-brain-critiques"
+  ]
+ },
+ {
+  "id": "marrs-three-levels",
+  "name": "Marr's three levels",
+  "aka": [
+   "computational, algorithmic and implementational levels"
+  ],
+  "kind": "model",
+  "category": "thinking-language",
+  "oneLine": "Three levels for explaining a mind: what problem it solves, what steps it uses, and what hardware runs them.",
+  "explanation": "The computational level asks what problem is solved. The algorithmic level asks what steps are used. The implementational level asks about neural hardware. Bayesian models mostly work at the first level, so showing behaviour matches an ideal observer does not prove the brain runs Bayes' rule. The point for Bayesian models is that a result at one level does not settle the others. Many different algorithms and many different brains could produce the same ideal behaviour.",
+  "example": "Saying a thermostat keeps a room warm (computational) is different from describing its wiring (implementational).",
+  "evidence": {
+   "status": "not-tested",
+   "note": "A conceptual framework, not an empirical finding."
+  },
+  "related": [
+   "ideal-observer",
+   "bayesian-brain-hypothesis"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w4-l3-bayesian-brain-critiques"
+  ]
+ },
+ {
+  "id": "bayesian-just-so-stories",
+  "name": "Bayesian just-so stories",
+  "kind": "fallacy",
+  "category": "research-methods",
+  "oneLine": "Explaining any result after the fact by choosing the prior, likelihood or loss function to fit.",
+  "explanation": "Bowers and Davis (2012) argued that because researchers can set the prior, likelihood and loss function after seeing the data, almost any result can be explained. They said Bayesian theories are rarely better at predicting data than simpler ones and that neuroscience shows little evidence neurons compute in a Bayesian way. Defenders say models are falsifiable when priors and costs are fixed independently.",
+  "example": "A model fits both an illusion and its absence by changing the prior to suit each.",
+  "evidence": {
+   "status": "disputed",
+   "note": "Marked disputed in the library."
+  },
+  "counter": "Measure priors independently of the data they are asked to explain.",
+  "related": [
+   "bayesian-fundamentalism",
+   "bayesian-brain-hypothesis"
+  ],
+  "origin": "Bowers and Davis, 2012.",
+  "lessons": [
+   "04-judgment-decisions/w4-l3-bayesian-brain-critiques"
+  ]
+ },
+ {
+  "id": "bayesian-fundamentalism",
+  "name": "Bayesian fundamentalism",
+  "kind": "fallacy",
+  "category": "research-methods",
+  "oneLine": "Treating Bayesian modelling as the whole answer while ignoring mechanisms and rival models.",
+  "explanation": "Jones and Love (2011) criticised treating the Bayesian framework as the answer, ignoring psychological mechanisms, constraints and alternative models, instead of using it as one tool among others. They contrast it with a more modest Bayesian enlightenment. The worry is not that Bayesian models are wrong but that they are treated as the end of the question. The library says the criticism concerns how strong the evidence is and how to test the claim, not that the brain is not Bayesian.",
+  "example": "A researcher fits an optimal Bayesian model and stops, without testing rival accounts.",
+  "evidence": {
+   "status": "disputed",
+   "note": "A target article with commentaries, marked disputed in the library."
+  },
+  "related": [
+   "bayesian-just-so-stories",
+   "bayesian-brain-hypothesis"
+  ],
+  "origin": "Jones and Love, 2011.",
+  "lessons": [
+   "04-judgment-decisions/w4-l3-bayesian-brain-critiques"
+  ]
+ },
+ {
+  "id": "suboptimality-in-perceptual-decisions",
+  "name": "Suboptimality in perceptual decision making",
+  "kind": "effect",
+  "category": "attention-perception",
+  "oneLine": "The finding that perceptual decisions are often not optimal, and that apparent optimality is hard to prove.",
+  "explanation": "Rahnev and Denison (2018) reviewed eight classes of suboptimal perceptual decisions, including misweightings in cue combination. They argued many demonstrations of optimality are hard to distinguish from alternatives. This does not refute Bayesian modelling but limits what 'optimal' can claim, and they advocate detailed observer models. It is a caution to the claim that behaviour is Bayes-optimal. The library marks this as disputed, since defenders say priors and costs can be fixed independently.",
+  "example": "People weigh two cues in a way that differs from the optimal weights.",
+  "evidence": {
+   "status": "disputed",
+   "note": "Marked disputed in the library."
+  },
+  "related": [
+   "ideal-observer",
+   "bayesian-brain-hypothesis"
+  ],
+  "origin": "Rahnev and Denison, 2018.",
+  "lessons": [
+   "04-judgment-decisions/w4-l3-bayesian-brain-critiques"
+  ]
+ },
+ {
+  "id": "nested-sets-account",
+  "name": "Nested-sets account",
+  "aka": [
+   "nested sets hypothesis"
+  ],
+  "kind": "theory",
+  "category": "judgment-probability",
+  "oneLine": "The explanation that frequency formats help because they make part-whole relations between sets visible.",
+  "explanation": "This is an alternative to the evolved-frequency explanation of why natural frequencies help. It says the benefit comes from making the part-whole structure of the sets visible, so helping people see that structure, for example with icon arrays, works too. Whether the benefit comes from evolved frequency processing or nested-set clarity remains open. It sits alongside the evolutionary explanation from Cosmides and Tooby, who argued the mind evolved to process counts. The library says both accounts explain the benefit and that the dispute is unsettled.",
+  "example": "Seeing that 9 of 98 positives are true cases shows the part inside the whole.",
+  "evidence": {
+   "status": "disputed",
+   "note": "The library says the nested-sets and evolutionary explanations both account for the effect."
+  },
+  "related": [
+   "natural-frequencies",
+   "icon-array"
+  ],
+  "seeAlso": [
+   "evolutionary psychology"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w1-l3-are-biases-real",
+   "04-judgment-decisions/w5-l1-natural-frequencies-medicine"
+  ]
+ },
+ {
+  "id": "icon-array",
+  "name": "Icon array",
+  "kind": "technique",
+  "category": "judgment-probability",
+  "oneLine": "A grid of small figures that shows how many people in a group are affected.",
+  "explanation": "Icon arrays are a visual aid for risk. Showing 1,000 people as a grid with the affected ones shaded makes the part-whole structure visible. They are named in the library as a fix for statistical illiteracy, along with natural frequencies and absolute risks. The grid does for pictures what natural frequencies do for words. It lets you see at once how many are affected and how many are not.",
+  "example": "A leaflet shows 1,000 small figures with 10 shaded.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "The library names it as a fix without a separate test; visual aids were among the strongest moderators in the natural frequency meta-analysis."
+  },
+  "related": [
+   "natural-frequencies",
+   "nested-sets-account"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w5-l1-natural-frequencies-medicine"
+  ]
+ },
+ {
+  "id": "positive-predictive-value",
+  "name": "Positive predictive value",
+  "aka": [
+   "PPV",
+   "prevalence, sensitivity and false-positive rate"
+  ],
+  "kind": "principle",
+  "category": "research-methods",
+  "oneLine": "The share of positive test results that are true cases.",
+  "explanation": "Three numbers matter in screening: prevalence (how common the condition is), sensitivity (share of sick people the test catches) and false-positive rate (share of healthy people wrongly flagged). PPV depends on all three, not on 'accuracy' alone. Because most people tested are healthy, even a small false-positive rate produces many false alarms. In the worked example, 9 of 98 positives have cancer, about 9%.",
+  "example": "Of 98 women with positive mammograms, 9 have cancer.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "A statistical concept, not an empirical finding."
+  },
+  "watchFor": "If someone says a test is accurate, ask how common the condition is and how many healthy people get false alarms.",
+  "counter": "Work in natural frequencies.",
+  "related": [
+   "natural-frequencies",
+   "base-rate-neglect",
+   "bayes-rule"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w5-l1-natural-frequencies-medicine"
+  ]
+ },
+ {
+  "id": "relative-vs-absolute-risk",
+  "name": "Relative versus absolute risk",
+  "kind": "principle",
+  "category": "research-methods",
+  "oneLine": "A risk cut 'by 20%' can be a tiny change in actual numbers.",
+  "explanation": "A treatment that cuts risk by 20% might take it from 5 in 1,000 to 4 in 1,000, an absolute change of 1 in 1,000. Relative numbers sound bigger and are easy to misread. They are not wrong, but both should be reported (Gigerenzer and Edwards, 2003). Relative risk is correct but misleading if given alone. Gigerenzer and colleagues list natural frequencies, icon arrays and absolute risks as fixes for statistical illiteracy in health.",
+  "example": "A headline says 'cuts risk by 20%' while the leaflet shows 5 in 1,000 becoming 4.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "A reporting concept, not an empirical finding."
+  },
+  "watchFor": "Ask 'out of how many?' and 'what was the starting risk?'.",
+  "counter": "Ask for absolute numbers.",
+  "related": [
+   "natural-frequencies",
+   "positive-predictive-value"
+  ],
+  "origin": "Gigerenzer and Edwards, 2003.",
+  "lessons": [
+   "04-judgment-decisions/w5-l1-natural-frequencies-medicine"
+  ]
+ },
+ {
+  "id": "overdiagnosis",
+  "name": "Overdiagnosis",
+  "kind": "effect",
+  "category": "mental-health",
+  "oneLine": "Finding and treating conditions that would never have caused harm.",
+  "explanation": "Gotzsche and Jorgensen's Cochrane review (2013) discusses overdiagnosis in mammography screening. Their illustration: if screening cuts breast cancer mortality by 15% and overdiagnosis is 30%, then of 2,000 women invited over 10 years one avoids dying of breast cancer and 10 healthy women are treated unnecessarily. Eight trials, 600,000 women. The conclusions are debated by other groups. This is educational, not medical advice.",
+  "example": "A woman is treated for a cancer that would never have caused symptoms.",
+  "evidence": {
+   "status": "disputed",
+   "note": "The library marks the review's conclusions as disputed."
+  },
+  "related": [
+   "positive-predictive-value",
+   "relative-vs-absolute-risk"
+  ],
+  "origin": "Gotzsche and Jorgensen, 2013.",
+  "lessons": [
+   "04-judgment-decisions/w5-l1-natural-frequencies-medicine"
+  ]
+ },
+ {
+  "id": "affect-heuristic",
+  "name": "Affect heuristic",
+  "kind": "heuristic",
+  "category": "judgment-probability",
+  "oneLine": "Using your feelings about something as a guide to its risks and benefits.",
+  "explanation": "People consult their feelings as a quick guide. Good-feeling things are judged high-benefit and low-risk. Bad-feeling things are judged high-risk and low-benefit. In the world, risk and benefit are often positively related, but in people's heads they tend to be negatively related. Time pressure strengthens the effect. In Finucane and colleagues (2000), 54 students rated risk or benefit under time pressure, and in a second study 213 students saw information that changed feelings about a technology and their judgments moved too.",
+  "example": "You love a technology, so you judge it safe, without checking.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "The library found no replication project and withdrew an earlier 'replicated' claim."
+  },
+  "watchFor": "Ask whether your risk judgment is a feeling about the thing in disguise.",
+  "related": [
+   "availability-heuristic",
+   "dread-risk",
+   "psychometric-paradigm"
+  ],
+  "origin": "Finucane, Alhakami, Slovic and Johnson, 2000.",
+  "lessons": [
+   "04-judgment-decisions/w5-l2-risk-perception-affect"
+  ]
+ },
+ {
+  "id": "psychometric-paradigm",
+  "name": "Psychometric paradigm",
+  "aka": [
+   "dread and unknown risk"
+  ],
+  "kind": "model",
+  "category": "judgment-probability",
+  "oneLine": "Rating many hazards on qualitative scales to find the main dimensions of perceived risk.",
+  "explanation": "In Slovic's 1987 approach, people rate hazards on scales such as how voluntary, controllable, new, catastrophic and dreaded they are. Experts usually define risk as expected harm, while ordinary people use many more dimensions. Factor analysis is said to give two clusters, dread risk and unknown risk, but the library could not confirm the factor figures from the abstract. Nuclear power scores high on both.",
+  "example": "People rank nuclear power as scarier than swimming pools, though experts count far fewer deaths.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "The library found no replication project, and the factor structure rests on an earlier summary that is still unconfirmed."
+  },
+  "related": [
+   "dread-risk",
+   "affect-heuristic"
+  ],
+  "origin": "Slovic, 1987.",
+  "lessons": [
+   "04-judgment-decisions/w5-l2-risk-perception-affect"
+  ]
+ },
+ {
+  "id": "dread-risk",
+  "name": "Dread risk",
+  "kind": "effect",
+  "category": "judgment-probability",
+  "oneLine": "Hazards that feel uncontrollable, catastrophic and fatal worry people far more than their numbers justify.",
+  "explanation": "Dread risk covers hazards that feel uncontrollable, catastrophic, fatal and involuntary. Gigerenzer (2004) argued that after September 11, many Americans avoided flying and drove instead. Analysis of Department of Transportation data suggested more Americans died on the road by avoiding flying than the passengers killed on the four fatal flights. The exact excess figure is not given in the abstract. Fear of a vivid risk can raise exposure to a larger one.",
+  "example": "People avoid flying after a crash and drive, which is statistically riskier.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "No independent test found in the library."
+  },
+  "watchFor": "Check whether avoiding a scary risk pushes you into a bigger one.",
+  "related": [
+   "affect-heuristic",
+   "psychometric-paradigm",
+   "availability-heuristic"
+  ],
+  "origin": "Gigerenzer, 2004.",
+  "lessons": [
+   "04-judgment-decisions/w5-l2-risk-perception-affect"
+  ]
+ },
+ {
+  "id": "overestimating-rare-causes-of-death",
+  "name": "Overestimating rare causes of death",
+  "aka": [
+   "judged frequency of lethal events"
+  ],
+  "kind": "bias",
+  "category": "judgment-probability",
+  "oneLine": "People overestimate dramatic, rare causes of death and underestimate common, quiet ones.",
+  "explanation": "In five experiments with 660 adults, Lichtenstein and colleagues (1978) found that judgments of how often people die from various causes formed a consistent but systematically biased scale. Small frequencies were overestimated and larger ones underestimated. The authors traced the bias to disproportionate exposure, memorability or imaginability, and participants could not correct for these when told to. It is consistent with availability.",
+  "example": "People think accidents kill more than diseases like diabetes, though the reverse is true.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "The library found no replication project and withdrew an earlier claim."
+  },
+  "related": [
+   "availability-heuristic",
+   "dread-risk"
+  ],
+  "origin": "Lichtenstein, Slovic, Fischhoff, Layman and Combs, 1978.",
+  "lessons": [
+   "04-judgment-decisions/w5-l2-risk-perception-affect"
+  ]
+ },
+ {
+  "id": "gamblers-fallacy",
+  "name": "Gambler's fallacy",
+  "kind": "fallacy",
+  "category": "judgment-probability",
+  "oneLine": "Expecting a reversal after a streak, as if chance balances itself out in the short run.",
+  "explanation": "After five heads in a row, people feel tails is due. But each fair flip is independent, so the chance stays 50%. Real random sequences contain longer runs than people expect, and human-made 'random' sequences alternate too often. Large samples approach the average, but past outcomes do not push future flips the other way. Chen, Moskowitz and Shue (2016) found asylum judges, loan officers and baseball umpires slightly more likely to decide against their previous decisions, which looks like the fallacy in real choices.",
+  "example": "After red comes up five times at roulette, you bet on black.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "The library records no replication test, though Chen and colleagues found it in field data."
+  },
+  "watchFor": "Remind yourself the coin has no memory.",
+  "related": [
+   "law-of-small-numbers",
+   "hot-hand",
+   "representativeness-heuristic"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w5-l3-randomness-hot-hand"
+  ]
+ },
+ {
+  "id": "law-of-small-numbers",
+  "name": "Law of small numbers",
+  "kind": "bias",
+  "category": "judgment-probability",
+  "oneLine": "The mistaken belief that small samples resemble the population they come from.",
+  "explanation": "Tversky and Kahneman (1971) described the belief that small samples should look like the population, just as large samples do. It is an application of representativeness. Questionnaires showed that even researchers, including statisticians, expected small samples to be too representative, but the library could not confirm that summary. It is an application of the representativeness heuristic, and it is closely tied to the gambler's fallacy, which expects short sequences to even out.",
+  "example": "After ten babies at a hospital, you expect an even split of boys and girls.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "The library could not obtain the abstract and found no replication."
+  },
+  "related": [
+   "gamblers-fallacy",
+   "representativeness-heuristic",
+   "hot-hand"
+  ],
+  "origin": "Tversky and Kahneman, 1971.",
+  "lessons": [
+   "04-judgment-decisions/w5-l3-randomness-hot-hand",
+   "04-judgment-decisions/w1-l1-three-shortcuts"
+  ]
+ },
+ {
+  "id": "hot-hand",
+  "name": "Hot hand",
+  "aka": [
+   "hot hand fallacy",
+   "hot hand in basketball"
+  ],
+  "kind": "fallacy",
+  "category": "judgment-probability",
+  "oneLine": "The belief that a player who has just scored is more likely to score again.",
+  "explanation": "Gilovich, Vallone and Tversky (1985) analysed professional field-goal data, free throws and a controlled shooting experiment with 26 Cornell players, and found no evidence of streakiness. They called the belief a cognitive illusion, a mirror of the gambler's fallacy. In 2018 Miller and Sanjurjo showed a statistical bias in the method. Correcting it moved the average difference in hit rate after streaks from about +3 to +13 percentage points in the original data, and their own new study found about +4. So a small real hot hand may exist, but its size is disputed.",
+  "example": "A player has hit five shots and teammates pass to her.",
+  "evidence": {
+   "status": "disputed",
+   "note": "A statistical flaw in the original analysis hides real streakiness. People may overestimate streaks, but streaks are not a pure illusion.",
+   "findingId": "hot-hand"
+  },
+  "watchFor": "Be cautious about both calling a streak real and calling it an illusion.",
+  "related": [
+   "gamblers-fallacy",
+   "streak-selection-bias",
+   "law-of-small-numbers"
+  ],
+  "origin": "Gilovich, Vallone and Tversky, 1985; reanalysis by Miller and Sanjurjo, 2018.",
+  "lessons": [
+   "04-judgment-decisions/w5-l3-randomness-hot-hand"
+  ]
+ },
+ {
+  "id": "streak-selection-bias",
+  "name": "Streak selection bias",
+  "aka": [
+   "Miller and Sanjurjo bias"
+  ],
+  "kind": "principle",
+  "category": "research-methods",
+  "oneLine": "In a finite sequence, the share of heads following a head is expected to be below 50%, even for a fair coin.",
+  "explanation": "If you take a short sequence, such as three coin flips, and compute the share of heads that follow a head, the expected share is below 50%. It is exactly 5/12, about 41.7%, for three flips and 17/42, about 40.5%, for four flips. So a player with no hot hand would show a below-average rate after a hit, and an observed 50% after a hit actually points to a small hot hand. Correcting this reversed the original hot-hand conclusion.",
+  "example": "Flip a coin four times, look at what follows each head, and you will see fewer heads than half on average.",
+  "evidence": {
+   "status": "replicated",
+   "note": "The library says the mathematical bias is accepted, though the size of real hot hands is disputed."
+  },
+  "related": [
+   "hot-hand",
+   "gamblers-fallacy"
+  ],
+  "origin": "Miller and Sanjurjo, 2018.",
+  "lessons": [
+   "04-judgment-decisions/w5-l3-randomness-hot-hand"
+  ]
+ },
+ {
+  "id": "choice-architecture",
+  "name": "Choice architecture",
+  "kind": "principle",
+  "category": "decision-choice",
+  "oneLine": "The way options are laid out, including order, defaults, wording and effort required.",
+  "explanation": "Choice architecture is the design of the setting in which people choose. It covers the order of options, what is pre-selected, the wording and how much effort each option takes. There is no neutral design: someone always chooses how options appear. Nudges are changes to choice architecture. Defaults, order and wording all count as design choices, even when nobody meant them to steer. That is why nudging cannot be avoided, only done well or badly. Thaler and Sunstein used the term in their 2008 book on nudges.",
+  "example": "A cafeteria decides what goes at eye level.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "A design concept, not an empirical finding."
+  },
+  "related": [
+   "nudge",
+   "default-effect"
+  ],
+  "origin": "Used by Thaler and Sunstein, 2008.",
+  "lessons": [
+   "04-judgment-decisions/w6-l1-nudges-evidence"
+  ]
+ },
+ {
+  "id": "nudge",
+  "name": "Nudge",
+  "aka": [
+   "nudging",
+   "choice architecture intervention"
+  ],
+  "kind": "technique",
+  "category": "decision-choice",
+  "oneLine": "A change in how options are presented that predictably alters behaviour without forbidding options.",
+  "explanation": "A nudge changes choice architecture without forbidding anything or changing incentives much. Examples are defaults, simplified forms, reminders and social-norm messages. Mertens and colleagues (2022) pooled over 2 million people and found d = 0.43 (95% CI 0.38 to 0.48) after a correction, larger for defaults (0.62) and food (0.65). But Maier and colleagues' bias-adjusted estimate was 0.04 (0.00 to 0.14). Real-world nudge units found 1.4 percentage points against 8.7 in academic papers. Nudges can work, especially defaults, but averages are smaller than the published literature suggests.",
+  "example": "Putting healthy food at eye level or sending a reminder text.",
+  "evidence": {
+   "status": "mixed",
+   "note": "Real-world nudge trials find effects much smaller than published studies. DellaVigna and Linos (2022) estimate selective publication and low power explain about 70% of the gap.",
+   "findingId": "nudge-units-scale"
+  },
+  "watchFor": "Ask who benefits and whether the nudge is transparent.",
+  "origin": "Thaler and Sunstein, 2008.",
+  "related": [
+   "choice-architecture",
+   "default-effect",
+   "boost",
+   "publication-bias"
+  ],
+  "seeAlso": [
+   "libertarian paternalism",
+   "dark patterns"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w6-l1-nudges-evidence",
+   "04-judgment-decisions/w6-l2-boosts-debiasing"
+  ]
+ },
+ {
+  "id": "default-effect",
+  "name": "Default effect",
+  "aka": [
+   "defaults",
+   "opt-out versus opt-in",
+   "automatic enrolment"
+  ],
+  "kind": "effect",
+  "category": "decision-choice",
+  "oneLine": "People tend to stay with the pre-set option.",
+  "explanation": "Johnson and Goldstein (2003) found effective donor-consent rates of about 4% to 28% in four opt-in countries against about 86% to 99.98% in opt-out ones, with almost 60 points separating them. In their online experiment, 161 people agreed to be donors 42% under opt-in, 82% under opt-out and 79% with no default. Madrian and Shea found automatic enrolment into a retirement plan raised participation from 37.4% to 85.9% in one firm. Reasons: status quo bias, inertia, effort and seeing the default as a recommendation. Abadie and Gay found a sizeable effect of presumed consent after controls, but raw consent gaps are not the same as organs donated.",
+  "example": "You stay in a pension scheme because you were enrolled automatically.",
+  "evidence": {
+   "status": "disputed",
+   "note": "The direction of the default effect is supported, but headline nudge sizes shrink after bias correction and lives saved is mixed.",
+   "findingId": "default-organ-donation"
+  },
+  "watchFor": "Check what the default is whenever you fill in a form.",
+  "related": [
+   "nudge",
+   "status-quo-bias",
+   "choice-architecture"
+  ],
+  "origin": "Johnson and Goldstein, 2003; Madrian and Shea, 2001.",
+  "lessons": [
+   "04-judgment-decisions/w6-l1-nudges-evidence"
+  ]
+ },
+ {
+  "id": "publication-bias",
+  "name": "Publication bias",
+  "aka": [
+   "file drawer problem",
+   "selective publication"
+  ],
+  "kind": "principle",
+  "category": "research-methods",
+  "oneLine": "Published results overstate effects because studies with null results often go unpublished.",
+  "explanation": "Studies with significant results are more likely to be published. This inflates average effects. In the nudge debate, Mertens and colleagues found moderate bias (Egger's test b = 2.10) and estimated d would fall to 0.31 under moderate and 0.08 under severe bias. A robust Bayesian re-analysis gave 0.04. It shows that an average is overstated, not that all effects are zero.",
+  "example": "Ten labs test an idea, only the two that find an effect publish.",
+  "evidence": {
+   "status": "replicated",
+   "note": "Journals publish mostly positive results, and Registered Reports reveal a far lower rate.",
+   "findingId": "publication-bias-positive-results"
+  },
+  "counter": "Use bias-adjusted meta-analyses and real-world trials rather than single studies.",
+  "related": [
+   "nudge",
+   "default-effect"
+  ],
+  "seeAlso": [
+   "p-hacking",
+   "Registered Reports"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w6-l1-nudges-evidence"
+  ]
+ },
+ {
+  "id": "boost",
+  "name": "Boost",
+  "kind": "technique",
+  "category": "decision-choice",
+  "oneLine": "An intervention that builds a person's own skill for deciding better.",
+  "explanation": "Hertwig and Grune-Yanoff (2017) distinguish boosts from nudges. A nudge changes the environment, usually without people noticing. A boost builds competences such as risk literacy or simple decision rules so people can choose better themselves. Boosts need motivation and effort. They differ in targets, causal pathways, assumptions about cognition, reversibility and normative implications. Nudges work passively but may lapse when removed.",
+  "example": "Teaching someone to read a risk table instead of changing the table.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "A conceptual framework with no new data."
+  },
+  "related": [
+   "nudge",
+   "debiasing",
+   "natural-frequencies"
+  ],
+  "origin": "Hertwig and Grune-Yanoff, 2017.",
+  "lessons": [
+   "04-judgment-decisions/w6-l2-boosts-debiasing"
+  ]
+ },
+ {
+  "id": "debiasing",
+  "name": "Debiasing",
+  "kind": "technique",
+  "category": "judgment-probability",
+  "oneLine": "Any attempt to reduce a bias by changing the person, the task or the process.",
+  "explanation": "Approaches fall in three groups: change the person (training), change the task (how information is presented, for example natural frequencies) and change the process (checklists, independent judgments). Morewedge and colleagues (2015) used a single-session game or a 30-minute video and found medium to large immediate effects persisting at least two months, with games larger. Transfer to real decisions is less tested. Warnings often have small effects.",
+  "example": "A training game teaches you to spot anchoring.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "No independent replication of Morewedge and colleagues found. Transfer to real decisions is limited."
+  },
+  "counter": "Combine task and process changes with training.",
+  "related": [
+   "boost",
+   "decision-hygiene",
+   "bias-blind-spot",
+   "consider-the-opposite"
+  ],
+  "origin": "Morewedge and colleagues, 2015.",
+  "lessons": [
+   "04-judgment-decisions/w6-l2-boosts-debiasing"
+  ]
+ },
+ {
+  "id": "bias-blind-spot",
+  "name": "Bias blind spot",
+  "kind": "bias",
+  "category": "self-knowledge",
+  "oneLine": "Seeing other people's biases more than your own.",
+  "explanation": "People spot biases in others more readily than in themselves. Knowing about a bias does not switch it off, which is why learning about biases does not make you immune. Awareness helps a little at best. It is one reason debiasing is hard: many biases arise from fast, automatic processes, and knowing about a bias does not switch it off. It is also why training such as Morewedge and colleagues used includes feedback on your own answers.",
+  "example": "You are sure your colleague is anchored by the first offer but that you are not.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "The library records no replication test; it was one of the biases targeted in Morewedge and colleagues' training."
+  },
+  "watchFor": "Notice when you are certain a bias affects others but not you.",
+  "related": [
+   "debiasing",
+   "overconfidence"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w6-l2-boosts-debiasing"
+  ]
+ },
+ {
+  "id": "decision-hygiene",
+  "name": "Decision hygiene",
+  "kind": "technique",
+  "category": "judgment-probability",
+  "oneLine": "Process habits that reduce noise without needing to know which bias is at work.",
+  "explanation": "Kahneman, Sibony and Sunstein (2021) compare it with washing hands without knowing which germ is on them. Examples: have experts form independent judgments before discussing, break a decision into separate assessments scored on fixed scales, delay holistic intuition until the evidence has been gathered, and average several judgments. It is a small set of habits aimed at reducing scatter. It is useful because you do not need to know which bias is at work. The aim is to cut scatter between judgments by process alone.",
+  "example": "Each interviewer scores candidates separately before the panel meets.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "The library notes the hygiene list itself was not checked."
+  },
+  "related": [
+   "noise",
+   "noise-audit",
+   "debiasing"
+  ],
+  "origin": "Kahneman, Sibony and Sunstein, 2021.",
+  "lessons": [
+   "04-judgment-decisions/w6-l2-boosts-debiasing",
+   "04-judgment-decisions/w3-l3-bias-variance-noise"
+  ]
+ },
+ {
+  "id": "consider-the-opposite",
+  "name": "Consider the opposite",
+  "kind": "technique",
+  "category": "judgment-probability",
+  "oneLine": "Asking 'why might I be wrong?' to reduce some biases.",
+  "explanation": "The idea is that actively thinking of reasons you could be wrong may reduce anchoring and overconfidence, though the effect is modest. The library found no source for this claim and marks it unconfirmed. The related finding is that considering reasons an outcome might have been different helps somewhat against hindsight bias. Treat it as an idea with limited support here, not an established fix.",
+  "example": "Before a forecast, you list two reasons the opposite could happen.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "The library found no source for the claim for anchoring and overconfidence and treats it as unconfirmed."
+  },
+  "related": [
+   "debiasing",
+   "hindsight-bias",
+   "anchoring"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w6-l2-boosts-debiasing",
+   "04-judgment-decisions/w1-l2-biases-catalogue"
+  ]
+ },
+ {
+  "id": "calibration",
+  "name": "Calibration",
+  "kind": "principle",
+  "category": "judgment-probability",
+  "oneLine": "Your stated probabilities match how often things happen.",
+  "explanation": "Calibration means that of the events you call 70% likely, about 70% should happen. In the Good Judgment Project, training and teaming improved both calibration and resolution. It is the opposite of overconfidence. A well-calibrated forecaster is neither overconfident nor underconfident. You can check it by grouping your forecasts by stated probability and comparing each group with how often events happened. It is scored together with resolution in measures such as the Brier score.",
+  "example": "Of 100 predictions you rated at 90%, about 90 come true.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "A scoring concept; the library reports training improved calibration in the tournament."
+  },
+  "related": [
+   "resolution",
+   "brier-score",
+   "overconfidence",
+   "superforecasting"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w6-l3-forecasting-expert-judgment",
+   "04-judgment-decisions/w6-l2-boosts-debiasing"
+  ]
+ },
+ {
+  "id": "resolution",
+  "name": "Resolution",
+  "aka": [
+   "discrimination"
+  ],
+  "kind": "principle",
+  "category": "judgment-probability",
+  "oneLine": "The ability to separate events that happen from those that do not by giving them different probabilities.",
+  "explanation": "A forecaster has resolution if they give higher probabilities to things that happen than to things that do not. Someone who says 50% to everything is perfectly calibrated at best but has no resolution. Calibration and resolution are different skills: one is about matching confidence to reality, the other about separating the cases. The Brier score rewards both. In the tournament, training, teaming and tracking improved both.",
+  "example": "A weather forecaster who says 80% before rainy days and 10% before dry ones.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "A scoring concept."
+  },
+  "related": [
+   "calibration",
+   "brier-score"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w6-l3-forecasting-expert-judgment"
+  ]
+ },
+ {
+  "id": "brier-score",
+  "name": "Brier score",
+  "kind": "technique",
+  "category": "judgment-probability",
+  "oneLine": "The mean squared difference between a probability forecast and the outcome; lower is better.",
+  "explanation": "The outcome is 1 if the event happened and 0 if not. Always saying 50% scores 0.25. It rewards both calibration and resolution and punishes confident misses. Brier introduced it in 1950. It is the standard scoring rule the library uses to compare forecasters in the Good Judgment Project. Because errors are squared, a confident miss costs far more than a cautious one, which discourages bluffing.",
+  "example": "Saying 90% and being wrong scores badly, while 60% and being wrong scores less badly.",
+  "evidence": {
+   "status": "not-tested",
+   "note": "A scoring rule, not an empirical finding."
+  },
+  "related": [
+   "calibration",
+   "resolution",
+   "superforecasting"
+  ],
+  "origin": "Brier, 1950.",
+  "lessons": [
+   "04-judgment-decisions/w6-l3-forecasting-expert-judgment"
+  ]
+ },
+ {
+  "id": "expert-political-judgment",
+  "name": "Expert political judgment",
+  "aka": [
+   "Tetlock's expert forecasting study"
+  ],
+  "kind": "effect",
+  "category": "judgment-probability",
+  "oneLine": "Experts making long-range political forecasts did poorly and were overconfident.",
+  "explanation": "In Tetlock's study, 284 experts made about 29,000 predictions. Findings: overconfidence, hindsight bias and difficulty beating simple statistical models. Experts high on need for closure exaggerated how far they beat chance. It is often said to show experts do no better than chance, but the 2014 summary says it was not designed to reward optimal performance and had no public winners and losers. Experts beat laypeople in many domains.",
+  "example": "A pundit predicts an election outcome confidently and is wrong.",
+  "evidence": {
+   "status": "mixed",
+   "note": "Modest expert accuracy is supported by the later tournament, but the fox versus hedgehog split is a single-study result."
+  },
+  "watchFor": "Ask for the forecaster's track record.",
+  "related": [
+   "fox-versus-hedgehog",
+   "superforecasting",
+   "overconfidence",
+   "hindsight-bias"
+  ],
+  "origin": "Tetlock, 2005.",
+  "lessons": [
+   "04-judgment-decisions/w6-l3-forecasting-expert-judgment"
+  ]
+ },
+ {
+  "id": "fox-versus-hedgehog",
+  "name": "Fox versus hedgehog",
+  "aka": [
+   "foxes and hedgehogs"
+  ],
+  "kind": "theory",
+  "category": "thinking-language",
+  "oneLine": "Flexible many-idea thinkers forecast better than one-big-idea thinkers.",
+  "explanation": "Foxes draw on many ideas, hedge and update. Hedgehogs apply one big theory. In Tetlock's study, lower-need-for-closure foxes outperformed higher-need-for-closure hedgehogs. It is a single-study result. The names come from the idea of a fox who knows many things and a hedgehog who knows one big thing. In the 2014 summary of Tetlock's study, foxes outperformed hedgehogs. The library flags this as one study, so treat the split with caution.",
+  "example": "A fox mixes economics, history and polls. A hedgehog explains everything with one theory.",
+  "evidence": {
+   "status": "mixed",
+   "note": "A single-study result, according to the library."
+  },
+  "related": [
+   "expert-political-judgment",
+   "superforecasting"
+  ],
+  "origin": "Tetlock, 2005.",
+  "lessons": [
+   "04-judgment-decisions/w6-l3-forecasting-expert-judgment"
+  ]
+ },
+ {
+  "id": "superforecasting",
+  "name": "Superforecasting",
+  "aka": [
+   "Good Judgment Project",
+   "superforecasters"
+  ],
+  "kind": "technique",
+  "category": "judgment-probability",
+  "oneLine": "Some people, the top 2%, forecast world events well beyond chance and stay accurate over time.",
+  "explanation": "The Good Judgment Project was one of five teams in a US government forecasting tournament. Mellers and colleagues (2014) found training, teaming and tracking improved accuracy. Superforecasters, about the top 2%, stayed accurate in later years rather than regressing to the mean (Mellers et al., 2015). Explanations included cognitive style, task skill, motivation and good team environments. Research points to habits such as updating, using base rates and breaking problems down. Questions were short-term and well defined, so long-term forecasting is untested this way.",
+  "example": "A volunteer forecaster consistently scores better than analysts on geopolitical questions.",
+  "evidence": {
+   "status": "replicated",
+   "note": "Replicated within the tournament across years, but external replication is limited.",
+   "findingId": "superforecasting"
+  },
+  "related": [
+   "calibration",
+   "brier-score",
+   "wisdom-of-crowds",
+   "fox-versus-hedgehog",
+   "expert-political-judgment"
+  ],
+  "origin": "Good Judgment Project, Tetlock and colleagues, from 2011.",
+  "lessons": [
+   "04-judgment-decisions/w6-l3-forecasting-expert-judgment",
+   "04-judgment-decisions/w6-l2-boosts-debiasing"
+  ]
+ },
+ {
+  "id": "wisdom-of-crowds",
+  "name": "Wisdom of crowds",
+  "aka": [
+   "forecast aggregation"
+  ],
+  "kind": "effect",
+  "category": "judgment-probability",
+  "oneLine": "Averaging many independent forecasts beats most individuals.",
+  "explanation": "Averaging many forecasts, sometimes giving extra weight to good forecasters, beats most individuals. Atanasov and colleagues (2017) compared prediction markets and polls, but the library could not read the abstract, so the claim rests on the wider wisdom-of-crowds literature. Independent averages are accurate, but social influence erodes the benefit. The effect needs the guesses to be independent. Once people see each other's answers, they tend to follow one another and the benefit shrinks.",
+  "example": "Averaging fifty guesses of the weight of an ox.",
+  "evidence": {
+   "status": "mixed",
+   "note": "Independent averages are accurate; social influence quickly destroys the benefit.",
+   "findingId": "wisdom-of-crowds"
+  },
+  "counter": "Collect judgments independently before discussing.",
+  "related": [
+   "superforecasting",
+   "decision-hygiene"
+  ],
+  "lessons": [
+   "04-judgment-decisions/w6-l3-forecasting-expert-judgment"
+  ]
+ },
+ {
+  "id": "clinical-vs-mechanical-prediction",
+  "name": "Clinical versus mechanical prediction",
+  "aka": [
+   "Meehl's argument",
+   "actuarial versus clinical judgment"
+  ],
+  "kind": "principle",
+  "category": "judgment-probability",
+  "oneLine": "Simple statistical formulas match or beat expert judgment in many fields.",
+  "explanation": "Meehl (1954) argued that simple formulas can match or beat expert judgment. Grove and colleagues (2000) found mechanical prediction was on average about 10% more accurate, substantially better in 33% to 47% of studies, while clinicians were substantially better in only 6% to 16%. Dawes, Faust and Meehl (1989) explained that people use cues inconsistently and overweight vivid case details. Judgment is still needed to choose cues and handle cases the model does not cover.",
+  "example": "A scoring formula predicts whether patients will do well, and beats the doctor's overall impression.",
+  "evidence": {
+   "status": "replicated",
+   "note": "Across many fields, a formula combining the same data beat or matched the expert far more often than the reverse.",
+   "findingId": "clinical-vs-mechanical"
+  },
+  "counter": "Use validated formulas to combine cues.",
+  "related": [
+   "noise",
+   "tallying-heuristic",
+   "conditions-for-intuitive-expertise"
+  ],
+  "origin": "Meehl, 1954.",
+  "lessons": [
+   "04-judgment-decisions/w6-l3-forecasting-expert-judgment",
+   "04-judgment-decisions/w3-l3-bias-variance-noise"
+  ]
+ }
+]

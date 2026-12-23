@@ -1,0 +1,2398 @@
+[
+  {
+    "id": "cialdini-principles-of-influence",
+    "name": "Cialdini's principles of influence",
+    "aka": [
+      "six principles of persuasion",
+      "seven principles of influence"
+    ],
+    "kind": "model",
+    "category": "persuasion-manipulation",
+    "oneLine": "A list of seven labelled tendencies that make people say yes: reciprocity, commitment, social proof, authority, liking, scarcity and unity.",
+    "explanation": "Robert Cialdini, a social psychologist, set out six principles in his book Influence: reciprocity, commitment and consistency, social proof, authority, liking and scarcity. A seventh, unity (shared identity), came later. He built the list by combining lab experiments with time spent learning from sales, fundraising and advertising professionals. So the framework is a classification of tactics, not one tested theory with exact predictions. The principles are tendencies, not laws, and each has conditions where it weakens or reverses. The library treats the evidence principle by principle: some parts are solid, others wobbly. Several principles also overlap, for example social proof and liking both work through similarity.",
+    "example": "A charity sends free labels (reciprocity), a shop says only 2 left (scarcity) and a site shows a bestseller badge (social proof). One campaign can stack several principles at once.",
+    "evidence": {
+      "status": "mixed",
+      "note": "The library rates the framework as mixed, because each principle has a different evidence record. The first book edition year is unsettled (early editions are listed between 1980 and 1984)."
+    },
+    "watchFor": "Notice when a request arrives together with a gift, a small first ask, a crowd cue, a title, a friendly stranger or a deadline. Those are the signs of a principle being used on you.",
+    "counter": "Ask four questions of any technique: is there field data, has it been replicated, how big is the effect, and does it work when the target knows about it?",
+    "origin": "Robert Cialdini, in Influence (early 1980s; expanded edition 2021). Unity was first proposed in Pre-Suasion (2016).",
+    "related": [
+      "reciprocity-principle",
+      "commitment-and-consistency",
+      "social-proof",
+      "authority-principle",
+      "liking-principle",
+      "scarcity-principle",
+      "unity-principle"
+    ],
+    "seeAlso": [
+      "heuristic",
+      "compliance"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w1-l1-cialdini-framework-and-evidence",
+      "08-influence-persuasion/w1-l2-reciprocity-and-commitment",
+      "08-influence-persuasion/w1-l3-social-proof-authority-liking-scarcity"
+    ]
+  },
+  {
+    "id": "unity-principle",
+    "name": "Unity principle",
+    "aka": [
+      "shared identity"
+    ],
+    "kind": "principle",
+    "category": "persuasion-manipulation",
+    "oneLine": "People are more open to persuasion from someone they see as part of their own group or identity.",
+    "explanation": "Unity is the seventh principle in Cialdini's list. It refers to persuasion that works through a shared identity: \"we are the same kind of people\". It was first proposed in his 2016 book Pre-Suasion and became a full chapter in the 2021 expanded edition of Influence. Researchers disagree about whether it adds anything beyond liking and ordinary social identity, which are covered by other ideas. The library does not give a specific replication test for it, so treat it as a useful label rather than a proven separate effect.",
+    "example": "A fundraiser says \"as fellow parents at this school, we all want the same thing\", using a shared identity to make the ask feel natural.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a proposed principle. The library records no replication test, and it is unclear whether it is separate from liking."
+    },
+    "watchFor": "Be alert when a speaker stresses \"we\", \"our community\" or \"people like us\" just before asking for something.",
+    "origin": "Added by Cialdini in Pre-Suasion (2016) and as a chapter in the 2021 edition of Influence.",
+    "related": [
+      "cialdini-principles-of-influence",
+      "liking-principle"
+    ],
+    "seeAlso": [
+      "social identity theory"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w1-l1-cialdini-framework-and-evidence"
+    ]
+  },
+  {
+    "id": "heuristic",
+    "name": "Heuristic (mental shortcut)",
+    "aka": [
+      "rule of thumb"
+    ],
+    "kind": "heuristic",
+    "category": "judgment-probability",
+    "oneLine": "A quick rule of thumb that is usually right but can be exploited.",
+    "explanation": "People cannot analyse every request or claim in detail, so they lean on simple rules such as \"experts are usually right\" or \"if everyone is doing it, it is probably fine\". These rules are called heuristics. They save effort and are right most of the time. Influence techniques often work by triggering a rule in a setting where it misleads, for example a fake expert or a made-up crowd. Heuristics are not always errors: the library stresses that they are efficient and mostly accurate. The same idea sits behind the heuristic route in Chaiken's heuristic-systematic model.",
+    "example": "You buy the brand with the most five-star reviews without reading any of them, using \"popular means good\" as your rule.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a general concept, not a single empirical finding, so the library records no replication test."
+    },
+    "watchFor": "Notice when you decide in seconds on a cue such as a title, a crowd or a deadline rather than on the content.",
+    "related": [
+      "heuristic-systematic-model",
+      "authority-principle",
+      "social-proof",
+      "peripheral-route-to-persuasion"
+    ],
+    "seeAlso": [
+      "availability heuristic",
+      "dual-process theory"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w1-l1-cialdini-framework-and-evidence",
+      "08-influence-persuasion/w2-l2-hsm-source-and-message-factors"
+    ]
+  },
+  {
+    "id": "four-question-evidence-check",
+    "name": "Four-question evidence check",
+    "kind": "technique",
+    "category": "research-methods",
+    "oneLine": "A four-step test for any persuasion claim: field data, replication, effect size and whether it works when known.",
+    "explanation": "The course gives learners a simple check for any influence technique. First, is there a field experiment measuring real behaviour? Second, have independent teams replicated it? Third, how big is the effect, and for whom? Fourth, does it still work when the target knows about it? The check helps separate three kinds of evidence: a lab effect (measured in a controlled setting, often with students), a field effect (measured on real behaviour such as donations or purchases) and a practitioner anecdote (a story from sales or marketing). A famous name or a catchy label guarantees only that someone noticed a pattern.",
+    "example": "A blog says a countdown timer doubles sales. You ask: where is the real-sales experiment, was it repeated elsewhere, how large was the change, and does it still work once customers know the timer is a trick?",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a method for judging claims, not an empirical finding."
+    },
+    "counter": "Use the four questions before trusting a technique. The library notes that knowing about a technique helps only modestly, and practised resistance scripts work better.",
+    "related": [
+      "publication-bias",
+      "meta-analysis",
+      "many-labs-projects"
+    ],
+    "seeAlso": [
+      "replication crisis"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w1-l1-cialdini-framework-and-evidence"
+    ]
+  },
+  {
+    "id": "publication-bias",
+    "name": "Publication bias",
+    "aka": [
+      "file drawer problem"
+    ],
+    "kind": "principle",
+    "category": "research-methods",
+    "oneLine": "Studies with positive results get published more often, which makes effects look bigger than they are.",
+    "explanation": "Journals and researchers tend to favour studies that find an effect. Studies that find nothing often stay unpublished. When you then read only the published studies, or combine them in a meta-analysis, the average effect looks larger than the truth. The influence module meets this problem repeatedly: in the wider replication crisis, in the nudge literature, where bias-adjusted effects are much smaller than headline ones, and in comparisons of academic trials with nudge-unit trials. Bias-correction methods exist, but they rest on strong assumptions, so researchers still argue about how much to adjust.",
+    "example": "Twenty labs test a tactic and only the five that found a benefit get published. A reader sees five successes and concludes the tactic works.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The library's replication file records that almost all published psychology studies report positive results, which supports the pattern.",
+      "findingId": "publication-bias-positive-results"
+    },
+    "watchFor": "Be wary when a field's results are all positive and all from the original authors, especially for flashy single studies.",
+    "counter": "Prefer large preregistered studies and bias-adjusted meta-analyses over single published papers.",
+    "related": [
+      "meta-analysis",
+      "many-labs-projects",
+      "four-question-evidence-check"
+    ],
+    "seeAlso": [
+      "p-hacking",
+      "replication crisis"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w1-l1-cialdini-framework-and-evidence",
+      "08-influence-persuasion/w4-l1-behavioural-design-and-nudges"
+    ]
+  },
+  {
+    "id": "meta-analysis",
+    "name": "Meta-analysis",
+    "kind": "technique",
+    "category": "research-methods",
+    "oneLine": "A statistical method that combines the results of many studies into one overall estimate.",
+    "explanation": "Instead of trusting one study, a meta-analysis pools many studies of the same question and calculates an average effect, often with a measure of how much the studies disagree. It is usually more trustworthy than a single experiment. But it has limits: if the studies it pools were selected by publication bias, the average is inflated, and if the studies are very different, the average can hide real variation. In this module, meta-analyses give the sizes of foot-in-the-door and door-in-the-face effects, fear appeals, nudges and choice overload. Researchers then argue about how well each one corrects for bias.",
+    "example": "A review pools 127 fear-appeal papers and reports an average effect, rather than relying on a single anti-smoking ad test.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a research method, not a finding about behaviour."
+    },
+    "related": [
+      "publication-bias",
+      "many-labs-projects",
+      "four-question-evidence-check"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w1-l1-cialdini-framework-and-evidence",
+      "08-influence-persuasion/w3-l1-sequential-compliance-techniques",
+      "08-influence-persuasion/w4-l1-behavioural-design-and-nudges"
+    ]
+  },
+  {
+    "id": "many-labs-projects",
+    "name": "Many Labs replication projects",
+    "aka": [
+      "Many Labs 1",
+      "Many Labs 2",
+      "Many Labs 3"
+    ],
+    "kind": "technique",
+    "category": "research-methods",
+    "oneLine": "Large projects in which many labs run the same classic experiments to see which findings hold up.",
+    "explanation": "The Many Labs projects repeat well-known studies in many samples, using the same procedure. Many Labs 1 covered 13 effects in 36 samples (6,344 participants): ten replicated consistently, one weakly and two did not, flag priming and currency priming. Many Labs 2 covered 28 findings in 125 samples (15,305 participants) and 15 (54%) replicated in the original direction. Many Labs 3 tested need for cognition and argument quality, and replicated the main effect but not the interaction. The library uses these projects to sort solid effects (anchoring, gain-loss framing) from shaky ones (behavioural priming).",
+    "example": "Instead of one lab testing the anchoring effect on one campus, dozens of labs test it across countries with the same script.",
+    "evidence": {
+      "status": "mixed",
+      "note": "Many Labs 1 and 2 found a mix of replicated and non-replicated effects, which is the point of running them.",
+      "findingId": "ml1-overall"
+    },
+    "related": [
+      "meta-analysis",
+      "publication-bias",
+      "anchoring",
+      "framing-effect"
+    ],
+    "seeAlso": [
+      "replication crisis"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w2-l1-elaboration-likelihood-model",
+      "08-influence-persuasion/w2-l3-framing-and-priming",
+      "08-influence-persuasion/w3-l3-pricing-anchoring-choice"
+    ]
+  },
+  {
+    "id": "reciprocity-principle",
+    "name": "Reciprocity principle",
+    "aka": [
+      "norm of reciprocity",
+      "reciprocation",
+      "free gift tactic"
+    ],
+    "kind": "principle",
+    "category": "persuasion-manipulation",
+    "oneLine": "People feel they should repay what others give them, so an unasked gift can make a request hard to refuse.",
+    "explanation": "The sociologist Alvin Gouldner argued in 1960 that nearly every society teaches the rule \"repay what others give you\". A norm is an unwritten rule most people follow. The rule can be exploited because it works automatically: an unrequested gift creates a felt debt before the person has decided anything, and a small gift can bring a larger return. It weakens or reverses when the gift feels like a bribe or the motive looks cynical, and reactions differ by culture and relationship. In Regan's experiment a favour raised ticket buying whether or not the giver was liked. In Falk's charity mailing the small gift raised donations by 17% and the large gift by 75%.",
+    "example": "A charity posts you free address labels. A week later you feel a nudge to donate, even though you never asked for the labels.",
+    "evidence": {
+      "status": "mixed",
+      "note": "The favour-then-request effect appears in many forms, including a charity field experiment, but the library found no large preregistered replication of Regan's original study."
+    },
+    "watchFor": "Notice a gift or favour you did not ask for that arrives just before a request. Ask whether the gift is a gift or a lever.",
+    "counter": "Name the tactic (\"this is a free gift to make me feel in debt\"), decide the request on its merits, and accept the gift without owing the request.",
+    "origin": "Described as a norm by Alvin Gouldner (1960); tested in an experiment by Regan (1971) and in the field by Falk (2007).",
+    "related": [
+      "cialdini-principles-of-influence",
+      "door-in-the-face",
+      "thats-not-all-technique",
+      "commitment-and-consistency"
+    ],
+    "seeAlso": [
+      "gift exchange",
+      "norm"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w1-l2-reciprocity-and-commitment",
+      "08-influence-persuasion/w3-l1-sequential-compliance-techniques"
+    ]
+  },
+  {
+    "id": "commitment-and-consistency",
+    "name": "Commitment and consistency",
+    "aka": [
+      "consistency principle",
+      "public commitment"
+    ],
+    "kind": "principle",
+    "category": "persuasion-manipulation",
+    "oneLine": "People like to act in line with what they have already said or done, so a small first yes makes a bigger one easier.",
+    "explanation": "People like to see themselves as consistent. Once someone takes a stand, even a small one, later requests that fit that stand feel more natural. Two mechanisms are proposed: self-perception (\"I did that, so I must be the sort of person who...\") and a wish to look consistent to others. Commitments made in public, in writing or with effort are thought to bind more strongly. A meta-analysis of environmental commitment studies found that commitment-making appears to change behaviour in the short and long term, but the authors called the earlier results mixed and the mechanisms unclear. Foot-in-the-door and low-ball are the best-known tactics built on it.",
+    "example": "You agree to sign a small petition, and a week later you find it harder to say no to a request to volunteer for the same cause.",
+    "evidence": {
+      "status": "mixed",
+      "note": "The Lokhorst meta-analysis supports behaviour change on average, but the library calls the results mixed, many studies small and the mechanisms unclear."
+    },
+    "watchFor": "Be careful of a trivial first request that sets up a bigger one, or of being asked to write down or announce a promise.",
+    "counter": "Remember that a small earlier yes does not bind you. Judge the new request on its own merits.",
+    "related": [
+      "self-perception-theory",
+      "foot-in-the-door",
+      "low-ball-technique",
+      "cialdini-principles-of-influence"
+    ],
+    "seeAlso": [
+      "cognitive dissonance",
+      "moral licensing"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w1-l2-reciprocity-and-commitment",
+      "08-influence-persuasion/w3-l1-sequential-compliance-techniques"
+    ]
+  },
+  {
+    "id": "self-perception-theory",
+    "name": "Self-perception explanation of commitment",
+    "aka": [
+      "self-perception theory"
+    ],
+    "kind": "theory",
+    "category": "social-perception",
+    "oneLine": "People work out what they are like by watching their own behaviour, so a small act can change how they see themselves.",
+    "explanation": "This is one of the two mechanisms the library gives for commitment and foot-in-the-door effects. The idea is that you infer \"I am someone who helps\" from the fact that you helped, and then you act in line with that new self-image. The other proposed mechanism is impression management, a wish to look consistent to others. Burger's review of foot-in-the-door says several processes can operate together, including self-perception, reactance, conformity, consistency, attributions and commitment, and that the mix can explain both successes and failures. So self-perception is one candidate, not the whole story.",
+    "example": "After agreeing to display a small sign, you think \"I must be a person who cares about road safety\", and so agree to a much larger sign.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library presents this as a proposed mechanism and records no direct test of it."
+    },
+    "related": [
+      "commitment-and-consistency",
+      "foot-in-the-door"
+    ],
+    "seeAlso": [
+      "self-perception theory (Bem)",
+      "cognitive dissonance"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w1-l2-reciprocity-and-commitment",
+      "08-influence-persuasion/w3-l1-sequential-compliance-techniques"
+    ]
+  },
+  {
+    "id": "social-proof",
+    "name": "Social proof",
+    "aka": [
+      "social norm appeal"
+    ],
+    "kind": "principle",
+    "category": "persuasion-manipulation",
+    "oneLine": "People use what others do as a guide to what is correct.",
+    "explanation": "When unsure, people look at what others are doing and treat it as evidence about the right thing to do. Marketers use this with \"bestseller\" labels, review counts and messages such as \"most guests reuse their towels\". The effect depends on which norm is highlighted: a message that shows a bad behaviour as common (\"many people litter\") can backfire. Real campaigns often stack principles, for example a bestseller label combines social proof and scarcity. Field studies on hotel towels and home energy use show real but uneven effects, and some are smaller on replication than in the original.",
+    "example": "A restaurant puts \"most popular\" next to a dish, and more people order it.",
+    "evidence": {
+      "status": "mixed",
+      "note": "Norm-based messages give a moderate average effect in nudge meta-analyses, but field replications of the hotel towel study were weaker than the original."
+    },
+    "watchFor": "Notice crowd cues such as review counts, \"most popular\", \"join thousands of customers\" and ask whether the crowd is real and relevant.",
+    "counter": "Look for the underlying evidence rather than the headcount, and check whether the people described are like you.",
+    "related": [
+      "descriptive-norm",
+      "injunctive-norm",
+      "social-norm-messaging",
+      "boomerang-effect",
+      "focus-theory-of-normative-conduct",
+      "fake-social-proof"
+    ],
+    "seeAlso": [
+      "conformity",
+      "informational social influence"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w1-l1-cialdini-framework-and-evidence",
+      "08-influence-persuasion/w1-l3-social-proof-authority-liking-scarcity",
+      "08-influence-persuasion/w4-l1-behavioural-design-and-nudges"
+    ]
+  },
+  {
+    "id": "descriptive-norm",
+    "name": "Descriptive norm",
+    "kind": "principle",
+    "category": "social-influence",
+    "oneLine": "A descriptive norm is what most people actually do.",
+    "explanation": "A descriptive norm tells you the common behaviour, such as \"most guests reuse their towels\". It differs from an injunctive norm, which tells you what most people approve of. Cialdini and colleagues argued in 1990 that the two are different and can pull in different directions. A message that reports a bad common behaviour, such as littering, can accidentally make that behaviour seem normal. In the energy-bill study, telling households how their use compared with neighbours produced savings in high users but also raised use among households already below average.",
+    "example": "A sign reading \"9 out of 10 people here pay on time\" states a descriptive norm.",
+    "evidence": {
+      "status": "mixed",
+      "note": "The idea is influential, but real-world tests are mixed: the original hotel result was weaker in a German replication."
+    },
+    "watchFor": "Notice messages that state how many other people behave a certain way.",
+    "related": [
+      "injunctive-norm",
+      "boomerang-effect",
+      "social-proof",
+      "focus-theory-of-normative-conduct"
+    ],
+    "seeAlso": [
+      "social norms"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w1-l3-social-proof-authority-liking-scarcity"
+    ]
+  },
+  {
+    "id": "injunctive-norm",
+    "name": "Injunctive norm",
+    "kind": "principle",
+    "category": "social-influence",
+    "oneLine": "An injunctive norm is what most people approve or disapprove of.",
+    "explanation": "An injunctive norm concerns approval, not numbers: \"most people think littering is wrong\". It is separate from a descriptive norm, which reports what people actually do. In the San Marcos energy study, households that were already using less than average increased their use after seeing the neighbour average. Adding a smiley face, which signalled approval, removed that boomerang effect. So the approval message protected the good behaviour that the descriptive number had put at risk. The library notes it is still debated whether the two kinds of norm can be cleanly separated in real settings.",
+    "example": "A smiley face on an energy bill tells low users \"well done\", signalling approval of their low use.",
+    "evidence": {
+      "status": "mixed",
+      "note": "The smiley face result is a field experiment, but the library says whether the two norm types separate cleanly in real settings is still debated."
+    },
+    "related": [
+      "descriptive-norm",
+      "boomerang-effect",
+      "social-proof"
+    ],
+    "seeAlso": [
+      "social norms"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w1-l3-social-proof-authority-liking-scarcity"
+    ]
+  },
+  {
+    "id": "focus-theory-of-normative-conduct",
+    "name": "Focus theory of normative conduct",
+    "kind": "theory",
+    "category": "social-influence",
+    "oneLine": "Behaviour follows whichever social norm is made salient at the moment.",
+    "explanation": "Cialdini, Reno and Kallgren (1990) ran littering field experiments in five natural settings. They found that people's behaviour followed whichever norm was made prominent at that moment, and that descriptive and injunctive norms are different things. The theory explains why a poorly worded anti-litter message can backfire: it can focus attention on the fact that many people litter. It is conceptually influential, and nudge meta-analyses find that \"social reference\" nudges have a moderate average effect (d = 0.36 in Mertens et al. 2022). The library lists a preregistered replication of one study but did not read it.",
+    "example": "A clean path makes people less likely to drop litter than a path already covered in rubbish, because the visible norm differs.",
+    "evidence": {
+      "status": "mixed",
+      "note": "The library rates it mixed: influential and supported on average by nudge meta-analyses, but without a confirmed large replication."
+    },
+    "origin": "Cialdini, Reno and Kallgren, 1990.",
+    "related": [
+      "descriptive-norm",
+      "injunctive-norm",
+      "social-proof",
+      "social-norm-messaging"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w1-l3-social-proof-authority-liking-scarcity"
+    ]
+  },
+  {
+    "id": "boomerang-effect",
+    "name": "Boomerang effect",
+    "kind": "effect",
+    "category": "persuasion-manipulation",
+    "oneLine": "A message produces the opposite of the change it was meant to cause.",
+    "explanation": "In the San Marcos energy study, households were told how their power use compared with the neighbourhood average. Above-average users cut their use. But households already using less than average used more, as if the average gave them permission. A smiley face signalling approval removed the effect. The library notes that the finding is only partly replicated: a much larger programme (Allcott 2011, 600,000 households) found an average 2.0% cut in energy use, with 6.3% in the highest-use tenth and 0.3% in the lowest, and no large boomerang. Boomerangs can also come from pressure itself, a related idea called reactance.",
+    "example": "A frugal household reads that neighbours use more power than it does, and relaxes its own habits.",
+    "evidence": {
+      "status": "mixed",
+      "note": "Partly replicated: the large Allcott programme found no big boomerang among the lowest users."
+    },
+    "watchFor": "If you are designing a message, check whether telling people the average gives people below it a reason to slide up.",
+    "counter": "Pair the number with an approval cue, as the smiley face did.",
+    "related": [
+      "descriptive-norm",
+      "injunctive-norm",
+      "reactance",
+      "social-norm-messaging"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w1-l3-social-proof-authority-liking-scarcity"
+    ]
+  },
+  {
+    "id": "social-norm-messaging",
+    "name": "Social norm messaging (hotel towel study)",
+    "aka": [
+      "towel reuse cards",
+      "A room with a viewpoint"
+    ],
+    "kind": "technique",
+    "category": "persuasion-manipulation",
+    "oneLine": "Telling people what most others do, such as most guests reuse towels, to raise a desired behaviour.",
+    "explanation": "Goldstein, Cialdini and Griskevicius (2008) tested towel-reuse cards in hotels. In their first experiment, a card saying most guests reuse towels got 44.1% reuse against 35.1% for the standard environmental card. In the second, a norm for guests of the same room got 49.3%, other norm messages combined 42.8% and the standard message 37.2%. A German replication in two hotels (724 and 204 towel observations) found norm messages no better than the standard message, and the same-room norm worse in its first study. So the technique can work, but the room-specific advantage is not secure.",
+    "example": "A hotel bathroom card says \"75% of guests in this room reused their towels\" instead of a general appeal to save the planet.",
+    "evidence": {
+      "status": "mixed",
+      "note": "Hotel towel signs raise reuse, but the German replication found the \"most guests\" message worked no better than a plain environmental appeal.",
+      "findingId": "towel-reuse-social-norms"
+    },
+    "watchFor": "Notice \"most people do X\" wording on cards, bills and sign-up pages.",
+    "origin": "Goldstein, Cialdini and Griskevicius, 2008; replicated by Bohner and Schlüter, 2014.",
+    "related": [
+      "social-proof",
+      "descriptive-norm",
+      "focus-theory-of-normative-conduct"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w1-l3-social-proof-authority-liking-scarcity"
+    ]
+  },
+  {
+    "id": "cultural-variation-in-conformity",
+    "name": "Cultural variation in conformity",
+    "aka": [
+      "Bond and Smith meta-analysis"
+    ],
+    "kind": "effect",
+    "category": "social-influence",
+    "oneLine": "How much people go along with a group in Asch-type tests varies by culture and over time.",
+    "explanation": "Bond and Smith (1996) pooled 133 Asch-type line-judgement studies from 17 countries. Conformity had declined in US studies since the 1950s, and it was higher in more collectivist countries. The lesson uses this as background to social proof: following others is not a fixed constant. It depends on where and when you test it. The library rates the meta-analysis finding as replicated, but it describes a pattern across studies rather than a single effect. Conformity here means going along with a group's answer even when your own eyes say otherwise. The Asch line task is the standard test. The point for learners is that following the crowd is not a fixed human constant, so any claim about how strongly social proof works needs a time and a place attached to it.",
+    "example": "The same line-judgement test could show more going along with the group in one country than another.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The library gives this as a meta-analysis of 133 studies, and its status is replicated."
+    },
+    "related": [
+      "social-proof"
+    ],
+    "seeAlso": [
+      "Asch conformity",
+      "collectivism"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w1-l3-social-proof-authority-liking-scarcity"
+    ]
+  },
+  {
+    "id": "authority-principle",
+    "name": "Authority principle",
+    "aka": [
+      "deference to authority"
+    ],
+    "kind": "principle",
+    "category": "persuasion-manipulation",
+    "oneLine": "People defer to credible experts and to symbols of authority such as uniforms and titles.",
+    "explanation": "People often give weight to a source who seems expert, officially titled or well dressed. Advertisers and scammers use white coats, logos and phrases like \"studies show\". Milgram's obedience experiments are often cited as proof, but the library says they are more complicated: later work suggests that people obeyed when they identified with the scientific goals of the experimenter, not simply because they were ordered. Source credibility research adds that credible sources help most when the audience is not thinking hard. So authority is a real cue, but the evidence is not a single clean demonstration.",
+    "example": "An ad shows an actor in a white coat saying a toothpaste is \"recommended by experts\".",
+    "evidence": {
+      "status": "mixed",
+      "note": "The library cites the Milgram findings as disputed in interpretation, so the principle is only partly supported."
+    },
+    "watchFor": "Look for symbols (a coat, a title, a logo, \"studies show\") with no checkable evidence behind them.",
+    "counter": "Ask what the person's expertise is in this specific topic and what evidence they give.",
+    "related": [
+      "source-credibility",
+      "cialdini-principles-of-influence",
+      "heuristic"
+    ],
+    "seeAlso": [
+      "obedience to authority",
+      "Milgram experiment"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w1-l3-social-proof-authority-liking-scarcity",
+      "08-influence-persuasion/w2-l2-hsm-source-and-message-factors"
+    ]
+  },
+  {
+    "id": "liking-principle",
+    "name": "Liking principle",
+    "kind": "principle",
+    "category": "persuasion-manipulation",
+    "oneLine": "People say yes more readily to someone they like.",
+    "explanation": "Similarity, compliments, familiarity and attractiveness all raise liking, and liking makes agreeing easier. Marketing and sales use this by finding common ground, praising or building rapport. The library treats the evidence for liking carefully. Burger and colleagues' four experiments showed that similarity to a requester increased compliance, but the effect disappeared if the similarity was described as common. The library found no independent preregistered replication. A claim that liking works even when people suspect flattery is marked unsupported until a source is added.",
+    "example": "A salesperson says they also grew up in your town, and you feel more willing to take their advice.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library found no independent preregistered replication of the similarity experiments."
+    },
+    "watchFor": "Notice sudden shared interests, compliments or \"we are alike\" talk right before a request.",
+    "counter": "Separate how much you like the person from how good the offer is.",
+    "related": [
+      "incidental-similarity-effect",
+      "mere-exposure-effect",
+      "unity-principle",
+      "cialdini-principles-of-influence"
+    ],
+    "seeAlso": [
+      "interpersonal attraction"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w1-l3-social-proof-authority-liking-scarcity"
+    ]
+  },
+  {
+    "id": "incidental-similarity-effect",
+    "name": "Incidental similarity effect",
+    "aka": [
+      "What a coincidence!",
+      "shared birthday effect"
+    ],
+    "kind": "effect",
+    "category": "social-perception",
+    "oneLine": "People comply more with a request when they believe they share a trivial detail, like a birthday, with the requester.",
+    "explanation": "Burger and colleagues (2004) ran four studies. Undergraduates who believed they shared a birthday, a first name or fingerprint similarities with a requester complied more than those who did not. There was no increase when the similarity belonged to someone other than the requester, or when it was described as common. The library has the abstract only, so sample sizes and effect sizes are not confirmed. It is one of the few experimental supports for the liking principle in the lesson.",
+    "example": "A stranger asking for a favour mentions that you share a birthday, and you find yourself agreeing more easily.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library found no independent preregistered replication of these experiments."
+    },
+    "related": [
+      "liking-principle"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w1-l3-social-proof-authority-liking-scarcity"
+    ]
+  },
+  {
+    "id": "scarcity-principle",
+    "name": "Scarcity principle",
+    "aka": [
+      "limited supply",
+      "cookie jar study",
+      "only 2 left"
+    ],
+    "kind": "principle",
+    "category": "persuasion-manipulation",
+    "oneLine": "Things seem more valuable when they are limited or running out.",
+    "explanation": "\"Only 3 left\" and \"limited edition\" try to raise the value of an item by making it rare. In a classic study, people rated identical cookies from a jar with 2 cookies as more desirable than cookies from a jar with 10, and a drop in supply caused by demand raised value more than an accidental one (Worchel, Lee and Adewole, 1975, as summarised by secondary sources). A 1991 review pooled 32 articles on the idea but the library did not read its overall result, so it states no overall finding. Effects are real in some marketing contexts, but they are not universal.",
+    "example": "A travel site shows \"2 rooms left at this price\" and you book sooner than you meant to.",
+    "evidence": {
+      "status": "mixed",
+      "note": "The library found no direct replication of the cookie study, and could not state the overall result of the review of the scarcity literature."
+    },
+    "watchFor": "Look for countdowns, low-stock labels and \"limited time\" notes, and ask whether the limit is real.",
+    "counter": "Ask: \"do I want this at the normal price and time?\"",
+    "origin": "Cookie study by Worchel, Lee and Adewole (1975); review by Lynn (1991).",
+    "related": [
+      "commodity-theory",
+      "scarcity-mindset",
+      "fake-countdown-timer",
+      "low-stock-message"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w1-l3-social-proof-authority-liking-scarcity"
+    ]
+  },
+  {
+    "id": "commodity-theory",
+    "name": "Commodity theory",
+    "kind": "theory",
+    "category": "decision-choice",
+    "oneLine": "A thing is valued to the extent that it is unavailable.",
+    "explanation": "Commodity theory holds that anything people can have less easily seems more valuable. Lynn (1991) pooled studies testing it in a quantitative review covering 32 articles. The library confirmed the scope of that review but did not read its effect sizes, so it does not state how strong the evidence is overall. The theory sits behind scarcity tactics in marketing, such as limited editions and low-stock warnings. A commodity here means anything that can be possessed, such as a ticket, a gadget or a place on a course. The theory predicts that cutting availability raises perceived value, whatever the item actually is. A limitation is that a pooled review only tells you about the studies in it, and the library says nothing about its effect size.",
+    "example": "A trainer with a numbered limited run feels more desirable than an identical one sold everywhere.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library confirms that a review of 32 articles exists but did not read its results, so no overall finding is stated."
+    },
+    "origin": "Tested in a review by Lynn (1991).",
+    "related": [
+      "scarcity-principle"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w1-l3-social-proof-authority-liking-scarcity"
+    ]
+  },
+  {
+    "id": "scarcity-mindset",
+    "name": "Scarcity mindset",
+    "aka": [
+      "bandwidth tax",
+      "having too little"
+    ],
+    "kind": "theory",
+    "category": "decision-choice",
+    "oneLine": "Being short of money or time narrows attention and affects decisions.",
+    "explanation": "This is different from \"only 3 left\" marketing. It concerns what happens to the mind when a person is short of resources: attention narrows towards the shortage. Shah, Mullainathan and Shafir (2012) set out the idea. A later audit (O'Donnell et al. 2021) replicated 20 studies from papers citing it, and found considerable variability: some strong successes and some undeniable failures. The authors do not give an overall replication rate. So the findings should be treated as promising but unsettled.",
+    "example": "Someone worrying about rent this week has less mental room for a long-term plan.",
+    "evidence": {
+      "status": "mixed",
+      "note": "The 2021 audit replicated 20 studies with some strong successes and some undeniable failures, and gave no overall rate."
+    },
+    "origin": "Shah, Mullainathan and Shafir, 2012.",
+    "related": [
+      "scarcity-principle"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w1-l3-social-proof-authority-liking-scarcity"
+    ]
+  },
+  {
+    "id": "elaboration-likelihood-model",
+    "name": "Elaboration likelihood model",
+    "aka": [
+      "ELM"
+    ],
+    "kind": "model",
+    "category": "persuasion-manipulation",
+    "oneLine": "A model saying people process persuasive messages either by careful thought or by simple cues, depending on motivation and ability.",
+    "explanation": "Richard Petty and John Cacioppo's model (1981, 1986) says there are two broad ways to process a message. Elaboration means careful thinking about its content. With high motivation (personal relevance, enjoying thinking, accountability) and high ability (time, no distraction, knowledge), people take the central route and weigh the arguments. Otherwise they take the peripheral route and rely on cues such as a celebrity or the number of arguments. The routes are ends of a continuum, not two types of people. Critics say the model is hard to falsify, because one variable such as an expert source can act as a cue, an argument or a bias, so it can explain results after the fact.",
+    "example": "A distracted shopper buys the pain reliever a famous actor endorses, while a careful shopper compares the ingredient claims.",
+    "evidence": {
+      "status": "failed",
+      "note": "The Many Labs 3 replication confirmed that strong arguments persuade more than weak ones, but did not replicate the claim that this differs by need for cognition. The library treats that interaction as unsupported, and the model as a whole is a framework with parts replicated.",
+      "findingId": "ml3-elaboration-likelihood"
+    },
+    "watchFor": "Notice when a pitch appears at a moment when you are tired or distracted, and relies on a face, a number of reasons or a mood instead of content.",
+    "counter": "Slow down and ask for the actual reasons when the topic matters to you.",
+    "origin": "Petty and Cacioppo, 1981 and 1986.",
+    "related": [
+      "central-route-to-persuasion",
+      "peripheral-route-to-persuasion",
+      "need-for-cognition",
+      "heuristic-systematic-model"
+    ],
+    "seeAlso": [
+      "dual-process theory",
+      "attitude change"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w2-l1-elaboration-likelihood-model",
+      "08-influence-persuasion/w2-l2-hsm-source-and-message-factors"
+    ]
+  },
+  {
+    "id": "central-route-to-persuasion",
+    "name": "Central route to persuasion",
+    "aka": [
+      "central route"
+    ],
+    "kind": "model",
+    "category": "persuasion-manipulation",
+    "oneLine": "Persuasion through careful, effortful thought about the arguments in a message.",
+    "explanation": "In the elaboration likelihood model, the central route is high elaboration: the person weighs arguments and evidence. Attitude change then depends on argument quality, and the resulting attitude tends to be more durable, more resistant to counter-persuasion and a better predictor of behaviour. In the classic pattern, strong arguments beat weak ones when the topic was personally relevant. The library warns that central-route change is not always better: it lasts longer but can still be wrong, and careful thinking about a flawed argument can entrench error. The library also notes that differences in durability between routes are less consistent than textbooks say.",
+    "example": "A voter reads three policy documents and changes their mind because one argument is stronger than another.",
+    "evidence": {
+      "status": "mixed",
+      "note": "The main effect that strong arguments persuade more than weak ones replicated in Many Labs 3, but the library says durability differences are less consistent than the textbook account."
+    },
+    "related": [
+      "elaboration-likelihood-model",
+      "peripheral-route-to-persuasion",
+      "need-for-cognition"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w2-l1-elaboration-likelihood-model"
+    ]
+  },
+  {
+    "id": "peripheral-route-to-persuasion",
+    "name": "Peripheral route to persuasion",
+    "aka": [
+      "peripheral route",
+      "peripheral cues"
+    ],
+    "kind": "model",
+    "category": "persuasion-manipulation",
+    "oneLine": "Persuasion through simple cues such as an attractive source, a celebrity or the number of arguments.",
+    "explanation": "In the elaboration likelihood model, the peripheral route is low-effort processing. A person who is unmotivated or distracted does not examine arguments, and instead relies on easy cues: source attractiveness, a celebrity, how many arguments there are, or a pleasant mood. Attitude change that results is usually less durable and less predictive of behaviour. The library says peripheral does not mean irrelevant: cues are often sensible shortcuts. In an early study a source's expertise mattered more than argument quality when personal relevance was low.",
+    "example": "You pick a phone plan because the ad has a famous face, without reading the price or data limits.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library records no direct replication of the low-involvement cue findings, and could not confirm the claim about number of arguments."
+    },
+    "watchFor": "If you are choosing on a face, a mood or \"so many reasons\", you may be on the peripheral route.",
+    "related": [
+      "elaboration-likelihood-model",
+      "central-route-to-persuasion",
+      "heuristic"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w2-l1-elaboration-likelihood-model"
+    ]
+  },
+  {
+    "id": "need-for-cognition",
+    "name": "Need for cognition",
+    "kind": "principle",
+    "category": "development-personality",
+    "oneLine": "A personality trait describing how much a person enjoys effortful thinking.",
+    "explanation": "Cacioppo and Petty (1982) developed a scale for the enjoyment of effortful thinking. In the original work, high scorers were more influenced by argument quality than by cues, which the elaboration likelihood model uses as evidence of motivation. Many Labs 3 (about 2,365 in-lab participants) replicated that strong arguments persuade more than weak ones, but did not replicate the interaction with need for cognition. A later redesigned study by the model's authors is reported to find it at a much smaller size. The library did not check whether the scale itself is well validated.",
+    "example": "Someone who enjoys puzzles and long articles scores high, and is expected to scrutinise an ad's arguments.",
+    "evidence": {
+      "status": "mixed",
+      "note": "Many Labs 3 did not replicate the need-for-cognition by argument-quality interaction, though a redesigned follow-up is reported to find a much smaller one."
+    },
+    "origin": "Scale by Cacioppo and Petty, 1982.",
+    "related": [
+      "elaboration-likelihood-model",
+      "central-route-to-persuasion"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w2-l1-elaboration-likelihood-model"
+    ]
+  },
+  {
+    "id": "heuristic-systematic-model",
+    "name": "Heuristic-systematic model",
+    "aka": [
+      "HSM"
+    ],
+    "kind": "model",
+    "category": "persuasion-manipulation",
+    "oneLine": "A model saying people process messages with careful analysis and with quick rules at the same time.",
+    "explanation": "Shelly Chaiken's model (1980) says people use systematic processing (careful analysis of content) and heuristic processing (simple rules like \"experts are right\" or \"longer messages are stronger\"), and that both can run at once. This differs from the elaboration likelihood model's two routes by stressing combined use. In Chaiken's first experiment, high involvement pushed people towards systematic, message-based processing and low involvement towards cues such as source likability and the number of arguments. Researchers argue about whether the HSM and ELM are really different theories or two descriptions of one dual-mode idea.",
+    "example": "You skim an article's headline and author credentials (heuristic) while also checking one key figure (systematic).",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library says the model is supported conceptually in later reviews, but it did not open a direct replication of Chaiken's study."
+    },
+    "origin": "Shelly Chaiken, 1980.",
+    "related": [
+      "sufficiency-principle",
+      "elaboration-likelihood-model",
+      "heuristic"
+    ],
+    "seeAlso": [
+      "dual-process theory"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w2-l2-hsm-source-and-message-factors"
+    ]
+  },
+  {
+    "id": "sufficiency-principle",
+    "name": "Sufficiency principle",
+    "kind": "principle",
+    "category": "persuasion-manipulation",
+    "oneLine": "People process a message only until they feel confident enough, then stop.",
+    "explanation": "Within the heuristic-systematic model, people try to reach a level of confidence that is good enough, not a perfect one. If a quick rule gives enough confidence, they stop and use it. If not, they think harder. It explains why the same person can be lazy about a minor purchase and careful about a medical decision. It also predicts that raising the stakes or the doubt should push people towards careful thinking. The word sufficiency is the key: the goal is \"enough\", not \"complete\". That makes the model flexible. A message that gives a quick, credible cue, such as a trusted name, may stop further thinking. A message that leaves doubt keeps the person reading.",
+    "example": "You trust a plumber's reviews for a small repair, but ask for three quotes and references for a whole bathroom.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is part of a model; the library records no separate test."
+    },
+    "related": [
+      "heuristic-systematic-model",
+      "heuristic"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w2-l2-hsm-source-and-message-factors"
+    ]
+  },
+  {
+    "id": "source-credibility",
+    "name": "Source credibility",
+    "aka": [
+      "expertise and trustworthiness"
+    ],
+    "kind": "principle",
+    "category": "persuasion-manipulation",
+    "oneLine": "A speaker seen as both knowledgeable and trustworthy is usually more persuasive.",
+    "explanation": "A source is credible when it is seen as expert (knows) and trustworthy (will say it honestly). A critical review of five decades of research (Pornpitakpan 2004) found that studies of main effects tend to favour high-credibility sources, while studies of interactions show conditions where credibility works against a source. It sorts moderating factors into source, message, channel, receiver and destination. Experts help most when recipients are not thinking hard. Thoughtful recipients check arguments. The library says \"expert sources always win\" is a misconception.",
+    "example": "A claim about heart health gets more weight from a cardiologist than from a stranger on a forum, unless the listener checks the argument.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library treats the review as a narrative review, not a replication, and calls \"replicated broadly with moderators\" an inference."
+    },
+    "watchFor": "Check whether a source's expertise matches the topic and whether they gain from your agreement.",
+    "related": [
+      "authority-principle",
+      "sleeper-effect",
+      "heuristic-systematic-model"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w2-l2-hsm-source-and-message-factors"
+    ]
+  },
+  {
+    "id": "sleeper-effect",
+    "name": "Sleeper effect",
+    "kind": "effect",
+    "category": "persuasion-manipulation",
+    "oneLine": "A message from a source people distrust can become more persuasive over time as the source is forgotten.",
+    "explanation": "Hovland and Weiss (1951) reported that identical articles attributed to high or low credibility sources produced big attitude differences at first, which disappeared after about a month. The idea is that the discounting cue (the distrusted source) fades from memory faster than the message. The effect has been hard to reproduce: Gillig and Greenwald (1974) found no sleeper effect in seven replications (total N = 656). A later meta-analysis (Kumkale and Albarracin 2004) found it only under particular conditions: strong initial impact of both the message and the discounting cue, the cue coming after the message, and recipients with motivation or ability to think.",
+    "example": "You hear a rumour from a known liar, forget who said it, and weeks later it seems plausible.",
+    "evidence": {
+      "status": "mixed",
+      "note": "Early replications failed, and the meta-analysis found it only under narrow conditions, so the library calls it fragile."
+    },
+    "watchFor": "Be careful with claims you remember but cannot place, especially if the original source was dubious.",
+    "counter": "When you recall a claim, ask where it came from before treating it as known.",
+    "origin": "Hovland and Weiss, 1951.",
+    "related": [
+      "source-credibility",
+      "fear-appeal"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w2-l2-hsm-source-and-message-factors"
+    ]
+  },
+  {
+    "id": "fear-appeal",
+    "name": "Fear appeal",
+    "kind": "technique",
+    "category": "persuasion-manipulation",
+    "oneLine": "A message that arouses fear about a threat and then offers a way to avoid it.",
+    "explanation": "Health ads that show a diseased lung are fear appeals. Two meta-analyses give a nuanced picture. Witte and Allen (2000) found strong fear appeals more persuasive than weak ones, with the greatest behaviour change when efficacy (the belief you can do something) was high, and the greatest defensive responses when fear was strong but efficacy was low. Tannenbaum and colleagues (2015; 127 articles, 248 samples, N = 27,372) found a positive average effect (d = 0.29), larger with efficacy statements, high depicted susceptibility and severity, and one-time rather than repeated behaviours. They found no circumstance where fear appeals backfire, so the two reviews differ in emphasis.",
+    "example": "An anti-smoking ad shows a damaged lung and then gives a free quit-line number and a clear first step.",
+    "evidence": {
+      "status": "mixed",
+      "note": "The two meta-analyses agree that fear appeals work on average, but differ on whether low efficacy makes them backfire. Behaviour evidence is thinner than evidence on intentions."
+    },
+    "watchFor": "Notice a scary message that ends with an easy product or action to buy, as that is the structure that works.",
+    "related": [
+      "protection-motivation-theory",
+      "reactance"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w2-l2-hsm-source-and-message-factors"
+    ]
+  },
+  {
+    "id": "protection-motivation-theory",
+    "name": "Protection motivation theory",
+    "kind": "theory",
+    "category": "persuasion-manipulation",
+    "oneLine": "Fear leads to change when people think the threat is serious and likely and believe they can act against it.",
+    "explanation": "This is the major theory the library cites for fear appeals. It says a frightening message works when the person sees the threat as serious and likely to happen to them, and, crucially, believes there is something effective they can do (efficacy). Without efficacy, strong fear can lead to defensive avoidance: people look away or dismiss the message. It fits the meta-analytic pattern that fear appeals do best when they include a clear, doable action. The theory has a simple practical lesson. A message about a danger should not stop at the danger. It should tell people what to do and make that step look both effective and within reach. Otherwise people may protect their feelings instead, by ignoring the message.",
+    "example": "A flu poster that shows the risk and ends with \"book a jab in two minutes\" gives people something they can do.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library names it as a theory and the meta-analyses partly support its efficacy idea, but does not report a direct test of the theory itself."
+    },
+    "related": [
+      "fear-appeal",
+      "reactance"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w2-l2-hsm-source-and-message-factors"
+    ]
+  },
+  {
+    "id": "reactance",
+    "name": "Reactance",
+    "aka": [
+      "psychological reactance"
+    ],
+    "kind": "effect",
+    "category": "persuasion-manipulation",
+    "oneLine": "When people feel their freedom is being pushed, they may do the opposite.",
+    "explanation": "Reactance is resistance triggered by feeling pressured. Pushy messaging, or a free gift that feels like a hook, can provoke it, and the person digs in or goes the other way. It is a reason that many persuasion tactics have conditions under which they weaken or backfire. Burger's review of foot-in-the-door lists reactance among several processes that may operate. The library gives no replication test for reactance itself. In practice, reactance means that the harder a message pushes, the more some people resist. It is one reason the library warns that techniques stop working when the target feels tricked. Designing messages that leave the person a sense of choice is the usual way to avoid it.",
+    "example": "A salesperson who leans on you hard makes you determined to walk out.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library records no replication test for reactance as such."
+    },
+    "watchFor": "In yourself: notice a surge of \"do not tell me what to do\". In others: soften pressure so you do not trigger it.",
+    "related": [
+      "boomerang-effect",
+      "fear-appeal",
+      "foot-in-the-door"
+    ],
+    "seeAlso": [
+      "autonomy"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w2-l2-hsm-source-and-message-factors",
+      "08-influence-persuasion/w3-l1-sequential-compliance-techniques"
+    ]
+  },
+  {
+    "id": "framing-effect",
+    "name": "Framing effect",
+    "aka": [
+      "Asian disease problem",
+      "gain-loss framing",
+      "risky-choice framing"
+    ],
+    "kind": "effect",
+    "category": "decision-choice",
+    "oneLine": "The same information, worded as gains or as losses, can change what people choose.",
+    "explanation": "Tversky and Kahneman (1981) asked people to choose between programmes to fight a disease expected to kill 600 people. When outcomes were framed as lives saved, 72% (N = 152) chose the sure option. When framed as lives lost, only 22% (N = 155) did. This fits prospect theory. Many Labs 1 replicated the framing task across 36 samples (d about 0.6), and Many Labs 2 replicated it at about half the original strength. A meta-analysis found a small to moderate overall effect with large differences between designs. The library says framing shows sensitivity to presentation, which is not always irrational, since frames can carry information.",
+    "example": "\"90% of patients survive\" sounds better than \"10% of patients die\", though they say the same thing.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The gain-loss framing finding replicated across many samples, though smaller than in the 1981 paper.",
+      "findingId": "ml1-gain-loss-framing"
+    },
+    "watchFor": "Restate any claim in the opposite frame (lives lost versus saved, \"cuts\" versus \"savings\") and see if your reaction changes.",
+    "counter": "Translate the options into the same terms before choosing.",
+    "origin": "Tversky and Kahneman, 1981.",
+    "related": [
+      "equivalence-framing",
+      "emphasis-framing",
+      "attribute-framing",
+      "anchoring"
+    ],
+    "seeAlso": [
+      "prospect theory",
+      "loss aversion"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w2-l3-framing-and-priming"
+    ]
+  },
+  {
+    "id": "equivalence-framing",
+    "name": "Equivalence framing",
+    "kind": "technique",
+    "category": "decision-choice",
+    "oneLine": "Wording logically equal options in different terms, such as gains versus losses.",
+    "explanation": "Equivalence framing presents the same facts in different words. The Asian disease problem is the standard example: 200 saved of 600 is the same as 400 lost. It is separate from emphasis framing, which highlights different considerations. Levin, Schneider and Gaeth (1998) separated three types of equivalence-style frames: risky-choice, attribute and goal framing. The library notes that equivalence framing works well in questionnaires but weakly in consequential choices, and the reason is an open question. The word equivalence matters: the options are logically the same, and only the wording differs. That is what makes the effect interesting, because a purely logical decision maker would choose the same way in both versions. Real people often do not.",
+    "example": "\"Save 200 of 600\" versus \"400 of 600 will die\".",
+    "evidence": {
+      "status": "replicated",
+      "note": "The classic gain-loss version replicated in Many Labs 1 and 2, though weaker than in the original."
+    },
+    "related": [
+      "framing-effect",
+      "emphasis-framing",
+      "attribute-framing"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w2-l3-framing-and-priming"
+    ]
+  },
+  {
+    "id": "emphasis-framing",
+    "name": "Emphasis framing",
+    "kind": "technique",
+    "category": "persuasion-manipulation",
+    "oneLine": "Highlighting different considerations about an issue, rather than restating the same facts.",
+    "explanation": "Emphasis framing changes what a message draws attention to, for example cost versus freedom in a policy debate. Unlike equivalence framing, the facts offered are not logically identical, so it is more like selective highlighting. The library lists the difficulty of separating emphasis from equivalence frames in political messaging as an open question. It gives no replication test for emphasis framing in this unit. The difference from equivalence framing is important. If two messages truly present the same numbers in different words, that is equivalence framing. If they pick different facts to stress, such as cost in one and freedom in the other, it is emphasis framing, and either message can be fair or misleading depending on what is left out.",
+    "example": "A tax policy described as \"a fee on polluters\" versus \"a burden on families\" emphasises different considerations.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library gives a definition but records no replication test for emphasis framing."
+    },
+    "watchFor": "Ask what a message leaves out and what it makes prominent.",
+    "related": [
+      "equivalence-framing",
+      "framing-effect"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w2-l3-framing-and-priming"
+    ]
+  },
+  {
+    "id": "attribute-framing",
+    "name": "Attribute framing",
+    "kind": "effect",
+    "category": "decision-choice",
+    "oneLine": "Describing one feature in positive or negative terms, like 75% lean versus 25% fat, changes judgements.",
+    "explanation": "In attribute framing a single feature of an item is described in a positive or negative way. \"75% lean\" sounds better than \"25% fat\" though they say the same thing. The library describes this as a well-replicated, small-to-medium effect. It is one of the types of framing separated by Levin, Schneider and Gaeth (1998). It is simple to test: show one group the positive wording and another the negative wording, and compare ratings. The effect is usually small to medium, but it is reliable. Food labels, survival rates and success rates are common places to see it.",
+    "example": "Minced beef labelled \"75% lean\" sells better than beef labelled \"25% fat\".",
+    "evidence": {
+      "status": "replicated",
+      "note": "The brief calls it a well-replicated, small-to-medium effect."
+    },
+    "related": [
+      "framing-effect",
+      "equivalence-framing"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w2-l3-framing-and-priming"
+    ]
+  },
+  {
+    "id": "semantic-priming",
+    "name": "Semantic priming",
+    "kind": "effect",
+    "category": "memory-learning",
+    "oneLine": "Seeing a word speeds recognition of related words, such as doctor speeding recognition of nurse.",
+    "explanation": "Priming is exposure to a stimulus that influences later responses without awareness. Semantic priming is the well-established kind: after seeing the word \"doctor\", people recognise \"nurse\" faster. The library contrasts it with behavioural priming, the claim that subtle words change complex behaviour, which has fared much worse. The distinction matters, because \"priming is real\" and \"priming makes us puppets\" are different claims. The effect is measured in milliseconds, usually in a task where people decide quickly whether a string of letters is a word. It is a short-lived effect on recognition, not a change in character or behaviour. That narrow scope is what separates it from the more dramatic behavioural claims.",
+    "example": "If you have just read \"bread\", you recognise the word \"butter\" a little faster.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The library describes semantic priming as well established."
+    },
+    "related": [
+      "behavioural-priming"
+    ],
+    "seeAlso": [
+      "priming"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w2-l3-framing-and-priming"
+    ]
+  },
+  {
+    "id": "behavioural-priming",
+    "name": "Behavioural priming",
+    "aka": [
+      "social priming"
+    ],
+    "kind": "effect",
+    "category": "social-perception",
+    "oneLine": "The claim that subtle concepts change later complex behaviour without our awareness.",
+    "explanation": "Behavioural priming claims that exposure to a subtle idea, such as words about old age or professors, changes later behaviour like walking speed or test scores. Many famous results failed to replicate: elderly priming, professor priming and money priming among them. A meta-analysis of word-prime studies (Weingarten et al. 2016; 133 studies, 352 effect sizes) found a small average effect (d = 0.35) that the authors judged robust and little affected by publication bias, but sceptics question whether it reflects real behavioural priming. The library's reading is mixed: small effects may exist, but dramatic claims did not survive.",
+    "example": "The claim that reading words about old age makes you walk slower, which failed under automatic timing.",
+    "evidence": {
+      "status": "disputed",
+      "note": "Many classic examples failed replication, while a meta-analysis finds a small average effect that critics question, so the overall picture is disputed."
+    },
+    "watchFor": "Be sceptical of any story that a subtle word or image changed someone's behaviour in a big way.",
+    "related": [
+      "elderly-priming-effect",
+      "professor-priming",
+      "money-priming",
+      "flag-priming",
+      "semantic-priming",
+      "illusion-of-exact-replication"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w2-l3-framing-and-priming"
+    ]
+  },
+  {
+    "id": "elderly-priming-effect",
+    "name": "Elderly priming effect",
+    "aka": [
+      "Bargh, Chen and Burrows walking study",
+      "old age priming"
+    ],
+    "kind": "effect",
+    "category": "social-perception",
+    "oneLine": "The claim that reading words about old age makes people walk more slowly.",
+    "explanation": "Bargh, Chen and Burrows (1996) reported that participants primed with old-age words walked more slowly down a corridor. In the original, 30 NYU undergraduates primed with elderly words averaged 8.23 seconds to the elevator versus 7.3 seconds for controls. Doyen and colleagues (2012) failed to replicate it with infrared timing and 120 students, then found a walking-speed effect in a second experiment (50 students) only when experimenters had been led to expect slow walking. So the original effect looks like experimenter expectation, not automatic priming. The library says a replication failure usually means the effect is smaller or context-dependent, not necessarily fraud.",
+    "example": "A lab assistant who expects slow walkers may time or instruct people differently, which can create the result by itself.",
+    "evidence": {
+      "status": "failed",
+      "note": "Walking speed timed by sensors did not show the effect, and it appeared only when experimenters expected it.",
+      "findingId": "bargh1996-elderly-priming"
+    },
+    "origin": "Bargh, Chen and Burrows, 1996; failed replication by Doyen et al., 2012.",
+    "related": [
+      "behavioural-priming",
+      "professor-priming",
+      "money-priming"
+    ],
+    "seeAlso": [
+      "experimenter expectancy"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w2-l3-framing-and-priming"
+    ]
+  },
+  {
+    "id": "professor-priming",
+    "name": "Professor priming effect",
+    "aka": [
+      "Dijksterhuis and van Knippenberg"
+    ],
+    "kind": "effect",
+    "category": "social-perception",
+    "oneLine": "The claim that thinking about professors makes people do better on trivia questions.",
+    "explanation": "A 1998 study claimed that people who thought about professors did better on trivia. Shanks and colleagues (2013) failed to find priming of intelligent behaviour in 9 experiments with 475 participants (Bayesian analysis favoured the null), though financial incentives did raise performance. A 2018 Registered Replication Report (O'Donnell et al.) found no overall trivia difference between professor and hooligan primes: 0.14%, against 13.1% in the 1998 original, in 23 labs and N = 4,493 in the main analysis. It is a flagship failure of behavioural priming.",
+    "example": "Listing the traits of a professor before a quiz did not make people better quiz-takers in the large replication.",
+    "evidence": {
+      "status": "failed",
+      "note": "A large registered replication found essentially zero effect.",
+      "findingId": "professor-priming"
+    },
+    "origin": "Original by Dijksterhuis and van Knippenberg (1998); replication report by O'Donnell et al. (2018).",
+    "related": [
+      "behavioural-priming",
+      "elderly-priming-effect",
+      "money-priming"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w2-l3-framing-and-priming"
+    ]
+  },
+  {
+    "id": "money-priming",
+    "name": "Money priming effect",
+    "aka": [
+      "currency priming"
+    ],
+    "kind": "effect",
+    "category": "social-perception",
+    "oneLine": "The claim that subtle reminders of money change people's political views or attitudes.",
+    "explanation": "Caruso and colleagues (2013) reported that glimpsing money images made people more system-justifying. Rohrer, Pashler and Harris (2015) ran high-powered replications of four of those effects: weighted d = 0.03, and the authors learned that Caruso et al. had unreported null results. In Many Labs 1 only 1 of 36 labs found the first Caruso effect, and currency priming was one of two effects that did not replicate. The library calls it one of the clearest failures among the social priming studies.",
+    "example": "Seeing a banknote on a screen did not make people more supportive of free markets in the replications.",
+    "evidence": {
+      "status": "failed",
+      "note": "Many Labs 1 found no sign that glimpsing money shifts attitudes.",
+      "findingId": "currency-priming"
+    },
+    "related": [
+      "behavioural-priming",
+      "flag-priming",
+      "professor-priming"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w2-l3-framing-and-priming"
+    ]
+  },
+  {
+    "id": "flag-priming",
+    "name": "Flag priming effect",
+    "kind": "effect",
+    "category": "social-perception",
+    "oneLine": "The claim that subtle exposure to a flag shifts people towards more conservative views.",
+    "explanation": "Flag priming was one of the two Many Labs 1 effects that did not replicate (the other was currency priming). The original claim was that one subtle cue could shift political attitudes over a long period. The large replication found no effect of flag exposure on political attitudes. It is useful to remember as a cautionary example. A single subtle cue was said to shift political attitudes for a long time. The claim was striking, easy to remember, and untested at scale until Many Labs 1 put it next to ordinary findings that did hold up.",
+    "example": "A small flag image shown in a survey did not shift people's political answers.",
+    "evidence": {
+      "status": "failed",
+      "note": "Many Labs 1 found no effect.",
+      "findingId": "flag-priming"
+    },
+    "related": [
+      "behavioural-priming",
+      "money-priming"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w2-l3-framing-and-priming"
+    ]
+  },
+  {
+    "id": "illusion-of-exact-replication",
+    "name": "Illusion of exact replication",
+    "aka": [
+      "Stroebe and Strack argument"
+    ],
+    "kind": "theory",
+    "category": "research-methods",
+    "oneLine": "The argument that an exact repeat of a study is impossible because context always differs.",
+    "explanation": "Stroebe and Strack (2014) argued that the replication crisis rests partly on a mistaken emphasis on exact replication of phenomena instead of the underlying theoretical variables. Context matters, so a repeat in a different time, place or sample is never truly the same study. Replication advocates answer that this can excuse any failure. The library lists it as an open disagreement. It is a methodological argument, not an experiment. The argument is mainly useful as a warning that a failed replication needs interpreting: it may mean the effect is not real, or that it depends on conditions. It does not by itself settle which, and the library records the disagreement without choosing a side.",
+    "example": "A priming study done on 1990s American students may not mean the same thing to students in another country today.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is an argument about method, not an empirical finding."
+    },
+    "origin": "Stroebe and Strack, 2014.",
+    "related": [
+      "behavioural-priming"
+    ],
+    "seeAlso": [
+      "replication crisis",
+      "conceptual replication"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w2-l3-framing-and-priming"
+    ]
+  },
+  {
+    "id": "sequential-compliance-techniques",
+    "name": "Sequential compliance techniques",
+    "kind": "technique",
+    "category": "persuasion-manipulation",
+    "oneLine": "Strategies where an earlier request changes the chance of agreement to a later one.",
+    "explanation": "These tactics use the order of requests. Compliance means doing what is asked, and the sequence of asks is the lever. The four main ones are foot-in-the-door, door-in-the-face, low-ball and that's-not-all. Meta-analyses show their effects are small (for example r = .17 for foot-in-the-door and r = .15 for door-in-the-face, in a 1984 review) and depend on conditions: they work best with prosocial requests, brief delays and the same requester, and they fail when the first request is obviously a trick or the second is unrelated. The library says the popular picture of a near-certain yes is overstated.",
+    "example": "A student asks you to sign a petition, then to donate, then to volunteer.",
+    "evidence": {
+      "status": "mixed",
+      "note": "Meta-analyses find small effects that depend heavily on the setting."
+    },
+    "watchFor": "Notice when a small, easy request is followed by a bigger one, or a huge request by a smaller one.",
+    "counter": "Treat each request as new, and decide it on its merits, whatever you agreed or refused before.",
+    "related": [
+      "foot-in-the-door",
+      "door-in-the-face",
+      "low-ball-technique",
+      "thats-not-all-technique"
+    ],
+    "seeAlso": [
+      "compliance"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w3-l1-sequential-compliance-techniques"
+    ]
+  },
+  {
+    "id": "foot-in-the-door",
+    "name": "Foot-in-the-door technique",
+    "aka": [
+      "FITD",
+      "Freedman and Fraser 1966"
+    ],
+    "kind": "technique",
+    "category": "persuasion-manipulation",
+    "oneLine": "Asking for something small first makes a person more likely to agree to a larger request later.",
+    "explanation": "Freedman and Fraser (1966) asked householders to display a small sign or sign a petition. Later, a far larger share agreed to put up a big sign than those asked only once. Figures from secondary sources include about 53% (19 of 36) versus 22% (8 of 36) in one experiment, though the library could not check them against the original. The proposed mechanism is self-perception: \"I am someone who helps\". Meta-analysis (Dillard, Hunter and Burgoon 1984) found a small effect (r = .17) that required a prosocial request. Burger's 1999 review lists several processes that may be at work.",
+    "example": "Someone asks you to sign a short petition; weeks later they ask you to give an afternoon to the same cause.",
+    "evidence": {
+      "status": "mixed",
+      "note": "The technique works under specific conditions but the average effect is small. It is not a universal trick.",
+      "findingId": "foot-in-the-door"
+    },
+    "watchFor": "Notice a tiny first ask that seems to have no cost, especially if it is followed soon after by a bigger one from the same person.",
+    "counter": "Ask yourself, \"would I agree to this bigger request if I had never agreed to the first?\"",
+    "origin": "Freedman and Fraser, 1966.",
+    "related": [
+      "commitment-and-consistency",
+      "self-perception-theory",
+      "door-in-the-face",
+      "low-ball-technique",
+      "sequential-compliance-techniques"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w1-l2-reciprocity-and-commitment",
+      "08-influence-persuasion/w3-l1-sequential-compliance-techniques"
+    ]
+  },
+  {
+    "id": "door-in-the-face",
+    "name": "Door-in-the-face technique",
+    "aka": [
+      "DITF",
+      "reciprocal concessions procedure"
+    ],
+    "kind": "technique",
+    "category": "persuasion-manipulation",
+    "oneLine": "Asking for something large that will be refused, then something smaller, makes the smaller request more likely to succeed.",
+    "explanation": "Cialdini and colleagues (1975) first asked students to act as unpaid counsellors for juvenile detention centre inmates for about two hours a week for at least two years. After refusal, many agreed to chaperone a single two-hour zoo trip: about 50% versus about 17% of controls (secondary sources). Proposed mechanisms are reciprocal concessions (\"they gave way, so should I\"), social responsibility and perceptual contrast. Meta-analyses give small effects: r = .15 (Dillard et al. 1984), and, in a later review, r = .126 on verbal compliance but a non-significant .052 on behavioural compliance. An absurdly large first request can backfire.",
+    "example": "A seller starts with a very high price, then offers a \"reasonable\" one, which seems like a concession.",
+    "evidence": {
+      "status": "replicated",
+      "note": "A 2021 direct replication of the 1975 study found the effect with a slightly smaller size, but meta-analyses show the behavioural effect is small.",
+      "findingId": "door-in-the-face"
+    },
+    "watchFor": "Notice a huge first request followed by a smaller one that feels like a favour to you.",
+    "counter": "Ignore the first ask and judge the second as if it were the only one.",
+    "origin": "Cialdini et al., 1975.",
+    "related": [
+      "reciprocity-principle",
+      "foot-in-the-door",
+      "sequential-compliance-techniques",
+      "thats-not-all-technique"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w3-l1-sequential-compliance-techniques"
+    ]
+  },
+  {
+    "id": "low-ball-technique",
+    "name": "Low-ball technique",
+    "aka": [
+      "lowballing"
+    ],
+    "kind": "technique",
+    "category": "persuasion-manipulation",
+    "oneLine": "Getting someone to agree first, then raising the cost.",
+    "explanation": "In a low-ball tactic a person agrees to a deal, and the price of agreeing is then increased. Cialdini, Cacioppo, Bassett and Miller (1978) had students agree to a study and only then told them it met at 7 a.m.; more of them agreed and turned up than students told the time from the start. The proposed mechanism is that commitment to the decision persists after the cost changes. A 2015 meta-analysis by Burger and Caputo concluded that the low-ball is a reliable, effective way to raise compliance. Figures in the sources differ, so the library gives no single number as confirmed.",
+    "example": "A dealer agrees a price for a car, then adds \"documentation fees\" after you have mentally bought it.",
+    "evidence": {
+      "status": "replicated",
+      "note": "A 2015 meta-analysis concluded the effect is reliable, although individual figures vary between sources."
+    },
+    "watchFor": "Be careful of any deal where the terms change after you have said yes.",
+    "counter": "Be ready to withdraw your agreement when the terms change; the first yes was for different terms.",
+    "origin": "Cialdini, Cacioppo, Bassett and Miller, 1978.",
+    "related": [
+      "commitment-and-consistency",
+      "sequential-compliance-techniques",
+      "hidden-costs"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w3-l1-sequential-compliance-techniques"
+    ]
+  },
+  {
+    "id": "thats-not-all-technique",
+    "name": "That's-not-all technique",
+    "aka": [
+      "that's-not-all"
+    ],
+    "kind": "technique",
+    "category": "persuasion-manipulation",
+    "oneLine": "Presenting an offer, then improving it before the person answers.",
+    "explanation": "In the that's-not-all tactic, a seller names a price and then, before you reply, lowers it or adds an extra item. Burger (1986) found that people bought more at a campus bake sale when the deal was improved before they could respond. One secondary source gives 75% versus 40% with 30 buyers per condition, but the library could not confirm those figures. Proposed mechanisms: the improvement feels like a concession (reciprocity) and it shifts the reference point. The library found only two replications, one by Burger himself, and no large review.",
+    "example": "A TV shopping host says \"$50... and wait, I'll throw in a second one free\".",
+    "evidence": {
+      "status": "mixed",
+      "note": "The library found very few replications and no large review."
+    },
+    "watchFor": "Notice sweeteners that appear before you have had time to answer.",
+    "counter": "Decide what the original offer was worth to you, and treat the extras as irrelevant.",
+    "origin": "Burger, 1986.",
+    "related": [
+      "door-in-the-face",
+      "reciprocity-principle",
+      "reference-price"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w3-l1-sequential-compliance-techniques"
+    ]
+  },
+  {
+    "id": "mere-exposure-effect",
+    "name": "Mere exposure effect",
+    "aka": [
+      "familiarity effect"
+    ],
+    "kind": "effect",
+    "category": "social-perception",
+    "oneLine": "Repeated exposure to something tends to make people like it more.",
+    "explanation": "Zajonc (1968) reported that repeated exposure to unfamiliar words, faces and symbols increased liking, even without awareness. A meta-analysis (Bornstein 1989) of 208 experiments found an overall r of about .26 (secondary figures), strongest for brief exposures to unfamiliar stimuli. A 2017 meta-analysis of 268 exposure curves found an inverted-U pattern: liking rises and then plateaus or declines. The library warns that more repetition is not always better. Advertisers use it by repeating brand names and images. The effect shows up even when people do not consciously notice the repeated item. That is why advertisers repeat brand names and logos. But the pattern is a curve, not a straight line: after a point, more repetition stops helping or even irritates.",
+    "example": "A song you disliked at first becomes a favourite after hearing it on the radio every day.",
+    "evidence": {
+      "status": "replicated",
+      "note": "Familiarity reliably increases liking in many settings, though too much repetition can backfire.",
+      "findingId": "mere-exposure"
+    },
+    "watchFor": "Notice a brand that feels \"familiar\" or \"trusted\" only because you have seen it often.",
+    "origin": "Robert Zajonc, 1968.",
+    "related": [
+      "liking-principle",
+      "evaluative-conditioning"
+    ],
+    "seeAlso": [
+      "familiarity"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w3-l2-advertising-psychology",
+      "08-influence-persuasion/w1-l3-social-proof-authority-liking-scarcity"
+    ]
+  },
+  {
+    "id": "evaluative-conditioning",
+    "name": "Evaluative conditioning",
+    "kind": "technique",
+    "category": "memory-learning",
+    "oneLine": "Pairing something neutral with a positive or negative stimulus until it takes on that feeling.",
+    "explanation": "Ads often pair a brand with positive feelings such as joy, glamour or humour. Over time, the brand may carry the warm feeling even if people cannot recall the ad. This is evaluative conditioning. The library describes it as a way that advertising creates brand associations, but it gives no separate replication test for it in this lesson. The idea comes from conditioning, where a neutral thing acquires the meaning of whatever it is paired with. In advertising the pairing is deliberate: the brand is the neutral thing and the music, faces or humour are the positive partner. The result is a feeling about the brand more than a belief about it.",
+    "example": "A soft drink is always shown at happy summer parties, and later just seeing the logo feels pleasant.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library describes the idea but records no replication test for it."
+    },
+    "watchFor": "Notice what feeling an ad gives you, and whether it has anything to do with the product.",
+    "related": [
+      "mere-exposure-effect",
+      "subliminal-advertising"
+    ],
+    "seeAlso": [
+      "classical conditioning"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w3-l2-advertising-psychology"
+    ]
+  },
+  {
+    "id": "subliminal-advertising",
+    "name": "Subliminal advertising",
+    "aka": [
+      "Vicary popcorn claim",
+      "Beyond Vicary's fantasies"
+    ],
+    "kind": "effect",
+    "category": "persuasion-manipulation",
+    "oneLine": "The claim that messages flashed below awareness can steer what people buy.",
+    "explanation": "In 1957 a market researcher, Vicary, claimed that flashing \"Drink Coca-Cola\" and \"Eat popcorn\" in a cinema raised sales. It is widely regarded as a hoax, and he reportedly admitted the data were not real. Later studies show very limited effects: Karremans, Stroebe and Claus (2006) found that subliminally flashing a brand name (\"Lipton Ice\", 25 times in a detection task) shifted choice and intention toward the brand, but only in people who were already thirsty. The library found no large registered replication and did not confirm sample sizes or effect size.",
+    "example": "A brand name flashed too fast to see helps only if you were already thirsty.",
+    "evidence": {
+      "status": "failed",
+      "note": "The famous popcorn study was a hoax, and lab effects are small and only on already-motivated people.",
+      "findingId": "subliminal-advertising"
+    },
+    "counter": "Rest easy: the best evidence shows tiny effects, only when people already want the thing.",
+    "origin": "Vicary's claim, 1957; Karremans, Stroebe and Claus, 2006.",
+    "related": [
+      "evaluative-conditioning",
+      "mere-exposure-effect"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w3-l2-advertising-psychology"
+    ]
+  },
+  {
+    "id": "brand-knowledge-effect-on-taste",
+    "name": "Brand and price effects on taste",
+    "aka": [
+      "marketing and experienced pleasantness",
+      "Coke and Pepsi taste test"
+    ],
+    "kind": "effect",
+    "category": "attention-perception",
+    "oneLine": "Knowing the brand or price of a product can change how pleasant it tastes.",
+    "explanation": "McClure and colleagues (2004) ran Coke and Pepsi taste tests, anonymous versus brand-cued, with fMRI. Knowing the brand of one drink changed expressed preference and brain responses. Plassmann and colleagues (2008) found that telling people a wine was more expensive raised reported pleasantness and activity in a brain area linked to experienced pleasantness. The library did not confirm the sample sizes, found no direct replications, and says brain-imaging results can be fragile, so they are suggestive only. It also says brain scans show a response, not a verdict on free choice.",
+    "example": "The same wine tastes better when the label says it costs more.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library found no direct replication of either study and did not confirm the sample sizes."
+    },
+    "watchFor": "Notice how a price tag or label changes your impression before you taste or use something.",
+    "related": [
+      "evaluative-conditioning",
+      "reference-price"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w3-l2-advertising-psychology"
+    ]
+  },
+  {
+    "id": "minimal-effects-of-campaign-contact",
+    "name": "Minimal persuasive effects of campaign contact",
+    "kind": "effect",
+    "category": "persuasion-manipulation",
+    "oneLine": "Campaign contact, such as canvassing, has close to zero average persuasive effect in general elections.",
+    "explanation": "Kalla and Broockman (2018) analysed 40 prior field experiments plus nine of their own (49 in all) and found the average persuasive effect of campaign contact, mainly personal contact such as canvassing, was about zero in general elections. They found narrow exceptions: unusually unpopular candidate positions combined with heavy targeting, and early contact whose effect decays. The library stresses that the paper is about contact and should not be read as proof that all advertising is ineffective. It sits alongside Lewis and Rao's argument that advertising returns are very hard to measure.",
+    "example": "Doorstep visits before an election mostly do not change who people vote for.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The result replicated within the paper, which combined a meta-analysis of earlier experiments with nine new ones."
+    },
+    "related": [
+      "advertising-measurement-problem"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w3-l2-advertising-psychology"
+    ]
+  },
+  {
+    "id": "advertising-measurement-problem",
+    "name": "Advertising measurement problem",
+    "aka": [
+      "The unfavorable economics of measuring the returns to advertising"
+    ],
+    "kind": "principle",
+    "category": "research-methods",
+    "oneLine": "The returns to advertising are very hard to measure because individual sales are so variable.",
+    "explanation": "Lewis and Rao (2015) analysed 25 large online field experiments with major US retailers and brokerages, about $2.8 million of advertising spend. Individual sales are so volatile (a coefficient of variation of 10 is common) that informative experiments can need more than 10 million person-weeks, and the median confidence interval on return on investment was over 100 percentage points wide. So many marketing claims rest on weak measurement. The library presents this as a measurement argument, not a replicated finding, and says the real size of advertising effects remains an open question.",
+    "example": "A company sees sales rise during a campaign but cannot tell whether the ads caused it.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a measurement argument; the library did not check for similar findings elsewhere."
+    },
+    "related": [
+      "minimal-effects-of-campaign-contact"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w3-l2-advertising-psychology"
+    ]
+  },
+  {
+    "id": "anchoring",
+    "name": "Anchoring",
+    "aka": [
+      "anchoring effect",
+      "anchoring and adjustment"
+    ],
+    "kind": "bias",
+    "category": "judgment-probability",
+    "oneLine": "A starting number pulls later estimates towards it, even when the number is irrelevant.",
+    "explanation": "Tversky and Kahneman (1974) described anchoring and adjustment as one of three heuristics. Estimates drift towards an earlier number, even a random one such as from a wheel of fortune (the library says the wheel-of-fortune detail comes from recollection and secondary accounts). It is one of the best-replicated effects in judgment research: Many Labs 1 replicated classic anchoring effects in every sample with large effects. Experts are also anchored, though less. In shops it appears as the reference price. In negotiation the first offer acts as an anchor. Open questions concern the mechanism, not whether it happens.",
+    "example": "A jacket marked \"was $400, now $199\" feels cheap, though you never checked what it is worth.",
+    "evidence": {
+      "status": "replicated",
+      "note": "Anchoring is one of the sturdiest findings in psychology, with large effects in Many Labs 1.",
+      "findingId": "anchoring"
+    },
+    "watchFor": "Notice the first number in any price, salary or estimate talk.",
+    "counter": "Decide your own price before browsing, compare to external benchmarks, and ask what you would pay if no anchor existed. In negotiation, think about the other side's alternatives or your own target.",
+    "origin": "Tversky and Kahneman, 1974.",
+    "related": [
+      "reference-price",
+      "coherent-arbitrariness",
+      "first-offer-anchoring",
+      "precise-offer-effect",
+      "framing-effect"
+    ],
+    "seeAlso": [
+      "availability heuristic",
+      "representativeness heuristic"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w3-l3-pricing-anchoring-choice",
+      "08-influence-persuasion/w4-l3-negotiation-research"
+    ]
+  },
+  {
+    "id": "coherent-arbitrariness",
+    "name": "Coherent arbitrariness",
+    "kind": "effect",
+    "category": "decision-choice",
+    "oneLine": "Arbitrary anchors shift how much people will pay, while their relative valuations stay consistent.",
+    "explanation": "Ariely, Loewenstein and Prelec (2003) showed that arbitrary anchors, such as the last digits of a social security number, shifted willingness to pay, yet people still valued better items higher than worse ones. So the level of value is arbitrary while the pattern stays coherent. Later work questions how general the effect is: Fudenberg, Levine and Maniadis (2012) re-ran the goods experiments in a lab and found very weak anchoring effects on common market goods and none for binary lotteries. The library therefore rates the status as disputed, and original sample sizes are unconfirmed.",
+    "example": "People who write down a high two-digit number first bid more for a bottle of wine, but still rank the wines in the same order.",
+    "evidence": {
+      "status": "disputed",
+      "note": "A lab re-run found very weak anchoring on goods and none for lotteries."
+    },
+    "origin": "Ariely, Loewenstein and Prelec, 2003.",
+    "related": [
+      "anchoring",
+      "reference-price"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w3-l3-pricing-anchoring-choice"
+    ]
+  },
+  {
+    "id": "reference-price",
+    "name": "Reference price",
+    "aka": [
+      "was/now pricing"
+    ],
+    "kind": "principle",
+    "category": "decision-choice",
+    "oneLine": "The price a buyer compares a current price to, which a seller can set with a high crossed-out figure.",
+    "explanation": "A tag reading \"was $400, now $199\" sets a reference price. Customers compare the offer to the anchor rather than to what the item is worth. The library warns that a discount is not a real saving if the reference price was inflated. Reference points also shift in the that's-not-all tactic, when an improved offer is compared with the first offer. A reference price is a mental benchmark for judging whether a price is good. Sellers cannot read your mind, so they supply one: the crossed-out price, the \"recommended retail price\", or a premium item placed next to the one they want you to buy.",
+    "example": "A shop lists a coat at $400 crossed out and $199, though it was never sold at $400.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library presents this as an application of anchoring, and records no separate replication test."
+    },
+    "watchFor": "Ask whether the old price was ever the real price.",
+    "counter": "Compare with prices elsewhere and decide what the item is worth to you before looking at the tag.",
+    "related": [
+      "anchoring",
+      "thats-not-all-technique",
+      "decoy-effect"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w3-l3-pricing-anchoring-choice"
+    ]
+  },
+  {
+    "id": "decoy-effect",
+    "name": "Decoy effect",
+    "aka": [
+      "asymmetric dominance effect",
+      "attraction effect"
+    ],
+    "kind": "effect",
+    "category": "decision-choice",
+    "oneLine": "Adding a clearly worse third option shifts choice towards a similar, better option.",
+    "explanation": "Huber, Payne and Puto (1982) showed that adding an inferior option can steer people towards a similar, superior target option. A menu can list a very expensive wine so that the second-most expensive looks reasonable. The effect has been replicated in many consumer contexts but has failed in some: Frederick, Lee and Baskin (2014) ran 19 studies with natural stimuli (attributes people can directly experience, not numbers) and found no attraction effect, with the decoy often reducing the target's share. Huber, Payne and Puto (2014) replied that it remains robust under the original conditions.",
+    "example": "A cinema sells small popcorn at $3, medium at $6.50 and large at $7, making the large look like a bargain.",
+    "evidence": {
+      "status": "mixed",
+      "note": "It works with some visual or vague attributes but largely disappears with clear numerical information.",
+      "findingId": "attraction-decoy-effect"
+    },
+    "watchFor": "Notice an option nobody would sensibly pick that sits beside the one the seller wants.",
+    "counter": "Ignore the obviously bad option and compare the real candidates directly.",
+    "origin": "Huber, Payne and Puto, 1982.",
+    "related": [
+      "anchoring",
+      "reference-price",
+      "choice-overload"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w3-l3-pricing-anchoring-choice"
+    ]
+  },
+  {
+    "id": "zero-price-effect",
+    "name": "Zero price effect",
+    "aka": [
+      "free is special"
+    ],
+    "kind": "effect",
+    "category": "decision-choice",
+    "oneLine": "Free products attract extra demand beyond what a small price cut would predict.",
+    "explanation": "Shampanier, Mazar and Ariely (2007) found that when the cheaper of two products went from a low price to zero, a disproportionate share of choices moved to it. They concluded that affect, an emotional pull, is the most likely account. The library's misconceptions list says free is not just a lower price, because it seems to carry extra emotional weight. The library found no replications, including no field replications. The surprising part is the size of the jump. Dropping a price from a small amount to zero moved choices far more than the equal drop from, say, a larger amount to a smaller one. That suggests free is not just the bottom of a price scale but a different category.",
+    "example": "A shop offering a free item beside a bargain item pulls far more people to the free one than a 1 cent price cut would.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library found no replication of this finding."
+    },
+    "watchFor": "Notice when \"free\" makes you choose something you would not otherwise want.",
+    "related": [
+      "reference-price",
+      "decoy-effect"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w3-l3-pricing-anchoring-choice"
+    ]
+  },
+  {
+    "id": "choice-overload",
+    "name": "Choice overload",
+    "aka": [
+      "too-much-choice effect",
+      "jam study"
+    ],
+    "kind": "effect",
+    "category": "decision-choice",
+    "oneLine": "The idea that too many options reduce choosing or satisfaction.",
+    "explanation": "Iyengar and Lepper (2000) found in a grocery store study that shoppers were more likely to stop at a table of 24 jams, but more likely to buy from a table of 6. The exact percentages are unconfirmed. Meta-analyses later gave a mixed picture: Scheibehenne, Greifeneder and Todd (2010; 63 conditions from 50 experiments, N = 5,036) found a mean effect of virtually zero with large variance. Chernev, Bockenholt and Goodman (2015; 99 observations, N = 7,202) found a significant effect once four moderators were accounted for: choice set complexity, decision task difficulty, preference uncertainty and decision goal. So it depends on conditions.",
+    "example": "Facing a wall of 40 phone plans, you give up and keep your old one.",
+    "evidence": {
+      "status": "mixed",
+      "note": "The jam-jar result is not reliable overall. Choice overload occurs under specific conditions such as complex options without clear preferences.",
+      "findingId": "choice-overload"
+    },
+    "watchFor": "Notice when a huge range of options leaves you stuck, especially when you have no clear preference.",
+    "counter": "Narrow the choice using your own criteria before you browse.",
+    "origin": "Iyengar and Lepper, 2000.",
+    "related": [
+      "decoy-effect",
+      "default-effect"
+    ],
+    "seeAlso": [
+      "paradox of choice",
+      "maximizing and satisficing"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w3-l3-pricing-anchoring-choice"
+    ]
+  },
+  {
+    "id": "choice-architecture",
+    "name": "Choice architecture",
+    "kind": "principle",
+    "category": "decision-choice",
+    "oneLine": "The way options are presented, including their order, defaults, wording and the effort needed to choose.",
+    "explanation": "Every choice is presented somehow: some options come first, one may be pre-selected, the wording may stress one side, and some actions take more steps than others. All of that is choice architecture. Thaler and Sunstein's nudges (2008) are features of choice architecture that predictably shift behaviour. The library points out that the same architecture can help people (a default savings plan) or be turned against them (a hidden cancel button). That is why it asks of any design whether it is transparent, whether the person would endorse it on reflection and who gains.",
+    "example": "A canteen puts fruit at eye level and cakes at the back, without banning either.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a design concept; the evidence is for specific nudges, covered in other entries."
+    },
+    "related": [
+      "nudge",
+      "default-effect",
+      "sludge",
+      "dark-pattern"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w4-l1-behavioural-design-and-nudges"
+    ]
+  },
+  {
+    "id": "nudge",
+    "name": "Nudge",
+    "aka": [
+      "nudging",
+      "behavioural design"
+    ],
+    "kind": "technique",
+    "category": "decision-choice",
+    "oneLine": "A change in how choices are presented that predictably shifts behaviour without banning options.",
+    "explanation": "Thaler and Sunstein (2008) defined a nudge as a feature of choice architecture that alters behaviour predictably without forbidding options or changing incentives much. A nudge should be easy and cheap to avoid. Mertens et al. (2022) analysed more than 200 studies (447 effect sizes) and, after a correction, found an average d = 0.43 (95% CI 0.38 to 0.48), with defaults highest (d = 0.62). But DellaVigna and Linos (2022) found that 126 trials by two US nudge units averaged about 1.4 percentage points against 8.7 in published academic trials, and Maier et al. argued there is \"no evidence for nudging\" after adjusting for publication bias. The honest reading is that average effects are smaller than headlines suggest but not zero for all nudges.",
+    "example": "Putting a \"most guests reuse towels\" card in a bathroom is a nudge: nothing is banned and it takes no effort to ignore.",
+    "evidence": {
+      "status": "mixed",
+      "note": "Nudge trials at scale find effects about one-sixth the size of published academic studies, and bias-adjusted averages are disputed.",
+      "findingId": "nudge-units-scale"
+    },
+    "watchFor": "Ask whether the nudge is visible, easy to avoid and serves you or the designer.",
+    "counter": "Use the library's ethics test: is it transparent, would you endorse it on reflection, and does the nudger gain at your expense?",
+    "origin": "Thaler and Sunstein, Nudge (2008).",
+    "related": [
+      "choice-architecture",
+      "default-effect",
+      "boost",
+      "sludge",
+      "dark-pattern"
+    ],
+    "seeAlso": [
+      "libertarian paternalism"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w4-l1-behavioural-design-and-nudges"
+    ]
+  },
+  {
+    "id": "default-effect",
+    "name": "Default effect",
+    "aka": [
+      "opt-out defaults",
+      "default option"
+    ],
+    "kind": "effect",
+    "category": "decision-choice",
+    "oneLine": "People tend to stick with the pre-selected option.",
+    "explanation": "A default is the option in force if you do nothing. Johnson and Goldstein (2003) compared organ donation in opt-in and opt-out countries and found far higher effective consent where opt-out applies. Their related online experiment is reported to have found consent of 42% under opt-in versus 82% and 79% under opt-out (secondary report). The library says the country comparison is confounded by other national factors, and the country consent figures are unconfirmed. Defaults work through inertia, perceived endorsement and effort. In nudge meta-analyses, defaults are among the largest effects (d = 0.62).",
+    "example": "A form arrives with \"send me marketing emails\" already ticked, and most people leave it.",
+    "evidence": {
+      "status": "disputed",
+      "note": "Defaults do affect behaviour, but headline nudge effects shrink greatly after correcting for bias, and real-world nudge unit trials show small effects.",
+      "findingId": "default-organ-donation"
+    },
+    "watchFor": "Look at what is pre-selected on forms, plans and settings, and who benefits.",
+    "counter": "Check every pre-ticked box and default setting before you accept it.",
+    "origin": "Johnson and Goldstein, 2003.",
+    "related": [
+      "nudge",
+      "automatic-enrolment",
+      "pre-checked-box",
+      "choice-architecture"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w4-l1-behavioural-design-and-nudges"
+    ]
+  },
+  {
+    "id": "automatic-enrolment",
+    "name": "Automatic enrolment",
+    "aka": [
+      "401(k) default",
+      "The power of suggestion"
+    ],
+    "kind": "technique",
+    "category": "decision-choice",
+    "oneLine": "Signing employees up to a savings plan unless they opt out.",
+    "explanation": "Madrian and Shea (2001) found that when a large US company moved to automatic enrolment in its 401(k) plan, participation among employees in tenure months 3 to 15 rose from 37% to 86% (figure from an NBER summary). Many auto-enrolled employees kept the default contribution rate and fund. Later NBER work is said to report boosts of 50 to 67 percentage points at other large employers, though the library did not open those papers. It is one of the clearest examples of a default changing real behaviour.",
+    "example": "A new hire is placed into the company pension at a default rate and must act to leave.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The library records similar effects at other firms from an NBER summary, without opening those papers."
+    },
+    "origin": "Madrian and Shea, 2001.",
+    "related": [
+      "default-effect",
+      "save-more-tomorrow",
+      "nudge"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w4-l1-behavioural-design-and-nudges"
+    ]
+  },
+  {
+    "id": "save-more-tomorrow",
+    "name": "Save More Tomorrow",
+    "kind": "technique",
+    "category": "decision-choice",
+    "oneLine": "A savings plan in which people commit now to raising their saving rate with future pay rises.",
+    "explanation": "Thaler and Benartzi (2004) designed this scheme. In the first implementation, 78% of those offered the plan joined, 80% of joiners stayed through the fourth pay raise, and average saving rates rose from 3.5% to 13.6% over 40 months. A US Department of Labor review noted that comparing participants with non-participants did not control for pre-existing differences. The library could not confirm replications at other firms. The design is clever because it avoids the pain of a cut in take-home pay. The increase is taken only from future raises, so the saver never sees the paycheck shrink. It works with inertia as well: once enrolled, people tend to stay in.",
+    "example": "You agree today that 3% of every future pay rise will go into your pension.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "Replication at other firms is unconfirmed in the library."
+    },
+    "origin": "Thaler and Benartzi, 2004.",
+    "related": [
+      "automatic-enrolment",
+      "nudge",
+      "default-effect"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w4-l1-behavioural-design-and-nudges"
+    ]
+  },
+  {
+    "id": "boost",
+    "name": "Boost",
+    "kind": "technique",
+    "category": "decision-choice",
+    "oneLine": "An intervention that builds a person's own decision skills instead of steering them.",
+    "explanation": "Boosts are contrasted with nudges. A nudge changes the setting so a person behaves differently without necessarily understanding why, while a boost aims to teach a skill the person can keep using. The library mentions boosts briefly as a related idea and gives no replication test for them. Comparing nudges, boosts and structural policies is an open question. The distinction affects ethics. A boost works through your own reasoning and can be used again later without the designer being present. A nudge may work even when you are unaware of it, which is why critics worry about hidden nudges more than boosts.",
+    "example": "Teaching someone to read risk figures as natural frequencies is a boost; moving the healthy food to eye level is a nudge.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library defines the term but records no replication test."
+    },
+    "related": [
+      "nudge",
+      "choice-architecture"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w4-l1-behavioural-design-and-nudges"
+    ]
+  },
+  {
+    "id": "sludge",
+    "name": "Sludge",
+    "kind": "principle",
+    "category": "decision-choice",
+    "oneLine": "Friction that makes beneficial actions harder, such as long cancellation steps.",
+    "explanation": "Sludge is the opposite of an easy nudge: extra forms, steps and waiting that make a good action harder to complete. A cancellation hurdle is the library's example. A dark pattern is a nudge that serves the designer against the user, and sludge is one tool it uses. The library gives no replication test for sludge as such. The term is a deliberate contrast with a nudge. Where good design reduces effort, sludge adds it. When it is deliberate, it overlaps with obstruction. Either way, the effect is that people may give up on actions that would have helped them.",
+    "example": "Signing up takes one click, but cancelling needs a phone call during office hours.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a design concept; the library records no replication test."
+    },
+    "watchFor": "Compare how many steps it takes to join with how many it takes to leave.",
+    "related": [
+      "obstruction",
+      "dark-pattern",
+      "nudge"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w4-l1-behavioural-design-and-nudges"
+    ]
+  },
+  {
+    "id": "dark-pattern",
+    "name": "Dark pattern",
+    "aka": [
+      "deceptive design"
+    ],
+    "kind": "technique",
+    "category": "persuasion-manipulation",
+    "oneLine": "An interface design that tricks or steers users into choices they would not otherwise make, benefiting the business.",
+    "explanation": "Harry Brignull coined the term in 2010 for interface designs that trick or steer users against their interests. Gray and colleagues (2018) proposed five broad strategies: nagging, obstruction, sneaking, interface interference and forced action. Mathur et al. (2019) crawled about 53,000 product pages from about 11,000 shopping websites and found 1,818 instances of 15 types in 7 categories on 1,254 sites (about 11.1%). In two online experiments (final samples of 1,963 and 3,777), Luguri and Strahilevitz found acceptance of an identity-theft protection plan rose from 11.3% (control) to 25.8% (mild) and 41.9% (aggressive dark patterns), with backlash only for the aggressive ones. A dark pattern is a nudge turned against the user.",
+    "example": "A cancel button buried five screens deep while \"keep my plan\" is bright and huge.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library records no independent replication of the prevalence or experimental results, and the taxonomy is not an empirical finding."
+    },
+    "watchFor": "Ask: is the option I want visible, is the cost clear before I commit, does cancelling take more steps than signing up, and is the urgency real?",
+    "counter": "Slow down, read secondary buttons, screenshot the terms, set calendar reminders for free trials, check for cancel-by-email options and report abusive designs.",
+    "origin": "Named by Harry Brignull in 2010.",
+    "related": [
+      "nagging",
+      "obstruction",
+      "sneaking",
+      "interface-interference",
+      "forced-action",
+      "confirmshaming"
+    ],
+    "seeAlso": [
+      "nudge",
+      "FTC dark patterns report",
+      "Digital Services Act Article 25"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w4-l2-dark-patterns"
+    ]
+  },
+  {
+    "id": "nagging",
+    "name": "Nagging",
+    "kind": "technique",
+    "category": "persuasion-manipulation",
+    "oneLine": "A dark pattern that keeps interrupting you with the same request until you give in.",
+    "explanation": "Nagging is one of the five strategies in Gray and colleagues' 2018 taxonomy of dark patterns. It means repeated interruptions: pop-ups, notifications or prompts that return again and again. It relies on effort aversion: giving in is easier than saying no for the hundredth time. The library classes the taxonomy as qualitative, not a tested finding. The tactic is simple. It does not argue or deceive, it just keeps asking. Because many people eventually give in to avoid the interruption, the business gets the consent without ever having made a good case for it.",
+    "example": "An app asks \"turn on notifications?\" every time you open it.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a category in a taxonomy built from designers' examples, not an empirical finding."
+    },
+    "watchFor": "Notice repeated prompts that offer \"maybe later\" but never \"no\".",
+    "counter": "Find the app's settings and switch the notifications off at the system level, and report abusive designs.",
+    "origin": "Gray, Kou, Battles, Hoggatt and Toombs, 2018.",
+    "related": [
+      "dark-pattern",
+      "obstruction",
+      "sludge"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w4-l2-dark-patterns"
+    ]
+  },
+  {
+    "id": "obstruction",
+    "name": "Obstruction",
+    "kind": "technique",
+    "category": "persuasion-manipulation",
+    "oneLine": "A dark pattern that makes a task, such as cancelling, deliberately hard.",
+    "explanation": "Obstruction means making something you want to do difficult, so you give up. The library's main example is cancelling a subscription: the cancel button is hidden several screens deep, while signing up took a single click. It is one of Gray and colleagues' five strategies and is close to what is called sludge. It works by exploiting effort aversion and the tendency to leave things as they are. The basic idea is an imbalance of effort. The wanted action for the business is one click, and the action the user wants takes many steps. Because people tend to avoid effort, a modest barrier can be enough to make many give up.",
+    "example": "To cancel, you must click through five screens and phone a number.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a category in a taxonomy, not an empirical finding."
+    },
+    "watchFor": "Compare the steps needed to sign up with the steps needed to leave.",
+    "counter": "Check for cancel-by-email options, screenshot the terms, and set a calendar reminder before a free trial ends.",
+    "origin": "Gray, Kou, Battles, Hoggatt and Toombs, 2018.",
+    "related": [
+      "dark-pattern",
+      "sludge",
+      "nagging"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w4-l2-dark-patterns"
+    ]
+  },
+  {
+    "id": "sneaking",
+    "name": "Sneaking",
+    "kind": "technique",
+    "category": "persuasion-manipulation",
+    "oneLine": "A dark pattern that hides costs, extras or consequences until late in the process.",
+    "explanation": "Sneaking is one of Gray and colleagues' five strategies. The library gives hidden costs and pre-checked boxes as examples: an extra is added to your basket, or a fee appears only at the last step. It exploits defaults and effort aversion. It is related to the low-ball technique, where the cost rises after the person has agreed. The common feature is concealment. The user is not told something relevant early enough, or at all, so they make a choice on incomplete information. It differs from nagging and obstruction, which are visible, in that the problem is what you are not shown.",
+    "example": "A \"free\" ticket gains a booking fee and a pre-ticked insurance add-on at the final screen.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a category in a taxonomy, not an empirical finding."
+    },
+    "watchFor": "Check the total before you commit and look for pre-ticked extras.",
+    "counter": "Check that the cost is clear before you commit, and untick anything you did not choose.",
+    "origin": "Gray, Kou, Battles, Hoggatt and Toombs, 2018.",
+    "related": [
+      "hidden-costs",
+      "pre-checked-box",
+      "dark-pattern",
+      "low-ball-technique"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w4-l2-dark-patterns"
+    ]
+  },
+  {
+    "id": "hidden-costs",
+    "name": "Hidden costs",
+    "aka": [
+      "drip pricing"
+    ],
+    "kind": "technique",
+    "category": "persuasion-manipulation",
+    "oneLine": "A sneaking tactic where fees or extra charges only appear late in a purchase.",
+    "explanation": "The library gives hidden costs as an example of sneaking. The price you first see is not the price you pay, because fees are added as you move towards checkout. By then you have invested time and are less likely to walk away, a pull that resembles the low-ball technique. The same lesson asks you to check whether the cost is clear before you commit. By the time the full cost is visible, you have already spent time and effort on the purchase, which adds to the pull to finish it.",
+    "example": "A cheap flight turns into a much higher price after seat, baggage and payment fees at the last page.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library names the example but records no separate test."
+    },
+    "watchFor": "Look for a total price before entering card details.",
+    "counter": "Read the final total before paying, and screenshot the terms.",
+    "related": [
+      "sneaking",
+      "low-ball-technique",
+      "dark-pattern"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w4-l2-dark-patterns"
+    ]
+  },
+  {
+    "id": "pre-checked-box",
+    "name": "Pre-checked box",
+    "aka": [
+      "pre-ticked box"
+    ],
+    "kind": "technique",
+    "category": "persuasion-manipulation",
+    "oneLine": "A dark pattern where an extra or consent option is ticked for you in advance.",
+    "explanation": "A pre-checked box uses the default effect against the user. If you do nothing, you agree to an add-on, mailing list or subscription. It appears in the library as an example of sneaking. It works because many people accept defaults, as the organ donation and pension enrolment research shows. Because ticking a box takes action but leaving it takes none, businesses prefer boxes ticked in their own favour. The user who rushes through a form ends up agreeing without ever having decided.",
+    "example": "A checkout page has \"add premium support for $9\" ticked already.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library names it as an example of sneaking and records no separate test."
+    },
+    "watchFor": "Scan every form for boxes that are already ticked.",
+    "counter": "Untick anything you did not choose, and read secondary options carefully.",
+    "related": [
+      "sneaking",
+      "default-effect",
+      "dark-pattern"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w4-l1-behavioural-design-and-nudges",
+      "08-influence-persuasion/w4-l2-dark-patterns"
+    ]
+  },
+  {
+    "id": "interface-interference",
+    "name": "Interface interference",
+    "kind": "technique",
+    "category": "persuasion-manipulation",
+    "oneLine": "A dark pattern that uses visual design to push you toward one option and hide another.",
+    "explanation": "Interface interference is one of the five strategies in Gray and colleagues' taxonomy. The library lists visual tricks and confirmshaming as examples: the option the business wants is bright and large, the one you want is grey and small. The library's advice is to read the secondary buttons. The design does not lie. Every option is there. But layout, colour, size and wording are used to push attention to the choice the business prefers. It is the visual counterpart of a leading question.",
+    "example": "A \"Yes, upgrade\" button is bright green and a faint grey text link says \"no thanks\".",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a category in a taxonomy, not an empirical finding."
+    },
+    "watchFor": "Look for the least visible option, which is often the one you wanted.",
+    "counter": "Read the secondary buttons and links before clicking the obvious one.",
+    "origin": "Gray, Kou, Battles, Hoggatt and Toombs, 2018.",
+    "related": [
+      "confirmshaming",
+      "dark-pattern",
+      "trick-questions"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w4-l2-dark-patterns"
+    ]
+  },
+  {
+    "id": "forced-action",
+    "name": "Forced action",
+    "kind": "technique",
+    "category": "persuasion-manipulation",
+    "oneLine": "A dark pattern that makes you do something unrelated to get what you wanted.",
+    "explanation": "Forced action means requiring something else before you can proceed, such as creating an account, sharing contacts or accepting marketing, just to use a feature. It is one of the five strategies in Gray and colleagues' 2018 taxonomy. The library gives no examples of its own, but defines it as requiring something unrelated. The user does get the thing, but only after paying with something else, such as data or an account. Whether that is acceptable depends on how reasonable the requirement is, which is why the library lists the line between persuasive and deceptive design as an open question.",
+    "example": "You cannot read an article until you sign up for a newsletter.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a category in a taxonomy, not an empirical finding."
+    },
+    "watchFor": "Notice when a basic function is blocked until you give something unrelated.",
+    "counter": "Ask whether you need the service enough to pay that price, and report abusive designs.",
+    "origin": "Gray, Kou, Battles, Hoggatt and Toombs, 2018.",
+    "related": [
+      "dark-pattern",
+      "obstruction"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w4-l2-dark-patterns"
+    ]
+  },
+  {
+    "id": "confirmshaming",
+    "name": "Confirmshaming",
+    "kind": "technique",
+    "category": "persuasion-manipulation",
+    "oneLine": "A dark pattern where the decline option is worded to make you feel guilty.",
+    "explanation": "Confirmshaming phrases the \"no\" button so that refusing sounds foolish or selfish. The library lists it under interface interference. The wording turns the choice into a judgement about you, so declining feels uncomfortable. The tactic is cheap to build, because it only needs different words on a button. It is also easy to spot once you know it: the real choice is the offer, and the guilt is decoration. Interface interference is the wider family it belongs to, which also includes visual tricks that make one option bright and the other faint. Judge the offer, not the wording.",
+    "example": "A pop-up offers \"Yes, save me money\" or \"No thanks, I like paying full price\".",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library defines it but records no separate test."
+    },
+    "watchFor": "Read decline buttons: if they insult or shame you, someone designed them to.",
+    "counter": "Ignore the wording and decide on the offer's merits.",
+    "related": [
+      "interface-interference",
+      "dark-pattern",
+      "commitment-and-consistency"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w4-l2-dark-patterns"
+    ]
+  },
+  {
+    "id": "fake-countdown-timer",
+    "name": "Fake countdown timer",
+    "aka": [
+      "false urgency"
+    ],
+    "kind": "technique",
+    "category": "persuasion-manipulation",
+    "oneLine": "A timer that claims an offer is about to end when it is not.",
+    "explanation": "Mathur et al. (2019) found fake countdown timers among the dark patterns on shopping sites: 183 sites used dark patterns deceptively. The idea is a scarcity cue: time is running out, so act now. The library's checklist asks whether the urgency is real. A real deadline gives useful information, while a fake one creates pressure without information. The test is simple: if the timer resets, the deadline was not real. Mathur et al. also found that third-party firms sold such features as ready-made products, so site owners did not even need to build them.",
+    "example": "A \"sale ends in 09:59\" clock restarts every time you reload the page.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library reports their presence in a large crawl, but no test of how well they work."
+    },
+    "watchFor": "Reload the page or revisit later to see whether the clock resets.",
+    "counter": "Ask whether you would want this at the normal price and time.",
+    "related": [
+      "scarcity-principle",
+      "low-stock-message",
+      "dark-pattern"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w4-l2-dark-patterns"
+    ]
+  },
+  {
+    "id": "low-stock-message",
+    "name": "Low-stock message",
+    "aka": [
+      "false scarcity"
+    ],
+    "kind": "technique",
+    "category": "persuasion-manipulation",
+    "oneLine": "A message such as only 2 left, used to create urgency whether or not stock is really low.",
+    "explanation": "Mathur et al. (2019) found low-stock messages among the dark patterns on shopping sites, with some used deceptively. They apply the scarcity principle: rarer things seem more valuable. The library's lesson for resisting is to ask whether the urgency is real and to compare the product at the normal price and time. A real low-stock notice is helpful, since it tells you something true about supply. A false one is a pressure tactic. Mathur et al. found that 22 third-party entities sold dark patterns as ready-made products, which makes them easy to add to any shop.",
+    "example": "A product page says \"only 2 left\" every time you visit.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library reports their presence in a large crawl but not their effect size."
+    },
+    "watchFor": "Check whether the message changes or persists over visits.",
+    "counter": "Ask \"do I want this at the normal price and time?\"",
+    "related": [
+      "scarcity-principle",
+      "fake-countdown-timer",
+      "dark-pattern"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w4-l2-dark-patterns",
+      "08-influence-persuasion/w1-l3-social-proof-authority-liking-scarcity"
+    ]
+  },
+  {
+    "id": "fake-social-proof",
+    "name": "Fake social proof",
+    "kind": "technique",
+    "category": "persuasion-manipulation",
+    "oneLine": "Made-up or misleading crowd cues, such as invented reviews or fake purchase notices.",
+    "explanation": "The library lists fake social proof among the other dark pattern taxonomies, alongside scarcity cues, countdown timers and trick questions. It borrows the social proof principle, using the crowd as a guide, but the crowd is not real or not relevant. The library gives no figures for it, and the effectiveness is untested here. The harm lies in the borrowed credibility. People trust other people's choices because they carry real information. A faked crowd keeps the persuasive effect of social proof while removing the information, which is why the library counts it as deceptive.",
+    "example": "A site shows \"14 people are viewing this room\" regardless of actual traffic.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library names it without evidence on its size."
+    },
+    "watchFor": "Ask whether the crowd is real, relevant and checkable.",
+    "related": [
+      "social-proof",
+      "dark-pattern"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w4-l2-dark-patterns"
+    ]
+  },
+  {
+    "id": "trick-questions",
+    "name": "Trick questions",
+    "kind": "technique",
+    "category": "persuasion-manipulation",
+    "oneLine": "Confusing or reversed wording that leads you to choose the opposite of what you meant.",
+    "explanation": "The library lists trick questions among the dark patterns in other taxonomies. The library gives no detail beyond the name: the aim is to make you answer a question in a way you did not intend. It is related to interface interference. Because the harm comes from misreading, the best defence is slow reading. A decision with real consequences, such as agreeing to share data or to renew a plan, deserves a second look at the exact words. The same lesson's advice applies: read the secondary buttons and text, and take a screenshot of the terms if the stakes are high.",
+    "example": "A box reads \"Untick if you prefer not to not receive offers\".",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library names it without evidence on its size."
+    },
+    "watchFor": "Re-read any consent wording slowly, especially negatives.",
+    "counter": "Read the secondary text and the fine print before you tick or untick.",
+    "related": [
+      "interface-interference",
+      "dark-pattern"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w4-l2-dark-patterns"
+    ]
+  },
+  {
+    "id": "distributive-negotiation",
+    "name": "Distributive negotiation",
+    "aka": [
+      "zero-sum bargaining",
+      "value claiming"
+    ],
+    "kind": "model",
+    "category": "persuasion-manipulation",
+    "oneLine": "Bargaining over a fixed amount, where one side's gain is the other's loss.",
+    "explanation": "In distributive negotiation the pie is fixed and the parties split it. A price haggle is the classic case. It contrasts with integrative negotiation, where parties find trades to enlarge the total. Thompson, Wang and Gunia (2010) distinguish value claiming (distributive) from value creating (integrative). The library says a common misconception is that negotiation is just bargaining over price. The key feature is that every unit gained by one side is lost by the other. That is why tactics such as anchoring and first offers matter so much here: they shift where the split lands. The library notes that many real negotiations also contain room for gains that do not come at the other side's expense.",
+    "example": "Two people haggle over the price of a used bicycle.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a conceptual distinction, not an empirical finding."
+    },
+    "related": [
+      "integrative-negotiation",
+      "batna",
+      "reservation-point"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w4-l3-negotiation-research"
+    ]
+  },
+  {
+    "id": "integrative-negotiation",
+    "name": "Integrative negotiation",
+    "aka": [
+      "win-win bargaining",
+      "value creation"
+    ],
+    "kind": "model",
+    "category": "persuasion-manipulation",
+    "oneLine": "Bargaining that expands the total value by trading what each side values differently.",
+    "explanation": "In integrative negotiation, each party looks for trades where it gives up something it values less and gains something it values more. The library says many gains in negotiation come from integrating interests, not fighting over price. Galinsky and colleagues (2008) found that perspective-taking helped negotiators discover hidden agreements. Fisher and Ury's principled negotiation (1981) advises focusing on interests rather than positions. The idea is that parties usually care about different things to different degrees. When they discover that, they can both come out ahead. It requires learning the other side's interests, which is why questions and listening matter more than opening demands.",
+    "example": "A buyer cares about delivery speed and the seller about payment speed, so they swap quick payment for quick delivery.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a conceptual distinction, not an empirical finding."
+    },
+    "related": [
+      "distributive-negotiation",
+      "principled-negotiation",
+      "perspective-taking-advantage"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w4-l3-negotiation-research"
+    ]
+  },
+  {
+    "id": "principled-negotiation",
+    "name": "Principled negotiation",
+    "aka": [
+      "Getting to Yes"
+    ],
+    "kind": "technique",
+    "category": "persuasion-manipulation",
+    "oneLine": "A method that separates people from problems, focuses on interests and uses objective criteria.",
+    "explanation": "Fisher and Ury's Getting to Yes (1981) advised separating people from problems, focusing on interests rather than positions, generating options and using objective criteria. It is influential practice advice, but the library says its causal claims are less tested than lab findings. Later editions add Bruce Patton as co-author. The advice is practical and widely taught. Its four parts, separating people from problems, focusing on interests, generating options and using objective criteria, are meant to keep negotiators from getting stuck in positional haggling.",
+    "example": "Instead of arguing \"I want 5 days off\", a worker explains the need for family time and explores options.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library describes it as a practice guide, not an empirical finding."
+    },
+    "origin": "Fisher and Ury, Getting to Yes, 1981.",
+    "related": [
+      "integrative-negotiation",
+      "batna"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w4-l3-negotiation-research"
+    ]
+  },
+  {
+    "id": "batna",
+    "name": "BATNA",
+    "aka": [
+      "best alternative to a negotiated agreement"
+    ],
+    "kind": "principle",
+    "category": "persuasion-manipulation",
+    "oneLine": "What you will do if no deal is reached; a stronger one gives you more bargaining power.",
+    "explanation": "BATNA stands for best alternative to a negotiated agreement. It is the outcome you can get without the deal, for instance another job offer. A stronger BATNA gives bargaining power. It is distinct from the reservation point, the worst deal you would accept. In practice, the library advises you to prepare your BATNA and reservation point before negotiating, and to learn the other side's interests. In first-offer research, thinking about the opponent's alternatives removed the anchoring advantage of a first offer.",
+    "example": "With a written offer from another firm in your pocket, you can negotiate your salary more firmly.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a negotiation concept, not an empirical finding."
+    },
+    "counter": "Prepare it before talking, and think about the other side's alternatives to avoid being anchored.",
+    "related": [
+      "reservation-point",
+      "first-offer-anchoring",
+      "distributive-negotiation"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w4-l3-negotiation-research"
+    ]
+  },
+  {
+    "id": "reservation-point",
+    "name": "Reservation point",
+    "aka": [
+      "walk-away point"
+    ],
+    "kind": "principle",
+    "category": "persuasion-manipulation",
+    "oneLine": "The worst deal a negotiator would still accept.",
+    "explanation": "The reservation point is your limit: below it, you would take your BATNA instead. It is distinct from your target, which is what you hope for. In Galinsky and Mussweiler's first-offer experiments, thinking about the opponent's reservation price, or about your own target, removed the first-offer advantage. Knowing your reservation point helps you resist pressure, because you have decided in advance what counts as acceptable. A common error is to let the other side's anchor shift this limit during the meeting.",
+    "example": "You decide before the meeting that you will not accept less than a given salary.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a negotiation concept, not an empirical finding."
+    },
+    "related": [
+      "batna",
+      "first-offer-anchoring"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w4-l3-negotiation-research"
+    ]
+  },
+  {
+    "id": "first-offer-anchoring",
+    "name": "First offer anchoring",
+    "aka": [
+      "first offers as anchors",
+      "first mover advantage"
+    ],
+    "kind": "effect",
+    "category": "persuasion-manipulation",
+    "oneLine": "Whoever makes the first offer in a negotiation tends to get a better outcome.",
+    "explanation": "Galinsky and Mussweiler (2001) showed in three experiments that the party who made the first offer, buyer or seller, got a better outcome, and that first offers strongly predicted final prices. The advantage disappeared when the other negotiator focused on information inconsistent with the anchor: the opponent's alternatives, the opponent's reservation price or their own target. The library says anchoring is well replicated in general, but it found no negotiation-specific replication. It also says \"never go first\" is a myth.",
+    "example": "A seller names a high price first, and the final price lands closer to it than it would have.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "Anchoring generally replicates, but the library found no negotiation-specific replication."
+    },
+    "watchFor": "Be aware that the first number on the table is working on you.",
+    "counter": "Think about the other side's alternatives, their reservation price or your own target, and treat anchors as arguable, not binding.",
+    "origin": "Galinsky and Mussweiler, 2001.",
+    "related": [
+      "anchoring",
+      "precise-offer-effect",
+      "power-and-first-offers",
+      "batna"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w4-l3-negotiation-research"
+    ]
+  },
+  {
+    "id": "precise-offer-effect",
+    "name": "Precise offer effect",
+    "aka": [
+      "precise offers are potent anchors"
+    ],
+    "kind": "effect",
+    "category": "persuasion-manipulation",
+    "oneLine": "A precise first offer, such as 5,085, pulls counteroffers closer than a round one.",
+    "explanation": "Mason, Lee, Wiley and Ames (2013) found that people usually open with round numbers and that recipients of round first offers adjusted their counteroffers more than recipients of precise ones. In a third study precise offerers were seen as better informed, which partly explained the effect. The library notes that the dollar example is illustrative, not from the paper, and found no independent replication. The explanation is about how the number looks. A precise figure signals that the offerer has done their homework, so the recipient assumes there is less room to push. Round numbers look like rough guesses and invite bigger adjustments.",
+    "example": "An offer of 5,085 is taken as better informed than 5,000, so the counteroffer moves less.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library found no independent replication."
+    },
+    "origin": "Mason, Lee, Wiley and Ames, 2013.",
+    "related": [
+      "first-offer-anchoring",
+      "anchoring"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w4-l3-negotiation-research"
+    ]
+  },
+  {
+    "id": "power-and-first-offers",
+    "name": "Power and moving first",
+    "kind": "effect",
+    "category": "persuasion-manipulation",
+    "oneLine": "People with power are more likely to make the first offer, and first offers give an advantage.",
+    "explanation": "Magee, Galinsky and Gruenfeld (2007) found in five experiments that high-power individuals were more willing to start a negotiation and more likely to move first, nearly four times as likely to choose to open in a debate scenario when primed with power. Making the first offer produced a bargaining advantage. The library cautions that Experiment 2 used semantic power priming, which sits in the area where behavioural priming replicated poorly, so these results are not tested. The two findings fit together: power makes people willing to move first, and moving first gives an edge. So part of the advantage that powerful people hold in negotiations may come from simply going first, not only from having better options.",
+    "example": "The manager, not the new hire, is the one who names the starting figure.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library found no replication, and flags the priming-based Experiment 2 as a concern."
+    },
+    "origin": "Magee, Galinsky and Gruenfeld, 2007.",
+    "related": [
+      "first-offer-anchoring",
+      "behavioural-priming"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w4-l3-negotiation-research"
+    ]
+  },
+  {
+    "id": "perspective-taking-advantage",
+    "name": "Perspective-taking versus empathy in negotiation",
+    "aka": [
+      "getting inside the head of your opponent"
+    ],
+    "kind": "effect",
+    "category": "persuasion-manipulation",
+    "oneLine": "Thinking about the other side's viewpoint helps negotiators, while feeling what they feel does not.",
+    "explanation": "Galinsky, Maddux, Gilin and White (2008) ran three studies and found that perspective-taking, considering the world from another person's viewpoint, increased negotiators' ability to discover hidden agreements and to both create and claim resources. Empathy, emotionally connecting with them, was not nearly as advantageous and at times detrimental to finding a deal and to profit. The library notes that the two are not the same: one is thought, the other feeling. No replication was found. In plain terms: working out what the other side wants and why is a thinking skill, and it pays. Sharing their feelings is a different response and, in these studies, did not help in the same way. That is why the library asks for the two to be kept apart.",
+    "example": "A negotiator asks \"what does their deadline look like?\" instead of simply feeling sorry for them.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library found no replication."
+    },
+    "counter": "Practise asking what the other side needs and why, as a thinking exercise.",
+    "origin": "Galinsky, Maddux, Gilin and White, 2008.",
+    "related": [
+      "integrative-negotiation",
+      "principled-negotiation"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w4-l3-negotiation-research"
+    ]
+  },
+  {
+    "id": "gender-gap-in-negotiation",
+    "name": "Gender differences in negotiation outcomes",
+    "kind": "effect",
+    "category": "social-perception",
+    "oneLine": "On average men get better economic outcomes in negotiations, but the gap depends on context.",
+    "explanation": "A meta-analysis (Mazei et al. 2015; 123 effect sizes, N = 10,888, students and businesspeople) found men on average achieve better economic outcomes. The gap shrank with negotiation experience, information about the bargaining range, and when negotiating on behalf of someone else, and reversed under the lowest predicted role incongruity for women. The library's reading is that context drives the gap, and that \"women are simply worse negotiators\" is a misconception. The finding is an average across many studies, not a fact about any individual. The conditions that shrink the gap, experience, information and negotiating for others, point to circumstances rather than ability as the driver.",
+    "example": "A negotiator with little experience and no information about the bargaining range, negotiating for themselves, is the situation where the average gap is largest.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a meta-analysis; the library records no replication test."
+    },
+    "origin": "Mazei et al., 2015.",
+    "related": [
+      "distributive-negotiation"
+    ],
+    "lessons": [
+      "08-influence-persuasion/w4-l3-negotiation-research"
+    ]
+  }
+]

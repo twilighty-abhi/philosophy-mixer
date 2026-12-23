@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Sleep and exam scores are correlated among students. Which of these is NOT a reasonable explanation to consider?",
+      "options": [
+        "Better sleep improves exam performance",
+        "Students who are on top of their work worry less and so sleep better",
+        "A third factor, such as general health, affects both",
+        "The correlation proves that sleep causes better scores"
+      ],
+      "answer": 3,
+      "explain": "The first three are the families of explanation you should weigh: cause, reverse causation and confounding. A correlation on its own cannot prove which one is true."
+    },
+    {
+      "id": "q2",
+      "q": "Why does random assignment support a causal claim?",
+      "options": [
+        "It guarantees a large effect",
+        "It makes the groups alike on average in everything else, so a later difference can be credited to the treatment",
+        "It removes all measurement error",
+        "It means the result will replicate"
+      ],
+      "answer": 1,
+      "explain": "Chance decides who gets the treatment, so other factors, measured or not, are balanced on average. It does not make effects bigger or guarantee replication, as the power-posing case shows."
+    },
+    {
+      "id": "q3",
+      "q": "What is Simpson's paradox?",
+      "options": [
+        "When a pattern seen within every subgroup disappears or reverses in the combined data",
+        "When a correlation is caused by chance",
+        "When the cause comes after the effect",
+        "When a small study overestimates an effect"
+      ],
+      "answer": 0,
+      "explain": "In the Berkeley data, the combined figures suggested bias against women, but department by department they did not, because women applied more to the hardest departments."
+    },
+    {
+      "id": "q4",
+      "q": "A study finds that ice cream sales and drownings rise together, but the link almost vanishes when only days of similar temperature are compared. What has the comparison revealed?",
+      "options": [
+        "Reverse causation: drownings increase ice cream sales",
+        "That ice cream causes drowning only on hot days",
+        "A confounder: heat drives both ice cream sales and swimming",
+        "Simpson's paradox"
+      ],
+      "answer": 2,
+      "explain": "Holding temperature steady removes most of the link, which shows that heat was behind both. Comparing like with like on a third variable is what 'controlling for' means."
+    },
+    {
+      "id": "q5",
+      "q": "In a causal diagram, what can happen if you adjust for a collider (a variable caused by both A and B)?",
+      "options": [
+        "It always removes bias",
+        "It can create a false link between A and B",
+        "It has no effect",
+        "It proves that A causes B"
+      ],
+      "answer": 1,
+      "explain": "Adjusting for a confounder removes bias, but adjusting for a collider can create a link that is not really there. Rohrer (2018) explains this for psychologists."
+    }
+  ],
+  "written": {
+    "prompt": "A study finds that people who use a meditation app report lower stress. Give at least three explanations other than 'the app reduces stress', and describe a study design that could test whether the app really causes the drop.",
+    "guidance": "A good answer offers reverse causation (calmer people are more likely to keep using a meditation app), confounding (people with more free time or money both use apps and have less stress), and selection (people who stop using the app because it did not help drop out of the sample). It proposes a randomised experiment: recruit people, assign them by chance to use the app or to a sensible comparison (for example another app or a waiting list), measure stress the same way in both groups, use a large enough sample, and keep track of drop-outs."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is a correlation?", "back": "A tendency for two measures to move together, summarised by r from -1 to +1." },
+    { "id": "c2", "front": "What is reverse causation?", "back": "When B actually causes A, rather than A causing B." },
+    { "id": "c3", "front": "What is a confounder?", "back": "A third variable that influences both A and B, creating a link between them." },
+    { "id": "c4", "front": "Why does random assignment support causal claims?", "back": "Chance makes the groups alike on average in everything else, measured or not." },
+    { "id": "c5", "front": "What is Simpson's paradox?", "back": "A pattern in every subgroup that disappears or reverses when the groups are combined." },
+    { "id": "c6", "front": "What does the Berkeley 1973 admissions case show?", "back": "Combined figures suggested bias against women, but by department there was not, because women applied more to harder departments." },
+    { "id": "c7", "front": "What did Bradford Hill (1965) provide?", "back": "Considerations (viewpoints, not rules) for judging whether a link is causal, such as strength, consistency, temporality and dose-response." },
+    { "id": "c8", "front": "What is a collider in a causal diagram, and why does it matter?", "back": "A variable caused by two others. Adjusting for it can create a false link between them." },
+    { "id": "c9", "front": "What happened when power posing was repeated with a larger sample (Ranehill and colleagues 2015)?", "back": "No effect on hormones or behaviour; only on self-reported feelings of power." }
+  ],
+  "reflection": "Think of a belief you hold about something that is 'good for you' or 'bad for you', such as a food, a habit or a kind of screen time. Is the evidence you know of a correlation or an experiment? What third factor could explain the link?",
+  "deeper": [
+    { "kind": "Paper", "title": "Rohrer (2018), Thinking clearly about correlations and causation", "url": "https://doi.org/10.1177/2515245917745629", "why": "A readable introduction to causal diagrams written for psychologists." },
+    { "kind": "Paper", "title": "Hill (1965), The environment and disease: association or causation?", "url": "https://doi.org/10.1177/003591576505800503", "why": "The classic short essay on judging cause from observational evidence." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 2: Psychological research", "url": "https://openstax.org/books/psychology-2e/pages/2-introduction", "why": "A free textbook chapter covering correlational and experimental research." },
+    { "kind": "Text", "title": "DAGitty: drawing and analysing causal diagrams", "url": "https://www.dagitty.net/", "why": "A free online tool for drawing causal diagrams and seeing what to adjust for. No free lecture on causal inference was confirmed for the course." }
+  ]
+}

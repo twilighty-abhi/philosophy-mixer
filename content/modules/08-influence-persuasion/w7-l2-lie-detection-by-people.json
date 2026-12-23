@@ -1,0 +1,83 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "In Bond and DePaulo's (2006) meta-analysis, judges classified 61% of truths and 47% of lies correctly. What best explains the gap?",
+      "options": [
+        "Lies are harder to tell than truths",
+        "Judges lean towards calling statements true, so they get truths right and miss lies",
+        "Liars in the studies were professionals",
+        "Truths were shown on video and lies in writing"
+      ],
+      "answer": 1,
+      "explain": "This is the truth bias. Leaning towards \"true\" gets most truths right by default and misses most lies for the same reason."
+    },
+    {
+      "id": "q2",
+      "q": "What did Hartwig and Bond's (2011) lens model show about why lie-catchers fail?",
+      "options": [
+        "People rely on completely the wrong cues",
+        "People are not motivated in laboratory studies",
+        "Training fixes the problem",
+        "People use roughly the right cues, but those cues are weakly linked to lying"
+      ],
+      "answer": 3,
+      "explain": "Perceived and actual cues matched fairly well (r = .59 to .72). The limit is that real cues are weak, which caps accuracy."
+    },
+    {
+      "id": "q3",
+      "q": "According to truth-default theory, where does accurate lie detection mostly come from?",
+      "options": [
+        "Communication content and context, such as checking statements against evidence",
+        "Watching for nervous body language",
+        "Microexpressions on the face",
+        "Being suspicious of everyone"
+      ],
+      "answer": 0,
+      "explain": "The theory says demeanour carries little information. Accuracy depends on content and context, for example whether a claim can be checked against known facts."
+    },
+    {
+      "id": "q4",
+      "q": "The Global Deception Research Team surveyed people in 75 countries. What did they find?",
+      "options": [
+        "Beliefs about liars differ completely between cultures",
+        "Most people believe lies cannot be detected",
+        "A dominant worldwide belief that liars avert their gaze",
+        "Gaze aversion is a reliable cue to lying"
+      ],
+      "answer": 2,
+      "explain": "The belief that liars look away was the dominant stereotype across cultures. The survey measured beliefs, and other research shows gaze is not a reliable cue."
+    },
+    {
+      "id": "q5",
+      "q": "A friend says she has become much more suspicious lately and now catches far more liars. What is the problem with her reasoning?",
+      "options": [
+        "There is no problem; suspicion improves accuracy",
+        "Calling more statements lies catches more liars but also accuses more honest people, so overall accuracy need not improve",
+        "Suspicious people always score below chance",
+        "Lies cannot be caught at all"
+      ],
+      "answer": 1,
+      "explain": "Suspicion shifts the bias rather than the skill. She will catch more lies and wrongly accuse more truth-tellers."
+    }
+  ],
+  "written": {
+    "prompt": "A police trainer says experienced officers can read lies in a suspect's body language. In four or five sentences, explain what the research in this lesson suggests about that claim, and what you would suggest they rely on instead.",
+    "guidance": "A good answer gives the overall accuracy figure of about 54% where chance is 50%; explains that behavioural cues are weak (DePaulo and colleagues 2003; Vrij and colleagues 2019), and that the lens model shows the cap comes from the weak cues themselves, so experience cannot add information that is not there; notes that the gaze stereotype is not reliable; is honest that claims about expert groups and about confidence and experience are not settled; and suggests checking statements against evidence and asking for verifiable specifics, as truth-default theory emphasises."
+  },
+  "cards": [
+    { "id": "c1", "front": "Average lie-detection accuracy in Bond and DePaulo (2006)?", "back": "54%, where chance is 50% (206 documents, 24,483 judges)." },
+    { "id": "c2", "front": "What is the truth bias?", "back": "A tendency to judge statements as true. It is why people get 61% of truths but only 47% of lies right." },
+    { "id": "c3", "front": "What did DePaulo and colleagues (2003) conclude about cues to deception?", "back": "Most of 158 cues had no or weak links to lying. Liars were somewhat less forthcoming, less compelling and more tense." },
+    { "id": "c4", "front": "What is a lens model in lie-detection research?", "back": "A method that compares the cues linked to real lying with the cues people use to judge lying." },
+    { "id": "c5", "front": "Hartwig and Bond's (2011) explanation for poor lie detection?", "back": "People use roughly the right cues, but those cues are weak, so accuracy is capped." },
+    { "id": "c6", "front": "What is the most common worldwide belief about liars?", "back": "That they avert their gaze (Global Deception Research Team 2006). It is not a reliable cue." },
+    { "id": "c7", "front": "What is truth-default theory?", "back": "Levine's theory that people presume others are honest until a trigger, such as a clash with known facts, raises suspicion." },
+    { "id": "c8", "front": "What helps more than reading demeanour?", "back": "Checking claims against facts and evidence, and asking for specifics that can be verified." }
+  ],
+  "reflection": "Think of a time you were sure someone was lying, or sure they were telling the truth. What were you basing that on? Was it something you could check, or was it a cue of the kind this lesson shows to be weak?",
+  "deeper": [
+    { "kind": "Paper", "title": "Bond and DePaulo (2006), Accuracy of deception judgments", "url": "https://doi.org/10.1207/s15327957pspr1003_2", "why": "The meta-analysis behind the 54% figure." },
+    { "kind": "Book", "title": "Levine (2020), Duped: Truth-Default Theory and the Social Science of Lying and Deception", "why": "The book-length account of truth-default theory (University of Alabama Press). No free recorded lecture on lie detection could be confirmed." }
+  ]
+}

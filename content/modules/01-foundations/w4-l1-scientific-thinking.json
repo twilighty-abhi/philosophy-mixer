@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What makes a hypothesis falsifiable?",
+      "options": [
+        "It has already been supported by several studies",
+        "Some possible result of a study would count against it",
+        "It is stated in precise, technical language",
+        "It comes from a well-known theory"
+      ],
+      "answer": 1,
+      "explain": "Falsifiable means evidence could, in principle, show it is wrong. Support, precise wording or a famous source do not make a claim testable if every outcome would fit it."
+    },
+    {
+      "id": "q2",
+      "q": "A researcher defines \"loneliness\" as the score on a 20-item loneliness questionnaire. What has she done?",
+      "options": [
+        "Proved what loneliness really is",
+        "Made the concept meaningless",
+        "Given an operational definition: a stated way of measuring the concept in her study",
+        "Chosen the independent variable"
+      ],
+      "answer": 2,
+      "explain": "An operational definition says how a concept will be measured or manipulated in a study. It makes the idea testable, with the cost that the questionnaire is a narrower stand-in for loneliness itself."
+    },
+    {
+      "id": "q3",
+      "q": "In a study, half the participants read with music playing and half in silence, then everyone takes a memory test. Which is the dependent variable?",
+      "options": [
+        "The memory test score",
+        "Music versus silence",
+        "The number of participants",
+        "The researcher's hypothesis"
+      ],
+      "answer": 0,
+      "explain": "The dependent variable is the outcome that is measured. Music versus silence is the independent variable, the thing the researcher varies."
+    },
+    {
+      "id": "q4",
+      "q": "According to the usual reading of Meehl's 1967 argument, why can weak theories survive in psychology?",
+      "options": [
+        "Psychologists rarely collect enough data",
+        "Testing only for a difference from zero means a big enough sample will find some tiny difference, so vague theories keep passing",
+        "Psychological theories make predictions that are too precise",
+        "Physics and psychology use the same statistical tests"
+      ],
+      "answer": 1,
+      "explain": "In physics, more precise data make a theory harder to pass because the predicted number must match. In psychology, more data make it easier to detect any difference at all, so a theory that only predicts \"a difference\" is rarely at risk."
+    },
+    {
+      "id": "q5",
+      "q": "Which study design follows Platt's idea of strong inference?",
+      "options": [
+        "Running many studies that each find support for your favourite explanation",
+        "Collecting as much data as possible before forming any idea",
+        "Designing a study whose result will rule out some of several rival explanations",
+        "Repeating a famous study exactly"
+      ],
+      "answer": 2,
+      "explain": "Strong inference means setting competing explanations against each other, so the result eliminates some. Collecting support for one favourite does not."
+    }
+  ],
+  "written": {
+    "prompt": "Turn the claim \"social media makes people lonely\" into a falsifiable hypothesis. State your independent and dependent variables, give an operational definition for each, and say what result would count against your hypothesis.",
+    "guidance": "A good answer names something that is varied or compared (for example, people who stop using social media for a set period versus people who carry on, or heavy versus light users), defines it operationally (minutes per day from a phone's usage record), names a measured outcome (score on a loneliness questionnaire after the set period), and states in advance that if the groups do not differ in the predicted direction the hypothesis has failed. A strong answer notes that comparing existing heavy and light users invites confounds, and that the result is about loneliness as measured by that questionnaire."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the difference between a theory and a hypothesis?", "back": "A theory is a broad, organised explanation of many observations. A hypothesis is a specific, testable statement derived from it." },
+    { "id": "c2", "front": "What is a prediction, in the scientific sense?", "back": "What you should observe in one particular study if the hypothesis is true." },
+    { "id": "c3", "front": "What is falsifiability?", "back": "The property of a claim that some possible evidence could show it is wrong (Popper's test of a scientific claim)." },
+    { "id": "c4", "front": "What is an operational definition?", "back": "A statement of how a concept will be measured or manipulated in a particular study." },
+    { "id": "c5", "front": "Independent variable versus dependent variable?", "back": "Independent: what the researcher manipulates or compares. Dependent: the outcome that is measured." },
+    { "id": "c6", "front": "What is a confound?", "back": "A variable that changes along with the independent variable and could explain the result instead." },
+    { "id": "c7", "front": "What is strong inference (Platt 1964)?", "back": "Designing studies to decide between several competing explanations, not just to support a favourite one." },
+    { "id": "c8", "front": "What is Meehl's methodological paradox, as usually summarised?", "back": "In physics, more precise data make a theory harder to pass. In psychology, testing for any difference from zero means more data make a weak theory easier to pass." },
+    { "id": "c9", "front": "What is preregistration?", "back": "Writing down and timestamping hypotheses, design and analysis plan before collecting data, to separate prediction from postdiction." },
+    { "id": "c10", "front": "Deduction versus induction?", "back": "Deduction: from a general theory to a specific prediction. Induction: from specific observations to a general claim." }
+  ],
+  "reflection": "Pick one belief you hold about people, for example about what makes someone happy or why people procrastinate. What result, if you saw it, would make you change your mind? If you cannot think of one, what does that tell you about the belief?",
+  "deeper": [
+    { "kind": "Paper", "title": "Platt (1964), Strong inference", "url": "https://doi.org/10.1126/science.146.3642.347", "why": "A short, sharp essay on why testing rival explanations makes science move faster." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 2: Psychological research", "url": "https://openstax.org/books/psychology-2e/pages/2-introduction", "why": "A free textbook chapter covering hypotheses, theories and research methods." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC, Science and Research", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/science-research/", "why": "Covers what makes something an experiment and folk versus scientific psychology. A partial fit: it is not confirmed to cover falsifiability, and no free lecture on Popper or Meehl was found." }
+  ]
+}

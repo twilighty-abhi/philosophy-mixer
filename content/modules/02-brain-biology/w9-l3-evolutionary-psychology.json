@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "In Gould and Lewontin's critique, what is a spandrel?",
+      "options": [
+        "A trait that was directly selected because it helped survival",
+        "A by-product of other features, not an adaptation in its own right",
+        "A gene that controls behaviour",
+        "A specialised mental module"
+      ],
+      "answer": 1,
+      "explain": "A spandrel exists because something else was built, not because it was selected for itself. The point is that not every trait needs an adaptive story."
+    },
+    {
+      "id": "q2",
+      "q": "What did the 45-country replication of Buss's mate-preference study (Walter and colleagues 2020) find?",
+      "options": [
+        "The sex differences had disappeared",
+        "The sex differences had reversed in gender-equal countries",
+        "The sex differences remained robust, but neither disease prevalence nor gender equality robustly predicted how big they were",
+        "The results were identical in every country"
+      ],
+      "answer": 2,
+      "explain": "Men more than women preferred attractive, young partners, and women more than men preferred older partners with good prospects. Beyond partner age, the country-level predictors favoured by either theory did not robustly explain the variation."
+    },
+    {
+      "id": "q3",
+      "q": "In Eastwick and Finkel's speed-dating study, what was surprising?",
+      "options": [
+        "People stated the usual sex differences in their ideals, but these did not show up in who they were actually drawn to",
+        "Nobody was interested in anyone they met",
+        "Women cared more about attractiveness than men did",
+        "Stated preferences predicted interest perfectly"
+      ],
+      "answer": 0,
+      "explain": "Stated ideals showed the classic differences, but there were no sex differences in how attractiveness and earning prospects related to real romantic interest, and stated ideals did not predict who sparked interest."
+    },
+    {
+      "id": "q4",
+      "q": "What is the main point of the 'just-so story' criticism?",
+      "options": [
+        "Evolution did not happen",
+        "Animals cannot tell stories",
+        "Evolutionary hypotheses are always false",
+        "A plausible adaptive story can be invented for almost any trait, so a story alone is not evidence"
+      ],
+      "answer": 3,
+      "explain": "The criticism is about method, not about evolution itself. A hypothesis earns support by making predictions that could fail and by beating alternatives such as learning, culture or by-products."
+    },
+    {
+      "id": "q5",
+      "q": "Lindenfors and colleagues (2021) re-ran the analysis behind Dunbar's number of about 150. What did they conclude?",
+      "options": [
+        "The true number is exactly 150",
+        "Estimates varied widely with the method and had huge confidence intervals, so no single number can be derived this way",
+        "The true number is 520",
+        "Humans can maintain unlimited relationships"
+      ],
+      "answer": 1,
+      "explain": "They got average estimates of 69 to 109 and 16 to 42, with 95% confidence intervals of 4 to 520 and 2 to 336, and concluded that specifying any one number is futile."
+    }
+  ],
+  "written": {
+    "prompt": "Someone says: \"Men prefer younger partners because evolution made them that way.\" In four or five sentences, explain what the evidence supports, and what would be needed to show the 'because evolution' part.",
+    "guidance": "A good answer says the average sex difference in preferred partner age is robust across many countries (Buss 1989; Walter and colleagues 2020); that an average difference does not mean all men differ from all women; that a robust difference does not by itself show its cause, since social role theory offers a cultural explanation; that stated preferences may not predict real choices (Eastwick and Finkel 2008); and that showing an evolved cause would need specific predictions that could fail and tests that rule out learning, culture and by-products."
+  },
+  "cards": [
+    { "id": "c1", "front": "What does evolutionary psychology study?", "back": "Which mental mechanisms might have evolved to solve recurring problems of ancestral life, such as food, disease, mates and cooperation." },
+    { "id": "c2", "front": "What is mismatch, in evolutionary psychology?", "back": "A mechanism shaped in ancestral conditions misfiring in modern ones (for example, sugar cravings)." },
+    { "id": "c3", "front": "What is a spandrel?", "back": "A by-product of other features, not a direct adaptation (Gould and Lewontin 1979)." },
+    { "id": "c4", "front": "What is social role theory?", "back": "The view that sex differences come from the division of labour and social roles, rather than evolved dispositions (Eagly and Wood 1999)." },
+    { "id": "c5", "front": "What did Hyde's 2005 review of meta-analyses conclude?", "back": "Most psychological gender differences are small or close to zero." },
+    { "id": "c6", "front": "What did Cosmides (1989) report about the Wason selection task?", "back": "People solve it much better when it is framed as detecting cheaters on a social contract. Whether this needs a cheater-detection module is debated." },
+    { "id": "c7", "front": "What happened to the claim that women's preference for masculine faces shifts across the menstrual cycle?", "back": "The largest longitudinal test (Jones and colleagues 2018, 584 women) found no compelling evidence for it." },
+    { "id": "c8", "front": "What is the naturalistic fallacy?", "back": "Treating what is natural, or evolved, as what is good or right." }
+  ],
+  "reflection": "Think of an 'evolutionary' explanation you have heard for something people do, perhaps in a podcast or an argument. What result would show it was wrong, and could learning or culture explain the same thing?",
+  "deeper": [
+    { "kind": "Paper", "title": "Gould and Lewontin (1979), The spandrels of San Marco and the Panglossian paradigm", "url": "https://doi.org/10.1098/rspb.1979.0086", "why": "The classic critique of explaining every trait as an adaptation." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, Evolutionary psychology", "url": "https://plato.stanford.edu/entries/evolutionary-psychology/", "why": "A careful, balanced overview of the field and the philosophical debates around it." },
+    { "kind": "Chapter", "title": "Noba Project, Evolutionary theories in psychology", "url": "https://nobaproject.com/modules/evolutionary-theories-in-psychology", "why": "A free, beginner-friendly textbook module." },
+    { "kind": "Lecture", "title": "Sapolsky, Human Behavioral Biology lecture 2: Behavioral Evolution", "url": "https://www.youtube.com/watch?v=Y0Oa4Lp5fLE", "why": "A Stanford lecture on how evolution shapes behaviour. It dates from 2010, so it predates several findings in this lesson." },
+    { "kind": "Lecture", "title": "Sapolsky, Human Behavioral Biology lecture 3: Behavioral Evolution II", "url": "https://www.youtube.com/watch?v=oKNAzl-XN4I", "why": "The continuation of lecture 2." }
+  ]
+}

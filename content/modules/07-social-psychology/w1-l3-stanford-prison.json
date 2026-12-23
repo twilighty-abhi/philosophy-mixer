@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What are demand characteristics?",
+      "options": [
+        "The costs of running a study",
+        "Random differences between the groups in a study",
+        "Cues in a study that tell participants what behaviour the researcher expects",
+        "The personality traits of the participants"
+      ],
+      "answer": 2,
+      "explain": "Demand characteristics are hints about the expected result. Participants who pick them up may act them out, which makes it hard to tell whether the situation itself changed their behaviour."
+    },
+    {
+      "id": "q2",
+      "q": "Banuazizi and Movahedi gave 150 students only the advert and a description of the procedure. What does their result suggest?",
+      "options": [
+        "That the outcome was predictable from the set-up, so participants could probably guess what was wanted",
+        "That the original study was faked",
+        "That the guards were chosen for their personalities",
+        "That students cannot predict human behaviour"
+      ],
+      "answer": 0,
+      "explain": "81% guessed the hypothesis and 90% predicted oppressive guards (as summarised by Le Texier). If outsiders could predict it from the advert, insiders likely could too."
+    },
+    {
+      "id": "q3",
+      "q": "Carnahan and McFarland (2007) found that people answering an advert mentioning prison life scored higher on aggressiveness and lower on empathy. Why does random assignment in the original study not solve this problem?",
+      "options": [
+        "Because random assignment was never used",
+        "Because the whole pool of volunteers may have been unusual, whichever role each was given",
+        "Because personality has no effect on behaviour",
+        "Because the guards and prisoners were chosen by Zimbardo personally"
+      ],
+      "answer": 1,
+      "explain": "Random assignment balances guards and prisoners against each other, but it cannot make an unusual volunteer pool ordinary. The authors themselves say the implications for the original study are conjecture."
+    },
+    {
+      "id": "q4",
+      "q": "In the BBC Prison Study, where the researchers took no leadership role, what did the guards do at first?",
+      "options": [
+        "Quickly became brutal",
+        "Refused to take part and were replaced",
+        "Ran the prison exactly as the Stanford guards had",
+        "Failed to identify with their role, were reluctant to use authority, and were overcome by the prisoners"
+      ],
+      "answer": 3,
+      "explain": "The guards did not form a cohesive group. The prisoners overcame them and set up a commune. Only after that failed did a group push for a harsh hierarchy."
+    },
+    {
+      "id": "q5",
+      "q": "Which of these claims about prisoner 8612 is best supported?",
+      "options": [
+        "It is certain the breakdown was faked",
+        "Le Texier argues he planned to act distressed to get out, and Zimbardo rejects this, so it is disputed",
+        "All prisoners had genuine breakdowns",
+        "The prisoner never existed"
+      ],
+      "answer": 1,
+      "explain": "This is one of the contested points. Le Texier's archive work makes the claim; Zimbardo rejects it. The honest summary is that it is disputed."
+    }
+  ],
+  "written": {
+    "prompt": "Someone says: \"The Stanford prison experiment shows that the situation, not the person, causes behaviour.\" In four or five sentences, explain why this conclusion is too simple, using at least three of the documented problems.",
+    "guidance": "A good answer names demand characteristics (most outsiders could predict the result from the advert); coaching (guards received instructions and Zimbardo guided them as superintendent); self-selection (people answering a prison-life advert differed in personality); and selective reporting (the 8612 breakdown and the 2 of 11 figure, noting this is disputed). It may contrast the BBC Prison Study, where without researcher leadership the guards did not become tyrannical at first, and note that situations still matter, as the Milgram conditions show, but that 'situation alone' is not supported."
+  },
+  "cards": [
+    { "id": "c1", "front": "When was the Stanford prison experiment, and how long did it run?", "back": "1971. Planned for two weeks, stopped after six days." },
+    { "id": "c2", "front": "What is a demand characteristic?", "back": "A cue in a study that signals what behaviour the researcher expects." },
+    { "id": "c3", "front": "What did Banuazizi and Movahedi's 150 students predict from the advert and procedure alone?", "back": "81% guessed the hypothesis; 90% predicted oppressive guards (as summarised by Le Texier)." },
+    { "id": "c4", "front": "What did Le Texier's 2019 archive work report about the guards?", "back": "They received precise instructions, Zimbardo guided them as superintendent, and they were not told they were subjects." },
+    { "id": "c5", "front": "What is self-selection?", "back": "When participants differ in a systematic way because of who chooses to volunteer." },
+    { "id": "c6", "front": "What did Carnahan and McFarland (2007) find?", "back": "Volunteers for a prison-life study scored higher on aggressiveness, authoritarianism and related traits, and lower on empathy and altruism." },
+    { "id": "c7", "front": "Who ran the BBC Prison Study, and what happened?", "back": "Reicher and Haslam. Guards did not identify with the role; prisoners overcame them and set up a commune, which later failed." },
+    { "id": "c8", "front": "What status does this course give the original Stanford prison study?", "back": "Disputed: not directly replicable, heavily criticised, and contradicted by a later conceptual rerun." }
+  ],
+  "reflection": "Think of a dramatic story about human nature you have repeated to someone, perhaps from a documentary or a book. Did you know who took part, what they were told, and whether anyone has checked it since? Which of the four questions in this lesson would you ask first?",
+  "deeper": [
+    { "kind": "Paper", "title": "Le Texier (2019), Debunking the Stanford Prison Experiment", "url": "https://doi.org/10.1037/amp0000401", "why": "The archive-based critique this lesson leans on most." },
+    { "kind": "Book", "title": "Zimbardo (2007), The Lucifer Effect", "why": "Zimbardo's own account and argument. Read it alongside the critical sources." },
+    { "kind": "Paper", "title": "Haslam and Reicher (2012), Contesting the nature of conformity: what Milgram and Zimbardo's studies really show", "url": "https://doi.org/10.1371/journal.pbio.1001426", "why": "A short, free article linking this lesson to the Milgram reinterpretation. No free lecture presenting the modern critiques was found." },
+    { "kind": "Video", "title": "Crash Course Psychology #37, Social Thinking", "url": "https://thecrashcourse.com/courses/social-thinking-crash-course-psychology-37/", "why": "Discusses the Stanford study, but was made before Le Texier (2019), so watch it alongside the critique." }
+  ]
+}

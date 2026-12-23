@@ -1,0 +1,2903 @@
+[
+  {
+    "id": "validity-and-soundness",
+    "name": "Validity and soundness",
+    "aka": [
+      "valid argument",
+      "sound argument",
+      "deductive argument"
+    ],
+    "kind": "principle",
+    "category": "logic-knowledge",
+    "oneLine": "A valid argument cannot have true premises and a false conclusion; a sound one is valid and has true premises.",
+    "explanation": "A deductive argument tries to guarantee its conclusion. It is valid if it is impossible for all the premises to be true while the conclusion is false. Validity is about the form of the link, not about whether the premises are actually true. An argument is sound when it is valid and every premise is true. Only a sound argument proves its conclusion. This gives you two ways to attack an argument: show a premise is false, or show the reasoning does not follow. Validity is all or nothing, unlike inductive strength, which comes in degrees. A premise left unstated is called an enthymeme, and part of reading an argument is spelling those out.",
+    "example": "All fish can fly; a salmon is a fish; so a salmon can fly. The form is valid, but the first premise is false, so the argument is not sound.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a concept, not an empirical finding."
+    },
+    "watchFor": "People often say an argument is bad because they dislike the conclusion, or good because they like it. Check the structure and the premises separately.",
+    "counter": "Ask two questions: if the premises were true, would the conclusion have to be true? And are the premises in fact true?",
+    "related": [
+      "inductive-strength",
+      "counterexample-method",
+      "belief-bias",
+      "modus-ponens"
+    ],
+    "seeAlso": [
+      "Syllogism"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w1-l1-what-is-an-argument"
+    ]
+  },
+  {
+    "id": "inductive-strength",
+    "name": "Inductive strength and cogency",
+    "aka": [
+      "inductive argument",
+      "strong argument",
+      "cogent argument"
+    ],
+    "kind": "principle",
+    "category": "logic-knowledge",
+    "oneLine": "An inductive argument makes its conclusion probable rather than certain, and is judged strong or weak, not valid or invalid.",
+    "explanation": "Inductive arguments aim at support, not guarantee. The premises are meant to make the conclusion likely. So they are judged as strong or weak, and strength comes in degrees. An inductive argument that is strong and also has true premises is called cogent. Many people think induction is weak by definition, but strong inductive arguments, such as medical trial evidence, are the basis of science. The library's own example: the sun has risen every day so far, so it will rise tomorrow. Hume's problem of induction asks what, in the end, justifies such reasoning.",
+    "example": "Every previous test of a vaccine showed it was safe, so the next test will probably show the same.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a concept, not an empirical finding."
+    },
+    "related": [
+      "validity-and-soundness",
+      "abduction",
+      "problem-of-induction",
+      "defeasible-reasoning"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w1-l1-what-is-an-argument"
+    ]
+  },
+  {
+    "id": "abduction",
+    "name": "Abduction",
+    "aka": [
+      "inference to the best explanation"
+    ],
+    "kind": "principle",
+    "category": "logic-knowledge",
+    "oneLine": "Abduction means inferring the hypothesis that would best explain a surprising observation.",
+    "explanation": "From an observation that needs explaining, you infer the hypothesis that explains it best. Doctors and detectives reason this way. It is useful but risky, because a better explanation may be missing from your list of candidates. Philosophers of science disagree about whether abduction is a separate kind of reasoning or a kind of induction. It is judged as a better or worse explanation, not as valid or invalid. It differs from deduction, which guarantees its conclusion, and from induction, which generalises from cases. Treat the conclusion as a best guess that new evidence could overturn.",
+    "example": "Your pavement is wet but it has not rained, so you guess a burst pipe.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a concept, not an empirical finding."
+    },
+    "watchFor": "Ask whether you have thought of all the plausible explanations, not only the first.",
+    "related": [
+      "inductive-strength",
+      "defeasible-reasoning"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w1-l1-what-is-an-argument"
+    ]
+  },
+  {
+    "id": "defeasible-reasoning",
+    "name": "Defeasible reasoning",
+    "kind": "principle",
+    "category": "logic-knowledge",
+    "oneLine": "Defeasible reasoning reaches conclusions that new information can overturn.",
+    "explanation": "Most everyday reasoning is open to revision. A conclusion that was reasonable can be overturned by a new fact. Logicians call such arguments defeasible. A familiar case is the claim that birds fly, which holds until you meet a penguin. Defeasible reasoning is not a flaw: it is how we usually have to think when we lack complete information. It does mean that a good argument is not always a final one. In the library's words, most everyday reasoning is of this kind. A good habit is to ask what new information would make you change your mind.",
+    "example": "You assume a shop is open on Sunday, then see a sign saying it is closed, and change your mind.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a concept, not an empirical finding."
+    },
+    "related": [
+      "inductive-strength",
+      "abduction"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w1-l1-what-is-an-argument"
+    ]
+  },
+  {
+    "id": "counterexample-method",
+    "name": "Counterexample method",
+    "aka": [
+      "refutation by logical analogy"
+    ],
+    "kind": "technique",
+    "category": "logic-knowledge",
+    "oneLine": "To show an argument form is invalid, build another argument with the same form, true premises and a false conclusion.",
+    "explanation": "This is described in the library as the most useful practical test in the logic unit. Take the form of the argument you doubt. Find a different argument with exactly the same form where the premises are plainly true and the conclusion is plainly false. If you can, the form cannot guarantee its conclusion, so it is invalid. The method works because validity depends only on form: if one instance of a form goes wrong, the form is not truth-preserving.",
+    "example": "If it rains the street is wet; the street is wet; so it rained. Swap in: if it is a dog it has legs; it has legs; so it is a dog. A cat shows the form fails.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a method of argument, not an empirical finding."
+    },
+    "related": [
+      "validity-and-soundness",
+      "affirming-the-consequent",
+      "denying-the-antecedent"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w1-l1-what-is-an-argument",
+      "11-philosophy-living-thinking/w1-l2-conditional-reasoning-wason"
+    ]
+  },
+  {
+    "id": "principle-of-charity",
+    "name": "Principle of charity",
+    "aka": [
+      "charitable interpretation"
+    ],
+    "kind": "principle",
+    "category": "logic-knowledge",
+    "oneLine": "Before you criticise an argument, state it in the strongest reasonable form.",
+    "explanation": "When you reconstruct someone's argument, give it the strongest reasonable reading first. Then judge it. This protects you from attacking a weaker version that nobody holds (the straw man habit), and it often teaches you something. It also fits the advice to say which premise or link looks weak, instead of shouting that something is a fallacy. It is a habit of fairness more than a rule of logic. If a reading makes the argument obviously foolish, ask whether you have missed a more sensible version before you reply.",
+    "example": "A friend says cars should be banned downtown. A charitable reading is that they want cleaner air and safer streets, not that they hate drivers.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a concept, not an empirical finding."
+    },
+    "counter": "Use it deliberately: write out the best version of the other side before you reply.",
+    "related": [
+      "straw-man",
+      "steelmanning"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w1-l1-what-is-an-argument",
+      "11-philosophy-living-thinking/w1-l3-informal-fallacies"
+    ]
+  },
+  {
+    "id": "belief-bias",
+    "name": "Belief bias",
+    "aka": [
+      "belief-bias effect"
+    ],
+    "kind": "bias",
+    "category": "logic-knowledge",
+    "oneLine": "People judge whether an argument is valid by how believable its conclusion seems.",
+    "explanation": "Logic is about whether a conclusion follows. Belief bias is the habit of judging that by whether you like or believe the conclusion. In the Evans, Barston and Pollard study of 1983, people accepted believable conclusions more often than unbelievable ones, and the effect was larger for invalid arguments. So we are most easily fooled when a bad argument reaches a conclusion we already accept. Secondary sources give figures of about 80 percent acceptance for believable conclusions against 33 percent for unbelievable ones, but the library could not check these against the original paper.",
+    "example": "You accept a weak argument for a policy you favour but pick apart a strong argument for one you dislike.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The library records belief bias as reproduced in many studies, but from general literature and secondary sources, not one named replication. The figures and sample size were not confirmed."
+    },
+    "watchFor": "Notice when your acceptance of an argument tracks your liking for its conclusion.",
+    "counter": "Test the form first, for example with the counterexample method, before asking whether you agree.",
+    "origin": "Evans, Barston and Pollard (1983).",
+    "related": [
+      "validity-and-soundness",
+      "counterexample-method",
+      "myside-bias"
+    ],
+    "seeAlso": [
+      "Confirmation bias"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w1-l1-what-is-an-argument",
+      "11-philosophy-living-thinking/w1-l2-conditional-reasoning-wason"
+    ]
+  },
+  {
+    "id": "toulmin-model",
+    "name": "Toulmin model of argument",
+    "aka": [
+      "Toulmin's six parts"
+    ],
+    "kind": "model",
+    "category": "logic-knowledge",
+    "oneLine": "A model saying real arguments have a claim, grounds, warrant, backing, qualifier and rebuttal.",
+    "explanation": "Stephen Toulmin's book The Uses of Argument (1958) argued that everyday arguments do not fit a rigid formal template. He described six parts: the claim, the grounds that support it, the warrant that links grounds to claim, the backing for the warrant, a qualifier such as 'probably', and a possible rebuttal. The model has been influential in rhetoric and education. One published criticism is that it says little about the questions that start an argument.",
+    "example": "Claim: this bridge is safe. Grounds: it passed inspection. Warrant: inspections reliably find unsafe bridges. Qualifier: almost certainly. Rebuttal: unless it was damaged since.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a framework for analysing arguments, not an empirical finding."
+    },
+    "origin": "Stephen Toulmin, 1958.",
+    "related": [
+      "validity-and-soundness",
+      "defeasible-reasoning"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w1-l1-what-is-an-argument"
+    ]
+  },
+  {
+    "id": "syllogism",
+    "name": "Aristotle's syllogism",
+    "aka": [
+      "syllogistic logic"
+    ],
+    "kind": "theory",
+    "category": "logic-knowledge",
+    "oneLine": "Certain patterns of 'all', 'some' and 'no' statements guarantee their conclusions.",
+    "explanation": "Aristotle's Prior Analytics, from the fourth century BCE, is described as the earliest formal study of logic we have. It studies arrangements of statements using 'all', 'some' and 'no' that guarantee a conclusion. An example is: all humans are mortal; Ana is human; so Ana is mortal. The library notes the objection that this covers only a narrow class of reasoning. Modern predicate logic, first outlined in Frege's Begriffsschrift of 1879, is far more general.",
+    "example": "All humans are mortal; Ana is human; so Ana is mortal.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a concept, not an empirical finding."
+    },
+    "origin": "Aristotle, Prior Analytics, 4th century BCE; the library credits Frege's predicate logic to 1879.",
+    "related": [
+      "validity-and-soundness",
+      "belief-bias"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w1-l1-what-is-an-argument"
+    ]
+  },
+  {
+    "id": "modus-ponens",
+    "name": "Modus ponens",
+    "aka": [
+      "affirming the antecedent"
+    ],
+    "kind": "principle",
+    "category": "logic-knowledge",
+    "oneLine": "If P then Q; P is true; therefore Q.",
+    "explanation": "A conditional is an 'if P then Q' statement. P is called the antecedent and Q the consequent. Modus ponens is the valid pattern in which you also know P and so conclude Q. It is one of the two valid conditional patterns. People rarely go wrong with it. Do not confuse it with the invalid reversals, affirming the consequent and denying the antecedent.",
+    "example": "If it rains the street is wet; it rains; so the street is wet.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a concept, not an empirical finding."
+    },
+    "related": [
+      "modus-tollens",
+      "affirming-the-consequent",
+      "denying-the-antecedent",
+      "wason-selection-task"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w1-l2-conditional-reasoning-wason"
+    ]
+  },
+  {
+    "id": "modus-tollens",
+    "name": "Modus tollens",
+    "aka": [
+      "denying the consequent"
+    ],
+    "kind": "principle",
+    "category": "logic-knowledge",
+    "oneLine": "If P then Q; Q is false; therefore P is false.",
+    "explanation": "Modus tollens is the second valid conditional pattern. From 'if P then Q' and the fact that Q is false, you may conclude that P is false. It is the logic behind testing a rule: the one case that breaks 'if P then Q' is P true and Q false. People find it harder than modus ponens, and neglecting it is part of why they fail the Wason selection task. Popper's falsification also matches this pattern.",
+    "example": "If it rained the street is wet; the street is dry; so it did not rain.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a concept, not an empirical finding."
+    },
+    "related": [
+      "modus-ponens",
+      "wason-selection-task",
+      "falsifiability"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w1-l2-conditional-reasoning-wason",
+      "11-philosophy-living-thinking/w3-l2-popper-falsification"
+    ]
+  },
+  {
+    "id": "affirming-the-consequent",
+    "name": "Affirming the consequent",
+    "kind": "fallacy",
+    "category": "logic-knowledge",
+    "oneLine": "Wrongly reasoning from 'if P then Q' and Q to P.",
+    "explanation": "This is a formal fallacy, a flaw in the shape of the argument. If P then Q does not say that Q can only happen when P does. So finding Q gives no guarantee of P. In the Wason task, choosing the card showing 4 reflects this: it looks for a confirming case that cannot break the rule. In real life the move is weak but not worthless: a wet street really does raise the probability of rain.",
+    "example": "If it rains the street is wet; the street is wet; so it rained. A street cleaner may have passed by.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a concept, not an empirical finding."
+    },
+    "watchFor": "Notice when you treat an effect as proof of one particular cause.",
+    "counter": "Ask what else could produce Q.",
+    "related": [
+      "denying-the-antecedent",
+      "modus-ponens",
+      "wason-selection-task",
+      "counterexample-method"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w1-l2-conditional-reasoning-wason",
+      "11-philosophy-living-thinking/w1-l3-informal-fallacies"
+    ]
+  },
+  {
+    "id": "denying-the-antecedent",
+    "name": "Denying the antecedent",
+    "kind": "fallacy",
+    "category": "logic-knowledge",
+    "oneLine": "Wrongly reasoning from 'if P then Q' and not-P to not-Q.",
+    "explanation": "Another formal fallacy. If P then Q says what follows when P is true. It says nothing about what happens when P is false, so Q may still be true for another reason. It looks valid because it resembles modus ponens and modus tollens. The easiest way to see the flaw is the counterexample method: find another cause that produces Q without P. Because it mirrors the valid modus ponens and modus tollens, it is easy to slip into without noticing, especially when the conclusion sounds plausible. It is the mirror image of affirming the consequent.",
+    "example": "If it rains the street is wet; it did not rain; so the street is dry. The same street cleaner could have wet it.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a concept, not an empirical finding."
+    },
+    "related": [
+      "affirming-the-consequent",
+      "modus-tollens",
+      "counterexample-method"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w1-l2-conditional-reasoning-wason"
+    ]
+  },
+  {
+    "id": "wason-selection-task",
+    "name": "Wason selection task",
+    "aka": [
+      "four-card problem",
+      "Wason 1968"
+    ],
+    "kind": "effect",
+    "category": "logic-knowledge",
+    "oneLine": "Most people fail a card puzzle that tests an 'if P then Q' rule because they look for confirming cases.",
+    "explanation": "Four cards show E, K, 4 and 7. Each has a letter on one side and a number on the other. The rule is 'if a card has a vowel on one side, it has an even number on the other'. To check it you must turn the E and the 7, the P card and the not-Q card, because only those could break the rule. Most people choose E alone or E and 4. The library says only a small minority, 'not even 10%' in one summary, pick the correct pair. The task does not show that people cannot reason: the same logic is much easier in a social setting.",
+    "example": "A rule says every envelope with a first-class stamp is sealed. Most people check the stamped envelopes but forget to check the unsealed ones.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The low success rate on the abstract task has been reproduced repeatedly. The sample size of the 1968 paper was not confirmed in the library."
+    },
+    "watchFor": "When checking a rule, notice if you only look for cases that fit it. Look for cases that could break it.",
+    "counter": "Ask which case would falsify the rule, then check that one.",
+    "origin": "Peter Wason, 1968.",
+    "related": [
+      "thematic-materials-effect",
+      "cheater-detection",
+      "modus-tollens",
+      "affirming-the-consequent",
+      "positive-test-strategy"
+    ],
+    "seeAlso": [
+      "Dual-process theory"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w1-l2-conditional-reasoning-wason"
+    ]
+  },
+  {
+    "id": "thematic-materials-effect",
+    "name": "Thematic materials effect",
+    "aka": [
+      "drinking-age version of the Wason task"
+    ],
+    "kind": "effect",
+    "category": "logic-knowledge",
+    "oneLine": "The same selection-task logic is much easier when the rule is a familiar social rule such as a drinking age.",
+    "explanation": "When the Wason rule is replaced by 'if someone is drinking beer, they must be over 18', and the cards show drinks and ages, far more people choose the right cards. A secondary summary of Griggs and Cox (1982) gives about 72 percent correct. The paper's title calls the effect 'elusive', because other thematic rules did not help in the same way. Explanations include cheater detection, pragmatic reasoning schemas about permission and obligation, relevance theory and plain familiarity.",
+    "example": "Checking that nobody under 18 is drinking beer is easy. Checking an abstract letter and number rule is hard, though the logic is the same.",
+    "evidence": {
+      "status": "mixed",
+      "note": "The drinking-age facilitation is well known, but other thematic rules did not help, and the library confirmed the figures only through secondary sources."
+    },
+    "origin": "Griggs and Cox, 1982.",
+    "related": [
+      "wason-selection-task",
+      "cheater-detection"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w1-l2-conditional-reasoning-wason"
+    ]
+  },
+  {
+    "id": "cheater-detection",
+    "name": "Cheater detection",
+    "aka": [
+      "social contract theory",
+      "cheater-detection module"
+    ],
+    "kind": "theory",
+    "category": "logic-knowledge",
+    "oneLine": "The idea that evolution gave humans a mechanism for spotting people who take a benefit without paying the cost.",
+    "explanation": "Leda Cosmides proposed that the mind has a specialised mechanism for spotting cheaters in social exchanges. It would explain why people do well on selection tasks framed as social contracts, such as a drinking-age rule. Critics say permission schemas (Cheng and Holyoak), relevance theory (Sperber, Cara and Girotto 1995) or general pragmatics explain the data without a dedicated module. The library records Davies et al. (1995) calling the argument 'theoretically incoherent', and notes that Cosmides and colleagues have published replies. The debate is still open.",
+    "example": "You quickly notice that a colleague uses the shared kitchen but never chips in,.",
+    "evidence": {
+      "status": "disputed",
+      "note": "Performance is high on social-contract versions of the task, but whether this needs a cheater-detection module is contested."
+    },
+    "origin": "Cosmides, 1989.",
+    "related": [
+      "wason-selection-task",
+      "thematic-materials-effect"
+    ],
+    "seeAlso": [
+      "Evolutionary psychology"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w1-l2-conditional-reasoning-wason"
+    ]
+  },
+  {
+    "kind": "fallacy",
+    "category": "logic-knowledge",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a pattern of argument, not an empirical finding."
+    },
+    "id": "ad-hominem",
+    "name": "Ad hominem",
+    "aka": [
+      "attacking the person"
+    ],
+    "oneLine": "Attacking the person making a claim instead of the claim itself.",
+    "explanation": "An ad hominem argument dismisses a claim because of who says it. It is a fallacy when the person's traits have nothing to do with whether the claim is true. It is not always fallacious: questioning a witness's honesty, a conflict of interest or a poor track record can be relevant, because the source is part of the evidence. The skill is telling when a person's motives matter and when they are beside the point. A fallacy label is a prompt to look closer, not a verdict: say which premise or link looks weak and why.",
+    "example": "She is an accountant, so her view on the poem is worthless.",
+    "watchFor": "Check whether the remark about the speaker changes how reliable the evidence is, or merely avoids the claim.",
+    "related": [
+      "tu-quoque",
+      "straw-man",
+      "red-herring"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w1-l3-informal-fallacies"
+    ]
+  },
+  {
+    "kind": "fallacy",
+    "category": "logic-knowledge",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a pattern of argument, not an empirical finding."
+    },
+    "id": "straw-man",
+    "name": "Straw man",
+    "aka": [
+      "strawman"
+    ],
+    "oneLine": "Refuting a weaker, distorted version of someone's position instead of what they said.",
+    "explanation": "In a straw man argument you misstate the other side's view in a weaker form and then defeat that version. The real view is untouched. It is the opposite of the principle of charity, which asks you to reconstruct the strongest version of an argument first. It is easy to do by accident when you are angry or in a hurry, because the weaker version is simply easier to knock down. Anyone listening may think the real position has been answered when it has not.",
+    "example": "You want to cut the police budget, so you want chaos.",
+    "watchFor": "Ask whether the person would accept your summary of their view.",
+    "counter": "Practise the principle of charity and steelmanning.",
+    "related": [
+      "principle-of-charity",
+      "steelmanning",
+      "false-dilemma"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w1-l1-what-is-an-argument",
+      "11-philosophy-living-thinking/w1-l3-informal-fallacies"
+    ]
+  },
+  {
+    "kind": "fallacy",
+    "category": "logic-knowledge",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a pattern of argument, not an empirical finding."
+    },
+    "id": "false-dilemma",
+    "name": "False dilemma",
+    "aka": [
+      "false dichotomy",
+      "either-or fallacy"
+    ],
+    "oneLine": "Presenting two options as the only ones when others exist.",
+    "explanation": "A false dilemma offers a choice between two options and hides the rest. It pushes you to pick one by making the other look unbearable. The argument can look valid, but one premise, that there are only two options, is false. It is common in political speech and sales talk, where a middle path or a third choice would weaken the pitch. The practical test is simple: when you hear either-or, stop and look for other possibilities before you choose. A fallacy label is a prompt to look closer, not a verdict: say which premise or link looks weak and why.",
+    "example": "Either you back the plan or you want us to fail.",
+    "watchFor": "Whenever you hear 'either...or', ask what a third option might be.",
+    "related": [
+      "slippery-slope",
+      "straw-man"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w1-l3-informal-fallacies"
+    ]
+  },
+  {
+    "kind": "fallacy",
+    "category": "logic-knowledge",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a pattern of argument, not an empirical finding."
+    },
+    "id": "begging-the-question",
+    "name": "Begging the question",
+    "aka": [
+      "circular argument",
+      "petitio principii"
+    ],
+    "oneLine": "Using the conclusion, or its equivalent, as a premise.",
+    "explanation": "A circular argument assumes what it is meant to prove. The conclusion is already built into a premise, so the argument gives no independent reason to accept it. Someone who doubted the conclusion would also doubt the premise. Hahn and Oaksford included the circular argument in their experiments and argue that such arguments can be stronger or weaker depending on content, so the label alone is not a verdict. Look at whether the premise could convince a person who does not already agree. A fallacy label is a prompt to look closer, not a verdict: say which premise or link looks weak and why.",
+    "example": "The book is reliable because it says so.",
+    "watchFor": "Ask whether the premises would convince someone who doubts the conclusion.",
+    "related": [
+      "argument-from-ignorance",
+      "bayesian-view-of-fallacies"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w1-l3-informal-fallacies"
+    ]
+  },
+  {
+    "kind": "fallacy",
+    "category": "logic-knowledge",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a pattern of argument, not an empirical finding."
+    },
+    "id": "slippery-slope",
+    "name": "Slippery slope",
+    "oneLine": "Claiming that one step will lead to a bad end without showing how.",
+    "explanation": "A slippery slope argument says that a small step will inevitably lead to a harmful result further down. It is fallacious when no causal chain is shown. The library notes that the argument is sometimes legitimate, when each step on the slope is backed by evidence, so the label does not settle the matter. Hahn and Oaksford included it in their experiments on how people judge such arguments. The practical test is to ask what makes each step follow from the last, and how likely each one is. A fallacy label is a prompt to look closer, not a verdict: say which premise or link looks weak and why.",
+    "example": "If we let students retake one test, soon nobody will take any test seriously.",
+    "watchFor": "Ask for the evidence at each step of the chain.",
+    "related": [
+      "false-dilemma",
+      "bayesian-view-of-fallacies"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w1-l3-informal-fallacies"
+    ]
+  },
+  {
+    "kind": "fallacy",
+    "category": "logic-knowledge",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a pattern of argument, not an empirical finding."
+    },
+    "id": "appeal-to-authority",
+    "name": "Appeal to authority",
+    "aka": [
+      "argument from authority"
+    ],
+    "oneLine": "Citing an authority as the reason for a claim, which is fine only when the authority is relevant and reliable.",
+    "explanation": "Citing an expert is a reasonable shortcut when the expert works in the field and reflects consensus among peers. It becomes a fallacy when the authority is irrelevant to the topic or the matter is contested among experts. The Bayesian view says an appeal to authority shifts probability by an amount that depends on context, such as how reliable the source is. So the same form of argument can be strong in one case and weak in another. The question is always whether this person is a good guide on this exact question. A fallacy label is a prompt to look closer, not a verdict: say which premise or link looks weak and why.",
+    "example": "A famous actor says a diet works, so it must.",
+    "watchFor": "Ask whether the person is an expert on this exact question and whether other experts agree.",
+    "related": [
+      "bayesian-view-of-fallacies",
+      "appeal-to-popularity"
+    ],
+    "seeAlso": [
+      "Epistemic vigilance"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w1-l3-informal-fallacies"
+    ]
+  },
+  {
+    "kind": "fallacy",
+    "category": "logic-knowledge",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a pattern of argument, not an empirical finding."
+    },
+    "id": "equivocation",
+    "name": "Equivocation",
+    "oneLine": "Using a word in two different senses within one argument.",
+    "explanation": "An equivocation slides between two meanings of a word. The argument looks valid because the same word appears in each step, but the word does a different job each time, so the steps do not really connect. Jokes often work this way. In serious debate it can slip by unnoticed, especially with abstract words such as 'natural' or 'free'. Defining your key terms at the start is the simplest defence, and checking a surprising conclusion for a hidden change of meaning is the simplest test. A fallacy label is a prompt to look closer, not a verdict: say which premise or link looks weak and why.",
+    "example": "Nothing is better than a good holiday; a sandwich is better than nothing; so a sandwich is better than a good holiday.",
+    "watchFor": "If a conclusion seems absurd, check whether a key word changed meaning.",
+    "related": [
+      "begging-the-question",
+      "red-herring"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w1-l3-informal-fallacies"
+    ]
+  },
+  {
+    "kind": "fallacy",
+    "category": "logic-knowledge",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a pattern of argument, not an empirical finding."
+    },
+    "id": "appeal-to-popularity",
+    "name": "Appeal to popularity",
+    "aka": [
+      "bandwagon"
+    ],
+    "oneLine": "Arguing that a claim is true because many people believe it.",
+    "explanation": "The library lists this among the common informal fallacies. How many people believe something is not, by itself, a reason that it is true. Millions of people have believed things that were false. Popularity can be relevant when many people have good, independent evidence, so context matters, as with appeal to authority. The question to ask is why the many believe it: do they have reasons you could check, or are they simply copying one another? A fallacy label is a prompt to look closer, not a verdict: say which premise or link looks weak and why.",
+    "example": "Millions of people buy this remedy, so it must work.",
+    "related": [
+      "appeal-to-authority",
+      "appeal-to-emotion"
+    ],
+    "seeAlso": [
+      "Social proof"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w1-l3-informal-fallacies"
+    ]
+  },
+  {
+    "kind": "fallacy",
+    "category": "logic-knowledge",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a pattern of argument, not an empirical finding."
+    },
+    "id": "appeal-to-emotion",
+    "name": "Appeal to emotion",
+    "oneLine": "Trying to win agreement by stirring feelings instead of giving reasons.",
+    "explanation": "This fallacy replaces reasons with fear, pity, anger or pride. The library lists it among the common informal fallacies but gives no further detail. The idea is that a vivid feeling is offered as if it were evidence for the claim. As with all of these labels, context matters: emotion can be relevant to some moral questions, so the test is whether the feeling is doing the work that a reason should be doing. If you strip away the emotional language, ask what argument is left. A fallacy label is a prompt to look closer, not a verdict: say which premise or link looks weak and why.",
+    "example": "Think of the children, so you must sign this.",
+    "related": [
+      "appeal-to-popularity",
+      "red-herring"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w1-l3-informal-fallacies"
+    ]
+  },
+  {
+    "kind": "fallacy",
+    "category": "logic-knowledge",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a pattern of argument, not an empirical finding."
+    },
+    "id": "red-herring",
+    "name": "Red herring",
+    "oneLine": "Dragging in an irrelevant point to divert attention from the real issue.",
+    "explanation": "A red herring changes the subject. It sounds related, so the conversation drifts away from the claim being tested and the original question goes unanswered. It is listed in the library with other common informal fallacies. A useful habit is to keep the original question in view and ask, each time a new point arrives, whether it actually answers that question. It differs from a straw man, which distorts the other side's view rather than shifting to a different topic. A fallacy label is a prompt to look closer, not a verdict: say which premise or link looks weak and why.",
+    "example": "Asked about missed deadlines, a manager talks about how hard everyone works.",
+    "related": [
+      "ad-hominem",
+      "straw-man"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w1-l3-informal-fallacies"
+    ]
+  },
+  {
+    "kind": "fallacy",
+    "category": "logic-knowledge",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a pattern of argument, not an empirical finding."
+    },
+    "id": "post-hoc-fallacy",
+    "name": "Post hoc fallacy",
+    "aka": [
+      "after this, therefore because of this"
+    ],
+    "oneLine": "Assuming that because B followed A, A caused B.",
+    "explanation": "The library glosses this as 'after, so because'. Coming after something is not enough to show that an event was caused by it. Other causes, or plain coincidence, may explain the order. The habit is natural because we like to find causes, and the thing that happened just before an outcome is easy to notice. To test it, ask what else happened beforehand, whether the link has any evidence beyond timing, and whether the outcome would have happened anyway. A fallacy label is a prompt to look closer, not a verdict: say which premise or link looks weak and why.",
+    "example": "I wore my lucky shirt and we won, so the shirt did it.",
+    "watchFor": "Ask what else happened before the outcome and whether the link has any evidence beyond timing.",
+    "related": [
+      "hasty-generalisation"
+    ],
+    "seeAlso": [
+      "Correlation and causation"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w1-l3-informal-fallacies"
+    ]
+  },
+  {
+    "kind": "fallacy",
+    "category": "logic-knowledge",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a pattern of argument, not an empirical finding."
+    },
+    "id": "hasty-generalisation",
+    "name": "Hasty generalisation",
+    "oneLine": "Drawing a broad conclusion from too few or unrepresentative cases.",
+    "explanation": "A hasty generalisation moves from a small sample to a claim about everyone. The library's example is a person who says smoking cannot be that harmful because their grandfather smoked and lived to 95. One case cannot outweigh the evidence from many. Strong inductive arguments use enough cases that represent the whole group. When you hear a general claim backed by a single story, ask how many cases there were and whether they were typical of the wider group. A fallacy label is a prompt to look closer, not a verdict: say which premise or link looks weak and why.",
+    "example": "Smoking cannot be that harmful, my grandfather smoked and lived to 95.",
+    "related": [
+      "post-hoc-fallacy",
+      "inductive-strength"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w1-l3-informal-fallacies"
+    ]
+  },
+  {
+    "kind": "fallacy",
+    "category": "logic-knowledge",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a pattern of argument, not an empirical finding."
+    },
+    "id": "tu-quoque",
+    "name": "Tu quoque",
+    "aka": [
+      "you too",
+      "appeal to hypocrisy"
+    ],
+    "oneLine": "Dismissing a criticism by pointing out that the critic does the same thing.",
+    "explanation": "Tu quoque means 'you too'. It answers a claim by accusing the speaker of inconsistency, as if that settled the matter. Whether the speaker is a hypocrite does not decide whether the claim is true. A smoker can truthfully say smoking is harmful. It is a form of ad hominem, because it turns attention to the person. Sometimes the speaker's behaviour is relevant, for instance if it shows they do not really believe the claim, but it never replaces an answer to the claim itself. A fallacy label is a prompt to look closer, not a verdict: say which premise or link looks weak and why.",
+    "example": "You tell me to save money, but you buy coffee every day.",
+    "related": [
+      "ad-hominem",
+      "red-herring"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w1-l3-informal-fallacies"
+    ]
+  },
+  {
+    "kind": "fallacy",
+    "category": "logic-knowledge",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a pattern of argument, not an empirical finding."
+    },
+    "id": "argument-from-ignorance",
+    "name": "Argument from ignorance",
+    "aka": [
+      "argumentum ad ignorantiam",
+      "appeal to ignorance"
+    ],
+    "oneLine": "Arguing that something is true because no one has shown it to be false, or the reverse.",
+    "explanation": "The library's example is: no one has shown harm, so it is probably safe. Hahn and Oaksford argue that such arguments are weak but not worthless. How much they should shift belief depends on context: how hard people have looked and how reliable the search was. So the same label can cover stronger and weaker arguments. Lack of evidence of harm means more if many careful studies looked, and almost nothing if nobody has looked. A fallacy label is a prompt to look closer, not a verdict: say which premise or link looks weak and why.",
+    "example": "No one has shown this supplement is harmful, so it is probably safe.",
+    "related": [
+      "bayesian-view-of-fallacies",
+      "begging-the-question"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w1-l3-informal-fallacies"
+    ]
+  },
+  {
+    "id": "bayesian-view-of-fallacies",
+    "name": "Bayesian approach to fallacies",
+    "aka": [
+      "Hahn and Oaksford account"
+    ],
+    "kind": "theory",
+    "category": "logic-knowledge",
+    "oneLine": "The proposal that fallacies are weak arguments whose strength depends on how much they shift probabilities.",
+    "explanation": "Ulrike Hahn and Mike Oaksford argued that some 'fallacies' are not simply wrong. Their strength depends on content: how reliable the source is, how hard people looked for evidence, and how much the evidence should shift probability. Their 2007 paper tested the argument from ignorance, the circular argument and the slippery slope. People's strength judgments were affected by the factors a Bayesian account predicts. The library found no independent replication, so it treats this as a live research programme. Other approaches define fallacies by dialogue rules (Walton) or doubt that fallacy theory needs a single taxonomy.",
+    "example": "A claim backed by a reliable expert should move you more than the same claim from an unreliable one.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library found no independent replication of these experiments and treats it as a live research programme."
+    },
+    "origin": "Hahn and Oaksford, 2007.",
+    "related": [
+      "argument-from-ignorance",
+      "appeal-to-authority",
+      "slippery-slope",
+      "begging-the-question"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w1-l3-informal-fallacies"
+    ]
+  },
+  {
+    "id": "conjunction-fallacy",
+    "name": "Conjunction fallacy",
+    "aka": [
+      "Linda problem"
+    ],
+    "kind": "fallacy",
+    "category": "judgment-probability",
+    "oneLine": "Judging 'A and B' as more probable than A alone.",
+    "explanation": "In the Linda problem, people read about a woman and then rank 'bank teller and feminist' as more probable than 'bank teller'. That breaks a rule of probability, because a combined event cannot be likelier than one of its parts. In the library, about 85 percent of 142 respondents did this in the direct test. It is a judgment error rather than an argument someone made. The error is easy to reproduce, but its size depends on wording, and critics argue that words such as 'probable' and 'and' carry several meanings.",
+    "example": "Linda is described as outspoken and concerned about social justice. Most people say she is more likely a feminist bank teller than a bank teller.",
+    "evidence": {
+      "status": "disputed",
+      "note": "The error is easy to reproduce, but critics argue that many people read 'probable' differently, so whether it shows real irrationality is debated.",
+      "findingId": "conjunction-fallacy"
+    },
+    "watchFor": "When a detailed story feels more likely than a simple one, remember the simple one must be at least as likely.",
+    "counter": "Rewording in frequencies (out of 100 people) cut errors from about 85 percent to about 20 percent in Gigerenzer's 1991 experiment.",
+    "origin": "Tversky and Kahneman, 1983.",
+    "related": [
+      "hasty-generalisation",
+      "bayesian-view-of-fallacies"
+    ],
+    "seeAlso": [
+      "Representativeness heuristic",
+      "Base-rate fallacy"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w1-l3-informal-fallacies"
+    ]
+  },
+  {
+    "id": "transfer-problem",
+    "name": "Transfer problem",
+    "aka": [
+      "transfer of learning"
+    ],
+    "kind": "principle",
+    "category": "memory-learning",
+    "oneLine": "Skills learned in one setting often fail to carry over to a new one with the same structure.",
+    "explanation": "Transfer means applying something learned in one setting to another. Classic studies find little spontaneous transfer: people solve a problem in the form they learned and fail on the same structure in new clothing. Willingham (2007) argues critical thinking is hard to teach as a general skill because the thinking is intertwined with domain knowledge. But some training does transfer: Nisbett and colleagues found that teaching statistical and methodological rules can improve everyday reasoning. A meta-analysis of 341 effect sizes (Abrami et al. 2015) found a weighted mean effect of 0.30, larger with dialogue, authentic problems and mentoring.",
+    "example": "You finish a course on fallacies, then nod along to a persuasive video without spotting any.",
+    "evidence": {
+      "status": "mixed",
+      "note": "The library records modest benefits of teaching critical thinking, and found no single replication of Nisbett's training studies. Average effects are small to moderate."
+    },
+    "counter": "Practise the skill on varied examples, and practise applying it in new settings.",
+    "related": [
+      "argumentative-theory-of-reasoning",
+      "myside-bias",
+      "argument-mapping"
+    ],
+    "seeAlso": [
+      "Transfer-appropriate processing"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w2-l1-critical-thinking"
+    ]
+  },
+  {
+    "id": "myside-bias",
+    "name": "Myside bias",
+    "aka": [
+      "my-side bias",
+      "one-sided reasoning"
+    ],
+    "kind": "bias",
+    "category": "judgment-probability",
+    "oneLine": "The tendency to favour evidence and arguments for your own side.",
+    "explanation": "Myside bias is looking for and accepting reasons that support what you already think. The library notes that smart people also show it, because they are good at defending their own views. Mercier and Sperber's argumentative theory says it is what we should expect if reasoning evolved mainly to persuade. Solo thinking therefore tends to be one-sided unless you deliberately seek counter-arguments. It is not the same as being negative: critical thinking means weighing reasons fairly, including for your own side.",
+    "example": "When deciding on a purchase you have already set your heart on, you list many reasons for it and few against.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library records no replication test for myside bias as such."
+    },
+    "watchFor": "List reasons for and against a belief you hold. If the lists are very uneven, ask why.",
+    "counter": "Ask 'what would change my mind?', seek disagreement and write predictions down in advance.",
+    "related": [
+      "confirmation-bias",
+      "argumentative-theory-of-reasoning",
+      "steelmanning",
+      "belief-bias"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w2-l1-critical-thinking"
+    ]
+  },
+  {
+    "id": "argumentative-theory-of-reasoning",
+    "name": "Argumentative theory of reasoning",
+    "aka": [
+      "Mercier and Sperber"
+    ],
+    "kind": "theory",
+    "category": "logic-knowledge",
+    "oneLine": "The proposal that reasoning evolved mainly to persuade others and to judge their arguments.",
+    "explanation": "Hugo Mercier and Dan Sperber suggest that the function of reasoning is social. It lets us devise arguments to persuade and evaluate what others argue. If so, individuals reasoning alone look for support for their own conclusions, which would explain confirmation bias, while poor performance on standard reasoning tasks would reflect the lack of an argumentative context. The library describes it as a contested hypothesis published with open peer commentary, not a settled finding, and notes it did not read the commentaries.",
+    "example": "You reason badly when alone but find holes quickly in a friend's argument.",
+    "evidence": {
+      "status": "disputed",
+      "note": "It is a contested hypothesis, not a settled finding. The library did not read the published commentaries."
+    },
+    "origin": "Mercier and Sperber, 2011.",
+    "related": [
+      "myside-bias",
+      "confirmation-bias",
+      "transfer-problem"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w2-l1-critical-thinking"
+    ]
+  },
+  {
+    "id": "steelmanning",
+    "name": "Steelmanning",
+    "aka": [
+      "steel man"
+    ],
+    "kind": "technique",
+    "category": "logic-knowledge",
+    "oneLine": "Stating the strongest version of a view you disagree with.",
+    "explanation": "Steelmanning is the reverse of straw-manning. Before replying, you restate the opposing view in the form its best defender would accept, and only then answer it. It guards against myside bias and often teaches you something. The library lists it as one practical habit for critical thinking, alongside seeking disagreement, asking what would change your mind and writing down predictions in advance. It is closely related to the principle of charity, which asks you to read an argument in its strongest reasonable form.",
+    "example": "Before arguing against a rent-control proposal, you write the best case for it in your own words.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a thinking technique. The library records no test of it."
+    },
+    "counter": "It is itself a counter to straw-manning and one-sided reasoning.",
+    "related": [
+      "straw-man",
+      "principle-of-charity",
+      "myside-bias"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w2-l1-critical-thinking"
+    ]
+  },
+  {
+    "id": "argument-mapping",
+    "name": "Argument mapping",
+    "aka": [
+      "diagramming arguments"
+    ],
+    "kind": "technique",
+    "category": "logic-knowledge",
+    "oneLine": "Drawing an argument as boxes and arrows so that claims, support and objections can be seen.",
+    "explanation": "van Gelder (2005) lists argument mapping among six lessons from cognitive science for teaching critical thinking: it promotes skill. You draw the conclusion, boxes for the reasons that support it, and boxes for objections, so you can see which parts are answered. The library notes that reported gains from argument-mapping software are large in secondary accounts, but they come partly from the software's own developers, and one 2003 preprint by a colleague says the gain may include a founder effect, so the size is unsettled.",
+    "example": "You draw the conclusion at the top, boxes for each reason below it, and a red box for the strongest objection.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library says reported gains are large in secondary accounts but partly from the developers, so the size is unsettled."
+    },
+    "related": [
+      "transfer-problem",
+      "toulmin-model"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w2-l1-critical-thinking"
+    ]
+  },
+  {
+    "id": "justified-true-belief",
+    "name": "Justified true belief",
+    "aka": [
+      "JTB",
+      "tripartite analysis of knowledge"
+    ],
+    "kind": "theory",
+    "category": "logic-knowledge",
+    "oneLine": "The classical view that you know something if it is true, you believe it and you are justified.",
+    "explanation": "Going back to Plato's Theaetetus, the analysis says you know P if P is true, you believe P and you are justified in believing P. Each condition has an easy rationale: you cannot know a falsehood, you cannot know what you do not believe, and a lucky guess is not knowledge. The debate is about propositional knowledge, knowing that something is the case, as opposed to knowing how or knowing someone. Gettier's 1963 paper showed that the three conditions are not enough.",
+    "example": "You believe the bus comes at 8, it does, and you read the timetable. All three conditions hold.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "origin": "Traced in the library to Plato's Theaetetus.",
+    "related": [
+      "gettier-case",
+      "no-false-lemmas",
+      "reliabilism",
+      "knowledge-first"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w2-l2-knowledge-and-gettier"
+    ]
+  },
+  {
+    "id": "gettier-case",
+    "name": "Gettier case",
+    "aka": [
+      "Gettier problem",
+      "Gettier counterexamples",
+      "stopped clock case"
+    ],
+    "kind": "thought-experiment",
+    "category": "logic-knowledge",
+    "oneLine": "A case where someone has a justified true belief that is true only by luck, so it does not seem to be knowledge.",
+    "explanation": "In a three-page paper of 1963, Edmund Gettier gave cases where JTB is met but knowledge seems absent. In his first, Smith has strong evidence that Jones will get a job and that Jones has ten coins. He infers that the man who gets the job has ten coins. In fact Smith himself gets the job and has ten coins. The belief is true and justified, but only by luck. The stopped-clock case is Russell's, from 1948, not Gettier's. Zagzebski argued that any account where justification can fall short of guaranteeing truth will produce such cases. There is still no repair most philosophers accept.",
+    "example": "You glance at a clock that stopped exactly twelve hours earlier and read the right time by luck.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a thought experiment, not an empirical finding."
+    },
+    "origin": "Edmund Gettier, 1963.",
+    "related": [
+      "justified-true-belief",
+      "fake-barn-case",
+      "no-false-lemmas",
+      "safety-and-sensitivity"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w2-l2-knowledge-and-gettier"
+    ]
+  },
+  {
+    "id": "fake-barn-case",
+    "name": "Fake barn case",
+    "aka": [
+      "barn county"
+    ],
+    "kind": "thought-experiment",
+    "category": "logic-knowledge",
+    "oneLine": "You see a real barn in a region full of identical fakes, so your belief is true but seems lucky.",
+    "explanation": "The case, published by Alvin Goldman in 1976 and credited by him to Carl Ginet, targets simple reliabilist and causal accounts of knowledge. Your eyesight is usually reliable, and the real barn causes your belief. But because you could not tell the fakes apart, many say you do not know it is a barn. The library notes that not everyone agrees, and cites Turri et al. (2015) as finding that knowledge attributions are insensitive to lucky events that threaten a belief without changing why it is true.",
+    "example": "You point at a barn while driving through a county full of painted fake barns, and happen to point at the only real one.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a thought experiment, not an empirical finding."
+    },
+    "origin": "Goldman, 1976, crediting Carl Ginet.",
+    "related": [
+      "gettier-case",
+      "reliabilism",
+      "safety-and-sensitivity"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w2-l2-knowledge-and-gettier"
+    ]
+  },
+  {
+    "id": "no-false-lemmas",
+    "name": "No false lemmas",
+    "aka": [
+      "no false premises condition"
+    ],
+    "kind": "theory",
+    "category": "logic-knowledge",
+    "oneLine": "A proposed fix for Gettier cases: knowledge requires that your reasoning does not pass through a false belief.",
+    "explanation": "The idea adds a fourth condition to JTB. Your belief must not be reached by reasoning that relies on something false, a false lemma. In Gettier's coin case the reasoning does rest on a false belief, that Jones will get the job, so the condition would rule it out. The library records the problem: some cases have no false step, such as the fake barn case, so the fix does not cover every Gettier-style case.",
+    "example": "A belief inferred from a clock you wrongly think is working fails this test.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "related": [
+      "gettier-case",
+      "justified-true-belief",
+      "fake-barn-case"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w2-l2-knowledge-and-gettier"
+    ]
+  },
+  {
+    "id": "causal-theory-of-knowing",
+    "name": "Causal theory of knowing",
+    "aka": [
+      "Goldman's causal theory"
+    ],
+    "kind": "theory",
+    "category": "logic-knowledge",
+    "oneLine": "Knowledge requires that the fact causes your belief in the right way.",
+    "explanation": "Alvin Goldman (1967) argued that knowledge needs an appropriate causal connection between the fact and the belief. The Stanford Encyclopedia notes that the simple version, that the belief is caused by the fact, is refuted by Barn County, where the real barn causes the belief but the person does not know. Goldman's own theory is more sophisticated than the simple version. It is one of several repairs proposed to JTB after Gettier.",
+    "example": "You know the cake is burning because you smell the smoke from it.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "origin": "Goldman, 1967.",
+    "related": [
+      "gettier-case",
+      "reliabilism",
+      "fake-barn-case"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w2-l2-knowledge-and-gettier"
+    ]
+  },
+  {
+    "id": "reliabilism",
+    "name": "Reliabilism",
+    "aka": [
+      "reliabilist theory of knowledge"
+    ],
+    "kind": "theory",
+    "category": "logic-knowledge",
+    "oneLine": "Knowledge is true belief produced by a reliable process.",
+    "explanation": "On this view, what matters is how the belief was formed. A belief counts as knowledge when a dependable process, such as normal vision, produced it. This sets aside the need for the person to be able to cite reasons. The fake barn case is a challenge: vision is usually reliable, yet in a region full of fakes many say you do not know. Reliabilism is one of the proposed responses to Gettier cases, alongside no false lemmas, safety, virtue epistemology and knowledge first.",
+    "example": "Your belief that there is a tree in front of you counts because your eyes work well in daylight.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "related": [
+      "fake-barn-case",
+      "safety-and-sensitivity",
+      "causal-theory-of-knowing",
+      "virtue-epistemology"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w2-l2-knowledge-and-gettier"
+    ]
+  },
+  {
+    "id": "safety-and-sensitivity",
+    "name": "Safety and sensitivity conditions",
+    "aka": [
+      "safety",
+      "sensitivity",
+      "tracking account"
+    ],
+    "kind": "theory",
+    "category": "logic-knowledge",
+    "oneLine": "Knowledge requires that you could not easily have been wrong (safety) or would not have believed it were it false (sensitivity).",
+    "explanation": "Both conditions try to rule out belief that is true by luck. A belief is safe if it could not easily have been false. It is sensitive if you would not hold it were it false. Nozick used a sensitivity condition in his tracking account, which lets you know everyday facts without knowing that sceptical scenarios are false, so the closure principle can fail. Many find denying closure costly. The library records safety and sensitivity as proposed responses to Gettier cases.",
+    "example": "If you see your keys on the table, you would not believe so if they were gone.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "origin": "Nozick, 1981 (sensitivity and tracking).",
+    "related": [
+      "gettier-case",
+      "closure-principle",
+      "reliabilism"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w2-l2-knowledge-and-gettier",
+      "11-philosophy-living-thinking/w2-l3-scepticism"
+    ]
+  },
+  {
+    "id": "virtue-epistemology",
+    "name": "Virtue epistemology",
+    "aka": [
+      "apt belief"
+    ],
+    "kind": "theory",
+    "category": "logic-knowledge",
+    "oneLine": "Knowledge is true belief that is true because of your intellectual competence.",
+    "explanation": "Ernest Sosa's version of virtue epistemology says knowledge is apt belief: belief that is true because of your own intellectual competence, not mere luck. The library gives only this brief description, taken from the Stanford Encyclopedia's entry on the analysis of knowledge. It is listed as one proposed response to Gettier cases. It is not the same as virtue ethics, although the name is similar, because it concerns knowledge and intellectual skill rather than morality.",
+    "example": "A skilled birdwatcher correctly identifies a rare bird through trained skill.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "origin": "Sosa, as reported in the Stanford Encyclopedia.",
+    "related": [
+      "reliabilism",
+      "gettier-case"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w2-l2-knowledge-and-gettier"
+    ]
+  },
+  {
+    "id": "knowledge-first",
+    "name": "Knowledge first",
+    "aka": [
+      "Williamson's view"
+    ],
+    "kind": "theory",
+    "category": "logic-knowledge",
+    "oneLine": "Knowledge is basic and should not be analysed into belief plus extras.",
+    "explanation": "Timothy Williamson (2000) proposed that we should not try to define knowledge as justified true belief plus something. Instead, treat knowledge as basic and explain belief and justification in terms of it. This is one response to the failure of repairs to JTB. Another is to give up the project of defining knowledge by necessary and sufficient conditions altogether. The library notes that over fifty years after Gettier there is still no repair that most philosophers accept.",
+    "example": "Instead of asking what extra ingredient turns belief into knowledge, you take knowing as the starting point.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "origin": "Williamson, 2000.",
+    "related": [
+      "justified-true-belief",
+      "gettier-case"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w2-l2-knowledge-and-gettier"
+    ]
+  },
+  {
+    "id": "experimental-philosophy",
+    "name": "Experimental philosophy",
+    "aka": [
+      "x-phi"
+    ],
+    "kind": "technique",
+    "category": "research-methods",
+    "oneLine": "Using surveys and experiments to test the intuitions that philosophical arguments rely on.",
+    "explanation": "Philosophers often use imagined cases and rely on our verdicts about them. Experimental philosophers ask whether non-philosophers share these verdicts and whether they vary across cultures. In the knowledge debate, Nagel, San Juan and Mar (2013) found that lay participants were less likely to attribute knowledge in Gettier cases than in matched true-belief cases, across ethnicity and gender. Defenders of armchair philosophy say expert judgment is more reliable than lay response. The library's replication file records that experimental-philosophy findings did better than social psychology classics.",
+    "example": "Giving people the stopped clock story and asking whether the person really knows the time.",
+    "evidence": {
+      "status": "replicated",
+      "note": "A 40-study project retesting experimental-philosophy findings reproduced about 70% of them, better than social psychology classics.",
+      "findingId": "xphi-replication-project"
+    },
+    "related": [
+      "gettier-intuitions-across-cultures",
+      "gettier-case"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w2-l2-knowledge-and-gettier"
+    ]
+  },
+  {
+    "id": "gettier-intuitions-across-cultures",
+    "name": "Cultural variation in Gettier intuitions",
+    "aka": [
+      "Weinberg, Nichols and Stich 2001"
+    ],
+    "kind": "effect",
+    "category": "logic-knowledge",
+    "oneLine": "A claim that Westerners and East Asians judge Gettier cases differently, which did not replicate.",
+    "explanation": "Weinberg, Nichols and Stich (2001) reported that most Westerners denied knowledge in the Car Case, while a majority of East Asian respondents said the protagonist really knows. Later attempts did not find this. Machery et al. found the Gettier intuition in four countries. A 2021 paper argues that one failed attempt does not cover a different reported difference on the Zebra case. The library's replication file lists the headline finding as failed, but notes that only the title of one published attempt was available to it.",
+    "example": "Giving the Car Case to students in different countries and comparing the share who say the person knows.",
+    "evidence": {
+      "status": "failed",
+      "note": "The headline difference did not replicate in published attempts. The library has details only secondhand.",
+      "findingId": "gettier-cross-cultural"
+    },
+    "related": [
+      "experimental-philosophy",
+      "gettier-case"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w2-l2-knowledge-and-gettier"
+    ]
+  },
+  {
+    "id": "philosophical-scepticism",
+    "name": "Philosophical scepticism",
+    "aka": [
+      "skepticism",
+      "sceptical argument"
+    ],
+    "kind": "theory",
+    "category": "logic-knowledge",
+    "oneLine": "The view or challenge that we lack knowledge or justified belief in some area.",
+    "explanation": "Philosophical scepticism is not everyday doubt. The sceptic usually accepts that ordinary life goes on. The claim is about what we can know. It can be global, doubting knowledge of the external world in general, or local, targeting one domain such as other minds, the past, morality or the future. A modern version runs: if I know I have hands, I know I am not a brain in a vat; I do not know that; so I do not know I have hands. Even if you reject scepticism, the argument forces you to say what grounds your beliefs. Descartes used doubt as a tool to find certainty, not as a final position.",
+    "example": "You cannot point to any experience that would tell a dream apart from waking life, yet you feel sure you are awake.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "related": [
+      "brain-in-a-vat",
+      "closure-principle",
+      "cogito",
+      "contextualism",
+      "fallibilism",
+      "moores-reply"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w2-l3-scepticism"
+    ]
+  },
+  {
+    "id": "cogito",
+    "name": "Cogito",
+    "aka": [
+      "I think, therefore I am"
+    ],
+    "kind": "principle",
+    "category": "logic-knowledge",
+    "oneLine": "Descartes' certain starting point: whenever I think, I must exist.",
+    "explanation": "Descartes doubted the senses, the waking world and even simple mathematics, because an all-powerful deceiving demon might fool him. His anchor was that whenever he thinks, he must exist. The library notes that the exact phrase 'I think, therefore I am' does not appear in the Meditations. There he says 'I am, I exist' is necessarily true whenever it is put forward or conceived. He then moved, via God, to the reliability of clear perception. The objection called the Cartesian circle says this move is circular.",
+    "example": "Even if everything I experience is an illusion, I must exist to be fooled.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "origin": "Descartes, Meditations on First Philosophy, 1641.",
+    "related": [
+      "philosophical-scepticism",
+      "cartesian-circle",
+      "evil-demon"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w2-l3-scepticism"
+    ]
+  },
+  {
+    "id": "evil-demon",
+    "name": "Evil demon argument",
+    "aka": [
+      "deceiving demon",
+      "dream argument",
+      "evil genius"
+    ],
+    "kind": "thought-experiment",
+    "category": "logic-knowledge",
+    "oneLine": "Descartes imagined an all-powerful deceiver who makes even simple maths seem true when it is false.",
+    "explanation": "In the Meditations, Descartes pushed doubt step by step. The senses sometimes deceive. Dreams can be vivid. An all-powerful deceiving demon might even trick him about simple mathematics. The aim was to find what survives all doubt. The brain-in-a-vat is the modern version of this kind of argument. It is a thought experiment, so nothing here is observed. Its purpose is to show how little our everyday confidence can prove in advance. Descartes did not stay a sceptic: the doubt was a tool, used to find a starting point that could not be doubted, which he found in the cogito.",
+    "example": "You feel certain that two plus three is five, but the demon could be making it seem so.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a thought experiment, not an empirical finding."
+    },
+    "origin": "Descartes, 1641.",
+    "related": [
+      "cogito",
+      "brain-in-a-vat",
+      "philosophical-scepticism"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w2-l3-scepticism"
+    ]
+  },
+  {
+    "id": "brain-in-a-vat",
+    "name": "Brain in a vat",
+    "aka": [
+      "BIV",
+      "envatment"
+    ],
+    "kind": "thought-experiment",
+    "category": "logic-knowledge",
+    "oneLine": "Imagine your brain kept in a jar and fed fake experiences, so that you could not tell.",
+    "explanation": "A computer feeds a brain in a vat experiences identical to ordinary life. Nothing you can inspect would tell the two cases apart. The scenario is a modern version of the dream argument, built to test the closure principle and the evidence for our beliefs. It is not just a science fiction gimmick. Putnam argued that a lifelong brain in a vat could not truly think 'I am a brain in a vat', but critics say this depends on a contested theory of reference and shows only that the hypothesis cannot be true of us.",
+    "example": "You hold up your hand, but in the vat scenario you only seem to see it.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a thought experiment, not an empirical finding."
+    },
+    "related": [
+      "philosophical-scepticism",
+      "closure-principle",
+      "putnams-semantic-reply",
+      "evil-demon"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w2-l3-scepticism"
+    ]
+  },
+  {
+    "id": "closure-principle",
+    "name": "Closure principle",
+    "aka": [
+      "epistemic closure"
+    ],
+    "kind": "principle",
+    "category": "logic-knowledge",
+    "oneLine": "If you know P and know that P implies Q, you are in a position to know Q.",
+    "explanation": "This principle drives the brain-in-a-vat argument. If you know you have hands, and know that having hands implies you are not a handless brain in a vat, then you are in a position to know you are not one. Since you cannot rule out the vat, you do not know you have hands. One reply is to deny closure, as Nozick does with his sensitivity condition. The library says denying closure solves the puzzle but costs plausibility.",
+    "example": "If you know you are in Paris, and that being in Paris means not being in Rome, you can know you are not in Rome.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "related": [
+      "brain-in-a-vat",
+      "safety-and-sensitivity",
+      "philosophical-scepticism"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w2-l3-scepticism"
+    ]
+  },
+  {
+    "id": "moores-reply",
+    "name": "Moore's reply to the sceptic",
+    "aka": [
+      "Proof of an external world",
+      "here is one hand"
+    ],
+    "kind": "theory",
+    "category": "logic-knowledge",
+    "oneLine": "Moore held up his hands and said 'here is one hand', claiming this proves the external world exists.",
+    "explanation": "In 1939 G. E. Moore held up his hands and said 'Here is one hand' and 'here is another'. He claimed this was a rigorous proof that external things exist, since the premises entail the conclusion and he knew them. A familiar reading is that he is more certain he has hands than he is of any premise in the sceptic's argument, so one of those premises must be false. The library marks that gloss as a standard reading, not a quotation. A common objection is that the reply begs the question against the sceptic. The library calls it a serious move about which premise to trust more.",
+    "example": "Asked whether he really knows there is a world, Moore points at his own hand.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "origin": "G. E. Moore, 1939.",
+    "related": [
+      "philosophical-scepticism",
+      "closure-principle"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w2-l3-scepticism"
+    ]
+  },
+  {
+    "id": "contextualism",
+    "name": "Contextualism",
+    "aka": [
+      "epistemic contextualism"
+    ],
+    "kind": "theory",
+    "category": "logic-knowledge",
+    "oneLine": "The standards for saying someone 'knows' shift with the conversational context.",
+    "explanation": "On this view, in ordinary settings the standard for 'know' is lower, so 'I know I have hands' is true. In a philosophy seminar the standard rises and the sceptic wins that conversation, without refuting our ordinary knowledge. DeRose (1995) and Lewis defend it. A criticism noted in the library is that it is a thesis about the word 'know' and so does not settle whether we know anything. In the 2009 PhilPapers survey of philosophers, 40.1 percent chose contextualism on knowledge claims.",
+    "example": "You say you know your keys are in your bag at home, but in a high-stakes interrogation you say you only think so.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "origin": "DeRose, 1995 (also Lewis).",
+    "related": [
+      "philosophical-scepticism",
+      "fallibilism"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w2-l3-scepticism"
+    ]
+  },
+  {
+    "id": "putnams-semantic-reply",
+    "name": "Putnam's semantic reply to the brain in a vat",
+    "aka": [
+      "semantic externalism reply"
+    ],
+    "kind": "theory",
+    "category": "logic-knowledge",
+    "oneLine": "A lifelong envatted brain could not truly say 'I am a brain in a vat', because its words would not refer to real vats.",
+    "explanation": "Hilary Putnam (1981) argued that if you had always been a brain in a vat, your words 'brain' and 'vat' would not refer to real brains and vats, so the sentence would be false when you said it. Critics note that it depends on a contested theory of reference, semantic externalism. It does not exclude a recently envatted brain, and it shows only that the hypothesis cannot be true of us, not that scepticism about knowledge is refuted.",
+    "example": "A person raised entirely in a simulation uses the word 'tree' only for simulated trees, so it never refers to real ones.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "origin": "Hilary Putnam, 1981.",
+    "related": [
+      "brain-in-a-vat",
+      "philosophical-scepticism"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w2-l3-scepticism"
+    ]
+  },
+  {
+    "id": "fallibilism",
+    "name": "Fallibilism",
+    "kind": "theory",
+    "category": "logic-knowledge",
+    "oneLine": "You can know something without being absolutely certain of it.",
+    "explanation": "Fallibilists say knowledge does not require certainty, so we can know things while allowing small remaining doubt. The opposite view, infallibilism, demands certainty. The library says most contemporary epistemologists are fallibilists. It is one reply to scepticism: we do not have to rule out every possible mistake to know ordinary things. The word comes from 'fallible', meaning able to be wrong. A fallibilist can say 'I know it, but I could be mistaken', which sounds odd to some people. Others accept it as an honest description of how knowledge usually works, and it is often discussed alongside contextualism.",
+    "example": "You know your car is in the garage, even though you could in theory be wrong.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "related": [
+      "philosophical-scepticism",
+      "contextualism"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w2-l3-scepticism"
+    ]
+  },
+  {
+    "id": "dogmatism-and-entitlement",
+    "name": "Dogmatism and entitlement",
+    "aka": [
+      "Wright's entitlement"
+    ],
+    "kind": "theory",
+    "category": "logic-knowledge",
+    "oneLine": "Replies to scepticism saying we may trust perception unless given reason to doubt it.",
+    "explanation": "Dogmatism says we are justified in believing what perception presents unless we have a reason to doubt it. Crispin Wright's entitlement view says we are entitled to accept, without evidence, that we are not in a sceptical scenario. The library covers them briefly, noting the Stanford Encyclopedia lists dogmatism only in its bibliography. Both views answer the sceptic by saying that we do not need to prove we are not being fooled before we may trust our senses. Critics worry this lets us off too easily. Compare Moore's reply, which also starts from what seems most certain.",
+    "example": "You trust your eyes when you see a cup, without first proving you are not dreaming.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "related": [
+      "philosophical-scepticism",
+      "moores-reply"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w2-l3-scepticism"
+    ]
+  },
+  {
+    "id": "cartesian-circle",
+    "name": "Cartesian circle",
+    "kind": "fallacy",
+    "category": "logic-knowledge",
+    "oneLine": "The charge that Descartes uses clear perception to prove God and God to guarantee clear perception.",
+    "explanation": "Descartes tried to move from the cogito to the reliability of clear perception through God. The objection is that he relies on clear perception to prove that God exists and on God to vouch for clear perception. That would be vicious circularity. The library says the Stanford Encyclopedia raises this worry but that the section on it could not be read, so details are limited. It is a charge against his argument, not a settled verdict.",
+    "example": "I trust my memory because my memory says it is trustworthy.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is an objection to an argument, not an empirical finding."
+    },
+    "related": [
+      "cogito",
+      "begging-the-question"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w2-l3-scepticism"
+    ]
+  },
+  {
+    "id": "reductionism-about-testimony",
+    "name": "Reductionism about testimony",
+    "aka": [
+      "Humean view of testimony"
+    ],
+    "kind": "theory",
+    "category": "logic-knowledge",
+    "oneLine": "Trusting what others tell us is justified only by our own evidence that they are reliable.",
+    "explanation": "Testimony means believing something because someone or some source said so. Hume held that our assurance in testimony derives from our observation of the veracity of human testimony. Critics say a child cannot have collected such evidence and yet learns. Coady raised circularity and regress worries and a 'too many facts' worry: we cannot independently check enough instances. Fricker defends a qualified hybrid in which adults need positive reasons while children are justified unless they have reasons not to.",
+    "example": "You trust your doctor only because you have seen that doctors are usually right.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "origin": "David Hume, 1748, Enquiry, section X.",
+    "related": [
+      "anti-reductionism-about-testimony",
+      "epistemic-vigilance"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w3-l1-testimony-social-epistemology"
+    ]
+  },
+  {
+    "id": "anti-reductionism-about-testimony",
+    "name": "Anti-reductionism about testimony",
+    "aka": [
+      "default entitlement view"
+    ],
+    "kind": "theory",
+    "category": "logic-knowledge",
+    "oneLine": "We are entitled to accept testimony by default unless we have reasons for doubt.",
+    "explanation": "Reid and later Coady (1992) argue that the practice of testimony is basic, like perception. We do not need prior proof of reliability. Critics fear it makes us too gullible. Lackey (2008) defends a hybrid in which the hearer needs some non-testimonial reasons and the speaker must be a reliable reporter, and uses cases to argue that testimony can generate knowledge in the hearer even when the speaker lacks it.",
+    "example": "You believe a stranger's directions to the station without first checking their record.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "origin": "Reid; Coady, 1992.",
+    "related": [
+      "reductionism-about-testimony",
+      "epistemic-vigilance"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w3-l1-testimony-social-epistemology"
+    ]
+  },
+  {
+    "id": "epistemic-vigilance",
+    "name": "Epistemic vigilance",
+    "kind": "theory",
+    "category": "logic-knowledge",
+    "oneLine": "Humans have mental mechanisms for judging who and what to believe.",
+    "explanation": "Sperber and colleagues (2010) claim humans have a suite of cognitive mechanisms for guarding against being accidentally or intentionally misinformed. A reliable informant must be competent, having genuine information, and benevolent, intending to share it. They suggest vigilance probably evolved alongside human communication. It is the psychological counterpart to the philosophical debate about when to trust testimony. The library records it as a theory not tested as a whole.",
+    "example": "You trust a friend who knows cars about a repair, but not a stranger with a sales pitch.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library records the theory as not tested as a whole."
+    },
+    "origin": "Sperber et al., 2010.",
+    "related": [
+      "selective-trust-in-children",
+      "reductionism-about-testimony",
+      "testimonial-injustice"
+    ],
+    "seeAlso": [
+      "Misinformation"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w3-l1-testimony-social-epistemology"
+    ]
+  },
+  {
+    "id": "selective-trust-in-children",
+    "name": "Children's selective trust",
+    "aka": [
+      "selective trust",
+      "epistemic trust in informants"
+    ],
+    "kind": "effect",
+    "category": "development-personality",
+    "oneLine": "Young children trust informants who are knowledgeable or have positive social traits.",
+    "explanation": "A meta-analysis of 51 studies (88 experiments) on 3- to 6-year-olds (Tong, Wang and Danovitch 2020) found that children generally favour informants who are knowledgeable or have positive social traits, with medium-to-large pooled effects. Four-year-olds endorsed knowledgeable informants more than three-year-olds did. When knowledge and social traits conflicted, four- to six-year-olds prioritised epistemic cues, while three-year-olds showed no clear preference. Harris and Koenig (2006) add that children also accept testimony about things they can never check, such as the earth being round and hidden bodily organs.",
+    "example": "A four-year-old asks the adult who has named objects correctly before, not the one who got them wrong.",
+    "evidence": {
+      "status": "replicated",
+      "note": "A meta-analysis of 51 studies found medium-to-large pooled effects. The library did not read its full text."
+    },
+    "related": [
+      "epistemic-vigilance",
+      "reductionism-about-testimony"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w3-l1-testimony-social-epistemology"
+    ]
+  },
+  {
+    "id": "testimonial-injustice",
+    "name": "Testimonial injustice",
+    "aka": [
+      "credibility deficit"
+    ],
+    "kind": "theory",
+    "category": "logic-knowledge",
+    "oneLine": "Giving a speaker less credibility than they deserve because of prejudice about who they are.",
+    "explanation": "Miranda Fricker (2007) described testimonial injustice as a speaker getting less credibility than deserved because of identity prejudice. The Internet Encyclopedia of Philosophy gives the example of a woman's suspicions dismissed as 'female intuition'. It shows that trust is a moral and social matter, not only an intellectual one. Critics noted in the library argue that credibility excess also causes injustice, and that structural injustices need structural remedies.",
+    "example": "A worker's safety concern is brushed off because of their age or accent.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "origin": "Miranda Fricker, 2007.",
+    "related": [
+      "hermeneutical-injustice",
+      "epistemic-vigilance"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w3-l1-testimony-social-epistemology"
+    ]
+  },
+  {
+    "id": "hermeneutical-injustice",
+    "name": "Hermeneutical injustice",
+    "kind": "theory",
+    "category": "logic-knowledge",
+    "oneLine": "A gap in shared concepts leaves someone unable to make sense of their own experience.",
+    "explanation": "This is Fricker's second kind of epistemic injustice. When a society lacks the concepts to name an experience, the person living it struggles to understand or communicate it. The Internet Encyclopedia of Philosophy gives sexual harassment before the concept existed, and post-partum depression before it was recognised. Anderson and Goetze (2018), noted in the library, say Fricker underestimated marginalised groups' ability to build their own interpretive frameworks.",
+    "example": "Someone suffers a pattern of treatment at work but has no word for it, so cannot explain it to others.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "origin": "Miranda Fricker, 2007.",
+    "related": [
+      "testimonial-injustice",
+      "epistemic-vigilance"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w3-l1-testimony-social-epistemology"
+    ]
+  },
+  {
+    "id": "problem-of-induction",
+    "name": "Problem of induction",
+    "aka": [
+      "Hume's problem of induction"
+    ],
+    "kind": "paradox",
+    "category": "logic-knowledge",
+    "oneLine": "No amount of observed cases logically guarantees the next one, and justifying induction by past success is circular.",
+    "explanation": "Science generalises from observed cases to unobserved ones: the sun has risen daily, so it will rise tomorrow. But no observation guarantees the next case, and appealing to 'nature has been uniform so far' is itself an inductive argument. So induction cannot be justified without circularity. Popper accepted Hume's criticism and held that science does not actually work by induction. Bayesian, reliabilist and pragmatic responses exist, but none is universally accepted.",
+    "example": "A thousand white swans do not prove the next swan is white.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "origin": "David Hume.",
+    "related": [
+      "falsifiability",
+      "inductive-strength"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w3-l2-popper-falsification"
+    ]
+  },
+  {
+    "id": "falsifiability",
+    "name": "Falsifiability",
+    "aka": [
+      "falsificationism",
+      "conjectures and refutations",
+      "Popper's criterion"
+    ],
+    "kind": "principle",
+    "category": "logic-knowledge",
+    "oneLine": "A claim is scientific if some possible observation would count against it.",
+    "explanation": "Karl Popper proposed that a theory is scientific if it forbids some possible observations. Scientists should make bold conjectures and try hard to refute them. There is an asymmetry: no number of white swans proves 'all swans are white', but one black swan refutes it. This matches modus tollens. Popper contrasted Einstein's risky prediction about light bending at the 1919 eclipse with Freudian and Marxist theories, which he thought could absorb any observation. Problems include auxiliary assumptions, probabilistic theories that forbid nothing absolutely, and the fact that scientists often keep a theory despite anomalies.",
+    "example": "This medicine will lower blood pressure by at least ten points in most patients can be tested and could fail. 'Your life will go well if you stay open to the energies around you' cannot.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "watchFor": "If the honest answer to 'what would count against this?' is 'nothing', the claim may not be testable.",
+    "origin": "Karl Popper, Logik der Forschung (German original dated 1935; English translation 1959).",
+    "related": [
+      "demarcation-problem",
+      "corroboration",
+      "duhem-quine-thesis",
+      "modus-tollens"
+    ],
+    "seeAlso": [
+      "Pseudoscience"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w3-l2-popper-falsification",
+      "11-philosophy-living-thinking/w3-l3-kuhn-lakatos-science-change"
+    ]
+  },
+  {
+    "id": "demarcation-problem",
+    "name": "Demarcation problem",
+    "kind": "principle",
+    "category": "logic-knowledge",
+    "oneLine": "The problem of finding a criterion that separates science from non-science.",
+    "explanation": "Popper wanted a criterion separating science from pseudo-science and offered falsifiability. The library notes that most philosophers today doubt there is a single clean criterion. Some well-regarded claims, such as parts of evolutionary biology or string theory, are hard to falsify directly. A claim that cannot be falsified is not thereby false: it may be a different kind of claim, such as mathematical or philosophical.",
+    "example": "Is astrology a science? The demarcation problem is the search for a principled answer.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "related": [
+      "falsifiability",
+      "kuhns-theory-of-scientific-change"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w3-l2-popper-falsification"
+    ]
+  },
+  {
+    "id": "corroboration",
+    "name": "Corroboration",
+    "kind": "principle",
+    "category": "logic-knowledge",
+    "oneLine": "Popper's word for a theory surviving severe tests: tentatively preferred, never proven.",
+    "explanation": "For Popper, a theory that survives severe tests is corroborated. That is different from confirmed or proven. It earns a tentative preference only. Popper also stressed bold, informative theories and severe tests, not just refutation. The word is chosen on purpose. Popper avoided saying a theory is confirmed, because that suggests it has been shown true. A corroborated theory is simply one that has not yet failed despite honest attempts to break it, and it can still fail tomorrow.",
+    "example": "A theory that predicted a surprising result which then appeared is corroborated, not proved.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "origin": "Karl Popper.",
+    "related": [
+      "falsifiability",
+      "duhem-quine-thesis"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w3-l2-popper-falsification"
+    ]
+  },
+  {
+    "id": "duhem-quine-thesis",
+    "name": "Duhem-Quine thesis",
+    "aka": [
+      "auxiliary hypotheses problem"
+    ],
+    "kind": "theory",
+    "category": "logic-knowledge",
+    "oneLine": "Theories are tested together with auxiliary assumptions, so a failed prediction does not show which part is wrong.",
+    "explanation": "A prediction depends on a theory and on assumptions about instruments and conditions. If the prediction fails, something in the bundle is wrong, but not necessarily the main theory. Quine (1951) generalised this, saying statements face experience as a connected web. This limits naive falsificationism. Lakatos's protective belt of auxiliary hypotheses is related. This is why scientists do not always drop a theory at the first failed prediction. The thesis does not say that testing is useless. It says that the logic of a single failed test is less tidy than the black swan example suggests, and that judgment is needed about where to place the blame.",
+    "example": "A telescope reading disagrees with a planet theory. The fault could be the theory, the telescope or the weather correction.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "origin": "Duhem; generalised by W. V. O. Quine, 1951.",
+    "related": [
+      "falsifiability",
+      "lakatos-research-programmes"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w3-l2-popper-falsification"
+    ]
+  },
+  {
+    "id": "two-four-six-task",
+    "name": "Wason 2-4-6 task",
+    "aka": [
+      "rule discovery task",
+      "Wason 1960"
+    ],
+    "kind": "effect",
+    "category": "logic-knowledge",
+    "oneLine": "People trying to discover a hidden rule mostly test triples that fit their own guess.",
+    "explanation": "Participants were told that 2, 4, 6 fit a simple rule and proposed triples to discover it. The real rule was any three numbers in increasing order. Many proposed only triples fitting their guess, such as increasing intervals of two, got 'yes' and announced the wrong rule. In Wason's data only 6 of 29 gave the correct rule at their first announcement, and those who announced a wrong first rule had tested fewer negative instances. Klayman and Ha (1987) argue that a positive test strategy is often sensible and only a mistake when the hypothesis is narrower than the truth.",
+    "example": "Guessing 'even numbers' and only testing 8, 10, 12, never 7, 9, 11.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The library says it was replicated in many forms in general literature but names no specific replication, and interpretation varies."
+    },
+    "origin": "Peter Wason, 1960.",
+    "watchFor": "Try to propose a test that could prove your guess wrong.",
+    "related": [
+      "positive-test-strategy",
+      "confirmation-bias",
+      "wason-selection-task"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w3-l2-popper-falsification"
+    ]
+  },
+  {
+    "id": "positive-test-strategy",
+    "name": "Positive test strategy",
+    "kind": "heuristic",
+    "category": "logic-knowledge",
+    "oneLine": "Testing cases you expect to have the property you are interested in.",
+    "explanation": "Klayman and Ha (1987) argued that much of what is called confirmation bias is better explained by a general positive test strategy. It can be a very good heuristic under realistic conditions, but can lead to systematic errors or inefficiencies, especially when the hypothesis is narrower than the truth. People use it as a default when task information is lacking or cognitive demands are high.",
+    "example": "Checking only the cases that fit your rule.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library records it as a theoretical account, widely cited."
+    },
+    "origin": "Klayman and Ha, 1987.",
+    "related": [
+      "two-four-six-task",
+      "confirmation-bias"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w3-l2-popper-falsification"
+    ]
+  },
+  {
+    "id": "confirmation-bias",
+    "name": "Confirmation bias",
+    "aka": [
+      "confirmatory bias"
+    ],
+    "kind": "bias",
+    "category": "judgment-probability",
+    "oneLine": "Seeking or favouring evidence that supports what you already believe.",
+    "explanation": "People tend to choose tests and read evidence in ways that support their existing ideas. In a computer-simulated research environment Mynatt, Doherty and Tweney (1977) found strong evidence of a failure to choose environments that allow tests of alternative hypotheses. The library cautions that people do seek disconfirmation depending on task and training, and that a positive test strategy is not always biased. Mercier and Sperber's argumentative theory explains it as a feature of reasoning that aims to persuade.",
+    "example": "You search only for reviews that praise the product you have already decided to buy.",
+    "evidence": {
+      "status": "mixed",
+      "note": "The library's own status is a judgement from the Klayman and Ha argument and is unconfirmed: positive testing is not always a bias."
+    },
+    "watchFor": "Ask what result would change your mind, and look for it.",
+    "counter": "Seek disagreement, write predictions in advance and test cases that could break your hypothesis.",
+    "related": [
+      "positive-test-strategy",
+      "two-four-six-task",
+      "myside-bias",
+      "argumentative-theory-of-reasoning"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w3-l2-popper-falsification",
+      "11-philosophy-living-thinking/w2-l1-critical-thinking"
+    ]
+  },
+  {
+    "id": "kuhns-theory-of-scientific-change",
+    "name": "Kuhn's paradigm theory",
+    "aka": [
+      "paradigm shift",
+      "normal science",
+      "scientific revolution"
+    ],
+    "kind": "theory",
+    "category": "logic-knowledge",
+    "oneLine": "Science moves in cycles of normal puzzle-solving within a paradigm, crisis and revolution.",
+    "explanation": "Thomas Kuhn (1962) described stages: pre-science, with competing schools; normal science, where researchers work inside a paradigm, a shared set of exemplary achievements, methods and assumptions, solving puzzles; crisis, when anomalies pile up; and revolution, when a new paradigm replaces the old, such as Ptolemy to Copernicus or phlogiston to oxygen. Anomalies are expected and mostly set aside in normal science. Critics point to the vagueness of 'paradigm', relativism and historical accuracy. A paradigm shift means a change in a field's whole framework, not just any big idea.",
+    "example": "Newton to Einstein is a standard example of a revolution.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "origin": "Thomas Kuhn, 1962.",
+    "related": [
+      "incommensurability",
+      "lakatos-research-programmes",
+      "feyerabends-methodological-anarchism",
+      "falsifiability"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w3-l3-kuhn-lakatos-science-change"
+    ]
+  },
+  {
+    "id": "incommensurability",
+    "name": "Incommensurability",
+    "kind": "theory",
+    "category": "logic-knowledge",
+    "oneLine": "Rival paradigms lack a fully neutral standard for comparison.",
+    "explanation": "Kuhn argued that rival paradigms differ in concepts and standards. The Stanford Encyclopedia says it did not mean non-comparability, and that Kuhn later reframed it as taxonomic incommensurability, a mismatch in networks of key terms. He named five shared criteria that guide theory choice without fully determining it: accuracy, consistency, scope, simplicity and fruitfulness. Critics read the strong version as making science look irrational or relativist.",
+    "example": "Two schools use the same word, such as 'mass', in different ways, so comparing them is hard.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "origin": "Thomas Kuhn.",
+    "related": [
+      "kuhns-theory-of-scientific-change",
+      "lakatos-research-programmes"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w3-l3-kuhn-lakatos-science-change"
+    ]
+  },
+  {
+    "id": "lakatos-research-programmes",
+    "name": "Lakatos's research programmes",
+    "aka": [
+      "progressive and degenerating programmes",
+      "hard core and protective belt"
+    ],
+    "kind": "theory",
+    "category": "logic-knowledge",
+    "oneLine": "Science is organised in programmes with a protected core, judged by whether they predict new facts.",
+    "explanation": "Imre Lakatos (1970) proposed research programmes: a stable hard core of assumptions protected by a protective belt of adjustable auxiliary hypotheses. A programme is progressive if it keeps predicting new facts and degenerating if it only patches old problems. This preserves rational choice: stay with a programme while it is progressive. The library notes the criterion might condemn programmes that later recover. It also records Feyerabend's dilemma that a criterion that cannot tell anyone what to do is scarcely distinguishable from 'anything goes'.",
+    "example": "Astronomers kept Newton's gravity when Uranus' orbit misfit, posited an unseen planet and found Neptune.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "origin": "Imre Lakatos, 1970.",
+    "related": [
+      "kuhns-theory-of-scientific-change",
+      "duhem-quine-thesis",
+      "falsifiability"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w3-l3-kuhn-lakatos-science-change"
+    ]
+  },
+  {
+    "id": "feyerabends-methodological-anarchism",
+    "name": "Feyerabend's methodological anarchism",
+    "aka": [
+      "anything goes",
+      "Against Method"
+    ],
+    "kind": "theory",
+    "category": "logic-knowledge",
+    "oneLine": "No single method explains the history of science, and rigid rules can hinder progress.",
+    "explanation": "In Against Method (1975), Paul Feyerabend argued that every methodological rule has limited validity, so a methodology that would not inhibit progress shrinks to 'anything goes'. The Stanford Encyclopedia stresses this is not advice to be careless and calls the slogan a little misleading. Critics branded him an irrationalist. The library sets the four thinkers side by side: Popper rejects a refuted theory, Kuhn describes partly rational change shaped by community, Lakatos judges programmes over time, and Feyerabend says context decides.",
+    "example": "A rule such as always abandon a refuted theory would, on his view, have blocked some successful science.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "origin": "Paul Feyerabend, 1975.",
+    "related": [
+      "kuhns-theory-of-scientific-change",
+      "lakatos-research-programmes"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w3-l3-kuhn-lakatos-science-change"
+    ]
+  },
+  {
+    "id": "replication-crisis",
+    "name": "Replication crisis",
+    "aka": [
+      "reproducibility crisis",
+      "Open Science Collaboration 2015"
+    ],
+    "kind": "effect",
+    "category": "research-methods",
+    "oneLine": "Many published psychology results do not reproduce when other researchers repeat them.",
+    "explanation": "The Open Science Collaboration (2015) replicated 100 studies from three psychology journals. Replication effects were about half the size of the originals. 97 percent of the originals had significant results, against 36 percent of replications. 47 percent of original effect sizes fell within the replication's 95 percent interval, and 39 percent were subjectively rated as replicated. The library suggests different readings: Popperian self-correction, a Kuhnian crisis in method, or a Lakatosian question about degenerating programmes. Ioannidis (2005) argued, with a theoretical model, that under common conditions a positive finding is more likely false than true.",
+    "example": "A striking lab result is repeated by another team with a bigger sample and vanishes.",
+    "evidence": {
+      "status": "mixed",
+      "note": "Roughly one-third to two-thirds of tested findings replicated, depending on the sample, and effect sizes shrank by about half.",
+      "findingId": "osc-2015-overall"
+    },
+    "related": [
+      "ioannidis-claim",
+      "meehls-critique"
+    ],
+    "seeAlso": [
+      "P-hacking",
+      "Publication bias"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w3-l3-kuhn-lakatos-science-change",
+      "11-philosophy-living-thinking/w3-l2-popper-falsification"
+    ]
+  },
+  {
+    "id": "ioannidis-claim",
+    "name": "Why most published research findings are false",
+    "aka": [
+      "Ioannidis 2005"
+    ],
+    "kind": "theory",
+    "category": "research-methods",
+    "oneLine": "With small samples and flexible analysis, a published positive result is more likely false than true.",
+    "explanation": "John Ioannidis (2005) built a theoretical model. Under common conditions, such as small samples, flexible analysis and many tested hypotheses, a published positive finding is more likely false than true. The library calls it an influential model and notes debate about how widely its assumptions hold. The key idea is that false positives pile up when many hypotheses are tested and only striking results are reported. The conclusion is a warning about how to read single studies, not a claim that every result is wrong. It is often read together with the replication crisis.",
+    "example": "Many small studies test many ideas, but only the significant ones get published.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library records it as an influential model with debate about its assumptions, not an empirical test."
+    },
+    "origin": "Ioannidis, 2005.",
+    "related": [
+      "replication-crisis",
+      "meehls-critique"
+    ],
+    "seeAlso": [
+      "Publication bias"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w3-l3-kuhn-lakatos-science-change"
+    ]
+  },
+  {
+    "id": "meehls-critique",
+    "name": "Meehl's critique of soft psychology",
+    "aka": [
+      "theoretical risks and tabular asterisks"
+    ],
+    "kind": "principle",
+    "category": "research-methods",
+    "oneLine": "In soft areas of psychology theories are rarely refuted, and significance tables mostly reflect statistical power.",
+    "explanation": "Paul Meehl (1978) argued, as reported in secondary summaries of the abstract, that in soft areas of psychology theories are rarely refuted and tend to fade away. Because the null hypothesis is almost always false, tables of significant differences mostly reflect statistical power rather than theoretical merit. The library applies it to the Lakatosian question of whether a field tests its theories severely.",
+    "example": "A study finds a small difference between groups, but the theory is not put at risk.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library records it as a published argument; the paper itself was not opened."
+    },
+    "origin": "Meehl, 1978.",
+    "related": [
+      "replication-crisis",
+      "falsifiability"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w3-l3-kuhn-lakatos-science-change"
+    ]
+  },
+  {
+    "id": "consequentialism",
+    "name": "Consequentialism",
+    "kind": "theory",
+    "category": "ethics-living",
+    "oneLine": "The view that whether an act is right depends only on its outcomes.",
+    "explanation": "Normative ethics asks what we ought to do and what makes acts right or wrong. Three families dominate: consequentialism, deontology and virtue ethics. Consequentialism says rightness depends only on outcomes. Its best-known form is utilitarianism. Its strengths are simplicity and impartiality, and it explains why we care about consequences, including for animals and strangers. Standard objections concern justice and rights, demandingness, integrity and the measurement of wellbeing. In the 2009 PhilPapers survey, 23.6 percent of philosophers chose consequentialism, 25.9 percent deontology and 18.2 percent virtue ethics, with 32.3 percent other. No theory gained a majority.",
+    "example": "Choosing the policy that leaves the most people better off, whatever the means.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "related": [
+      "utilitarianism",
+      "deontology",
+      "virtue-ethics",
+      "surgeon-case"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w4-l1-consequentialism-deontology"
+    ]
+  },
+  {
+    "id": "utilitarianism",
+    "name": "Utilitarianism",
+    "aka": [
+      "utilitarian ethics"
+    ],
+    "kind": "theory",
+    "category": "ethics-living",
+    "oneLine": "Choose the action that produces the greatest overall wellbeing, counting everyone equally.",
+    "explanation": "Utilitarianism, associated with Bentham and Mill, is the best-known consequentialism. Wellbeing may be happiness or preference satisfaction, and each person counts equally. It does not mean maximising your own pleasure. Mill held that some pleasures are higher than others, ranked by the preferences of those who have experienced both. Objections include the case of sacrificing one innocent to save several, the huge demands it can make, and the worry that it ignores a person's integrity. Act utilitarianism judges each act; rule utilitarianism follows rules that would produce the best results.",
+    "example": "Giving a spare pound to the charity that can use it best, rather than to the one near you.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "origin": "Bentham and Mill; Mill's Utilitarianism (1863).",
+    "related": [
+      "consequentialism",
+      "act-and-rule-utilitarianism",
+      "surgeon-case",
+      "drowning-child-argument",
+      "jim-and-the-captives"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w4-l1-consequentialism-deontology"
+    ]
+  },
+  {
+    "id": "act-and-rule-utilitarianism",
+    "name": "Act and rule utilitarianism",
+    "aka": [
+      "act utilitarianism",
+      "rule utilitarianism"
+    ],
+    "kind": "theory",
+    "category": "ethics-living",
+    "oneLine": "Act utilitarians judge each act by its results; rule utilitarians follow rules that would give the best results.",
+    "explanation": "Act utilitarianism applies the wellbeing test to each separate act. Rule utilitarianism instead asks which rules, if followed, would produce the best results, and then follows them. The library says it is under debate whether consequentialist ideas can be adapted to respect rights through rule consequentialism or constraints. The difference matters because act utilitarianism can seem to allow almost any act if the results are good, while rule utilitarianism builds in stable rules such as keeping promises. Which is better remains debated.",
+    "example": "Keeping a promise even when breaking it once would help a little, because a rule of promise-keeping does more good overall.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "related": [
+      "utilitarianism",
+      "consequentialism",
+      "deontology"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w4-l1-consequentialism-deontology"
+    ]
+  },
+  {
+    "id": "deontology",
+    "name": "Deontology",
+    "aka": [
+      "deontological ethics",
+      "duty-based ethics"
+    ],
+    "kind": "theory",
+    "category": "ethics-living",
+    "oneLine": "Some acts are required or forbidden whatever their outcomes, because of duties, rights or constraints.",
+    "explanation": "Deontology says rightness is not settled by outcomes alone. Kant (1785) is the leading example. Its strengths: it respects individual rights and explains why using people as tools is wrong. It does give consequences weight but denies they settle everything. Objections are rigidity, conflicts between duties, and the paradox of deontology. The name comes from the Greek word for duty. Deontologists typically accept that outcomes matter somewhat, but hold that some things may not be done to a person even for a better total result. This contrasts directly with utilitarianism.",
+    "example": "Refusing to break a promise even when doing so would slightly improve results.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "related": [
+      "categorical-imperative",
+      "consequentialism",
+      "paradox-of-deontology",
+      "doing-allowing-distinction",
+      "murderer-at-the-door"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w4-l1-consequentialism-deontology"
+    ]
+  },
+  {
+    "id": "categorical-imperative",
+    "name": "Categorical imperative",
+    "aka": [
+      "universal law formula",
+      "humanity formula"
+    ],
+    "kind": "principle",
+    "category": "ethics-living",
+    "oneLine": "Kant's supreme principle: act only on rules you could will as universal laws, and treat people never merely as means.",
+    "explanation": "Kant's Groundwork (1785) presents the categorical imperative in several formulations. The universal law formula says to act only on a rule you could will to become a universal law; a lying promise would defeat the practice of promising itself. The humanity formula says to treat persons never merely as means but always also as ends. The library notes that the guidance from the formulations can be unclear and duties can conflict. Kant held a strict view on lying, though many Kantians qualify it.",
+    "example": "Breaking a promise whenever it suits you cannot be willed as a universal rule, because then nobody could rely on promises.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "origin": "Immanuel Kant, 1785.",
+    "related": [
+      "deontology",
+      "murderer-at-the-door",
+      "paradox-of-deontology"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w4-l1-consequentialism-deontology"
+    ]
+  },
+  {
+    "id": "doing-allowing-distinction",
+    "name": "Doing and allowing distinction",
+    "aka": [
+      "doing/allowing",
+      "killing versus letting die"
+    ],
+    "kind": "principle",
+    "category": "ethics-living",
+    "oneLine": "Causing harm is treated as different from failing to prevent it.",
+    "explanation": "Many deontologists distinguish harm you cause from harm you allow. It helps explain why we judge pulling a lever differently from pushing a person. The library asks whether the distinction is morally real or a psychological habit. Cushman, Young and Hauser (2006) found that people appealed to an action principle, harm by action is worse than by omission, in justifying their judgments.",
+    "example": "Most people think poisoning someone is worse than failing to save them.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "related": [
+      "doctrine-of-double-effect",
+      "trolley-problem",
+      "deontology",
+      "three-principles-of-harm"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w4-l1-consequentialism-deontology",
+      "11-philosophy-living-thinking/w4-l3-moral-psychology"
+    ]
+  },
+  {
+    "id": "doctrine-of-double-effect",
+    "name": "Doctrine of double effect",
+    "aka": [
+      "double effect"
+    ],
+    "kind": "principle",
+    "category": "ethics-living",
+    "oneLine": "Harm as a foreseen side effect can be permissible where harm as a means or aim is not.",
+    "explanation": "The doctrine comes from Aquinas. It says an act that harms as a foreseen side effect may be permitted when the same harm as a means or intended aim would not be. It is offered as one explanation of why we accept diverting a trolley but not pushing a person. In Hauser et al. (2007), in a second pair of cases that isolated intended versus foreseen harm, 56 percent judged the intended-harm act permissible and 72 percent the foreseen-harm act. People judge the side-effect case more permissible, though less strongly than the original.",
+    "example": "A pilot bombs a weapons factory knowing civilians nearby may die, which differs from bombing civilians to scare a government.",
+    "evidence": {
+      "status": "replicated",
+      "note": "People consistently judge harm as a side effect more permissible than harm as a means, though less strongly than the original finding.",
+      "findingId": "trolley-double-effect"
+    },
+    "origin": "Aquinas, as credited in the library.",
+    "related": [
+      "trolley-problem",
+      "doing-allowing-distinction",
+      "footbridge-case",
+      "three-principles-of-harm"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w4-l1-consequentialism-deontology",
+      "11-philosophy-living-thinking/w4-l3-moral-psychology"
+    ]
+  },
+  {
+    "id": "trolley-problem",
+    "name": "Trolley problem",
+    "aka": [
+      "trolley case",
+      "switch case",
+      "tram problem"
+    ],
+    "kind": "thought-experiment",
+    "category": "ethics-living",
+    "oneLine": "A runaway trolley will kill five unless you divert it to kill one; why does that seem fine while pushing someone does not?",
+    "explanation": "Philippa Foot (1967) gave the original case, in which a tram driver can steer from a track with five men to one with one man. Judith Jarvis Thomson (1976) gave it the name. Most people say yes to pulling the lever. The puzzle is finding a principled difference from the footbridge case. Proposed explanations: pushing uses the person as a means, it is up close and personal, and it involves direct physical force. No explanation is accepted by all. The library says it is mainly about the principle behind our judgments, not what you would do. In Hauser et al. (2007), 89 percent called the switch permissible.",
+    "example": "You are beside a switch as a runaway trolley heads for five workers; flipping it would send it towards one.",
+    "evidence": {
+      "status": "replicated",
+      "note": "Judgements differ reliably between switch and footbridge cases. The library's replication file backs the double-effect pattern.",
+      "findingId": "trolley-double-effect"
+    },
+    "origin": "Philippa Foot, 1967; named by Judith Jarvis Thomson, 1976.",
+    "related": [
+      "footbridge-case",
+      "doctrine-of-double-effect",
+      "doing-allowing-distinction",
+      "dual-process-model-of-moral-judgment"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w4-l1-consequentialism-deontology",
+      "11-philosophy-living-thinking/w4-l3-moral-psychology"
+    ]
+  },
+  {
+    "id": "footbridge-case",
+    "name": "Footbridge case",
+    "aka": [
+      "fat man case",
+      "pushing case"
+    ],
+    "kind": "thought-experiment",
+    "category": "ethics-living",
+    "oneLine": "You can stop a trolley by pushing a large stranger off a footbridge, saving five at the cost of one.",
+    "explanation": "This is Thomson's variant of the trolley problem. The numbers are the same as in the switch case, yet most people reject the push. In Hauser et al. (2007), 11 percent judged the shove permissible, against 89 percent for the switch, and the pattern held in every one of 33 demographic subgroups tested. The library notes that the footbridge and loop variants are Thomson's, though it could not confirm which paper first gave each. Greene's work links personal cases like this to stronger emotional engagement.",
+    "example": "You are on a bridge next to a heavy stranger above a runaway trolley.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The switch versus shove pattern held across all subgroups within the Hauser et al. study, and the library's replication file supports the related double-effect finding.",
+      "findingId": "trolley-double-effect"
+    },
+    "origin": "Judith Jarvis Thomson.",
+    "related": [
+      "trolley-problem",
+      "doctrine-of-double-effect",
+      "dual-process-model-of-moral-judgment"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w4-l1-consequentialism-deontology",
+      "11-philosophy-living-thinking/w4-l3-moral-psychology"
+    ]
+  },
+  {
+    "id": "surgeon-case",
+    "name": "Surgeon case",
+    "aka": [
+      "transplant case",
+      "organ harvesting objection"
+    ],
+    "kind": "thought-experiment",
+    "category": "ethics-living",
+    "oneLine": "A surgeon could kill one healthy patient to save several with his organs, which utilitarianism seems to permit.",
+    "explanation": "This is the library's standard objection from justice and rights to utilitarianism: it seems to permit sacrificing one innocent person to save several. It appears in the Stanford Encyclopedia as the transplant case. Rule utilitarianism and rights-based constraints are among the replies under discussion. The case is a thought experiment, built to test whether outcomes alone can decide what is right. Most people feel the surgeon must not do it, even though the numbers favour it, which is why it is used as an objection from justice and rights.",
+    "example": "A surgeon with five dying patients and one healthy visitor.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a thought experiment, not an empirical finding."
+    },
+    "related": [
+      "utilitarianism",
+      "consequentialism",
+      "deontology"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w4-l1-consequentialism-deontology"
+    ]
+  },
+  {
+    "id": "drowning-child-argument",
+    "name": "Singer's drowning child argument",
+    "aka": [
+      "Famine, affluence and morality",
+      "pond case"
+    ],
+    "kind": "thought-experiment",
+    "category": "ethics-living",
+    "oneLine": "If you can prevent something bad at no comparable cost, you ought to, so affluent people should give much more.",
+    "explanation": "In 1972, Peter Singer argued that if we can prevent something bad without sacrificing anything of comparable moral importance, we ought to. His pond case, a child drowning in a shallow pond that you could save at the cost of muddy clothes, illustrates this. He applied it to giving to the global poor. The library confirmed the argument from search summaries and did not read the full essay. It is also the demandingness objection to utilitarianism in action.",
+    "example": "You would wade into a pond to save a child and ruin your shoes. Singer asks why far-away need differs.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a thought experiment, not an empirical finding."
+    },
+    "origin": "Peter Singer, 1972.",
+    "related": [
+      "utilitarianism",
+      "consequentialism"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w4-l1-consequentialism-deontology"
+    ]
+  },
+  {
+    "id": "jim-and-the-captives",
+    "name": "Jim and the captives",
+    "aka": [
+      "integrity objection",
+      "Williams's Jim case"
+    ],
+    "kind": "thought-experiment",
+    "category": "ethics-living",
+    "oneLine": "Jim can save nineteen of twenty captives by shooting one himself, raising an integrity objection to utilitarianism.",
+    "explanation": "Bernard Williams (1973) used this case to argue that utilitarianism ignores a person's integrity and personal commitments. The library notes that Williams himself thinks Jim should shoot. His complaint is about what the theory implies for the agent, and he rejected reading it as a simple counterexample. The library found this only in secondary accounts. The case is built so that the numbers favour shooting, which is why it tests whether the theory leaves room for a person's own commitments. It should not be read as Williams saying Jim must not shoot.",
+    "example": "Being asked to commit an act that clashes with your deepest commitments for a better total outcome.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a thought experiment, not an empirical finding."
+    },
+    "origin": "Bernard Williams, 1973.",
+    "related": [
+      "utilitarianism",
+      "consequentialism"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w4-l1-consequentialism-deontology"
+    ]
+  },
+  {
+    "id": "murderer-at-the-door",
+    "name": "Murderer at the door",
+    "aka": [
+      "Kant on lying"
+    ],
+    "kind": "thought-experiment",
+    "category": "ethics-living",
+    "oneLine": "Should you lie to a murderer who asks where your friend is hiding, given a duty not to lie?",
+    "explanation": "This is the library's example of the rigidity objection to Kant's deontology. The library says the example is not in the Stanford Encyclopedia entry and comes from general knowledge. It shows how a strict duty not to lie can conflict with protecting someone. Kant did hold a strict view on lying, but the library says many Kantians qualify it. Discussion of the case is about whether a rule can be so strict that it defeats its own purpose, and whether defenders of Kant can qualify the rule without giving up the idea of duty.",
+    "example": "A stranger with a knife asks where your neighbour is.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a thought experiment, not an empirical finding."
+    },
+    "related": [
+      "deontology",
+      "categorical-imperative",
+      "paradox-of-deontology"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w4-l1-consequentialism-deontology"
+    ]
+  },
+  {
+    "id": "paradox-of-deontology",
+    "name": "Paradox of deontology",
+    "kind": "paradox",
+    "category": "ethics-living",
+    "oneLine": "Why should a rule against doing harm hold even when breaking it would prevent more of the same harm?",
+    "explanation": "Deontologists forbid some acts whatever the results. The puzzle is why a constraint should not give way when violating it prevents more violations of the same kind. The library records it as an objection: rules seem pointless if following them makes everything worse. A consequentialist presses the point: if what we care about is preventing harm, a rule that allows more harm looks self-defeating. Deontologists reply that persons have rights, which are not simply goods to be added up. The library lists the puzzle among the standard objections.",
+    "example": "A rule against one killing is kept even if breaking it would prevent three.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "related": [
+      "deontology",
+      "consequentialism"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w4-l1-consequentialism-deontology"
+    ]
+  },
+  {
+    "id": "virtue-ethics",
+    "name": "Virtue ethics",
+    "aka": [
+      "Aristotelian ethics"
+    ],
+    "kind": "theory",
+    "category": "ethics-living",
+    "oneLine": "Ethics focused on character and living well, rather than on acts or outcomes.",
+    "explanation": "Virtue ethics makes character the main object of moral evaluation. A right act is roughly what a virtuous person would do. In Aristotle's version, virtues are stable dispositions of character such as courage, honesty, generosity and justice, and we become virtuous by practice, starting with imitation. Objections: action guidance (do what the virtuous person would do seems unhelpful), cultural variation in what counts as a virtue, and situationism. Hursthouse replies by listing virtues and vices as guidance. In the 2009 PhilPapers survey, virtue ethics drew 18.2 percent.",
+    "example": "Asking what a brave and honest person would do, instead of calculating outcomes.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "related": [
+      "eudaimonia",
+      "phronesis",
+      "doctrine-of-the-mean",
+      "situationism",
+      "anscombes-critique"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w4-l2-virtue-ethics-and-others"
+    ]
+  },
+  {
+    "id": "eudaimonia",
+    "name": "Eudaimonia",
+    "aka": [
+      "flourishing",
+      "living well"
+    ],
+    "kind": "principle",
+    "category": "ethics-living",
+    "oneLine": "Aristotle's idea of the good life as flourishing through virtuous activity over a whole life.",
+    "explanation": "For Aristotle, the aim of life is eudaimonia, usually translated flourishing or living well. It is an activity of the soul in accordance with excellence over a whole life. It is not simply pleasure or wealth. The library found 'happiness (welfare or well-being)' as one translation. Aristotle treats it as the highest aim of human life, something we pursue for its own sake. Virtues such as courage, honesty, generosity and justice are the settled traits that make a flourishing life possible. It is a different goal from maximising pleasure or following duty.",
+    "example": "A life of friendship, work and good character, not just momentary enjoyment.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "origin": "Aristotle, Nicomachean Ethics.",
+    "related": [
+      "virtue-ethics",
+      "phronesis"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w4-l2-virtue-ethics-and-others"
+    ]
+  },
+  {
+    "id": "phronesis",
+    "name": "Phronesis",
+    "aka": [
+      "practical wisdom"
+    ],
+    "kind": "principle",
+    "category": "ethics-living",
+    "oneLine": "The skill of seeing what matters in a situation and acting accordingly.",
+    "explanation": "We become virtuous by habituation, practice that begins with imitation. Eventually we gain phronesis, practical wisdom. It rules out a simple formula for right action, because it depends on judgment in context. Aristotle's account links it to the mean: the practically wise person sees what courage or generosity requires here and now, which is why it cannot be reduced to a formula. Hursthouse's reply is that listing virtues and vices still gives useful guidance.",
+    "example": "A good manager knows when to be firm and when to be gentle.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "origin": "Aristotle.",
+    "related": [
+      "virtue-ethics",
+      "doctrine-of-the-mean"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w4-l2-virtue-ethics-and-others"
+    ]
+  },
+  {
+    "id": "doctrine-of-the-mean",
+    "name": "Doctrine of the mean",
+    "aka": [
+      "Aristotle's mean",
+      "golden mean"
+    ],
+    "kind": "principle",
+    "category": "ethics-living",
+    "oneLine": "Each virtue lies between a deficiency and an excess, relative to the person and situation.",
+    "explanation": "For Aristotle, courage lies between cowardice and recklessness. The mean is not a numerical midpoint and is not moderation in everything. It is the appropriate response, which can be intense, such as righteous anger. Because the mean depends on the person and the situation, it cannot be calculated like an average. Courage in a fire is different from courage in a meeting. Finding the right response is the work of practical wisdom, or phronesis.",
+    "example": "Generosity lies between meanness and wasteful giving.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "origin": "Aristotle.",
+    "related": [
+      "virtue-ethics",
+      "phronesis"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w4-l2-virtue-ethics-and-others"
+    ]
+  },
+  {
+    "id": "anscombes-critique",
+    "name": "Anscombe's critique of the moral ought",
+    "aka": [
+      "Modern moral philosophy"
+    ],
+    "kind": "theory",
+    "category": "ethics-living",
+    "oneLine": "Talk of moral obligation lost its sense once we dropped the idea of a divine lawgiver.",
+    "explanation": "G. E. M. Anscombe (1958) argued that it is not profitable to do moral philosophy until we have an adequate philosophy of psychology, and that notions such as moral obligation, duty and the moral 'ought' are remnants of an older framework of divine law and should be dropped if this is psychologically possible. The essay is widely credited with helping revive virtue ethics. That she wanted ethics to turn to virtue and flourishing is a gloss, not stated in those words.",
+    "example": "We say someone 'ought' to act, but without a lawgiver the word seems to lose its force.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "origin": "G. E. M. Anscombe, 1958.",
+    "related": [
+      "virtue-ethics",
+      "deontology"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w4-l2-virtue-ethics-and-others"
+    ]
+  },
+  {
+    "id": "situationism",
+    "name": "Situationism",
+    "aka": [
+      "situationist challenge"
+    ],
+    "kind": "theory",
+    "category": "ethics-living",
+    "oneLine": "The claim that situations explain behaviour more than stable character traits do.",
+    "explanation": "Doris (2002) and Harman (1999) argued that findings in social psychology undermine robust character traits, which challenges virtue ethics. Responses include questioning whether such studies bear on the multi-track dispositions a virtue requires, arguing that traits can be frail and fragmentary yet virtues (Adams 2006), and stressing that the Aristotelian ideal is demanding. The library says situationism challenges global traits; local traits and character development remain open, and personality psychology finds stable individual differences.",
+    "example": "A generally kind person walks past someone in need because they are late.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical claim built on empirical work such as the Good Samaritan study."
+    },
+    "origin": "Doris, 2002; Harman, 1999.",
+    "related": [
+      "good-samaritan-study",
+      "virtue-ethics"
+    ],
+    "seeAlso": [
+      "Fundamental attribution error"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w4-l2-virtue-ethics-and-others"
+    ]
+  },
+  {
+    "id": "good-samaritan-study",
+    "name": "Hurry and helping (Good Samaritan study)",
+    "aka": [
+      "Darley and Batson 1973",
+      "From Jerusalem to Jericho"
+    ],
+    "kind": "effect",
+    "category": "social-influence",
+    "oneLine": "Seminary students who were told they were late were far less likely to help a slumped person.",
+    "explanation": "Darley and Batson (1973) sent 40 analysed seminary students to another building, with hurry varied across three levels and the talk topic varied. A slumped confederate lay in the path. 16 of 40 (40 percent) offered some aid: 63 percent in the low-hurry group, 45 percent intermediate and 10 percent high hurry. By message, 53 percent versus 29 percent, but only the hurry effect was statistically significant. The sample is small, so the 'no effect' of the message means not statistically reliable. Religiosity did not predict helping. It is cited as evidence that small situational pressures matter.",
+    "example": "Someone rushing to a talk walks straight past a person who needs help.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library records no replication test and found no replication. The sample is small (40)."
+    },
+    "origin": "Darley and Batson, 1973.",
+    "related": [
+      "situationism"
+    ],
+    "seeAlso": [
+      "Bystander effect"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w4-l2-virtue-ethics-and-others"
+    ]
+  },
+  {
+    "id": "contractualism",
+    "name": "Contractualism",
+    "aka": [
+      "Scanlon's contractualism"
+    ],
+    "kind": "theory",
+    "category": "ethics-living",
+    "oneLine": "An act is wrong if it breaks principles that no one could reasonably reject.",
+    "explanation": "Contractualism, associated with Scanlon, is a third approach beside consequentialism and deontology. Rules are right if they could be justified to everyone affected. The library covers it only briefly. The test is whether anyone affected could reasonably reject a principle. A rule is wrong if it could not be justified to every person it touches. It differs from utilitarianism because it asks what can be justified to each person, not what adds up to the most good.",
+    "example": "A rule that treats some people very badly for others' small gains is hard to justify to those people.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "origin": "T. M. Scanlon, as credited in the library.",
+    "related": [
+      "deontology",
+      "consequentialism",
+      "care-ethics"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w4-l2-virtue-ethics-and-others",
+      "11-philosophy-living-thinking/w4-l1-consequentialism-deontology"
+    ]
+  },
+  {
+    "id": "care-ethics",
+    "name": "Care ethics",
+    "aka": [
+      "ethics of care"
+    ],
+    "kind": "theory",
+    "category": "ethics-living",
+    "oneLine": "Morality grows out of relationships and responsiveness to others.",
+    "explanation": "Care ethics, developed by Gilligan and Noddings, grounds morality in relationships and responsiveness, not in abstract rules or calculations. The library lists it among other approaches and gives little more detail. Where other theories start from impartial rules or outcomes, care ethics starts from the fact that people live in relationships of dependence and responsibility, and treats attention and responsiveness to particular people as the heart of morality.",
+    "example": "A parent's moral duty to a child comes from the bond, not from a general rule.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "origin": "Carol Gilligan and Nel Noddings, as credited in the library.",
+    "related": [
+      "contractualism",
+      "virtue-ethics"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w4-l2-virtue-ethics-and-others"
+    ]
+  },
+  {
+    "id": "moral-realism",
+    "name": "Moral realism",
+    "kind": "theory",
+    "category": "ethics-living",
+    "oneLine": "Moral claims state facts about what is right and wrong.",
+    "explanation": "Metaethics asks what moral claims are, while normative ethics asks what is right. Realism says they state facts. The other two library positions are expressivism and error theory. The library says relativism about moral truth is a contested position, not the default. Realism is a view about the status of moral claims, not about which acts are right. A realist may be a utilitarian or a Kantian. The library presents it as the first of three metaethical positions, the others being expressivism and error theory.",
+    "example": "'Torturing for fun is wrong' is a true statement, whoever believes it.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "related": [
+      "expressivism",
+      "error-theory",
+      "cultural-relativism"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w4-l2-virtue-ethics-and-others"
+    ]
+  },
+  {
+    "id": "expressivism",
+    "name": "Expressivism",
+    "kind": "theory",
+    "category": "ethics-living",
+    "oneLine": "Moral claims express attitudes rather than state facts.",
+    "explanation": "In metaethics, expressivism holds that saying something is wrong expresses an attitude, such as disapproval, rather than describing a fact. It contrasts with realism and error theory. It is a view about what moral talk is, not about what is right. An expressivist can still take morality seriously and argue about it. The three options of realism, expressivism and error theory answer the question of what moral claims are.",
+    "example": "'Lying is wrong' works like a 'boo' to lying.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "related": [
+      "moral-realism",
+      "error-theory"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w4-l2-virtue-ethics-and-others"
+    ]
+  },
+  {
+    "id": "error-theory",
+    "name": "Moral error theory",
+    "kind": "theory",
+    "category": "ethics-living",
+    "oneLine": "Moral claims try to state facts but are systematically false.",
+    "explanation": "Error theory is the metaethical view that moral claims aim at facts but are systematically false. It contrasts with realism and expressivism. The view is not that moral claims are unimportant, but that they carry a false commitment, namely that there are objective moral facts. It is the most radical of the three metaethical options the library names, and it is a claim about what moral talk is, not advice to behave badly.",
+    "example": "All claims of the form 'X is morally wrong' would be false.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "related": [
+      "moral-realism",
+      "expressivism"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w4-l2-virtue-ethics-and-others"
+    ]
+  },
+  {
+    "id": "cultural-relativism",
+    "name": "Cultural relativism",
+    "aka": [
+      "moral relativism"
+    ],
+    "kind": "theory",
+    "category": "ethics-living",
+    "oneLine": "The claim that morality varies by culture, which is a different claim from relativism about moral truth.",
+    "explanation": "The library describes cultural relativism as a descriptive or normative claim that morality varies by culture, distinct from relativism about truth. Relativism about moral truth is a contested philosophical position, not the default. The library points out that saying morality varies by culture is a different claim from saying that no moral view is better than another. The first is a fact about people. The second is a contested philosophical thesis.",
+    "example": "One culture counts a practice as polite and another as rude.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a philosophical position or argument, not an empirical finding."
+    },
+    "related": [
+      "moral-realism",
+      "moral-foundations-theory"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w4-l2-virtue-ethics-and-others"
+    ]
+  },
+  {
+    "id": "social-intuitionist-model",
+    "name": "Social intuitionist model",
+    "aka": [
+      "the emotional dog and its rational tail"
+    ],
+    "kind": "model",
+    "category": "social-perception",
+    "oneLine": "Moral judgments mostly come from fast intuitions, with reasoning serving later to justify them.",
+    "explanation": "Jonathan Haidt (2001) argued that moral reasoning does not usually cause moral judgment but is a post hoc construction. Judgment is generally the result of quick, automatic evaluations, with emphasis on social and cultural influences. The title uses the image of an emotional dog and its rational tail. Moral dumbfounding is part of the evidence. The library notes that Haidt did not say reasoning is useless: it works socially and can change minds over time through dialogue. Rationalist views, such as Kohlberg's and Piaget's, treat moral judgment as developing reasoning.",
+    "example": "You feel a plan is wrong first, then search for reasons.",
+    "evidence": {
+      "status": "mixed",
+      "note": "The library's status is mainly about dumbfounding, not the whole model. A study reported dumbfounding dropped to about zero under a stricter procedure."
+    },
+    "origin": "Jonathan Haidt, 2001.",
+    "related": [
+      "moral-dumbfounding",
+      "moral-foundations-theory",
+      "dual-process-model-of-moral-judgment"
+    ],
+    "seeAlso": [
+      "Moral development"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w4-l3-moral-psychology"
+    ]
+  },
+  {
+    "id": "moral-dumbfounding",
+    "name": "Moral dumbfounding",
+    "aka": [
+      "sibling story",
+      "Heinz-style harmless taboo"
+    ],
+    "kind": "effect",
+    "category": "social-perception",
+    "oneLine": "People keep a moral judgment even when unable to give reasons for it.",
+    "explanation": "In the library's example, an adult brother and sister have sex once, using contraception, and keep it secret. No one is hurt. Most people say it is wrong, then fail to say why when their reasons are knocked down. Haidt takes this as evidence for intuition before reasoning. Royzman, Kim and Leeman (2015) report that people tended not to believe the siblings' act was harmless, and that under a stricter procedure the dumbfounding estimate dropped to about zero. The library saw only abstract fragments of that paper.",
+    "example": "You insist something is wrong, but every reason you offer gets answered.",
+    "evidence": {
+      "status": "mixed",
+      "note": "A replication-style study found the estimate fell to about zero under a stricter procedure. The library did not check studies reporting dumbfounding."
+    },
+    "origin": "Associated with Jonathan Haidt, 2001.",
+    "related": [
+      "social-intuitionist-model",
+      "moral-foundations-theory"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w4-l3-moral-psychology"
+    ]
+  },
+  {
+    "id": "moral-foundations-theory",
+    "name": "Moral foundations theory",
+    "aka": [
+      "Moral Foundations Questionnaire"
+    ],
+    "kind": "theory",
+    "category": "social-perception",
+    "oneLine": "Morality rests on several intuitive foundations that people and cultures weight differently.",
+    "explanation": "Haidt, Graham and colleagues suggest morality has several intuitive foundations, weighted differently across cultures and political groups. Graham et al. (2011) built the Moral Foundations Questionnaire around five: harm/care, fairness/reciprocity, ingroup/loyalty, authority/respect and purity/sanctity. Liberty was proposed as a possible sixth foundation in later work, not in the 2011 questionnaire. Confirmatory factor analyses supported a five-factor structure and showed demographic and cultural differences. The library notes that whether this is a good map of moral diversity is open.",
+    "example": "Two people disagree about a policy because one weights loyalty and the other fairness.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library calls it a theory still debated and gives no replication test."
+    },
+    "origin": "Haidt, Graham and colleagues; questionnaire by Graham et al., 2011.",
+    "related": [
+      "social-intuitionist-model",
+      "moral-dumbfounding",
+      "cultural-relativism"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w4-l3-moral-psychology"
+    ]
+  },
+  {
+    "id": "dual-process-model-of-moral-judgment",
+    "name": "Greene's dual-process model of moral judgment",
+    "aka": [
+      "Greene dual-process model"
+    ],
+    "kind": "model",
+    "category": "emotion-motivation",
+    "oneLine": "The idea that deontological answers come from fast emotion and utilitarian answers from slow reasoning.",
+    "explanation": "Joshua Greene and colleagues (2001) used two fMRI studies to show that personal dilemmas such as the footbridge engage emotional processing more than impersonal ones such as the switch. Greene proposed that deontological responses come from fast emotional reactions and utilitarian responses from slow controlled reasoning. Critics: Kahane et al. (2012) found the emotional response tracked whether a choice was intuitive or counter-intuitive, not its philosophical label. Bartels and Pizarro (2011) found utilitarian answers went with higher psychopathy, Machiavellianism and meaninglessness scores. Kahane et al. (2015) found such answers did not reflect impartial concern. Trolley cases are also artificial.",
+    "example": "Pushing someone feels wrong at once, whereas flipping a switch seems calculable.",
+    "evidence": {
+      "status": "mixed",
+      "note": "The library could not confirm a named replication of the original imaging result, and the interpretation is contested."
+    },
+    "origin": "Joshua Greene and colleagues, 2001.",
+    "related": [
+      "trolley-problem",
+      "footbridge-case",
+      "social-intuitionist-model"
+    ],
+    "seeAlso": [
+      "Dual-process theory"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w4-l3-moral-psychology"
+    ]
+  },
+  {
+    "id": "moral-machine-experiment",
+    "name": "Moral Machine experiment",
+    "aka": [
+      "Awad et al. 2018"
+    ],
+    "kind": "effect",
+    "category": "decision-choice",
+    "oneLine": "A huge online game showed how people in many countries decide whom a driverless car should spare.",
+    "explanation": "The Moral Machine (Awad et al., 2018) was an online game. The abstract reports 40 million decisions in ten languages, from millions of people in 233 countries and territories. It found global moral preferences, individual variation by demographics and three major clusters of countries whose differences correlate with modern institutions and deep cultural traits. Commonly summarised headlines (sparing more lives, the young and humans over animals) come from outside the abstract. The sample is self-selected and likely skewed to internet users. It measures stated preferences in an artificial game, not real driving ethics.",
+    "example": "Choosing whether a self-driving car should swerve to spare more people.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library says it has not been tested independently at this scale. It reports broad cultural variation in related choices."
+    },
+    "origin": "Awad et al., 2018.",
+    "related": [
+      "trolley-problem",
+      "weird-samples"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w4-l3-moral-psychology"
+    ]
+  },
+  {
+    "id": "incidental-disgust-effect",
+    "name": "Incidental disgust and moral judgment",
+    "aka": [
+      "disgust makes moral judgments harsher"
+    ],
+    "kind": "effect",
+    "category": "emotion-motivation",
+    "oneLine": "The claim that feeling disgust unrelated to a moral question makes moral judgments harsher.",
+    "explanation": "Wheatley and Haidt (2005) gave highly hypnotisable people a post-hypnotic cue to feel disgust at a word, and found harsher moral judgments when it appeared in a vignette (two studies). Later work was less convincing. Landy and Goodwin (2015) meta-analysed 50 studies and found a small effect (d = 0.11) that disappears (d = -0.01) once publication bias is accounted for. Confounds mean even the small figure is best read as an upper bound. The library says the evidence is failed or weak.",
+    "example": "A bad smell in the room makes you rate a harmless act as worse.",
+    "evidence": {
+      "status": "failed",
+      "note": "A meta-analysis of 50 studies found a small effect that disappeared after correcting for publication bias. The library has no direct replication of the hypnosis study."
+    },
+    "origin": "Wheatley and Haidt, 2005.",
+    "watchFor": "Be sceptical when a striking claim says tiny cues change your morals.",
+    "related": [
+      "cleanliness-and-moral-judgment",
+      "moral-dumbfounding"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w4-l3-moral-psychology"
+    ]
+  },
+  {
+    "id": "cleanliness-and-moral-judgment",
+    "name": "Cleanliness and moral judgment",
+    "aka": [
+      "cleanliness priming",
+      "Schnall et al. 2008"
+    ],
+    "kind": "effect",
+    "category": "emotion-motivation",
+    "oneLine": "The claim that cleanliness cues make moral judgments less harsh, which did not replicate.",
+    "explanation": "Schnall, Benton and Harvey (2008) reported that physical cleanliness reduced the severity of moral judgments. Johnson, Cheung and Donnellan (2014) ran direct replications of both original studies with materials from the original authors. They found no effect: Experiment 1, original d = -0.60, N = 40, replication d = -0.01, N = 208. Experiment 2, original d = -0.85, N = 43, replication d = 0.01, N = 126. The original and replicators still dispute the details.",
+    "example": "Washing hands before rating how wrong a harmless taboo act is.",
+    "evidence": {
+      "status": "failed",
+      "note": "A direct replication found no reduction in moral harshness after cleanliness priming.",
+      "findingId": "cleanliness-moral-judgment"
+    },
+    "origin": "Schnall, Benton and Harvey, 2008.",
+    "related": [
+      "incidental-disgust-effect"
+    ],
+    "seeAlso": [
+      "Macbeth effect"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w4-l3-moral-psychology"
+    ]
+  },
+  {
+    "id": "three-principles-of-harm",
+    "name": "Three principles of harm",
+    "aka": [
+      "action, contact and intention principles"
+    ],
+    "kind": "theory",
+    "category": "ethics-living",
+    "oneLine": "People judge harm by action, by contact and by intended means, but can only explain some of these.",
+    "explanation": "Cushman, Young and Hauser (2006) tested three principles: harm by action is worse than by omission, harm as a means is worse than as a side effect, and harm with physical contact is worse than without. People appealed to the action and contact principles when justifying their judgments, but not to the intended-means principle. The study suggests some moral principles are available to conscious reasoning and others are not. Hauser et al. (2007) found that a large majority could not give sufficient justifications for their pattern.",
+    "example": "You can say 'I did not touch him', but not easily 'I only meant it as a side effect'.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library gives the abstract-level finding only and no replication."
+    },
+    "origin": "Cushman, Young and Hauser, 2006.",
+    "related": [
+      "doctrine-of-double-effect",
+      "doing-allowing-distinction",
+      "trolley-problem"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w4-l3-moral-psychology"
+    ]
+  },
+  {
+    "id": "weird-samples",
+    "name": "WEIRD samples",
+    "aka": [
+      "WEIRD problem",
+      "Western, educated, industrialised, rich, democratic"
+    ],
+    "kind": "principle",
+    "category": "research-methods",
+    "oneLine": "Most participants in psychology studies come from Western, educated, industrialised, rich, democratic societies.",
+    "explanation": "WEIRD stands for Western, educated, industrialised, rich, democratic. The library raises the question of how much such samples distort moral psychology, citing Henrich, Heine and Norenzayan (2010). The Moral Machine had a self-selected sample likely skewed to internet users. Hauser et al. (2007) had about 5,000 subjects from 120 countries, strongly biased towards English-speaking nationalities. The problem is not that Western samples are bad, but that findings from them may not apply to people elsewhere. Checking the participants' background is a basic part of reading any study.",
+    "example": "A moral intuition survey of university students might not reflect other populations.",
+    "evidence": {
+      "status": "failed",
+      "note": "Most participants come from rich Western societies and results often do not generalise.",
+      "findingId": "weird-samples"
+    },
+    "origin": "Henrich, Heine and Norenzayan, 2010.",
+    "counter": "Check who the participants were and whether the finding holds across cultures.",
+    "related": [
+      "moral-machine-experiment",
+      "replication-crisis"
+    ],
+    "lessons": [
+      "11-philosophy-living-thinking/w4-l3-moral-psychology"
+    ]
+  }
+]

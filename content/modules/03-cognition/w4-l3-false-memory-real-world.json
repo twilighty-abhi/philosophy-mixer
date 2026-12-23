@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What did Talarico and Rubin (2003) find when they compared flashbulb memories of 11 September 2001 with everyday memories?",
+      "options": [
+        "Flashbulb memories were far more consistent over time",
+        "Both drifted in a similar way, but confidence and vividness stayed high only for the flashbulb memories",
+        "Flashbulb memories were less vivid than everyday memories",
+        "Flashbulb memories disappeared within a week"
+      ],
+      "answer": 1,
+      "explain": "Consistency fell similarly for both. What made flashbulb memories special was confidence, not accuracy."
+    },
+    {
+      "id": "q2",
+      "q": "Scoboria and colleagues (2017) classified 30.4% of 423 people as having false memories. Brewin and Andrews (2017) estimated about 15% full memories. What best explains the difference?",
+      "options": [
+        "One of the analyses made a calculation error",
+        "They studied animals and humans respectively",
+        "They used different definitions of what counts as a false memory",
+        "Brewin and Andrews did not review any implantation studies"
+      ],
+      "answer": 2,
+      "explain": "Whether believing the event, having some images or giving a full recollection counts as a false memory changes the rate. Brewin and Andrews's 15% is for full memories; with a looser definition they report about 47% with some recollective experience."
+    },
+    {
+      "id": "q3",
+      "q": "According to Wixted and Wells (2017), when is a high-confidence eyewitness identification highly accurate?",
+      "options": [
+        "Under pristine conditions: a fair lineup, no suggestion, and confidence recorded at the first identification",
+        "Whenever the witness is certain in court",
+        "Only when the witness knew the suspect beforehand",
+        "Never: confidence and accuracy are unrelated"
+      ],
+      "answer": 0,
+      "explain": "Initial confidence under pristine conditions is informative. Under contaminated conditions, or later in court after feedback, even high confidence is unreliable."
+    },
+    {
+      "id": "q4",
+      "q": "What do implantation studies such as lost-in-the-mall show about memories recovered later in life?",
+      "options": [
+        "That all recovered memories are false",
+        "That all recovered memories are true",
+        "That suggestive techniques can create false memories in some people, which raises the risk, but they do not settle whether any particular recovered memory is true or false",
+        "Nothing at all, because the studies failed to replicate"
+      ],
+      "answer": 2,
+      "explain": "The studies show false memories for whole events can be created under suggestive conditions, in some people. That is a reason for caution about suggestive methods, not proof about any one memory."
+    },
+    {
+      "id": "q5",
+      "q": "In the ten-year follow-up by Hirst and colleagues, what happened to memory and confidence about 11 September 2001?",
+      "options": [
+        "Details were forgotten rapidly in the first year and then levelled off, while confidence stayed high",
+        "Both memory and confidence stayed perfect",
+        "Confidence dropped sharply while memory stayed accurate",
+        "Memory improved over the ten years"
+      ],
+      "answer": 0,
+      "explain": "Rapid early forgetting, then a plateau, with confidence high throughout. It echoes Talarico and Rubin's confidence-without-accuracy pattern."
+    }
+  ],
+  "written": {
+    "prompt": "A newspaper headline says \"Scientists show half of people can be given false memories\". Another says \"False memories are rare: only 15% affected\". In four or five sentences, explain how both could be describing the same body of research, and what you would want to know before believing either.",
+    "guidance": "A good answer explains that the rates depend on how a false memory is defined: full recollection (about 15% in Brewin and Andrews) versus some recollective experience (about 47%) or any acceptance of the event (30.4% plus 23% in Scoboria and colleagues); that the methods matter, since suggestion with self-relevant detail and imagination gave 46.1% in one subgroup; that these are lab studies with suggestive techniques, so they show what can happen under those conditions, not how often false memories occur in everyday life; and that before believing a headline you would want to know the definition, the method and how it generalises."
+  },
+  "cards": [
+    { "id": "c1", "front": "What was the lost-in-the-mall study?", "back": "Loftus and Pickrell (1995): 24 adults were given three true childhood events and one false one (lost in a mall); 25% reported the false event as a memory." },
+    { "id": "c2", "front": "Did lost-in-the-mall replicate?", "back": "Yes. A preregistered replication (Murphy and colleagues 2023, 123 people) coded 35% as false memories." },
+    { "id": "c3", "front": "What did Scoboria and colleagues' 2017 mega-analysis find?", "back": "Across 8 studies (423 people): 30.4% false memories, another 23% partial acceptance." },
+    { "id": "c4", "front": "What did Brewin and Andrews (2017) conclude?", "back": "About 47% show some recollective experience, but only about 15% are likely full memories; susceptibility is more limited than often claimed." },
+    { "id": "c5", "front": "What is a flashbulb memory?", "back": "A vivid memory of the circumstances in which you learned about a surprising, emotional public event." },
+    { "id": "c6", "front": "What is special about flashbulb memories?", "back": "Confidence and vividness stay high. Accuracy (consistency) declines like any other memory." },
+    { "id": "c7", "front": "What are pristine conditions for an eyewitness identification?", "back": "A fair lineup, no suggestion about the suspect, and confidence recorded at the first identification." },
+    { "id": "c8", "front": "When is eyewitness confidence a poor guide?", "back": "Under contaminated conditions, and later (for example in court) after feedback or suggestion." },
+    { "id": "c9", "front": "What is a mega-analysis?", "back": "Re-analysing the raw data from several studies together, instead of combining their published results." }
+  ],
+  "reflection": "Pick one vivid memory of hearing big news. How sure are you of where you were and who told you? Is there any record, such as a message, a diary or another person, you could check it against? What would you expect to find?",
+  "deeper": [
+    { "kind": "Paper", "title": "Wixted and Wells (2017), The relationship between eyewitness confidence and identification accuracy: a new synthesis", "url": "https://doi.org/10.1177/1529100616686966", "why": "The review behind the pristine-conditions argument." },
+    { "kind": "Chapter", "title": "Noba Project, Eyewitness testimony and memory biases", "url": "https://nobaproject.com/modules/eyewitness-testimony-and-memory-biases", "why": "A free chapter covering eyewitness memory and suggestion." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC, Memory I", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/memory-i/", "why": "Includes a section on flashbulb and repressed memories and refers to eyewitness memory." },
+    { "kind": "Video", "title": "Elizabeth Loftus, The fiction of memory (TEDGlobal 2013)", "url": "https://www.ted.com/talks/elizabeth_loftus_the_fiction_of_memory", "why": "A general-interest talk on false memories. Which studies it covers was not confirmed." }
+  ]
+}

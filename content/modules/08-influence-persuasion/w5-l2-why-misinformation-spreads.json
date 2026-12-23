@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "In Vosoughi, Roy and Aral (2018), what role did bots play in false news spreading further than true news?",
+      "options": [
+        "Bots caused most of the gap",
+        "Bots only spread true news",
+        "Bots spread true and false news at about the same rate, so people explained the gap",
+        "The study could not measure bots"
+      ],
+      "answer": 2,
+      "explain": "Bots sped up true and false news equally. The difference in how far false news travelled came from human sharing, partly because false stories were more novel."
+    },
+    {
+      "id": "q2",
+      "q": "What did Grinberg and colleagues (2019) find about exposure to fake news sources on Twitter in 2016?",
+      "options": [
+        "It was concentrated: 1% of the panel accounted for 80% of exposures",
+        "It was spread fairly evenly across users",
+        "It was limited to users over 65",
+        "It came almost entirely from bots"
+      ],
+      "answer": 0,
+      "explain": "Exposure was highly concentrated in a small group. Older and more politically engaged users were more likely to engage, but the finding is about concentration, not a single age group."
+    },
+    {
+      "id": "q3",
+      "q": "Which best summarises Pennycook and Rand's \"lazy, not biased\" account?",
+      "options": [
+        "Politics plays no part in which headlines people believe",
+        "Failing to stop and reflect, more than partisan bias, predicts belief in false headlines",
+        "People who think analytically believe more false headlines",
+        "People believe false news because they are too lazy to read past the headline"
+      ],
+      "answer": 1,
+      "explain": "People who scored higher on the Cognitive Reflection Test were better at telling fake from real, even for headlines on their own side. The claim is about reflection, not that politics is irrelevant."
+    },
+    {
+      "id": "q4",
+      "q": "A newspaper publishes a politician's genuine private medical records to embarrass them. In Wardle and Derakhshan's terms, this is:",
+      "options": [
+        "Misinformation",
+        "Disinformation",
+        "Satire",
+        "Malinformation"
+      ],
+      "answer": 3,
+      "explain": "The content is true but is being used to harm. Misinformation and disinformation both involve false content; they differ in intent."
+    },
+    {
+      "id": "q5",
+      "q": "Why did Pennycook and colleagues (2021) conclude that sharing is not the same as believing?",
+      "options": [
+        "Truth strongly affected accuracy judgements but barely affected sharing intentions",
+        "People admitted they shared things they knew were false",
+        "People could not judge accuracy at all",
+        "Only bots shared false headlines"
+      ],
+      "answer": 0,
+      "explain": "People could tell true from false when asked, but that knowledge hardly shaped what they said they would share. A subtle prompt to think about accuracy improved sharing quality."
+    }
+  ],
+  "written": {
+    "prompt": "In four or five sentences, explain why \"fake news spreads six times faster than the truth\" is an oversimplified summary of the research.",
+    "guidance": "A good answer says the Vosoughi study did find that false stories travelled farther and faster on Twitter, partly through novelty and human sharing; that its general claim is disputed because results depend on how misinformation is defined (Altay and colleagues 2023); that studies of people rather than stories (Grinberg, Guess, Allen) show exposure and sharing are concentrated in a small group and fake news is about 0.15% of the media diet; and that how far stories travel is a different question from how many people see or believe them."
+  },
+  "cards": [
+    { "id": "c1", "front": "Misinformation versus disinformation?", "back": "Both are false. Misinformation is shared without intent to harm; disinformation is shared deliberately to harm or deceive." },
+    { "id": "c2", "front": "What is malinformation?", "back": "True content used to harm, such as leaked private material." },
+    { "id": "c3", "front": "Vosoughi, Roy and Aral (2018): headline finding?", "back": "On Twitter, false news spread farther, faster, deeper and more broadly than true news; humans, not bots, explained the gap." },
+    { "id": "c4", "front": "Grinberg and colleagues (2019): how concentrated was fake news exposure?", "back": "1% of users accounted for 80% of exposures to fake news sources; 0.1% for nearly 80% of shares." },
+    { "id": "c5", "front": "Guess, Nagler and Tucker (2019): who shared the most fake news domains on Facebook?", "back": "Users over 65, who shared nearly seven times as many as the youngest group." },
+    { "id": "c6", "front": "Allen and colleagues (2020): what share of Americans' daily media diet is fake news?", "back": "About 0.15%. News of any kind is at most 14.2%." },
+    { "id": "c7", "front": "What is the \"lazy thinking\" account of belief in falsehoods?", "back": "Susceptibility comes mainly from not stopping to reflect, rather than mainly from partisan bias." },
+    { "id": "c8", "front": "Why might people share things they would not judge accurate?", "back": "Their attention is not on accuracy when they share (Pennycook and colleagues 2021)." },
+    { "id": "c9", "front": "What did Arechar and colleagues (2023) find about accuracy prompts?", "back": "Across 16 countries and 34,286 people, accuracy prompts generally improved sharing quality in every region studied." }
+  ],
+  "reflection": "Think of the last thing you shared or forwarded. What were you paying attention to at that moment: whether it was true, or something else, such as whether it was funny, alarming or would please the people you sent it to?",
+  "deeper": [
+    { "kind": "Paper", "title": "Lewandowsky and colleagues (2012), Misinformation and its correction: Continued influence and successful debiasing", "url": "https://doi.org/10.1177/1529100612451018", "why": "An open-access review of why misinformation persists." },
+    { "kind": "Chapter", "title": "Mercier (2020), Not Born Yesterday, chapters on gullibility (Princeton University Press)", "why": "Argues that people are more discerning than commonly claimed." },
+    { "kind": "Lecture", "title": "Stephan Lewandowsky, Microbiology Society hot topic lecture", "url": "https://microbiologysociety.org/resource/hot-topic-lecture-professor-stephan-lewandowsky.html", "why": "A free recorded lecture on misinformation and why it persists." }
+  ]
+}

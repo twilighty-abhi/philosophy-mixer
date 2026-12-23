@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "A researcher wants to learn about a brain condition that affects only a handful of people in the world. Which method fits best as a first step?",
+      "options": [
+        "A large random survey",
+        "A detailed case study",
+        "A randomised experiment",
+        "Naturalistic observation in a playground"
+      ],
+      "answer": 1,
+      "explain": "With so few people, a large survey or experiment is impossible. A case study can describe the condition in depth and suggest hypotheses that later research can test."
+    },
+    {
+      "id": "q2",
+      "q": "What does random sampling guarantee?",
+      "options": [
+        "The sample will match the population exactly",
+        "The sample will be large",
+        "Everyone in the population has an equal chance of being chosen",
+        "There will be no sampling error"
+      ],
+      "answer": 2,
+      "explain": "Random sampling gives everyone an equal chance, so samples tend to resemble the population. Any single random sample still differs a little by chance; that is sampling error."
+    },
+    {
+      "id": "q3",
+      "q": "How does sampling bias differ from sampling error?",
+      "options": [
+        "Bias is a systematic mismatch that a bigger sample does not fix; error is chance variation that shrinks with size",
+        "Bias is chance variation; error is systematic",
+        "They are two names for the same thing",
+        "Bias only affects small samples"
+      ],
+      "answer": 0,
+      "explain": "Sampling error comes from chance and gets smaller as the sample grows. Bias is built into how the sample was chosen, so more of the same kind of people only gives a more precise wrong answer."
+    },
+    {
+      "id": "q4",
+      "q": "What does Macmillan's review of the Phineas Gage case teach about famous case studies?",
+      "options": [
+        "Gage's injury had no effect at all on his behaviour",
+        "Case studies should never be used in psychology",
+        "Gage proves that personality is stored in one brain area",
+        "Records can be thin, and a dramatic version can grow in the retelling, so check how and when a case was reported"
+      ],
+      "answer": 3,
+      "explain": "Harlow did record real changes, so 'no effect' is wrong. But the story of a permanently wrecked man was exaggerated over time, and most retellings leave out his years of work in Chile."
+    },
+    {
+      "id": "q5",
+      "q": "The 1936 Literary Digest poll got more than two million replies and still predicted the wrong winner. What is the main lesson?",
+      "options": [
+        "Two million replies was too few",
+        "A huge sample cannot make up for bias in who was asked or who replied",
+        "Polls cannot predict elections",
+        "The ballots must have been counted wrongly"
+      ],
+      "answer": 1,
+      "explain": "The sample was enormous but skewed. The usual explanation is the mailing lists; some researchers argue non-response mattered more. Either way, size did not fix bias."
+    }
+  ],
+  "written": {
+    "prompt": "You want to estimate how many hours students at a university sleep on an average night, and you can survey 200 of them. Describe how you would choose your sample, and give one way your sample could still end up biased.",
+    "guidance": "A good answer describes a random method: get a full list of enrolled students and pick 200 at random, so everyone has an equal chance. It contrasts this with a convenience sample, such as asking people in the library at 9am, who may sleep differently from others. It names a remaining source of bias, such as non-response (students who are very tired or very busy may not reply), and notes that surveying more people would reduce chance error but would not fix that bias."
+  },
+  "cards": [
+    { "id": "c1", "front": "What do descriptive methods do, and what can they not do?", "back": "They record patterns without manipulating anything. On their own they cannot show cause and effect." },
+    { "id": "c2", "front": "Two main weaknesses of naturalistic observation?", "back": "Observer bias (expectations shape what is recorded) and reactivity (people act differently when watched). Also, no control over what happens." },
+    { "id": "c3", "front": "When are case studies most useful?", "back": "For rare conditions and for generating new hypotheses. One case suggests a rule; it cannot prove one." },
+    { "id": "c4", "front": "What happened to H.M. after his 1953 operation?", "back": "After tissue was removed from both medial temporal lobes, he could no longer form new lasting memories. Scoville and Milner described him in 1957." },
+    { "id": "c5", "front": "What does the record show about Phineas Gage after 1848?", "back": "Real changes were noted, but he worked for a coach service, then drove stagecoaches in Chile for years, and died in 1860. The dramatic story was exaggerated." },
+    { "id": "c6", "front": "Population versus sample?", "back": "The population is the whole group you want to know about. The sample is the people you actually study." },
+    { "id": "c7", "front": "What is convenience sampling?", "back": "Studying whoever is easy to reach, such as students in your own class." },
+    { "id": "c8", "front": "Sampling error versus sampling bias?", "back": "Error: chance difference between sample and population, which shrinks as the sample grows. Bias: a systematic mismatch, which a bigger sample does not fix." },
+    { "id": "c9", "front": "What did Rosenhan (1973) report, and what is its status now?", "back": "8 healthy pseudopatients were admitted to 12 hospitals and never detected by staff. Its status is disputed: later investigation argued the data were unreliable, and Scull (2023) concludes it was fraud." }
+  ],
+  "reflection": "Think of a story about human behaviour that you have heard many times, about a famous person, an experiment or something from your own family. Where did you first hear it, and how could you check whether the dramatic details were in the original account?",
+  "deeper": [
+    { "kind": "Paper", "title": "Scoville and Milner (1957), Loss of recent memory after bilateral hippocampal lesions", "url": "https://doi.org/10.1136/jnnp.20.1.11", "why": "The original report on H.M. and nine other patients, one of the most influential case series in psychology." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, section 2.2: Approaches to research", "url": "https://openstax.org/books/psychology-2e/pages/2-2-approaches-to-research", "why": "A free textbook section on observation, case studies and surveys." },
+    { "kind": "Video", "title": "Crash Course Psychology #2: Psychological Research", "url": "https://thecrashcourse.com/courses/psychological-research-crash-course-psychology-2/", "why": "A short overview of case studies, naturalistic observation, surveys and bias. No full university lecture covering Gage or H.M. was found." }
+  ]
+}

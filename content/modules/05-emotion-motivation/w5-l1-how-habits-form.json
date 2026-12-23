@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "According to Wood and Neal (2007), what is a habit?",
+      "options": [
+        "A very strong goal that you think about often",
+        "A personality trait such as being organised",
+        "A learned link between a context and a response that can run without a current goal",
+        "Any behaviour you enjoy"
+      ],
+      "answer": 2,
+      "explain": "A habit is a context-response link built by repetition. Once formed, the context triggers the response with no decision and no active goal needed."
+    },
+    {
+      "id": "q2",
+      "q": "What did Lally and colleagues (2010) find about how long it takes for a new daily behaviour to become automatic?",
+      "options": [
+        "Almost everyone took 21 days",
+        "Almost everyone took 66 days",
+        "Times to reach 95% of the plateau varied from 18 to 254 days among people whose data fitted the model",
+        "Automaticity did not depend on repetition"
+      ],
+      "answer": 2,
+      "explain": "The abstract stresses considerable variation. 66 days is described as the average, and the 254-day upper end was projected beyond the 84-day study."
+    },
+    {
+      "id": "q3",
+      "q": "You want to stop eating biscuits every evening in front of the television. Which approach fits the research on habits best?",
+      "options": [
+        "Keep the biscuits by the sofa and resist each evening",
+        "Move the biscuits out of the living room, so the cue and the easy response are no longer together",
+        "Wait 21 days for the urge to pass",
+        "Keep the same routine but feel guilty afterwards"
+      ],
+      "answer": 1,
+      "explain": "If a habit is triggered by context, changing the cue and adding friction are more reliable than willpower in the moment."
+    },
+    {
+      "id": "q4",
+      "q": "In Lally and colleagues' study, what happened when someone missed a single day?",
+      "options": [
+        "It did not materially affect habit formation",
+        "Their automaticity reset to zero",
+        "They were dropped from the study",
+        "It doubled the time needed"
+      ],
+      "answer": 0,
+      "explain": "Missing one opportunity did not materially affect the formation of the habit. The all-or-nothing 'streak' idea is not supported."
+    },
+    {
+      "id": "q5",
+      "q": "Where does the often-quoted figure that 'about 40% of daily behaviour is habit' come from?",
+      "options": [
+        "A brain imaging study of adults",
+        "Two diary studies of university students, which found 35% and 43%",
+        "A worldwide survey",
+        "Maxwell Maltz's 1960 book"
+      ],
+      "answer": 1,
+      "explain": "Wood, Quinn and Kashy (2002) found 35% in Study 1 (70 students) and 43% in Study 2 (209 students), all at one university. The figure is real but narrow in who it describes."
+    }
+  ],
+  "written": {
+    "prompt": "Describe a habit you want to build. Say which cue you will attach it to, how you will keep the context stable, and what you will do if you miss a day.",
+    "guidance": "A good answer names a specific behaviour and a specific, reliable cue (a place, a time, or an action already done every day, such as making morning coffee). It explains how the same cue and setting will be kept each time, and how the behaviour will be made easy to start. It sets realistic expectations using Lally and colleagues' wide range of 18 to 254 days rather than 21 days, and says that a single missed day is not a reason to give up, since one miss did not materially affect habit formation in that study."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is a habit, in Wood and Neal's terms?", "back": "A learned link between a context and a response, which the context can trigger without a decision or active goal." },
+    { "id": "c2", "front": "What are the three ways goals link to habits?", "back": "Goals motivate the repetition, direct which cues you meet, and can be inferred from what you do habitually." },
+    { "id": "c3", "front": "In Wood, Quinn and Kashy (2002), what share of behaviours were habits?", "back": "35% in Study 1 and 43% in Study 2: between a third and a half. Both samples were university students." },
+    { "id": "c4", "front": "What did Lally and colleagues (2010) ask volunteers to do?", "back": "Do one new eating, drinking or activity behaviour daily in the same context for 12 weeks, rating its automaticity each day. 96 volunteers." },
+    { "id": "c5", "front": "In Lally's study, what was the range of days to reach 95% of the automaticity plateau?", "back": "18 to 254 days. 66 days is described as the average." },
+    { "id": "c6", "front": "Where does the 21-day habit claim come from?", "back": "Maxwell Maltz's 1960 book Psycho-Cybernetics, about adjusting to change. No research basis as a habit-formation time." },
+    { "id": "c7", "front": "Does missing one day reset a habit?", "back": "No. In Lally and colleagues' data, a single missed opportunity did not materially affect habit formation." },
+    { "id": "c8", "front": "Three ways to break a habit?", "back": "Change or avoid the cue, add friction, replace the response." }
+  ],
+  "reflection": "Pick one thing you do almost every day without deciding to. What is the cue: a place, a time, an earlier action, a person? If you wanted to change it, what would you change about the context rather than about your willpower?",
+  "deeper": [
+    { "kind": "Paper", "title": "Lally and colleagues (2010), How are habits formed: modelling habit formation in the real world", "url": "https://doi.org/10.1002/ejsp.674", "why": "A clear real-world study and the source of the 66-day figure." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 10", "url": "https://openstax.org/books/psychology-2e/pages/10-introduction", "why": "A free textbook chapter on motivation for background." },
+    { "kind": "Book", "title": "Wendy Wood (2019), Good Habits, Bad Habits", "url": "https://openlibrary.org/search?q=good+habits+bad+habits+wood", "why": "A book-length treatment by one of the field's main researchers." },
+    { "kind": "Lecture", "title": "Open Yale PHIL 181, Lecture 11: Weakness of the will and procrastination (Tamar Gendler)", "url": "https://oyc.yale.edu/philosophy/phil-181/lecture-11", "why": "Background on weakness of will and self-regulation, where habits come up as one strategy. It is not about habit science; no free lecture on habit formation research was found." }
+  ]
+}

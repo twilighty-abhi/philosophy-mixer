@@ -1,0 +1,87 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What did Saffran, Aslin and Newport (1996) show that 8-month-old infants can do?",
+      "options": [
+        "Find word boundaries in a stream of speech using only the statistics of which syllable follows which",
+        "Learn grammar from being corrected",
+        "Produce short sentences in a made-up language",
+        "Read lips to separate words"
+      ],
+      "answer": 0,
+      "explain": "After 2 minutes of a pause-free stream of nonsense syllables, infants told words apart from part-words. The only cue was transitional probability. There were no corrections, and the infants did not speak or lip-read."
+    },
+    {
+      "id": "q2",
+      "q": "What is perceptual narrowing?",
+      "options": [
+        "A gradual loss of hearing during the first year",
+        "Declining sensitivity to speech contrasts the infant's language does not use, alongside better perception of those it does",
+        "A shrinking vocabulary as children learn grammar",
+        "The ability to hear only English sounds from birth"
+      ],
+      "answer": 1,
+      "explain": "Infants of 6 to 8 months in Werker and Tees's study could tell apart Hindi and Salish contrasts; most of 10 to 12 months could not. The brain specialises to the language it hears."
+    },
+    {
+      "id": "q3",
+      "q": "Which is the best-supported summary of the critical period for grammar?",
+      "options": [
+        "There is no age effect at all",
+        "A sharp cut-off at age 12",
+        "Language can only be learned before age 3",
+        "Grammar-learning ability declines with age, starting later than puberty in the largest study (around 17.4), with the sharpness and causes of the decline still disputed"
+      ],
+      "answer": 3,
+      "explain": "Hartshorne and colleagues (2018, 669,498 people) estimated ability is preserved until about 17.4 and then declines. They call it sharply defined; others describe the decline as gradual. Whether it is biological or due to changing circumstances is debated."
+    },
+    {
+      "id": "q4",
+      "q": "What did Terrace's analysis of the chimpanzee Nim conclude?",
+      "options": [
+        "Nim built grammatical sentences like a young child",
+        "Apes cannot learn any signs at all",
+        "Most of Nim's signing was prompted by the teacher's preceding signs, with little evidence of sentence structure",
+        "Nim invented a grammar of his own"
+      ],
+      "answer": 2,
+      "explain": "Terrace analysed more than 19,000 multi-sign utterances and found most were prompted by the teacher. Nim did learn signs; the question was whether he combined them with grammar."
+    },
+    {
+      "id": "q5",
+      "q": "In Kuhl, Tsao and Liu (2003), infants who heard the same Mandarin speakers on video did no better than controls. What is the most careful conclusion?",
+      "options": [
+        "Social interaction appears to matter for this kind of early sound learning, though the samples were small and no independent replication was found",
+        "Screens can never teach infants anything about language",
+        "Infants cannot learn foreign sounds after six months",
+        "Audio recordings are better than video for infants"
+      ],
+      "answer": 0,
+      "explain": "Only the live group kept the Mandarin contrast. But the groups had 10 to 15 infants each, and a later study from the same lab found infants learned from a touch-screen video when another infant was present, so \"screens never work\" is too strong."
+    }
+  ],
+  "written": {
+    "prompt": "Describe one result that a nativist would cite and one that a usage-based theorist would cite. For each view, say what kind of evidence would count against it.",
+    "guidance": "A good answer gives a nativist point, such as Chomsky's argument that reward and imitation cannot explain new sentences, or the speed and uniformity of acquisition, or over-regularisation errors like \"goed\" that no adult models. It gives a usage-based point, such as children's gradual, item-by-item progress, statistical learning in infants, the role of social interaction (Kuhl 2003), or cross-language diversity (Evans and Levinson 2009). Evidence against nativism would be general learning mechanisms that fully explain grammar, or no real universals; evidence against the usage-based view would be children reliably knowing rules they could not have extracted from their input."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is universal grammar?", "back": "Chomsky's proposed built-in capacity that constrains which grammars human children can learn." },
+    { "id": "c2", "front": "What did Chomsky's 1959 review of Skinner's Verbal Behavior argue?", "back": "That reward and imitation alone cannot explain how people produce and understand novel sentences." },
+    { "id": "c3", "front": "What is a usage-based account of language learning?", "back": "Grammar emerges gradually from intention-reading and pattern-finding in how language is used, starting with concrete phrases, with no special grammar module." },
+    { "id": "c4", "front": "What is transitional probability?", "back": "The chance that one syllable is followed by a particular next syllable. High inside words, lower across word boundaries." },
+    { "id": "c5", "front": "What is perceptual narrowing?", "back": "During the first year, infants lose sensitivity to speech contrasts their language does not use (6-8 months: discriminate; 10-12 months: mostly not)." },
+    { "id": "c6", "front": "What is the critical period hypothesis for language?", "back": "Language-learning ability declines after a developmental window. The largest study puts the start of decline around 17.4 years; whether it is sharp or gradual is disputed." },
+    { "id": "c7", "front": "What did Johnson and Newport (1989) find?", "back": "Among 46 immigrants (arrival ages 3-39), grammar scores fell with age of arrival up to puberty, then were low, variable and unrelated to arrival age." },
+    { "id": "c8", "front": "What is recursion in language?", "back": "Embedding a structure inside another of the same kind, as in \"the cat that the dog chased ran\"." },
+    { "id": "c9", "front": "What happened to the \"30-million-word gap\" claim?", "back": "Sperry and colleagues (2019) did not support the figure; it is treated as not holding up. Whether smaller income-related differences in child-directed talk matter is still disputed." }
+  ],
+  "reflection": "Think of a language you tried to learn after childhood, or one you heard growing up but never spoke. Which of the factors in this lesson (age, live interaction, amount of exposure, interference from your first language) do you think helped or held you back most?",
+  "deeper": [
+    { "kind": "Paper", "title": "Saffran, Aslin and Newport (1996), Statistical learning by 8-month-old infants", "url": "https://doi.org/10.1126/science.274.5294.1926", "why": "Short and readable; the founding study of infant statistical learning." },
+    { "kind": "Book", "title": "Pinker (1994), The Language Instinct", "url": "https://openlibrary.org/works/OL477832W", "why": "The popular case for the nativist view, including a chapter on how children learn language. Widely held in libraries." },
+    { "kind": "Book", "title": "Tomasello (2003), Constructing a Language", "url": "https://openlibrary.org/works/OL32146W", "why": "The counterpoint: the usage-based account in full." },
+    { "kind": "Lecture", "title": "Open Yale PSYC 110, Lecture 6: How Do We Communicate?", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-6", "why": "A general lecture on language. No free lecture specifically on child language acquisition was found, and it has not been checked whether this one covers statistical learning or the critical period in detail." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC, Language session", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/language-1/", "why": "An introductory psychology session on language, with the same caveat about coverage." }
+  ]
+}

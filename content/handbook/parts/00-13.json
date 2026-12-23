@@ -1,0 +1,1368 @@
+[
+  {
+    "id": "testing-effect",
+    "name": "Testing effect",
+    "aka": [
+      "test-enhanced learning",
+      "retrieval effect"
+    ],
+    "kind": "effect",
+    "category": "memory-learning",
+    "oneLine": "Pulling information out of memory strengthens it more than reading it again for the same amount of time.",
+    "explanation": "The testing effect is the boost to later memory that comes from retrieving something, compared with restudying it. The benefit is not about the score on the practice test. It is that the act of retrieving changes how well the memory holds. In the classic study, students who re-read a passage did better after 5 minutes, but students who had tested themselves did much better after 2 days and after 1 week. Re-reading also made students more confident, which was misleading. Why it works is still debated: effortful processing, extra routes back to the memory, or reinstating the original context are all proposed.",
+    "example": "After a lecture you close your notes and write down everything you remember, then check what you missed, instead of reading the notes a second time.",
+    "evidence": {
+      "status": "replicated",
+      "note": "Two large meta-analyses (Rowland 2014; Adesope 2017) find that testing beats restudying on average. Size varies with the material.",
+      "findingId": "testing-effect"
+    },
+    "watchFor": "A fluent, easy feeling while re-reading. It feels like learning but predicts little about what you will remember later.",
+    "origin": "Key early studies are Roediger and Karpicke (2006) and Karpicke and Roediger (2008).",
+    "related": [
+      "retrieval-practice",
+      "spacing-effect",
+      "fluency-illusion",
+      "desirable-difficulties"
+    ],
+    "seeAlso": [
+      "levels of processing",
+      "feedback in learning"
+    ],
+    "lessons": [
+      "00-orientation/w1-l1-retrieval-and-spacing"
+    ]
+  },
+  {
+    "id": "retrieval-practice",
+    "name": "Retrieval practice",
+    "aka": [
+      "practice testing",
+      "active recall"
+    ],
+    "kind": "technique",
+    "category": "memory-learning",
+    "oneLine": "A study method where you pull answers out of memory, with questions, flashcards or blank-page recall, instead of re-reading.",
+    "explanation": "Retrieval practice means actively recalling information rather than putting it in again by re-reading. Examples are practice questions, writing down everything you remember from a blank page, and flashcards. A good routine is to study, close the book, recall, check the right answer, then repeat on a widening schedule, for example after 1 day, 3 days, 1 week and 3 weeks. Getting feedback matters, and errors that you then correct are not harmful in the way many learners fear. A review of ten popular study techniques rated practice testing as high utility, while highlighting and re-reading were rated low. This is the idea behind the flashcard system in this course.",
+    "example": "You learn ten new vocabulary words, then cover the list and try to write all ten before looking again.",
+    "evidence": {
+      "status": "replicated",
+      "note": "Practice testing is rated high utility in a review of study techniques (Dunlosky 2013), and the underlying testing effect is supported by two meta-analyses.",
+      "findingId": "testing-effect"
+    },
+    "watchFor": "Choosing re-reading because it feels easier and more confident. Retrieval feels harder and more error-prone even when it works better.",
+    "counter": "Study, close the book and recall, check the answer, then repeat on a widening schedule.",
+    "related": [
+      "testing-effect",
+      "spacing-effect",
+      "fluency-illusion"
+    ],
+    "seeAlso": [
+      "flashcards",
+      "spaced repetition"
+    ],
+    "lessons": [
+      "00-orientation/w1-l1-retrieval-and-spacing"
+    ]
+  },
+  {
+    "id": "spacing-effect",
+    "name": "Spacing effect",
+    "aka": [
+      "distributed practice",
+      "spaced practice",
+      "massed versus spaced practice"
+    ],
+    "kind": "effect",
+    "category": "memory-learning",
+    "oneLine": "The same amount of study spread over several sessions gives longer-lasting memory than cramming it into one.",
+    "explanation": "The spacing effect says that study time spread across several sessions (distributed practice) produces longer-lasting memory than the same time crammed into one block (massed practice). The best gap between sessions depends on how long you need to remember. A meta-analysis of 839 assessments in 317 experiments found spaced beat massed. A later study of more than 1,350 people found that the best gap, as a share of the delay until the test, shrinks as the test gets further away: about 20 to 40% for a test one week away, about 5 to 10% for a test a year away. These are lab guides for verbal facts, not a law.",
+    "example": "Instead of studying for six hours the night before an exam, you study for one hour on six different days across several weeks.",
+    "evidence": {
+      "status": "replicated",
+      "note": "Hundreds of experiments support it, and it is one of the more robust effects in psychology. Most evidence comes from verbal tasks in labs.",
+      "findingId": "spacing-effect"
+    },
+    "watchFor": "Cramming that gets you through tomorrow's test but leaves little a month later.",
+    "counter": "Plan reviews with widening gaps, such as 1 day, 3 days, 1 week, 3 weeks, and treat the exact intervals as a sensible default, not a magic schedule.",
+    "origin": "The oldest scientific work is Hermann Ebbinghaus's 1885 memory experiments on himself.",
+    "related": [
+      "forgetting-curve",
+      "retrieval-practice",
+      "interleaving",
+      "testing-effect"
+    ],
+    "seeAlso": [
+      "spaced repetition systems"
+    ],
+    "lessons": [
+      "00-orientation/w1-l1-retrieval-and-spacing"
+    ]
+  },
+  {
+    "id": "forgetting-curve",
+    "name": "Forgetting curve",
+    "aka": [
+      "Ebbinghaus curve"
+    ],
+    "kind": "law",
+    "category": "memory-learning",
+    "oneLine": "Memory for new material drops quickly at first and then more slowly.",
+    "explanation": "The forgetting curve describes how memory for newly learned material falls fast right after learning and then levels off. It was first described by Hermann Ebbinghaus in his 1885 experiments on himself. It is the reason reviews are most useful when they are timed after some forgetting has happened, and why spaced review schedules widen over time. In the course's illustration, each review resets the curve with a shallower slope, but that animation is illustrative, not fitted to data. The exact rate of forgetting varies with the material and how it was learned.",
+    "example": "You read a list of facts on Monday and recall most of them that evening, but by the end of the week only a few remain unless you reviewed them.",
+    "evidence": {
+      "status": "replicated",
+      "note": "A modern one-person replication (Murre and Dros 2015, 70 hours of testing) reproduced the curve, with a possible upward jump at 24 hours.",
+      "findingId": "forgetting-curve"
+    },
+    "origin": "Hermann Ebbinghaus, 1885.",
+    "related": [
+      "spacing-effect",
+      "retrieval-practice"
+    ],
+    "seeAlso": [
+      "Ebbinghaus",
+      "memory consolidation"
+    ],
+    "lessons": [
+      "00-orientation/w1-l1-retrieval-and-spacing"
+    ]
+  },
+  {
+    "id": "fluency-illusion",
+    "name": "Fluency illusion",
+    "aka": [
+      "metacognitive illusion",
+      "illusion of knowing"
+    ],
+    "kind": "bias",
+    "category": "self-knowledge",
+    "oneLine": "Material that feels smooth and familiar to read is wrongly taken as material you have learned.",
+    "explanation": "Re-reading makes material feel familiar and easy to process. People wrongly read that smoothness as 'I know this'. This is a metacognitive illusion: a mistaken feeling about your own learning (metacognition means thinking about your own thinking). Methods that make practice feel harder, such as retrieval, spacing and interleaving, often feel worse yet work better. In one painting-style study, people rated blocked study as more effective even after their own test results showed the opposite. In a physics class study, students felt they learned more from a polished lecture while learning more from active instruction. Fixing the illusion is hard: explaining it had only modest effects in one set of six experiments.",
+    "example": "After re-reading a chapter three times you feel sure you know it, but you cannot write down the main points from memory.",
+    "evidence": {
+      "status": "replicated",
+      "note": "Supported in the library by the painting-style study (replicated in direction in a meta-analysis), the active-learning physics study and a six-experiment study of why the illusion is hard to correct. The library gives no single replication row for the illusion itself."
+    },
+    "watchFor": "Choosing a study method because it feels smooth, or rating a method as worse because it feels hard.",
+    "counter": "Test yourself and judge by your results, not by how the session felt. In one study the illusion eased only when learners saw separate test results for each schedule and were also given an explanation.",
+    "related": [
+      "retrieval-practice",
+      "interleaving",
+      "desirable-difficulties",
+      "testing-effect"
+    ],
+    "seeAlso": [
+      "illusion of explanatory depth",
+      "overconfidence"
+    ],
+    "lessons": [
+      "00-orientation/w1-l1-retrieval-and-spacing",
+      "00-orientation/w1-l2-interleaving-and-learning-myths"
+    ]
+  },
+  {
+    "id": "interleaving",
+    "name": "Interleaving effect",
+    "aka": [
+      "interleaved practice",
+      "blocked versus interleaved practice",
+      "shuffling of problems"
+    ],
+    "kind": "effect",
+    "category": "memory-learning",
+    "oneLine": "Mixing different topics or problem types in one study session can teach you to tell them apart better than doing them in blocks.",
+    "explanation": "Blocked practice means finishing one topic or problem type before moving on. Interleaved practice mixes types in one session (A, C, B, A, D, B). Mixing forces you to work out which method a problem needs, makes differences between categories stand out, and makes you reload the right idea from memory each time. A meta-analysis of 59 studies found a moderate average benefit (g = 0.42), strongest for paintings (0.67) and maths (0.34), but reversed for word learning (-0.39, blocking better). It helps most when categories look alike. It is a tool for telling similar categories apart, not a universal rule.",
+    "example": "To learn four kinds of maths problem you shuffle all forty together instead of doing ten of type A, then ten of type B.",
+    "evidence": {
+      "status": "mixed",
+      "note": "A meta-analysis supports a moderate average benefit but with strong moderators, including a reversal for word learning. Classroom studies with seventh graders found gains at 1 and 30 days."
+    },
+    "watchFor": "Feeling that blocked practice works better. In one painting study most people felt that way even though interleaving gave better results.",
+    "related": [
+      "spacing-effect",
+      "desirable-difficulties",
+      "fluency-illusion",
+      "retrieval-practice"
+    ],
+    "seeAlso": [
+      "transfer of learning"
+    ],
+    "lessons": [
+      "00-orientation/w1-l2-interleaving-and-learning-myths"
+    ]
+  },
+  {
+    "id": "desirable-difficulties",
+    "name": "Desirable difficulties",
+    "aka": [],
+    "kind": "principle",
+    "category": "memory-learning",
+    "oneLine": "Some obstacles during study slow your practice but improve long-term memory and transfer.",
+    "explanation": "Desirable difficulties is an umbrella idea from Robert and Elizabeth Bjork. Obstacles such as spacing, interleaving, retrieval and varying conditions slow down performance during practice but improve long-term retention and the ability to use what you learned in new situations. The word desirable matters. A difficulty you lack the background to overcome, such as reading far above your level with no support, is simply a difficulty. Because difficulty makes practice feel worse, learners often misjudge which method works. The library adds a caution: the label can become hand-waving, so each proposed difficulty needs its own evidence.",
+    "example": "Quizzing yourself on a topic feels slower and more error-prone than re-reading it, but you remember more a week later.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a framework, not a single finding. Its parts (spacing, retrieval, interleaving) each have their own evidence, but the library records no replication test for the umbrella idea."
+    },
+    "watchFor": "Using the label to excuse any hard, frustrating study method.",
+    "origin": "Robert and Elizabeth Bjork.",
+    "related": [
+      "retrieval-practice",
+      "spacing-effect",
+      "interleaving",
+      "fluency-illusion"
+    ],
+    "seeAlso": [
+      "transfer of learning"
+    ],
+    "lessons": [
+      "00-orientation/w1-l2-interleaving-and-learning-myths"
+    ]
+  },
+  {
+    "id": "learning-styles",
+    "name": "Learning styles (meshing hypothesis)",
+    "aka": [
+      "meshing hypothesis",
+      "visual, auditory and kinaesthetic learners"
+    ],
+    "kind": "theory",
+    "category": "memory-learning",
+    "oneLine": "The belief that people learn best when teaching matches their preferred style, such as visual or auditory, which the evidence does not support.",
+    "explanation": "Learning styles is the belief that people learn best when teaching matches a preferred style (visual, auditory, kinaesthetic, reading). The testable claim is the meshing hypothesis: matching instruction to style improves outcomes. A 2008 review found almost no study with the proper design, which is to assign people at random to different teaching methods and show that the best method differs by style. The few well-designed studies contradicted the hypothesis. A later study of 121 adults found no link between style preference and the benefit from a matching mode. People do have preferences, and good teaching uses the format that suits the content, such as drawing the map or playing the sound.",
+    "example": "A student says 'I am a visual learner, so I should only study from pictures.'",
+    "evidence": {
+      "status": "failed",
+      "note": "Well-designed tests do not show a benefit from matching teaching to claimed styles. The library codes learning styles as failed.",
+      "findingId": "learning-styles"
+    },
+    "watchFor": "Claims that you or someone else must be taught in only one style.",
+    "counter": "Match the format to the content, and use methods with real evidence such as retrieval and spacing. The library notes that individual ability differences, such as spatial skill, are a separate question from style preference.",
+    "origin": "Reviewed by Pashler, McDaniel, Rohrer and Bjork (2008).",
+    "related": [
+      "retrieval-practice",
+      "fluency-illusion"
+    ],
+    "seeAlso": [
+      "neuromyths",
+      "left-brain right-brain myth"
+    ],
+    "lessons": [
+      "00-orientation/w1-l2-interleaving-and-learning-myths"
+    ]
+  },
+  {
+    "id": "three-pass-method",
+    "name": "Three-pass method for reading papers",
+    "aka": [
+      "Keshav's three-pass approach"
+    ],
+    "kind": "technique",
+    "category": "research-methods",
+    "oneLine": "Read a research paper in three passes, a quick scan, a careful read and a deep rebuild.",
+    "explanation": "Experts do not read a paper like a novel. The three-pass approach from Keshav (2007) was written for computer science but works in any field. Pass 1 takes about 5 to 10 minutes: title, abstract, the last paragraph of the introduction, section headings, conclusion, a glance at figures. Pass 2 takes up to an hour: read carefully, skipping fine detail, and study the figures and tables. Pass 3 is for papers you must master: try to rebuild the study in your head. It takes about four to five hours for a beginner and about an hour for an experienced reader. Read the Methods before the Discussion so you do not adopt the authors' spin.",
+    "example": "Before believing a headline that says 'Scientists prove X', you spend ten minutes on Pass 1 to see what the paper actually claims.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is an expert-advice method, not an empirical finding, so no replication status applies."
+    },
+    "watchFor": "Relying on the abstract alone. It reports the authors' preferred story and can leave out sample size and limits.",
+    "origin": "Keshav, 2007.",
+    "related": [
+      "evidence-ladder",
+      "meta-analysis"
+    ],
+    "seeAlso": [
+      "peer review",
+      "preprints"
+    ],
+    "lessons": [
+      "00-orientation/w1-l3-reading-a-paper"
+    ]
+  },
+  {
+    "id": "evidence-ladder",
+    "name": "Evidence ladder",
+    "aka": [
+      "hierarchy of evidence"
+    ],
+    "kind": "model",
+    "category": "research-methods",
+    "oneLine": "A rough ranking of study types by how strongly they can support a claim about cause.",
+    "explanation": "The evidence ladder ranks kinds of evidence from weaker to stronger for questions about cause. In the course's version: anecdote, a single correlational study, several consistent studies, preregistered randomised experiments, well-run meta-analyses of those, with large registered replications as a strong check. A primary study reports new data. A review summarises a literature in words, and a systematic review uses an explicit, repeatable search. The ladder is a guide, not a law: a sloppy meta-analysis can be worse than one excellent study. Some researchers prefer to appraise each study's design and risk of bias rather than use a fixed ladder.",
+    "example": "A friend's story that a supplement worked sits on a low rung. A preregistered randomised trial sits much higher.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a conceptual framework, not an empirical finding. The library notes that experts disagree on how strictly to rank evidence types."
+    },
+    "watchFor": "Headlines that treat a single study or a news summary as settled proof.",
+    "related": [
+      "meta-analysis",
+      "three-pass-method",
+      "random-assignment",
+      "preregistration"
+    ],
+    "seeAlso": [
+      "randomised controlled trial"
+    ],
+    "lessons": [
+      "00-orientation/w1-l3-reading-a-paper"
+    ]
+  },
+  {
+    "id": "meta-analysis",
+    "name": "Meta-analysis",
+    "aka": [
+      "systematic review"
+    ],
+    "kind": "technique",
+    "category": "research-methods",
+    "oneLine": "A method that statistically combines the results of many studies to estimate an overall effect.",
+    "explanation": "A meta-analysis statistically pools results from many studies, which can show a combined effect size. A systematic review is related: it uses an explicit, repeatable search for studies. A meta-analysis is only as good as the studies fed into it, and it can inherit publication bias, meaning a pile of mostly positive, published results. So it is not the final answer. Several lessons in this course lean on meta-analyses, for example for the testing effect, spacing and interleaving. Check how the studies were found, how bias was checked and how the analysis was done before trusting the pooled number.",
+    "example": "A meta-analysis of 59 studies on mixing practice types reports one overall effect size for interleaving.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a research method, not an empirical finding."
+    },
+    "watchFor": "Treating a meta-analysis as automatically conclusive.",
+    "related": [
+      "evidence-ladder",
+      "publication-bias",
+      "three-pass-method"
+    ],
+    "seeAlso": [
+      "funnel plot"
+    ],
+    "lessons": [
+      "00-orientation/w1-l3-reading-a-paper"
+    ]
+  },
+  {
+    "id": "p-value",
+    "name": "p-value and null hypothesis",
+    "aka": [
+      "null hypothesis significance testing",
+      "statistical significance"
+    ],
+    "kind": "principle",
+    "category": "research-methods",
+    "oneLine": "A p-value says how surprising your data would be if there were no effect, not how likely a fluke is.",
+    "explanation": "Samples are noisy: two groups will differ a little by luck even if nothing is going on. The null hypothesis is the default claim of no effect or no difference. A significance test asks how often you would see data at least this extreme if the null were true. That probability is the p-value. A small p (conventionally below .05) means the data would be unusual if the null and the test's other assumptions were true. It does not give the probability that the null is true, the probability the result is a fluke, or the size or importance of the effect. The American Statistical Association's 2016 statement said a p below a threshold should not be the only basis for conclusions.",
+    "example": "A news site reports 'p = .03' as 'only a 3% chance the result is a fluke'. That is a misreading.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a statistical concept, not an empirical finding. Researchers still argue about retiring significance thresholds."
+    },
+    "watchFor": "Headlines that equate p with the chance the result is chance, or 'significant' with 'important'. With a very large sample, tiny effects become significant.",
+    "counter": "Ask for the effect size, a confidence interval, the sample size and whether the analysis was planned.",
+    "origin": "The ASA statement is Wasserstein and Lazar (2016).",
+    "related": [
+      "effect-size",
+      "confidence-interval",
+      "statistical-power",
+      "p-hacking"
+    ],
+    "seeAlso": [
+      "Bayesian statistics"
+    ],
+    "lessons": [
+      "00-orientation/w2-l1-p-values-effect-sizes-cis"
+    ]
+  },
+  {
+    "id": "effect-size",
+    "name": "Effect size (Cohen's d and r)",
+    "aka": [
+      "Cohen's d",
+      "correlation coefficient"
+    ],
+    "kind": "principle",
+    "category": "research-methods",
+    "oneLine": "A measure of how big a difference or relationship is, in a unit that does not depend on sample size.",
+    "explanation": "An effect size says how big an effect is, independent of how many people were studied. Cohen's d is the difference between two group averages measured in standard deviations (a standard deviation is how spread out scores are). The letter r is the correlation coefficient, from -1 to 1. Cohen suggested rough labels for d: 0.2 small, 0.5 medium, 0.8 large, but said they are conventions for when you know nothing else. For correlations in individual-differences research, one review of 708 meta-analytic correlations found typical values near r = .19, and other authors argue for judging size against concrete benchmarks rather than fixed cut-offs. Note that the Cohen d labels were not re-read directly by the library's checkers.",
+    "example": "A study of 20,000 people reports p < .001 for d = 0.03: statistically significant, but a tiny difference.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a measurement concept, not an empirical finding."
+    },
+    "watchFor": "Treating Cohen's 0.2, 0.5 and 0.8 as laws.",
+    "origin": "Cohen (1992) gave the rough labels for d.",
+    "related": [
+      "p-value",
+      "confidence-interval",
+      "statistical-power"
+    ],
+    "seeAlso": [
+      "standard deviation"
+    ],
+    "lessons": [
+      "00-orientation/w2-l1-p-values-effect-sizes-cis"
+    ]
+  },
+  {
+    "id": "confidence-interval",
+    "name": "Confidence interval",
+    "aka": [
+      "CI",
+      "the new statistics"
+    ],
+    "kind": "principle",
+    "category": "research-methods",
+    "oneLine": "A range computed from data that shows a plausible size of the effect and how precisely it was estimated.",
+    "explanation": "A confidence interval comes from the data and a method such that, if you repeated the study many times, 95% of such intervals would contain the true value. Read it as a plausible range for the effect that also shows precision: a wide interval means an imprecise estimate. A common mistake is to say there is a 95% chance the true value lies in this particular interval. The 95% describes the long-run behaviour of the method. In one study, 120 researchers and 442 students judged six false statements about a confidence interval, and on average endorsed more than three. Researchers did hardly better than students. Cumming advocates reporting effect sizes with intervals instead of relying on p-values alone.",
+    "example": "A study reports a gain of 5 points with a 95% interval from 1 to 9, which tells you the estimate is rough.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The concept is statistical, and the library records no replication test. The study of misreadings (Hoekstra and colleagues 2014) is listed as not tested."
+    },
+    "watchFor": "Reading one interval as having a 95% chance of holding the truth.",
+    "origin": "Reporting intervals with effect sizes is promoted by Cumming (2014).",
+    "related": [
+      "p-value",
+      "effect-size",
+      "statistical-power"
+    ],
+    "seeAlso": [
+      "Bayesian credible interval"
+    ],
+    "lessons": [
+      "00-orientation/w2-l1-p-values-effect-sizes-cis"
+    ]
+  },
+  {
+    "id": "statistical-power",
+    "name": "Statistical power",
+    "aka": [
+      "low power",
+      "underpowered studies"
+    ],
+    "kind": "principle",
+    "category": "research-methods",
+    "oneLine": "Power is the chance a study detects a real effect of a given size, and low power means missed effects and exaggerated findings.",
+    "explanation": "Statistical power is the probability that a study detects a real effect of a given size. Low power means you often miss real effects. It also means the significant results you do get tend to overestimate the effect. Button and colleagues argued that typical power in neuroscience is low. Using 49 meta-analyses covering 730 primary studies, they estimated a median power of 21% (18% after excluding seven outlying meta-analyses). Because power was estimated against the pooled effect, which may itself be inflated, this is an estimate, not a measurement. Low power also makes questionable research practices worse.",
+    "example": "A study with 20 people finds a 'significant' effect much larger than anything seen before, which is a warning sign.",
+    "evidence": {
+      "status": "failed",
+      "note": "The library's row says low power is common in neuroscience, so many significant results are exaggerated or false.",
+      "findingId": "neuroscience-low-power"
+    },
+    "watchFor": "Small studies reporting big, exciting effects.",
+    "counter": "Use larger samples, power analysis and multi-lab collaboration.",
+    "origin": "Button and colleagues, 2013.",
+    "related": [
+      "winners-curse",
+      "p-value",
+      "effect-size",
+      "p-hacking"
+    ],
+    "seeAlso": [
+      "Type I and Type II errors",
+      "sample size"
+    ],
+    "lessons": [
+      "00-orientation/w2-l1-p-values-effect-sizes-cis",
+      "00-orientation/w2-l3-replication-crisis-open-science"
+    ]
+  },
+  {
+    "id": "winners-curse",
+    "name": "Winner's curse",
+    "aka": [
+      "inflated significant results"
+    ],
+    "kind": "effect",
+    "category": "research-methods",
+    "oneLine": "In underpowered studies, only the lucky, overestimated results pass the significance threshold, so published effects look bigger than they are.",
+    "explanation": "When a study has low power, only unusually large estimates reach statistical significance. The significant results that get noticed therefore tend to overstate the true effect. This is the winner's curse. It is one reason small studies give noisy and often inflated results and why later, larger replications usually find smaller effects. The course's power slider is meant to let the learner see the share of significant results and their average size as the sample or true effect changes.",
+    "example": "Ten small teams test the same real but modest effect. Only the teams who happened to get a large estimate report a significant result.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a statistical argument. The library records no separate replication test for it."
+    },
+    "watchFor": "A striking effect from a small study, especially if later large studies find much less.",
+    "related": [
+      "statistical-power",
+      "publication-bias",
+      "p-value"
+    ],
+    "seeAlso": [
+      "regression to the mean"
+    ],
+    "lessons": [
+      "00-orientation/w2-l1-p-values-effect-sizes-cis"
+    ]
+  },
+  {
+    "id": "absence-of-evidence-fallacy",
+    "name": "Not significant is not zero",
+    "aka": [
+      "absence of evidence is not evidence of absence",
+      "difference between significant and not significant"
+    ],
+    "kind": "fallacy",
+    "category": "research-methods",
+    "oneLine": "A non-significant result does not prove there is no effect, and 'significant here, not there' does not show two groups differ.",
+    "explanation": "Failing to reject the null hypothesis is not proof that there is no effect. Often it means there was too little data. A related error is concluding that two groups differ because an effect was significant in group A but not in group B. Gelman and Stern pointed out that the difference between significant and not significant is not itself statistically significant. Nieuwenhuis and colleagues reviewed 513 neuroscience articles; of 157 that compared two effects, 78 used the correct test of the difference and 79 used the incorrect 'one significant, one not' approach.",
+    "example": "A drug works 'significantly' in men but not in women, so a report claims it works differently by sex, without testing that difference.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a statistical error, not an empirical effect. The neuroscience review shows how common the error was in those articles."
+    },
+    "watchFor": "Claims built on one result passing the threshold and another missing it.",
+    "counter": "Test the difference between the groups directly, and ask for effect sizes and intervals.",
+    "origin": "Gelman and Stern (2006); the phrase about absence of evidence is credited in the brief to Altman and Bland.",
+    "related": [
+      "p-value",
+      "statistical-power",
+      "confidence-interval"
+    ],
+    "seeAlso": [
+      "argument from ignorance"
+    ],
+    "lessons": [
+      "00-orientation/w2-l1-p-values-effect-sizes-cis"
+    ]
+  },
+  {
+    "id": "correlation-causation-fallacy",
+    "name": "Correlation is not causation",
+    "aka": [
+      "cum hoc ergo propter hoc",
+      "chocolate and Nobel prizes example"
+    ],
+    "kind": "fallacy",
+    "category": "research-methods",
+    "oneLine": "Two things moving together does not by itself show that one causes the other.",
+    "explanation": "Correlation means two measures tend to move together, summarised by r from -1 to +1. It is real and useful for prediction, but not by itself evidence of cause. There are four reasons A and B may correlate: A causes B, B causes A (reverse causation), a third thing causes both (confounding), or coincidence and selection. A teaching example is Messerli (2012), who reported a strong correlation (r = 0.791, from secondary reports) between national chocolate consumption and Nobel laureates per capita across 23 countries. His own stance was cautious, and wealth and the strength of research systems are plausible confounders. A strong correlation says nothing about direction or confounding.",
+    "example": "People who use a meditation app report lower stress, but they may have been less stressed to begin with or have other things in common.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a reasoning principle, not an empirical finding. The chocolate numbers come from secondary reports of the paper."
+    },
+    "watchFor": "Headlines that say X 'leads to' Y from a purely observational study.",
+    "counter": "Ask who was compared, how people ended up in groups, whether a third factor could drive both, and whether the arrow could run backwards.",
+    "related": [
+      "confounding",
+      "reverse-causation",
+      "random-assignment",
+      "simpsons-paradox"
+    ],
+    "seeAlso": [
+      "post hoc fallacy",
+      "spurious correlation"
+    ],
+    "lessons": [
+      "00-orientation/w2-l2-correlation-and-causation"
+    ]
+  },
+  {
+    "id": "confounding",
+    "name": "Confounding",
+    "aka": [
+      "confounder",
+      "third-variable problem",
+      "controlling for variables"
+    ],
+    "kind": "principle",
+    "category": "research-methods",
+    "oneLine": "A third variable that influences both A and B can make them look causally linked when they are not.",
+    "explanation": "A confounder is a third thing, C, that causes both A and B. Wealth could drive both chocolate buying and research funding, for example. Statistical adjustment, or 'controlling for' variables, only removes the influence of confounders that you measured and modelled correctly. It is not magic. Hernan (2018) argues that researchers should state causal aims openly rather than hiding them behind the word association. Random assignment is the best way to balance confounders, measured or not.",
+    "example": "Ice cream sales and drowning both rise in hot weather, so heat is a confounder.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a methodological concept, not an empirical finding."
+    },
+    "watchFor": "Claims that 'we controlled for everything' from observational data.",
+    "counter": "Use random assignment where possible. In observational work, use causal diagrams to decide what to adjust for.",
+    "related": [
+      "correlation-causation-fallacy",
+      "random-assignment",
+      "causal-diagram",
+      "reverse-causation"
+    ],
+    "seeAlso": [
+      "mediator"
+    ],
+    "lessons": [
+      "00-orientation/w2-l2-correlation-and-causation"
+    ]
+  },
+  {
+    "id": "reverse-causation",
+    "name": "Reverse causation",
+    "aka": [],
+    "kind": "fallacy",
+    "category": "research-methods",
+    "oneLine": "Mistaking an effect for the cause: B actually causes A, not A causing B.",
+    "explanation": "Reverse causation is one of the four reasons two variables can correlate. If A and B are linked, the arrow may run from B to A instead of from A to B. A study cannot tell the direction from the correlation alone. Temporality, meaning that the cause must come before the effect, is one of the considerations Bradford Hill listed for judging cause. Experiments help because the researcher decides who gets the treatment first.",
+    "example": "People who exercise report better mood, but perhaps people in a better mood are the ones who go out and exercise.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a reasoning concept, not an empirical finding."
+    },
+    "watchFor": "Observational findings where the outcome could plausibly lead to the supposed cause.",
+    "related": [
+      "correlation-causation-fallacy",
+      "confounding",
+      "random-assignment",
+      "hills-considerations"
+    ],
+    "seeAlso": [
+      "temporal precedence"
+    ],
+    "lessons": [
+      "00-orientation/w2-l2-correlation-and-causation"
+    ]
+  },
+  {
+    "id": "selection-bias",
+    "name": "Selection bias and collider bias",
+    "aka": [
+      "collider bias"
+    ],
+    "kind": "bias",
+    "category": "research-methods",
+    "oneLine": "How people got into a sample, or which variable you adjust for, can create a relationship that is not real.",
+    "explanation": "Selection bias happens when the way people entered a sample creates relationships between measures. Collider bias is a related problem: a collider is a variable caused by two others, and adjusting for it can create a false link between them. In a causal diagram, you adjust for a confounder but not for a collider or a mediator. Adjusting for the wrong variable can create bias instead of removing it. With many variables, some will also correlate purely by chance.",
+    "example": "Within a group admitted only for being either very talented or very hardworking, talent and effort can look negatively related, though they are not in general.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a methodological concept. The example is an illustrative scenario, not a study result."
+    },
+    "watchFor": "Samples that only include people who passed some filter.",
+    "related": [
+      "causal-diagram",
+      "confounding",
+      "correlation-causation-fallacy"
+    ],
+    "seeAlso": [
+      "survivorship bias",
+      "Berkson's paradox"
+    ],
+    "lessons": [
+      "00-orientation/w2-l2-correlation-and-causation"
+    ]
+  },
+  {
+    "id": "simpsons-paradox",
+    "name": "Simpson's paradox",
+    "aka": [
+      "Berkeley admissions example"
+    ],
+    "kind": "paradox",
+    "category": "research-methods",
+    "oneLine": "A trend that appears in every subgroup can disappear or reverse when the groups are combined.",
+    "explanation": "In Simpson's paradox a pattern seen in subgroups flips or vanishes in the combined data, so how you group data changes the story. A famous example is the 1973 Berkeley graduate admissions data. Overall, men were admitted at a higher rate than women. Within most departments, women were admitted at similar or higher rates. The reason was that women applied more to departments that were harder for everyone to get into. The abstract of the original analysis describes a clear but misleading pattern in the aggregate data, and a small but significant bias in favour of women once properly pooled.",
+    "example": "A hospital looks worse overall than another, yet is better for both mild and severe cases, because it treats more severe cases.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The arithmetic of the paradox is well established. The library marks the Berkeley analysis as descriptive data analysis, not a replication target."
+    },
+    "watchFor": "Combined averages that hide different group sizes or group mixes.",
+    "counter": "Look at the data split by relevant groups, and ask which grouping is the right one for the question.",
+    "origin": "The Berkeley analysis is Bickel, Hammel and O'Connell (1975).",
+    "related": [
+      "confounding",
+      "correlation-causation-fallacy",
+      "causal-diagram"
+    ],
+    "seeAlso": [
+      "base rate fallacy"
+    ],
+    "lessons": [
+      "00-orientation/w2-l2-correlation-and-causation"
+    ]
+  },
+  {
+    "id": "random-assignment",
+    "name": "Random assignment",
+    "aka": [
+      "randomised experiment",
+      "randomisation"
+    ],
+    "kind": "technique",
+    "category": "research-methods",
+    "oneLine": "Using chance, such as a coin flip, to decide who gets which condition so that groups are alike on average.",
+    "explanation": "Random assignment means chance decides who gets the treatment, for example by a coin flip. On average, this makes the groups alike on everything else, measured or not, so a difference after treatment can be credited to the treatment. It is why randomised trials sit high on the evidence ladder. It still needs enough participants, a good control condition, fair measurement of the outcome, and attention to drop-out. Experiments only show cause when random assignment is done well and the measures are valid. When experiments are impossible or unethical, such as for smoking or trauma, researchers use observational designs plus careful reasoning.",
+    "example": "Twenty people with hidden traits are split into two groups by coin flip instead of by their own choice, so the groups balance.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a research method, not an empirical finding."
+    },
+    "watchFor": "Studies where people chose their own group, which lets other differences creep in.",
+    "related": [
+      "confounding",
+      "evidence-ladder",
+      "correlation-causation-fallacy",
+      "hills-considerations"
+    ],
+    "seeAlso": [
+      "randomised controlled trial",
+      "control group"
+    ],
+    "lessons": [
+      "00-orientation/w2-l2-correlation-and-causation"
+    ]
+  },
+  {
+    "id": "hills-considerations",
+    "name": "Bradford Hill considerations",
+    "aka": [
+      "Hill's criteria"
+    ],
+    "kind": "model",
+    "category": "research-methods",
+    "oneLine": "Nine viewpoints for judging whether an observed association is likely to be causal when experiments are not possible.",
+    "explanation": "Austin Bradford Hill (1965) listed nine considerations for judging whether an association is causal: strength, consistency, specificity, temporality (the cause comes before the effect), biological gradient or dose-response, plausibility, coherence, experiment and analogy. Hill himself called them viewpoints, said none is necessary or sufficient, and denied there are hard-and-fast rules of evidence. Later users often turned them into a checklist. The library notes that this account of the paper rests on secondary summaries, because the original text was not opened. How to weigh the considerations when some conflict is an open question.",
+    "example": "To judge whether smoking causes lung disease, you ask whether the link is strong, repeated across studies, and bigger with more smoking.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a reasoning framework from an essay, not an empirical finding. Details come from secondary summaries."
+    },
+    "watchFor": "Treating the list as a pass-fail checklist that proves cause.",
+    "origin": "Bradford Hill, 1965.",
+    "related": [
+      "random-assignment",
+      "reverse-causation",
+      "correlation-causation-fallacy"
+    ],
+    "seeAlso": [
+      "epidemiology",
+      "dose-response"
+    ],
+    "lessons": [
+      "00-orientation/w2-l2-correlation-and-causation"
+    ]
+  },
+  {
+    "id": "causal-diagram",
+    "name": "Causal diagram (DAG)",
+    "aka": [
+      "directed acyclic graph",
+      "DAG"
+    ],
+    "kind": "model",
+    "category": "research-methods",
+    "oneLine": "A diagram with arrows from causes to effects that shows which variables to adjust for and which to leave alone.",
+    "explanation": "A directed acyclic graph, or DAG, draws arrows from causes to their effects. It shows which variables to adjust for (a confounder) and which not to adjust for (a collider, which is caused by two others, or a mediator, which sits on the path from cause to effect). Adjusting for the wrong variable can create bias instead of removing it. Rohrer (2018) offers an accessible introduction for psychologists. The library lists open questions: how to use diagrams where mechanisms are vague and measurement is noisy.",
+    "example": "Drawing heat as an arrow into both ice cream sales and drownings shows why you adjust for heat before comparing them.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a methods tool, not an empirical finding."
+    },
+    "watchFor": "Statistical models that adjust for every available variable without thinking about the causal structure.",
+    "origin": "Introduced for psychologists in Rohrer (2018).",
+    "related": [
+      "confounding",
+      "selection-bias",
+      "simpsons-paradox"
+    ],
+    "seeAlso": [
+      "mediator",
+      "structural causal models"
+    ],
+    "lessons": [
+      "00-orientation/w2-l2-correlation-and-causation"
+    ]
+  },
+  {
+    "id": "power-posing",
+    "name": "Power posing",
+    "aka": [
+      "Carney, Cuddy and Yap 2010"
+    ],
+    "kind": "effect",
+    "category": "emotion-motivation",
+    "oneLine": "The claim that standing in an expansive pose changes hormones and risk-taking, which larger tests did not support.",
+    "explanation": "The original power-posing experiment (42 participants) reported that brief expansive poses changed hormones and risk-taking. A larger replication with 200 participants (Ranehill 2015) found no hormone or behaviour effect, only an effect on self-reported feelings of power, and even that is contested. A further replication (Garrison 2016, n = 305) is also listed as a failure. Carney, the original first author, later wrote that she does not believe the power-pose effects are real. The course uses it as a caution that small randomised experiments can still mislead.",
+    "example": "Standing like a superhero for two minutes before an interview, expecting a hormone boost.",
+    "evidence": {
+      "status": "failed",
+      "note": "Larger preregistered tests found no effect on hormones or risk-taking. The original authors no longer endorse the hormone claims.",
+      "findingId": "power-posing"
+    },
+    "watchFor": "Self-help advice built on a single small study.",
+    "origin": "Carney, Cuddy and Yap, 2010; replication by Ranehill and colleagues, 2015.",
+    "related": [
+      "statistical-power",
+      "winners-curse",
+      "elderly-priming-effect"
+    ],
+    "seeAlso": [
+      "embodied cognition"
+    ],
+    "lessons": [
+      "00-orientation/w2-l2-correlation-and-causation"
+    ]
+  },
+  {
+    "id": "p-hacking",
+    "name": "p-hacking",
+    "aka": [
+      "flexible analysis",
+      "researcher degrees of freedom"
+    ],
+    "kind": "technique",
+    "category": "research-methods",
+    "oneLine": "Trying many analyses, outcomes or stopping rules until p drops below .05, then reporting only the winner.",
+    "explanation": "P-hacking means trying many analyses, outcomes, subgroups or stopping rules until p falls below .05 and reporting only the one that worked. Simmons, Nelson and Simonsohn (2011) showed that ordinary flexibility in analysis could produce false positives at alarming rates: about 61% when four common flexibilities were combined, against the nominal 5%. They even produced the impossible claim that listening to a particular song made people younger. It does not need bad intent. Many people do it without noticing, hence the garden of forking paths. The 61% and song figures come from secondary summaries.",
+    "example": "A researcher tests six outcome measures and three subgroups, then writes the paper about the one comparison that came out significant.",
+    "evidence": {
+      "status": "replicated",
+      "note": "Simulations and meta-research show p-hacking is real. How much it affects overall conclusions is debated.",
+      "findingId": "p-hacking-flexibility"
+    },
+    "watchFor": "Papers with many outcomes but a conclusion about only one, and no preregistration.",
+    "counter": "Preregistration, larger samples and power analysis separate planned from exploratory analyses.",
+    "origin": "Simmons, Nelson and Simonsohn, 2011.",
+    "related": [
+      "garden-of-forking-paths",
+      "harking",
+      "questionable-research-practices",
+      "preregistration"
+    ],
+    "seeAlso": [
+      "multiple comparisons"
+    ],
+    "lessons": [
+      "00-orientation/w2-l3-replication-crisis-open-science"
+    ]
+  },
+  {
+    "id": "garden-of-forking-paths",
+    "name": "Garden of forking paths",
+    "aka": [],
+    "kind": "principle",
+    "category": "research-methods",
+    "oneLine": "Many small analysis choices made after seeing the data can inflate false positives even without bad intent.",
+    "explanation": "The garden of forking paths describes how honest researchers face many small, defensible choices in an analysis: which cases to exclude, which outcome to use, how to code a variable. When these are made after seeing the data, they can push false positives up even when nobody intends to cheat. This is why the course says p-hacking does not need bad intent. Preregistration is the main remedy, since it fixes the path in advance.",
+    "example": "You look at the results, notice an odd outlier, and drop it because it seems reasonable, which nudges p below .05.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a conceptual description of how flexibility arises. The library's replicated row covers p-hacking more broadly."
+    },
+    "watchFor": "Analyses described as 'reasonable' choices made only after viewing the results.",
+    "counter": "Preregister the analysis plan before collecting data.",
+    "related": [
+      "p-hacking",
+      "preregistration",
+      "questionable-research-practices"
+    ],
+    "seeAlso": [
+      "multiple comparisons"
+    ],
+    "lessons": [
+      "00-orientation/w2-l3-replication-crisis-open-science"
+    ]
+  },
+  {
+    "id": "harking",
+    "name": "HARKing",
+    "aka": [
+      "hypothesising after the results are known"
+    ],
+    "kind": "technique",
+    "category": "research-methods",
+    "oneLine": "Presenting a hypothesis formed after seeing the data as if it had been planned in advance.",
+    "explanation": "HARKing stands for hypothesising after the results are known. A researcher sees what the data show, forms a hypothesis to fit, and writes the paper as if it was the prediction all along. It makes the evidence look stronger than it is, because a prediction that was tested is more impressive than a pattern found after the fact. Kerr (1998) defined it, and a survey suggested some forms are widely practised and widely seen as inappropriate. Preregistration separates prediction from postdiction.",
+    "example": "A study finds an unexpected result, and the paper's introduction is rewritten to say this was the hypothesis from the start.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "It is a research practice, not an empirical effect. The questionable-research-practices row in the library covers such practices in general."
+    },
+    "watchFor": "Hypotheses that fit the results suspiciously well and are not preregistered.",
+    "counter": "Preregistration and Registered Reports.",
+    "origin": "Defined by Kerr (1998).",
+    "related": [
+      "p-hacking",
+      "preregistration",
+      "questionable-research-practices",
+      "registered-reports"
+    ],
+    "seeAlso": [
+      "post hoc reasoning"
+    ],
+    "lessons": [
+      "00-orientation/w2-l3-replication-crisis-open-science"
+    ]
+  },
+  {
+    "id": "publication-bias",
+    "name": "Publication bias",
+    "aka": [
+      "file-drawer problem"
+    ],
+    "kind": "bias",
+    "category": "research-methods",
+    "oneLine": "Studies with null results go unpublished, so the visible literature looks stronger than the full evidence.",
+    "explanation": "Publication bias, also called the file-drawer problem, means that studies with null results tend to stay unpublished, so the published record looks stronger than the full evidence. A comparison of Registered Reports (N = 71) with a random sample of standard papers (N = 152) found positive results in 96% of standard papers but 44% of Registered Reports. A meta-analysis can inherit this bias. Journals and careers reward novel, tidy, significant results. The library's description of the file-drawer problem for Rosenthal (1979) rests on general knowledge, not a paper abstract.",
+    "example": "Ten labs test a drug and only the two that found a benefit publish, so a review sees a strong benefit.",
+    "evidence": {
+      "status": "replicated",
+      "note": "Journals publish mostly positive results, and Registered Reports reveal a far lower rate.",
+      "findingId": "publication-bias-positive-results"
+    },
+    "watchFor": "A literature where nearly every study reports a positive result.",
+    "counter": "Registered Reports, preregistration and funnel-plot checks of meta-analyses.",
+    "origin": "The file-drawer problem is credited to Rosenthal (1979).",
+    "related": [
+      "registered-reports",
+      "meta-analysis",
+      "questionable-research-practices",
+      "winners-curse"
+    ],
+    "seeAlso": [
+      "funnel plot"
+    ],
+    "lessons": [
+      "00-orientation/w1-l3-reading-a-paper",
+      "00-orientation/w2-l3-replication-crisis-open-science"
+    ]
+  },
+  {
+    "id": "questionable-research-practices",
+    "name": "Questionable research practices",
+    "aka": [
+      "QRPs"
+    ],
+    "kind": "technique",
+    "category": "research-methods",
+    "oneLine": "Analysis or reporting choices that inflate false positives without being outright fraud.",
+    "explanation": "Questionable research practices, or QRPs, are choices that inflate false positives. The course names p-hacking, HARKing and publication bias, and notes that low power makes everything worse. Ioannidis (2005) showed in a model how these push the share of false findings up. Smaldino and McElreath (2016) modelled how rewards for publishing can lead to a steady decline in methodological quality even when no one intends to cheat. Fraud exists but is rare. The crisis is mostly about incentives, flexibility and low power.",
+    "example": "Stopping data collection the moment a result becomes significant.",
+    "evidence": {
+      "status": "replicated",
+      "note": "Surveys across fields find QRPs are widespread.",
+      "findingId": "questionable-research-practices"
+    },
+    "watchFor": "Rewards that favour novel, significant results over careful ones.",
+    "counter": "Preregistration, Registered Reports, larger samples, open data and multi-lab work.",
+    "origin": "Modelled by Smaldino and McElreath (2016).",
+    "related": [
+      "p-hacking",
+      "harking",
+      "publication-bias",
+      "garden-of-forking-paths"
+    ],
+    "seeAlso": [
+      "research misconduct"
+    ],
+    "lessons": [
+      "00-orientation/w2-l3-replication-crisis-open-science"
+    ]
+  },
+  {
+    "id": "ioannidis-argument",
+    "name": "Why most published research findings are false",
+    "aka": [
+      "Ioannidis 2005"
+    ],
+    "kind": "theory",
+    "category": "research-methods",
+    "oneLine": "A theoretical argument that when studies are small and bias exists, a claimed finding is more likely false than true.",
+    "explanation": "Ioannidis (2005) argued, using a model, that when studies are small, effects are small, many relationships are tested and bias exists, a claimed research finding is more likely to be false than true. It is a model, not an experiment, and critics argue its assumptions are strong. Later large replication projects gave empirical support to the general worry, but the library does not record a direct test of the model itself.",
+    "example": "If a field tests thousands of unlikely ideas with small samples, many of its 'significant' results will be false positives.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "It is a theoretical model. The library says later large replication projects supported the general worry."
+    },
+    "watchFor": "Fields with small samples, flexible analyses and strong pressure to publish.",
+    "origin": "John Ioannidis, 2005.",
+    "related": [
+      "questionable-research-practices",
+      "statistical-power",
+      "publication-bias"
+    ],
+    "seeAlso": [
+      "replication crisis"
+    ],
+    "lessons": [
+      "00-orientation/w1-l3-reading-a-paper",
+      "00-orientation/w2-l3-replication-crisis-open-science"
+    ]
+  },
+  {
+    "id": "replication",
+    "name": "Replication",
+    "aka": [
+      "direct replication",
+      "conceptual replication",
+      "reproducibility versus replicability",
+      "Many Labs",
+      "replication crisis"
+    ],
+    "kind": "principle",
+    "category": "research-methods",
+    "oneLine": "Repeating a study to see whether the result holds; the big replication projects found many classic results shrank or failed.",
+    "explanation": "A direct replication copies the original methods closely. A conceptual replication tests the same idea with different methods. Reproducibility means re-running the original analysis on the original data, while replicability means new data give the same result. The Open Science Collaboration (2015) ran 100 replications: 97% of originals were significant versus 36% of replications, with effect sizes about half. Many Labs 1 found 10 of 13 effects replicated. Many Labs 2 found 54% replicated, with median d falling from 0.60 to 0.15. Camerer and colleagues (2018) found 13 of 21 (62%). Gilbert and colleagues argued the OSC estimate was too pessimistic, and the OSC authors disputed this. A failed replication lowers confidence but does not prove the original wrong.",
+    "example": "A lab repeats a famous experiment with a much larger sample and finds an effect about half the size.",
+    "evidence": {
+      "status": "mixed",
+      "note": "Roughly one-third to two-thirds of tested findings replicated depending on the sample, and effect sizes shrank by about half.",
+      "findingId": "osc-2015-overall"
+    },
+    "watchFor": "Claims that all of psychology failed to replicate, or that one failed replication kills an effect. Both are overstated.",
+    "origin": "Open Science Collaboration, 2015.",
+    "related": [
+      "preregistration",
+      "p-hacking",
+      "questionable-research-practices",
+      "ego-depletion",
+      "precognition-claim"
+    ],
+    "seeAlso": [
+      "Many Labs 2",
+      "crisis in social psychology"
+    ],
+    "lessons": [
+      "00-orientation/w2-l3-replication-crisis-open-science"
+    ]
+  },
+  {
+    "id": "preregistration",
+    "name": "Preregistration",
+    "aka": [
+      "open science",
+      "open data and materials",
+      "open practices badges"
+    ],
+    "kind": "technique",
+    "category": "research-methods",
+    "oneLine": "Writing and time-stamping your hypotheses and analysis plan before collecting data.",
+    "explanation": "Preregistration means writing and time-stamping the hypotheses, design and analysis plan before collecting data, so planned and exploratory analyses can be told apart. It belongs to a wider set of repairs called open science: sharing data, code and materials, using larger samples, power analysis and multi-lab collaboration. In one journal, badges for open practices raised the share of articles reporting open data from under 3% to 23%, and 39% in the first half of 2015. Preregistration does not guarantee a true result: it makes the evidence easier to judge, but does not fix a weak design.",
+    "example": "Before running a study, you post a three-sentence plan stating your hypothesis, why you chose your sample size and your main analysis.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "Open data badges raised data sharing in one journal. The library lists how much preregistration improves findings in practice as an open question."
+    },
+    "counter": "This is itself a counter to p-hacking and HARKing.",
+    "origin": "Case made in Nosek and colleagues (2018).",
+    "related": [
+      "registered-reports",
+      "p-hacking",
+      "harking",
+      "garden-of-forking-paths"
+    ],
+    "seeAlso": [
+      "open science framework"
+    ],
+    "lessons": [
+      "00-orientation/w2-l3-replication-crisis-open-science"
+    ]
+  },
+  {
+    "id": "registered-reports",
+    "name": "Registered Reports",
+    "aka": [],
+    "kind": "technique",
+    "category": "research-methods",
+    "oneLine": "A publishing format where a journal accepts a paper on the strength of its question and method before the results exist.",
+    "explanation": "In a Registered Report, a journal decides to publish a paper based on its question and method, before results exist. This removes the pressure to produce a significant result. One comparison found 44% positive results in Registered Reports against 96% in a random sample of standard papers, a sign of how much publication bias shapes the standard literature. The library lists the burden on researchers as an open question.",
+    "example": "A team submits a study design to a journal, gets accepted in principle, and the paper is published whatever the data show.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The 96% versus 44% comparison is a single study whose direction is consistent with publication bias. The library records no replication test."
+    },
+    "origin": "Compared with standard papers by Scheel, Schijen and Lakens (2021).",
+    "related": [
+      "preregistration",
+      "publication-bias",
+      "p-hacking"
+    ],
+    "seeAlso": [
+      "open science"
+    ],
+    "lessons": [
+      "00-orientation/w1-l3-reading-a-paper",
+      "00-orientation/w2-l3-replication-crisis-open-science"
+    ]
+  },
+  {
+    "id": "ego-depletion",
+    "name": "Ego depletion",
+    "aka": [
+      "willpower as a limited resource"
+    ],
+    "kind": "effect",
+    "category": "emotion-motivation",
+    "oneLine": "The idea that self-control draws on a limited resource that a first hard task uses up.",
+    "explanation": "Ego depletion is the claim that self-control draws on a limited resource, so a first hard self-control task leaves you worse at a second. Hagger and colleagues (2016) ran a preregistered replication in 23 labs (2,141 participants) and found a combined effect of d = 0.04, with an interval of -0.07 to 0.15 that includes zero. A later 36-lab test (Vohs 2021, about 3,500 participants) also found a near-zero effect. Proponents argue the paradigms used were a poor test, so authors and critics still disagree about what this shows.",
+    "example": "The idea that after resisting biscuits all afternoon you will give in more easily to the next temptation.",
+    "evidence": {
+      "status": "failed",
+      "note": "Two large preregistered multi-lab studies found almost no sign of the classic effect, though whether depletion exists in any form is still argued.",
+      "findingId": "ego-depletion"
+    },
+    "related": [
+      "replication",
+      "elderly-priming-effect",
+      "power-posing"
+    ],
+    "seeAlso": [
+      "glucose and willpower",
+      "self-control"
+    ],
+    "lessons": [
+      "00-orientation/w2-l3-replication-crisis-open-science"
+    ]
+  },
+  {
+    "id": "precognition-claim",
+    "name": "Bem's precognition experiments",
+    "aka": [
+      "Feeling the Future",
+      "anticipation of future events"
+    ],
+    "kind": "effect",
+    "category": "research-methods",
+    "oneLine": "A 2011 paper claiming people can sense the future, which became a catalyst for psychology's reform movement.",
+    "explanation": "In 2011 a respected journal published nine experiments, with more than 1,000 participants, claiming evidence that people anticipate future events (mean d = 0.22). The experiments used standard methods and standard statistics, so the question became what that said about everything else those methods had proved. Seven replications of two of the experiments (N = 3,289) found a combined d = 0.04, no different from zero, and a Bayesian reanalysis found weak to non-existent evidence. Wagenmakers and colleagues argued the episode exposed flaws in how psychologists analyse data, not that precognition is real.",
+    "example": "A participant guesses which curtain hides a picture before the computer has chosen, and a small excess of correct guesses is reported.",
+    "evidence": {
+      "status": "failed",
+      "note": "Seven large replications found no evidence of precognition.",
+      "findingId": "bem-precognition"
+    },
+    "origin": "Bem, 2011.",
+    "related": [
+      "p-hacking",
+      "replication",
+      "questionable-research-practices"
+    ],
+    "seeAlso": [
+      "false-positive psychology"
+    ],
+    "lessons": [
+      "00-orientation/w2-l3-replication-crisis-open-science"
+    ]
+  },
+  {
+    "id": "elderly-priming-effect",
+    "name": "Elderly-words priming (slower walking)",
+    "aka": [
+      "Bargh, Chen and Burrows",
+      "behavioural priming of old age"
+    ],
+    "kind": "effect",
+    "category": "attention-perception",
+    "oneLine": "The classic claim that reading words about old age makes people walk more slowly, which did not hold up with timed measurement.",
+    "explanation": "In the original study (Bargh, Chen and Burrows 1996, about 30 people per study) people exposed to words about old age were reported to walk more slowly afterwards. Doyen and colleagues (2012) repeated it with a larger sample (120 Belgian undergraduates) and automatic timing, and found no effect. In a second experiment, a walking-speed effect appeared only when the experimenters had been led to expect it. The original effect looks like experimenter expectation, not automatic priming. The original authors disputed the replication.",
+    "example": "Unscrambling sentences full of words like 'wrinkle' and 'bingo' before walking down a hallway.",
+    "evidence": {
+      "status": "failed",
+      "note": "Sensor-timed replication found no effect, and the result looks like experimenter expectation.",
+      "findingId": "bargh1996-elderly-priming"
+    },
+    "origin": "Bargh, Chen and Burrows (1996); replication attempt by Doyen and colleagues (2012).",
+    "related": [
+      "replication",
+      "ego-depletion",
+      "flag-priming",
+      "currency-priming"
+    ],
+    "seeAlso": [
+      "priming",
+      "demand characteristics"
+    ],
+    "lessons": [
+      "00-orientation/w2-l3-replication-crisis-open-science"
+    ]
+  },
+  {
+    "id": "flag-priming",
+    "name": "Flag priming",
+    "aka": [
+      "subtle flag exposure and political attitudes"
+    ],
+    "kind": "effect",
+    "category": "persuasion-manipulation",
+    "oneLine": "The claim that a subtle exposure to a flag shifts people toward conservative views, which Many Labs 1 did not find.",
+    "explanation": "Flag priming is the claim that subtle exposure to a national flag nudges political attitudes in a more conservative direction. In Many Labs 1, a project that replicated 13 effects across 36 samples with 6,344 participants, it was one of the two effects that did not replicate. The original claim of long-term political shifts from one subtle cue is not supported.",
+    "example": "A small flag in the corner of a questionnaire supposedly changing how you answer political questions.",
+    "evidence": {
+      "status": "failed",
+      "note": "Many Labs 1 found no effect of flag exposure on political attitudes.",
+      "findingId": "flag-priming"
+    },
+    "related": [
+      "currency-priming",
+      "elderly-priming-effect",
+      "replication"
+    ],
+    "seeAlso": [
+      "priming"
+    ],
+    "lessons": [
+      "00-orientation/w2-l3-replication-crisis-open-science"
+    ]
+  },
+  {
+    "id": "currency-priming",
+    "name": "Currency priming",
+    "aka": [
+      "money priming and system justification"
+    ],
+    "kind": "effect",
+    "category": "persuasion-manipulation",
+    "oneLine": "The claim that glimpsing money images makes people defend the existing social system, which Many Labs 1 did not find.",
+    "explanation": "Currency priming is the claim that seeing images of money makes people more system-justifying, meaning more likely to defend the current social and economic order. In Many Labs 1 it was one of the two effects that did not replicate. The library's finding describes it as one of the clearest failures among the social priming studies.",
+    "example": "Looking at a picture of banknotes and then supposedly becoming more favourable to free markets.",
+    "evidence": {
+      "status": "failed",
+      "note": "Many Labs 1 found no sign that glimpsing money shifts attitudes toward free markets.",
+      "findingId": "currency-priming"
+    },
+    "related": [
+      "flag-priming",
+      "elderly-priming-effect",
+      "replication"
+    ],
+    "seeAlso": [
+      "priming",
+      "money priming self-reliance"
+    ],
+    "lessons": [
+      "00-orientation/w2-l3-replication-crisis-open-science"
+    ]
+  },
+  {
+    "id": "metabo-psychiatric-model",
+    "name": "Metabo-psychiatric model of anorexia",
+    "aka": [
+      "metabolic component of anorexia"
+    ],
+    "kind": "theory",
+    "category": "mental-health",
+    "oneLine": "The proposal that anorexia has both psychiatric and metabolic genetic roots, not psychiatric ones alone.",
+    "explanation": "A genome-wide study of 16,992 cases and 55,525 controls found eight risk loci for anorexia nervosa. It also found genetic correlations with other psychiatric disorders and with metabolic, lipid and physical-activity traits. The authors proposed a metabo-psychiatric reconception of anorexia. It is a proposal, not a settled view, and the library lists it as an open question. This is educational information, not clinical advice.",
+    "example": "Genetic overlap with both mood-related and body-weight-related traits suggests more than one kind of cause.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "A single large consortium study. The library records no replication test, and individual loci are expected to be checked in larger samples."
+    },
+    "origin": "Watson and colleagues, 2019.",
+    "related": [
+      "heritability",
+      "family-based-treatment"
+    ],
+    "seeAlso": [
+      "gene-by-environment",
+      "polygenic risk"
+    ],
+    "lessons": [
+      "13-additional-topics/w1-l1-eating-disorders"
+    ]
+  },
+  {
+    "id": "heritability",
+    "name": "Heritability",
+    "aka": [
+      "twin heritability"
+    ],
+    "kind": "principle",
+    "category": "brain-body",
+    "oneLine": "A number describing how much of the variation between people in a population goes with genetic differences, not how genetic one person's trait is.",
+    "explanation": "Heritability describes variation in a population, not a person's destiny. For anorexia nervosa, twin studies put heritability at 50 to 60%, as cited in one genetics paper's abstract. That means 50 to 60% of the variation between people in that population is associated with genetic differences. It does not mean 50 to 60% of any one person's illness is genetic, that one gene causes it, or that it cannot be treated. Culture, dieting, peer and media pressure, and sport context also matter. This is educational information, not clinical advice.",
+    "example": "A trait that is 50% heritable in a population does not mean half of your own trait comes from genes.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The library's row says genes account for about half of variation across behavioural traits in twin data, but this does not mean traits are fixed.",
+      "findingId": "twin-heritability"
+    },
+    "watchFor": "Reading heritability as fixed destiny or as a share inside one person.",
+    "related": [
+      "metabo-psychiatric-model"
+    ],
+    "seeAlso": [
+      "behavioural genetics",
+      "twin studies",
+      "gene-environment interaction"
+    ],
+    "lessons": [
+      "13-additional-topics/w1-l1-eating-disorders"
+    ]
+  },
+  {
+    "id": "family-based-treatment",
+    "name": "Family-based treatment",
+    "aka": [
+      "FBT"
+    ],
+    "kind": "technique",
+    "category": "mental-health",
+    "oneLine": "A therapy for adolescent anorexia that involves the whole family, described as the leading evidence-based approach but with recovery rates of only about 40%.",
+    "explanation": "Family-based treatment, or FBT, is described in the library as the leading evidence-based approach for adolescent anorexia nervosa, but a 2024 trial's authors state that recovery rates are only about 40%. In that trial, 107 families took part and 69 early non-responders were randomised. Adding intensive parental coaching did not improve outcomes overall, and early weight gain of 2.4 kg by session 4 again predicted remission. How to raise recovery above about 40% is an open question, and the library states no numbers for adult anorexia. This is educational information, not clinical advice.",
+    "example": "Parents take an active role in helping a teenager restore eating and weight, guided by a therapist.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library records one 2024 trial that was partly negative for the add-on, and no replication test of FBT itself."
+    },
+    "related": [
+      "cognitive-behavioural-therapy",
+      "metabo-psychiatric-model"
+    ],
+    "seeAlso": [
+      "anorexia nervosa treatment",
+      "early response"
+    ],
+    "lessons": [
+      "13-additional-topics/w1-l1-eating-disorders"
+    ]
+  },
+  {
+    "id": "cognitive-behavioural-therapy",
+    "name": "Cognitive behavioural therapy (CBT)",
+    "aka": [
+      "CBT",
+      "CBT for bulimia and binge eating"
+    ],
+    "kind": "technique",
+    "category": "mental-health",
+    "oneLine": "A talking therapy that is the best-supported psychotherapy in guidelines for bulimia and binge eating, though why it works is debated.",
+    "explanation": "For bulimia and binge-eating disorder, cognitive behavioural therapy is the best-supported psychotherapy in guidelines. Yet a meta-analysis of 53 studies (77 comparisons) found little support that CBT's specific techniques beat other bona fide therapies, a result contested by CBT proponents. In everyday clinics, a 27-study meta-analysis found 42.1% of CBT completers (34.6% intention-to-treat) achieved binge-purge abstinence, similar to trial results. Whether specific techniques or common factors matter is an open question. This is educational information, not clinical advice.",
+    "example": "Research summaries compare how many people stop binge-purge behaviours after a course of CBT.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The library row says CBT shows consistent benefits across many disorders, though effects shrink in higher-quality trials.",
+      "findingId": "cbt-efficacy"
+    },
+    "related": [
+      "common-factors-theory",
+      "family-based-treatment"
+    ],
+    "seeAlso": [
+      "CBT",
+      "psychotherapy outcome research"
+    ],
+    "lessons": [
+      "13-additional-topics/w1-l1-eating-disorders"
+    ]
+  },
+  {
+    "id": "common-factors-theory",
+    "name": "Common factors versus specific techniques",
+    "aka": [
+      "dodo bird verdict"
+    ],
+    "kind": "theory",
+    "category": "mental-health",
+    "oneLine": "The argument that benefits of therapy come from features shared by all good therapies, not from one therapy's special techniques.",
+    "explanation": "The library raises the question of whether the specific techniques of a therapy matter, or whether features common to all bona fide therapies do the work. A 2013 meta-analysis of 77 comparisons (Spielmans) found little support that CBT's specific techniques beat other genuine therapies for eating disorders. CBT proponents contest this, so the issue is unsettled. This is educational information, not clinical advice.",
+    "example": "Two different therapies give similar results, which could point to shared ingredients such as the therapeutic relationship.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library describes a contested meta-analysis, not a replication test. The question is listed as open."
+    },
+    "origin": "Spielmans and colleagues, 2013 (as the library describes the debate).",
+    "related": [
+      "cognitive-behavioural-therapy",
+      "family-based-treatment"
+    ],
+    "seeAlso": [
+      "therapeutic alliance"
+    ],
+    "lessons": [
+      "13-additional-topics/w1-l1-eating-disorders"
+    ]
+  }
+]

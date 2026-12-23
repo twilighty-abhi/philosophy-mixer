@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "In Cohen and colleagues' 1991 cold experiment, what happened as volunteers' psychological stress increased?",
+      "options": [
+        "Infection and clinical colds both became more likely, step by step",
+        "Stress made no difference once people were exposed to a virus",
+        "Stressed people caught fewer colds because their immune systems were on alert",
+        "Only people given salt water developed colds"
+      ],
+      "answer": 0,
+      "explain": "Infection rose from about 74% to about 90% and clinical colds from about 27% to about 47% as stress increased, a dose-response pattern that held after controlling for age, sex, season and antibodies."
+    },
+    {
+      "id": "q2",
+      "q": "In the research on work and heart disease, what does 'job strain' mean?",
+      "options": [
+        "Working long hours",
+        "Physically demanding work",
+        "High demands combined with low control",
+        "Low pay combined with job insecurity"
+      ],
+      "answer": 2,
+      "explain": "Job strain is the combination of high demands and little control over how to meet them. In a pooled analysis of 197,473 people it was linked to a modest rise in coronary heart disease (hazard ratio 1.23)."
+    },
+    {
+      "id": "q3",
+      "q": "Why is it hard to draw strong causal conclusions from the ACE study?",
+      "options": [
+        "Its sample was too small to find anything",
+        "It found no relationship between childhood adversity and adult health",
+        "It only studied children",
+        "Adults reported their own childhood adversity looking back, and adversity often comes bundled with other disadvantages"
+      ],
+      "answer": 3,
+      "explain": "The study is large (9,508 respondents) and found a clear graded relationship. But it is retrospective and self-reported, so memory errors and other bundled disadvantages make the causal strength uncertain."
+    },
+    {
+      "id": "q4",
+      "q": "What does resilience research by Bonanno suggest about people who go through loss or trauma?",
+      "options": [
+        "Most develop lasting distress",
+        "Most show stable, healthy functioning",
+        "Resilience is a fixed trait present from birth",
+        "Trauma has no effect on anyone"
+      ],
+      "answer": 1,
+      "explain": "Bonanno argued that resilience is the common outcome, not the exception. That does not mean trauma never harms people, only that lasting distress is not the typical path."
+    },
+    {
+      "id": "q5",
+      "q": "A survey found that people who had a lot of stress and believed it harmed their health had a 43% higher risk of premature death. What is the best interpretation?",
+      "options": [
+        "Believing stress is harmful causes early death",
+        "The belief and the outcome are linked, but people whose health is already suffering may be the ones who say stress harms them",
+        "Stress itself has no effect on health",
+        "Everyone should avoid thinking about stress"
+      ],
+      "answer": 1,
+      "explain": "The data are correlational. The link could run the other way: poor health may lead people to believe stress is affecting them. An experiment would be needed to show the belief itself does harm."
+    }
+  ],
+  "written": {
+    "prompt": "A friend says: \"Stress is what makes people sick. If you stay positive about it, it can't hurt you.\" In four or five sentences, say what the evidence supports and what it does not.",
+    "guidance": "A good answer says there is real evidence that stress affects health, such as the dose-response cold experiment, the chronic-stress immune findings and the modest job-strain link to heart disease; that the effects are modest and mix with many other causes, so stress alone rarely explains illness; that the mindset findings are interesting but not well established, and the survey linking beliefs to death is correlational; and that features such as lack of control, unpredictability and social evaluation matter more than the mere presence of stress."
+  },
+  "cards": [
+    { "id": "c1", "front": "According to Segerstrom and Miller's meta-analysis, what do chronic stressors do to immunity?", "back": "They suppress both cellular and humoral immunity (brief stressors like exams suppress cellular immunity only)." },
+    { "id": "c2", "front": "What is glucocorticoid receptor resistance?", "back": "A proposed mechanism in which chronic stress makes immune cells less sensitive to cortisol, so inflammation is less well controlled." },
+    { "id": "c3", "front": "What is job strain, and how big was its link to heart disease in the 13-cohort analysis?", "back": "High demands with low control. Hazard ratio 1.23 (95% CI 1.10 to 1.37): a modest increase." },
+    { "id": "c4", "front": "What did the Whitehall II study show?", "back": "A social gradient: health got worse step by step with lower employment grade among British civil servants, all of whom had jobs and health care." },
+    { "id": "c5", "front": "What is an ACE?", "back": "An adverse childhood experience, such as abuse or household dysfunction. More ACEs went with higher adult health risks." },
+    { "id": "c6", "front": "What is appraisal, in Lazarus's sense?", "back": "A person's judgement of whether the demands on them exceed their resources." },
+    { "id": "c7", "front": "Name four features that make a stressor more harmful.", "back": "Lack of control, unpredictability, no outlet, little social support (and social-evaluative threat)." },
+    { "id": "c8", "front": "What is the U-shaped adversity claim (Seery and colleagues 2010)?", "back": "Some lifetime adversity was linked to better wellbeing than none or a lot. Correlational and questioned." },
+    { "id": "c9", "front": "What does a dose-response pattern mean?", "back": "More of the cause goes with more of the effect, step by step." }
+  ],
+  "reflection": "Think of the most stressful period in your life so far. Which of the harmful features (no control, unpredictability, no outlet, little support, being judged) were present? What, looking back, helped you through it?",
+  "deeper": [
+    { "kind": "Paper", "title": "Cohen, Tyrrell and Smith (1991), Psychological stress and susceptibility to the common cold", "url": "https://doi.org/10.1056/NEJM199108293250903", "why": "The classic virus-challenge experiment linking stress to colds." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 14: Stress, lifestyle, and health", "url": "https://openstax.org/books/psychology-2e/pages/14-introduction", "why": "A free, beginner-level textbook chapter on stress and health." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC, Stress", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/stress/", "why": "An introductory psychology lecture on stress." }
+  ]
+}

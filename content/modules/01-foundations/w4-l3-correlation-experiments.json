@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Towns with more cafés have more burglaries. Both rise with the number of people living there. In this example, population size is:",
+      "options": [
+        "The dependent variable",
+        "A case of reverse causation",
+        "A confound: a third variable that causes both",
+        "Proof that cafés attract burglars"
+      ],
+      "answer": 2,
+      "explain": "Population drives both the number of cafés and the number of burglaries, so they correlate without one causing the other. That third variable is a confound."
+    },
+    {
+      "id": "q2",
+      "q": "Why can a well-run randomised experiment support a causal claim when a correlational study cannot?",
+      "options": [
+        "Because experiments use larger samples",
+        "Because chance decides who gets the treatment, so the groups are alike on average in everything else, including things nobody measured",
+        "Because experiments measure more variables",
+        "Because experiments always take place in laboratories"
+      ],
+      "answer": 1,
+      "explain": "Random assignment breaks the link between the treatment and every other characteristic of the participants. On average the only systematic difference left is the treatment itself."
+    },
+    {
+      "id": "q3",
+      "q": "In the Berkeley admissions data, men were admitted at a higher rate overall, yet few departments favoured men. What explains this?",
+      "options": [
+        "Women applied more often to departments that were hard for anyone to get into",
+        "The overall numbers were miscounted",
+        "Men were better qualified in every department",
+        "Departments admitted applicants at random"
+      ],
+      "answer": 0,
+      "explain": "This is Simpson's paradox. Where people applied drove the pooled difference. Department by department, about as many favoured women as men, and analysed correctly there was a small bias in favour of women."
+    },
+    {
+      "id": "q4",
+      "q": "What does Anscombe's quartet show?",
+      "options": [
+        "Correlations above 0.8 always reflect a straight-line relationship",
+        "Graphs are less reliable than summary statistics",
+        "Four datasets with the same averages, spread and correlation can have completely different shapes",
+        "Small datasets always give a correlation of zero"
+      ],
+      "answer": 2,
+      "explain": "All four sets share the same summary numbers, including a correlation of about 0.82, but one is a line, one a curve, and two are shaped by single outliers. Only a plot reveals this."
+    },
+    {
+      "id": "q5",
+      "q": "A study randomly assigns 60 students from one university to two study methods. Which statement is fair?",
+      "options": [
+        "It has strong external validity because of random assignment",
+        "It can support a causal claim about these students, but generalising to other people is a separate, weaker step",
+        "It cannot say anything about cause because it is not a random sample",
+        "It has no validity of any kind"
+      ],
+      "answer": 1,
+      "explain": "Random assignment supports internal validity (cause). Who got into the study, here students at one university, limits external validity (generalisation)."
+    }
+  ],
+  "written": {
+    "prompt": "A study finds that people who exercise more report being happier. Give three possible explanations other than \"exercise causes happiness\", and describe an experiment that could help decide between them.",
+    "guidance": "A good answer names reverse causation (happier people have more energy to exercise), a confound (for example good health, free time or income causing both) and chance (especially if the sample is small or many links were tested). It then describes randomly assigning people to an exercise programme or to a comparison group, measuring happiness in both afterwards, and explains that random assignment makes the groups alike on average in health, income and mood at the start, so a difference afterwards points to exercise."
+  },
+  "cards": [
+    { "id": "c1", "front": "What does the correlation coefficient r measure?", "back": "The strength and direction of a straight-line relationship, from -1 through 0 to +1." },
+    { "id": "c2", "front": "Three explanations for a correlation between A and B (besides chance)?", "back": "A causes B; B causes A (reverse causation); a third variable causes both (confounding)." },
+    { "id": "c3", "front": "What is Anscombe's quartet?", "back": "Four datasets of 11 points with the same averages, spread and correlation (about 0.82) but very different shapes. Always plot the data." },
+    { "id": "c4", "front": "What is Simpson's paradox?", "back": "A pattern in pooled data reverses or vanishes within each subgroup, because of how the groups are made up." },
+    { "id": "c5", "front": "What does random assignment do?", "back": "Uses chance to decide who gets which condition, so groups are alike on average in everything except the treatment." },
+    { "id": "c6", "front": "Random sampling versus random assignment?", "back": "Sampling decides who is in the study (supports generalising: external validity). Assignment decides who gets which condition (supports cause: internal validity)." },
+    { "id": "c7", "front": "Why can adjusting for more variables make an analysis worse?", "back": "Adjusting for the wrong variable can create bias that was not there. A causal diagram helps decide what to adjust for (Rohrer 2018)." },
+    { "id": "c8", "front": "Name four of Hill's nine viewpoints.", "back": "Any four of: strength, consistency, specificity, temporality, biological gradient, plausibility, coherence, experiment, analogy." },
+    { "id": "c9", "front": "Does random assignment guarantee identical groups?", "back": "No. It makes them alike on average. Small studies can still be unbalanced by chance." }
+  ],
+  "reflection": "Think of a habit you believe makes your life better, such as morning coffee, a walk or a particular app. Is your evidence a correlation? What confound or reverse-causation story could also explain what you have noticed, and how could you test it on yourself?",
+  "deeper": [
+    { "kind": "Paper", "title": "Rohrer (2018), Thinking clearly about correlations and causation", "url": "https://doi.org/10.1177/2515245917745629", "why": "A clear tutorial on causal diagrams and on when adjusting for a variable helps or hurts." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, section 2.3: Analyzing findings", "url": "https://openstax.org/books/psychology-2e/pages/2-3-analyzing-findings", "why": "A free textbook section on correlation, causation and experiments." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC, Science and Research", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/science-research/", "why": "Covers what makes something an experiment and the difference between descriptive, correlational and experimental research." },
+    { "kind": "Text", "title": "Noba Project, Research designs", "url": "https://nobaproject.com/modules/research-designs", "why": "A free, readable alternative covering the same designs." }
+  ]
+}

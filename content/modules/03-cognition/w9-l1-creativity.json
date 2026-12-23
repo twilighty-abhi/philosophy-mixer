@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Under the standard definition, which of these brick uses best counts as creative?",
+      "options": [
+        "Building a wall",
+        "Eating it as a snack",
+        "Laying it across a puddle as a bridge for ants",
+        "Writing the word \"brick\" on it"
+      ],
+      "answer": 2,
+      "explain": "The definition needs originality and effectiveness together. Building a wall works but is common. Eating a brick is unusual but does not work. The ant bridge is both rare and workable."
+    },
+    {
+      "id": "q2",
+      "q": "Which of these is a convergent thinking task?",
+      "options": [
+        "The Remote Associates Test",
+        "Listing uses for a brick",
+        "Free drawing",
+        "Brainstorming names for a product"
+      ],
+      "answer": 0,
+      "explain": "Each Remote Associates item has one correct linking word (cottage, swiss, cake: cheese), so you converge on a single answer. The others ask for many possible answers, which is divergent thinking."
+    },
+    {
+      "id": "q3",
+      "q": "Why did Silvia and colleagues recommend rating each person's best two ideas instead of adding up originality across all of them?",
+      "options": [
+        "Raters get tired after two ideas",
+        "Adding up across all ideas lets the number of ideas inflate the originality score",
+        "Most people only have two good ideas",
+        "It makes the test shorter"
+      ],
+      "answer": 1,
+      "explain": "Fluency leaks into summed scores: someone with many ordinary ideas can outscore someone with a few excellent ones. Judging only the best two removes that advantage, and gave more reliable and valid scores."
+    },
+    {
+      "id": "q4",
+      "q": "In Baird and colleagues' 2012 experiment, which break improved the uniqueness of later answers?",
+      "options": [
+        "A demanding task",
+        "Rest",
+        "No break",
+        "An undemanding task that let the mind wander, but only for objects already worked on"
+      ],
+      "answer": 3,
+      "explain": "Only the undemanding-task group improved, and only on the repeated objects. There was no benefit on new objects, which is why preparation matters for incubation."
+    },
+    {
+      "id": "q5",
+      "q": "Compared with the same number of people working alone and pooling their ideas, real brainstorming groups produce:",
+      "options": [
+        "More ideas, because people build on each other",
+        "Fewer ideas, and not better ones",
+        "The same number, but better quality",
+        "The same number and quality"
+      ],
+      "answer": 1,
+      "explain": "Mullen, Johnson and Salas (1991) found real groups produced less than nominal groups in both quantity and quality. Production blocking, waiting for a turn to speak, is part of the reason."
+    }
+  ],
+  "written": {
+    "prompt": "Design a short experiment to test whether taking a break helps people solve problems. Describe the groups you would compare, what the break group would do, what you would measure, and what control group you would need.",
+    "guidance": "A good answer gives everyone the same problem and preparation time, then gives one group a break with an easy task and compares it with a group that keeps working without a break (and ideally a group that rests and one that does a demanding task, as Baird and colleagues did). It keeps total time equal across groups, measures something concrete such as the number or uniqueness of solutions, and tests both problems seen before the break and new ones, because the benefit in that study appeared only for problems already worked on. It may note that random assignment and enough participants are needed."
+  },
+  "cards": [
+    { "id": "c1", "front": "What are the two parts of the standard definition of creativity?", "back": "Originality (novel, unusual) and effectiveness (useful, fits the task)." },
+    { "id": "c2", "front": "What is divergent thinking?", "back": "Producing many possible answers to an open question." },
+    { "id": "c3", "front": "What does the Remote Associates Test ask you to do?", "back": "Find one word that links three given words, such as cottage, swiss, cake (cheese)." },
+    { "id": "c4", "front": "What are fluency, flexibility and originality in a divergent-thinking test?", "back": "Number of ideas, number of categories covered, and how rare or novel the ideas are." },
+    { "id": "c5", "front": "What is the Four C model?", "back": "Kaufman and Beghetto's levels of creativity: mini-c, little-c, Pro-c and Big-C." },
+    { "id": "c6", "front": "What is incubation?", "back": "A break from a problem that may help solve it later. In experiments it helps most after real preparation, with an undemanding break." },
+    { "id": "c7", "front": "What is production blocking?", "back": "In a group only one person can speak at a time, so ideas are held, stalled or forgotten while waiting." },
+    { "id": "c8", "front": "What is the threshold hypothesis, and what is its status?", "back": "That intelligence matters for creativity up to about IQ 120, then less. Disputed: Jauk and colleagues (2013) found thresholds only for creative potential; Weiss and colleagues (2020) found none." },
+    { "id": "c9", "front": "What did Kim (2011) report, and why is it disputed?", "back": "Falling Torrance creativity scores since 1990, largest in young children. Critics argue the Torrance Tests lack validity." }
+  ],
+  "reflection": "Think of the last time you needed a new idea, at work, in study or at home. Did you generate alone or in a group, and did you judge ideas while you were still generating them? What would you do differently next time?",
+  "deeper": [
+    { "kind": "Paper", "title": "Sio and Ormerod (2009), Does incubation enhance problem solving? A meta-analytic review", "url": "https://doi.org/10.1037/a0014212", "why": "The main pooled evidence on when breaks help and when they do not." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, 7.4 What are intelligence and creativity?", "url": "https://openstax.org/books/psychology-2e/pages/7-4-what-are-intelligence-and-creativity", "why": "A free textbook section covering creativity alongside intelligence." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, Creativity", "url": "https://plato.stanford.edu/entries/creativity/", "why": "The philosophical side: what it means for something to be creative." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC, Thinking traps: functional fixedness, problem solving and creativity", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/resources/thinking-traps-functional-fixedness-problem-solving-and-creativity", "why": "The closest free lecture found. No free lecture devoted to creativity research was found." }
+  ]
+}

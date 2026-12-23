@@ -1,0 +1,88 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What does access consciousness refer to?",
+      "options": [
+        "What an experience feels like from the inside",
+        "Information being available for reasoning, report and guiding action",
+        "Simply being awake",
+        "A particular region of the brain"
+      ],
+      "answer": 1,
+      "explain": "Access consciousness is about availability for use. What the experience feels like is phenomenal consciousness, and whether the two can come apart is debated."
+    },
+    {
+      "id": "q2",
+      "q": "In binocular rivalry, why is the method useful for studying consciousness?",
+      "options": [
+        "The input to the eyes stays the same while what the person experiences alternates",
+        "It makes people unconscious for short periods",
+        "It measures the integrated information in the eyes",
+        "It removes the need for any brain measurement"
+      ],
+      "answer": 0,
+      "explain": "This is the contrastive method: hold the stimulus fixed and compare moments when one image or the other is experienced. Whatever changes in the brain is a candidate correlate of the experience."
+    },
+    {
+      "id": "q3",
+      "q": "According to global neuronal workspace theory, what makes information conscious?",
+      "options": [
+        "A high value of integrated information, phi",
+        "Feedback loops within sensory areas alone",
+        "A sudden ignition that broadcasts the information across a frontal and parietal network, making it available to many systems",
+        "Activity in the thalamus only"
+      ],
+      "answer": 2,
+      "explain": "The workspace theory equates consciousness with global availability through ignition. Phi belongs to IIT, and feedback within sensory areas is Lamme's recurrent-processing idea."
+    },
+    {
+      "id": "q4",
+      "q": "What did the 2025 Cogitate adversarial test find?",
+      "options": [
+        "Strong support for the workspace theory and none for IIT",
+        "Strong support for IIT and none for the workspace theory",
+        "That neither theory makes testable predictions",
+        "Some predictions of each fitted, and key claims of both were substantially challenged"
+      ],
+      "answer": 3,
+      "explain": "With 256 participants and three brain-measurement methods, the results partly fitted each theory. IIT's sustained posterior synchronisation was not supported, and the workspace theory's offset ignition and rich prefrontal representation were only partly supported."
+    },
+    {
+      "id": "q5",
+      "q": "Of the 54 patients tested by Monti and colleagues (2010), what was true of the 5 who could change their brain activity on request?",
+      "options": [
+        "All five showed clear signs of awareness at the bedside",
+        "In two of them, no voluntary behaviour could be detected at the bedside",
+        "None could use the method to communicate",
+        "They had all been correctly diagnosed beforehand"
+      ],
+      "answer": 1,
+      "explain": "Three of the five then showed some sign of awareness on bedside testing, but two showed no detectable voluntary behaviour. One patient used the method to answer yes-or-no questions."
+    }
+  ],
+  "written": {
+    "prompt": "Explain why a patient's brain activity when asked to \"imagine playing tennis\" counts as evidence of awareness, and give at least one reason to be cautious about that conclusion.",
+    "guidance": "A good answer explains that the activity follows a spoken instruction and resembles that of healthy volunteers doing the same task, which is hard to explain without the patient understanding and choosing to comply. It notes that Monti and colleagues found the same in 5 of 54 patients, and that one could answer yes-or-no questions this way. For caution it says that interpreting a brain response as awareness is an inference, not a report of experience; that a negative result does not show absence of awareness, since a patient may be unable to cooperate; and it may mention that report-free measures such as PCI offer another line of evidence."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the difference between access and phenomenal consciousness?", "back": "Access: information available for reasoning, report and action. Phenomenal: what the experience is like from the inside." },
+    { "id": "c2", "front": "What is the contrastive method?", "back": "Comparing moments when the same stimulus is consciously perceived with moments when it is not, and asking what differs in the brain." },
+    { "id": "c3", "front": "What is a neural correlate of consciousness (NCC)?", "back": "The minimal neural mechanism jointly sufficient for a specific conscious experience (Koch and colleagues 2016)." },
+    { "id": "c4", "front": "What is the attentional blink?", "back": "Missing a second target in a fast stream when it comes shortly after a first target." },
+    { "id": "c5", "front": "What is \"ignition\" in global workspace theory?", "back": "A sudden, self-sustaining, widespread activation, about a third of a second after a stimulus, that makes its information globally available." },
+    { "id": "c6", "front": "What does integrated information theory claim?", "back": "Consciousness corresponds to the amount and structure of integrated cause-effect information in a system, measured as phi." },
+    { "id": "c7", "front": "What is an adversarial collaboration?", "back": "Rival theorists agree in advance on predictions that would count against each theory, then test them together." },
+    { "id": "c8", "front": "What is the report confound?", "back": "Brain activity linked to seeing something may really reflect the act of reporting it." },
+    { "id": "c9", "front": "What is PCI?", "back": "The perturbational complexity index: the complexity of the EEG response to a magnetic pulse, used to judge level of consciousness without needing a report." }
+  ],
+  "reflection": "Right now you are aware of these words, but probably were not aware of the feeling of your feet until this sentence. What changed? Which of the three theories in this lesson do you find most natural for describing that shift, and what evidence would change your mind?",
+  "deeper": [
+    { "kind": "Paper", "title": "Melloni and colleagues (2021), Making the hard problem of consciousness easier", "url": "https://doi.org/10.1126/science.abj3259", "why": "A short explanation of how adversarial collaborations work." },
+    { "kind": "Book", "title": "Dehaene (2014), Consciousness and the Brain", "url": "https://openlibrary.org/works/OL19363118W", "why": "The global workspace view, written for general readers by one of its authors." },
+    { "kind": "Book", "title": "Seth (2021), Being You: A New Science of Consciousness", "url": "https://openlibrary.org/works/OL25224018W", "why": "A readable account from a different angle." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, Consciousness and neuroscience", "url": "https://plato.stanford.edu/entries/consciousness-neuroscience/", "why": "Free, careful coverage of methods and neural correlates." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC, Consciousness session", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/consciousness/", "why": "A university lecture session on consciousness. Whether it covers the workspace theory, IIT or the 2025 test was not checked." },
+    { "kind": "Video", "title": "Crash Course Psychology 8, Consciousness", "url": "https://thecrashcourse.com/courses/consciousness-crash-course-psychology-8/", "why": "A lighter introduction." }
+  ]
+}

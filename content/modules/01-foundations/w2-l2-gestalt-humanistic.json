@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What does the phi phenomenon show?",
+      "options": [
+        "Lights flashing in turn are always seen as two separate lights",
+        "Motion can be seen when nothing in the stimulus is moving",
+        "Attention can only hold one light at a time",
+        "Colour is perceived before shape"
+      ],
+      "answer": 1,
+      "explain": "Two lights flashing one after the other can be seen as a single moving light. The movement is added by the visual system, which is the Gestalt point."
+    },
+    {
+      "id": "q2",
+      "q": "Dots are evenly coloured, but each row's dots are much closer to each other than to the dots in the next row. You see rows. Which grouping law explains it?",
+      "options": [
+        "Similarity",
+        "Closure",
+        "Common fate",
+        "Proximity"
+      ],
+      "answer": 3,
+      "explain": "Nothing differs in colour or movement, and there are no gaps to fill. The dots that are near each other are grouped: proximity."
+    },
+    {
+      "id": "q3",
+      "q": "What did Tay and Diener (2011) find when they tested Maslow's ideas in 123 countries?",
+      "options": [
+        "Needs must be met strictly in Maslow's order everywhere",
+        "Meeting needs went with wellbeing across regions, but there was no strict ladder",
+        "Needs had nothing to do with wellbeing once income was counted",
+        "Only Western countries showed any link between needs and wellbeing"
+      ],
+      "answer": 1,
+      "explain": "Need fulfilment was linked with wellbeing everywhere, largely regardless of whether other needs were met, and with income taken into account. The order of basic and safety needs varied by country."
+    },
+    {
+      "id": "q4",
+      "q": "Which statement about Maslow's 1943 paper is accurate?",
+      "options": [
+        "It included the famous pyramid diagram",
+        "It said each level must be fully satisfied before the next matters",
+        "It allowed people to be partly satisfied at every level at once, and noted exceptions to the order",
+        "It was based on a survey of thousands of people"
+      ],
+      "answer": 2,
+      "explain": "Maslow described partial satisfaction at every level, gave illustrative figures such as 85 per cent and 70 per cent, and noted exceptions. The pyramid came from later management textbooks."
+    },
+    {
+      "id": "q5",
+      "q": "What is the main criticism of the Gestalt grouping laws today?",
+      "options": [
+        "They cannot be demonstrated",
+        "They describe what happens well but do not explain why it happens",
+        "They only apply to sounds",
+        "They were invented by behaviourists"
+      ],
+      "answer": 1,
+      "explain": "The laws are easy to demonstrate but largely descriptive. Modern vision science tries to supply the mechanisms, and Wagemans and colleagues say the approach still needs firmer theoretical foundations."
+    }
+  ],
+  "written": {
+    "prompt": "Explain unconditional positive regard in your own words, and suggest why it might matter in therapy. Then say what would be needed to find out whether it actually helps.",
+    "guidance": "A good answer defines unconditional positive regard as accepting a person without judging them, as one of Rogers's three conditions alongside genuineness and empathic understanding. It offers a plausible reason it could help, such as making it safer to talk honestly. For the second part, it recognises that a belief that something helps is not evidence: you would need to measure the condition and compare outcomes, ideally between clients who receive more and less of it, and note that Rogers's broader theory is hard to test."
+  },
+  "cards": [
+    { "id": "c1", "front": "What does \"Gestalt\" mean, and what was the movement's central claim?", "back": "German for form or shape. Perception has an organisation of its own that the parts alone do not carry." },
+    { "id": "c2", "front": "What is the phi phenomenon?", "back": "Seeing one moving light when two separate lights flash in turn (Wertheimer 1912, the start of Gestalt psychology)." },
+    { "id": "c3", "front": "Name five Gestalt grouping laws.", "back": "Proximity, similarity, continuity, closure, common fate." },
+    { "id": "c4", "front": "What did humanistic psychology emphasise?", "back": "The whole person, subjective experience, free choice and a tendency toward growth (self-actualisation). A \"third force\" beside behaviourism and psychoanalysis." },
+    { "id": "c5", "front": "What are Maslow's five needs, in his order?", "back": "Physiological, safety, belonging and love, esteem, self-actualisation." },
+    { "id": "c6", "front": "Did Maslow draw the pyramid?", "back": "No. It was built up later in management textbooks (Bridgman and colleagues)." },
+    { "id": "c7", "front": "What did Tay and Diener (2011) find?", "back": "Across 123 countries, needs were linked with wellbeing everywhere, but not in a strict ladder." },
+    { "id": "c8", "front": "What are Rogers's three conditions for therapeutic change (1957)?", "back": "Genuineness, unconditional positive regard and empathic understanding." },
+    { "id": "c9", "front": "What is unconditional positive regard?", "back": "Accepting a person without judging them." }
+  ],
+  "reflection": "Think of a time you were short of something basic, such as sleep, money or safety. Did you still care about friendship, respect or doing good work? What does your own experience suggest about a strict ladder of needs?",
+  "deeper": [
+    { "kind": "Paper", "title": "Tay and Diener (2011), Needs and subjective well-being around the world", "url": "https://doi.org/10.1037/a0023779", "why": "A clear example of how a famous theory is tested across the world." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, section 1.2: History of psychology", "url": "https://openstax.org/books/psychology-2e/pages/1-2-history-of-psychology", "why": "Free. Covers Maslow's hierarchy and Rogers's client-centred therapy. No free lecture on Gestalt or humanistic psychology was found." }
+  ]
+}

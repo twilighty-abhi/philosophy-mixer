@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "The HPA axis is a chain of three stations. What does the last station release?",
+      "options": [
+        "Adrenaline, within seconds",
+        "Melatonin, from the pineal gland",
+        "Cortisol, from the adrenal cortex",
+        "ACTH, from the pituitary"
+      ],
+      "answer": 2,
+      "explain": "The hypothalamus releases CRH, the pituitary releases ACTH, and the adrenal cortex releases cortisol. Adrenaline comes from the other, faster arm (the adrenal medulla), and ACTH is the middle step, not the last."
+    },
+    {
+      "id": "q2",
+      "q": "Why did researchers revise Selye's general adaptation syndrome (alarm, resistance, exhaustion)?",
+      "options": [
+        "It was too simple: the response depends on the type of stressor, how it is appraised and how much control the person has",
+        "Selye's rat experiments were shown to be fraudulent",
+        "Later work found there is no general stress response at all",
+        "It only applied to physical injuries, never to psychological stress"
+      ],
+      "answer": 0,
+      "explain": "A general stress response is real, but a single fixed three-stage pattern for every stressor is too simple. Appraisal, control and the kind of stressor all change the response."
+    },
+    {
+      "id": "q3",
+      "q": "According to the meta-analysis of 208 laboratory studies by Dickerson and Kemeny (2004), which kind of task produced the largest cortisol response and the slowest recovery?",
+      "options": [
+        "Any task that is physically tiring",
+        "Tasks that are both uncontrollable and socially evaluative",
+        "Tasks that are boring and repetitive",
+        "Tasks done alone in silence"
+      ],
+      "answer": 1,
+      "explain": "The combination of no control and being judged by others, as in the Trier Social Stress Test, produced the largest cortisol and ACTH changes and the longest recovery."
+    },
+    {
+      "id": "q4",
+      "q": "What happened when power posing was tested in a replication with 200 participants (Ranehill and colleagues 2015)?",
+      "options": [
+        "It confirmed the hormone changes and the effect on risk-taking",
+        "It found larger hormone effects than the original study",
+        "It found no effect on testosterone, cortisol or risk-taking, though people reported feeling more powerful",
+        "It found that power poses lower testosterone"
+      ],
+      "answer": 2,
+      "explain": "No hormone or risk-taking effects appeared. The only effect was on self-reported feelings of power, and even that narrower claim is still disputed."
+    },
+    {
+      "id": "q5",
+      "q": "Which statement best describes cortisol?",
+      "options": [
+        "A harmful by-product of stress that the body tries to eliminate",
+        "A hormone released only during emergencies",
+        "A hormone that only affects mood",
+        "A hormone that is essential for normal life, peaks after waking, and causes problems mainly when its regulation goes wrong"
+      ],
+      "answer": 3,
+      "explain": "Cortisol is necessary, follows a daily rhythm with a peak after waking, mobilises glucose, modulates immunity and affects memory. Harm is linked to dysregulation, not to cortisol itself."
+    }
+  ],
+  "written": {
+    "prompt": "A wellness article says: \"Oxytocin is the trust hormone. A nasal spray of it makes people trust strangers.\" In four or five sentences, explain why this is a poor summary of the evidence.",
+    "guidance": "A good answer says the claim comes mainly from one 2005 experiment using an investment game; that a 2015 critical review concluded the evidence does not robustly support the trust effect; that blood measures of oxytocin are unreliable and large genetic studies found no consistent link to trust; that it is unclear how much nasal-spray oxytocin reaches the brain; and that giving one hormone a single job like 'trust' ignores how much its effects depend on the situation and the person."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is a hormone?", "back": "A chemical messenger released by a gland into the blood. Hormones act more slowly, widely and for longer than nerve signals." },
+    { "id": "c2", "front": "What do the letters HPA stand for?", "back": "Hypothalamus, pituitary, adrenal (the slow arm of the stress response, ending in cortisol)." },
+    { "id": "c3", "front": "Which hormone is released within seconds of a threat, and from where?", "back": "Adrenaline (epinephrine), from the adrenal medulla, triggered by sympathetic nerves." },
+    { "id": "c4", "front": "How is the HPA axis switched off?", "back": "Negative feedback: cortisol acts back on the brain and pituitary to turn the axis down." },
+    { "id": "c5", "front": "What are the three stages of Selye's general adaptation syndrome?", "back": "Alarm, resistance, exhaustion." },
+    { "id": "c6", "front": "What is allostatic load?", "back": "McEwen's term for the wear and tear from repeated or prolonged activation of the body's stress systems." },
+    { "id": "c7", "front": "Which stressors produce the largest cortisol responses in the laboratory?", "back": "Ones that are both uncontrollable and socially evaluative (Dickerson and Kemeny 2004, 208 studies)." },
+    { "id": "c8", "front": "What is the current status of the claim that power poses change hormones?", "back": "Failed: a 200-person replication found no hormone or risk-taking effect, and the original first author no longer believes the effects are real." },
+    { "id": "c9", "front": "What is tend and befriend?", "back": "Taylor's hypothesis that stress, particularly in females, can lead to caregiving and affiliation as well as fight or flight. Evidence is mixed." }
+  ],
+  "reflection": "Think of the last time you felt strongly stressed. Was the situation uncontrollable, socially evaluative, both or neither? How quickly did you feel yourself settle afterwards, and what helped?",
+  "deeper": [
+    { "kind": "Paper", "title": "McEwen (1998), Protective and damaging effects of stress mediators", "url": "https://doi.org/10.1056/NEJM199801153380307", "why": "The review that introduced allostatic load, written for a medical audience." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 14: Stress, lifestyle, and health", "url": "https://openstax.org/books/psychology-2e/pages/14-introduction", "why": "A free, beginner-level textbook chapter covering the stress response and health." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC, Stress", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/stress/", "why": "An introductory psychology lecture on stress." },
+    { "kind": "Lecture", "title": "Sapolsky, Human Behavioral Biology lecture 12: Endocrinology", "url": "https://www.youtube.com/watch?v=yETVsV4zfFw", "why": "A Stanford lecture on the endocrine system and behaviour. No free lecture devoted to the stress response itself was found in this series." }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "In Asch's 1955 report, about three quarters of participants gave the wrong majority answer at least once. What does that number NOT tell you?",
+      "options": [
+        "That conformity happened to most people at some point",
+        "That most answers on critical trials were conforming",
+        "That the group had a real effect, since alone people made under 1% errors",
+        "That some people resisted the group on every trial"
+      ],
+      "answer": 1,
+      "explain": "Only 36.8% of critical answers conformed, so most answers were independent. 'Three quarters conformed at least once' counts people, not answers, and it is easy to mix the two up."
+    },
+    {
+      "id": "q2",
+      "q": "A participant later says: \"I knew they were wrong, I just didn't want to look like an idiot.\" Which kind of influence is this?",
+      "options": [
+        "Informational influence",
+        "Private belief change",
+        "Obedience to authority",
+        "Normative influence"
+      ],
+      "answer": 3,
+      "explain": "Going along to avoid standing out or being disliked is normative influence. Informational influence would mean the person started to think the group might be right."
+    },
+    {
+      "id": "q3",
+      "q": "Which change to Asch's set-up cut conformity the most?",
+      "options": [
+        "Raising the majority from four people to fifteen",
+        "Making the lines harder to tell apart",
+        "Adding one confederate who broke from the majority",
+        "Using older participants"
+      ],
+      "answer": 2,
+      "explain": "Breaking unanimity was the strongest lever: with one partner giving the right answer, errors fell to about a quarter of the unanimous rate. Going from four to fifteen opponents changed little (35.1% to 31.2%)."
+    },
+    {
+      "id": "q4",
+      "q": "What did Bond and Smith's 1996 meta-analysis of 133 line-task studies find?",
+      "options": [
+        "Conformity was higher in collectivist countries, and US rates fell after the 1950s",
+        "Conformity was the same in every country",
+        "Conformity was higher in individualist countries",
+        "The effect disappeared after the 1970s everywhere"
+      ],
+      "answer": 0,
+      "explain": "Collectivist countries showed more conformity, and in the US the rate declined since the 1950s. A 2023 replication still found 33%, so the effect has not vanished."
+    },
+    {
+      "id": "q5",
+      "q": "Why is it risky to conclude from Asch's studies that people blindly follow crowds in everyday life?",
+      "options": [
+        "Because the studies have never been replicated",
+        "Because the task was unambiguous and low-stakes, whereas real questions are often unclear and following others can be sensible",
+        "Because Asch only tested children",
+        "Because no one in the studies ever conformed in private"
+      ],
+      "answer": 1,
+      "explain": "The task was designed so the group was plainly wrong and nothing was at stake. When a question is genuinely uncertain, using other people as evidence is often reasonable. The studies have been replicated, and the participants were college students."
+    }
+  ],
+  "written": {
+    "prompt": "A friend says: \"The Asch experiment proved that people will believe anything if everyone around them says it.\" In four or five sentences, explain what the studies actually found and what you would correct in your friend's claim.",
+    "guidance": "A good answer gives the key numbers (36.8% of critical answers conformed, about three quarters conformed at least once, about a quarter never did, under 1% errors alone); notes that most answers were independent; distinguishes public compliance from changed belief, using the interviews; mentions that one dissenter sharply cut conformity; and notes the task was unambiguous and low-stakes, so it does not show what happens with real, uncertain decisions."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is a confederate in a psychology experiment?", "back": "An accomplice of the experimenter who poses as a participant and follows a script." },
+    { "id": "c2", "front": "In Asch's design, how many trials were there per series, and how many were critical?", "back": "18 trials, of which 12 were critical (the majority unanimously gave a wrong answer)." },
+    { "id": "c3", "front": "What share of critical-trial answers followed the wrong majority in Asch's 1955 report?", "back": "36.8%. (Alone, errors were under 1%.)" },
+    { "id": "c4", "front": "What share of Asch's participants never conformed?", "back": "About a quarter. About three quarters conformed at least once." },
+    { "id": "c5", "front": "What is informational influence?", "back": "Following others because they seem to be evidence about what is true." },
+    { "id": "c6", "front": "What is normative influence?", "back": "Following others to be accepted or to avoid the discomfort of standing out." },
+    { "id": "c7", "front": "In Asch's data, how did conformity change with 1, 2 and 3 opponents?", "back": "3.6% with one, 13.6% with two, 31.8% with three. Larger groups added little." },
+    { "id": "c8", "front": "What single change cut conformity most in Asch's studies?", "back": "Breaking unanimity: one ally reduced errors to about a quarter of the unanimous rate." },
+    { "id": "c9", "front": "What conformity rate did Franzen and Mader's 2023 replication find on the standard line task?", "back": "33% (25% with a money reward for accuracy, 38% on political statements)." }
+  ],
+  "reflection": "Think of a meeting, class or group chat where you went along with something you privately disagreed with. Was that informational or normative influence? Would one other person speaking up have changed what you did?",
+  "deeper": [
+    {"kind": "Text", "title": "Asch (1955), Opinions and social pressure, Scientific American", "url": "https://archive.org/details/solomon-asch_confirmaty", "why": "Asch's own short, readable account with the key numbers, including group size and the effect of a partner. Free to read."},
+    {"kind": "Paper", "title": "Asch (1956), Studies of independence and conformity", "url": "https://doi.org/10.1037/h0093718", "why": "The full monograph with all the variations. Behind a paywall."},
+    {"kind": "Chapter", "title": "Noba: Conformity and Obedience, by Jerry M. Burger", "url": "https://nobaproject.com/modules/conformity-and-obedience", "why": "A free textbook chapter covering Asch and Milgram together, useful before the next lesson."}
+  ]
+}

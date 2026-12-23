@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What is the positive predictive value (PPV) of a test?",
+      "options": [
+        "The share of people with the condition whom the test catches",
+        "The share of positive results that are real cases",
+        "The share of healthy people who test negative",
+        "How common the condition is in the population"
+      ],
+      "answer": 1,
+      "explain": "PPV answers the patient's question: given a positive result, how likely is it to be real? The first option is sensitivity, and the last is prevalence."
+    },
+    {
+      "id": "q2",
+      "q": "A screening test for a rare condition is very sensitive. Why can a positive result still be wrong most of the time?",
+      "options": [
+        "Because sensitive tests are less reliable",
+        "Because doctors misread the results",
+        "Because the large healthy group produces many false positives, which can outnumber the true cases",
+        "Because sensitivity drops when a condition is rare"
+      ],
+      "answer": 2,
+      "explain": "Most people screened are healthy, so even a small false-positive rate produces many false alarms. Sensitivity is a property of the test and does not change with prevalence."
+    },
+    {
+      "id": "q3",
+      "q": "Which of these is a natural frequency?",
+      "options": [
+        "9 of the 98 women who test positive have cancer",
+        "The probability of a positive test given cancer is 0.9",
+        "The false-positive rate is 9%",
+        "The odds of cancer are 1 to 99"
+      ],
+      "answer": 0,
+      "explain": "Natural frequencies are counts from one group of people, with the base rate built in. The others are probabilities, percentages or odds that have lost the group sizes."
+    },
+    {
+      "id": "q4",
+      "q": "A drug is said to cut the risk of an illness by 20%. Which absolute change could this describe?",
+      "options": [
+        "From 25 in 100 to 5 in 100",
+        "From 5 in 1,000 to 4 in 1,000",
+        "From 20 in 1,000 to 0 in 1,000",
+        "No change at all"
+      ],
+      "answer": 1,
+      "explain": "Going from 5 to 4 in 1,000 is a 20% relative cut but only 1 in 1,000 in absolute terms. The first option is an 80% relative cut, and the third is a 100% cut."
+    },
+    {
+      "id": "q5",
+      "q": "In the 2007 session with 160 gynaecologists, what changed after training in natural frequencies?",
+      "options": [
+        "The share finding the best answer rose from 21% to 87%",
+        "Nothing: the doctors already knew the answer",
+        "The share finding the best answer fell",
+        "The doctors stopped recommending mammograms"
+      ],
+      "answer": 0,
+      "explain": "Before training, most answered 90% or 81% and only 21% found the best answer of 1 in 10. After one session, 87% did. It was a single before-and-after comparison, not a controlled trial."
+    }
+  ],
+  "written": {
+    "prompt": "Rewrite the mammography problem (1% have cancer, the test catches 90%, 9% false-positive rate) in natural frequencies for a group of 1,000 women, and use it to explain in four or five sentences why the chance of cancer after a positive result is about 1 in 10.",
+    "guidance": "A good answer says that of 1,000 women, 10 have cancer and about 9 of them test positive; that of the 990 without cancer, about 89 also test positive; that 9 + 89 = 98 positives, of whom only 9 have cancer, about 9% or roughly 1 in 10; and that the reason is the size of the healthy group, which turns a small false-positive rate into many false alarms."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is prevalence?", "back": "How common the condition is in the group being tested: the base rate." },
+    { "id": "c2", "front": "What is sensitivity?", "back": "The share of people with the condition whom the test catches." },
+    { "id": "c3", "front": "What is the false-positive rate?", "back": "The share of healthy people whom the test wrongly flags." },
+    { "id": "c4", "front": "What is positive predictive value (PPV)?", "back": "The share of positive results that are real cases. It depends on prevalence, sensitivity and false-positive rate." },
+    { "id": "c5", "front": "What are natural frequencies?", "back": "Counts from one group of people that keep the base rate, such as 9 of 98 positives." },
+    { "id": "c6", "front": "Mammography example: of 1,000 women, how many test positive and how many of those have cancer?", "back": "98 test positive (9 + 89); 9 of them have cancer, about 1 in 10." },
+    { "id": "c7", "front": "What is the difference between relative and absolute risk reduction?", "back": "Relative: the change as a share of the starting risk (20%). Absolute: the change in actual numbers (1 in 1,000)." },
+    { "id": "c8", "front": "What is the nested-sets account of why natural frequencies help?", "back": "They make the part-whole structure visible (9 within 98 within 1,000), so other ways of showing it, like icon arrays, should help too." },
+    { "id": "c9", "front": "What happened to the 160 gynaecologists after training in natural frequencies?", "back": "Correct answers rose from 21% to 87% in one uncontrolled before-and-after session." }
+  ],
+  "reflection": "Think of a health claim you have seen recently, in an advert, the news or a conversation, such as a food that \"cuts your risk\" of something. Was the number relative or absolute? What would you need to know to turn it into a count out of 1,000 people?",
+  "deeper": [
+    { "kind": "Paper", "title": "Gigerenzer, Gaissmaier, Kurz-Milcke, Schwartz and Woloshin (2007), Helping doctors and patients make sense of health statistics", "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/health_stats.pdf", "why": "A long, readable review of statistical illiteracy in health care and how better formats fix it. Free PDF." },
+    { "kind": "Book", "title": "Gigerenzer, Calculated Risks; Risk Savvy", "why": "Book-length versions of the same argument for general readers. No free copy is known. No free lecture on risk literacy was found." }
+  ]
+}

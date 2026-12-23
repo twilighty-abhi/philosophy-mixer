@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which of these is one of Allport's conditions for contact to reduce prejudice?",
+      "options": [
+        "Competition between the groups",
+        "Anonymity, so nobody knows who belongs to which group",
+        "Equal status within the situation",
+        "Keeping the groups separate until they trust each other"
+      ],
+      "answer": 2,
+      "explain": "Allport listed equal status, common goals, cooperation and institutional support. Competition and separation are what the contact hypothesis argues against."
+    },
+    {
+      "id": "q2",
+      "q": "Pettigrew and Tropp's 515 studies point clearly toward contact reducing prejudice. Why did Paluck, Green and Green (2019) focus on just 27 studies?",
+      "options": [
+        "Those were the only studies published in English",
+        "Those studies used random assignment and delayed outcomes, which rules out self-selection and very short-lived effects",
+        "Those were the studies with the largest effects",
+        "The other studies had been retracted"
+      ],
+      "answer": 1,
+      "explain": "Most contact studies were observational surveys, where prejudiced people might simply avoid contact. Random assignment breaks that link, and measuring later shows whether the effect lasts."
+    },
+    {
+      "id": "q3",
+      "q": "In the 27 randomised contact studies, where were the effects weakest?",
+      "options": [
+        "Interventions aimed at ethnic or racial prejudice",
+        "Interventions with children",
+        "Interventions involving cooperation",
+        "There were no differences between studies"
+      ],
+      "answer": 0,
+      "explain": "Effects varied, and interventions aimed at ethnic or racial prejudice produced substantially weaker effects. No study addressed adults' racial or ethnic prejudice at all."
+    },
+    {
+      "id": "q4",
+      "q": "Flore and Wicherts (2015) found a mean stereotype threat effect of -0.22 on girls' performance. What is the main reason to think the true effect is smaller?",
+      "options": [
+        "The effect was positive, not negative",
+        "The studies were all done outside schools",
+        "Girls in the studies already knew about stereotype threat",
+        "There were several signs of publication bias, and a corrected estimate is much closer to zero"
+      ],
+      "answer": 3,
+      "explain": "When small studies with null results go unpublished, the published average is inflated. A replication database reports the estimate shrinks to about -0.07 after correction, and a large registered report found no overall effect."
+    },
+    {
+      "id": "q5",
+      "q": "Which statement best summarises the evidence on stereotype threat?",
+      "options": [
+        "It has been completely debunked",
+        "It explains most of the gap in test scores between groups",
+        "It may occur in some settings, but the textbook effect size is overstated",
+        "It has been directly replicated for the original Black-student verbal tests"
+      ],
+      "answer": 2,
+      "explain": "The evidence is mixed: smaller than first claimed, with no direct replication of the original design. That is uncertainty, not debunking, and it does not support using it as the main explanation for achievement gaps."
+    }
+  ],
+  "written": {
+    "prompt": "Design a programme to reduce prejudice between two groups at a workplace, using only elements that the evidence in this lesson supports. In four or five sentences, describe it and say what you would measure to know whether it worked.",
+    "guidance": "A good answer builds in Allport's conditions (equal status, a shared goal, cooperation, support from management); prefers repeated cooperative contact over a one-off workshop, citing the weak evidence for diversity training and light-touch interventions; measures prejudice after a delay, not just immediately, and ideally assigns teams to the programme by chance so self-selection cannot explain the result; is realistic that effects are moderate (around 0.39 standard deviations in the randomised studies) and weaker for racial and ethnic prejudice; and may add process changes such as clear criteria, while noting these were not directly tested in this lesson's sources."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the contact hypothesis?", "back": "Allport's (1954) proposal that contact between groups reduces prejudice under the right conditions." },
+    { "id": "c2", "front": "What are Allport's four conditions for contact?", "back": "Equal status, common goals, cooperation and institutional support." },
+    { "id": "c3", "front": "What did Pettigrew and Tropp (2006) find across 713 samples from 515 studies?", "back": "Contact typically reduces prejudice; Allport's conditions help but are not strictly necessary." },
+    { "id": "c4", "front": "What is the main problem with observational contact studies?", "back": "Self-selection: prejudiced people may avoid contact, so the link could run the other way." },
+    { "id": "c5", "front": "Pooled effect in the 27 randomised contact studies (Paluck, Green and Green 2019)?", "back": "0.39 standard deviations (95% CI 0.23 to 0.55), weaker for ethnic and racial prejudice." },
+    { "id": "c6", "front": "What is stereotype threat?", "back": "Concern about confirming a negative stereotype about your group, proposed to impair performance by using up attention and raising anxiety." },
+    { "id": "c7", "front": "Who first reported stereotype threat, and in what test?", "back": "Steele and Aronson (1995): Black participants on a difficult verbal test framed as diagnostic of ability." },
+    { "id": "c8", "front": "What is publication bias?", "back": "Studies with striking results are more likely to be published, which inflates the published average effect." },
+    { "id": "c9", "front": "What did the large registered report by Flore, Mulder and Wicherts (2018) find?", "back": "No overall stereotype threat effect on girls' maths performance, in a sample of 2,064 Dutch high-school students." }
+  ],
+  "reflection": "Think of a group you had little contact with growing up and then got to know through school, work or travel. Did your view of them change? Which of Allport's conditions were present, and which were missing?",
+  "deeper": [
+    { "kind": "Paper", "title": "Paluck, Green and Green (2019), The contact hypothesis re-evaluated", "url": "https://doi.org/10.1017/bpp.2018.25", "why": "The randomised evidence on contact, and where it is thin." },
+    { "kind": "Book", "title": "Allport (1954), The Nature of Prejudice", "why": "The classic book that set out the contact hypothesis and its conditions." },
+    { "kind": "Lecture", "title": "Open Yale PSYC 110, Lecture 17: Self and Other, Part II", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-17", "why": "Covers stereotypes and Claude Steele's stereotype threat. It was recorded in 2007, before the replication problems. No free lecture on prejudice reduction or contact was found." }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which of these is NOT one of Gigerenzer's three objections to the heuristics-and-biases programme?",
+      "options": [
+        "Narrow norms: one formal rule is applied without asking whether it fits the task",
+        "Vague heuristics: labels that can explain any result after the fact",
+        "Heuristics are never used in real judgment",
+        "Format: errors shrink when information is given as frequencies"
+      ],
+      "answer": 2,
+      "explain": "Gigerenzer never denied that people use heuristics. His objections were about the norms, the vagueness of the labels, and the format of the problems."
+    },
+    {
+      "id": "q2",
+      "q": "What do frequency formats mostly improve?",
+      "options": [
+        "Bayesian reasoning, where a base rate has to be combined with evidence",
+        "Anchoring on irrelevant numbers",
+        "Hindsight bias",
+        "Every bias equally"
+      ],
+      "answer": 0,
+      "explain": "The clearest benefit is on Bayesian problems, as a meta-analysis of 35 articles found. Frequency formats do not remove anchoring or hindsight bias."
+    },
+    {
+      "id": "q3",
+      "q": "Cosmides and Tooby found that natural frequencies raised correct Bayesian answers. What is the status of their evolutionary explanation?",
+      "options": [
+        "Confirmed by brain imaging",
+        "Withdrawn by the authors",
+        "Irrelevant, because the effect did not replicate",
+        "Disputed, because a simpler nested-sets account explains the same result"
+      ],
+      "answer": 3,
+      "explain": "The effect itself has replicated in direction. Whether it happens because minds evolved to handle counts, or simply because counts make the subgroups visible, is still argued."
+    },
+    {
+      "id": "q4",
+      "q": "Which is the fairest summary of the debate?",
+      "options": [
+        "Kahneman thinks people are irrational; Gigerenzer thinks they are rational",
+        "Both agree that format matters and that intuition is often good but fallible; they differ on how much the errors matter and why they happen",
+        "The debate ended when frequency formats were shown to remove all biases",
+        "Neither side tested its claims"
+      ],
+      "answer": 1,
+      "explain": "The popular rational-versus-irrational picture is wrong. The real differences are about emphasis, norms and theory."
+    }
+  ],
+  "written": {
+    "prompt": "Give two reasons why a bias found on a laboratory questionnaire might not mean that people make poor decisions in real life, and one reason why it still might.",
+    "guidance": "A good answer explains ecological validity; notes that questionnaires give no feedback and no chance to repeat and learn, while many real decisions do; notes that in real environments cues such as similarity or ease of recall may track the truth well; and gives a reason the bias might still matter, for example in rare one-off decisions without feedback or where explicit probabilities must be used, such as medical test results. A strong answer adds that for most biases the link from lab to life has not been well tested."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is a norm in judgment research?", "back": "The standard of correct reasoning, such as probability theory or logic, used to mark answers right or wrong." },
+    { "id": "c2", "front": "What are Gigerenzer's three objections?", "back": "Narrow norms, vague heuristics, and format effects (errors shrink with frequencies)." },
+    { "id": "c3", "front": "What are natural frequencies?", "back": "Counts from one starting group, such as \"8 out of 1,000\", instead of conditional percentages." },
+    { "id": "c4", "front": "Do frequency formats remove all biases?", "back": "No. They mainly help Bayesian reasoning, not anchoring or hindsight." },
+    { "id": "c5", "front": "What did Kahneman and Tversky argue in 1996?", "back": "Key errors survive wording changes, frequency judgments are also biased, and heuristics were testable process hypotheses." },
+    { "id": "c6", "front": "What is ecological validity?", "back": "Whether a finding from the lab holds in the conditions of real life." },
+    { "id": "c7", "front": "What is the nested-sets account of why frequencies help?", "back": "Counts make the groups and subgroups visible, so the answer can be read off without an evolutionary story." },
+    { "id": "c8", "front": "Name three things both sides of the debate agree on.", "back": "People use heuristics; intuition is often good but fallible; how a problem is presented changes answers." }
+  ],
+  "reflection": "Think of a time a number or statistic confused you, such as a test result, a risk, or a percentage in the news. How could it have been rewritten as counts of people or events, and would that have changed what you concluded?",
+  "deeper": [
+    { "kind": "Paper", "title": "Kahneman and Tversky (1996), On the reality of cognitive illusions", "url": "https://doi.org/10.1037/0033-295X.103.3.582", "why": "The reply to the critics. Read it first, then Gigerenzer's answer." },
+    { "kind": "Paper", "title": "Gigerenzer (1996), On narrow norms and vague heuristics: a reply to Kahneman and Tversky", "url": "https://doi.org/10.1037/0033-295X.103.3.592", "why": "The critique in its sharpest form." },
+    { "kind": "Chapter", "title": "Gilovich, Griffin and Kahneman (2002), introduction to Heuristics and Biases", "url": "https://doi.org/10.1017/CBO9780511808098.002", "why": "How the field looked after the debate." },
+    { "kind": "Lecture", "title": "Yale PSYC 110, Lecture 10", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-10", "why": "Background on heuristics and base rates, and Cosmides' evolutionary reading of a reasoning task. No free lecture on the debate itself was found." }
+  ]
+}

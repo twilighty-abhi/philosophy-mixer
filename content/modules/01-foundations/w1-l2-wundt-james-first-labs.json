@@ -1,0 +1,83 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What did introspection involve in Wundt's laboratory?",
+      "options": [
+        "Patients talking freely about their childhood",
+        "Trained observers reporting on simple sensations from tightly controlled stimuli, many times",
+        "Measuring brain activity while people thought",
+        "Watching animals and recording their behaviour"
+      ],
+      "answer": 1,
+      "explain": "It was a disciplined laboratory method: fixed stimuli such as a metronome, a light or a weight, trained observers, repeated trials and rules for what to report."
+    },
+    {
+      "id": "q2",
+      "q": "Which statement best summarises structuralism?",
+      "options": [
+        "Psychology should ask what mental processes are for",
+        "Psychology should study only observable behaviour",
+        "Psychology should break conscious experience into basic elements, as chemistry lists elements",
+        "Psychology should treat mental illness through talk"
+      ],
+      "answer": 2,
+      "explain": "Structuralism, associated with Titchener, asked what the mind is made of. Asking what it is for is functionalism; studying only behaviour is behaviourism."
+    },
+    {
+      "id": "q3",
+      "q": "Why did introspection fade as psychology's main method?",
+      "options": [
+        "Different labs got different answers and no one else could check a person's report",
+        "It was banned for ethical reasons",
+        "Computers made it unnecessary",
+        "Wundt himself declared it useless"
+      ],
+      "answer": 0,
+      "explain": "An introspective report has only one possible witness, so disagreements between labs could not be settled. Some mental processes also never reach awareness."
+    },
+    {
+      "id": "q4",
+      "q": "Why is \"psychology was founded in 1879\" called a convenient story?",
+      "options": [
+        "Because the Leipzig laboratory never existed",
+        "Because psychology was actually founded in 1950",
+        "Because laboratory work on the mind existed before 1879, and the date was picked later as a milestone",
+        "Because Wundt's lab opened in 1890"
+      ],
+      "answer": 2,
+      "explain": "The university did formally recognise Wundt's lab in 1879. But James had a demonstration lab at Harvard around 1874 to 1875, Fechner had run experiments since the 1840s, and Wundt's own textbook came out in 1873 to 1874."
+    },
+    {
+      "id": "q5",
+      "q": "How did William James describe consciousness?",
+      "options": [
+        "As a stream that flows continuously, not a set of separate elements",
+        "As a set of building blocks that combine like chemicals",
+        "As a computer that processes information",
+        "As a mirror that reflects the world exactly"
+      ],
+      "answer": 0,
+      "explain": "James's \"stream of thought\" was a direct challenge to the idea of chopping experience into elements. The computer comparison came much later."
+    }
+  ],
+  "written": {
+    "prompt": "Give two reasons why introspection was weak as the main method for a science of the mind, and one thing self-report can still be useful for today. Use your own results from the pulse-rating exercise as an example if you can.",
+    "guidance": "A good answer names at least two of: reports cannot be checked by anyone else; different labs got different answers with no neutral way to decide; many mental processes happen outside awareness. It may use the exercise to show that even one person's repeated reports can vary. For a remaining use, it might say self-report is the only way to learn what an experience is like for someone, or that structured questionnaires and experience sampling are still used, while noting that such reports need checking against other evidence."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is introspection?", "back": "Looking inward and reporting on your own mental experience. In Wundt's lab, a controlled method with trained observers." },
+    { "id": "c2", "front": "Who is linked with the first experimental psychology lab, and when?", "back": "Wilhelm Wundt, Leipzig. The university formally recognised the lab in 1879, a conventional founding date." },
+    { "id": "c3", "front": "What earlier work makes \"1879\" a convenient story?", "back": "James's demonstration lab at Harvard (around 1874 to 1875), Fechner's experiments from the 1840s, and Wundt's own 1873 to 1874 textbook." },
+    { "id": "c4", "front": "What did structuralism try to do?", "back": "Break conscious experience into basic elements (sensations, images, feelings). Associated with Titchener." },
+    { "id": "c5", "front": "What question did functionalism ask?", "back": "What mental processes are for: how habits, attention and consciousness help an organism adapt. Influenced by Darwin." },
+    { "id": "c6", "front": "What book did William James publish in 1890?", "back": "The Principles of Psychology. Chapter 9 is \"The Stream of Thought\"." },
+    { "id": "c7", "front": "What did James propose in \"What is an emotion?\" (1884)?", "back": "Bodily changes come first, and the feeling is our perception of them (the James-Lange idea)." },
+    { "id": "c8", "front": "Give two reasons introspection declined as the main method.", "back": "Labs disagreed with no way to settle it; reports could not be checked by others; many processes happen outside awareness." }
+  ],
+  "reflection": "Think of a feeling you had today, such as boredom or irritation. Try to describe it the way one of Wundt's observers might: its parts, its strength, how it changed. Then ask what James would ask: what was that feeling for?",
+  "deeper": [
+    { "kind": "Paper", "title": "James (1884), What is an emotion?", "url": "https://psychclassics.yorku.ca/James/emotion.htm", "why": "Short and clear, and the idea is still debated. Free full text." },
+    { "kind": "Chapter", "title": "James (1890), The Principles of Psychology, chapter 9: The Stream of Thought", "url": "https://psychclassics.yorku.ca/James/Principles/prin9.htm", "why": "James's own description of consciousness as a stream. Free." }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which part of Baddeley's model is a control system rather than a store?",
+      "options": [
+        "The phonological loop",
+        "The visuospatial sketchpad",
+        "The episodic buffer",
+        "The central executive"
+      ],
+      "answer": 3,
+      "explain": "The central executive directs attention, switches tasks and coordinates the other parts. The loop, sketchpad and buffer all hold information."
+    },
+    {
+      "id": "q2",
+      "q": "What does the word length effect show?",
+      "options": [
+        "Lists of short words are recalled better than lists of long words, which fits a loop limited by how much it can rehearse in a short time",
+        "Long words are more memorable because they carry more meaning",
+        "Visual memory is not involved in reading",
+        "Chunking is impossible with words"
+      ],
+      "answer": 0,
+      "explain": "Span is shorter for long words. That fits a time-limited rehearsal loop: long words take longer to say, so fewer can be refreshed before they fade."
+    },
+    {
+      "id": "q3",
+      "q": "Why did Baddeley add the episodic buffer in 2000?",
+      "options": [
+        "To replace the phonological loop",
+        "To explain how emotion affects memory",
+        "To explain how information from different parts and from long-term memory is bound into single episodes, such as remembered prose",
+        "To measure intelligence"
+      ],
+      "answer": 2,
+      "explain": "People remember prose far beyond what the loop could hold. The buffer was proposed to combine words, images and long-term knowledge into one episode."
+    },
+    {
+      "id": "q4",
+      "q": "In Baddeley and Hitch's experiments, holding up to six digits only slightly slowed reasoning. Why was that important?",
+      "options": [
+        "It showed that digits are easy to remember",
+        "A single small store filled with six digits should have left little room for reasoning, so there must be more than one system",
+        "It proved that reasoning does not need memory",
+        "It showed that short-term memory holds exactly seven items"
+      ],
+      "answer": 1,
+      "explain": "If one small box did everything, six digits would nearly fill it. The fact that reasoning carried on argued against a single limited store."
+    },
+    {
+      "id": "q5",
+      "q": "A resource model of working memory predicts that as you try to hold more items:",
+      "options": [
+        "Memory is perfect up to a limit, then items are lost completely",
+        "Every item is held less precisely",
+        "Nothing changes",
+        "Memory gets better because of practice"
+      ],
+      "answer": 1,
+      "explain": "In a resource model, one pool is shared among all items, so each gets a smaller share and becomes blurrier. All-or-none loss beyond a limit is the slot view."
+    }
+  ],
+  "written": {
+    "prompt": "Describe an experiment that would show verbal and visual working memory are separate. Say what people would do, what the two conditions are, and what result would support the model.",
+    "guidance": "A good answer has people hold verbal material (such as digits or words) or visual-spatial material (such as a pattern or a route) while doing a second task that is either verbal (such as repeating \"the, the, the\") or spatial (such as tapping a pattern or tracking a moving target). The model predicts a crossover: the verbal second task hurts verbal memory more than visual memory, and the spatial task hurts visual memory more than verbal memory. A strong answer explains that this double pattern is what suggests two separate stores rather than one."
+  },
+  "cards": [
+    { "id": "c1", "front": "Who proposed the multi-component working memory model, and when?", "back": "Baddeley and Hitch, 1974." },
+    { "id": "c2", "front": "What does the phonological loop hold?", "back": "Speech-based information, kept alive by an inner-voice rehearsal process." },
+    { "id": "c3", "front": "What does the visuospatial sketchpad hold?", "back": "Visual and spatial information, such as a layout or a route." },
+    { "id": "c4", "front": "What does the central executive do?", "back": "Controls attention, switches between tasks, updates contents and coordinates the other parts. It is not a store." },
+    { "id": "c5", "front": "What does the episodic buffer do?", "back": "Binds information from the loop, the sketchpad and long-term memory into single episodes. Added by Baddeley in 2000." },
+    { "id": "c6", "front": "What is the word length effect?", "back": "People can recall fewer long words than short words in a list." },
+    { "id": "c7", "front": "What is a slot model of working memory?", "back": "A fixed number of slots: each item is either held well or lost." },
+    { "id": "c8", "front": "What is a resource model of working memory?", "back": "One shared pool: the more items, the less precisely each one is held." },
+    { "id": "c9", "front": "What is the homunculus criticism of the central executive?", "back": "Explaining behaviour with a 'little person in the head' explains nothing unless the executive is broken down into measurable processes." }
+  ],
+  "reflection": "Think of a time when two things you were doing at once fell apart, such as reading while someone talked to you. Using the model, which part of working memory were both tasks competing for? How could you rearrange the situation so they use different parts?",
+  "deeper": [
+    { "kind": "Paper", "title": "Baddeley (2012), Working memory: theories, models, and controversies", "url": "https://doi.org/10.1146/annurev-psych-120710-100422", "why": "Baddeley's own review of how the model developed and how it compares with rivals." },
+    { "kind": "Text", "title": "Wikipedia: Baddeley's model of working memory", "url": "https://en.wikipedia.org/wiki/Baddeley%27s_model_of_working_memory", "why": "A starting-point overview of the model and its parts." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 8: Memory", "url": "https://openstax.org/books/psychology-2e/pages/8-introduction", "why": "A free textbook treatment of memory." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC, Lecture 10: Memory I", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/memory-i/", "why": "Partial fit only: it covers short-term memory capacity and retention but does not name Baddeley's model. No free lecture dedicated to the model was found." }
+  ]
+}

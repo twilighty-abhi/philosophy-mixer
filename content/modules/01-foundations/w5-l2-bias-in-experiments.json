@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Participants in a study can tell from the room, the forms and the researcher's questions that it is testing whether music improves mood. They report feeling happier after the music. What is the main worry?",
+      "options": [
+        "Demand characteristics: cues revealed the hypothesis, and participants may be acting the part",
+        "Sampling bias: the participants were not chosen at random",
+        "Low reliability: the mood scale gives different answers each time",
+        "Reverse causation: happiness caused the music"
+      ],
+      "answer": 0,
+      "explain": "When cues reveal what the study is about, people who want to be good participants may behave accordingly, so the 'effect' may be compliance rather than the music."
+    },
+    {
+      "id": "q2",
+      "q": "What does 'double-blind' mean?",
+      "options": [
+        "The study was run twice",
+        "Participants do not know their condition, but the researchers do",
+        "Neither the participants nor the people running the study or scoring outcomes know who is in which condition",
+        "The results are kept secret from participants for ever"
+      ],
+      "answer": 2,
+      "explain": "Double-blind hides the condition from both sides, which guards against demand characteristics and experimenter expectancy at once. Participants are debriefed afterwards."
+    },
+    {
+      "id": "q3",
+      "q": "In Rosenthal and Fode's 1963 study, what actually differed between the 'maze-bright' and 'maze-dull' rats?",
+      "options": [
+        "Their breeding",
+        "Their age",
+        "Only what the student experimenters had been told about them",
+        "The mazes they ran"
+      ],
+      "answer": 2,
+      "explain": "The labels were assigned at random. The only difference was the experimenters' belief, yet the 'bright' rats performed better."
+    },
+    {
+      "id": "q4",
+      "q": "A tightly controlled lab study shows a memory trick works for 40 students. Critics say it may not work for busy adults in daily life. Which validity are they questioning?",
+      "options": [
+        "Internal validity",
+        "External validity",
+        "Statistical conclusion validity",
+        "Construct validity"
+      ],
+      "answer": 1,
+      "explain": "Whether a result generalises to other people, settings and times is external validity. Tight control often strengthens internal validity at some cost to it."
+    },
+    {
+      "id": "q5",
+      "q": "What did Levitt and List's 2011 reanalysis of the original Hawthorne lighting data report?",
+      "options": [
+        "Strong support for the classic story that output rose with any change in lighting",
+        "That the lighting experiments never took place",
+        "That the striking data patterns in the usual descriptions were fictional, though there were subtler signs of possible effects",
+        "That workers' output fell whenever they were observed"
+      ],
+      "answer": 2,
+      "explain": "According to its abstract, the famous patterns were not in the data, while subtler possible Hawthorne effects remained. The effect's status is disputed."
+    }
+  ],
+  "written": {
+    "prompt": "A school wants to compare two methods of teaching reading. Teachers will use one method or the other and then assess their own pupils. Describe how experimenter expectancy could bias the result, and design two changes that would reduce that bias.",
+    "guidance": "A good answer explains that teachers who prefer one method may teach it with more enthusiasm, rate their own pupils more generously, or nudge borderline answers, so the result reflects their beliefs, not the method. Strong changes include having reading tested by assessors who do not know which method each pupil had (blind scoring), using an objective standard test rather than teacher judgement, assigning classes to methods at random rather than letting enthusiastic teachers volunteer, and fixing the analysis in advance. A strong answer notes that teachers cannot easily be blind to the method they teach, so blinding the assessment matters most."
+  },
+  "cards": [
+    { "id": "c1", "front": "What are demand characteristics?", "back": "Cues in a study that hint at its purpose and lead participants, consciously or not, to behave as they think is wanted (Orne 1962)." },
+    { "id": "c2", "front": "What is an experimenter expectancy effect?", "back": "Researchers' hopes subtly changing how they treat participants, record data or analyse it." },
+    { "id": "c3", "front": "What did Rosenthal and Fode (1963) find?", "back": "Rats randomly labelled 'maze-bright' did better than rats labelled 'maze-dull', though the only difference was what 12 student experimenters believed." },
+    { "id": "c4", "front": "Single-blind versus double-blind?", "back": "Single: participants do not know their condition. Double: neither participants nor those running or scoring the study know." },
+    { "id": "c5", "front": "What is a placebo control?", "back": "An inactive treatment that looks like the real one, to separate the treatment's effect from the effect of expecting a treatment." },
+    { "id": "c6", "front": "The four kinds of validity of an experiment?", "back": "Internal (did it cause the outcome?), external (does it generalise?), construct (do the manipulation and measure represent the concepts?), statistical conclusion (are the statistics sound and the study big enough?)." },
+    { "id": "c7", "front": "What did Jussim and Harber (2005) conclude about teacher expectations?", "back": "Expectancy effects exist but are generally small; teachers' expectations are largely accurate. The strong Pygmalion claim does not hold." },
+    { "id": "c8", "front": "What is the status of the Hawthorne effect?", "back": "Disputed. The famous lighting data do not show the patterns usually described (Levitt and List 2011), though reactivity may be real in some settings." }
+  ],
+  "reflection": "Think of a time when you knew someone was watching or measuring you: a job interview, a driving test, a fitness tracker, a teacher in the room. How did it change what you did? What would someone studying you have needed to do to see your normal behaviour?",
+  "deeper": [
+    { "kind": "Paper", "title": "Orne (1962), On the social psychology of the psychological experiment", "url": "https://doi.org/10.1037/h0043424", "why": "The classic, readable paper that introduced demand characteristics." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 2: Psychological research", "url": "https://openstax.org/books/psychology-2e/pages/2-introduction", "why": "A free textbook chapter on research methods, including experiments and bias." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC, Science and Research", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/science-research/", "why": "Covers experimenter and confirmation bias, blinding and validity." },
+    { "kind": "Video", "title": "Crash Course Psychology #2: Psychological Research", "url": "https://thecrashcourse.com/courses/psychological-research-crash-course-psychology-2/", "why": "A short overview of bias in experiments and how research practice avoids it." }
+  ]
+}

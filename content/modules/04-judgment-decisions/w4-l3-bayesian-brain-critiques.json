@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What is the core of the \"just-so story\" criticism of Bayesian models?",
+      "options": [
+        "Bayes' rule is mathematically false",
+        "Priors, likelihoods and costs can be chosen after seeing the data, so almost any result can be fitted",
+        "The brain behaves randomly, so no model can fit it",
+        "Bayesian experiments use too many participants"
+      ],
+      "answer": 1,
+      "explain": "Bowers and Davis argued that the flexibility to pick the ingredients after the fact means a good fit is weak evidence. The maths of Bayes' rule is not in question."
+    },
+    {
+      "id": "q2",
+      "q": "People combine two cues exactly as an ideal Bayesian observer would. What does this show?",
+      "options": [
+        "That neurons compute Bayes' rule step by step",
+        "That people are rational in every kind of decision",
+        "That the priors involved are inborn",
+        "That people solve this problem well, at the computational level, without showing how"
+      ],
+      "answer": 3,
+      "explain": "Matching the ideal observer is a computational-level result. Many different procedures could produce the same behaviour, so it says little about the algorithm or the neurons."
+    },
+    {
+      "id": "q3",
+      "q": "What did Jones and Love (2011) mean by Bayesian fundamentalism?",
+      "options": [
+        "Treating the Bayesian framework as the whole answer while neglecting mechanisms, constraints and rival models",
+        "Refusing to use any statistics in psychology",
+        "Insisting that every prior must be learned",
+        "A religious objection to probability theory"
+      ],
+      "answer": 0,
+      "explain": "Their target was a research style that stops at the Bayesian description. They contrasted it with an enlightened use that links Bayesian models to how the mind actually works."
+    },
+    {
+      "id": "q4",
+      "q": "Weiss, Simoncelli and Adelson (2002) explained a range of motion illusions with a model that assumed:",
+      "options": [
+        "A prior favouring fast motion",
+        "No prior at all, only noisy measurements",
+        "Noisy measurements plus a prior that slow motion is more likely",
+        "A memory of previously seen speeds"
+      ],
+      "answer": 2,
+      "explain": "Two assumptions: motion measurements are noisy, and slower motions are more likely than faster ones. The illusions came out as sensible best guesses."
+    },
+    {
+      "id": "q5",
+      "q": "In the fitting exercise, why did fixing the sensory noise with a separate test make the model more convincing?",
+      "options": [
+        "It made the fit error larger",
+        "Only one prior then fitted the data, and the model made a prediction that could fail",
+        "It removed the need for any prior",
+        "It made the data more accurate"
+      ],
+      "answer": 1,
+      "explain": "When one ingredient is measured independently, the model can no longer be tuned freely. A fit under those conditions, plus a risky prediction, is real evidence."
+    }
+  ],
+  "written": {
+    "prompt": "In four or five sentences, explain why measuring a prior independently, before looking at the main data, makes a Bayesian account of a result more convincing. Give an example of how it could be done.",
+    "guidance": "A good answer says that if the prior can be chosen freely, it can be tuned to fit almost any result, so a good fit is weak evidence (the just-so concern); that fixing the prior from separate data removes that freedom; that the model then makes a prediction that could fail, so a successful fit is a real test; and gives an example, such as measuring the spread of the stimuli people experienced in training, or measuring sensory noise in a separate task, or checking that one prior works across several different tasks."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is an ideal observer?", "back": "A model of the best possible performance given the information available in a task." },
+    { "id": "c2", "front": "What are the three ingredients of a Bayesian model of a task?", "back": "A prior, a likelihood (how noisy the data are) and a loss function (what errors cost)." },
+    { "id": "c3", "front": "What are Marr's three levels of explanation?", "back": "Computational (what problem is solved), algorithmic (what procedure), implementational (what hardware)." },
+    { "id": "c4", "front": "At which of Marr's levels do most Bayesian models work?", "back": "The computational level." },
+    { "id": "c5", "front": "What is the just-so story criticism (Bowers and Davis 2012)?", "back": "Flexible priors, likelihoods and costs let Bayesian models explain almost any result after the fact." },
+    { "id": "c6", "front": "What is Bayesian fundamentalism (Jones and Love 2011)?", "back": "Treating the Bayesian framework as the whole explanation while ignoring mechanisms and rival models." },
+    { "id": "c7", "front": "What did Weiss, Simoncelli and Adelson (2002) propose?", "back": "That a prior favouring slow speeds, plus noisy measurements, explains many motion illusions." },
+    { "id": "c8", "front": "What did Rahnev and Denison (2018) argue?", "back": "Perceptual decisions are often suboptimal (eight classes reviewed), and claims of optimality are hard to establish." },
+    { "id": "c9", "front": "How can Bayesian claims be made testable?", "back": "Fix priors and costs independently, check the same prior across tasks, and compare fairly with rival models." }
+  ],
+  "reflection": "Think of an explanation you like for how people behave, perhaps about yourself or someone you know. Could it have explained the opposite behaviour just as easily? What observation would show it to be wrong?",
+  "deeper": [
+    { "kind": "Paper", "title": "Jones and Love (2011), Bayesian fundamentalism or enlightenment?", "url": "https://doi.org/10.1017/S0140525X10003134", "why": "The fundamentalism critique, followed by open commentaries from both supporters and critics." },
+    { "kind": "Paper", "title": "Knill and Pouget (2004), The Bayesian brain: the role of uncertainty in neural coding and computation", "url": "https://doi.org/10.1016/j.tins.2004.10.007", "why": "The review that set out how neurons might represent probabilities, the implementational side of the debate." },
+    { "kind": "Text", "title": "MIT OpenCourseWare 9.66J, Computational Cognitive Science (Tenenbaum, Fall 2004)", "url": "https://ocw.mit.edu/courses/9-66j-computational-cognitive-science-fall-2004/", "why": "Lecture notes and readings on Bayesian models of learning and reasoning. Notes only, no video. No free lecture on the critiques was found." }
+  ]
+}

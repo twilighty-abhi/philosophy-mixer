@@ -1,0 +1,136 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "A thermometer reads exactly 2 degrees too high every single time. It is:",
+      "options": [
+        "Valid but not reliable",
+        "Reliable but not valid",
+        "Neither reliable nor valid",
+        "Both reliable and valid"
+      ],
+      "answer": 1,
+      "explain": "Giving the same error every time is consistency, so it is reliable. But the readings are systematically wrong, so it is not valid as a measure of the true temperature."
+    },
+    {
+      "id": "q2",
+      "q": "What separates a ratio scale from an interval scale?",
+      "options": [
+        "A ratio scale has ordered categories",
+        "A ratio scale has fewer possible values",
+        "A ratio scale has unequal gaps between values",
+        "A ratio scale has a true zero, so 'twice as much' makes sense"
+      ],
+      "answer": 3,
+      "explain": "Both have equal gaps. Only a ratio scale, such as reaction time, has a true zero. That is why 400 milliseconds is twice 200, but 20 degrees Celsius is not twice as hot as 10."
+    },
+    {
+      "id": "q3",
+      "q": "A new anxiety questionnaire has a very high Cronbach's alpha. What does that tell you?",
+      "options": [
+        "The questionnaire is valid",
+        "People get the same score a month later",
+        "The items tend to agree with each other",
+        "The questionnaire predicts anxiety disorders"
+      ],
+      "answer": 2,
+      "explain": "Alpha measures internal consistency: whether the items hang together. It says nothing on its own about whether they measure anxiety, and it is not the same as test-retest reliability."
+    },
+    {
+      "id": "q4",
+      "q": "A self-report questionnaire of extraversion agrees closely with friends' ratings of the same people's extraversion. This is evidence of:",
+      "options": [
+        "Convergent validity",
+        "Discriminant validity",
+        "Face validity",
+        "Inter-rater reliability only"
+      ],
+      "answer": 0,
+      "explain": "Two different methods (self-report and friends' ratings) measuring the same trait agree. That is convergent validity, one half of Campbell and Fiske's multitrait-multimethod idea."
+    },
+    {
+      "id": "q5",
+      "q": "Why do Flake and Fried argue that poor measurement practices hurt replication?",
+      "options": [
+        "Because if scales are made up, changed or poorly reported, two studies may not be measuring the same thing",
+        "Because measures are always unreliable",
+        "Because questionnaires should never be used",
+        "Because statistics cannot be applied to psychological data"
+      ],
+      "answer": 0,
+      "explain": "If one study's 'wellbeing' scale differs from another's, a failed replication may reflect different measures, not a false finding. Hidden measurement choices also give researchers room to get the result they want."
+    }
+  ],
+  "written": {
+    "prompt": "Choose a construct, such as stress or loneliness. Describe how you would check whether a new questionnaire for it is reliable, and how you would gather evidence that it is valid.",
+    "guidance": "A good answer covers reliability with at least two methods (giving it twice to the same people some weeks apart and checking the scores agree; checking that items meant to measure the same thing agree with each other). For validity it makes predictions the theory implies (for example, scores should rise before a stressful event, relate to a different method such as a partner's rating, and relate only weakly to unrelated traits), and notes that construct validity is built from many such checks, not one. A strong answer adds that the evidence should come from people like those the questionnaire will be used with."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "front": "What is a construct?",
+      "back": "A concept that cannot be observed directly, such as intelligence or anxiety, inferred from behaviour and responses."
+    },
+    {
+      "id": "c2",
+      "front": "The four levels of measurement, in order?",
+      "back": "Nominal (categories), ordinal (order, unequal gaps), interval (equal gaps, no true zero), ratio (equal gaps and a true zero)."
+    },
+    {
+      "id": "c3",
+      "front": "What is reliability?",
+      "back": "Consistency: a measure gives similar results when nothing real has changed."
+    },
+    {
+      "id": "c4",
+      "front": "Three kinds of reliability?",
+      "back": "Test-retest (over time), internal consistency (items agree; often Cronbach's alpha), inter-rater (observers agree)."
+    },
+    {
+      "id": "c5",
+      "front": "What is validity?",
+      "back": "Whether a measure captures what it claims to measure."
+    },
+    {
+      "id": "c6",
+      "front": "Why is reliability necessary but not sufficient for validity?",
+      "back": "An inconsistent measure cannot track anything, but a consistent one can still measure the wrong thing, like a scale that is always 3 kg out."
+    },
+    {
+      "id": "c7",
+      "front": "What is construct validity?",
+      "back": "Whether scores behave as the theory of the construct predicts, built up through many tests (Cronbach and Meehl 1955)."
+    },
+    {
+      "id": "c8",
+      "front": "Convergent versus discriminant validity?",
+      "back": "Convergent: different methods measuring the same trait agree. Discriminant: measures of different traits do not correlate just because they share a method."
+    },
+    {
+      "id": "c9",
+      "front": "What are questionable measurement practices (Flake and Fried 2020)?",
+      "back": "Using scales without evidence, changing them between studies, or not reporting measurement details, which hides flexibility and undermines replication."
+    }
+  ],
+  "reflection": "Think of a number that is used to judge you or people you know: an exam grade, a performance rating, a step count, a credit score. Is it reliable? Is it valid for what it is used to decide? What would you want to check before trusting it?",
+  "deeper": [
+    {
+      "kind": "Paper",
+      "title": "Flake and Fried (2020), Measurement schmeasurement",
+      "url": "https://doi.org/10.1177/2515245920952393",
+      "why": "An accessible, practical paper on how measurement goes wrong and the questions to ask of any scale."
+    },
+    {
+      "kind": "Chapter",
+      "title": "OpenStax Psychology 2e, chapter 2: Psychological research",
+      "url": "https://openstax.org/books/psychology-2e/pages/2-introduction",
+      "why": "A free textbook chapter on research methods. Its coverage of reliability and validity specifically was not confirmed."
+    },
+    {
+      "kind": "Lecture",
+      "title": "MIT OpenCourseWare 9.00SC, Science and Research",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/science-research/",
+      "why": "Includes questions on types of validity. A partial fit: no free lecture on reliability, construct validity or the multitrait-multimethod matrix was found."
+    }
+  ]
+}

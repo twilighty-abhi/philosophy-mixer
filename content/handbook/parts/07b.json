@@ -1,0 +1,1329 @@
+[
+  {
+    "id": "propinquity",
+    "name": "Propinquity",
+    "aka": [
+      "proximity effect",
+      "Westgate study"
+    ],
+    "kind": "effect",
+    "category": "social-perception",
+    "oneLine": "People tend to become friends or partners with those who live or work physically close to them.",
+    "explanation": "Propinquity just means nearness. The idea is that who you happen to be near shapes who you get to know, like and befriend. The classic example is a study of married-student housing at MIT, often called the Westgate study, by Festinger, Schachter and Back. Friendships formed most between people who lived close together or who shared stairways and mail areas. Nearness matters because it creates repeated, easy contact, which links to mere exposure. The library only checked this study through secondary summaries, so treat the details as less certain than the general idea.",
+    "example": "You end up close friends with the neighbour whose door is next to yours at university, not the person three floors up.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library records no replication test for this idea, and the 1950 study was only read through secondary summaries."
+    },
+    "watchFor": "Notice how many of your friendships started because of where you sat, lived or worked, not because of a careful search.",
+    "origin": "Festinger, Schachter and Back, 1950 (Westgate housing study).",
+    "related": [
+      "mere-exposure",
+      "similarity-attraction"
+    ],
+    "seeAlso": [
+      "mere exposure"
+    ],
+    "lessons": [
+      "07-social-psychology/w5-l1-attraction"
+    ]
+  },
+  {
+    "id": "mere-exposure",
+    "name": "Mere-exposure effect",
+    "aka": [
+      "familiarity effect",
+      "exposure effect"
+    ],
+    "kind": "effect",
+    "category": "social-perception",
+    "oneLine": "Seeing something repeatedly tends to make you like it more, up to a point.",
+    "explanation": "Repeated exposure to a stimulus, such as a face, a nonsense word or a symbol, usually increases how much people like it, even when they do not remember seeing it before. Zajonc showed this in 1968. A later meta-analysis by Montoya and colleagues in 2017, covering 81 articles, found that liking often rises and then levels off or drops after many repetitions, a pattern shaped like an upside-down U. The pattern depends on the type of stimulus, how long it is shown and how liking is measured. So more repetition is not always better. Familiarity mostly breeds a little liking, provided the first impression was not negative.",
+    "example": "A song you found mildly annoying on first listen becomes a favourite after hearing it on the radio all summer.",
+    "evidence": {
+      "status": "replicated",
+      "note": "Familiarity reliably raises liking in many settings, but too much repetition can backfire.",
+      "findingId": "mere-exposure"
+    },
+    "watchFor": "Notice whether you like something simply because it is everywhere, such as a brand, a face or a song.",
+    "origin": "Zajonc, 1968.",
+    "related": [
+      "propinquity",
+      "similarity-attraction"
+    ],
+    "seeAlso": [
+      "propaganda and repetition"
+    ],
+    "lessons": [
+      "07-social-psychology/w5-l1-attraction"
+    ]
+  },
+  {
+    "id": "similarity-attraction",
+    "name": "Similarity-attraction effect",
+    "aka": [
+      "birds of a feather",
+      "similarity effect"
+    ],
+    "kind": "effect",
+    "category": "social-perception",
+    "oneLine": "People tend to like others who are, or seem to be, similar to them.",
+    "explanation": "Folk wisdom says both that birds of a feather flock together and that opposites attract. The research favours similarity. A meta-analysis by Montoya, Horton and Kirchner in 2008 pooled 460 effect sizes from 313 studies. Actual similarity (r = .47) and perceived similarity (r = .39) were both linked to attraction. Actual similarity mattered mostly when people had no interaction or a short one. In existing relationships its effect was not significant, while perceived similarity predicted attraction at every stage. In other words, what matters most over time is how similar you think someone is. Evidence that opposites attract is weak.",
+    "example": "You warm to a new colleague on discovering you both love the same obscure band.",
+    "evidence": {
+      "status": "replicated",
+      "note": "A large meta-analysis supports the link, though only 2 of its 313 studies were from 2000 or later."
+    },
+    "watchFor": "Check whether your liking for someone rests on real overlap or only on a few shared signals.",
+    "origin": "Montoya, Horton and Kirchner, 2008 (meta-analysis).",
+    "related": [
+      "propinquity",
+      "matching-hypothesis",
+      "mere-exposure"
+    ],
+    "seeAlso": [
+      "ingroup favouritism"
+    ],
+    "lessons": [
+      "07-social-psychology/w5-l1-attraction"
+    ]
+  },
+  {
+    "id": "matching-hypothesis",
+    "name": "Matching hypothesis",
+    "kind": "theory",
+    "category": "social-perception",
+    "oneLine": "The idea that people tend to pair up with partners who are about as physically attractive as themselves.",
+    "explanation": "The matching hypothesis says that people do not simply go for the most attractive partner. Instead they pair with someone of similar attractiveness, perhaps because they weigh their own realistic chances of being accepted. The library notes that people rate attractiveness quite consistently and that it has some influence on first liking, but support for matching is mixed. It also records that in real choices people consider realistic odds and other traits, so the common belief that everyone wants the most attractive partner is too simple.",
+    "example": "Two people who each judge themselves 'about average' hit it off at a party and avoid chasing the most striking person in the room.",
+    "evidence": {
+      "status": "mixed",
+      "note": "The library describes the evidence for matching on attractiveness as mixed."
+    },
+    "related": [
+      "similarity-attraction",
+      "stated-vs-actual-preferences"
+    ],
+    "seeAlso": [
+      "halo effect"
+    ],
+    "lessons": [
+      "07-social-psychology/w5-l1-attraction"
+    ]
+  },
+  {
+    "id": "stated-vs-actual-preferences",
+    "name": "Stated versus actual preferences in attraction",
+    "aka": [
+      "speed-dating studies",
+      "Eastwick and Finkel speed-dating study"
+    ],
+    "kind": "effect",
+    "category": "social-perception",
+    "oneLine": "What people say they want in a partner often fails to predict who they actually like when they meet someone.",
+    "explanation": "Before a speed-dating event, people reported strong sex-linked preferences, with men valuing attractiveness more and women valuing earning prospects more. Yet Eastwick and Finkel found no sex differences in how much a real partner's attractiveness and earning prospects were linked to romantic interest, and the stated preferences did not predict who people actually desired. A direct replication by Selterman and colleagues in 2015 with 307 participants also found no gender difference in real-partner interest. A later machine-learning study (Joel, Eastwick and Finkel, 2017) could predict some of how much a person generally desires or is desired, but none of the unique chemistry between particular pairs. Whether stated ideals predict real attraction is not settled.",
+    "example": "Someone writes a long wish list for a partner, then falls for a person who matches almost none of it.",
+    "evidence": {
+      "status": "mixed",
+      "note": "One direct replication supports the finding about no sex difference in real-partner interest, but it does not settle whether stated ideals predict real attraction."
+    },
+    "watchFor": "Be wary of dating profiles and checklists as a guide to who you will like in person.",
+    "origin": "Eastwick and Finkel, 2008.",
+    "related": [
+      "matching-hypothesis",
+      "similarity-attraction"
+    ],
+    "seeAlso": [
+      "mate preferences",
+      "evolutionary psychology"
+    ],
+    "lessons": [
+      "07-social-psychology/w5-l1-attraction"
+    ]
+  },
+  {
+    "id": "reciprocity-of-liking",
+    "name": "Reciprocity of liking",
+    "aka": [
+      "reciprocal liking"
+    ],
+    "kind": "principle",
+    "category": "social-perception",
+    "oneLine": "We tend to like people more when we know they like us.",
+    "explanation": "This is a widely taught idea: learning that someone likes you raises how much you like them back. The library flags it clearly. It says no source for this claim was checked for the lesson, so it should be treated as unverified here. It is included because learners often meet it by name, and because it fits with how proximity, similarity and familiarity shape liking.",
+    "example": "A classmate says she enjoyed talking to you, and you find yourself thinking more warmly about her.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library records no replication test and says the claim is unverified."
+    },
+    "related": [
+      "similarity-attraction",
+      "propinquity"
+    ],
+    "seeAlso": [
+      "Cialdini's liking principle"
+    ],
+    "lessons": [
+      "07-social-psychology/w5-l1-attraction"
+    ]
+  },
+  {
+    "id": "adult-attachment-theory",
+    "name": "Adult romantic attachment theory",
+    "aka": [
+      "romantic attachment",
+      "Hazan and Shaver love quiz",
+      "attachment styles in adults"
+    ],
+    "kind": "theory",
+    "category": "development-personality",
+    "oneLine": "Romantic love works a bit like a child's bond with a caregiver: seeking closeness, distress on separation, and a partner as a safe base.",
+    "explanation": "Building on John Bowlby's work on infants, Hazan and Shaver proposed in 1987 that adult romantic love is also an attachment process. In a newspaper love quiz, readers chose the description that fit their feelings. The paper's abstract says the mix of secure, avoidant and anxious styles in adults was roughly like that in infancy. The exact split is unconfirmed, and the sample was self-selected. A nationally representative US survey (Mickelson, Kessler and Shaver, 1997) found 59% secure, 25% avoidant and 11% anxious, a better estimate. Styles are better seen as a continuum than three boxes, and they can shift with relationship experience.",
+    "example": "After an argument, one partner needs to talk straight away while the other wants space.",
+    "evidence": {
+      "status": "replicated",
+      "note": "A nationally representative survey reported a similar distribution of styles to the original, though measurement has changed since.",
+      "findingId": "attachment-strange-situation"
+    },
+    "origin": "Hazan and Shaver, 1987.",
+    "related": [
+      "attachment-anxiety-and-avoidance",
+      "four-horsemen"
+    ],
+    "seeAlso": [
+      "Bowlby's attachment theory",
+      "Strange Situation"
+    ],
+    "lessons": [
+      "07-social-psychology/w5-l2-love-attachment-conflict"
+    ]
+  },
+  {
+    "id": "attachment-anxiety-and-avoidance",
+    "name": "Attachment anxiety and avoidance",
+    "aka": [
+      "two-dimension model of attachment"
+    ],
+    "kind": "model",
+    "category": "development-personality",
+    "oneLine": "Adult attachment can be described on two scales: fear of rejection (anxiety) and discomfort with closeness (avoidance).",
+    "explanation": "Researchers now describe adult attachment with two dimensions instead of three fixed types. Attachment anxiety is fear of rejection or abandonment by a partner. Attachment avoidance is discomfort with closeness and depending on others. Most people sit somewhere along both scales. Secure adults tend to report higher relationship satisfaction, while anxious and avoidant styles go with more conflict and lower satisfaction, though the effects are described as modest. Mickelson and colleagues found insecure adult attachment strongly related to difficult childhood experiences and to some personality traits. The library did not check a meta-analysis for these claims.",
+    "example": "A person who often checks their phone for a partner's reply may score high on anxiety. Someone who dislikes sharing feelings may score high on avoidance.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library records no replication test for the two-dimension model and says the effect summary was not checked against a meta-analysis."
+    },
+    "related": [
+      "adult-attachment-theory"
+    ],
+    "seeAlso": [
+      "secure base"
+    ],
+    "lessons": [
+      "07-social-psychology/w5-l2-love-attachment-conflict"
+    ]
+  },
+  {
+    "id": "four-horsemen",
+    "name": "Four Horsemen of conflict",
+    "aka": [
+      "Gottman's observational research",
+      "Gottman conflict research"
+    ],
+    "kind": "model",
+    "category": "development-personality",
+    "oneLine": "Gottman's label for four negative habits in couple arguments: criticism, contempt, defensiveness and stonewalling.",
+    "explanation": "John Gottman and Robert Levenson studied 73 married couples in 1983 and again in 1987, using lab conversations and body measures. Couples classed as nonregulated showed more negative emotion, more stubbornness and withdrawal and more defensiveness, and were at greater risk of separating or divorcing. The catchy label 'Four Horsemen' comes from Gottman's later popular writing and was not checked by the library. The research is observational, so it shows a link, not that avoiding contempt will cause a better marriage. Contempt might even be a symptom of an unhappy marriage, not a cause.",
+    "example": "A couple argue about chores. One says 'you never help', the other rolls their eyes and goes silent.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "No independent replication was found for the 1992 paper. A critique by Heyman and Slep is a methods critique, not a replication."
+    },
+    "watchFor": "Notice whether arguments slide from the issue into attacks on the person.",
+    "origin": "Gottman and Levenson, 1992; the Four Horsemen label is from his later writing.",
+    "related": [
+      "five-to-one-ratio",
+      "cross-validation",
+      "adult-attachment-theory"
+    ],
+    "seeAlso": [
+      "John Gottman"
+    ],
+    "lessons": [
+      "07-social-psychology/w5-l2-love-attachment-conflict"
+    ]
+  },
+  {
+    "id": "five-to-one-ratio",
+    "name": "Five-to-one ratio",
+    "aka": [
+      "Gottman ratio",
+      "magic ratio"
+    ],
+    "kind": "principle",
+    "category": "development-personality",
+    "oneLine": "A widely quoted rule that stable couples show about five positive interactions for each negative one.",
+    "explanation": "This ratio is often quoted from Gottman's work. The library says it is said to come from particular lab conversations, is not a precise rule, and that its original source was not checked. It is included because learners meet it by name. Treat it as a rough popular summary, not a number to measure your own relationship by.",
+    "example": "A friend says 'you need five kind remarks for every complaint' and cites it as science.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library did not check the source of the ratio and records no replication test."
+    },
+    "watchFor": "Be careful when a single neat number is offered as a law of relationships.",
+    "related": [
+      "four-horsemen"
+    ],
+    "lessons": [
+      "07-social-psychology/w5-l2-love-attachment-conflict"
+    ]
+  },
+  {
+    "id": "cross-validation",
+    "name": "Cross-validation",
+    "aka": [
+      "out-of-sample testing"
+    ],
+    "kind": "principle",
+    "category": "research-methods",
+    "oneLine": "Testing a prediction model on new cases, not the ones it was built from, so its accuracy is not inflated.",
+    "explanation": "A model fitted to known outcomes will usually look better on those same cases than it would on new ones, because it partly learns the quirks of that data. Cross-validation means checking the model on fresh cases. Heyman and Slep argued in 2001 that divorce-prediction results without cross-validation should be treated with extreme caution, especially for events that are rare. They said no published divorce-prediction study on general-population couples had used it. This is why headline claims such as 'predicts divorce with 90% accuracy' should be treated warily.",
+    "example": "A model predicts last year's winners perfectly because it was built from last year's results, but fails on this year's.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a methods principle, not an empirical finding."
+    },
+    "watchFor": "Ask whether a prediction claim was tested on new cases.",
+    "origin": "Applied to divorce prediction by Heyman and Slep, 2001.",
+    "related": [
+      "four-horsemen"
+    ],
+    "seeAlso": [
+      "overfitting",
+      "base rate"
+    ],
+    "lessons": [
+      "07-social-psychology/w5-l2-love-attachment-conflict"
+    ]
+  },
+  {
+    "id": "investment-model",
+    "name": "Investment model of commitment",
+    "aka": [
+      "Rusbult's investment model"
+    ],
+    "kind": "model",
+    "category": "social-perception",
+    "oneLine": "Commitment to a relationship rises with satisfaction and investments, and falls when alternatives look attractive.",
+    "explanation": "Caryl Rusbult proposed in 1980 that commitment depends on three things. Satisfaction is the rewards minus costs, compared with what you expect. Quality of alternatives is how good your options are outside the relationship. Investment size is what you would lose by leaving, such as time, shared friends, possessions and memories. The model explains why people stay in unhappy relationships (big investments, poor alternatives) and leave happy ones (attractive alternatives). The original paper used two student studies and did not follow couples over time. It describes averages and is not advice for one person. It should never be used to blame people who stay in harmful relationships.",
+    "example": "Someone stays in a so-so relationship because they share a home, friends and years of history, and have no obvious alternative.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The Le and Agnew (2003) meta-analysis is described as supporting it, but the library only knows this through secondary reviews. Most data are self-reports from Western samples."
+    },
+    "origin": "Caryl Rusbult, 1980.",
+    "related": [
+      "accommodation",
+      "cohabitation-effect"
+    ],
+    "seeAlso": [
+      "Sternberg's triangular theory of love"
+    ],
+    "lessons": [
+      "07-social-psychology/w5-l3-commitment-breakups"
+    ]
+  },
+  {
+    "id": "accommodation",
+    "name": "Accommodation in relationships",
+    "aka": [
+      "accommodation and sacrifice"
+    ],
+    "kind": "principle",
+    "category": "social-perception",
+    "oneLine": "Holding back the urge to hit back at a partner's bad behaviour and responding constructively instead.",
+    "explanation": "Rusbult, Verette, Whitney, Slovik and Lipkus developed the idea of accommodation in 1991, in a paper reporting six studies. It means restraining the urge to retaliate when a partner acts destructively and responding in a constructive way. The usual summary is that this goes with better relationship outcomes, but the library did not check the effect sizes. Like the investment model, it is about averages, not a rule for any single couple.",
+    "example": "A partner snaps at you after a bad day, and you let it go and ask what is wrong instead of snapping back.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library confirmed the concept only from secondary sources and did not check effect sizes."
+    },
+    "origin": "Rusbult, Verette, Whitney, Slovik and Lipkus, 1991.",
+    "related": [
+      "investment-model"
+    ],
+    "lessons": [
+      "07-social-psychology/w5-l3-commitment-breakups"
+    ]
+  },
+  {
+    "id": "cohabitation-effect",
+    "name": "Cohabitation effect",
+    "aka": [
+      "living together before marriage and divorce"
+    ],
+    "kind": "effect",
+    "category": "social-perception",
+    "oneLine": "The claim that couples who live together before marrying are more likely to divorce.",
+    "explanation": "Older studies linked living together before marriage to a higher chance of divorce. Some analyses (Reinhold, 2010; Manning and Cohen, 2012) found the link weaker in newer cohorts. Rosenfeld and Roesler (2019) argue that the weakening is an artefact of newer marriages not yet having been observed for long, and that the association is consistent across cohorts once marriages pass five years. Kuperberg (2014) points to the age at which couples move in together. The library read all of this from secondary summaries and calls the question contested. The link is also partly a selection effect, so it does not show that cohabiting causes divorce.",
+    "example": "A news story says 'living together first raises divorce risk', ignoring who chooses to cohabit and when.",
+    "evidence": {
+      "status": "mixed",
+      "note": "The library reports conflicting analyses and says the question is contested, not settled."
+    },
+    "watchFor": "Ask whether a correlation could come from who chooses to cohabit, not from cohabiting itself.",
+    "related": [
+      "investment-model"
+    ],
+    "seeAlso": [
+      "selection effect",
+      "correlation and causation"
+    ],
+    "lessons": [
+      "07-social-psychology/w5-l3-commitment-breakups"
+    ]
+  },
+  {
+    "id": "bystander-effect",
+    "name": "Bystander effect",
+    "aka": [
+      "Darley and Latane seizure study",
+      "bystander intervention"
+    ],
+    "kind": "effect",
+    "category": "social-influence",
+    "oneLine": "People are less likely to help in an emergency when other people are present.",
+    "explanation": "In Darley and Latane's 1968 study, participants talked over an intercom, and one voice, a recording, seemed to have a seizure. People who thought only they knew reported it quickly. Those who thought four others were also listening were much less likely to act. The reported rates were 85%, 62% and 31% for two, three and six-person groups, but these figures come from a secondary summary. A 2011 meta-analysis by Fischer and colleagues found an overall effect of g = -0.35, weaker in dangerous situations, with a perpetrator present, or when bystanders could offer support. A CCTV study of 219 public conflicts found that at least one bystander helped in 9 of 10, and more bystanders went with a higher chance of help. That study is correlational.",
+    "example": "At a crowded station someone slumps on a bench, and everyone assumes someone else will check on them.",
+    "evidence": {
+      "status": "mixed",
+      "note": "The effect is reliable in ambiguous situations but weaker or reversed in clear, dangerous emergencies.",
+      "findingId": "bystander-effect"
+    },
+    "watchFor": "In an unclear situation with many people around, remember that everyone else may be waiting too.",
+    "counter": "Naming a specific person and asking them to help is one way to break the wait, though the library does not test this.",
+    "origin": "Darley and Latane, 1968.",
+    "related": [
+      "diffusion-of-responsibility",
+      "pluralistic-ignorance",
+      "five-step-helping-model",
+      "kitty-genovese-myth",
+      "group-identity-and-helping"
+    ],
+    "seeAlso": [
+      "Good Samaritan study"
+    ],
+    "lessons": [
+      "07-social-psychology/w6-l1-bystander-effect"
+    ]
+  },
+  {
+    "id": "diffusion-of-responsibility",
+    "name": "Diffusion of responsibility",
+    "kind": "effect",
+    "category": "social-influence",
+    "oneLine": "Each person feels less personally responsible for acting when others could act too.",
+    "explanation": "When several people witness a problem, responsibility is spread across all of them. Each individual feels that it is less their job to help, and so each may do nothing. It is one of the main explanations for the bystander effect. The two other explanations the library gives are pluralistic ignorance, where everyone looks calm so nobody sees an emergency, and evaluation apprehension, fear of looking foolish. The Darley and Latane intercom study was titled with this term.",
+    "example": "In a group chat someone asks for help and no one replies because each person thinks another will.",
+    "evidence": {
+      "status": "mixed",
+      "note": "It is the explanation offered for the bystander effect, which is mixed: reliable in ambiguous situations, weaker in dangerous ones."
+    },
+    "watchFor": "Notice when you are thinking 'someone else will deal with it'.",
+    "origin": "Darley and Latane, 1968.",
+    "related": [
+      "bystander-effect",
+      "pluralistic-ignorance"
+    ],
+    "seeAlso": [
+      "social loafing"
+    ],
+    "lessons": [
+      "07-social-psychology/w6-l1-bystander-effect"
+    ]
+  },
+  {
+    "id": "pluralistic-ignorance",
+    "name": "Pluralistic ignorance",
+    "kind": "effect",
+    "category": "social-influence",
+    "oneLine": "Each person privately disagrees with a norm but wrongly thinks everyone else supports it.",
+    "explanation": "In an emergency, people look at each other to decide whether something is serious. If everyone stays calm, each person concludes it must not be an emergency, even though each is in fact worried. The same pattern shows up with norms. Prentice and Miller found in 1993 that Princeton students believed they were more uncomfortable with campus drinking practices than the average student. Over a semester, male students shifted their attitudes toward what they wrongly took to be the norm. A meta-analysis of 23 studies (Borsari and Carey, 2003) found consistent gaps between self and others in perceived drinking norms, larger for injunctive norms.",
+    "example": "A lecturer asks 'any questions?', nobody understands, nobody asks, and each thinks they are the only one who is lost.",
+    "evidence": {
+      "status": "replicated",
+      "note": "A meta-analysis of 23 studies backs the idea for drinking norms, though it was not a formal replication project."
+    },
+    "watchFor": "Ask yourself whether others really hold the view they seem to, or whether they are also hiding doubt.",
+    "origin": "Prentice and Miller, 1993.",
+    "related": [
+      "bystander-effect",
+      "descriptive-norm",
+      "injunctive-norm"
+    ],
+    "lessons": [
+      "07-social-psychology/w6-l1-bystander-effect",
+      "07-social-psychology/w7-l2-norms-contagion"
+    ]
+  },
+  {
+    "id": "evaluation-apprehension",
+    "name": "Evaluation apprehension",
+    "kind": "effect",
+    "category": "social-influence",
+    "oneLine": "Worry about being judged by others, which can change how you behave, such as holding back from helping.",
+    "explanation": "Evaluation apprehension is fear of looking foolish or being judged. In the bystander literature it is one reason people may not step in: they worry that they have misread the situation and will be embarrassed. It is listed alongside diffusion of responsibility and pluralistic ignorance. The library gives no separate test of this idea.",
+    "example": "You hesitate to ask whether a stranger is unwell in case you are wrong and look silly.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library records no replication test for this idea."
+    },
+    "watchFor": "Notice when fear of embarrassment, not real doubt, is stopping you.",
+    "related": [
+      "bystander-effect",
+      "diffusion-of-responsibility"
+    ],
+    "lessons": [
+      "07-social-psychology/w6-l1-bystander-effect"
+    ]
+  },
+  {
+    "id": "five-step-helping-model",
+    "name": "Latane and Darley five-step model of helping",
+    "aka": [
+      "decision model of bystander intervention"
+    ],
+    "kind": "model",
+    "category": "social-influence",
+    "oneLine": "Helping needs five steps: notice, interpret it as an emergency, take responsibility, decide how to help, then act.",
+    "explanation": "Latane and Darley's model breaks helping into a chain. First you notice the event. Second you decide it is an emergency. Third you take responsibility for acting. Fourth you decide how to help. Fifth you act. A failure at any step means no help. The presence of other people can add a barrier at several steps: others may distract you, make the event look harmless, or let you assume someone else will take charge.",
+    "example": "You see smoke but think it is just a barbecue, so you stop at step two.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library gives the model but records no test of it."
+    },
+    "origin": "Latane and Darley.",
+    "related": [
+      "bystander-effect",
+      "diffusion-of-responsibility"
+    ],
+    "lessons": [
+      "07-social-psychology/w6-l1-bystander-effect"
+    ]
+  },
+  {
+    "id": "kitty-genovese-myth",
+    "name": "Kitty Genovese '38 witnesses' story",
+    "aka": [
+      "Genovese myth",
+      "parable of the 38 witnesses"
+    ],
+    "kind": "effect",
+    "category": "social-influence",
+    "oneLine": "The famous claim that 38 neighbours watched a murder and did nothing is not supported by the records.",
+    "explanation": "In 1964 Kitty Genovese was murdered in New York, and newspapers said 38 neighbours watched and did nothing. The story launched research on bystanders. Manning, Levine and Collins used archive material, including the trial record, in 2007 and found no evidence for 38 witnesses, for witnesses seeing the murder, or for witnesses remaining inactive. At the trial five apartment witnesses were called, three of whom had seen Genovese with her attacker. The authors treat later accounts, such as a neighbour phoning police, as not conclusive. So the safest summary is that the popular story is unsupported, not that the true sequence is fully known. The bystander effect itself is a separate question and has independent support.",
+    "example": "A textbook opens with the '38 witnesses' story as if it were established fact.",
+    "evidence": {
+      "status": "failed",
+      "note": "Historical review shows the story of 38 inactive witnesses was inaccurate.",
+      "findingId": "kitty-genovese"
+    },
+    "watchFor": "Be wary of vivid, simple stories that explain a whole research field.",
+    "origin": "Challenged by Manning, Levine and Collins, 2007.",
+    "related": [
+      "bystander-effect"
+    ],
+    "lessons": [
+      "07-social-psychology/w6-l1-bystander-effect"
+    ]
+  },
+  {
+    "id": "group-identity-and-helping",
+    "name": "Group identity and helping",
+    "aka": [
+      "Levine football-shirt study"
+    ],
+    "kind": "effect",
+    "category": "social-influence",
+    "oneLine": "People are more likely to help a stranger who shares their group identity, and a broader shared identity can widen who they help.",
+    "explanation": "Levine, Prosser, Evans and Reicher ran two real-life experiments in 2005. In Study 1, an injured stranger wearing the shirt of the participant's own football team was helped more than one in a rival team's shirt or a plain sports shirt. In Study 2, making a broader shared identity salient extended helping to people who had been seen as the out-group, but not to those showing no group signs. So social context affects helping, but not simply by making people callous.",
+    "example": "A fan helps a runner who falls wearing their club's colours but walks past one in a rival's colours.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library lists this as having a small number of replications and records no formal replication test."
+    },
+    "origin": "Levine, Prosser, Evans and Reicher, 2005.",
+    "related": [
+      "bystander-effect"
+    ],
+    "seeAlso": [
+      "social identity theory",
+      "ingroup favouritism"
+    ],
+    "lessons": [
+      "07-social-psychology/w6-l1-bystander-effect"
+    ]
+  },
+  {
+    "id": "empathy-altruism-hypothesis",
+    "name": "Empathy-altruism hypothesis",
+    "aka": [
+      "Batson's empathy-altruism model"
+    ],
+    "kind": "theory",
+    "category": "social-influence",
+    "oneLine": "Daniel Batson's claim that feeling empathic concern for someone produces helping aimed at their welfare, not at easing your own distress.",
+    "explanation": "Prosocial behaviour is any voluntary action meant to benefit others. Altruism is helping motivated by concern for the other person's welfare. Egoistic explanations say people really help to relieve their own distress, gain rewards, avoid guilt or look good. Batson argued that empathic concern, meaning sympathy and tenderness for someone in need, creates genuinely other-directed motivation. In experiments where escape was easy, people high in empathic concern still helped, which a pure self-relief account would not predict. The library gives this from a secondary summary only. Cialdini and colleagues challenged the interpretation and argued for self-other overlap and egoistic motives. The debate is not fully settled.",
+    "example": "Seeing a friend in tears, you help because you care about them, not just because their distress is hard to watch.",
+    "evidence": {
+      "status": "disputed",
+      "note": "Rival researchers challenge the interpretation, and the debate is not fully settled, though many accept altruistic motivation exists."
+    },
+    "origin": "Daniel Batson.",
+    "related": [
+      "negative-state-relief"
+    ],
+    "seeAlso": [
+      "egoism and altruism in ethics"
+    ],
+    "lessons": [
+      "07-social-psychology/w6-l2-altruism-cooperation"
+    ]
+  },
+  {
+    "id": "negative-state-relief",
+    "name": "Negative-state relief",
+    "aka": [
+      "negative-state relief model"
+    ],
+    "kind": "theory",
+    "category": "social-influence",
+    "oneLine": "The idea that people help mainly to reduce their own distress at seeing someone suffer.",
+    "explanation": "Negative-state relief is one of the egoistic explanations of helping. On this view, seeing someone in need makes you feel bad, and helping is a way to feel better. It is the main rival to the empathy-altruism hypothesis. If it were the whole story, people would help less when they could easily escape the sight of the suffering. Batson's escape experiments found those high in empathic concern helped anyway, but the library notes the debate is not settled.",
+    "example": "You give money to a charity collector mostly to stop feeling uncomfortable.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library records no replication test; it is one side of an unresolved debate."
+    },
+    "related": [
+      "empathy-altruism-hypothesis"
+    ],
+    "lessons": [
+      "07-social-psychology/w6-l2-altruism-cooperation"
+    ]
+  },
+  {
+    "id": "hurry-and-helping",
+    "name": "Good Samaritan study",
+    "aka": [
+      "Jerusalem to Jericho study",
+      "Darley and Batson hurry study"
+    ],
+    "kind": "effect",
+    "category": "social-influence",
+    "oneLine": "Seminary students in a hurry were far less likely to help a slumped man than students who were not, whatever their talk was about.",
+    "explanation": "Darley and Batson in 1973 told seminary students to give a talk, some on the parable of the Good Samaritan, and sent them across campus where a slumped man needed help. Hurry predicted helping much more than the topic of the talk. About 10% of the high-hurry group helped versus 63% of the low-hurry group, and the topic did not significantly affect helping. The library notes there was also an intermediate-hurry group whose rate was not confirmed. The study had 67 students split over several conditions, and the topic finding was a null result, so it is suggestive more than conclusive.",
+    "example": "Running late for a meeting, you walk past someone who looks unwell even though you would normally stop.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "No direct replication was found and the file has no entry for it."
+    },
+    "watchFor": "Notice how rushing narrows what you attend to.",
+    "origin": "Darley and Batson, 1973.",
+    "related": [
+      "bystander-effect",
+      "empathy-altruism-hypothesis"
+    ],
+    "seeAlso": [
+      "situationism"
+    ],
+    "lessons": [
+      "07-social-psychology/w6-l2-altruism-cooperation"
+    ]
+  },
+  {
+    "id": "altruistic-punishment",
+    "name": "Altruistic punishment",
+    "kind": "effect",
+    "category": "social-influence",
+    "oneLine": "Paying a personal cost to punish someone who free-rides on a group.",
+    "explanation": "In public goods games, players contribute to a shared pool, and free-riders gain by giving little. Fehr and Gachter (2002) found that when players could pay to punish free-riders, cooperation flourished, and without punishment it broke down. The punishment is called altruistic because the punisher pays and the whole group benefits. The library says the subject count of 240 could not be confirmed. Later cross-cultural work found large variation across societies, so the story is nuanced.",
+    "example": "A coworker pays out of pocket to report someone who keeps skipping shared duties.",
+    "evidence": {
+      "status": "replicated",
+      "note": "Herrmann and colleagues ran similar games in 16 pools and found punishment of free-riders was widespread, with large cultural variation in antisocial punishment."
+    },
+    "origin": "Fehr and Gachter, 2002.",
+    "related": [
+      "antisocial-punishment",
+      "public-goods-game"
+    ],
+    "seeAlso": [
+      "tragedy of the commons"
+    ],
+    "lessons": [
+      "07-social-psychology/w6-l2-altruism-cooperation"
+    ]
+  },
+  {
+    "id": "antisocial-punishment",
+    "name": "Antisocial punishment",
+    "kind": "effect",
+    "category": "social-influence",
+    "oneLine": "In some societies people pay to punish those who contribute a lot to the group, not those who free-ride.",
+    "explanation": "Herrmann, Thoni and Gachter (2008) ran public goods experiments in 16 participant pools around the world. They found that people in some societies also punish high contributors. There was huge variation between pools. Where antisocial punishment was strong, it removed the cooperation-boosting effect of punishment. It was predicted by weak norms of civic cooperation and weak rule of law.",
+    "example": "A worker is mocked and shunned for doing more than the others.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library reports it from a single 16-pool study and records no separate replication."
+    },
+    "origin": "Herrmann, Thoni and Gachter, 2008.",
+    "related": [
+      "altruistic-punishment",
+      "public-goods-game"
+    ],
+    "lessons": [
+      "07-social-psychology/w6-l2-altruism-cooperation"
+    ]
+  },
+  {
+    "id": "public-goods-game",
+    "name": "Public goods game",
+    "kind": "technique",
+    "category": "social-influence",
+    "oneLine": "A lab game where players put money into a shared pool, testing whether people cooperate or free-ride.",
+    "explanation": "In a public goods game, each player decides how much of their tokens to contribute to a common pool. The pool is shared among all, whether or not they contributed. So there is a temptation to free-ride. Researchers add options such as punishing others to see how cooperation changes. The library asks whether lab economics games predict real-life helping, so results should be read with caution.",
+    "example": "Four people each have 20 tokens, put some into a pot, and share the pot equally.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a research method, not an empirical finding."
+    },
+    "related": [
+      "altruistic-punishment",
+      "antisocial-punishment"
+    ],
+    "seeAlso": [
+      "prisoner's dilemma"
+    ],
+    "lessons": [
+      "07-social-psychology/w6-l2-altruism-cooperation"
+    ]
+  },
+  {
+    "id": "intuitive-cooperation",
+    "name": "Intuitive cooperation hypothesis",
+    "aka": [
+      "social heuristics hypothesis"
+    ],
+    "kind": "theory",
+    "category": "social-influence",
+    "oneLine": "The claim that fast, automatic decisions favour cooperation and slow reflection favours selfishness.",
+    "explanation": "Rand and Nowak's 2013 review covered five mechanisms for cooperation: direct and indirect reciprocity, spatial selection, multilevel selection and kin selection. It also argued that automatic, intuitive responses favour cooperation. The library says a 21-lab registered report found no support for this idea. Time pressure mostly changed how many people complied, not generosity itself. So that part of the review is disputed.",
+    "example": "A claim that people who answer a money game in a few seconds share more than people who think about it.",
+    "evidence": {
+      "status": "failed",
+      "note": "A 21-lab report found no support for the idea that intuition makes people more cooperative.",
+      "findingId": "intuitive-cooperation"
+    },
+    "origin": "Reviewed by Rand and Nowak, 2013.",
+    "related": [
+      "altruistic-punishment"
+    ],
+    "seeAlso": [
+      "dual-process theory"
+    ],
+    "lessons": [
+      "07-social-psychology/w6-l2-altruism-cooperation"
+    ]
+  },
+  {
+    "id": "social-learning-bobo-doll",
+    "name": "Bobo doll studies",
+    "aka": [
+      "observational learning of aggression",
+      "Bandura imitation studies",
+      "social learning theory of aggression"
+    ],
+    "kind": "effect",
+    "category": "social-influence",
+    "oneLine": "Children who watched an adult attack an inflatable doll later imitated those acts, showing aggression can be learned by watching.",
+    "explanation": "In 1961 Bandura, Ross and Ross had 72 children watch an adult hit, kick and shout at an inflatable Bobo doll. Children who saw this later copied the specific acts more than those who saw a non-aggressive adult or no model. Learning happened by observation, without reward. There are limits. A Bobo doll is designed to be hit, so the behaviour is play-like, nobody was harmed, and behaviour toward a doll may not carry over to people. The studies show imitation of novel acts, not that media cause real-world violence.",
+    "example": "A child sees a sibling shout at a toy and repeats the exact words.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library lists no independent replication project, and the media-violence implications are disputed."
+    },
+    "watchFor": "Notice what children (and adults) copy from what they watch.",
+    "origin": "Bandura, Ross and Ross, 1961.",
+    "related": [
+      "general-aggression-model",
+      "violent-video-game-effect"
+    ],
+    "seeAlso": [
+      "social learning theory"
+    ],
+    "lessons": [
+      "07-social-psychology/w6-l3-aggression"
+    ]
+  },
+  {
+    "id": "general-aggression-model",
+    "name": "General aggression model",
+    "aka": [
+      "GAM"
+    ],
+    "kind": "model",
+    "category": "social-influence",
+    "oneLine": "A framework in which personal and situational factors combine to shape aggressive thoughts, feelings and arousal, which then lead to action.",
+    "explanation": "Anderson and Bushman proposed the general aggression model in 2002. Personal factors, such as traits and beliefs, and situational factors, such as provocation, heat and media, combine to affect aggressive thoughts, feelings and bodily arousal. These then shape how a person appraises the situation and what they do. The library notes it organises many findings instead of making sharp predictions. Other commonly listed correlates are frustration, provocation, alcohol and heat, although the library did not check the claim about heat.",
+    "example": "A tired, hot, provoked person with a quick temper snaps at a stranger who bumps into them.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library records no replication test; it is an organising framework."
+    },
+    "origin": "Anderson and Bushman, 2002.",
+    "related": [
+      "hostile-attribution-bias",
+      "violent-video-game-effect",
+      "social-learning-bobo-doll"
+    ],
+    "lessons": [
+      "07-social-psychology/w6-l3-aggression"
+    ]
+  },
+  {
+    "id": "hostile-attribution-bias",
+    "name": "Hostile attribution bias",
+    "kind": "bias",
+    "category": "social-influence",
+    "oneLine": "A tendency to read ambiguous actions by others as if they were meant to harm.",
+    "explanation": "Hostile attribution bias means interpreting unclear behaviour, such as being bumped in a corridor, as hostile. It is listed as a correlate of aggression. The library's source for this is a Noba module on internal causes of aggression. No replication test is recorded.",
+    "example": "Someone brushes your arm on the bus and you assume they did it on purpose.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library records no replication test."
+    },
+    "watchFor": "Notice your first reading of an ambiguous act and ask what other explanations fit.",
+    "counter": "Considering alternative explanations for ambiguous acts is the exercise the library suggests.",
+    "related": [
+      "general-aggression-model"
+    ],
+    "seeAlso": [
+      "fundamental attribution error"
+    ],
+    "lessons": [
+      "07-social-psychology/w6-l3-aggression"
+    ]
+  },
+  {
+    "id": "violent-video-game-effect",
+    "name": "Violent video game effect",
+    "aka": [
+      "media violence effect",
+      "video games and aggression"
+    ],
+    "kind": "effect",
+    "category": "social-influence",
+    "oneLine": "The claim that playing violent video games increases aggression, which researchers still dispute.",
+    "explanation": "Anderson and Bushman (2001) and Anderson and colleagues (2010) reported meta-analyses linking violent games to more aggressive behaviour and thoughts, and less prosocial behaviour. Anderson's own summary of the correlations was about .17 to .20. Ferguson (2015) meta-analysed 101 studies on children and teenagers and found minimal effects, r = .06 for aggression. Hilgard, Engelhardt and Rouder (2017) re-analysed the 2010 data and found substantial publication bias, leaving a very small effect on aggressive behaviour. Lab measures such as noise blasts are controversial stand-ins for real aggression. The library does not support claims that games cause serious violence.",
+    "example": "A news story says a game 'causes' a crime, while the research record is mixed.",
+    "evidence": {
+      "status": "disputed",
+      "note": "Meta-analyses disagree on size, with some finding small effects and others nothing.",
+      "findingId": "violent-games-aggression"
+    },
+    "watchFor": "Ask how aggression was measured and whether the effect was small or large.",
+    "related": [
+      "publication-bias",
+      "general-aggression-model",
+      "social-learning-bobo-doll"
+    ],
+    "lessons": [
+      "07-social-psychology/w6-l3-aggression"
+    ]
+  },
+  {
+    "id": "publication-bias",
+    "name": "Publication bias",
+    "aka": [
+      "file-drawer problem"
+    ],
+    "kind": "bias",
+    "category": "research-methods",
+    "oneLine": "Studies with exciting or significant results are more likely to be published, which can inflate the apparent size of an effect.",
+    "explanation": "If journals mostly print significant results, the published record looks stronger than the truth. Hilgard, Engelhardt and Rouder applied extra bias-detection methods to a meta-analysis on violent video games and found substantial publication bias in the experiments, leaving a much smaller adjusted effect. The library asks how meta-analysts should handle publication bias. Cross-sectional correlations looked largely unbiased in that case.",
+    "example": "A meta-analysis finds a big effect because the small null results were never published.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a research problem. The library shows one example from the video game dispute."
+    },
+    "watchFor": "When an effect shrinks after bias adjustment, treat the original size with care.",
+    "counter": "Methods that detect bias, and preregistration, help.",
+    "related": [
+      "violent-video-game-effect",
+      "replication-crisis"
+    ],
+    "seeAlso": [
+      "p-hacking"
+    ],
+    "lessons": [
+      "07-social-psychology/w6-l3-aggression"
+    ]
+  },
+  {
+    "id": "catharsis-hypothesis",
+    "name": "Catharsis hypothesis",
+    "aka": [
+      "venting anger"
+    ],
+    "kind": "theory",
+    "category": "social-influence",
+    "oneLine": "The idea that letting out anger, such as by hitting a punching bag, reduces later aggression.",
+    "explanation": "The library lists as a misconception the belief that venting reduces aggression. In Bushman's 2002 study, angered participants who hit a punching bag while thinking about the person who angered them ended up angriest and most aggressive, more than those who did a distraction task or did nothing. The library notes this is one study, from an abstract-level summary, and does not cover all catharsis research.",
+    "example": "Punching a pillow after a row, hoping the anger will drain away.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library gives a single study, and it records no replication test."
+    },
+    "origin": "Tested by Bushman, 2002.",
+    "related": [
+      "general-aggression-model"
+    ],
+    "lessons": [
+      "07-social-psychology/w6-l3-aggression"
+    ]
+  },
+  {
+    "id": "crowd-madness",
+    "name": "Le Bon's crowd theory",
+    "aka": [
+      "crowd madness",
+      "collective mind",
+      "The Crowd"
+    ],
+    "kind": "theory",
+    "category": "social-influence",
+    "oneLine": "The old view that people in crowds lose rational control and become suggestible and impulsive.",
+    "explanation": "Gustave Le Bon's 1895 book The Crowd argued that individuals in crowds lose rational control, become suggestible and impulsive, and follow a collective mind. The idea was influential in politics and policing. It was an essay, not an empirical study, and was shaped by fear of mass movements. Modern research suggests crowd behaviour follows shared identity and norms. Policing based on 'mob madness' can worsen conflict.",
+    "example": "A commentator describes protesters as 'a mindless mob'.",
+    "evidence": {
+      "status": "disputed",
+      "note": "The library presents later research as showing crowd behaviour follows identity and norms."
+    },
+    "watchFor": "Watch for language that treats crowds as irrational.",
+    "origin": "Gustave Le Bon, 1895.",
+    "related": [
+      "deindividuation",
+      "elaborated-social-identity-model"
+    ],
+    "lessons": [
+      "07-social-psychology/w7-l1-crowds-deindividuation"
+    ]
+  },
+  {
+    "id": "deindividuation",
+    "name": "Deindividuation",
+    "aka": [
+      "Halloween trick-or-treaters study"
+    ],
+    "kind": "theory",
+    "category": "social-influence",
+    "oneLine": "The idea that anonymity or immersion in a group lowers self-awareness and restraint, so people act more extremely.",
+    "explanation": "Researchers such as Festinger, Pepitone and Newcomb (1952) and Zimbardo (1969) proposed that anonymity and group immersion weaken inner restraints. Those citations were not checked by the library. In the Halloween study, Diener, Fraser, Beaman and Kelem (1976) observed about 1,300 trick-or-treaters in Seattle. More stealing of candy or money occurred among anonymous children and among children in groups, and the highest rates were in anonymous groups where responsibility was shifted onto the group. Postmes and Spears (1998) reviewed the literature and found little consistent evidence that deindividuation causes antisocial behaviour. People in anonymous groups often followed the local norm. The count of studies in that review was not confirmed.",
+    "example": "Children in costume and in a group take extra sweets when no one knows who they are.",
+    "evidence": {
+      "status": "disputed",
+      "note": "The Halloween field study is mixed and the main review, Postmes and Spears, found weak support for the classical idea."
+    },
+    "watchFor": "Ask whether people are losing control or following the norm of their group.",
+    "origin": "Festinger, Pepitone and Newcomb, 1952; Zimbardo, 1969.",
+    "related": [
+      "crowd-madness",
+      "side-model"
+    ],
+    "seeAlso": [
+      "Stanford prison experiment"
+    ],
+    "lessons": [
+      "07-social-psychology/w7-l1-crowds-deindividuation"
+    ]
+  },
+  {
+    "id": "side-model",
+    "name": "SIDE model",
+    "aka": [
+      "social identity model of deindividuation effects"
+    ],
+    "kind": "model",
+    "category": "social-influence",
+    "oneLine": "Anonymity can strengthen a sense of group identity and make people follow the norms of the group they identify with.",
+    "explanation": "The social identity model of deindividuation effects, by Reicher, Spears and Postmes (1995), says anonymity does not simply remove restraint. It can strengthen group identity, so people follow their group's norms. This fits the finding that anonymous groups act aggressively when cues are aggressive and prosocially when cues are prosocial. The 1995 citation itself was not checked by the library. The library asks how well the model holds online.",
+    "example": "Anonymous online fans of a team all become more supportive, or more abusive, depending on what their group treats as normal.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library did not check the 1995 paper and records no replication test."
+    },
+    "origin": "Reicher, Spears and Postmes, 1995.",
+    "related": [
+      "deindividuation",
+      "elaborated-social-identity-model"
+    ],
+    "seeAlso": [
+      "social identity theory"
+    ],
+    "lessons": [
+      "07-social-psychology/w7-l1-crowds-deindividuation"
+    ]
+  },
+  {
+    "id": "elaborated-social-identity-model",
+    "name": "Elaborated social identity model of crowds",
+    "aka": [
+      "ESIM",
+      "St Pauls riot case study"
+    ],
+    "kind": "model",
+    "category": "social-influence",
+    "oneLine": "A model in which crowd behaviour follows shared identity and is shaped by how authorities, such as police, treat the crowd.",
+    "explanation": "Reicher (1984) studied the 1980 St Pauls disturbance in Bristol and found that rioting was targeted and bounded, not mindless. Drury and Reicher (2009) set out the elaborated social identity model of crowds and power, focused on how empowerment arises in crowd events. The usual statement is that conflict often escalates when police treat the whole crowd as dangerous, which changes crowd identity and justifies confrontation. The library did not check that claim in the full text. Plans based on understanding shared identity are said to work better than plans based on mob madness.",
+    "example": "Police treat a peaceful march as a threat, and a calm crowd turns confrontational.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library treats it as a qualitative case and review, and did not check later support."
+    },
+    "origin": "Reicher, 1984; Drury and Reicher, 2009.",
+    "related": [
+      "side-model",
+      "crowd-madness",
+      "disaster-solidarity"
+    ],
+    "lessons": [
+      "07-social-psychology/w7-l1-crowds-deindividuation"
+    ]
+  },
+  {
+    "id": "disaster-solidarity",
+    "name": "Panic myth in disasters",
+    "aka": [
+      "solidarity in emergencies"
+    ],
+    "kind": "theory",
+    "category": "social-influence",
+    "oneLine": "The idea that people in disasters usually help each other instead of panicking.",
+    "explanation": "The popular belief is that panic is the normal reaction in emergencies. Drury, Cocking and Reicher (2009) interviewed 21 survivors of 11 emergencies and found broad support for the idea that shared identity increases solidarity and reduces panic. The library stresses that this is a small qualitative study, so the claim is supported but not strongly.",
+    "example": "After a station evacuation, survivors describe strangers helping each other out.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "A small qualitative study supports it, and the library records no replication test."
+    },
+    "origin": "Drury, Cocking and Reicher, 2009.",
+    "related": [
+      "elaborated-social-identity-model",
+      "crowd-madness"
+    ],
+    "lessons": [
+      "07-social-psychology/w7-l1-crowds-deindividuation"
+    ]
+  },
+  {
+    "id": "descriptive-norm",
+    "name": "Descriptive norm",
+    "kind": "principle",
+    "category": "social-influence",
+    "oneLine": "A belief about what most people actually do.",
+    "explanation": "A social norm is a shared expectation about how people behave. A descriptive norm says what people do, such as most people recycling. Cialdini, Reno and Kallgren (1990) found that making descriptive or injunctive norms salient changed littering in line with whichever was salient. Messages built on descriptive norms can backfire, as the boomerang effect shows.",
+    "example": "A sign says 'most guests reuse their towels'.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library does not test the norm concept itself; see focus theory and the norm messages entry."
+    },
+    "origin": "Cialdini, Reno and Kallgren, 1990.",
+    "related": [
+      "injunctive-norm",
+      "focus-theory-of-normative-conduct",
+      "boomerang-effect"
+    ],
+    "seeAlso": [
+      "social proof"
+    ],
+    "lessons": [
+      "07-social-psychology/w7-l2-norms-contagion"
+    ]
+  },
+  {
+    "id": "injunctive-norm",
+    "name": "Injunctive norm",
+    "kind": "principle",
+    "category": "social-influence",
+    "oneLine": "A belief about what people approve or disapprove of.",
+    "explanation": "An injunctive norm is about approval, not behaviour: what others think you should or should not do. In Schultz and colleagues' energy study, adding an injunctive message of social approval removed the boomerang effect. In Prentice and Miller's drinking work, the meta-analysis found gaps between self and others were larger for injunctive norms.",
+    "example": "A smiley face on an energy bill shows approval of low use.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library does not test the norm concept itself."
+    },
+    "origin": "Cialdini, Reno and Kallgren, 1990.",
+    "related": [
+      "descriptive-norm",
+      "boomerang-effect",
+      "pluralistic-ignorance"
+    ],
+    "lessons": [
+      "07-social-psychology/w7-l2-norms-contagion"
+    ]
+  },
+  {
+    "id": "focus-theory-of-normative-conduct",
+    "name": "Focus theory of normative conduct",
+    "kind": "theory",
+    "category": "social-influence",
+    "oneLine": "Norms guide behaviour only when they are made salient at the moment of acting.",
+    "explanation": "Cialdini, Reno and Kallgren (1990) argued that norms influence behaviour only when attention is focused on them. In field experiments in five natural settings, focusing people on the descriptive or injunctive norm changed littering in line with the more salient norm. A confederate who littered into a clean place made the norm against littering salient and reduced littering. A littered place signals that littering is common. The library read this from a secondary summary and did not check exact percentages.",
+    "example": "People drop less litter in a spotless car park than in a littered one.",
+    "evidence": {
+      "status": "replicated",
+      "note": "A replication of Study 3 (Leoniak and Cwalina, 2019) is reported to find the state of the environment influenced littering, known only from secondary sources."
+    },
+    "watchFor": "Notice how the look of a place shapes what you feel allowed to do.",
+    "origin": "Cialdini, Reno and Kallgren, 1990.",
+    "related": [
+      "descriptive-norm",
+      "injunctive-norm",
+      "social-norm-messages"
+    ],
+    "seeAlso": [
+      "social proof"
+    ],
+    "lessons": [
+      "07-social-psychology/w7-l2-norms-contagion"
+    ]
+  },
+  {
+    "id": "boomerang-effect",
+    "name": "Boomerang effect",
+    "aka": [
+      "boomerang effect of norm messages"
+    ],
+    "kind": "effect",
+    "category": "social-influence",
+    "oneLine": "A message about what most people do can push people who were already better than average toward the average.",
+    "explanation": "In a household energy field experiment (Schultz and colleagues, 2007), a message giving the neighbourhood average produced savings in households using more than average. But households already using less than average used more energy afterwards. Adding an injunctive message of social approval removed the boomerang. The effect shows that telling people what is typical can pull good performers down.",
+    "example": "A low energy user is told they use less than their neighbours and relaxes.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library reports one field experiment and records no separate replication."
+    },
+    "watchFor": "Check who the message is aimed at.",
+    "counter": "An approving injunctive message removed the boomerang in the original study.",
+    "origin": "Schultz and colleagues, 2007.",
+    "related": [
+      "social-norm-messages",
+      "descriptive-norm",
+      "injunctive-norm"
+    ],
+    "lessons": [
+      "07-social-psychology/w7-l2-norms-contagion"
+    ]
+  },
+  {
+    "id": "social-norm-messages",
+    "name": "Social norm messages",
+    "aka": [
+      "descriptive norm interventions",
+      "'most people do X' nudges"
+    ],
+    "kind": "technique",
+    "category": "social-influence",
+    "oneLine": "Telling people what most others do, or approve of, to nudge their behaviour.",
+    "explanation": "Interventions that say 'most people do X' can nudge behaviour, but field results are mixed and they can backfire, as the boomerang effect shows. The library notes that a German replication of a hotel towel-reuse study found the 'most guests reuse their towels' message worked no better than a plain environmental appeal. Claims that effects are small to moderate, or that tax-paying messages work, were not verified. How large real-world effects are once publication bias is considered is an open question.",
+    "example": "A hotel card says 'most guests reuse their towels'.",
+    "evidence": {
+      "status": "mixed",
+      "note": "Hotel towel signs do raise reuse, but a German replication found the norm message worked no better than a plain environmental appeal.",
+      "findingId": "towel-reuse-social-norms"
+    },
+    "watchFor": "Notice messages that tell you what everyone else is doing.",
+    "related": [
+      "boomerang-effect",
+      "focus-theory-of-normative-conduct"
+    ],
+    "seeAlso": [
+      "nudge",
+      "social proof"
+    ],
+    "lessons": [
+      "07-social-psychology/w7-l2-norms-contagion"
+    ]
+  },
+  {
+    "id": "emotional-contagion",
+    "name": "Emotional contagion",
+    "kind": "effect",
+    "category": "social-influence",
+    "oneLine": "People tend to catch other people's emotions, partly by copying facial expressions, tone and posture.",
+    "explanation": "The standard account, from Hatfield, Cacioppo and Rapson (1994), is that people mimic expressions, tone and posture, and through feedback catch the emotion. The Kramer paper's abstract describes contagion as well established in laboratory work. The library did not read the book and records no replication test for the general effect.",
+    "example": "You start to feel anxious around an anxious friend.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library records no replication test and did not read the 1994 book."
+    },
+    "watchFor": "Notice moods that arrive when you join a group.",
+    "origin": "Hatfield, Cacioppo and Rapson, 1994.",
+    "related": [
+      "online-emotional-contagion"
+    ],
+    "seeAlso": [
+      "mimicry"
+    ],
+    "lessons": [
+      "07-social-psychology/w7-l2-norms-contagion"
+    ]
+  },
+  {
+    "id": "online-emotional-contagion",
+    "name": "Facebook emotional contagion experiment",
+    "aka": [
+      "massive-scale emotional contagion"
+    ],
+    "kind": "effect",
+    "category": "social-influence",
+    "oneLine": "A 2014 experiment altering Facebook feeds found tiny shifts in the emotional tone of users' own posts.",
+    "explanation": "Kramer, Guillory and Hancock altered the News Feeds of 689,003 Facebook users for one week in January 2012, reducing either positive or negative posts. People's own posts shifted slightly. When positive posts were reduced, the share of positive words fell (d = 0.02) and the share of negative words rose (d = 0.001). All effects were between d = 0.001 and 0.02, though at scale they may matter. The study changed what people saw, not how they felt, and measured words, so it cannot show that emotions themselves spread online. Users did not give specific informed consent, and PNAS published an expression of concern. It is now a standard research-ethics case.",
+    "example": "A platform quietly tweaks what appears in your feed to see how your posts change.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The study was not directly replicated."
+    },
+    "watchFor": "Be aware that platforms run experiments on what you see.",
+    "origin": "Kramer, Guillory and Hancock, 2014.",
+    "related": [
+      "emotional-contagion"
+    ],
+    "seeAlso": [
+      "informed consent"
+    ],
+    "lessons": [
+      "07-social-psychology/w7-l2-norms-contagion"
+    ]
+  },
+  {
+    "id": "weird-samples",
+    "name": "WEIRD samples",
+    "aka": [
+      "WEIRD",
+      "Western, Educated, Industrialised, Rich, Democratic"
+    ],
+    "kind": "bias",
+    "category": "research-methods",
+    "oneLine": "Most psychology research uses people from Western, educated, industrialised, rich, democratic societies, who may not represent humans in general.",
+    "explanation": "Henrich, Heine and Norenzayan (2010) argued that most behavioural science draws on WEIRD samples, which are statistically unusual on many measures, including visual perception, fairness, cooperation, spatial reasoning, categorisation, moral reasoning, self-concepts and the heritability of IQ. Student samples are small, young and similar in education. So findings cannot be assumed to hold everywhere. This does not mean findings are wrong elsewhere, only that they cannot be assumed to hold.",
+    "example": "A finding from American undergraduates is reported as 'how people behave'.",
+    "evidence": {
+      "status": "failed",
+      "note": "Most participants come from rich Western societies and results often do not generalise.",
+      "findingId": "weird-samples"
+    },
+    "watchFor": "Ask who took part in the study.",
+    "counter": "Adding non-WEIRD samples; the library asks whether this can be done at scale.",
+    "origin": "Henrich, Heine and Norenzayan, 2010.",
+    "related": [
+      "replication-crisis",
+      "many-labs-projects"
+    ],
+    "seeAlso": [
+      "sampling bias"
+    ],
+    "lessons": [
+      "07-social-psychology/w7-l3-culture-weird-reliability"
+    ]
+  },
+  {
+    "id": "replication-crisis",
+    "name": "Replication crisis",
+    "aka": [
+      "Open Science Collaboration 2015",
+      "reproducibility project"
+    ],
+    "kind": "effect",
+    "category": "research-methods",
+    "oneLine": "Many published psychology findings turned out not to repeat when other teams tried to reproduce them.",
+    "explanation": "The Open Science Collaboration (2015) tried to replicate 100 studies from three journals. 36% of replications were statistically significant versus 97% of originals, and replication effect sizes were about half the original. It also reported 47% of original effect sizes within the replication's 95% interval and 39% subjectively rated as replicated. Social studies replicated less often than cognitive ones. Replication success is predicted by original strength, not author fame. Failed replications do not mean fraud. Usually the effect was small, noisy or tied to context.",
+    "example": "A famous finding in a textbook fails when 20 labs try it again.",
+    "evidence": {
+      "status": "mixed",
+      "note": "Roughly one-third to two-thirds of tested findings replicated, and effect sizes shrank by about half.",
+      "findingId": "osc-2015-overall"
+    },
+    "watchFor": "Ask whether a finding has been replicated by an independent team.",
+    "origin": "Open Science Collaboration, 2015.",
+    "related": [
+      "many-labs-projects",
+      "preregistration",
+      "weird-samples",
+      "publication-bias"
+    ],
+    "seeAlso": [
+      "p-hacking"
+    ],
+    "lessons": [
+      "07-social-psychology/w7-l3-culture-weird-reliability"
+    ]
+  },
+  {
+    "id": "many-labs-projects",
+    "name": "Many Labs projects",
+    "aka": [
+      "Many Labs 1",
+      "Many Labs 2"
+    ],
+    "kind": "technique",
+    "category": "research-methods",
+    "oneLine": "Projects in which many laboratories run the same experiment to see how well findings hold across samples.",
+    "explanation": "Many Labs 1 (Klein and colleagues, 2014) tested 13 effects across 36 samples totalling 6,344 participants. Ten replicated consistently, imagined contact reducing prejudice had weak support, and two did not. The two failures were flag priming and currency priming, per the replication file. Many Labs 2 (Klein and colleagues, 2018) preregistered 28 findings across 125 samples of 15,305 participants from 36 countries and territories. Fifteen (54%) showed a significant effect in the original direction, 21 (75%) had smaller effects than originals, and the median effect size fell from d = 0.60 to 0.15. Differences between countries were smaller than expected.",
+    "example": "Dozens of labs in many countries run an identical anchoring task.",
+    "evidence": {
+      "status": "mixed",
+      "note": "Half of the tested effects replicated, and differences between countries were smaller than expected.",
+      "findingId": "many-labs-2-overall"
+    },
+    "origin": "Klein and colleagues, 2014 and 2018.",
+    "related": [
+      "replication-crisis",
+      "weird-samples",
+      "preregistration"
+    ],
+    "seeAlso": [
+      "anchoring"
+    ],
+    "lessons": [
+      "07-social-psychology/w7-l3-culture-weird-reliability"
+    ]
+  },
+  {
+    "id": "preregistration",
+    "name": "Preregistration",
+    "aka": [
+      "pre-registration",
+      "registered reports"
+    ],
+    "kind": "technique",
+    "category": "research-methods",
+    "oneLine": "Stating your hypotheses and analysis plan publicly before collecting data, so results cannot be quietly reshaped afterwards.",
+    "explanation": "Pre-registration means specifying the analysis before seeing the data. The library lists pre-registration, registered reports, larger samples and data sharing among open-science reforms that are changing practice, so newer studies tend to be more trustworthy. When judging a claim, the library suggests asking about sample size, whether it was preregistered, whether an independent team replicated it, the effect size, the population, and whether the lab task resembles life.",
+    "example": "A team posts its plan online, then reports the result whichever way it turns out.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a research practice, not an empirical finding; the library says newer, reformed studies tend to be more trustworthy."
+    },
+    "related": [
+      "replication-crisis",
+      "many-labs-projects"
+    ],
+    "seeAlso": [
+      "p-hacking",
+      "registered reports"
+    ],
+    "lessons": [
+      "07-social-psychology/w7-l3-culture-weird-reliability"
+    ]
+  }
+]

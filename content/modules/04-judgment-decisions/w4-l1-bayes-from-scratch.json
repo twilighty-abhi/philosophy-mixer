@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "In Bayes' rule, what is the prior?",
+      "options": [
+        "The new evidence you have just seen",
+        "How likely the hypothesis was before the new evidence",
+        "Your final, updated belief",
+        "The error rate of the test"
+      ],
+      "answer": 1,
+      "explain": "The prior is the starting belief. The evidence enters through the likelihood, and the updated belief is the posterior."
+    },
+    {
+      "id": "q2",
+      "q": "Of 1,000 people, 10 have a condition. A test catches 9 of them and wrongly flags 90 of the 990 others. What share of positive results are real cases?",
+      "options": [
+        "About 90%",
+        "About 50%",
+        "About 1%",
+        "About 9%"
+      ],
+      "answer": 3,
+      "explain": "There are 9 + 90 = 99 positives, and 9 of them are real: about 9%. The false alarms from the large healthy group swamp the true cases."
+    },
+    {
+      "id": "q3",
+      "q": "You combine two independent noisy estimates of the same thing. In the ideal combination, each estimate's weight is proportional to:",
+      "options": [
+        "Its reliability, one over its variance",
+        "How large the estimate is",
+        "Which estimate arrived first",
+        "Nothing: both always get equal weight"
+      ],
+      "answer": 0,
+      "explain": "Each cue is weighted by its reliability (precision), the inverse of its variance. Equal weights are only right when both cues are equally reliable."
+    },
+    {
+      "id": "q4",
+      "q": "Compared with the better of the two cues on its own, the ideal combined estimate is:",
+      "options": [
+        "Identical to the better cue",
+        "Less reliable, because it mixes in a worse cue",
+        "More reliable than either cue alone",
+        "Unrelated to either cue"
+      ],
+      "answer": 2,
+      "explain": "Combining independent cues properly always gives a narrower spread than either cue alone. Even a poor cue adds a little information."
+    },
+    {
+      "id": "q5",
+      "q": "What did Gigerenzer and Hoffrage (1995) change to raise the share of correct Bayesian answers?",
+      "options": [
+        "They trained the students in Bayes' rule first",
+        "They wrote the same problems as natural frequencies instead of probabilities",
+        "They gave the students more time",
+        "They paid the students for correct answers"
+      ],
+      "answer": 1,
+      "explain": "No instruction was given. Only the format changed: counts such as 9 out of 10 instead of percentages and conditional probabilities. Correct reasoning rose from 16% and 28% to 46% and 50%."
+    }
+  ],
+  "written": {
+    "prompt": "A friend tests positive on a screening test that is described as \"90% accurate\" for a condition that is rare. They are sure they have it. In four or five sentences, explain why the base rate matters for how worried they should be, using a count of 1,000 people.",
+    "guidance": "A good answer says that when a condition is rare, most people tested do not have it; that even a small false-alarm rate, applied to that large healthy group, produces many false positives; that these can outnumber the true positives from the small sick group; that with 1,000 people, 10 with the condition and a 9% false-alarm rate, only 9 of 99 positives are real, about 9%; and that the result is a reason for a follow-up test, not certainty."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the prior in Bayes' rule?", "back": "How likely a hypothesis was before the new evidence." },
+    { "id": "c2", "front": "What is the likelihood in Bayes' rule?", "back": "How likely the evidence is if the hypothesis is true." },
+    { "id": "c3", "front": "What is the posterior?", "back": "Your updated belief after seeing the evidence." },
+    { "id": "c4", "front": "Bayes' rule in words?", "back": "The posterior is proportional to the prior times the likelihood, then rescaled so the possibilities add up to 100%." },
+    { "id": "c5", "front": "What are natural frequencies?", "back": "Counts of people or cases in each group, such as \"9 of the 99 positives are real\", instead of percentages." },
+    { "id": "c6", "front": "In Gigerenzer and Hoffrage (1995), how did the share of correct Bayesian answers change with format?", "back": "16% and 28% with probabilities, against 46% and 50% with natural frequencies." },
+    { "id": "c7", "front": "What is precision (reliability) of an estimate?", "back": "One over its variance. Less spread means higher precision." },
+    { "id": "c8", "front": "What is the ideal rule for combining two independent noisy cues?", "back": "Take a weighted average, with each cue weighted by its reliability. The result is more reliable than either cue." },
+    { "id": "c9", "front": "How many observers took part in Ernst and Banks (2002), the vision and touch study?", "back": "Four." }
+  ],
+  "reflection": "Think of a recent time you heard a striking piece of evidence, such as a worrying symptom, a rumour or a news story. What was your prior before you heard it, and did you give it any weight? How would picturing 1,000 cases have changed your reaction?",
+  "deeper": [
+    { "kind": "Paper", "title": "Gigerenzer and Hoffrage (1995), How to improve Bayesian reasoning without instruction: frequency formats", "url": "https://doi.org/10.1037/0033-295X.102.4.684", "why": "The study behind the natural-frequency idea, with the problems written out in both formats." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy, Bayes' Theorem", "url": "https://plato.stanford.edu/entries/bayes-theorem/", "why": "A careful, free introduction to what the theorem says and why philosophers care about it." },
+    { "kind": "Video", "title": "3Blue1Brown, Bayes theorem, the geometry of changing beliefs", "url": "https://www.youtube.com/watch?v=HZGCoVF3YvM", "why": "A clear visual explanation of Bayes' rule using counts of people, the same approach as this lesson." }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "A reward arrives that is bigger than expected. In the standard account, dopamine neurons:",
+      "options": [
+        "Dip below their usual firing",
+        "Fire a burst, signalling a positive prediction error",
+        "Do nothing, because a reward was expected anyway",
+        "Stop firing permanently"
+      ],
+      "answer": 1,
+      "explain": "Better than expected means a positive error, which shows up as a burst. A dip is the signal for worse than expected."
+    },
+    {
+      "id": "q2",
+      "q": "After an animal learns that a cue reliably predicts a reward, the dopamine burst:",
+      "options": [
+        "Moves to the cue, and the expected reward itself triggers little",
+        "Stays at the reward and grows larger",
+        "Disappears from both cue and reward",
+        "Moves to a time after the reward"
+      ],
+      "answer": 0,
+      "explain": "Once the cue carries the news, the surprise, and so the burst, happens at the cue. The fully expected reward produces little error."
+    },
+    {
+      "id": "q3",
+      "q": "In Berridge and Robinson's terms, \"wanting\" refers to:",
+      "options": [
+        "The pleasure of tasting a reward",
+        "Memory for where a reward was found",
+        "Incentive salience: the motivational pull that makes a reward and its cues attractive",
+        "Feeling full after eating"
+      ],
+      "answer": 2,
+      "explain": "Wanting is the pull towards a reward. The pleasure of the reward itself is liking, which depends on hedonic hotspots, not mainly on dopamine."
+    },
+    {
+      "id": "q4",
+      "q": "Which result best supports the idea that dopamine is not needed for liking?",
+      "options": [
+        "Rats pressed a lever for stimulation of the septal area",
+        "Amphetamine in the accumbens increased cue-triggered pursuit of sugar",
+        "Dopamine neurons dip when an expected reward is withheld",
+        "Rats with up to 99% of dopamine depleted in the accumbens and neostriatum still showed normal taste reactions"
+      ],
+      "answer": 3,
+      "explain": "If almost all the dopamine is gone and the measure of liking is intact, liking cannot depend mainly on dopamine. The amphetamine study is about wanting going up, not about liking."
+    },
+    {
+      "id": "q5",
+      "q": "Which statement fits incentive-sensitisation theory?",
+      "options": [
+        "Cue-triggered wanting can grow even if liking does not",
+        "More pleasure from a drug always means more addiction",
+        "Addiction happens because dopamine falls permanently to zero",
+        "Addiction has nothing to do with learned cues"
+      ],
+      "answer": 0,
+      "explain": "The theory says repeated drug use sensitises wanting, so cues trigger intense craving even when the drug is no longer much enjoyed."
+    }
+  ],
+  "written": {
+    "prompt": "Use the example of a notification sound on your phone to explain the difference between wanting and liking, and how a reward prediction error might be involved.",
+    "guidance": "A good answer says the sound is a cue that has come to predict something possibly rewarding (a message), so it triggers a pull to check: wanting, or incentive salience. Checking is often not very enjoyable: liking can be low while wanting is high. It may add that because messages are uncertain, outcomes keep producing prediction errors (sometimes better than expected, sometimes worse), so the cue keeps its pull. It should keep the claim modest: the lesson's evidence comes from animals, and how well it carries over to humans is debated."
+  },
+  "cards": [
+    { "id": "c1", "front": "What did Olds and Milner (1954) find?", "back": "Rats would press a lever to stimulate certain brain regions, including the septal area, with electrodes." },
+    { "id": "c2", "front": "What is a reward prediction error?", "back": "The difference between the reward you got and the reward you predicted: actual minus expected." },
+    { "id": "c3", "front": "What happens to dopamine firing when an expected reward is withheld?", "back": "It dips below its usual level at the time the reward should have arrived." },
+    { "id": "c4", "front": "Which learning rule from computer science matches the dopamine prediction error?", "back": "Temporal-difference learning." },
+    { "id": "c5", "front": "What is incentive salience?", "back": "The motivational pull of a reward or its cues: \"wanting\"." },
+    { "id": "c6", "front": "What does \"liking\" depend on, according to Berridge and colleagues?", "back": "A smaller set of hedonic hotspots within limbic circuits, not mainly dopamine." },
+    { "id": "c7", "front": "What does incentive-sensitisation theory propose about addiction?", "back": "Repeated drug use sensitises wanting, so cues trigger intense craving even when the drug is no longer much enjoyed." },
+    { "id": "c8", "front": "What did Hamid and colleagues (2016) find about dopamine timescales?", "back": "Over minutes it tracked reward rate and vigour; over seconds, an estimate of future reward and prediction errors. One signal served learning and motivation." },
+    { "id": "c9", "front": "What did amphetamine in the nucleus accumbens do in Wyvell and Berridge (2000)?", "back": "Increased cue-triggered pursuit of sugar (wanting) without increasing liking." }
+  ],
+  "reflection": "For one day, notice a few things you reach for automatically: a snack, your phone, a website. Before each, ask yourself how much you want it, and afterwards how much you actually enjoyed it. Where is the gap biggest?",
+  "deeper": [
+    { "kind": "Paper", "title": "Berridge and Robinson (2016), Liking, wanting, and the incentive-sensitization theory of addiction", "url": "https://doi.org/10.1037/amp0000059", "why": "Short and readable statement of the wanting versus liking idea and what it means for addiction." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 10: Emotion and motivation", "url": "https://openstax.org/books/psychology-2e/pages/10-introduction", "why": "Free textbook background on motivation; the book's learning chapter covers reward." },
+    { "kind": "Text", "title": "Berridge lab: the neuroscience of liking and wanting", "url": "https://sites.lsa.umich.edu/berridge-lab/research-overview/neuroscience-of-linking-and-wanting/", "why": "The lab's own overview. No free lecture on reward prediction error or wanting versus liking was found. The page could not be opened by automated checks, so its content was not reviewed." }
+  ]
+}

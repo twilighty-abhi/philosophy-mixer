@@ -1,0 +1,1375 @@
+[
+  {
+    "id": "neuron-doctrine",
+    "name": "Neuron doctrine",
+    "kind": "theory",
+    "category": "brain-body",
+    "oneLine": "The idea that the nervous system is made of separate cells that touch, not one continuous web.",
+    "explanation": "Before the 1880s some anatomists thought nerve tissue was a single connected net. Santiago Ramon y Cajal, using Camillo Golgi's silver stain, argued instead that the nervous system is built from separate cells. This is the neuron doctrine. Golgi favoured the continuous-web view, yet the two men shared the 1906 Nobel Prize while disagreeing. Later, electron microscopy showed separate cells joined at junctions called synapses, which settled the matter in Cajal's favour for almost all connections. The doctrine is the starting point for everything else in this module: if neurons are separate units, then signals must cross gaps between them.",
+    "example": "Think of a city's streets and houses: the doctrine says the brain is many separate houses linked by doors, not one giant building with no walls.",
+    "evidence": {
+      "status": "replicated",
+      "note": "Textbook consensus says electron microscopy confirmed separate cells joined at synapses. The library did not trace this to a single paper, so it is recorded as unconfirmed at paper level."
+    },
+    "aka": [
+      "neuron theory"
+    ],
+    "origin": "Argued by Santiago Ramon y Cajal in the 1880s and 1890s, using Golgi's stain.",
+    "related": [
+      "chemical-synaptic-transmission"
+    ],
+    "lessons": [
+      "02-brain-biology/w1-l1-neuron-and-neighbours",
+      "02-brain-biology/w2-l1-chemical-synapse"
+    ]
+  },
+  {
+    "id": "hodgkin-huxley-model",
+    "name": "Hodgkin-Huxley model",
+    "kind": "model",
+    "category": "brain-body",
+    "oneLine": "A set of equations showing how sodium and potassium flowing through the membrane produce a nerve spike.",
+    "explanation": "Alan Hodgkin and Andrew Huxley studied the giant axon of the squid, which is wide enough to push electrodes into. By holding the membrane voltage steady (a voltage clamp) they separated the sodium and potassium currents. Their 1952 model fitted these currents with equations that reproduce the shape and speed of the spike. The key idea is that sodium channels open first and push the voltage up, then close while potassium channels open and bring it back down. The model is a useful simplification: real neurons use dozens of channel types. Hodgkin and Huxley shared the 1963 Nobel Prize with Eccles.",
+    "example": "When a short pulse of current is injected into a simulated neuron, the model predicts the voltage climbing to threshold, spiking, then overshooting below rest.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The library calls this replicated in principle by textbook consensus, but did not trace that to a specific paper. The squid axon is not typical, so details differ in human neurons."
+    },
+    "aka": [
+      "Hodgkin-Huxley equations",
+      "squid giant axon experiments"
+    ],
+    "origin": "Hodgkin and Huxley, 1952 (with Hodgkin and Katz showing in 1949 that the spike depends on outside sodium).",
+    "related": [
+      "all-or-none-law",
+      "chemical-synaptic-transmission"
+    ],
+    "lessons": [
+      "02-brain-biology/w1-l2-resting-and-action-potential",
+      "02-brain-biology/w1-l3-myelin-speed-coding"
+    ]
+  },
+  {
+    "id": "all-or-none-law",
+    "name": "All-or-none law",
+    "kind": "law",
+    "category": "brain-body",
+    "oneLine": "A nerve spike always has the same size: it either happens fully or not at all.",
+    "explanation": "Once the voltage at the start of the axon reaches threshold, about -55 mV, voltage-gated sodium channels open and a spike follows. Its size and shape are the same whatever the strength of the trigger. A bigger stimulus does not make a bigger spike. It makes spikes come more often. Just after a spike there is a refractory period of about a millisecond when no new spike can fire, which helps spikes travel one way along the axon. This is why stimulus strength is carried by firing rate rather than spike size.",
+    "example": "A strong pinch and a light touch produce identical spikes in a touch neuron, but the strong pinch produces more of them per second.",
+    "evidence": {
+      "status": "replicated",
+      "note": "This is a core, textbook feature of spikes that follows from the Hodgkin-Huxley work. The library notes that subthreshold and non-spiking signalling show all-or-none is not the only code."
+    },
+    "aka": [
+      "all-or-none rule"
+    ],
+    "watchFor": "The common slip is to think a stronger stimulus gives a bigger spike. It gives a faster rate.",
+    "related": [
+      "rate-coding",
+      "hodgkin-huxley-model"
+    ],
+    "lessons": [
+      "02-brain-biology/w1-l2-resting-and-action-potential",
+      "02-brain-biology/w1-l3-myelin-speed-coding"
+    ]
+  },
+  {
+    "id": "rate-coding",
+    "name": "Rate coding",
+    "kind": "theory",
+    "category": "brain-body",
+    "oneLine": "The idea that a neuron signals how strong a stimulus is by how many spikes it fires per second.",
+    "explanation": "Because spikes are all-or-none, a neuron cannot signal 'a little' with a small spike. Rate coding says intensity is reflected in the firing rate: more spikes per second for a stronger stimulus. It is the simplest way neurons can carry graded information. Real neurons are also noisy, so the same stimulus does not give identical spike trains, which is why researchers average over repeated trials. How much of the brain's information is in rate and how much in precise timing varies by system and is still contested.",
+    "example": "A brighter light makes a retinal neuron fire faster, not with taller spikes.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library presents this as a widely used account and says its importance versus timing codes is debated. It records no replication test."
+    },
+    "related": [
+      "temporal-coding",
+      "population-coding",
+      "all-or-none-law"
+    ],
+    "lessons": [
+      "02-brain-biology/w1-l3-myelin-speed-coding"
+    ]
+  },
+  {
+    "id": "temporal-coding",
+    "name": "Temporal coding",
+    "kind": "theory",
+    "category": "brain-body",
+    "oneLine": "The idea that the exact timing of spikes, not just their number, carries information.",
+    "explanation": "In temporal coding the precise moments at which spikes occur carry meaning. The library's example is the auditory system, where timing differences of microseconds help locate where a sound comes from. That example was not individually checked in the library and rests on textbook statements. Temporal coding sits alongside rate coding and population coding as a way neurons might represent information. How much each code is used in different brain areas is debated. Because spikes are all-or-none, timing is one of the few features left to vary besides rate. This is why researchers also average over repeated trials, since real neurons fire with some variability.",
+    "example": "Sound reaches one ear a tiny moment before the other, and the brain can use that tiny gap to judge direction.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library records no replication test, and marks the microsecond sound-localisation detail as unconfirmed textbook material."
+    },
+    "related": [
+      "rate-coding",
+      "population-coding"
+    ],
+    "lessons": [
+      "02-brain-biology/w1-l3-myelin-speed-coding"
+    ]
+  },
+  {
+    "id": "population-coding",
+    "name": "Population coding",
+    "kind": "theory",
+    "category": "brain-body",
+    "oneLine": "The idea that meaning lies in the pattern across many neurons, not in any single cell.",
+    "explanation": "Population coding says information is spread over groups of neurons. No single cell holds the message. The meaning comes from which neurons fire together and how strongly. It contrasts with the view that one neuron stands for one thing. The library lists it with rate and temporal coding as one of three ways information might be carried, and notes that how much each is used in different brain areas is debated. This view also fits the fact that neurons are noisy: the same stimulus does not give identical spike trains, so a pattern across many cells can be more stable than any one cell.",
+    "example": "Like a crowd cheering: you learn the mood from the whole crowd, not from one person's shout.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library gives this as a framework and records no replication test."
+    },
+    "related": [
+      "rate-coding",
+      "temporal-coding",
+      "concept-cells"
+    ],
+    "lessons": [
+      "02-brain-biology/w1-l3-myelin-speed-coding"
+    ]
+  },
+  {
+    "id": "chemical-synaptic-transmission",
+    "name": "Chemical synaptic transmission",
+    "kind": "theory",
+    "category": "brain-body",
+    "oneLine": "Neurons usually pass signals across a small gap by releasing chemicals, not by direct electrical contact.",
+    "explanation": "At most synapses a spike reaching the axon terminal opens calcium channels. Calcium triggers vesicles to release neurotransmitter into the cleft, a gap of about 20 to 40 nanometres. The transmitter binds receptors on the next cell, changes its voltage, and is then cleared by reuptake or broken down. Otto Loewi's 1921 frog-heart experiment showed a chemical could carry a nerve's effect: fluid from a stimulated heart slowed a second heart. Henry Dale later identified it as acetylcholine. Chemical synapses can amplify, add up inputs, flip a signal from excite to inhibit, and change strength with experience. Electrical synapses (gap junctions) also exist and are faster but less flexible.",
+    "example": "A signal in one neuron is like a shout across a river: it has to be turned into something that crosses the water, then picked up on the other side.",
+    "evidence": {
+      "status": "replicated",
+      "note": "Acetylcholine as a transmitter is textbook consensus and has been confirmed many times. The popular story that Loewi got the idea from a dream rests on his own later retelling and was not checked."
+    },
+    "aka": [
+      "neurotransmission",
+      "Loewi's vagusstoff experiment"
+    ],
+    "origin": "Otto Loewi, 1921; Loewi and Henry Dale shared the 1936 Nobel Prize.",
+    "related": [
+      "quantal-release",
+      "synaptic-summation",
+      "neuron-doctrine"
+    ],
+    "lessons": [
+      "02-brain-biology/w2-l1-chemical-synapse",
+      "02-brain-biology/w2-l2-neurotransmitters-receptors"
+    ]
+  },
+  {
+    "id": "quantal-release",
+    "name": "Quantal release",
+    "kind": "theory",
+    "category": "brain-body",
+    "oneLine": "Neurotransmitter is released in fixed packets, each the contents of one vesicle.",
+    "explanation": "Bernard Katz and colleagues showed that tiny spontaneous voltage blips at the muscle junction come in multiples of a unit size. That unit is the content of one vesicle, a packet of transmitter. Release therefore happens in steps, called quanta, rather than as a smooth flow. The idea earned Katz a share of the 1970 Nobel Prize. It explains how a synapse can change strength: release probability and receptor number change with use, which is the cellular basis of learning.",
+    "example": "Like coins rather than a liquid: you can pay one, two or three, but not half of one.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The library calls this replicated by textbook consensus. It confirmed the paper titles and DOIs but did not read the abstracts."
+    },
+    "aka": [
+      "quantal hypothesis"
+    ],
+    "origin": "Fatt and Katz, 1952, and del Castillo and Katz, 1954; Katz shared the 1970 Nobel Prize.",
+    "related": [
+      "chemical-synaptic-transmission",
+      "long-term-potentiation"
+    ],
+    "lessons": [
+      "02-brain-biology/w2-l1-chemical-synapse"
+    ]
+  },
+  {
+    "id": "synaptic-summation",
+    "name": "Synaptic summation",
+    "kind": "principle",
+    "category": "brain-body",
+    "oneLine": "A neuron adds up all its inputs, and fires only if the total reaches threshold.",
+    "explanation": "A neuron receives many small inputs. An excitatory postsynaptic potential (EPSP) nudges the cell towards firing. An inhibitory one (IPSP) nudges it away. A single input is tiny, usually well under a millivolt in central neurons. The cell sums them. Spatial summation adds inputs arriving at different places at the same time. Temporal summation adds inputs arriving in quick succession. If the total at the axon initial segment reaches threshold, the neuron fires. This is the basic computation neurons perform.",
+    "example": "Several people each push a heavy door a little. Only when enough push together, or push in quick turn, does it swing open.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a standard textbook principle and the library records no specific replication test."
+    },
+    "aka": [
+      "spatial summation",
+      "temporal summation",
+      "EPSP and IPSP integration"
+    ],
+    "watchFor": "A common mistake is to think a neuron fires whenever it gets input. It fires only if the sum reaches threshold.",
+    "related": [
+      "chemical-synaptic-transmission",
+      "all-or-none-law"
+    ],
+    "lessons": [
+      "02-brain-biology/w2-l1-chemical-synapse",
+      "02-brain-biology/w1-l2-resting-and-action-potential"
+    ]
+  },
+  {
+    "id": "dales-principle",
+    "name": "Dale's principle",
+    "kind": "principle",
+    "category": "brain-body",
+    "oneLine": "The classic rule that a neuron releases the same transmitter at all its terminals.",
+    "explanation": "Dale's principle says one neuron uses one transmitter. The library presents it as a classic rule that works as an approximation. Modern work finds co-transmission, where a neuron releases two or more messengers. So the rule is best treated as a rough guide, not a law. How common co-transmission is, and what it is for, remain open questions. It matters because it shapes how we describe circuits: if a neuron could release several messengers, a simple map of which cells excite and which inhibit would be too tidy. Treat the rule as a starting assumption, not a fact to apply blindly.",
+    "example": "A neuron that releases both a fast chemical and a slow peptide breaks the strict one-neuron-one-transmitter picture.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library calls it a classic rule now treated as an approximation, and records no replication test."
+    },
+    "related": [
+      "chemical-synaptic-transmission"
+    ],
+    "lessons": [
+      "02-brain-biology/w2-l1-chemical-synapse"
+    ]
+  },
+  {
+    "id": "incentive-salience",
+    "name": "Incentive salience (wanting versus liking)",
+    "kind": "theory",
+    "category": "emotion-motivation",
+    "oneLine": "The idea that dopamine drives the pull towards rewards (wanting) more than the pleasure of getting them (liking).",
+    "explanation": "Kent Berridge and Terry Robinson reviewed animal work in which rats lost up to 99 percent of dopamine in two brain areas yet still showed normal pleasure reactions to sweet taste. The rats lost motivation to seek rewards but not the pleasure of receiving them. The authors proposed that dopamine supports incentive salience, or wanting, more than liking. This helps explain addiction: strong wanting can last even when liking fades. Dopamine is not simply a pleasure chemical. Rival accounts say it signals prediction error, effort or vigour.",
+    "example": "Someone checks their phone again and again, feeling a pull to do it, even though each check gives little real enjoyment.",
+    "evidence": {
+      "status": "mixed",
+      "note": "The wanting-versus-liking split is influential and supported in animals, but rival accounts are also supported. The library notes this status is its own judgement from the abstract, with no entry in the replication file."
+    },
+    "aka": [
+      "wanting and liking",
+      "Berridge and Robinson 1998"
+    ],
+    "origin": "Berridge and Robinson, 1998.",
+    "related": [
+      "reward-prediction-error"
+    ],
+    "seeAlso": [
+      "addiction",
+      "dopamine and motivation"
+    ],
+    "lessons": [
+      "02-brain-biology/w2-l2-neurotransmitters-receptors",
+      "02-brain-biology/w2-l3-drugs-dopamine-serotonin"
+    ]
+  },
+  {
+    "id": "reward-prediction-error",
+    "name": "Reward prediction error",
+    "kind": "theory",
+    "category": "memory-learning",
+    "oneLine": "Dopamine neurons signal the gap between the reward you expected and the reward you got.",
+    "explanation": "Wolfram Schultz recorded dopamine neurons in monkeys. They fired when an unexpected reward arrived, stopped firing at a fully expected reward, and dipped when an expected reward failed to appear. This fits a reward prediction error signal used in computational learning theory: the brain learns by comparing what it expected with what happened. On this view dopamine helps teach the brain what to expect, rather than simply signalling pleasure. The exact computational interpretation is still being refined. A computational learning theory uses the same idea: the bigger the surprise, the bigger the update to what the system expects next time.",
+    "example": "You get an unexpected free coffee and feel a jolt of surprise. If it is the same coffee every day, the jolt fades. If the coffee is missing one day, you notice that more.",
+    "evidence": {
+      "status": "replicated",
+      "note": "Widely replicated in animals and humans, with human causal tests still continuing. The library notes the original monkey result was not independently re-recorded in anything it read, and that human imaging meta-analyses show striatal prediction-error signals.",
+      "findingId": "dopamine-reward-prediction-error"
+    },
+    "aka": [
+      "dopamine prediction error",
+      "Schultz dopamine recordings"
+    ],
+    "origin": "Schultz, Dayan and Montague, 1997.",
+    "related": [
+      "incentive-salience"
+    ],
+    "seeAlso": [
+      "reinforcement learning",
+      "law of effect"
+    ],
+    "lessons": [
+      "02-brain-biology/w2-l3-drugs-dopamine-serotonin"
+    ]
+  },
+  {
+    "id": "serotonin-hypothesis-of-depression",
+    "name": "Serotonin hypothesis of depression",
+    "kind": "theory",
+    "category": "mental-health",
+    "oneLine": "The idea that depression is caused by low serotonin activity in the brain.",
+    "explanation": "A hypothesis from the 1960s proposed that depression results from reduced serotonin activity. It was popularised as the 'chemical imbalance' explanation. SSRIs raise serotonin in the gap between neurons within hours, but mood benefits appear over weeks, one reason the idea was always incomplete. In 2022 Moncrieff and colleagues reviewed 17 studies and found no consistent evidence that depression is linked to lowered serotonin activity. Critics replied that this attacks a straw man and that the review's inclusion choices were debatable. The library did not read those replies. This entry is educational, not clinical advice.",
+    "example": "An advert saying 'depression is a chemical imbalance' offers the simple low-serotonin story as if it were proven.",
+    "evidence": {
+      "status": "disputed",
+      "note": "The simple low-serotonin explanation lacks support in umbrella reviews, yet antidepressants still help some people, so mechanism and benefit are separate questions.",
+      "findingId": "serotonin-depression"
+    },
+    "aka": [
+      "chemical imbalance theory",
+      "serotonin theory of depression",
+      "monoamine hypothesis"
+    ],
+    "watchFor": "Watch for 'chemical imbalance' used as if it were a measured, proven cause.",
+    "origin": "Proposed in the 1960s; tested by the Moncrieff umbrella review published online in 2022.",
+    "related": [
+      "antidepressant-severity-effect"
+    ],
+    "seeAlso": [
+      "depression",
+      "SSRIs"
+    ],
+    "lessons": [
+      "02-brain-biology/w2-l2-neurotransmitters-receptors",
+      "02-brain-biology/w2-l3-drugs-dopamine-serotonin"
+    ]
+  },
+  {
+    "id": "antidepressant-severity-effect",
+    "name": "Antidepressant severity effect",
+    "kind": "effect",
+    "category": "mental-health",
+    "oneLine": "Antidepressants beat placebo most clearly in very severe depression, and add little over placebo in milder cases.",
+    "explanation": "Two meta-analyses agree that the extra benefit of antidepressants over placebo is small in mild to moderate depression and larger in very severe depression. Irving Kirsch and colleagues, using data submitted to the US Food and Drug Administration, found that the gap rose with baseline severity. They attribute this to a lower placebo response in very severe cases, not a stronger drug response. A larger network meta-analysis of 21 drugs found every drug beat placebo on average. The size of benefit and its clinical meaning are debated. This is educational, not clinical advice.",
+    "example": "Two people take the same pill: the average gain over placebo can look different depending on how severe each person's depression was at the start.",
+    "evidence": {
+      "status": "replicated",
+      "note": "Two meta-analyses agree on the pattern, though Kirsch's reading of its clinical significance is debated. Overall, antidepressants beat placebo on average with modest, variable benefit.",
+      "findingId": "antidepressant-severity"
+    },
+    "aka": [
+      "initial severity and antidepressant benefit",
+      "Kirsch meta-analysis"
+    ],
+    "origin": "Kirsch and colleagues, 2008.",
+    "related": [
+      "serotonin-hypothesis-of-depression"
+    ],
+    "seeAlso": [
+      "placebo effect"
+    ],
+    "lessons": [
+      "02-brain-biology/w2-l3-drugs-dopamine-serotonin"
+    ]
+  },
+  {
+    "id": "oxytocin-trust-hypothesis",
+    "name": "Oxytocin trust hypothesis",
+    "kind": "theory",
+    "category": "brain-body",
+    "oneLine": "The claim that sniffing oxytocin makes people more trusting.",
+    "explanation": "Oxytocin is a peptide with roles in birth, bonding and water balance. Early work reported that intranasal oxytocin raised trust in a money game, which fed a popular 'trust chemical' story. A critical review by Nave, Camerer and McCullough looked at three lines of evidence: nasal oxytocin, blood levels and receptor-gene variants. It found the simplest promising finding had not replicated well, blood measures were flawed and large genetic studies found no consistent link. Human oxytocin research is weaker than its popular reputation.",
+    "example": "A headline says a nasal spray 'makes you trust strangers'. The library's evidence says that claim has not held up.",
+    "evidence": {
+      "status": "failed",
+      "note": "Larger preregistered tests found nothing, so the simple claim did not replicate.",
+      "findingId": "oxytocin-trust"
+    },
+    "aka": [
+      "trust hormone",
+      "love hormone claim"
+    ],
+    "watchFor": "Be wary of any single molecule described as 'the chemical of' trust, love or happiness.",
+    "related": [
+      "incentive-salience"
+    ],
+    "lessons": [
+      "02-brain-biology/w2-l2-neurotransmitters-receptors"
+    ]
+  },
+  {
+    "id": "triune-brain-model",
+    "name": "Triune brain model",
+    "kind": "model",
+    "category": "brain-body",
+    "oneLine": "The discredited idea that the brain evolved in three layers: reptilian, mammalian and human.",
+    "explanation": "Paul MacLean proposed in the 1960s that the brain has a 'reptilian' core, a 'mammalian' limbic system and a 'human' neocortex, each added in turn. The idea is common in popular science and still appears in teaching. Comparative anatomy does not support it. Reptiles and birds have homologues of cortical structures, and brain evolution was not a stack of layers. A 2020 review titled 'Your brain is not an onion with a tiny reptile inside' makes this case. It is also bundled with the claim that the limbic system is the emotional brain and the cortex the rational one, which the library treats as too simple. Real brain evolution involved changes such as expanded association areas.",
+    "example": "A speaker says your 'lizard brain' makes you panic while your 'rational cortex' calms you down. That is the triune picture.",
+    "evidence": {
+      "status": "failed",
+      "note": "The library says mainstream comparative neuroscience rejects it. The dating to the 1960s and the claim that textbooks still teach it are not independently confirmed."
+    },
+    "aka": [
+      "lizard brain",
+      "reptilian brain idea"
+    ],
+    "watchFor": "Phrases like 'lizard brain' or 'reptilian brain' in popular talks.",
+    "counter": "Think of brain evolution as expansion of association areas, new connections and changes in neuron number, not stacked layers.",
+    "origin": "Proposed by Paul MacLean in the 1960s (date not independently confirmed in the library).",
+    "related": [
+      "limbic-system-concept",
+      "ten-percent-brain-myth"
+    ],
+    "lessons": [
+      "02-brain-biology/w3-l1-map-of-the-brain",
+      "02-brain-biology/w3-l3-hemispheres-limbic"
+    ]
+  },
+  {
+    "id": "ten-percent-brain-myth",
+    "name": "Ten percent of the brain myth",
+    "kind": "theory",
+    "category": "brain-body",
+    "oneLine": "The false claim that we use only 10 percent of our brains.",
+    "explanation": "This claim is often repeated, but imaging, lesion studies and energy use all show nearly all regions are active over a day, and damage almost anywhere has effects. The brain is about 2 percent of body weight but uses about 20 percent of the body's oxygen and energy (rounded figures). No evidence supports the 10 percent idea. It belongs with two other repeated claims the library corrects: that humans have 100 billion neurons (the best estimate is about 86 billion) and that glia outnumber neurons ten to one (the whole-brain ratio is close to one to one).",
+    "example": "A motivational poster says you could unlock your hidden 90 percent. Brain damage almost anywhere causes some loss, so there is no unused 90 percent.",
+    "evidence": {
+      "status": "failed",
+      "note": "The library finds no evidence for the claim and says imaging, lesion work and energy use contradict it."
+    },
+    "aka": [
+      "we only use 10 percent of our brain"
+    ],
+    "watchFor": "Self-help and film plots built on a hidden brain reserve.",
+    "related": [
+      "triune-brain-model",
+      "brain-size-and-intelligence"
+    ],
+    "lessons": [
+      "02-brain-biology/w1-l1-neuron-and-neighbours",
+      "02-brain-biology/w3-l1-map-of-the-brain"
+    ]
+  },
+  {
+    "id": "brain-size-and-intelligence",
+    "name": "Brain size and intelligence",
+    "kind": "effect",
+    "category": "thinking-language",
+    "oneLine": "Bigger brains go with slightly higher IQ in people, but the link is weak.",
+    "explanation": "Across humans, brain volume correlates only weakly with measured intelligence. The replication file gives the correlation as about r = .24, and says earlier, larger estimates were inflated by selective reporting. Across species, brain size is a poor guide to cleverness, and neuron count in the cortex relates to cognitive capacity only loosely. Neuron numbers are also not the same as importance: the cerebellum holds most neurons but is about 10 percent of brain mass. So the 'bigger brain, smarter person' idea is true only in a weak statistical sense and tells you almost nothing about any one individual.",
+    "example": "Two adults of different head sizes can score the same on an IQ test, because size explains very little of the difference.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The library's replication file says the weak positive link holds up. The lesson itself notes the claim was not individually sourced there.",
+      "findingId": "brain-size-iq"
+    },
+    "related": [
+      "ten-percent-brain-myth"
+    ],
+    "seeAlso": [
+      "intelligence testing"
+    ],
+    "lessons": [
+      "02-brain-biology/w1-l1-neuron-and-neighbours",
+      "02-brain-biology/w3-l1-map-of-the-brain"
+    ]
+  },
+  {
+    "id": "double-dissociation",
+    "name": "Double dissociation",
+    "kind": "principle",
+    "category": "research-methods",
+    "oneLine": "Two lesions that each impair a different task show the tasks may rely on separate mechanisms.",
+    "explanation": "Damage to region A impairs task 1 but not task 2. Damage to region B impairs task 2 but not task 1. This crossed pattern is the strongest lesion evidence that two abilities depend on separate mechanisms. It is stronger than a single dissociation, where one lesion impairs one task. The classic pairing in the library is Broca's patients, who can understand speech but struggle to speak, versus Wernicke's patients, who speak fluently but with poor comprehension. Lesions are messy, so the logic still needs care.",
+    "example": "Patient one cannot name objects but can use them. Patient two can name them but cannot use them. Together they suggest naming and using rely on different systems.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a concept (or argument), not an empirical finding. The library presents it as the strongest lesion pattern."
+    },
+    "related": [
+      "necessity-and-sufficiency",
+      "broca-area-and-language"
+    ],
+    "lessons": [
+      "02-brain-biology/w3-l2-what-damage-teaches",
+      "02-brain-biology/w5-l1-lesions-stimulation-recording"
+    ]
+  },
+  {
+    "id": "necessity-and-sufficiency",
+    "name": "Necessity and sufficiency",
+    "kind": "principle",
+    "category": "research-methods",
+    "oneLine": "If removing a region abolishes a behaviour it is probably needed; if stimulating it triggers the behaviour it may be enough.",
+    "explanation": "Imaging and EEG record what happens, which is correlational. Lesions, stimulation and drugs change the brain and see what follows, which gives stronger evidence about cause. If removing region X abolishes behaviour Y, X is probably necessary for Y. If stimulating X produces Y, X can be sufficient to trigger Y. Neither shows X is the whole story, because X may be a relay or other regions may compensate. Rorden and Karnath argued in 2004 that lesion studies stay essential in the fMRI age because only they test necessity.",
+    "example": "If switching off one fuse darkens a room, the fuse is necessary for the light, but it does not mean the fuse makes light.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a concept (or argument), not an empirical finding."
+    },
+    "aka": [
+      "causal inference in brain research"
+    ],
+    "related": [
+      "double-dissociation"
+    ],
+    "lessons": [
+      "02-brain-biology/w5-l1-lesions-stimulation-recording",
+      "02-brain-biology/w3-l2-what-damage-teaches"
+    ]
+  },
+  {
+    "id": "phineas-gage-case",
+    "name": "Phineas Gage case",
+    "kind": "effect",
+    "category": "brain-body",
+    "oneLine": "A famous 1848 accident case said to show that frontal lobe damage changes personality.",
+    "explanation": "In 1848 a tamping iron passed through the frontal lobes of Phineas Gage. He recovered physically but, according to Dr John Harlow, his personality changed. Damasio and colleagues reconstructed the likely path in 1994 and concluded both left and right prefrontal cortices were damaged. Later simulations suggest left only, so the extent is still disputed. Careful historians, Macmillan and Lena in 2010, argue popular accounts overstate the change and that Gage made a surprisingly good psychosocial recovery. He later worked as a horse-coach driver in Chile. It is a single case, so conclusions need care.",
+    "example": "A textbook calls Gage a violent, foul-mouthed man afterwards. The library says evidence for a lasting severe change is thin.",
+    "evidence": {
+      "status": "disputed",
+      "note": "Later simulations question which side was damaged, and a revisionist history argues the personality change was overstated. The library read no direct rebuttal."
+    },
+    "aka": [
+      "Phineas Gage"
+    ],
+    "watchFor": "Retellings that make Gage's personality change dramatic and permanent.",
+    "origin": "Accident in 1848; skull reconstruction by Damasio and colleagues in 1994.",
+    "related": [
+      "double-dissociation",
+      "necessity-and-sufficiency"
+    ],
+    "lessons": [
+      "02-brain-biology/w3-l2-what-damage-teaches"
+    ]
+  },
+  {
+    "id": "broca-area-and-language",
+    "name": "Broca's area and language localisation",
+    "kind": "theory",
+    "category": "brain-body",
+    "oneLine": "The idea that damage to a left frontal region causes loss of speech, with a different left temporal region needed for comprehension.",
+    "explanation": "In 1861 Paul Broca studied a man called Leborgne who understood speech but could say almost only 'tan'. After his death Broca found left frontal damage and argued for left-hemisphere language. Wernicke later described left posterior temporal damage causing fluent but meaningless speech with poor comprehension, a classic contrast. A 2007 high-resolution MRI of the preserved brains of Leborgne and a second patient, Lelong, showed both lesions reached deeper into medial regions than the surface damage Broca saw. Modern models treat language as a network, so Broca's area is not the 'speech centre'.",
+    "example": "A stroke patient understands every question you ask but can only produce a word or two in reply.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library records no independent re-scan of these unique brains. The 2007 MRI work changed the picture of which area was damaged."
+    },
+    "aka": [
+      "Tan case",
+      "Broca and Wernicke areas",
+      "Wernicke's area"
+    ],
+    "watchFor": "'Broca's area is the speech centre' is an oversimplification.",
+    "origin": "Paul Broca, 1861; high-resolution re-scan by Dronkers and colleagues, 2007.",
+    "related": [
+      "double-dissociation",
+      "phineas-gage-case"
+    ],
+    "lessons": [
+      "02-brain-biology/w3-l2-what-damage-teaches"
+    ]
+  },
+  {
+    "id": "patient-hm-anterograde-amnesia",
+    "name": "H.M. and anterograde amnesia",
+    "kind": "effect",
+    "category": "memory-learning",
+    "oneLine": "Removing both medial temporal lobes left H.M. unable to form new factual memories but able to learn skills.",
+    "explanation": "In 1953 surgeons removed large parts of Henry Molaison's medial temporal lobes on both sides, including most of the hippocampus, to treat severe epilepsy. Seizures lessened, but he lost the ability to form new explicit memories. This is anterograde amnesia. He kept intelligence, working memory for seconds and older memories to a degree. Later work showed he could learn motor skills without remembering the practice. This was early evidence for separate memory systems. His lesion was wider than the hippocampus alone.",
+    "example": "H.M. could be introduced to the same doctor many times and never recall meeting them, yet get better at a motor task over repeated sessions.",
+    "evidence": {
+      "status": "replicated",
+      "note": "Later lesion and imaging work on memory supports the pattern. His lesion was wider than the hippocampus alone, and the library could not read the original scanned paper to confirm patient counts."
+    },
+    "aka": [
+      "Henry Molaison",
+      "H.M. case",
+      "anterograde amnesia"
+    ],
+    "watchFor": "The myth that H.M. lost all memory.",
+    "origin": "Scoville and Milner, 1957, after surgery in 1953.",
+    "related": [
+      "double-dissociation"
+    ],
+    "seeAlso": [
+      "multiple memory systems",
+      "hippocampus and memory"
+    ],
+    "lessons": [
+      "02-brain-biology/w3-l2-what-damage-teaches",
+      "02-brain-biology/w3-l3-hemispheres-limbic"
+    ]
+  },
+  {
+    "id": "cortical-homunculus",
+    "name": "Cortical homunculus",
+    "kind": "model",
+    "category": "brain-body",
+    "oneLine": "A distorted map of the body laid out across motor and sensory cortex.",
+    "explanation": "Wilder Penfield and Edwin Boldrey stimulated the exposed cortex of patients operated on under local anaesthesia and mapped where stimulation caused movements or sensations. The result is the homunculus: a strip of motor cortex and a strip of somatosensory cortex arranged roughly like a body. Hands, lips and tongue take up far more space than the back or legs. Space follows density of sensation or fine control, not body size. It is an ordered map, not a little person in the head. Later imaging and stimulation studies find the maps are less tidy and more overlapping than the cartoon.",
+    "example": "Draw a body scaled to cortical space and you get enormous hands and lips with a tiny trunk.",
+    "evidence": {
+      "status": "replicated",
+      "note": "Imaging and stimulation studies replicated the basic maps with refinements. Patient numbers in the original (126 patients between 1928 and 1936) come from secondary reviews."
+    },
+    "aka": [
+      "Penfield's homunculus",
+      "sensory and motor maps"
+    ],
+    "origin": "Penfield and Boldrey, 1937.",
+    "related": [
+      "necessity-and-sufficiency"
+    ],
+    "lessons": [
+      "02-brain-biology/w3-l2-what-damage-teaches",
+      "02-brain-biology/w5-l1-lesions-stimulation-recording"
+    ]
+  },
+  {
+    "id": "split-brain-effect",
+    "name": "Split-brain findings",
+    "kind": "effect",
+    "category": "brain-body",
+    "oneLine": "After the link between the hemispheres is cut, each side can hold information the other cannot reach.",
+    "explanation": "In the 1940s to 1960s surgeons cut the corpus callosum in some patients with severe epilepsy to stop seizures spreading. Roger Sperry and Michael Gazzaniga then sent information to one hemisphere only. A word flashed to the left visual field, which feeds the right hemisphere, could not be named aloud by a patient whose language centre was in the left hemisphere, yet the left hand could pick out the matching object. The two halves had separate access to information. In daily life the patients lived normally. Sperry won a Nobel Prize in 1981 for the work.",
+    "example": "A patient says they saw nothing when a picture is flashed on their left, but their left hand points to the right object.",
+    "evidence": {
+      "status": "replicated",
+      "note": "Replicated across several split-brain patients over decades, though few patients were tested and some had unusual brains. Whether this shows one mind or two remains debated."
+    },
+    "aka": [
+      "split-brain experiments",
+      "Sperry and Gazzaniga split-brain research"
+    ],
+    "watchFor": "Claims that split-brain patients have two personalities.",
+    "origin": "Gazzaniga, Bogen and Sperry, 1962; Sperry received the 1981 Nobel Prize.",
+    "related": [
+      "interpreter-theory",
+      "left-brain-right-brain-myth"
+    ],
+    "seeAlso": [
+      "unity of consciousness"
+    ],
+    "lessons": [
+      "02-brain-biology/w3-l3-hemispheres-limbic"
+    ]
+  },
+  {
+    "id": "interpreter-theory",
+    "name": "Interpreter (left-hemisphere interpreter)",
+    "kind": "theory",
+    "category": "self-knowledge",
+    "oneLine": "Gazzaniga's idea that the left hemisphere builds explanations for what we do.",
+    "explanation": "From the split-brain studies Gazzaniga proposed that the left hemisphere acts as an interpreter: it builds stories that explain our actions and experiences, even when it lacks the real information. The library presents it as one reading of the findings. Many authors read more into the studies, such as claims of two separate minds in one skull, and that remains debated. Real lateralisation is an asymmetry of degree, not two personalities. The library places it among the debated readings, since few patients were tested and some had unusual brains. It is best held as a possible account, not a settled finding.",
+    "example": "Told to pick up an object with the left hand, a patient gives a confident but invented reason for the choice.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library gives this as an interpretation and records no replication test for it."
+    },
+    "aka": [
+      "left-hemisphere interpreter"
+    ],
+    "origin": "Gazzaniga (year not given in the library).",
+    "related": [
+      "split-brain-effect"
+    ],
+    "seeAlso": [
+      "confabulation"
+    ],
+    "lessons": [
+      "02-brain-biology/w3-l3-hemispheres-limbic"
+    ]
+  },
+  {
+    "id": "left-brain-right-brain-myth",
+    "name": "Left-brain right-brain myth",
+    "kind": "theory",
+    "category": "brain-body",
+    "oneLine": "The false idea that logical people use mostly the left brain and creative people the right.",
+    "explanation": "The popular version sorts people into left-brained logical types and right-brained creative types. Nielsen and colleagues analysed resting-state fMRI from 1,011 people aged 7 to 29. They found nine left-lateralised and eleven right-lateralised hubs, but lateralisation looked like a local property of connections. There was no sign that individuals have a consistently stronger left or right network overall. The real asymmetries, such as language strongly relying on left hemisphere regions in most right-handed people, are matters of degree, not separate personalities. Creative tasks recruit both hemispheres.",
+    "example": "A quiz says your drawing style proves you are 'right-brained'. The brain imaging does not show people sorted this way.",
+    "evidence": {
+      "status": "failed",
+      "note": "Brain imaging finds no sign that people are predominantly left or right brained. Nielsen et al. is one large analysis, not a direct replication of an earlier study.",
+      "findingId": "left-right-brain-types"
+    },
+    "aka": [
+      "hemisphere dominance myth",
+      "left-brained and right-brained types"
+    ],
+    "origin": "Tested by Nielsen and colleagues, 2013.",
+    "related": [
+      "split-brain-effect"
+    ],
+    "lessons": [
+      "02-brain-biology/w3-l3-hemispheres-limbic"
+    ]
+  },
+  {
+    "id": "limbic-system-concept",
+    "name": "Limbic system concept",
+    "kind": "theory",
+    "category": "emotion-motivation",
+    "oneLine": "The idea of a single 'emotional brain' made of limbic structures, now seen by many as outdated.",
+    "explanation": "Paul Broca, then James Papez and Paul MacLean, grouped structures such as the amygdala and hippocampus into an emotional 'limbic system'. Many neuroscientists now regard this as an incomplete or outdated concept: the proposed members do other things and emotions involve many more areas. The library advises writing 'is involved in' rather than 'is the centre of'. The amygdala is involved in emotionally significant events, especially threat, but also tracks reward and novelty. The hippocampus is critical for new explicit memories and spatial navigation. Neither is simply 'fear' or 'memory'.",
+    "example": "A pop-science article says 'the amygdala is the fear centre'. Some fear responses occur without it.",
+    "evidence": {
+      "status": "disputed",
+      "note": "The library says many neuroscientists regard the concept as incomplete or outdated, and it is listed as an open question whether it is still useful for teaching."
+    },
+    "aka": [
+      "emotional brain",
+      "amygdala as fear centre"
+    ],
+    "watchFor": "The idea that the limbic system is the emotional brain and the cortex the rational brain.",
+    "origin": "Grouped by Broca, then Papez and MacLean (years not given in the library).",
+    "related": [
+      "triune-brain-model"
+    ],
+    "seeAlso": [
+      "amygdala and fear"
+    ],
+    "lessons": [
+      "02-brain-biology/w3-l3-hemispheres-limbic",
+      "02-brain-biology/w3-l1-map-of-the-brain"
+    ]
+  },
+  {
+    "id": "default-mode-network",
+    "name": "Default mode network",
+    "kind": "model",
+    "category": "brain-body",
+    "oneLine": "A set of brain regions that quieten during focused tasks and are linked to self-generated thought.",
+    "explanation": "Marcus Raichle and colleagues described in 2001 a consistent set of regions that decrease their activity during goal-directed tasks relative to rest. These include medial prefrontal cortex, posterior cingulate and precuneus, and parts of lateral parietal and temporal cortex. They proposed it reflects a baseline default mode of brain function. A later review links it to remembering one's life, imagining the future and thinking about others, and mind-wandering is also commonly linked to it. Calling it the brain's idle mode is misleading: it is metabolically busy.",
+    "example": "Your mind drifts to tomorrow's plans or a past conversation while staring out of a window. That is the kind of thought linked to this network.",
+    "evidence": {
+      "status": "replicated",
+      "note": "Broadly replicated, as summarised in a later review of thirty years of imaging and monkey anatomy. Its functional interpretation is disputed."
+    },
+    "aka": [
+      "DMN",
+      "default network"
+    ],
+    "watchFor": "The claim that the default mode network is where the brain does nothing.",
+    "origin": "Raichle and colleagues, 2001.",
+    "related": [
+      "anticorrelated-networks",
+      "triple-network-model"
+    ],
+    "seeAlso": [
+      "mind-wandering"
+    ],
+    "lessons": [
+      "02-brain-biology/w4-l1-brain-networks"
+    ]
+  },
+  {
+    "id": "anticorrelated-networks",
+    "name": "Anticorrelated brain networks",
+    "kind": "effect",
+    "category": "brain-body",
+    "oneLine": "The report that the default mode network rises when a task-positive network falls, and the reverse.",
+    "explanation": "Michael Fox and colleagues reported in 2005 that, at rest, the default mode network is negatively correlated with a task-positive set of regions. The interpretation is debated. Murphy and colleagues showed in 2009 that a preprocessing step, global signal regression, forces correlations to sum to a negative value and is most likely the cause of the anticorrelations. So it is unclear whether negative connectivity reflects real opposition or an artefact of the analysis. The dispute is a good example of how a preprocessing choice in brain imaging can create or remove a pattern. Readers should treat claims about opposing networks with that caution.",
+    "example": "Two see-saw patterns appear in a scan: one network goes up as the other goes down. The analysis method may itself create the see-saw.",
+    "evidence": {
+      "status": "disputed",
+      "note": "Murphy et al. (2009) concluded the analysis step is the most likely cause of the negative correlations."
+    },
+    "aka": [
+      "anti-correlated networks",
+      "task-positive network"
+    ],
+    "origin": "Fox and colleagues, 2005.",
+    "related": [
+      "default-mode-network"
+    ],
+    "lessons": [
+      "02-brain-biology/w4-l1-brain-networks"
+    ]
+  },
+  {
+    "id": "triple-network-model",
+    "name": "Triple network model",
+    "kind": "theory",
+    "category": "mental-health",
+    "oneLine": "A hypothesis that problems in how three brain networks interact contribute to psychiatric conditions.",
+    "explanation": "Vinod Menon's 2011 triple network model involves the default mode network, the salience network and the frontoparietal control network. The salience network, anchored in the dorsal anterior cingulate and frontoinsular cortex, is proposed to detect what is behaviourally important and help switch between the default network and task networks. The frontoparietal network supports flexible goal-directed tasks. The model suggests disturbed interactions among them contribute to psychiatric conditions. The library stresses this is a hypothesis, not established fact. This entry is educational, not clinical advice.",
+    "example": "When a loud noise interrupts daydreaming, the salience network is thought to help switch you from the default mode to a task mode.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a theory paper and the library notes strong causal tests are lacking."
+    },
+    "aka": [
+      "salience network model",
+      "Menon model"
+    ],
+    "origin": "Menon, 2011.",
+    "related": [
+      "default-mode-network",
+      "anticorrelated-networks"
+    ],
+    "lessons": [
+      "02-brain-biology/w4-l1-brain-networks"
+    ]
+  },
+  {
+    "id": "hebbs-rule",
+    "name": "Hebb's rule",
+    "kind": "principle",
+    "category": "memory-learning",
+    "oneLine": "When one cell repeatedly helps to fire another, the connection between them strengthens.",
+    "explanation": "In 1949 Donald Hebb proposed that when one cell repeatedly helps fire another, the connection between them strengthens. The slogan is 'cells that fire together wire together'. The library calls this a simplification, since timing and order matter. The rule underlies the idea that learning changes synapses. Long-term potentiation experiments are the main experimental support for strengthening with use. Both the cellular detail and the slogan are teaching shorthand, so it is safest to say that connections tend to strengthen when two cells are repeatedly active together, with timing mattering.",
+    "example": "Practising a song until your fingers 'know' it is often described in Hebbian terms: repeated joint activity strengthens the link.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library checked that Hebb's 1949 book exists but did not open it, so the exact claim is unconfirmed. Long-term potentiation work supports the general idea."
+    },
+    "aka": [
+      "Hebbian learning",
+      "cells that fire together wire together"
+    ],
+    "origin": "Donald Hebb, 1949.",
+    "related": [
+      "long-term-potentiation",
+      "neuroplasticity"
+    ],
+    "seeAlso": [
+      "associative learning"
+    ],
+    "lessons": [
+      "02-brain-biology/w4-l2-neuroplasticity"
+    ]
+  },
+  {
+    "id": "long-term-potentiation",
+    "name": "Long-term potentiation",
+    "kind": "effect",
+    "category": "memory-learning",
+    "oneLine": "A lasting strengthening of a synapse after brief intense use.",
+    "explanation": "In 1973 Bliss and Lomo stimulated the perforant pathway into the rabbit hippocampus with brief high-frequency trains. In 15 of 18 rabbits the response stayed potentiated for 30 minutes to 10 hours. This is long-term potentiation (LTP). Its opposite, long-term depression (LTD), weakens synapses. NMDA glutamate receptors act as coincidence detectors: they open only when the receiving cell is already depolarised and glutamate is present. Calcium entry then triggers lasting changes such as adding more AMPA receptors. LTP is a leading model of memory storage, but proof that it is the memory mechanism in humans is lacking.",
+    "example": "If you rehearse a phone number, the repeated activity is thought to strengthen the synapses that hold it, a bit like a path wearing in.",
+    "evidence": {
+      "status": "replicated",
+      "note": "LTP has been replicated extensively in slices and animals. Its relevance to human memory is not tested directly."
+    },
+    "aka": [
+      "LTP",
+      "long-term depression",
+      "LTD"
+    ],
+    "origin": "Bliss and Lomo, 1973.",
+    "related": [
+      "hebbs-rule",
+      "neuroplasticity",
+      "quantal-release"
+    ],
+    "seeAlso": [
+      "memory consolidation"
+    ],
+    "lessons": [
+      "02-brain-biology/w4-l2-neuroplasticity",
+      "02-brain-biology/w2-l1-chemical-synapse"
+    ]
+  },
+  {
+    "id": "neuroplasticity",
+    "name": "Neuroplasticity",
+    "kind": "principle",
+    "category": "brain-body",
+    "oneLine": "The brain's structure and function change with experience, across life and at many levels.",
+    "explanation": "Neuroplasticity operates from single synapses to networks to whole-brain organisation. Structural plasticity means spines grow and shrink, new connections form and, in some cases, MRI grey matter volume changes. Functional plasticity means regions take on new roles, for example the 'visual' cortex of people blind from birth responding to touch and language tasks. It continues across life but is easier at some ages. The hype lies in how far and fast it can be pushed. Plasticity can also be harmful, entrenching chronic pain, addiction or fear, and recovery after stroke is partial.",
+    "example": "Someone blind from birth uses regions normally used for sight when they read Braille.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The library says plasticity as a general principle is established, while specific size claims from single imaging studies are weaker."
+    },
+    "aka": [
+      "brain plasticity",
+      "structural plasticity",
+      "functional plasticity"
+    ],
+    "watchFor": "Claims that an app or trick can 'rewire your brain'.",
+    "related": [
+      "hebbs-rule",
+      "long-term-potentiation",
+      "experience-expectant-plasticity",
+      "brain-training-far-transfer"
+    ],
+    "lessons": [
+      "02-brain-biology/w4-l2-neuroplasticity",
+      "02-brain-biology/w4-l3-neurogenesis-critical-periods-training"
+    ]
+  },
+  {
+    "id": "experience-expectant-plasticity",
+    "name": "Experience-expectant versus experience-dependent plasticity",
+    "kind": "principle",
+    "category": "development-personality",
+    "oneLine": "Some wiring expects typical experience at the right time, while other changes depend on individual learning.",
+    "explanation": "The library distinguishes two kinds of plasticity. Experience-expectant wiring depends on typical experience arriving at the right time, such as vision in infancy. Experience-dependent change depends on individual learning, such as a musician's hands. The first fits with critical periods. The second continues across life. Both are forms of neuroplasticity. The library lists both under neuroplasticity, and notes that plasticity continues across life even though it is easier and faster at some ages and for some functions. Having two labels helps explain why early deprivation and later practice can have such different effects.",
+    "example": "A baby needs normal visual input in early life, whereas learning the violin shapes your brain because of what you personally practised.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a concept (or argument), not an empirical finding. The library records no replication test."
+    },
+    "related": [
+      "critical-period",
+      "neuroplasticity"
+    ],
+    "lessons": [
+      "02-brain-biology/w4-l2-neuroplasticity"
+    ]
+  },
+  {
+    "id": "london-taxi-driver-hippocampus",
+    "name": "London taxi driver hippocampus",
+    "kind": "effect",
+    "category": "brain-body",
+    "oneLine": "Learning London's streets was linked to growth in the back part of the hippocampus.",
+    "explanation": "Maguire and colleagues in 2000 used MRI to compare 16 licensed London taxi drivers with 50 men who did not drive taxis. The drivers had larger posterior hippocampi, and volume correlated with time as a taxi driver, while a more anterior region was larger in controls. A later study (Woollett and Maguire, 2011) scanned 79 male trainees at the start and 3 to 4 years later. The 39 who qualified showed increases in posterior hippocampal grey matter, while those who failed and the 31 controls did not. The groups did not differ at the start, which supports a learning effect.",
+    "example": "A trainee spends years memorising routes and later shows a bigger rear hippocampus, while a trainee who does not qualify shows no change.",
+    "evidence": {
+      "status": "replicated",
+      "note": "A follow-up scanning trainees before and after four years found growth in those who qualified. Both studies come from the same research group, and no independent replication was found.",
+      "findingId": "london-taxi-hippocampus"
+    },
+    "aka": [
+      "taxi drivers study",
+      "Maguire taxi study"
+    ],
+    "origin": "Maguire and colleagues, 2000; follow-up by Woollett and Maguire, 2011.",
+    "related": [
+      "neuroplasticity",
+      "juggling-grey-matter-change"
+    ],
+    "lessons": [
+      "02-brain-biology/w4-l2-neuroplasticity"
+    ]
+  },
+  {
+    "id": "juggling-grey-matter-change",
+    "name": "Juggling and grey matter change",
+    "kind": "effect",
+    "category": "brain-body",
+    "oneLine": "A study reported that learning to juggle briefly increased grey matter in two brain areas.",
+    "explanation": "Draganski and colleagues in 2004 scanned 24 volunteers. Twelve learned a three-ball cascade and showed a temporary grey matter expansion in a motion area (hMT/V5) and in the left posterior intraparietal sulcus. It decreased on the third scan after a period without juggling. The library notes these details come from secondary summaries because the Nature page was not accessible. A 2013 review by Thomas and Baker questioned the robustness of such structural changes, citing limits of design, statistics and artefacts. Bigger regions also do not map neatly onto better skill.",
+    "example": "A headline says 'learning to juggle grows your brain'. The scan change may be real but small and hard to interpret.",
+    "evidence": {
+      "status": "disputed",
+      "note": "Thomas and Baker (2013) reviewed training-related structural change in adults and said design and statistical limits may underlie many reported effects."
+    },
+    "aka": [
+      "Draganski juggling study"
+    ],
+    "origin": "Draganski and colleagues, 2004.",
+    "related": [
+      "london-taxi-driver-hippocampus",
+      "neuroplasticity"
+    ],
+    "lessons": [
+      "02-brain-biology/w4-l2-neuroplasticity"
+    ]
+  },
+  {
+    "id": "adult-neurogenesis",
+    "name": "Adult neurogenesis",
+    "kind": "effect",
+    "category": "brain-body",
+    "oneLine": "The claim that adults keep making new neurons in the hippocampus.",
+    "explanation": "The old view, held by Cajal and others, was that adult neurons are fixed. Studies in birds and rodents showed new neurons arising in adults in the hippocampal dentate gyrus and in a zone feeding the olfactory bulb. For humans, Eriksson (1998) found labelled new neurons in post-mortem tissue from five cancer patients. Spalding (2013) used carbon-14 from nuclear tests to estimate about 700 new neurons per day in each hippocampus. Sorrells (2018) found none detectable in adults, while Boldrini (2018) found them persisting to old age. Experts disagree partly because of tissue handling and imperfect markers.",
+    "example": "Two labs examine adult brain tissue and one reports young neurons while the other finds none, because the way the tissue was preserved changes the staining.",
+    "evidence": {
+      "status": "disputed",
+      "note": "Two high-profile 2018 studies reached opposite conclusions, mostly over how to identify young neurons. Claims that exercise or diet grows new neurons in humans outpace the direct evidence.",
+      "findingId": "adult-neurogenesis"
+    },
+    "aka": [
+      "adult hippocampal neurogenesis"
+    ],
+    "related": [
+      "neuroplasticity"
+    ],
+    "lessons": [
+      "02-brain-biology/w4-l3-neurogenesis-critical-periods-training"
+    ]
+  },
+  {
+    "id": "critical-period",
+    "name": "Critical period",
+    "kind": "effect",
+    "category": "development-personality",
+    "oneLine": "A window in early life when experience shapes brain wiring especially strongly.",
+    "explanation": "In the 1960s David Hubel and Torsten Wiesel closed one eyelid of kittens in early life. Closing an eye during a sensitive window caused lasting vision problems, and cortical neurons came to respond mainly to the open eye. In kittens, susceptibility began near the start of the fourth week, stayed high until about six to eight weeks, then declined and disappeared around three months. Closing one eye for over a year in an adult cat had no detectable effect. They shared the 1981 Nobel Prize. In children, amblyopia and early cataracts need early treatment. Many critical periods are graded, not hard deadlines.",
+    "example": "A child with a misaligned eye needs treatment early, because the brain's wiring for that eye is set during a limited window.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The library calls this replicated by textbook consensus and read no specific replication paper."
+    },
+    "aka": [
+      "Hubel and Wiesel kitten experiments",
+      "sensitive period"
+    ],
+    "origin": "Hubel and Wiesel, 1960s; Nobel Prize 1981.",
+    "related": [
+      "experience-expectant-plasticity",
+      "neuroplasticity"
+    ],
+    "lessons": [
+      "02-brain-biology/w4-l3-neurogenesis-critical-periods-training"
+    ]
+  },
+  {
+    "id": "brain-training-far-transfer",
+    "name": "Brain training and far transfer",
+    "kind": "effect",
+    "category": "thinking-language",
+    "oneLine": "Brain-training games improve the trained task, but evidence that they raise general intelligence is weak.",
+    "explanation": "Commercial games claim to boost general intelligence or memory. Training reliably improves performance on the trained task and near variants (near transfer). Evidence for far transfer to everyday cognition or general intelligence is weak. A major 2016 review by Simons and colleagues found extensive evidence of improvement on trained tasks, less on closely related tasks and little on distant ones, and none of the cited studies met all the authors' best practices. The library keeps open whether any brain training works for specific groups such as older adults.",
+    "example": "Months of a memory game make you better at that game, but not noticeably better at remembering where your keys are.",
+    "evidence": {
+      "status": "failed",
+      "note": "Training makes you better at the trained task but does not raise general intelligence. Near-transfer gains do replicate.",
+      "findingId": "brain-training-transfer"
+    },
+    "aka": [
+      "near and far transfer",
+      "brain games"
+    ],
+    "watchFor": "Marketing that promises smarter thinking from a game.",
+    "related": [
+      "neuroplasticity"
+    ],
+    "seeAlso": [
+      "working memory training"
+    ],
+    "lessons": [
+      "02-brain-biology/w4-l3-neurogenesis-critical-periods-training",
+      "02-brain-biology/w4-l2-neuroplasticity"
+    ]
+  },
+  {
+    "id": "concept-cells",
+    "name": "Concept cells",
+    "kind": "effect",
+    "category": "brain-body",
+    "oneLine": "Single neurons in the human medial temporal lobe that respond to a particular person, place or idea.",
+    "explanation": "In a few human patients with implanted electrodes, researchers can record from individual neurons. Quiroga and colleagues in 2005 reported cells in the medial temporal lobe that respond selectively to specific people, landmarks or objects, even across very different pictures of them. Such recordings have superb resolution but sample a tiny sliver of neurons. They are rare and tied to clinical care. They also sit alongside the population coding idea, where meaning is spread across many cells. The library warns that single-cell data sample only a tiny sliver of the brain, so one responsive cell does not mean a concept is stored in that cell alone.",
+    "example": "One neuron fires for photos of one famous person, whether it is a face, a drawing or a name.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library read the abstract but gives no replication status for this finding."
+    },
+    "aka": [
+      "single-neuron selectivity in humans"
+    ],
+    "origin": "Quiroga and colleagues, 2005.",
+    "related": [
+      "population-coding"
+    ],
+    "lessons": [
+      "02-brain-biology/w5-l1-lesions-stimulation-recording"
+    ]
+  },
+  {
+    "id": "tdcs-cognitive-enhancement",
+    "name": "tDCS cognitive enhancement claim",
+    "kind": "theory",
+    "category": "brain-body",
+    "oneLine": "The claim that weak electrical current on the scalp makes healthy people think better.",
+    "explanation": "Transcranial direct current stimulation (tDCS) applies weak electrical current through the scalp and is popular in consumer products. Results in healthy volunteers are inconsistent. A quantitative review of single-session tDCS by Horvath and colleagues in 2015 found no significant cognitive effect in any of 59 analyses. How much current actually reaches the brain is debated. The library's reading is that reviews find small and inconsistent effects in healthy people. The library's advice is to be cautious about consumer products. Small and inconsistent effects in healthy people do not justify claims of making you smarter.",
+    "example": "A company sells a headset claiming it will sharpen your memory with a mild current. A review finds no reliable effect from a single session.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "The library gives no replication label, but reports a review finding no significant cognitive effect in 59 analyses of single-session tDCS."
+    },
+    "aka": [
+      "tDCS",
+      "transcranial direct current stimulation"
+    ],
+    "watchFor": "Consumer devices that promise to make you smarter.",
+    "related": [
+      "necessity-and-sufficiency"
+    ],
+    "lessons": [
+      "02-brain-biology/w5-l1-lesions-stimulation-recording"
+    ]
+  },
+  {
+    "id": "neurofeedback-for-adhd",
+    "name": "Neurofeedback for ADHD",
+    "kind": "technique",
+    "category": "mental-health",
+    "oneLine": "Training people to change their own brain activity, claimed to help ADHD but weakly supported.",
+    "explanation": "Neurofeedback shows people a readout of their own brain activity, often from EEG, so they can try to change it. Cortese and colleagues in 2016 combined 13 trials with 520 participants. They found significant effects on the least-blinded ratings (a standardised mean difference of 0.35 for total ADHD symptoms), but not on probably-blinded ratings or in trials with active or sham controls. The authors concluded that well-controlled trials do not support neurofeedback as an effective treatment. Consumer EEG headsets claiming to read emotions or improve focus are also weakly supported. This is educational, not clinical advice.",
+    "example": "A parent rates their child as improved after neurofeedback, but when raters do not know who got the treatment the difference disappears.",
+    "evidence": {
+      "status": "mixed",
+      "note": "A small effect appears on unblinded ratings and none on blinded ones."
+    },
+    "aka": [
+      "EEG biofeedback"
+    ],
+    "watchFor": "Claims of benefit that rest on ratings by people who know who received the treatment.",
+    "related": [
+      "alpha-rhythm"
+    ],
+    "seeAlso": [
+      "ADHD",
+      "blinding"
+    ],
+    "lessons": [
+      "02-brain-biology/w5-l2-eeg-meg"
+    ]
+  },
+  {
+    "id": "inverse-problem",
+    "name": "EEG inverse problem",
+    "kind": "principle",
+    "category": "research-methods",
+    "oneLine": "Many different arrangements of sources in the brain can give the same pattern on the scalp.",
+    "explanation": "EEG measures tiny voltage differences at the scalp, produced by synchronised activity in thousands of neurons. The inverse problem is that many different source arrangements inside the brain can produce the same scalp pattern, and the skull smears the signal. So EEG is best at when something happens and weak at where. MEG measures the magnetic fields from the same currents, which pass through the skull with less distortion, giving better localisation for some sources. Researchers deal with this by combining methods, since no single tool does everything. A strong claim usually needs converging evidence from several methods.",
+    "example": "A sound heard through a wall tells you something is happening, but not exactly where the speaker is standing.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a concept (or argument), not an empirical finding. It is a basic limit of the method rather than a tested effect."
+    },
+    "aka": [
+      "source localisation problem"
+    ],
+    "watchFor": "EEG headlines that name a precise brain spot.",
+    "related": [
+      "alpha-rhythm"
+    ],
+    "lessons": [
+      "02-brain-biology/w5-l2-eeg-meg"
+    ]
+  },
+  {
+    "id": "alpha-rhythm",
+    "name": "Alpha rhythm",
+    "kind": "effect",
+    "category": "attention-perception",
+    "oneLine": "A regular brain wave of about 8 to 12 cycles a second, strongest when relaxed with eyes closed.",
+    "explanation": "Hans Berger recorded the first human EEG in 1924 and published in 1929, describing the alpha rhythm of roughly 8 to 12 oscillations per second. Early on his findings met scepticism, and British scientists Adrian and Matthews replicated them about five years later. Alpha is prominent with relaxed, closed eyes over occipital areas. Other bands are delta (about 1 to 4 Hz, deep sleep), theta (about 4 to 8 Hz), beta (about 13 to 30 Hz, motor and active thinking) and gamma (above about 30 Hz). Links to mental states are loose, and alpha also changes with attention.",
+    "example": "Close your eyes and relax and the alpha rhythm over the back of the head grows stronger.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The library says it has been replicated many times since Berger (textbook consensus)."
+    },
+    "aka": [
+      "Berger rhythm",
+      "brain waves"
+    ],
+    "watchFor": "'Alpha waves mean relaxation' is only roughly right.",
+    "origin": "Hans Berger, recorded 1924 and published 1929.",
+    "related": [
+      "inverse-problem",
+      "p300-component"
+    ],
+    "lessons": [
+      "02-brain-biology/w5-l2-eeg-meg"
+    ]
+  },
+  {
+    "id": "p300-component",
+    "name": "P300 component",
+    "kind": "effect",
+    "category": "attention-perception",
+    "oneLine": "A positive wave in the EEG about 300 milliseconds after a rare or surprising target.",
+    "explanation": "Event-related potentials (ERPs) are averaged EEG responses time-locked to many repeats of an event. Averaging cancels random noise and reveals a stable waveform. The P300 is a positive wave about 300 ms after a rare or surprising target. Sutton and colleagues in 1965 showed that averaged evoked potentials differ with the person's uncertainty about the stimulus. ERPs are ideal for timing questions, though analyses involve many choices such as filters and time windows, which makes flexible analysis a risk. Because the wave is tiny in a single trial, researchers typically need dozens of trials or more, depending on the component, before it appears clearly.",
+    "example": "A rare oddball tone among many identical tones produces a bigger positive wave about 300 ms later.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The library lists ERP components as replicated, as a textbook consensus. The abstract of Sutton and colleagues was read."
+    },
+    "aka": [
+      "P3",
+      "event-related potential"
+    ],
+    "origin": "Sutton, Braren, Zubin and John, 1965.",
+    "related": [
+      "n400-effect",
+      "alpha-rhythm"
+    ],
+    "lessons": [
+      "02-brain-biology/w5-l2-eeg-meg"
+    ]
+  },
+  {
+    "id": "n400-effect",
+    "name": "N400 effect",
+    "kind": "effect",
+    "category": "thinking-language",
+    "oneLine": "A negative brain wave peaking around 400 ms, larger for words that do not fit the sentence.",
+    "explanation": "Kutas and Hillyard in 1980 found that a word that did not fit the sentence produced a larger negative wave peaking about 400 ms later. Their classic anomalous ending was 'He spread the warm bread with socks', as quoted by secondary sources. The N400 is linked to meaning and expectation. A 2016 retrospective describes it as one of the best-replicated findings in cognitive electrophysiology. Because it is so reliable, it is a common tool for asking whether the brain has registered a mismatch in meaning, and it is measured in milliseconds, which fMRI cannot do.",
+    "example": "Reading 'she took her coffee with cream and dog' produces a stronger N400 at 'dog' than at 'sugar' would.",
+    "evidence": {
+      "status": "replicated",
+      "note": "A 2016 retrospective calls it one of the best-replicated findings in cognitive electrophysiology (from a search summary)."
+    },
+    "aka": [
+      "N400",
+      "semantic incongruity effect"
+    ],
+    "origin": "Kutas and Hillyard, 1980.",
+    "related": [
+      "p300-component"
+    ],
+    "seeAlso": [
+      "language comprehension"
+    ],
+    "lessons": [
+      "02-brain-biology/w5-l2-eeg-meg"
+    ]
+  },
+  {
+    "id": "multiple-comparisons-problem",
+    "name": "Multiple comparisons problem (dead salmon study)",
+    "kind": "principle",
+    "category": "research-methods",
+    "oneLine": "Run thousands of tests and many will look significant by chance unless you correct for it.",
+    "explanation": "A brain scan has tens of thousands of voxels. If each is tested at p less than 0.05, thousands of false alarms are expected. Corrections such as family-wise error, false discovery rate or cluster-based thresholds are essential. Bennett and colleagues made the point with a dead salmon, scanned within an hour of purchase, shown photographs of people in social situations and asked to judge their emotions. Uncorrected statistics found active voxels in its brain, while proper correction found none. The paper appeared in the Journal of Serendipitous and Unexpected Results, and the library could not confirm a DOI.",
+    "example": "Test 20,000 spots in a scan at the 5 percent level and you expect about 1,000 'discoveries' from noise alone.",
+    "evidence": {
+      "status": "replicated",
+      "note": "The library says the point follows from statistics and is confirmed by Eklund et al. The salmon study is a demonstration, not a study of an effect."
+    },
+    "aka": [
+      "dead salmon study",
+      "multiple testing"
+    ],
+    "counter": "Use correction methods for multiple tests, and ask whether the researchers used them.",
+    "origin": "Bennett, Miller and Wolford; poster 2009, paper 2010.",
+    "related": [
+      "cluster-inference-problem",
+      "circular-analysis",
+      "low-statistical-power-neuroscience"
+    ],
+    "seeAlso": [
+      "p-hacking",
+      "false positives"
+    ],
+    "lessons": [
+      "02-brain-biology/w5-l3-fmri-and-its-limits"
+    ]
+  },
+  {
+    "id": "cluster-inference-problem",
+    "name": "fMRI cluster inference problem",
+    "kind": "principle",
+    "category": "research-methods",
+    "oneLine": "A popular fMRI method for finding active regions gave far more false alarms than it claimed.",
+    "explanation": "Eklund, Nichols and Knutsson in 2016 used real resting-state data from 499 healthy people, randomly assigned them to fake groups and ran 3 million group analyses in three common software packages. For a nominal 5 percent false-positive rate, the standard parametric cluster-based methods were invalid, with false-positive rates up to about 70 percent. The abstract names spatial autocorrelation that does not follow the assumed Gaussian shape as the principal cause. A permutation test gave nominal results. The first claim that some 40,000 studies might be affected was corrected to 'a number of fMRI studies'. The library did not verify a separate claim that a software bug contributed.",
+    "example": "A lab uses a standard setting that is meant to allow 5 in 100 false alarms but actually allows many more.",
+    "evidence": {
+      "status": "failed",
+      "note": "A large test showed standard cluster statistics did not control false positives at 5 percent. The practical reach of the problem is disputed.",
+      "findingId": "fmri-cluster-inference"
+    },
+    "aka": [
+      "cluster failure"
+    ],
+    "origin": "Eklund, Nichols and Knutsson, 2016.",
+    "related": [
+      "multiple-comparisons-problem",
+      "circular-analysis"
+    ],
+    "lessons": [
+      "02-brain-biology/w5-l3-fmri-and-its-limits"
+    ]
+  },
+  {
+    "id": "circular-analysis",
+    "name": "Circular analysis (voodoo correlations)",
+    "kind": "fallacy",
+    "category": "research-methods",
+    "oneLine": "Picking the best-matching voxels and then reporting their correlation inflates the result.",
+    "explanation": "Vul and colleagues in 2009 found that many fMRI studies reported correlations between brain activity and personality or emotion measures that were implausibly high, above 0.8, higher than the reliability of the measures allows. They surveyed the authors of 55 articles and found more than half had picked the voxels that correlated best with a score, then reported the correlation in those same voxels. This selection followed by measurement on the same data is called non-independence or double dipping. The paper began as a preprint called 'Voodoo Correlations in Social Neuroscience'. Later rebuttals said the problem was smaller, but the library did not read one.",
+    "example": "Choosing the top 10 voxels because they matched a questionnaire score, then reporting how well they match it, guarantees a flattering number.",
+    "evidence": {
+      "status": "failed",
+      "note": "The library's replication file lists small-sample brain-behaviour correlations as inflated. Real associations exist but are much smaller. The extent of the problem is debated, but the method point is widely accepted.",
+      "findingId": "fmri-correlations-sample-size"
+    },
+    "aka": [
+      "double dipping",
+      "non-independence error",
+      "voodoo correlations"
+    ],
+    "counter": "Select regions on independent data, then test.",
+    "origin": "Vul and colleagues, 2009.",
+    "related": [
+      "multiple-comparisons-problem",
+      "reverse-inference",
+      "low-statistical-power-neuroscience"
+    ],
+    "seeAlso": [
+      "circular reasoning"
+    ],
+    "lessons": [
+      "02-brain-biology/w5-l3-fmri-and-its-limits"
+    ]
+  },
+  {
+    "id": "low-statistical-power-neuroscience",
+    "name": "Low statistical power in neuroscience",
+    "kind": "principle",
+    "category": "research-methods",
+    "oneLine": "Many neuroscience studies are too small to detect real effects, so significant results are often exaggerated.",
+    "explanation": "Button and colleagues in 2013 analysed 49 meta-analyses from 2011 and estimated median statistical power at around 21 percent (about 8 percent for the brain-imaging subset). Power is the chance a study detects a real effect. Low power means true effects are often missed and significant effects are often overestimated. A 2017 reanalysis by Nord and colleagues found that power varies widely, with some studies well powered. Szucs and Ioannidis found median sample sizes of 12 in highly cited experimental fMRI studies from 1990 to 2012, rising to about 23 to 24 in top neuroimaging journals in 2017 and 2018.",
+    "example": "A scan study with 12 people finds a striking brain-behaviour link, but a larger study might find it was far smaller.",
+    "evidence": {
+      "status": "failed",
+      "note": "Low statistical power is common in neuroscience, so many significant results are exaggerated or false. Later work shows power is uneven, not uniformly poor.",
+      "findingId": "neuroscience-low-power"
+    },
+    "aka": [
+      "power failure",
+      "small sample problem"
+    ],
+    "origin": "Button and colleagues, 2013.",
+    "related": [
+      "brain-wide-association-sample-size",
+      "multiple-comparisons-problem",
+      "circular-analysis"
+    ],
+    "seeAlso": [
+      "statistical power",
+      "winner's curse"
+    ],
+    "lessons": [
+      "02-brain-biology/w5-l3-fmri-and-its-limits"
+    ]
+  },
+  {
+    "id": "reverse-inference",
+    "name": "Reverse inference",
+    "kind": "fallacy",
+    "category": "research-methods",
+    "oneLine": "Concluding a mental state from the activity of one region is risky because regions do many jobs.",
+    "explanation": "Reverse inference runs: region X was active, so the person felt fear. It is risky because X is active in many states. Russell Poldrack showed in 2006 that such inferences are only as strong as the selectivity of region X for the process. Amygdala activation alone does not tell you someone was afraid. The same caution applies to headlines naming a 'love' or 'fear' area, or claims that a scan can detect lies or predict crimes. Task-based studies are more reliable than studies that try to read mental states from regions. A useful habit is to ask how many different states the same region is active in.",
+    "example": "A news story says 'the amygdala lit up, so she must have felt afraid', though that region responds to many things.",
+    "evidence": {
+      "status": "not-tested",
+      "note": "This is a concept (or argument), not an empirical finding. The library records no replication test."
+    },
+    "aka": [
+      "reverse inference in neuroimaging"
+    ],
+    "watchFor": "Headlines that name one brain area as the seat of an emotion.",
+    "counter": "Ask how selective the region is for that process.",
+    "origin": "Poldrack, 2006.",
+    "related": [
+      "circular-analysis"
+    ],
+    "lessons": [
+      "02-brain-biology/w5-l3-fmri-and-its-limits",
+      "02-brain-biology/w3-l3-hemispheres-limbic"
+    ]
+  },
+  {
+    "id": "brain-wide-association-sample-size",
+    "name": "Brain-wide association sample-size problem",
+    "kind": "principle",
+    "category": "research-methods",
+    "oneLine": "Links between brain measures and behaviour across the whole brain are small and need thousands of participants.",
+    "explanation": "Marek and colleagues in 2022 analysed about 50,000 participants across three large datasets. They found that associations between brain measures and behaviour were smaller than previously thought and unreliable at typical sample sizes, with a median neuroimaging sample of about 25. Replication improved only as samples reached the thousands. In the full ABCD sample of 3,928, the median univariate effect size was |r| = 0.01, and the largest replicable correlation was 0.16. A 2023 reply argued multivariate methods can work with moderate samples. Within-person task comparisons with large effects are more reliable.",
+    "example": "A study of 25 people links a brain map to personality, but the same link vanishes in a sample of thousands.",
+    "evidence": {
+      "status": "replicated",
+      "note": "Replicated within the paper by split-sample comparisons. The implications are disputed by later commentary that the library knows only from a secondary summary."
+    },
+    "aka": [
+      "BWAS",
+      "brain-wide association studies"
+    ],
+    "origin": "Marek and colleagues, 2022.",
+    "related": [
+      "low-statistical-power-neuroscience",
+      "circular-analysis"
+    ],
+    "lessons": [
+      "02-brain-biology/w5-l3-fmri-and-its-limits"
+    ]
+  }
+]

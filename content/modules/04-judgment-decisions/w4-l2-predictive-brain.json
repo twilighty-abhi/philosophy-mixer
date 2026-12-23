@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "In predictive processing, what is a prediction error?",
+      "options": [
+        "A conscious mistake you notice and correct",
+        "The difference between the sensory input the brain expected and the input that arrived",
+        "A failure to remember something",
+        "Another word for a visual illusion"
+      ],
+      "answer": 1,
+      "explain": "A prediction error is the mismatch between predicted and actual input. It is usually not conscious, and it is the signal the brain uses to revise its model."
+    },
+    {
+      "id": "q2",
+      "q": "In the simulation, the signals are very noisy. Which weight on prediction errors works best?",
+      "options": [
+        "A high weight, so the belief responds fully to every signal",
+        "Exactly 0.5, whatever the noise",
+        "A lower weight, so single noisy signals move the belief less"
+      ],
+      "answer": 2,
+      "explain": "Noisy signals have low precision, so their errors deserve less weight. Too high a weight makes the belief jump about with the noise; too low a weight makes it slow to notice real change."
+    },
+    {
+      "id": "q3",
+      "q": "What does active inference mean?",
+      "options": [
+        "Acting on the world to make your predictions come true",
+        "Thinking hard about a problem on purpose",
+        "Ignoring prediction errors so you can act faster",
+        "Guessing at random when you are unsure"
+      ],
+      "answer": 0,
+      "explain": "Instead of changing the model to fit the world, the system can act to make the world fit the prediction, for example by moving the eyes or reaching for a cup."
+    },
+    {
+      "id": "q4",
+      "q": "Which statement best describes what Rao and Ballard (1999) showed?",
+      "options": [
+        "Brain scans proved that neurons send prediction errors upwards",
+        "A predictive computer model trained on natural images reproduced some behaviour of real visual neurons",
+        "People see the hollow mask as a normal face",
+        "Psychosis is caused by overly strong priors"
+      ],
+      "answer": 1,
+      "explain": "It was a computer model with no human participants. Reproducing features of real neurons makes the idea plausible, but other models might reproduce the same features."
+    },
+    {
+      "id": "q5",
+      "q": "What is the scientific status of the free-energy principle?",
+      "options": [
+        "Proven by many experiments",
+        "Refuted and abandoned",
+        "A broad unifying framework that critics say is hard to test or falsify",
+        "A theory about the brain's use of calories"
+      ],
+      "answer": 2,
+      "explain": "It is a mathematical framework meant to unify many findings. Its breadth is also the main criticism: it is hard to say what observation would show it to be wrong."
+    }
+  ],
+  "written": {
+    "prompt": "Explain, in four or five sentences, how precision weighting could explain why you see a normal face when you look into the back of a hollow mask. Use the words prior, prediction error and precision.",
+    "guidance": "A good answer says that the brain has a strong prior that faces bulge outwards, built from a lifetime of seeing faces; that the depth signals from the hollow mask produce a prediction error against that prior; that the prior is held with high precision while the depth error is weighted less; that the error is therefore discounted and the percept follows the prior; and that this is usually a sensible trade-off, because faces almost always do bulge outwards."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is predictive processing (predictive coding)?", "back": "The idea that the brain predicts its incoming sensory signals and uses the mismatches to update its model of the world." },
+    { "id": "c2", "front": "What is a prediction error?", "back": "The difference between the predicted and the actual sensory input." },
+    { "id": "c3", "front": "In predictive processing, what travels down and what travels up the hierarchy?", "back": "Predictions travel down from higher levels; prediction errors travel up from lower levels." },
+    { "id": "c4", "front": "What is precision in predictive processing?", "back": "The estimated reliability of a signal. High-precision errors change beliefs more." },
+    { "id": "c5", "front": "How does predictive processing describe attention?", "back": "As turning up the precision, and so the weight, of selected signals." },
+    { "id": "c6", "front": "What is active inference?", "back": "Reducing prediction error by acting to make the world match the prediction." },
+    { "id": "c7", "front": "What is the free-energy principle, and its main criticism?", "back": "Friston's broad proposal that living systems act to keep surprise to a minimum. Critics say it is hard to falsify." },
+    { "id": "c8", "front": "What did Powers, Mathys and Corlett (2017) find in people who hear voices?", "back": "They were more prone to conditioned hallucinations, and modelling suggested heavier reliance on priors. Not independently replicated." },
+    { "id": "c9", "front": "Is it settled whether priors are too strong or too weak in psychosis?", "back": "No. Some studies point to weaker priors, others to stronger ones (Sterzer and colleagues 2018)." }
+  ],
+  "reflection": "Think of a time you were sure you saw or heard something, and it turned out to be something else: a word misread, a stranger mistaken for a friend. What were you expecting at the time, and how might that expectation have shaped what you perceived?",
+  "deeper": [
+    { "kind": "Paper", "title": "Clark (2013), Whatever next? Predictive brains, situated agents, and the future of cognitive science", "url": "https://doi.org/10.1017/S0140525X12000477", "why": "The best-known overview of predictive processing for the mind sciences, followed by commentaries from supporters and critics." },
+    { "kind": "Paper", "title": "Friston (2010), The free-energy principle: a unified brain theory?", "url": "https://doi.org/10.1038/nrn2787", "why": "The grand version of the theory, set out by its main author." },
+    { "kind": "Video", "title": "Anil Seth, Your brain hallucinates your conscious reality (TED2017)", "url": "https://www.ted.com/talks/anil_seth_your_brain_hallucinates_your_conscious_reality", "why": "A short talk arguing that perception is the brain's controlled hallucination. No full lecture on predictive processing was found in the course library." },
+    { "kind": "Book", "title": "Seth, Being You (2021); Hohwy, The Predictive Mind (2013)", "why": "Two book-length treatments, one popular and one philosophical. No free copies are known." }
+  ]
+}

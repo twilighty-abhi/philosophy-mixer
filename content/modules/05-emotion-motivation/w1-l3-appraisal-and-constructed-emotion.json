@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which two axes does Russell's circumplex model use?",
+      "options": [
+        "Approach and avoidance",
+        "Valence (pleasant to unpleasant) and arousal (calm to activated)",
+        "Conscious and unconscious",
+        "Fast and slow"
+      ],
+      "answer": 1,
+      "explain": "The circumplex arranges feelings by how pleasant they are and how activated they are. Excitement is pleasant and high arousal; serenity is pleasant and low arousal."
+    },
+    {
+      "id": "q2",
+      "q": "According to Lindquist and colleagues' (2012) meta-analysis, individual emotions:",
+      "options": [
+        "Each have their own dedicated brain region",
+        "Occur only in the amygdala",
+        "Show little consistent, specific mapping to particular brain regions",
+        "Produce no measurable brain activity"
+      ],
+      "answer": 2,
+      "explain": "They found little evidence for one region per emotion. Shared networks, also used for non-emotional work, were active across many emotions."
+    },
+    {
+      "id": "q3",
+      "q": "In the theory of constructed emotion, what role does interoception play?",
+      "options": [
+        "It supplies vague bodily signals that the brain interprets using prediction, past experience and context",
+        "None: the theory says emotions are purely mental",
+        "It is a facial muscle movement that signals emotion to others",
+        "It is a memory test used to measure emotion"
+      ],
+      "answer": 0,
+      "explain": "Interoception, sensing the body's inner state, is central to the theory. Because the signals are ambiguous, the brain uses concepts and past experience to categorise them as a particular emotion."
+    },
+    {
+      "id": "q4",
+      "q": "Someone with high emotional granularity:",
+      "options": [
+        "Feels every emotion more intensely",
+        "Never feels negative emotions",
+        "Is better at recognising faces",
+        "Distinguishes between similar feelings more precisely, for example anxious versus irritated"
+      ],
+      "answer": 3,
+      "explain": "Granularity is about precision, not intensity. A low-granularity person might just feel 'bad' where a high-granularity person tells several feelings apart."
+    },
+    {
+      "id": "q5",
+      "q": "Why should you be careful with the claim that higher granularity helps people cope better with negative emotion?",
+      "options": [
+        "Because no study has ever measured granularity",
+        "Because the evidence appears to be mostly correlational, so the direction of cause is not shown",
+        "Because granularity has been shown to make coping worse",
+        "Because granularity only exists in some cultures"
+      ],
+      "answer": 1,
+      "explain": "If people who make finer distinctions also cope better, that could be because they differ in other ways. Only experiments that change granularity could show it causes better coping."
+    }
+  ],
+  "written": {
+    "prompt": "Two people get the same email: \"Can we talk tomorrow?\" One feels dread and the other curiosity. Explain how an appraisal theorist and a constructed-emotion theorist would each account for the difference, and say where the two explanations agree.",
+    "guidance": "A good answer says that appraisal theory explains it by different answers to questions such as relevance, good or bad for my goals, ability to cope and responsibility; and that constructed emotion explains it by the brain using different past experience and concepts to categorise similar bodily signals. It notes that both put interpretation at the centre, so the email itself does not fix the emotion, and that the constructionist 'interpretation' is an automatic prediction, not deliberate reasoning. It might add that appraisals too are often fast and automatic."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is appraisal?", "back": "Evaluating what an event means for your goals: is it relevant, good or bad, can I cope, who is responsible?" },
+    { "id": "c2", "front": "What does valence mean?", "back": "How pleasant or unpleasant a feeling is." },
+    { "id": "c3", "front": "What does arousal mean in the circumplex model?", "back": "How activated or calm a feeling is." },
+    { "id": "c4", "front": "What is core affect?", "back": "The blend of valence and arousal, thought by many to be the raw material of felt emotion." },
+    { "id": "c5", "front": "What is locationism?", "back": "The view that each emotion has its own dedicated place or circuit in the brain." },
+    { "id": "c6", "front": "What is psychological constructionism?", "back": "The view that emotions are assembled from general ingredients the brain also uses for other jobs." },
+    { "id": "c7", "front": "In Barrett's theory, how does an emotion arise?", "back": "The brain uses past experience and concepts to predict and categorise vague bodily signals in context." },
+    { "id": "c8", "front": "What is emotional granularity?", "back": "How precisely you distinguish between similar feelings." },
+    { "id": "c9", "front": "What did Lindquist and colleagues (2012) conclude?", "back": "Little evidence for consistent, specific brain regions for each emotion; shared networks are active across emotions." }
+  ],
+  "reflection": "Think of the last time you said you felt \"bad\" or \"stressed\". Can you now name it more precisely: anxious, irritated, disappointed, ashamed, lonely, something else? Does the more precise word suggest a different response than the vague one did?",
+  "deeper": [
+    { "kind": "Paper", "title": "Barrett (2017), The theory of constructed emotion", "url": "https://doi.org/10.1093/scan/nsw154", "why": "The formal statement of the theory." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 10: Emotion and motivation", "url": "https://openstax.org/books/psychology-2e/pages/10-introduction", "why": "A free textbook overview of emotion theories." },
+    { "kind": "Text", "title": "Stanford Encyclopedia of Philosophy: Emotion", "url": "https://plato.stanford.edu/entries/emotion/", "why": "The philosophy of emotion, for a wider view of what an emotion is." },
+    { "kind": "Video", "title": "Lisa Feldman Barrett, You aren't at the mercy of your emotions: your brain creates them (TED)", "url": "https://www.ted.com/talks/lisa_feldman_barrett_you_aren_t_at_the_mercy_of_your_emotions_your_brain_creates_them", "why": "An accessible account of constructed emotion. No free university lecture on appraisal or constructed emotion was found." }
+  ]
+}

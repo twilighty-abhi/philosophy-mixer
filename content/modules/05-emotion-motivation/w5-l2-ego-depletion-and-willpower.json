@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What does the strength model of self-control claim?",
+      "options": [
+        "Self-control is unlimited if you are motivated enough",
+        "Acts of self-control draw on one shared, limited resource, so using it leaves less for later",
+        "Self-control is fixed at birth and cannot change",
+        "Self-control depends only on your surroundings"
+      ],
+      "answer": 1,
+      "explain": "Baumeister and colleagues proposed that self-control works like a muscle that tires: one shared resource, used up by effort. The reduced state afterwards is ego depletion."
+    },
+    {
+      "id": "q2",
+      "q": "What did Hagger and colleagues' 2016 preregistered replication across 23 laboratories find?",
+      "options": [
+        "A large depletion effect, confirming the original studies",
+        "A medium effect, the same as the 2010 meta-analysis",
+        "An effect close to zero (d = 0.04, interval -0.07 to 0.15)",
+        "That self-control does not exist"
+      ],
+      "answer": 2,
+      "explain": "With 2,141 participants, the effect was small and its interval included zero, so it was consistent with no effect at all."
+    },
+    {
+      "id": "q3",
+      "q": "Why could the 2010 meta-analysis of 83 studies find a significant effect while later large replications did not?",
+      "options": [
+        "A meta-analysis pools published studies, and if null results go unpublished, the pooled effect can be inflated",
+        "Meta-analyses always overestimate effects by exactly double",
+        "People's willpower got stronger between 2010 and 2016",
+        "The replications used fewer participants"
+      ],
+      "answer": 0,
+      "explain": "This is publication bias. The replications were preregistered, so their results counted regardless of outcome, and they had far more participants."
+    },
+    {
+      "id": "q4",
+      "q": "According to Inzlicht and Schmeichel's process model, what happens after a bout of self-control?",
+      "options": [
+        "The brain runs low on glucose",
+        "Memory for the task fails",
+        "Nothing changes at all",
+        "Motivation and attention shift away from effortful goals and towards rewards"
+      ],
+      "answer": 3,
+      "explain": "The process model replaces the fuel tank with a shift in priorities. It is influential, but direct evidence for it is limited."
+    },
+    {
+      "id": "q5",
+      "q": "What happened to the idea that glucose fuels willpower?",
+      "options": [
+        "It was confirmed by the large replications",
+        "An analysis of the glucose experiments found signs of bias and weak evidence, and advised against drawing conclusions",
+        "It was never tested",
+        "It was shown to apply only to children"
+      ],
+      "answer": 1,
+      "explain": "Vadillo, Gold and Osman (2016) found possible publication or reporting bias and weak evidential value in the glucose studies, and recommended against drawing conclusions about glucose and self-control."
+    }
+  ],
+  "written": {
+    "prompt": "In your own words, explain why a multi-lab preregistered replication is more convincing than a single published experiment. Use the ego depletion story as your example.",
+    "guidance": "A good answer explains that preregistration fixes the method and analysis before data are collected, so researchers cannot pick the analysis that works or leave a null result unpublished; that many labs give a much larger sample (2,141 and 3,531 people, against 67 in the radish experiment), so chance plays a smaller role; and that running the same protocol in different labs shows whether the effect survives in different hands. It notes that the 2010 meta-analysis of published studies found an effect, but publication bias may have inflated it, while the preregistered tests found effects close to zero (d = 0.04 and 0.06). A strong answer adds the original authors' objection that the replication tasks may not capture the effect."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is ego depletion?", "back": "A claimed temporary drop in self-control after using self-control, as if a limited resource had run down." },
+    { "id": "c2", "front": "What happened in the original radish experiment (Baumeister and colleagues 1998)?", "back": "People who ate radishes while resisting chocolates gave up sooner on an unsolvable puzzle. 67 students in experiment 1." },
+    { "id": "c3", "front": "How many studies were in Hagger and colleagues' 2010 meta-analysis?", "back": "83." },
+    { "id": "c4", "front": "Hagger and colleagues 2016: how many labs and people, and what effect size?", "back": "23 labs, 2,141 people, d = 0.04 (interval -0.07 to 0.15)." },
+    { "id": "c5", "front": "Vohs and colleagues 2021: how many labs and people, and what effect size?", "back": "36 labs, 3,531 people, d = 0.06 in preregistered analyses (not significant)." },
+    { "id": "c6", "front": "What is publication bias?", "back": "Studies with positive results are more likely to be published, so pooling published studies can overstate an effect." },
+    { "id": "c7", "front": "What is a preregistered study?", "back": "One whose method and analysis are publicly fixed before data collection, so the result counts whatever it shows." },
+    { "id": "c8", "front": "What is the process model alternative to the strength model?", "back": "After effort, motivation and attention shift away from effortful goals towards rewards; nothing runs out. Evidence is limited." },
+    { "id": "c9", "front": "Is there good evidence that sugar restores willpower?", "back": "No. The glucose studies showed signs of bias and weak evidence (Vadillo and colleagues 2016)." }
+  ],
+  "reflection": "Think of a recent evening when your self-control seemed to give out. If the fuel-tank explanation is wrong, what else might have been going on: tiredness, a shift in what you cared about, or simply a situation set up to make the easy option easy? What could you change about the situation next time?",
+  "deeper": [
+    { "kind": "Paper", "title": "Hagger and colleagues (2016), A multilab preregistered replication of the ego-depletion effect", "url": "https://doi.org/10.1177/1745691616652873", "why": "An open replication report, and a clear example of how a preregistered multi-lab test is run." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 10", "url": "https://openstax.org/books/psychology-2e/pages/10-introduction", "why": "A free textbook chapter on motivation for background." },
+    { "kind": "Book", "title": "Baumeister and Tierney (2011), Willpower", "url": "https://openlibrary.org/search?q=baumeister+tierney+willpower", "why": "The popular book on the original view. Read it as history: it was written before the large replications." },
+    { "kind": "Lecture", "title": "Open Yale PHIL 181, Lecture 11: Weakness of the will and procrastination", "url": "https://oyc.yale.edu/philosophy/phil-181/lecture-11", "why": "Background on self-regulation, recorded around 2011, before the large replications. No free lecture on ego depletion was found." }
+  ]
+}

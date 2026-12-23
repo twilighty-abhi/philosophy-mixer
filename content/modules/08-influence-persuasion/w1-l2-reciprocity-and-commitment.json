@@ -1,0 +1,137 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "In Regan's 1971 experiment, how did the favour (an unexpected soft drink) affect how many raffle tickets people bought?",
+      "options": [
+        "It raised ticket buying only when the confederate was likeable",
+        "It raised ticket buying whether or not people liked the confederate",
+        "It had no effect on ticket buying",
+        "It lowered ticket buying, because people felt manipulated"
+      ],
+      "answer": 1,
+      "explain": "The favour raised compliance regardless of liking. That suggests the gift worked through a sense of obligation, not by making the giver more liked."
+    },
+    {
+      "id": "q2",
+      "q": "Falk's 2007 charity mailing found donations were 75% more frequent with a large gift. What does that figure NOT tell you?",
+      "options": [
+        "That gifts changed how often people donated",
+        "That the comparison was with letters carrying no gift",
+        "Whether the gifts earned the charity more money than they cost",
+        "That letters were randomly assigned to conditions"
+      ],
+      "answer": 2,
+      "explain": "The 75% is about how often people gave, relative to no gift, in a randomised field experiment. It says nothing about the amount given or whether the gifts paid for themselves."
+    },
+    {
+      "id": "q3",
+      "q": "Which statement best describes the meta-analysis of commitment-making in environmental research (Lokhorst and colleagues)?",
+      "options": [
+        "Commitment changes behaviour on average, but the results are mixed and the mechanisms unclear",
+        "Commitment never changes behaviour",
+        "Commitment only works when made in public",
+        "It proved that self-perception is the mechanism"
+      ],
+      "answer": 0,
+      "explain": "The authors found an encouraging average effect compared with controls, but described the empirical results as mixed and the reasons it works as unclear."
+    },
+    {
+      "id": "q4",
+      "q": "A shop gives you a free coffee, then shows you its most expensive model. Which response best fits the resistance move taught for reciprocity?",
+      "options": [
+        "Accept the coffee and buy something to be polite",
+        "Refuse all free things from shops in future",
+        "Name the tactic to yourself, keep the coffee, and judge the models on price and need",
+        "Ask for a bigger free gift before deciding"
+      ],
+      "answer": 2,
+      "explain": "Labelling the tactic and treating the gift and the request as separate decisions removes the felt debt without needing to refuse every kindness. Buying to be polite leaves the debt in charge."
+    },
+    {
+      "id": "q5",
+      "q": "Which of these is a sign that commitment and consistency is being used on you?",
+      "options": [
+        "A counter showing how many people bought the item",
+        "A timer saying the offer ends soon",
+        "A person in a white coat recommending the product",
+        "An easy question about your values, followed by a product presented as the natural next step"
+      ],
+      "answer": 3,
+      "explain": "An easy first yes about your identity, followed by a matching request, is the commitment pattern. The others are social proof, scarcity and authority."
+    }
+  ],
+  "written": {
+    "prompt": "Describe a time a small favour or a small yes led to a bigger request (from your own life or an invented example). Say whether reciprocity, commitment or both were at work, explain the mechanism, and describe what you could have done to recognise and step back from it.",
+    "guidance": "A good answer identifies the principle correctly: reciprocity if an unrequested gift came first, commitment if a small stand was used to justify a bigger request. It explains the mechanism (felt debt; self-perception or wanting to look consistent). It notes how strong the evidence is (one field experiment for gifts, a mixed meta-analysis for commitment). It ends with a specific move, such as separating the gift from the request, or asking whether the second request would be acceptable if it had come first."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "front": "Who described the norm of reciprocity in 1960?",
+      "back": "The sociologist Alvin Gouldner."
+    },
+    {
+      "id": "c2",
+      "front": "What is a norm?",
+      "back": "An unwritten rule that most people follow and expect others to follow."
+    },
+    {
+      "id": "c3",
+      "front": "What did Regan (1971) find?",
+      "back": "An unexpected favour raised compliance with a later request, whether or not people liked the giver."
+    },
+    {
+      "id": "c4",
+      "front": "What did Falk's (2007) charity mailing find?",
+      "back": "Compared with no gift, donations were 17% more frequent with a small gift and 75% more frequent with a large gift (about 10,000 letters)."
+    },
+    {
+      "id": "c5",
+      "front": "What are the two proposed mechanisms of commitment and consistency?",
+      "back": "Self-perception (inferring who you are from what you did) and impression management (wanting to look consistent to others)."
+    },
+    {
+      "id": "c6",
+      "front": "Does public commitment reliably change behaviour?",
+      "back": "On average it seems to, but a meta-analysis describes the results as mixed and the mechanisms as unclear."
+    },
+    {
+      "id": "c7",
+      "front": "A resistance move for a free-gift tactic?",
+      "back": "Name it, treat the gift and the request as separate decisions, and decide on the merits."
+    },
+    {
+      "id": "c8",
+      "front": "A resistance move for a commitment tactic?",
+      "back": "Ask whether you would agree to the second request if it had come first."
+    }
+  ],
+  "reflection": "Look through your recent email or post for an unrequested gift, free trial or pledge that was followed by a request. How did you respond, and would you respond differently now that you can name the tactic?",
+  "deeper": [
+    {
+      "kind": "Paper",
+      "title": "Falk (2007), Gift exchange in the field",
+      "url": "https://doi.org/10.1111/j.1468-0262.2007.00800.x",
+      "why": "Real-world evidence on gifts and giving, from a randomised charity mailing."
+    },
+    {
+      "kind": "Book",
+      "title": "Cialdini (2021), Influence, New and Expanded, chapters on reciprocation and commitment",
+      "url": "https://openlibrary.org/works/OL24348752W",
+      "why": "The original practical account. No free legal copy was confirmed."
+    },
+    {
+      "kind": "Text",
+      "title": "Noba Project, Persuasion: So Easily Fooled (Robert Levine)",
+      "url": "https://nobaproject.com/modules/persuasion-so-easily-fooled",
+      "why": "Free reading covering reciprocity, commitment and consistency, and foot-in-the-door."
+    },
+    {
+      "kind": "Lecture",
+      "title": "MIT OpenCourseWare 9.00SC, Social Psychology I",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/social-psychology-i/",
+      "why": "Free video on conformity and compliance. No lecture specific to reciprocity and commitment was found."
+    }
+  ]
+}

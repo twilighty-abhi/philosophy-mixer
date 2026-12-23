@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What did Nisbett and Wilson (1977) argue?",
+      "options": [
+        "People usually lie about why they make choices",
+        "People often cannot report the real causes of their behaviour, and build explanations from general theories instead",
+        "People have no idea what they are thinking at any moment",
+        "Self-reports are always accurate if people try hard"
+      ],
+      "answer": 1,
+      "explain": "Their claim was about causes and processes. People sincerely offer plausible theories (\"I chose it for its quality\") that may not match what actually influenced them, such as position."
+    },
+    {
+      "id": "q2",
+      "q": "In Johansson and colleagues' choice-blindness study, what did most people do when handed the face they had not chosen?",
+      "options": [
+        "Immediately pointed out the swap",
+        "Refused to give a reason",
+        "Failed to notice and gave reasons for preferring it",
+        "Said they could not remember which face they chose"
+      ],
+      "answer": 2,
+      "explain": "Most swaps went unnoticed, and people justified a choice they had never made, often in detail."
+    },
+    {
+      "id": "q3",
+      "q": "In Drew, Võ and Wolfe (2013), most radiologists who missed the gorilla in a lung scan:",
+      "options": [
+        "Had looked directly at where it was",
+        "Never looked at that part of the scan",
+        "Were not experienced readers of scans",
+        "Saw it but decided it was not worth mentioning"
+      ],
+      "answer": 0,
+      "explain": "Eye tracking showed most of those who missed it had looked straight at its location. Looking is not the same as noticing when attention is tuned to something else, here nodules."
+    },
+    {
+      "id": "q4",
+      "q": "Which of these self-reports would the research lead you to trust most?",
+      "options": [
+        "\"I took this job because of the salary, not the location.\"",
+        "\"I'll feel happy for years if I get this flat.\"",
+        "\"Right now I'm thinking about tomorrow's meeting.\"",
+        "\"I remember things by linking them to images, that's how my memory works.\""
+      ],
+      "answer": 2,
+      "explain": "Reports of current contents, such as what you are thinking about now, are reasonably reliable. Reports of causes, future feelings and how mental processes work are much less so."
+    },
+    {
+      "id": "q5",
+      "q": "In the flicker method used by Rensink, O'Regan and Clark (1997), what happens between the original and changed pictures?",
+      "options": [
+        "Nothing: they are shown side by side",
+        "A brief blank screen",
+        "A loud sound",
+        "The changed item is outlined"
+      ],
+      "answer": 1,
+      "explain": "The two versions alternate with brief blanks between them. Under these conditions people often need many cycles to spot even large changes."
+    }
+  ],
+  "written": {
+    "prompt": "Describe one situation in which you would trust someone's self-report and one in which you would be sceptical of it. For each, explain why, using at least two findings from this lesson.",
+    "guidance": "A good answer trusts reports of current contents (what someone is thinking about, whether they are in pain, how something looks to them) and is sceptical of reports about causes (why they chose something), processes or future feelings. It supports this with evidence such as Nisbett and Wilson's position effect, where shoppers denied the influence of position, and choice blindness, where people justified choices they had not made. It may add that people also misjudge what they would notice, as in inattentional blindness, and that the confabulated reasons are sincere, not lies."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is introspection?", "back": "Looking inward and reporting on your own mental states." },
+    { "id": "c2", "front": "What is confabulation, in this context?", "back": "Sincerely giving a made-up explanation for your own behaviour." },
+    { "id": "c3", "front": "Who wrote \"Telling more than we can know\", and when?", "back": "Nisbett and Wilson, 1977." },
+    { "id": "c4", "front": "What is choice blindness?", "back": "Failing to notice that the outcome of your choice was switched, and then justifying the switched outcome." },
+    { "id": "c5", "front": "What is inattentional blindness?", "back": "Missing an unexpected object in plain view because attention is elsewhere." },
+    { "id": "c6", "front": "What is change blindness?", "back": "Failing to notice large changes in a scene, for example across the brief blanks of the flicker method." },
+    { "id": "c7", "front": "What did Drew, Võ and Wolfe (2013) find?", "back": "83% of 24 radiologists missed a gorilla 48 times the size of an average nodule in a lung scan, often while looking right at it." },
+    { "id": "c8", "front": "Is introspection more reliable for contents or for causes?", "back": "Contents (what you are thinking or perceiving now). It is poor for causes and processes." }
+  ],
+  "reflection": "Pick a recent decision you are confident you understand, such as a purchase or why you skipped something. Write down your reason. Then list two influences you might not be able to see, such as order, mood or who was around. How would you test which one actually mattered?",
+  "deeper": [
+    { "kind": "Paper", "title": "Simons and Chabris (1999), Gorillas in our midst", "url": "https://doi.org/10.1068/p281059", "why": "The classic inattentional blindness study." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, Chapter 5 Sensation and perception", "url": "https://openstax.org/books/psychology-2e/pages/5-introduction", "why": "A free textbook chapter covering attention and awareness in perception." },
+    { "kind": "Paper", "title": "Nisbett and Wilson (1977), Telling more than we can know", "url": "https://doi.org/10.1037/0033-295X.84.3.231", "why": "The original argument that we often cannot report the causes of our own behaviour." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC, Attention session", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/attention/", "why": "The closest free option found. No free lecture on introspection or choice blindness was found, and whether this covers inattentional or change blindness was not checked." }
+  ]
+}

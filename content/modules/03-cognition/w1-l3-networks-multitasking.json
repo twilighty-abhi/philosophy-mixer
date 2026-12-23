@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which three networks make up attention in the framework of Posner and Petersen?",
+      "options": [
+        "Sensing, remembering and deciding",
+        "Alerting, orienting and executive control",
+        "Sight, hearing and touch",
+        "Focus, mood and memory"
+      ],
+      "answer": 1,
+      "explain": "Alerting is getting and staying ready, orienting is choosing where to attend, and executive control is resolving conflict between competing responses."
+    },
+    {
+      "id": "q2",
+      "q": "A pooled analysis of 15 studies looked at how reliable the Attention Network Test's scores are. What did it find?",
+      "options": [
+        "All three scores are highly reliable",
+        "None of the scores is reliable",
+        "Only the alerting score is reliable",
+        "The executive control score is fairly reliable, but the alerting and orienting scores are not"
+      ],
+      "answer": 3,
+      "explain": "Split-half reliability was r = .65 for executive control, but only .20 for alerting and .32 for orienting. So the conflict score is the one most worth trusting for an individual."
+    },
+    {
+      "id": "q3",
+      "q": "In Strayer and Johnston's simulator study, how did hands-free phone conversations compare with handheld ones?",
+      "options": [
+        "They impaired responses to traffic signals about as much",
+        "They were safe",
+        "They improved reaction times",
+        "They were harmful only for older drivers"
+      ],
+      "answer": 0,
+      "explain": "Both kinds of phone conversation doubled missed signals, while listening to the radio or a book on tape did not. The cost comes from the conversation, not the hand."
+    },
+    {
+      "id": "q4",
+      "q": "What happened when Wiradhany and Nieuwenstein tried to replicate the finding that heavy media multitaskers have poorer cognitive control?",
+      "options": [
+        "Every test replicated the original finding",
+        "The results reversed: heavy multitaskers did better",
+        "Only some tests supported it, and the pooled link was weak",
+        "No replication was attempted"
+      ],
+      "answer": 2,
+      "explain": "Only 5 of 14 tests were significant in the original direction, just 2 survived a stricter Bayesian test, and the pooled association became nonsignificant after correcting for small-study effects."
+    },
+    {
+      "id": "q5",
+      "q": "Why is it hard to conclude that media multitasking causes poorer attention?",
+      "options": [
+        "Because attention cannot be measured",
+        "Because the studies are correlational, so distractible people may simply multitask more",
+        "Because only children have been studied",
+        "Because the effect is too large to be real"
+      ],
+      "answer": 1,
+      "explain": "The studies compare people who already differ in their habits. A link could run either way, or come from some third factor."
+    }
+  ],
+  "written": {
+    "prompt": "A friend says: \"I'm fine to take calls while I drive, I always use hands-free, and anyway I'm a good multitasker.\" Using the studies in this lesson, explain in four or five sentences what the evidence says about each part of that claim.",
+    "guidance": "A good answer says that hands-free conversation impaired simulated driving about as much as handheld (Strayer and Johnston 2001), so the risk lies in the attention demands of the conversation, not the hand; that listening to the radio did not have this effect, which points to the conversation itself; that only about 2.5% of 200 people showed no dual-task cost (Watson and Strayer 2010), so being a true multitasker is rare; and that feeling good at multitasking is not evidence, because rapid switching feels seamless even when it costs time and errors."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is orienting?", "back": "Directing attention to a location or object, which a correct cue can speed up." },
+    { "id": "c2", "front": "What does the Attention Network Test measure?", "back": "The efficiency of three networks: alerting, orienting and executive control, using differences in reaction times." },
+    { "id": "c3", "front": "What is executive control in attention?", "back": "Resolving conflict between competing responses, such as flanking arrows that point the other way." },
+    { "id": "c4", "front": "Which ANT score is the most reliable?", "back": "Executive control (r = .65). Alerting (r = .20) and orienting (r = .32) are much less reliable." },
+    { "id": "c5", "front": "What is a dual-task cost?", "back": "A drop in performance on one or both tasks when two tasks compete for the same limited resources." },
+    { "id": "c6", "front": "What happened to missed traffic signals when people talked on a phone in a driving simulator?", "back": "They doubled, whether the phone was handheld or hands-free (Strayer and Johnston 2001)." },
+    { "id": "c7", "front": "What share of people were supertaskers in Watson and Strayer (2010)?", "back": "About 2.5% of 200." },
+    { "id": "c8", "front": "How well did Ophir and colleagues' media multitasking result replicate?", "back": "Weakly: 5 of 14 replication tests were significant in the original direction." }
+  ],
+  "reflection": "When do you split your attention between two things that both need thought, such as messaging while listening to someone or studying with a video on? Pick one situation and decide what you would gain by doing the two things one after the other instead.",
+  "deeper": [
+    { "kind": "Paper", "title": "Fan and colleagues (2002), Testing the efficiency and independence of attentional networks", "url": "https://doi.org/10.1162/089892902317361886", "why": "The paper that introduced the Attention Network Test." },
+    { "kind": "Chapter", "title": "Noba Project: Attention", "url": "https://nobaproject.com/modules/attention", "why": "A free, readable module on attention." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC, Lecture 7: Attention", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/attention/", "why": "Covers visual search, the attentional blink and ways to improve attention. It does not cover multitasking or the ANT." }
+  ]
+}

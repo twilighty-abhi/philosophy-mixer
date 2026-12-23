@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "In Nelson and Narens's framework, which of these is an example of control?",
+      "options": [
+        "Feeling sure that you know an answer",
+        "Predicting you will remember a word tomorrow",
+        "Deciding to stop studying a word pair and move to the next",
+        "Recalling a word from memory"
+      ],
+      "answer": 2,
+      "explain": "Control is a decision sent down from the meta level, such as stopping, continuing or switching strategy. Feeling sure and predicting recall are monitoring; recalling is the object-level work itself."
+    },
+    {
+      "id": "q2",
+      "q": "According to Koriat's cue-utilisation account, how do you judge how well you know something?",
+      "options": [
+        "By directly reading the strength of the memory trace",
+        "By inferring it from cues such as how fluent the material felt and how familiar the topic is",
+        "By counting how many times you studied it",
+        "By comparing yourself with other people"
+      ],
+      "answer": 1,
+      "explain": "Koriat argued that judgements are inferences from cues. The cues are often valid but can be produced by things like rereading, which is why judgements can mislead."
+    },
+    {
+      "id": "q3",
+      "q": "Calibration asks whether:",
+      "options": [
+        "Your confidence is higher for right answers than for wrong ones",
+        "You answer quickly",
+        "Your confidence levels match your actual accuracy",
+        "You are better at the task than other people"
+      ],
+      "answer": 2,
+      "explain": "Calibration compares confidence with accuracy: of the answers rated 80% sure, are about 80% right? Higher confidence for right than wrong answers is resolution."
+    },
+    {
+      "id": "q4",
+      "q": "Koriat and Bjork (2005) found that when the answer is visible while you study an item, you tend to:",
+      "options": [
+        "Overestimate how well you will later produce it yourself",
+        "Underestimate how well you will later produce it",
+        "Judge your future recall accurately",
+        "Remember it perfectly"
+      ],
+      "answer": 0,
+      "explain": "Seeing the answer makes it feel obvious, so learners overestimate future recall. This foresight bias is one reason to cover the answer and test yourself."
+    },
+    {
+      "id": "q5",
+      "q": "Why do researchers use measures such as meta-d' instead of simply checking whether confidence is higher for correct answers?",
+      "options": [
+        "Because confidence ratings are always dishonest",
+        "Because people who are better at the task show better confidence discrimination for trivial reasons, so task skill must be separated from metacognitive skill",
+        "Because meta-d' measures intelligence",
+        "Because it does not need confidence ratings"
+      ],
+      "answer": 1,
+      "explain": "Meta-d' expresses confidence accuracy in the units of task performance, so metacognitive efficiency can be compared across people whose task ability differs."
+    }
+  ],
+  "written": {
+    "prompt": "Describe a study habit you use, or have used, that creates an illusion of competence. Explain why it misleads your monitoring, using the ideas of cues and fluency, and describe a replacement habit that would give you more accurate feedback.",
+    "guidance": "A good answer names a habit such as rereading notes, highlighting, or flipping flashcards over before trying to answer. It explains that these produce familiarity and fluency, which the mind uses as cues for knowing (Koriat's cue-utilisation account), and that seeing the answer creates foresight bias (Koriat and Bjork). It notes that bad monitoring leads to bad control decisions, such as stopping study too early. It proposes a replacement such as closed-book recall or self-testing with the answer covered, ideally with delayed judgements of learning and a check of confidence against actual results."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is metacognition?", "back": "Cognition about cognition: knowing about, monitoring and controlling your own thinking." },
+    { "id": "c2", "front": "In Nelson and Narens's model, what are monitoring and control?", "back": "Monitoring: information flowing up from the object level to the meta level (\"I know this\"). Control: decisions flowing down (\"keep studying\")." },
+    { "id": "c3", "front": "What is a judgement of learning (JOL)?", "back": "A prediction made during study about whether you will remember an item later." },
+    { "id": "c4", "front": "What is a feeling of knowing (FOK)?", "back": "A judgement that you could recognise or recall something you cannot retrieve right now." },
+    { "id": "c5", "front": "What did Brown and McNeill (1966) find about tip-of-the-tongue states?", "back": "People can often report accurate partial information, such as the first letter, about a word they cannot retrieve." },
+    { "id": "c6", "front": "Calibration versus resolution?", "back": "Calibration: does confidence match accuracy? Resolution: is confidence higher for right answers than for wrong ones?" },
+    { "id": "c7", "front": "What is meta-d'?", "back": "A measure of how well confidence tracks accuracy, expressed in units of task sensitivity (d'), so metacognitive efficiency can be compared across people." },
+    { "id": "c8", "front": "What is an illusion of competence?", "back": "Feeling you know material when you do not, often from fluency or familiarity, or from seeing the answer while studying." },
+    { "id": "c9", "front": "Why delay your judgements of learning?", "back": "Judgements made after a gap are usually more accurate than ones made straight after study." }
+  ],
+  "reflection": "Think of a subject where you felt ready for a test and then did badly, or felt unprepared and did well. What cues was your feeling of readiness based on? What would have given you a more honest signal?",
+  "deeper": [
+    { "kind": "Paper", "title": "Bjork, Dunlosky and Kornell (2013), Self-regulated learning: beliefs, techniques, and illusions", "url": "https://doi.org/10.1146/annurev-psych-113011-143823", "why": "A clear review of why learners misjudge their own learning and pick weaker strategies." },
+    { "kind": "Book", "title": "Dunlosky and Metcalfe (2009), Metacognition", "url": "https://openlibrary.org/works/OL9585606W", "why": "The opening chapters are a textbook introduction to the whole field." },
+    { "kind": "Paper", "title": "Fleming and Lau (2014), How to measure metacognition", "url": "https://doi.org/10.3389/fnhum.2014.00443", "why": "Open access. Explains calibration, resolution and meta-d' and why they differ." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC, Memory I", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/memory-i/", "why": "The closest free option found. No free lecture specifically on metacognition was found, and whether this one discusses judgements of learning was not checked." }
+  ]
+}

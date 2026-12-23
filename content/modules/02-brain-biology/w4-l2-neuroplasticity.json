@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which statement best captures Hebb's 1949 proposal?",
+      "options": [
+        "Neurons stop changing once the brain is fully grown",
+        "Synapses weaken every time they are used",
+        "When one cell repeatedly helps to fire another, the connection between them strengthens",
+        "Any two cells that are active at the same time automatically become linked, whatever the timing"
+      ],
+      "answer": 2,
+      "explain": "Hebb's rule is about one cell helping to fire another. The slogan \"fire together, wire together\" is a simplification, because timing and order matter."
+    },
+    {
+      "id": "q2",
+      "q": "What did the longitudinal study by Woollett and Maguire (2011) add to the 2000 taxi driver study?",
+      "options": [
+        "It showed that trainees who qualified gained posterior hippocampal grey matter, while those who failed and controls did not, and the groups started out alike",
+        "It showed that all trainees' hippocampi shrank",
+        "It found no brain differences of any kind",
+        "It found that the amygdala, not the hippocampus, grew"
+      ],
+      "answer": 0,
+      "explain": "Scanning the same men before and after training, with groups that did not differ at the start, makes 'they were born that way' a much weaker explanation."
+    },
+    {
+      "id": "q3",
+      "q": "A study reports that a training course increased grey matter volume in a brain region on MRI. Why is that hard to interpret?",
+      "options": [
+        "MRI cannot measure grey matter",
+        "The change could reflect more neurons, glia, blood vessels or spines, and such findings are less robust than they first appeared",
+        "Volume increases always mean new neurons were born",
+        "Volume changes are always scanner artefacts"
+      ],
+      "answer": 1,
+      "explain": "MRI volume is a coarse readout with many possible cellular causes, and Thomas and Baker (2013) argued that design limits, statistics and artefacts may lie behind many reported effects. Neither extreme answer is right."
+    },
+    {
+      "id": "q4",
+      "q": "In Bliss and Lomo's 1973 experiment, what happened after brief high-frequency trains of pulses?",
+      "options": [
+        "The synapses stopped working",
+        "The response to later test pulses was larger, for 30 minutes to 10 hours in 15 of 18 rabbits",
+        "New neurons appeared in the hippocampus",
+        "The response shrank for several days"
+      ],
+      "answer": 1,
+      "explain": "That lasting strengthening is long-term potentiation. Its opposite, a lasting weakening, is long-term depression."
+    },
+    {
+      "id": "q5",
+      "q": "At a glutamate synapse, the receiving cell is depolarised but no glutamate is released. What does the NMDA receptor do?",
+      "options": [
+        "Opens fully, because the cell is depolarised",
+        "Stays shut, because it needs glutamate and depolarisation at the same time",
+        "Removes AMPA receptors from the synapse",
+        "Releases calcium into the gap between the cells"
+      ],
+      "answer": 1,
+      "explain": "The NMDA receptor is a coincidence detector. Without glutamate it stays shut, so no calcium enters and no strengthening follows."
+    }
+  ],
+  "written": {
+    "prompt": "Why was the 2000 taxi driver study not enough on its own to show that learning changes the hippocampus, and how did the 2011 study improve on it? Answer in four or five sentences.",
+    "guidance": "A good answer says that the 2000 study compared two groups once, so it showed a difference but not which came first; that people with a larger posterior hippocampus might be drawn to the job or pass the test more easily; that the correlation with years of driving was only a hint; that the 2011 study scanned 79 trainees before and after three to four years, found the groups started alike, and found growth only in those who qualified, not in those who failed or in controls; and that limits remain: all men, one city, no independent replication, and MRI volume cannot show what changed in the tissue."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is neuroplasticity?", "back": "Change in the brain's structure and function with experience, at levels from single synapses to whole regions." },
+    { "id": "c2", "front": "What is long-term potentiation (LTP)?", "back": "A long-lasting strengthening of synapses after strong or repeated activity, first shown by Bliss and Lomo in 1973." },
+    { "id": "c3", "front": "What is long-term depression (LTD)?", "back": "A long-lasting weakening of a synapse." },
+    { "id": "c4", "front": "Why is the NMDA receptor called a coincidence detector?", "back": "It opens only when glutamate is present and the receiving cell is already depolarised." },
+    { "id": "c5", "front": "In LTP, what happens after calcium enters through NMDA receptors?", "back": "It triggers lasting changes, such as adding more AMPA receptors, so the synapse gives a bigger response." },
+    { "id": "c6", "front": "What did Maguire and colleagues (2000) find in London taxi drivers?", "back": "Larger posterior hippocampi than non-drivers, with volume correlated with years of driving." },
+    { "id": "c7", "front": "What did Woollett and Maguire (2011) add?", "back": "Longitudinal evidence: trainees who qualified gained posterior hippocampal grey matter; those who failed and controls did not." },
+    { "id": "c8", "front": "What is the difference between structural and functional plasticity?", "back": "Structural: physical change (spines, connections, volume). Functional: a region taking on a new role, for example after sensory loss." },
+    { "id": "c9", "front": "What did Thomas and Baker (2013) conclude about training-related brain growth in adults?", "back": "Design limits, statistics and artefacts may underlie many reported effects. Most robust: front hippocampus volume change with exercise in older adults." }
+  ],
+  "reflection": "Think of a skill you have practised for years, such as a language, an instrument, a sport or a job. What changed in how it feels to do it? Which parts of that change would you expect a brain scan to capture, and which not?",
+  "deeper": [
+    { "kind": "Paper", "title": "Maguire and colleagues (2000), Navigation-related structural change in the hippocampi of taxi drivers", "url": "https://doi.org/10.1073/pnas.070039597", "why": "The original taxi driver study. Open access and fairly readable." },
+    { "kind": "Paper", "title": "Luscher and Malenka (2012), NMDA receptor-dependent long-term potentiation and long-term depression (LTP/LTD)", "url": "https://doi.org/10.1101/cshperspect.a005710", "why": "An open-access review of how LTP and LTD work. Advanced; no free beginner textbook section on LTP was found, and no free lecture on plasticity was confirmed." }
+  ]
+}

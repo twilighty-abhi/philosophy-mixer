@@ -1,0 +1,142 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "In the cab problem (85% green cabs, 15% blue, a witness who is right 80% of the time says \"blue\"), what is the base rate?",
+      "options": [
+        "80%, the witness's accuracy",
+        "15%, the share of cabs that are blue",
+        "41%, the chance the cab really was blue",
+        "20%, the witness's error rate"
+      ],
+      "answer": 1,
+      "explain": "The base rate is how common blue cabs are before you hear from the witness: 15%. The 41% is the answer you get after combining the base rate with the witness's accuracy."
+    },
+    {
+      "id": "q2",
+      "q": "Out of 100 cabs, the witness calls 12 blue cabs blue and 17 green cabs blue. What does this tell you?",
+      "options": [
+        "The witness is right about 80% of the time when saying \"blue\"",
+        "The witness is useless and should be ignored",
+        "Only 12 of the 29 \"blue\" calls are right, about 41%",
+        "The base rate no longer matters"
+      ],
+      "answer": 2,
+      "explain": "Counting shows that most \"blue\" calls are false alarms, because green cabs are so much more common. The testimony still helps: it raises the chance from 15% to about 41%."
+    },
+    {
+      "id": "q3",
+      "q": "Which rule does the conjunction fallacy break?",
+      "options": [
+        "The chance of A and B together can never be greater than the chance of A alone",
+        "Probabilities must add up to 100%",
+        "Small samples should look like the population",
+        "Losses should count the same as gains"
+      ],
+      "answer": 0,
+      "explain": "Every case of \"A and B\" is also a case of A, so the conjunction cannot be more probable. Feminist bank tellers are a subset of bank tellers."
+    },
+    {
+      "id": "q4",
+      "q": "Asked for a range she is 90% sure contains the population of a city, Priya gives a very narrow range that misses the true value. This is best described as:",
+      "options": [
+        "Overplacement",
+        "Overestimation",
+        "Hindsight bias",
+        "Overprecision"
+      ],
+      "answer": 3,
+      "explain": "Overprecision means being too sure you know the truth, which shows up as ranges that are too narrow. Overplacement is about comparing yourself with others; overestimation is about your own score."
+    },
+    {
+      "id": "q5",
+      "q": "Why does hindsight bias make it hard to learn from experience?",
+      "options": [
+        "It makes people forget outcomes entirely",
+        "It makes outcomes seem more predictable than they were, so you misjudge how good your original judgment was",
+        "It only affects experts",
+        "It makes people more cautious in future"
+      ],
+      "answer": 1,
+      "explain": "If every result looks obvious afterwards, you cannot tell a good decision with bad luck from a bad decision, and you underestimate how uncertain the situation really was."
+    }
+  ],
+  "written": {
+    "prompt": "Why does asking the Linda problem in frequencies (\"Of 100 women like Linda, how many are bank tellers? How many are bank tellers and feminists?\") reduce the conjunction fallacy? Use what you know about how the question can be read.",
+    "guidance": "A good answer explains that the single-case wording uses \"probable\", which many people read in a conversational sense of \"plausible\" or \"fits the story\"; that counting makes the subset relationship visible, since the feminist bank tellers must be among the bank tellers; that Hertwig and Gigerenzer (1999) found the error drops sharply with such wording; and that this suggests the format of the question matters, not only the reasoner. A strong answer adds that the error is still real in the classic wording, which is why its interpretation is disputed."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "front": "What is a base rate?",
+      "back": "How common something is in the relevant population before you look at the specific case."
+    },
+    {
+      "id": "c2",
+      "front": "What is base-rate neglect?",
+      "back": "Letting vivid details of the case override the background frequency."
+    },
+    {
+      "id": "c3",
+      "front": "Cab problem (15% blue, witness 80% accurate, says blue): what is the chance the cab was blue?",
+      "back": "About 41%: 12 true \"blue\" calls out of 29."
+    },
+    {
+      "id": "c4",
+      "front": "What is the conjunction fallacy?",
+      "back": "Judging that \"A and B\" is more probable than A alone."
+    },
+    {
+      "id": "c5",
+      "front": "In Tversky and Kahneman's direct Linda test, what share of 142 UBC students chose the conjunction?",
+      "back": "85%."
+    },
+    {
+      "id": "c6",
+      "front": "What are Moore and Healy's three kinds of overconfidence?",
+      "back": "Overestimation (own score), overplacement (compared with others) and overprecision (too narrow ranges)."
+    },
+    {
+      "id": "c7",
+      "front": "What happens to overplacement on hard tasks?",
+      "back": "It flips: people overestimate their score but believe they did worse than others."
+    },
+    {
+      "id": "c8",
+      "front": "What is hindsight bias?",
+      "back": "Feeling, after learning an outcome, that you knew it all along, and misremembering your earlier forecast."
+    },
+    {
+      "id": "c9",
+      "front": "Why do counts (natural frequencies) help with probability problems?",
+      "back": "They make the groups and subsets visible, so base rates and set relations are easier to combine."
+    }
+  ],
+  "reflection": "Think of a past decision whose outcome now seems obvious. Did you write down what you expected at the time? What would you have to do to judge that decision fairly, separately from how it turned out?",
+  "deeper": [
+    {
+      "kind": "Paper",
+      "title": "Tversky and Kahneman (1983), Extensional versus intuitive reasoning: the conjunction fallacy in probability judgment",
+      "url": "https://doi.org/10.1037/0033-295X.90.4.293",
+      "why": "The Linda paper itself, with many variations on the problem."
+    },
+    {
+      "kind": "Paper",
+      "title": "Moore and Schatz (2017), The three faces of overconfidence",
+      "url": "https://doi.org/10.1111/spc3.12331",
+      "why": "A short review that separates the three kinds of overconfidence."
+    },
+    {
+      "kind": "Lecture",
+      "title": "Yale PSYC 110, Lecture 10",
+      "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-10",
+      "why": "Chapter 5 covers base-rate neglect with an engineer-or-lawyer example and a medical-test problem. It does not cover the Linda problem."
+    },
+    {
+      "kind": "Lecture",
+      "title": "Daniel Kahneman, Nobel lecture: Maps of bounded rationality",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2002/kahneman/lecture/",
+      "why": "Covers Linda, base rates, anchoring, framing and prospect theory in the author's own words."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "What converts vibration into neural signals in the cochlea?",
+      "options": [
+        "The eardrum",
+        "The three bones of the middle ear",
+        "Hair cells on the basilar membrane",
+        "Primary auditory cortex"
+      ],
+      "answer": 2,
+      "explain": "Hair cells are bent when the basilar membrane moves, and bending opens ion channels: that is transduction. The eardrum collects vibration and the middle-ear bones amplify it."
+    },
+    {
+      "id": "q2",
+      "q": "What does the place code for pitch mean?",
+      "options": [
+        "Pitch is coded by where along the basilar membrane the vibration peaks",
+        "The location of a sound in space is coded by its loudness",
+        "Each pitch is stored in a different place in memory",
+        "Timing of neural firing plays no part in hearing"
+      ],
+      "answer": 0,
+      "explain": "Because the membrane is stiff at one end and floppy at the other, each frequency peaks at a different place, bending different hair cells. For lower frequencies a timing code is used as well."
+    },
+    {
+      "id": "q3",
+      "q": "You watch a video of lips saying \"ga\" while the soundtrack says \"ba\", and you hear \"da\". What does this show?",
+      "options": [
+        "Your hearing is faulty",
+        "What you see can change what you hear",
+        "Lip reading is impossible for most people",
+        "The soundtrack was edited badly"
+      ],
+      "answer": 1,
+      "explain": "This is the McGurk effect. The brain combines visual and auditory evidence into one best guess about the syllable, so speech perception is multisensory."
+    },
+    {
+      "id": "q4",
+      "q": "In Kujawa and Liberman's mouse study, what was \"hidden\" about the damage from noise?",
+      "options": [
+        "The hair cells died but grew back within weeks",
+        "Hearing thresholds stayed high for life",
+        "The damage was only in the eardrum",
+        "Thresholds recovered fully, yet connections between hair cells and nerve fibres were permanently lost"
+      ],
+      "answer": 3,
+      "explain": "The noise caused only a temporary threshold shift and the hair cells survived, but nerve terminals were lost and the nerve degenerated later. A standard threshold test would miss it. How much this matters in humans is disputed."
+    },
+    {
+      "id": "q5",
+      "q": "Which cue does the brain NOT use to work out where a sound is coming from?",
+      "options": [
+        "Tiny differences in arrival time between the two ears",
+        "Differences in loudness between the two ears",
+        "The colour of the object making the sound",
+        "How the shape of the outer ear filters the sound"
+      ],
+      "answer": 2,
+      "explain": "Location comes from time differences of fractions of a millisecond, loudness differences, and the filtering effect of the outer ear. Colour is visual, though vision can still influence hearing in other ways."
+    }
+  ],
+  "written": {
+    "prompt": "Explain how you can follow one speaker at a party and yet notice your name spoken in a conversation you were ignoring. Use at least two terms from this lesson.",
+    "guidance": "A good answer describes auditory scene analysis: the brain splits the mixed sound into sources by grouping parts with similar pitch, timing and location, and uses the ear-to-ear cues to place them. It explains that attention then selects one source, which is why shadowing studies (Cherry 1953) found people noticed little of the ignored message. It adds that the filtering is not complete: ignored speech is still partly processed, and about a third of people notice their own name in it (Moray 1959; Wood and Cowan 1995, from secondary summaries). A strong answer may mention the reported link with working-memory capacity (Conway and colleagues 2001)."
+  },
+  "cards": [
+    { "id": "c1", "front": "What do frequency and amplitude correspond to in hearing?", "back": "Frequency is heard as pitch; amplitude is heard as loudness." },
+    { "id": "c2", "front": "Where does transduction happen in hearing?", "back": "In hair cells on the basilar membrane inside the cochlea, when bending opens ion channels." },
+    { "id": "c3", "front": "What is the place code for pitch?", "back": "Each frequency makes the basilar membrane vibrate most at a different place, so different hair cells are active." },
+    { "id": "c4", "front": "What is the temporal code for pitch?", "back": "For lower frequencies, neurons fire in time with the sound wave, so firing rhythm carries the frequency." },
+    { "id": "c5", "front": "What is tonotopy?", "back": "A map ordered by frequency, found along the cochlea and in auditory cortex." },
+    { "id": "c6", "front": "What three cues locate a sound?", "back": "Arrival-time differences between the ears, loudness differences between the ears, and the filtering of the outer ear." },
+    { "id": "c7", "front": "What is the cocktail party problem?", "back": "How the brain picks out one sound source from a mixture of many. Named by Cherry in 1953." },
+    { "id": "c8", "front": "What is the McGurk effect?", "back": "Seeing lips say one syllable while hearing another changes the syllable you hear, for example \"ga\" plus \"ba\" heard as \"da\"." },
+    { "id": "c9", "front": "Do cochlear hair cells grow back in mammals?", "back": "No. Loss from loud noise is permanent." }
+  ],
+  "reflection": "Think about the loudest places you regularly spend time: concerts, gyms, commuting with headphones. Knowing that hair cells do not grow back and that damage can happen before sound hurts, is there one habit you would change?",
+  "deeper": [
+    { "kind": "Paper", "title": "McGurk and MacDonald (1976), Hearing lips and seeing voices", "url": "https://doi.org/10.1038/264746a0", "why": "A short classic paper on how vision changes speech perception." },
+    { "kind": "Chapter", "title": "Noba Project: Hearing", "url": "https://nobaproject.com/modules/hearing", "why": "A free overview of how hearing works." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.13 The Human Brain, Lecture 15: Hearing and Speech (Kanwisher)", "url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/resources/lecture-15-hearing-and-speech/", "why": "Covers auditory cortex and speech perception." }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "A shoplifter knocks a security guard over to get out of the shop with a stolen phone. What kind of aggression is this?",
+      "options": [
+        "Hostile aggression, because someone was hurt",
+        "Instrumental aggression, because the harm was a means to another goal",
+        "Not aggression, because the harm was not the point",
+        "Social learning"
+      ],
+      "answer": 1,
+      "explain": "The harm was intended, and the guard did not want it, so it counts as aggression. Its purpose was escaping with the phone, which makes it instrumental rather than anger-driven."
+    },
+    {
+      "id": "q2",
+      "q": "What is the strongest conclusion the Bobo doll studies support?",
+      "options": [
+        "Watching violent media causes real-world violence",
+        "Children only imitate adults they are rewarded for copying",
+        "Boys are more violent than girls in everyday life",
+        "Children can learn and imitate new aggressive acts by watching an adult, at least towards a doll"
+      ],
+      "answer": 3,
+      "explain": "The studies show imitation of acts the children had just seen, without reward, towards a toy designed to be hit. They did not test harm to people or effects of media."
+    },
+    {
+      "id": "q3",
+      "q": "Hilgard, Engelhardt and Rouder (2017) re-analysed the 2010 violent game meta-analysis. What did they conclude?",
+      "options": [
+        "Publication bias had inflated the experimental effects on aggressive feelings and behaviour, which became very small or much reduced after adjustment",
+        "The original estimates were too small",
+        "Violent games have exactly zero effect on anything",
+        "The cross-sectional studies were the most biased"
+      ],
+      "answer": 0,
+      "explain": "They found substantial publication bias in the experiments, while the cross-sectional correlations looked largely unbiased. They argued the evidence was overstated, not that the effect is proven to be zero."
+    },
+    {
+      "id": "q4",
+      "q": "Why does publication bias push a meta-analysis estimate upwards?",
+      "options": [
+        "Because large studies are always wrong",
+        "Because meta-analysts deliberately pick the biggest effects",
+        "Because studies that find nothing are less likely to be published, so the pooled average leaves them out",
+        "Because published studies use more participants"
+      ],
+      "answer": 2,
+      "explain": "A meta-analysis pools what is available. If null results tend to stay unpublished, the small studies that happened to find large effects are over-represented and the average comes out too high."
+    },
+    {
+      "id": "q5",
+      "q": "In Bushman's (2002) experiment, angered people who hit a punching bag while thinking about the person who angered them:",
+      "options": [
+        "Calmed down faster than anyone else",
+        "Ended up the angriest and most aggressive",
+        "Were no different from people who did nothing",
+        "Became more helpful"
+      ],
+      "answer": 1,
+      "explain": "They ended up angrier and more aggressive than people who did a distracting task or did nothing. It is one study, but it runs against the idea that venting gets anger out of your system."
+    }
+  ],
+  "written": {
+    "prompt": "Laboratory studies of aggression often measure how loud a noise blast or how much hot sauce a participant chooses to give another person. Explain why researchers use measures like these, and why they might be weak stand-ins for real aggression.",
+    "guidance": "A good answer says that it would be unethical to let participants really hurt each other, so researchers need a safe behaviour that can be counted. It then gives reasons for doubt: the definition of aggression requires intent to harm someone who wants to avoid harm, and participants may not see a noise blast or hot sauce as real harm; and behaviour in a short lab task may not generalise to life outside. It may link this to the violent game dispute, where such measures carry much of the experimental evidence."
+  },
+  "cards": [
+    { "id": "c1", "front": "How do psychologists define aggression?", "back": "Behaviour intended to harm someone who wants to avoid being harmed." },
+    { "id": "c2", "front": "Hostile versus instrumental aggression?", "back": "Hostile aggression is driven by anger. Instrumental aggression is a means to another goal." },
+    { "id": "c3", "front": "What did the Bobo doll study (Bandura, Ross and Ross 1961) find?", "back": "Children who watched an aggressive adult showed more aggression and copied the specific acts. Boys showed more after a male model." },
+    { "id": "c4", "front": "What is social learning?", "back": "Learning new behaviour by watching others, without being rewarded for it yourself." },
+    { "id": "c5", "front": "What is the general aggression model?", "back": "A framework (Anderson and Bushman 2002) in which person and situation inputs change thoughts, feelings and arousal, which then shape appraisal and action." },
+    { "id": "c6", "front": "What is a hostile attribution bias?", "back": "A tendency to interpret ambiguous acts as deliberately hostile." },
+    { "id": "c7", "front": "Anderson et al. (2010) versus Ferguson (2015): headline correlations for violent games and aggression?", "back": "Anderson's summary: about .17 to .20. Ferguson (children and adolescents, 101 studies): r = .06." },
+    { "id": "c8", "front": "What is publication bias?", "back": "Studies with significant results are more likely to be published than null results, so pooled averages come out too high." },
+    { "id": "c9", "front": "Does venting anger by hitting something reduce it?", "back": "In Bushman (2002), hitting a punching bag while thinking about the provoker led to the most anger and aggression." }
+  ],
+  "reflection": "Think of the last time you felt really angry. Which inputs from the general aggression model were present: provocation, frustration, tiredness, the way you read the other person's intentions? What did you do with the anger, and what does this lesson suggest about whether it helped?",
+  "deeper": [
+    { "kind": "Paper", "title": "Hilgard, Engelhardt and Rouder (2017), Overstated evidence for short-term effects of violent games on affect and behavior", "url": "https://doi.org/10.1037/bul0000074", "why": "The re-analysis at the centre of the dispute, and a good case study in how publication bias is detected." },
+    { "kind": "Chapter", "title": "Noba, Aggression and Violence (Brad Bushman)", "url": "https://nobaproject.com/modules/aggression-and-violence", "why": "A free chapter on the causes of aggression and on catharsis. It does not cover the Bobo doll, the general aggression model or video games." }
+  ]
+}

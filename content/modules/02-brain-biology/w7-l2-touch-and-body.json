@@ -1,0 +1,83 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which sense tells you where your limbs are without looking?",
+      "options": [
+        "Nociception",
+        "Proprioception",
+        "Hearing",
+        "Smell"
+      ],
+      "answer": 1,
+      "explain": "Proprioception uses receptors in muscles, tendons and joints to signal body position and movement. Nociception detects damaging stimuli."
+    },
+    {
+      "id": "q2",
+      "q": "The rubber hand illusion mainly depends on:",
+      "options": [
+        "A very lifelike rubber hand",
+        "The person feeling pain in the real hand",
+        "Seen and felt strokes matching in time",
+        "The person closing their eyes"
+      ],
+      "answer": 2,
+      "explain": "Synchronous stroking produces the illusion; out-of-sync stroking mostly abolishes it. The brain links what it sees with what it feels only when the timing matches."
+    },
+    {
+      "id": "q3",
+      "q": "C-tactile fibres are best described as:",
+      "options": [
+        "Slow fibres that respond to gentle stroking and signal to the insula",
+        "Fast fibres that carry sharp pain",
+        "Fibres in the inner ear that signal balance",
+        "Thick myelinated fibres for precise touch"
+      ],
+      "answer": 0,
+      "explain": "C-tactile fibres are thin and unmyelinated, found in hairy skin, and respond best to slow, gentle stroking. A patient lacking fast touch fibres still felt faint pleasant touch through them, with insula activity."
+    },
+    {
+      "id": "q4",
+      "q": "Which best describes the evidence for mirror therapy for phantom limb pain?",
+      "options": [
+        "Settled and strong: it is the proven first treatment",
+        "Fully debunked: it has no effect",
+        "Never tested beyond a single patient",
+        "Striking early results in a few patients, but reviews find the evidence mixed and of low certainty"
+      ],
+      "answer": 3,
+      "explain": "The 1996 series of ten patients was striking, but a 2016 systematic review found the evidence insufficient for first-line use, and other pooled analyses report benefit with low certainty."
+    },
+    {
+      "id": "q5",
+      "q": "In the full-body illusion of Lenggenhager and colleagues (2007), what changed?",
+      "options": [
+        "People lost all sense of touch",
+        "People felt a virtual body seen from behind was theirs and judged their own position as shifted towards it",
+        "People could no longer move their arms",
+        "People felt a phantom limb for the first time"
+      ],
+      "answer": 1,
+      "explain": "Matching strokes on the real and virtual back made the virtual body feel like one's own and shifted where people felt they were. Even self-location is built from the senses."
+    }
+  ],
+  "written": {
+    "prompt": "What does the rubber hand illusion suggest about how the brain decides what counts as \"my body\"? Answer in four or five sentences, and include one caveat about the evidence.",
+    "guidance": "A good answer explains that the brain combines vision, touch and proprioception into a model of the body. When seen strokes on a rubber hand match felt strokes on the hidden real hand in time, the simplest interpretation is that the seen hand is the one being touched, so the model updates and people feel touch on, and sometimes ownership of, the rubber hand. Out-of-sync stroking mostly abolishes it, showing that timing is the key cue. It may mention premotor cortex activity tracking ownership (Ehrsson and colleagues 2004). For a caveat, it notes that the measures are mostly self-report, that not everyone experiences it, or that expectations may partly drive reports."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is proprioception?", "back": "The sense of the position and movement of your body, from receptors in muscles, tendons and joints." },
+    { "id": "c2", "front": "What is the somatosensory homunculus?", "back": "A map of the body in somatosensory cortex; body parts with more receptors, like fingertips and lips, get more cortex." },
+    { "id": "c3", "front": "What do C-tactile fibres respond to, and where do they send signals?", "back": "Gentle, slow stroking of hairy skin. They signal to the insula." },
+    { "id": "c4", "front": "What is the difference between body ownership and agency?", "back": "Ownership: the feeling that this body part is mine. Agency: the feeling that I am the one moving it." },
+    { "id": "c5", "front": "What is the rubber hand illusion?", "back": "Feeling touch on, and often ownership of, a seen rubber hand after it and your hidden hand are stroked in sync." },
+    { "id": "c6", "front": "Why does the rubber hand illusion mostly fail with out-of-sync stroking?", "back": "The brain links seen and felt touch only when they match in time." },
+    { "id": "c7", "front": "What is a phantom limb?", "back": "The felt presence of a limb after amputation, which can seem to move and can be painful." },
+    { "id": "c8", "front": "What did the first mirror box series (1996) find?", "back": "Of ten patients, six felt the phantom move; of five with painful spasms, four were relieved." }
+  ],
+  "reflection": "Think of a tool you use so often it feels like part of you: a pen, a bike, a phone, a car. Does your sense of where \"you\" end change when you use it? How does this lesson help explain that?",
+  "deeper": [
+    { "kind": "Paper", "title": "Botvinick and Cohen (1998), Rubber hands 'feel' touch that eyes see", "url": "https://doi.org/10.1038/35784", "why": "A one-page classic that started a whole field of body-illusion research." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 5: Sensation and Perception (touch sections)", "url": "https://openstax.org/books/psychology-2e/pages/5-introduction", "why": "Free, beginner-level coverage of touch and body senses. No free lecture on touch, body ownership or phantom limbs was found." }
+  ]
+}

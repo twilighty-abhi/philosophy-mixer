@@ -1,0 +1,74 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "In Keshav's three-pass method, what is the main goal of Pass 1?",
+      "options": [
+        "To rebuild the study in your head and spot every weakness",
+        "To understand every statistical test",
+        "To decide, in about 5 to 10 minutes, what the paper claims and whether it is worth more time",
+        "To read the whole paper once from start to finish"
+      ],
+      "answer": 2,
+      "explain": "Pass 1 is a quick scan of the title, abstract, end of the introduction, headings, conclusion and figures. Rebuilding the study is Pass 3."
+    },
+    {
+      "id": "q2",
+      "q": "Why should you read the Method before the Discussion?",
+      "options": [
+        "So you judge how the results were obtained before taking on the authors' interpretation",
+        "Because the Discussion is usually wrong",
+        "Because the Method is shorter",
+        "Because journals require it"
+      ],
+      "answer": 0,
+      "explain": "The Discussion is the authors' reading of their results. The Method tells you who took part, what was done and what was measured, so you can judge that reading for yourself."
+    },
+    {
+      "id": "q3",
+      "q": "Scheel and colleagues (2021) compared ordinary papers with Registered Reports. What did they find?",
+      "options": [
+        "Both supported their first hypothesis about half the time",
+        "Registered Reports supported their hypothesis more often (96% against 44%)",
+        "Ordinary papers supported their first hypothesis far more often (96% against 44%)",
+        "Registered Reports were more often retracted"
+      ],
+      "answer": 2,
+      "explain": "96% of ordinary papers against 44% of Registered Reports. Because Registered Reports are accepted before the results are known, the gap points to publication bias in ordinary journals."
+    },
+    {
+      "id": "q4",
+      "q": "Which statement about meta-analyses is most accurate?",
+      "options": [
+        "A meta-analysis is the final answer on any question",
+        "A meta-analysis is a single very large experiment",
+        "A meta-analysis cannot be affected by publication bias, because it pools many studies",
+        "A meta-analysis pools many studies, but it inherits their flaws, including publication bias"
+      ],
+      "answer": 3,
+      "explain": "Pooling reduces random noise, but if the studies going in are tilted toward positive results, the pooled estimate is tilted too. Quality in, quality out."
+    }
+  ],
+  "written": {
+    "prompt": "Find a recent news headline about a psychology study (or invent a realistic one). List five questions you would ask of the original paper before believing the headline, and say which section of the paper would answer each.",
+    "guidance": "A good answer asks questions such as: who and how many took part (Method); what exactly was measured (Method); was there random assignment or only observation (Method); how big was the effect and how uncertain (Results); was it preregistered (Method or a note near the start); were many outcomes tested (Method and Results); does the conclusion go beyond the data (Discussion compared with Results). It links each question to a section rather than relying on the abstract."
+  },
+  "cards": [
+    { "id": "c1", "front": "What are the three passes in Keshav's method, and roughly how long does each take?", "back": "Pass 1: quick scan, 5-10 minutes. Pass 2: careful read without fine detail, up to an hour. Pass 3: rebuild the study, about 4-5 hours for a beginner." },
+    { "id": "c2", "front": "Which section of a paper says who took part, the design and what was measured?", "back": "The Method." },
+    { "id": "c3", "front": "Why read the Method before the Discussion?", "back": "To judge how the results were obtained before taking on the authors' interpretation." },
+    { "id": "c4", "front": "What is a meta-analysis?", "back": "A paper that statistically pools the results of many studies into one overall estimate." },
+    { "id": "c5", "front": "What is the difference between a review and a systematic review?", "back": "A systematic review uses an explicit, repeatable search for studies; an ordinary review need not." },
+    { "id": "c6", "front": "What is a preprint?", "back": "A paper posted publicly before peer review, for example on PsyArXiv." },
+    { "id": "c7", "front": "What does peer review guarantee?", "back": "Only that a few experts read it and found no obvious problems. Not that it is true or will replicate." },
+    { "id": "c8", "front": "What did Scheel and colleagues (2021) find?", "back": "96% of ordinary papers supported their first hypothesis, against 44% of Registered Reports." },
+    { "id": "c9", "front": "What tool finds a legal free copy of a paper from its DOI?", "back": "Unpaywall." }
+  ],
+  "reflection": "Think of a psychology claim you believe because you read it in a book, an article or a social media post. Do you know who took part in the study behind it, or how many? What would you need to look up to find out?",
+  "deeper": [
+    { "kind": "Paper", "title": "Keshav (2007), How to read a paper", "url": "https://doi.org/10.1145/1273445.1273458", "why": "The short, practical three-pass method this lesson uses." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 2: Psychological research", "url": "https://openstax.org/books/psychology-2e/pages/2-introduction", "why": "A free textbook chapter on how psychology research is done." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC (Gabrieli), Science & Research", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/science-research/", "why": "A free introductory lecture on research in psychology. The page has been checked; its content has not been reviewed for this lesson." },
+    { "kind": "Text", "title": "Lakens, Improving Your Statistical Inferences", "url": "https://lakens.github.io/statistical_inferences/", "why": "A free online book for when you want to go further into reading the statistics." }
+  ]
+}

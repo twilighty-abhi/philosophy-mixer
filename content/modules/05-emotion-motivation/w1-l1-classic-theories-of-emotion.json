@@ -1,0 +1,85 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Which theory says the feeling and the bodily response occur at the same time, both triggered by the brain?",
+      "options": [
+        "James-Lange",
+        "Cannon-Bard",
+        "Schachter-Singer",
+        "Behaviourism"
+      ],
+      "answer": 1,
+      "explain": "Cannon-Bard puts the brain first and has it trigger feeling and body in parallel. James-Lange puts the body first, and Schachter-Singer adds a label after the arousal."
+    },
+    {
+      "id": "q2",
+      "q": "In Schachter and Singer's experiment, what was the actor in the waiting room for?",
+      "options": [
+        "To measure the participants' heart rate",
+        "To give the injections",
+        "To act euphoric or angry, supplying a situation the participants could use to label their arousal",
+        "To rate the participants' facial expressions"
+      ],
+      "answer": 2,
+      "explain": "The actor, posing as another participant, gave the men something in the situation to explain their arousal by. That is the 'label' part of the two-factor theory."
+    },
+    {
+      "id": "q3",
+      "q": "Why is the adrenaline study considered weaker than textbooks suggest?",
+      "options": [
+        "The paper's own data show modest differences in small groups, the placebo group did not differ reliably, and the finding has not been well replicated",
+        "It was carried out on animals, not people",
+        "It had no control group",
+        "It was never published in a journal"
+      ],
+      "answer": 0,
+      "explain": "It did have a placebo control, and it was published in Psychological Review. The weakness is in the results: groups of about 22 to 26, modest differences, and a placebo group that behaved much like the injected ones."
+    },
+    {
+      "id": "q4",
+      "q": "\"Misattribution of arousal\" means:",
+      "options": [
+        "Feeling no arousal at all in a frightening situation",
+        "Arousal that lasts all day",
+        "A medical disorder of the heart",
+        "Crediting your arousal to a nearby cause instead of its real cause"
+      ],
+      "answer": 3,
+      "explain": "If you are aroused and unsure why, you may put it down to whatever is around you, as in the reading of the bridge study in which fear was misread as attraction."
+    },
+    {
+      "id": "q5",
+      "q": "Which of Cannon's objections is aimed at the idea that the body alone tells you which emotion you feel?",
+      "options": [
+        "Bodily changes are slow",
+        "Very different emotions, such as fear and rage, produce similar bodily changes",
+        "James's paper had no experiment",
+        "The thalamus is too small to matter"
+      ],
+      "answer": 1,
+      "explain": "If fear and rage both raise your heart rate, the heart rate cannot be what tells them apart. The slowness objection is about timing, not about telling emotions apart."
+    }
+  ],
+  "written": {
+    "prompt": "Pick an everyday scene, such as a job interview or a near-miss in traffic. Explain what each of the three classic theories would say about the order of events, and say which seems most plausible to you and why.",
+    "guidance": "A good answer gives James-Lange as stimulus, then bodily change, then feeling (the feeling is the sense of the body); Cannon-Bard as stimulus, then brain, then feeling and body in parallel; and Schachter-Singer as stimulus, then general arousal, then a label taken from the situation, then the emotion. It then picks one with a reason, and ideally notes that the modern view treats emotion as a loop of body and interpretation, so none of the three is right on its own."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is the slogan of the James-Lange theory?", "back": "We feel afraid because we run: the bodily change comes first, and the feeling is the sense of that change." },
+    { "id": "c2", "front": "What order of events does the Cannon-Bard theory propose?", "back": "The stimulus reaches the brain, which triggers the feeling and the bodily response at the same time, in parallel." },
+    { "id": "c3", "front": "What are the two factors in Schachter and Singer's theory?", "back": "Physiological arousal (general, non-specific) and a cognitive label taken from the situation." },
+    { "id": "c4", "front": "What was the placebo group for in the adrenaline study, and what did it show?", "back": "It got an inactive injection so the effect of arousal could be separated. Awkwardly for the theory, it did not differ reliably from the epinephrine groups." },
+    { "id": "c5", "front": "Name two of Cannon's objections to James-Lange.", "back": "Any two of: bodily changes are slow; they look alike across different emotions; animals cut off from their internal organs still showed emotion; adrenaline injections do not reliably produce real emotion." },
+    { "id": "c6", "front": "What is misattribution of arousal?", "back": "Crediting your arousal to the wrong cause, usually something nearby." },
+    { "id": "c7", "front": "What does the 1974 bridge study show, and how well has it held up?", "back": "A suggestive link between fear arousal and attraction. The design could not rule out self-selection, and four 1979 studies in other fear settings failed to reproduce it." },
+    { "id": "c8", "front": "What is interoception?", "back": "Sensing signals from inside your own body, such as your heartbeat." },
+    { "id": "c9", "front": "Who wrote a critical review of Schachter's theory in 1983?", "back": "Rainer Reisenzein." }
+  ],
+  "reflection": "Think of a time your heart was pounding and you were not sure at first what you felt: nervous, excited, angry. What in the situation decided which word you used? Would a different setting have given you a different label?",
+  "deeper": [
+    { "kind": "Paper", "title": "Schachter and Singer (1962), Cognitive, social, and physiological determinants of emotional state", "url": "https://doi.org/10.1037/h0046234", "why": "The original experiment. Read it, then read Reisenzein (1983) for the critique." },
+    { "kind": "Chapter", "title": "OpenStax Psychology 2e, chapter 10: Emotion and motivation", "url": "https://openstax.org/books/psychology-2e/pages/10-introduction", "why": "A free, plain-language summary of the three theories." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC, Lecture 15: Emotion and motivation", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/emotion-motivation/", "why": "Covers the James-Lange, Cannon-Bard and Schachter-Singer theories. It dates from 2011, so it predates the weaker-evidence picture given here." }
+  ]
+}

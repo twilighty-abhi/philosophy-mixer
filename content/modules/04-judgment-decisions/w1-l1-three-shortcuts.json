@@ -1,0 +1,86 @@
+{
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "A hiring manager thinks a confident, well-dressed candidate is \"obviously\" a top salesperson because he looks like one. Which heuristic is this?",
+      "options": [
+        "Anchoring, because his appearance sets a starting point",
+        "Availability, because confident people are easy to remember",
+        "Representativeness, because he resembles the typical member of a category",
+        "Satisficing, because the manager stops at the first good-enough candidate"
+      ],
+      "answer": 2,
+      "explain": "Representativeness judges likelihood by similarity to a typical case. It ignores how common top salespeople are among all candidates who look like this."
+    },
+    {
+      "id": "q2",
+      "q": "In a study, people who first saw a random high number gave higher estimates of an unrelated quantity than people who saw a low number. What does this show?",
+      "options": [
+        "Anchoring",
+        "Availability",
+        "Base-rate neglect",
+        "Framing"
+      ],
+      "answer": 0,
+      "explain": "Estimates were pulled towards a starting number even though it was irrelevant. That is anchoring."
+    },
+    {
+      "id": "q3",
+      "q": "Why can plane crashes feel more common than they are?",
+      "options": [
+        "People correctly calculate the risk but exaggerate it on purpose",
+        "Vivid, heavily reported crashes are easy to bring to mind, and ease of recall is read as frequency",
+        "A high number seen earlier anchors the estimate",
+        "Planes resemble the typical dangerous object"
+      ],
+      "answer": 1,
+      "explain": "This is availability. Ease of recall is often a fair clue to frequency, but drama and media coverage make some events easier to recall than their frequency deserves."
+    },
+    {
+      "id": "q4",
+      "q": "What did the large replication projects find about anchoring?",
+      "options": [
+        "Neither explicit nor incidental anchors replicated",
+        "Both explicit and incidental anchors replicated strongly",
+        "Incidental anchors replicated, but explicit anchors did not",
+        "Explicit numeric anchors replicated in every sample; an incidental anchor (a product called P97 or P17) did not"
+      ],
+      "answer": 3,
+      "explain": "Many Labs 1 found all four explicit anchoring items in all 36 samples. Many Labs 2 found almost no effect for the incidental anchor (d = 0.04 against an original 0.30)."
+    },
+    {
+      "id": "q5",
+      "q": "What makes an error \"systematic\" rather than random?",
+      "options": [
+        "It pushes judgments in the same direction each time, because the shortcut relies on a cue that is biased",
+        "It happens only to people who are not paying attention",
+        "It is very large",
+        "It disappears when people are paid for accuracy"
+      ],
+      "answer": 0,
+      "explain": "A systematic error is predictable in direction. In the wheel study, paying for accuracy did not reduce it."
+    }
+  ],
+  "written": {
+    "prompt": "Explain, using one of the three heuristics as your example, how a mental shortcut can be useful most of the time and still produce systematic errors.",
+    "guidance": "A good answer defines the chosen heuristic; explains that it swaps a hard question for an easier one and saves time and effort; says why the cue it relies on (similarity, ease of recall, or a starting number) usually tracks the truth; names a situation where the cue stops tracking the truth (for example news coverage making rare events easy to recall); and explains that the resulting error is systematic because it pushes the same way every time."
+  },
+  "cards": [
+    { "id": "c1", "front": "What is a heuristic?", "back": "A mental rule of thumb that swaps a hard question for an easier one." },
+    { "id": "c2", "front": "What is the representativeness heuristic?", "back": "Judging how likely something belongs to a category by how much it resembles a typical member." },
+    { "id": "c3", "front": "What is the availability heuristic?", "back": "Judging how common or likely something is by how easily examples come to mind." },
+    { "id": "c4", "front": "What is anchoring?", "back": "Estimates are pulled towards a starting number, even an irrelevant one, and adjustment away from it is usually too small." },
+    { "id": "c5", "front": "In the 1974 wheel study, what were the median estimates for groups shown 10 and 65?", "back": "25 and 45 (per cent of African countries in the United Nations)." },
+    { "id": "c6", "front": "Why are heuristic errors called systematic?", "back": "They push in the same direction each time, because the shortcut relies on a cue that is biased in that situation." },
+    { "id": "c7", "front": "What is the replication status of explicit numeric anchoring?", "back": "Replicated: all four Many Labs 1 items held in all 36 samples." },
+    { "id": "c8", "front": "What happened to the incidental anchor (P97 versus P17) in Many Labs 2?", "back": "It did not replicate: d = 0.04 with 6,826 people, against 0.30 originally." },
+    { "id": "c9", "front": "What is Epley and Gilovich's account of self-generated anchors?", "back": "People adjust away from them but stop as soon as they reach a plausible value, which is too early." }
+  ],
+  "reflection": "Think of a recent estimate you made with a number already in front of you: a price, a salary, a deadline. Where did that first number come from, and would your estimate have been different without it?",
+  "deeper": [
+    { "kind": "Paper", "title": "Tversky and Kahneman (1974), Judgment under uncertainty: heuristics and biases", "url": "https://doi.org/10.1126/science.185.4157.1124", "why": "The short paper that launched the field." },
+    { "kind": "Chapter", "title": "Gilovich, Griffin and Kahneman (2002), introduction to Heuristics and Biases: The Psychology of Intuitive Judgment", "url": "https://doi.org/10.1017/CBO9780511808098.002", "why": "A map of the field after 30 years." },
+    { "kind": "Lecture", "title": "MIT OpenCourseWare 9.00SC, Thinking", "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/thinking/", "why": "Includes short videos on representativeness and availability, and on anchoring, adjustment and framing." },
+    { "kind": "Lecture", "title": "Yale PSYC 110, Lecture 10", "url": "https://oyc.yale.edu/psychology/psyc-110/lecture-10", "why": "Chapter 5 covers availability bias and base rates." }
+  ]
+}

@@ -2,9 +2,11 @@
 
 Thanks for helping. Corrections to facts matter most here, so they are the most welcome kind of contribution.
 
+Please follow the [Code of Conduct](CODE_OF_CONDUCT.md). For security problems, see [SECURITY.md](SECURITY.md) instead of opening an issue.
+
 ## Reporting an error in the course
 
-Open an issue and include:
+Open an issue with the **Factual correction** template, which asks for:
 
 - the module and lesson (or handbook entry)
 - what the text says now

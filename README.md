@@ -1,5 +1,7 @@
 # Mindworks
 
+[![CI](https://github.com/twilighty-abhi/philosophy-mixer/actions/workflows/ci.yml/badge.svg)](https://github.com/twilighty-abhi/philosophy-mixer/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 A personal course on how the human mind works: psychology first, with philosophy alongside it. It runs locally as a web app with no login. Lessons are written from a fact-checked research library that lives in this repository.
 
 Educational material only. Nothing here is medical or psychological advice.
@@ -92,7 +94,7 @@ Progress, flashcards, journal entries and lab results are stored in `data/mindwo
 
 ## Contributing
 
-Corrections are the most useful contribution: if a fact, number or replication status is wrong, open an issue with a source. See [CONTRIBUTING.md](CONTRIBUTING.md) for how to report errors and send changes.
+Corrections are the most useful contribution: if a fact, number or replication status is wrong, open an issue with a source. See [CONTRIBUTING.md](CONTRIBUTING.md) for how to report errors and send changes. Everyone taking part is expected to follow the [Code of Conduct](CODE_OF_CONDUCT.md). Report security problems privately as described in [SECURITY.md](SECURITY.md).
 
 ## Licence
 

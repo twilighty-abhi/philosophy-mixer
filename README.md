@@ -9,6 +9,8 @@ Educational material only. Nothing here is medical or psychological advice.
 Requires Node.js 24 or later (the app uses the built-in `node:sqlite` module).
 
 ```
+git clone https://github.com/twilighty-abhi/philosophy-mixer.git
+cd philosophy-mixer
 npm install
 npm run dev
 ```
@@ -87,3 +89,16 @@ npm run build
 ## Your data
 
 Progress, flashcards, journal entries and lab results are stored in `data/mindworks.db` on your machine. The Library page has an export and import control for backups.
+
+## Contributing
+
+Corrections are the most useful contribution: if a fact, number or replication status is wrong, open an issue with a source. See [CONTRIBUTING.md](CONTRIBUTING.md) for how to report errors and send changes.
+
+## Licence
+
+The code and the written course material are released under the [MIT License](LICENSE).
+
+Third-party material keeps its own terms:
+
+- Fonts in `src/app/fonts/` (Geist, Geist Mono, Source Serif 4) are under the SIL Open Font License; the licence texts sit next to the font files.
+- Papers, books, reference pages and lectures that `npm run offline` downloads are not part of this repository and stay under their publishers' terms. Only the lists of what to fetch are tracked.

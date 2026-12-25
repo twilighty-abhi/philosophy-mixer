@@ -166,7 +166,6 @@ async function robotsRules(h) {
   robots.set(h, rules);
   return rules;
 }
-const robotsBlocks = (rules, p) => rules.some((r) => p.startsWith(r.replace(/\*.*$/, "")) && !r.includes("*") ? true : false);
 
 // ---- pdf helpers ----
 function pdfText(file, pages = 4) {

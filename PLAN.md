@@ -11,8 +11,7 @@ Decisions already made:
 | Pace | 5-7 hours a week |
 | Starting level | Beginner, no jargon assumed |
 | AI tutor | Built in (Claude API) |
-| Hosting | Local only, on your Mac, no login |
-| Project folder | `/Users/abhi/Documents/Projects/psycology-learn` (empty today) |
+| Hosting | Local only, on your own machine, no login |
 
 Outcome: a local web app holding about 86 weeks of curriculum (roughly 20 months), 13 modules and about 260 lessons, each with cited sources, interactive visuals, quizzes, flashcards and a tutor.
 

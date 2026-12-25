@@ -1,0 +1,34 @@
+name: Factual correction
+description: A fact, number, attribution or replication status in the course is wrong.
+labels: ["content", "correction"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks. Corrections need a source someone else can check.
+  - type: input
+    id: location
+    attributes:
+      label: Where is it?
+      description: Module and lesson, handbook entry, or page.
+      placeholder: "07 Social psychology, lesson w3-l2"
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: What it says now
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: What it should say
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: Paper (DOI if possible), open textbook, replication report or other checkable source.
+    validations:
+      required: true

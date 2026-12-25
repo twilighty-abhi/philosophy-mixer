@@ -1,0 +1,14 @@
+name: Suggestion
+description: A topic, lesson, lab or feature you would like to see.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What you would like
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it would help
